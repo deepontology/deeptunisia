@@ -35,7 +35,9 @@ interface Row {
 	url: string;
 	json: string;
 	indexable?: boolean;
+	indexed?: boolean;
 	sitemap?: boolean;
+	noindex?: boolean;
 }
 interface IndexFile {
 	schema?: string;
@@ -75,12 +77,17 @@ for (const [name, index] of [
 	const missing = rows.filter((r) => !r.id || !r.name || !r.url || !r.json);
 	const noPage = rows.filter((r) => !existsSync(join(BUILD, 'e', `${r.id}.html`)));
 	const noTwin = rows.filter((r) => !existsSync(join(BUILD, 'e', `${r.id}.json`)));
-	const notIndexable = rows.filter((r) => r.indexable !== true || r.sitemap !== true);
+	const wrongIndex = rows.filter((r) => {
+		const person = name === 'records-index.json' && r.kind === 'person';
+		return person
+			? r.indexable !== false || r.indexed !== false || r.sitemap !== false || r.noindex !== true
+			: r.indexable !== true || r.indexed !== true || r.sitemap !== true || r.noindex !== false;
+	});
 	ok(`${name} has unique ids`, ids.size === rows.length, `${ids.size} of ${rows.length}`);
 	ok(`${name} has the required fields`, missing.length === 0, missing.length ? missing.slice(0, 5).map((r) => r.id).join(', ') : '');
 	ok(`${name} points at built pages`, noPage.length === 0, noPage.length ? noPage.slice(0, 5).map((r) => r.id).join(', ') : '');
 	ok(`${name} points at built twins`, noTwin.length === 0, noTwin.length ? noTwin.slice(0, 5).map((r) => r.id).join(', ') : '');
-	ok(`${name} marks every row indexable and sitemapped`, notIndexable.length === 0, notIndexable.length ? notIndexable.slice(0, 5).map((r) => r.id).join(', ') : '');
+	ok(`${name} marks person rows noindex and the other kinds indexable`, wrongIndex.length === 0, wrongIndex.length ? wrongIndex.slice(0, 5).map((r) => r.id).join(', ') : '');
 	ok(`${name} carries the dataset hash`, index.datasetHash === dataset.meta.datasetHash, index.datasetHash ?? 'missing');
 }
 

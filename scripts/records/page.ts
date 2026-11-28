@@ -542,13 +542,13 @@ ${styles}${ld}<script src=/e/record.js></script>
 </head>`;
 }
 
-function head(kind: RecordKind, rec: Rec, name: Name, title: string, world: World): string {
+function head(kind: RecordKind, rec: Rec, name: Name, title: string): string {
 	const url = pageUrl(rec.id);
 	const description = one('en', 'rec.desc', { name: name.en, kind: one('en', KIND_KEY[kind]) });
 	const alternateName = [name.fr, name.ar, ...(name.aliases ?? [])].filter(
 		(v): v is string => typeof v === 'string' && v.length > 0 && v !== name.en
 	);
-	const ld: Record<string, unknown> = {
+	const ld = {
 		'@context': 'https://schema.org',
 		'@type': kind === 'event' ? 'Event' : 'Thing',
 		name: name.en,
@@ -556,29 +556,6 @@ function head(kind: RecordKind, rec: Rec, name: Name, title: string, world: Worl
 		url,
 		identifier: rec.id
 	};
-
-	/* Event dates are added only when the dataset states a day. An approximate
-	   start ("~1991", "by Jun 2018") is not a date a rich result may assert, and
-	   a contested framing does not belong in a structured-data description. */
-	if (kind === 'event') {
-		const interval = rec.interval as Interval | undefined;
-		const rawStart = String(rec.date ?? interval?.raw?.start ?? '');
-		if (/^\d{4}-\d{2}-\d{2}$/.test(rawStart) && precisionOf(interval?.startPrecision) === 'day') {
-			ld.startDate = rawStart;
-		}
-		const rawEnd = String(interval?.raw?.end ?? '');
-		if (
-			/^\d{4}-\d{2}-\d{2}$/.test(rawEnd) &&
-			precisionOf(interval?.endPrecision) === 'day'
-		) {
-			ld.endDate = rawEnd;
-		}
-		const places = ((rec.location as string[] | undefined) ?? [])
-			.map((id) => world.places.get(id))
-			.filter((p): p is Rec => !!p)
-			.map((p) => ({ '@type': 'Place', name: String(p.name_en ?? p.id) }));
-		if (places.length) ld.location = places;
-	}
 
 	const breadcrumb = {
 		'@context': 'https://schema.org',
@@ -770,7 +747,7 @@ export function renderRecord(kind: RecordKind, rec: Rec, world: World): Rendered
 	const tagline = rec.tagline ? `<p class=tag>${esc(rec.tagline)}</p>` : '';
 	const title = `${name.en} · ${one('en', KIND_KEY[kind])} · DeepTunisia`;
 
-	const html = `${head(kind, rec, name, title, world)}
+	const html = `${head(kind, rec, name, title)}
 <body>
 <main class=sheet>
 <header class=head>

@@ -31,8 +31,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { app } from '$lib/state.svelte';
-	import { ds, personById, institutionById, positionsByRole, activity, meetsBasis } from '$lib/model';
-	import { flows, debt, countryOf } from '$lib/world/countries';
+	import { ds, personById, positionsByRole, activity, meetsBasis } from '$lib/model';
 	import { termAt, membersAt } from '$lib/civic';
 	import { prefersReducedMotion } from 'svelte/motion';
 	import { untrack } from 'svelte';
@@ -173,23 +172,6 @@
 	);
 	const regionName = $derived(world.region ? nameOf(ds.regions.find((r) => r.id === world.region)) : '');
 
-	/** Every dossier the world route answers on, with a readable label. */
-	function dossierLabel(id: string): string {
-		if (id === 'tunisia') return t('world.tunisia');
-		const inst = institutionById.get(id);
-		if (inst) return nameOf(inst) || id;
-		const c = countryOf(id);
-		return c?.names[app.locale] || c?.names.en || id;
-	}
-
-	const dossierIds = $derived.by(() => {
-		const ids = new Set<string>(['tunisia']);
-		for (const i of ds.institutions) ids.add(i.id);
-		for (const id of Object.keys(flows?.partners ?? {})) ids.add(id);
-		for (const id of Object.keys(debt?.creditors ?? {})) ids.add(id);
-		for (const id of Object.keys(debt?.bodies ?? {})) ids.add(id);
-		return [...ids].sort((a, b) => dossierLabel(a).localeCompare(dossierLabel(b)));
-	});
 	const familyOptions = $derived([
 		{ value: 'trade', label: t('world.trade') },
 		{ value: 'energy', label: t('world.energy') },
@@ -371,6 +353,7 @@
 				</button>
 				<button class="dive ghost" onclick={() => enter('parliament')}>{t('world.dive.parliament')}</button>
 				<button class="dive ghost" onclick={() => enter('government')}>{t('world.dive.government')}</button>
+				<a class="dive ghost" href="/world?view=ledger" data-sveltekit-reload>{t('world.view.ledger')}</a>
 			</div>
 		{/if}
 		{#if world.inside}
@@ -389,17 +372,6 @@
 			<WorldLedger />
 		{/if}
 	</div>
-
-	<details class="dossiers">
-		<summary>{t('world.allDossiers')} <span class="mono">{dossierIds.length}</span></summary>
-		<ul>
-			{#each dossierIds as id (id)}
-				<li>
-					<a href={`/world/${encodeURIComponent(id)}`} data-sveltekit-reload>{dossierLabel(id)}</a>
-				</li>
-			{/each}
-		</ul>
-	</details>
 </div>
 
 <style>
@@ -545,6 +517,7 @@
 		color: var(--accent-text);
 		font-size: var(--t-sm);
 		font-weight: 600;
+		text-decoration: none;
 		box-shadow: var(--shadow-md, 0 8px 24px rgb(0 0 0 / 0.18));
 		transition: transform var(--dur-fast) var(--ease-out);
 	}
@@ -601,53 +574,6 @@
 		opacity: 0;
 		transition: opacity 140ms var(--ease-out);
 	}
-	/*
-	 * Every dossier the route answers on, in the raw HTML. The globe and ledger
-	 * need JavaScript; this is the no-JS index and the reader's way to a dossier
-	 * when they know its name but not where it sits on the map. Closed by default.
-	 */
-	.dossiers {
-		flex: 0 0 auto;
-		max-height: 32vh;
-		overflow: auto;
-		border-top: var(--rule);
-		background: var(--surface-raised);
-	}
-	.dossiers summary {
-		position: sticky;
-		top: 0;
-		z-index: 1;
-		cursor: pointer;
-		padding: var(--s-3) var(--s-6);
-		background: var(--surface-raised);
-		font-size: var(--t-xs);
-		color: var(--text-secondary);
-	}
-	.dossiers ul {
-		list-style: none;
-		margin: 0;
-		padding: 0 var(--s-6) var(--s-4);
-		columns: 2 18rem;
-		column-gap: var(--s-6);
-	}
-	.dossiers li {
-		padding: 2px 0;
-		font-size: var(--t-xs);
-		line-height: var(--lh-snug);
-		break-inside: avoid;
-	}
-	.dossiers a {
-		color: var(--text-secondary);
-		text-decoration: none;
-	}
-	.dossiers a:hover {
-		color: var(--accent);
-		text-decoration: underline;
-	}
-	.dossiers .mono {
-		color: var(--text-faint);
-	}
-
 	@keyframes world-in {
 		from {
 			opacity: 0;

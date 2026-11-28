@@ -14,11 +14,13 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { INDEXING, KINDS } from './records/config.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const BUILD = join(ROOT, 'build');
 const SITEMAP = join(BUILD, 'sitemap.xml');
+const DATASET = join(BUILD, 'dataset.json');
 
 let checks = 0;
 let failures = 0;
@@ -71,6 +73,12 @@ function htmlForUrl(url: string): string | null {
 }
 
 const sitemap = readFileSync(SITEMAP, 'utf8');
+const dataset = JSON.parse(readFileSync(DATASET, 'utf8')) as {
+	people: { id: string }[];
+	institutions: { id: string }[];
+	events: { id: string }[];
+};
+
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const duplicateLocs = locs.filter((loc, i) => locs.indexOf(loc) !== i);
 ok('the sitemap has no duplicate URLs', duplicateLocs.length === 0, duplicateLocs.length ? sample(duplicateLocs) : `${locs.length} URLs`);
@@ -100,7 +108,8 @@ const presentForbidden = forbidden.filter((route) =>
 ok('the deliberate noindex routes are out of the sitemap', presentForbidden.length === 0, presentForbidden.join(', '));
 
 const recordLocs = locs.filter((loc) => new URL(loc).pathname.startsWith('/e/'));
-ok('the sitemap lists every record page', recordLocs.length === htmlByPath.size - [...htmlByPath.keys()].filter((rel) => !rel.startsWith('/e/')).length, `${recordLocs.length} record URLs`);
+const expectedRecords = KINDS.filter((kind) => INDEXING[kind]).reduce((n, kind) => n + (kind === 'person' ? dataset.people.length : kind === 'institution' ? dataset.institutions.length : dataset.events.length), 0);
+ok('the sitemap lists every indexable record page', recordLocs.length === expectedRecords, `${recordLocs.length} record URLs, expected ${expectedRecords}`);
 
 /* The noindex set is deliberate. Anything outside it is an accidental leak. */
 const expectedNoindex = new Set<string>([
@@ -115,6 +124,9 @@ const expectedNoindex = new Set<string>([
 for (const rel of htmlByPath.keys()) {
 	if (rel.startsWith('/share/')) expectedNoindex.add(rel);
 	if (rel.startsWith('/world/') && rel !== '/world.html') expectedNoindex.add(rel);
+}
+if (!INDEXING.person) {
+	for (const person of dataset.people) expectedNoindex.add(`/e/${person.id}.html`);
 }
 
 const actualNoindex = new Set<string>();

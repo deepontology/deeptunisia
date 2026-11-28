@@ -6,10 +6,10 @@
  *
  * INDEXING is the answer to "may a search engine keep this page". It is the only
  * place the question is answered: the page's robots meta, the sitemap and the
- * test all read it from here. The owner opened person pages to search on
- * 2026-11-28: people and person data are public, so the switch for them is on.
- * Reversing that decision means asking search engines to deindex, which takes
- * weeks; it is not a switch to flip back quietly.
+ * test all read it from here. Person pages stay out of the index until counsel
+ * has answered. Opening them needs a separate pull request with counsel sign-off,
+ * not a quiet switch flip: once they are indexed, asking search engines to
+ * deindex takes weeks.
  *
  * Do not spread either decision into the template.
  */
@@ -21,7 +21,7 @@ export const KINDS: RecordKind[] = ['person', 'institution', 'event'];
 
 /** One entry per kind. The only switch for robots meta and sitemap. */
 export const INDEXING: Record<RecordKind, boolean> = {
-	person: true,
+	person: false,
 	institution: true,
 	event: true
 };

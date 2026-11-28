@@ -70,6 +70,7 @@ function twin(id: string): string {
 }
 
 function base(rec: Rec, kind: 'person' | 'institution' | 'event') {
+	const indexed = kind !== 'person';
 	return {
 		id: rec.id,
 		kind,
@@ -82,8 +83,10 @@ function base(rec: Rec, kind: 'person' | 'institution' | 'event') {
 		basis: text(rec.basis),
 		confidence: text(rec.confidence),
 		verification: text(rec.verification),
-		indexable: true,
-		sitemap: true
+		indexable: indexed,
+		indexed,
+		sitemap: indexed,
+		noindex: !indexed
 	};
 }
 

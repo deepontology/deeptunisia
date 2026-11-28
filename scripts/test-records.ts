@@ -398,38 +398,46 @@ for (const [id, html] of pages) {
 }
 ok('each twin states the same counts, sources and events as its page', twinDrift.length === 0, twinDrift.length ? sample(twinDrift) : '');
 
-/* Identity JSON-LD, plus a BreadcrumbList and, for events, a day-precise date. */
-const ALLOWED_LD = new Set(['@context', '@type', 'name', 'alternateName', 'url', 'identifier', 'startDate', 'endDate', 'location']);
+/* Identity JSON-LD, plus a BreadcrumbList in its own script block. Every
+   block is parsed separately: the identity block may not grow claim fields. */
+const ALLOWED_LD = new Set(['@context', '@type', 'name', 'alternateName', 'url', 'identifier']);
+const ALLOWED_CRUMB = new Set(['@context', '@type', 'itemListElement']);
 const ldProblems: string[] = [];
 for (const [id, html] of pages) {
 	const blocks = [...html.matchAll(/<script type=application\/ld\+json>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-	if (!blocks.length) {
-		ldProblems.push(`${id}: none`);
+	if (blocks.length !== 2) {
+		ldProblems.push(`${id}: ${blocks.length} blocks`);
 		continue;
 	}
+	let parsed: Record<string, unknown>[];
 	try {
-		const identity = JSON.parse(blocks[0]) as Record<string, unknown>;
-		if (identity.identifier !== id) ldProblems.push(`${id}: identifier`);
-		for (const key of Object.keys(identity)) if (!ALLOWED_LD.has(key)) ldProblems.push(`${id}: ${key}`);
-		const kind = KINDS.find((k) => rows[k].some((r) => r.id === id));
-		const expectedType = kind === 'event' ? 'Event' : 'Thing';
-		if (identity['@type'] !== expectedType) ldProblems.push(`${id}: type ${String(identity['@type'])}`);
-		if (identity.startDate && !/^\d{4}-\d{2}-\d{2}$/.test(String(identity.startDate))) {
-			ldProblems.push(`${id}: approximate startDate`);
-		}
-		const crumb = blocks.find((block) => {
-			try {
-				return (JSON.parse(block) as Record<string, unknown>)['@type'] === 'BreadcrumbList';
-			} catch {
-				return false;
-			}
-		});
-		if (!crumb) ldProblems.push(`${id}: no BreadcrumbList`);
+		parsed = blocks.map((block) => JSON.parse(block) as Record<string, unknown>);
 	} catch {
 		ldProblems.push(`${id}: unparseable`);
+		continue;
 	}
+	const identities = parsed.filter((block) => 'identifier' in block);
+	const crumbs = parsed.filter((block) => block['@type'] === 'BreadcrumbList');
+	if (identities.length !== 1) {
+		ldProblems.push(`${id}: ${identities.length} identity blocks`);
+		continue;
+	}
+	if (crumbs.length !== 1) {
+		ldProblems.push(`${id}: ${crumbs.length} BreadcrumbList blocks`);
+		continue;
+	}
+	const identity = identities[0];
+	if (identity.identifier !== id) ldProblems.push(`${id}: identifier`);
+	for (const key of Object.keys(identity)) if (!ALLOWED_LD.has(key)) ldProblems.push(`${id}: ${key}`);
+	const kind = KINDS.find((k) => rows[k].some((r) => r.id === id));
+	const expectedType = kind === 'event' ? 'Event' : 'Thing';
+	if (identity['@type'] !== expectedType) ldProblems.push(`${id}: type ${String(identity['@type'])}`);
+	const crumb = crumbs[0];
+	for (const key of Object.keys(crumb)) if (!ALLOWED_CRUMB.has(key)) ldProblems.push(`${id}: crumb ${key}`);
+	const items = crumb.itemListElement;
+	if (!Array.isArray(items) || items.length !== 3) ldProblems.push(`${id}: crumb items`);
 }
-ok('every page carries identity JSON-LD and a BreadcrumbList', ldProblems.length === 0, ldProblems.length ? sample(ldProblems) : '');
+ok('every page carries identity JSON-LD and a separate BreadcrumbList', ldProblems.length === 0, ldProblems.length ? sample(ldProblems) : '');
 
 /* ---------------------------------------------------------------------------
    Fixtures
@@ -442,7 +450,10 @@ if (bourguiba) {
 	ok('the fixture prints an office with its institution link', bourguiba.includes('President of the Republic') && bourguiba.includes('href="/e/presidency"'));
 	ok('the fixture renders its dates through the app renderer', bourguiba.includes('Jul 25, 1957') && bourguiba.includes('1987'));
 	ok('the fixture keeps an open end open', bourguiba.includes('end unknown'));
-	ok('the fixture indexes the person page now', !/<meta name=robots content=noindex>/.test(bourguiba));
+	ok(
+		'the fixture follows the person indexing switch',
+		/<meta name=robots content=noindex>/.test(bourguiba) === !INDEXING.person
+	);
 	ok('the fixture carries a citation with the record id', bourguiba.includes(`record bourguiba, dataset ${data.meta.datasetHash.slice(0, 12)}`));
 	ok('the fixture lists numbered sources', /<ol class=sources><li id="src-1"/.test(bourguiba));
 	ok('the fixture marks a claim it rests on Wikipedia for', bourguiba.includes('Rests on Wikipedia only.'));
