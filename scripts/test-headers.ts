@@ -160,13 +160,13 @@ for (const feature of ['camera=()', 'microphone=()', 'geolocation=()']) {
 	ok(`Permissions-Policy disables ${feature}`, perms.includes(feature));
 }
 
-// CORS is deliberate on exactly the four published exports and nowhere else.
+// CORS is deliberate on exactly the seven published exports and nowhere else.
 // Anything broader would let an arbitrary origin read every response.
 const corsSelectors = blocks
 	.filter((b) => b.headers.has('access-control-allow-origin'))
 	.map((b) => b.selector)
 	.sort();
-const EXPECTED_CORS = ['/dataset.json', '/positions.csv', '/relationships.csv', '/sources.csv'];
+const EXPECTED_CORS = ['/dataset.json', '/events.json', '/institutions.json', '/positions.csv', '/records-index.json', '/relationships.csv', '/sources.csv'];
 ok(
 	'Access-Control-Allow-Origin appears on exactly the published exports',
 	corsSelectors.length === EXPECTED_CORS.length &&

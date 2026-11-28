@@ -51,6 +51,7 @@
 	<meta name="twitter:description" content={desc} />
 	<meta name="twitter:image" content="https://deeptunisia.org/og/default.png" />
 	<link rel="canonical" href={shareUrl} />
+	<meta name="robots" content="noindex" />
 	<meta http-equiv="refresh" content="0;url={canonical}" />
 </svelte:head>
 

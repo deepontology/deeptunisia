@@ -44,6 +44,39 @@
 		reviewable: figures.review.reviewable
 	};
 
+	const DATASET_LD = {
+		'@context': 'https://schema.org',
+		'@type': 'Dataset',
+		name: 'DeepTunisia knowledge graph',
+		description:
+			'An open, source-backed graph of political, military, security and economic power in Tunisia, 1956 to 2026, with an epistemic basis on every claim.',
+		url: 'https://deeptunisia.org/data',
+		license: 'https://creativecommons.org/licenses/by/4.0/',
+		creator: { '@type': 'Organization', name: 'DeepTunisia' },
+		temporalCoverage: '1956/2026',
+		spatialCoverage: { '@type': 'Place', name: 'Tunisia' },
+		distribution: [
+			'dataset.json',
+			'positions.csv',
+			'relationships.csv',
+			'sources.csv',
+			'companies.csv',
+			'contracts.csv',
+			'licences.csv',
+			'declarations.csv',
+			'education.csv',
+			'events.json',
+			'institutions.json',
+			'records-index.json'
+		].map((name) => ({
+			'@type': 'DataDownload',
+			name,
+			contentUrl: `https://deeptunisia.org/${name}`,
+			encodingFormat: name.endsWith('.csv') ? 'text/csv' : 'application/json'
+		}))
+	};
+	const DATASET_LD_JSON = JSON.stringify(DATASET_LD).replace(/</g, '\\u003c');
+
 	const SCHEMA = [
 		{
 			name: 'Source',
@@ -128,6 +161,7 @@
 		name="description"
 		content="Download the full Tunisian power knowledge graph as JSON. Every record, source and grading, reproducible."
 	/>
+	{@html `<script type="application/ld+json">${DATASET_LD_JSON}</script>`}
 </svelte:head>
 
 <div class="page">
@@ -179,6 +213,23 @@
 			</Button>
 		</div>
 	</div>
+
+	<section class="more-tables">
+		<h2>{t('data.moreTables')}</h2>
+		<ul>
+			<li><a href="/companies.csv" download>companies.csv</a></li>
+			<li><a href="/contracts.csv" download>contracts.csv</a></li>
+			<li><a href="/licences.csv" download>licences.csv</a></li>
+			<li><a href="/declarations.csv" download>declarations.csv</a></li>
+			<li><a href="/education.csv" download>education.csv</a></li>
+		</ul>
+		<p class="machine">
+			<a href="/llms.txt" data-sveltekit-reload>llms.txt</a>
+			<a href="/records-index.json" data-sveltekit-reload>records-index.json</a>
+			<a href="/events.json" data-sveltekit-reload>events.json</a>
+			<a href="/institutions.json" data-sveltekit-reload>institutions.json</a>
+		</p>
+	</section>
 
 	<div class="prose">
 		<Content view="data" section="read" />
@@ -269,7 +320,7 @@
 			<ul class="queue">
 				{#each figures.cards.worklist as w (w.id)}
 					<li>
-						<a href={`/network?id=${encodeURIComponent(w.id)}`}>
+						<a href={`/e/${encodeURIComponent(w.id)}`} data-sveltekit-reload>
 							{localName(w.name, app.locale)}
 						</a>
 						<span class="mono">
@@ -390,6 +441,50 @@
 		gap: 10px;
 		margin: 24px 0 8px;
 		max-width: 1200px;
+	}
+	.more-tables {
+		max-width: 1200px;
+		margin: 8px 0 24px;
+	}
+	.more-tables h2 {
+		font-family: var(--font-mono);
+		font-size: var(--t-2xs);
+		font-weight: 500;
+		letter-spacing: var(--track-caps);
+		text-transform: uppercase;
+		color: var(--text-faint);
+		margin: 0 0 var(--s-2);
+	}
+	.more-tables ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--s-2) var(--s-5);
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.more-tables li {
+		font-family: var(--font-mono);
+		font-size: var(--t-xs);
+	}
+	.more-tables a {
+		color: var(--text-secondary);
+		text-decoration: none;
+	}
+	.more-tables a:hover {
+		color: var(--accent);
+		text-decoration: underline;
+	}
+	.more-tables .machine {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--s-2) var(--s-5);
+		margin: var(--s-3) 0 0;
+		font-family: var(--font-mono);
+		font-size: var(--t-2xs);
+	}
+	.more-tables .machine a {
+		color: var(--text-faint);
 	}
 	.dl-card {
 		display: flex;

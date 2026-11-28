@@ -236,9 +236,16 @@
 								class:sel={app.selected === r.personId}
 								style:--c={LAYER_COLOR[r.layer]}
 							>
-								<button
+								<a
 									class="who"
-									onclick={() => app.select(r.personId)}
+									href={`/e/${encodeURIComponent(r.personId)}`}
+									data-sveltekit-reload
+									onclick={(e) => {
+										if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+											e.preventDefault();
+											app.select(r.personId);
+										}
+									}}
 									aria-label={format(app.locale, 'now.select', { person: r.person })}
 								>
 									<i class="dot"></i>
@@ -248,7 +255,7 @@
 											<span class="acting">{t('now.acting')}</span>
 										</Tooltip>
 									{/if}
-								</button>
+								</a>
 
 								<span class="office">
 									<span class="role">{r.roleTitle}</span>
@@ -423,6 +430,7 @@
 		color: var(--text-primary);
 		text-align: start;
 		min-width: 0;
+		text-decoration: none;
 	}
 	.who:hover .name {
 		text-decoration: underline;

@@ -60,10 +60,10 @@ Nous testons {hypotheses} hypothèses en public. À ce jour, les preuves ne sout
 Nous testons {hypotheses} hypothèses en public. Les résultats, bons ou mauvais, sont sur la [page des preuves](/evidence).
 
 {#review-none}
-Sur {reviewable} enregistrements pouvant être relus, {checkedByPerson} ont été contrôlés par une personne, {passedByAgent} par un agent, et {unstated} portent une note de relecture qui ne dit pas qui l’a lue. Aucun n’a encore été vérifié de façon indépendante. Ce chiffre figure sur notre [page À propos](/about), parce que c’est la seule façon pour que cet engagement ait un sens.
+Sur {reviewable} enregistrements pouvant être relus, {checkedByPerson} nomment un acteur humain, {passedByAgent} nomment un agent, et {unstated} portent une note de relecture qui ne nomme pas d’acteur. Aucun n’a encore été vérifié de façon indépendante. Ce chiffre figure sur notre [page À propos](/about), parce que c’est la seule façon pour que cet engagement ait un sens.
 
 {#review-some}
-Sur {reviewable} enregistrements pouvant être relus, {checkedByPerson} ont été contrôlés par une personne, {passedByAgent} par un agent, {unstated} portent une note de relecture qui ne dit pas qui l’a lue, et {independent} ont été vérifiés de façon indépendante. Ce chiffre figure sur notre [page À propos](/about), parce que c’est la seule façon pour que cet engagement ait un sens.
+Sur {reviewable} enregistrements pouvant être relus, {checkedByPerson} nomment un acteur humain, {passedByAgent} nomment un agent, {unstated} portent une note de relecture qui ne nomme pas d’acteur, et {independent} ont été vérifiés de façon indépendante. Ce chiffre figure sur notre [page À propos](/about), parce que c’est la seule façon pour que cet engagement ait un sens.
 
 ## Une organisation, un moteur, un pays, *quatre portes.* {#struct-title}
 

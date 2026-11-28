@@ -265,6 +265,7 @@ import BasisLine from '$lib/ui/BasisLine.svelte';
 <svelte:head>
 	<title>{tf('world.dossier.title', { entity: heading })}</title>
 	<meta name="description" content={tf('world.dossier.meta', { entity: heading })} />
+	<meta name="robots" content="noindex" />
 </svelte:head>
 
 <div class="dossier">

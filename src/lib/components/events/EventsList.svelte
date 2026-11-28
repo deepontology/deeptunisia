@@ -54,13 +54,19 @@
 				<ul>
 					{#each group.events as e (e.id)}
 						<li>
-							<button
-								type="button"
+							<a
 								class="row"
 								class:sel={app.selected === e.id}
 								class:rupture={e.rupture}
+								href={`/e/${encodeURIComponent(e.id)}`}
+								data-sveltekit-reload
 								aria-current={app.selected === e.id ? 'true' : undefined}
-								onclick={() => app.select(e.id)}
+								onclick={(ev) => {
+									if (!ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey) {
+										ev.preventDefault();
+										app.select(e.id);
+									}
+								}}
 							>
 								<svg class="basis" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
 									<circle
@@ -79,7 +85,7 @@
 								{#if e.rupture}
 									<span class="rmark" title={t('record.rupture')} aria-label={t('record.rupture')}></span>
 								{/if}
-							</button>
+							</a>
 						</li>
 					{/each}
 				</ul>
@@ -123,6 +129,7 @@
 		padding: var(--s-2) var(--s-3);
 		border-radius: var(--r-md);
 		text-align: start;
+		text-decoration: none;
 	}
 	.row:hover {
 		background: var(--surface-hover);

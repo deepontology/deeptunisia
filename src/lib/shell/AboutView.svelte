@@ -34,8 +34,8 @@
 
 	let { hint, standalone = false, expanded = false }: Props = $props();
 
-	/* The Chronicle lives at /chronicle; the views table names it by the root route. */
-	const answerKey = $derived(answerKeyFor(page.url.pathname === '/chronicle' ? '/' : page.url.pathname));
+	/* The Chronicle is a view like any other now, with its own route. */
+	const answerKey = $derived(answerKeyFor(page.url.pathname));
 	const answer = $derived(answerKey ? t(answerKey) : '');
 
 	/*

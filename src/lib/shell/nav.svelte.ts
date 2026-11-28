@@ -73,12 +73,12 @@ export const BUBBLES: Bubble[] = [
 	{
 		id: 'graph',
 		key: 'graph',
-		home: '/',
+		home: '/chronicle',
 		// The record first through time (tenures, then what happened), then through
 		// its connections, then the present, then the whole country and its ties
 		// abroad, then the comparisons and the query tool.
 		items: [
-			{ href: '/', key: 'chronicle' },
+			{ href: '/chronicle', key: 'chronicle' },
 			{ href: '/events', key: 'events' },
 			{ href: '/network', key: 'network' },
 			{ href: '/now', key: 'now' },
@@ -204,7 +204,7 @@ export function isActive(item: NavItem, pathname: string, tab: string | null): b
  * the sender never was.
  */
 export const lastPath = $state<Record<BubbleId, string>>({
-	graph: '/',
+	graph: '/chronicle',
 	media: '/media',
 	agora: '/agora',
 	research: '/research'

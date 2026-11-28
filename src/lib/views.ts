@@ -24,7 +24,7 @@ export interface ViewEntry {
 
 /** Every route with a caption and a guide row. Order is the guide's order. */
 export const VIEWS: ViewEntry[] = [
-	{ route: '/', key: 'chronicle' },
+	{ route: '/chronicle', key: 'chronicle' },
 	{ route: '/now', key: 'now' },
 	{ route: '/network', key: 'network' },
 	{ route: '/atlas', key: 'atlas' },

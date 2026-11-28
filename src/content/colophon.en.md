@@ -50,13 +50,13 @@ Three places models *do* touch the artefact, and each is labelled where it happe
 
 A human who reviews a record may use AI assistance to do it — to compare a decree against the claim, to surface a date contradiction, to summarize a source, to draft a falsifier.
 
-The assistance does not change the rule: the human remains responsible for the judgement. The graph records that a human checked it, when, and how (`method`, `date`) — without publishing a personal name on the public record. Fuller attribution lives in version control, so the check remains auditable without exposing contributors. The model's output never enters the graph on its own; it re-enters only as a candidate through the same gate every other edit passes, where the build checks it again.
+The assistance does not change the rule: the human remains responsible for the judgement. When a review names a human actor, the graph records when and how (`method`, `date`), without publishing a personal name on the public record. Fuller attribution lives in version control, so the check remains auditable without exposing contributors. The model's output never enters the graph on its own; it re-enters only as a candidate through the same gate every other edit passes, where the build checks it again.
 
 ## Why we do not overclaim {#why}
 
 Two numbers explain the restraint:
 
-- Only a small fraction of records carry an editorial review note; a note says someone read the claim, not that a person opened its source. Independent checks stand at zero. The exact figures are on [/about](/about); they are deliberately unflattering, and broken out by risk — `unsubstantiated` and `inferred` claims sit near zero.
+- Only a small fraction of records carry an editorial review note; a note is a label, not a check that a person opened its source. Independent checks stand at zero. The exact figures are on [/about](/about); they are deliberately unflattering, and broken out by risk — `unsubstantiated` and `inferred` claims sit near zero.
 - Most dataset prose is not yet human-translated. Long-form analytical text is deliberately not machine-translated, because fluency must never read as verification.
 
 The project's stated architecture is *machines propose, humans verify*. The second half is the load-bearing one. Almost nothing has been through a second pair of eyes yet: the default state is `unflagged`, and a record is `verified` only when a person has opened its source under the method `source-check`. Publishing the count of each is the only way the first half means anything.

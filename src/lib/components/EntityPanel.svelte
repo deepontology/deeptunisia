@@ -547,7 +547,7 @@
 							{/if}
 							{#if pos.review}
 								<p class="reviewed">
-									{t('panel.review')}: {pos.review.by}, {pos.review.date}{pos.review.method
+									{t('panel.review')}: {pos.review.date}{pos.review.method
 										? ` — ${pos.review.method}`
 										: ''} ({pos.review.actor === 'human'
 										? t('panel.review.actor.human')

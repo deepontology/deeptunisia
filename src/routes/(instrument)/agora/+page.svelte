@@ -506,7 +506,10 @@
 	});
 </script>
 
-<svelte:head><title>Agora · DeepTunisia</title></svelte:head>
+<svelte:head>
+	<title>Agora · DeepTunisia</title>
+	<meta name="robots" content="noindex" />
+</svelte:head>
 
 {#if !AGORA_OPEN}
 	<!-- The section is announced but not open: the door itself is the product.

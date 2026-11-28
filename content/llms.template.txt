@@ -34,9 +34,9 @@ span as a date, or an unsubstantiated claim as a finding, misrepresents the sour
 ## Known limits, stated by the project
 
 - <!--stat:reviewedHuman-->0<!--/stat--> of <!--stat:reviewable-->8842<!--/stat-->
-  records have been checked by a person and <!--stat:reviewedAgent-->0<!--/stat--> by an agent;
-  <!--stat:reviewedUnstated-->52<!--/stat--> carry a review note that does not say who read
-  it, and independent human verification is <!--stat:independent-->0<!--/stat-->.
+  records name a human actor and <!--stat:reviewedAgent-->0<!--/stat--> name an agent;
+  <!--stat:reviewedUnstated-->52<!--/stat--> carry a review note that does not name an
+  actor, and independent verification is <!--stat:independent-->0<!--/stat-->.
 - <!--stat:needsPrimarySource-->432<!--/stat--> records await a primary source.
 - Defence intelligence (ANRSD) has no primary sourcing at all: statute, appointment
   date and current status are unestablished.
@@ -71,6 +71,18 @@ span as a date, or an unsubstantiated claim as a finding, misrepresents the sour
 - /declarations.csv    asset declarations
 - /education.csv       education records
 
+## Machine-readable indexes
+
+- /records-index.json  every person, institution and event at once, with a one-line
+                       detail, basis, record URL and JSON twin. Person rows are
+                       public and indexable, like the other kinds.
+- /events.json         every event as a compact row.
+- /institutions.json   every institution as a compact row.
+- /search-index.json   the name-and-one-line index the site search uses.
+- /dataset.json        the full graph. It is large; prefer a record twin or a slice
+                       above when the context window is finite.
+- /e/<record id>.json  one record with its claims, relationships, events and sources.
+
 ## Pages
 
 - /e/<record id>   one document per person, institution and event: the record's
@@ -79,17 +91,33 @@ span as a date, or an unsubstantiated claim as a finding, misrepresents the sour
                   /e/<record id>.json.
 - /              the landing page; the atlas entry point
 - /chronicle     officeholding across time, drawn to scale
+- /events        every recorded event, with a raw-HTML index of the event records
 - /now           who holds which office today, against each office's median tenure
 - /network       who connects to whom, layers in fixed lanes
 - /atlas         structure per era, survival matrix, institutional crossings
 - /rankings      six separate structural indices, no single power score
 - /map           governorates and strategic assets
-- /world         Tunisia among states and international organisations
+- /world         Tunisia among states and international organisations, with a
+                 raw-HTML index of the world dossiers
 - /investigate   structured queries computed from the graph, not generated
 - /evidence      hypotheses with falsifiers, open questions, contradictions, sources
 - /methodology   how the dataset is built and what it refuses to assert
+- /corrections   every correction, generated from version control
 - /data          the open knowledge graph
 - /about         governance, funding transparency, honest project status
+- /research      the open studies programme
+- /media         the in-house investigations
+- /feed          the third-party headline feed
+- /introduction  the long-form introduction
+- /guide         how to read the atlas
+- /colophon      how the site is made
+
+## Client-rendered pages
+
+/chronicle and /map are drawn with JavaScript and carry little text in raw HTML.
+/events, /network, /atlas, /world and /now carry server-rendered text or a
+raw-HTML record index, but their interactive views still need JavaScript. For a
+guaranteed text path, use /e/<record id> or one of the JSON indexes above.
 
 ## Editorial position
 

@@ -496,14 +496,17 @@ export interface DocumentHead {
 	description: string;
 	url: string;
 	noindex?: boolean;
-	jsonLd?: unknown;
+	jsonLd?: unknown | unknown[];
 	/** Stylesheets after the record pages' three, in order. */
 	styles?: string[];
 }
 
 export function headShell(o: DocumentHead): string {
 	const robots = o.noindex ? '\n<meta name=robots content=noindex>' : '';
-	const ld = o.jsonLd ? `<script type=application/ld+json>${JSON.stringify(o.jsonLd)}</script>\n` : '';
+	const blocks = o.jsonLd ? (Array.isArray(o.jsonLd) ? o.jsonLd : [o.jsonLd]) : [];
+	const ld = blocks
+		.map((block) => `<script type=application/ld+json>${JSON.stringify(block).replace(/</g, '\\u003c')}</script>\n`)
+		.join('');
 	const styles = (o.styles ?? []).map((href) => `<link rel=stylesheet href=${esc(href)}>\n`).join('');
 	return `<!doctype html>
 <html lang=en dir=ltr>
@@ -539,21 +542,60 @@ ${styles}${ld}<script src=/e/record.js></script>
 </head>`;
 }
 
-function head(kind: RecordKind, rec: Rec, name: Name, title: string): string {
+function head(kind: RecordKind, rec: Rec, name: Name, title: string, world: World): string {
 	const url = pageUrl(rec.id);
 	const description = one('en', 'rec.desc', { name: name.en, kind: one('en', KIND_KEY[kind]) });
 	const alternateName = [name.fr, name.ar, ...(name.aliases ?? [])].filter(
 		(v): v is string => typeof v === 'string' && v.length > 0 && v !== name.en
 	);
-	const ld = {
+	const ld: Record<string, unknown> = {
 		'@context': 'https://schema.org',
-		'@type': 'Thing',
+		'@type': kind === 'event' ? 'Event' : 'Thing',
 		name: name.en,
 		alternateName: [...new Set(alternateName)],
 		url,
 		identifier: rec.id
 	};
-	return headShell({ title, description, url, noindex: !INDEXING[kind], jsonLd: ld });
+
+	/* Event dates are added only when the dataset states a day. An approximate
+	   start ("~1991", "by Jun 2018") is not a date a rich result may assert, and
+	   a contested framing does not belong in a structured-data description. */
+	if (kind === 'event') {
+		const interval = rec.interval as Interval | undefined;
+		const rawStart = String(rec.date ?? interval?.raw?.start ?? '');
+		if (/^\d{4}-\d{2}-\d{2}$/.test(rawStart) && precisionOf(interval?.startPrecision) === 'day') {
+			ld.startDate = rawStart;
+		}
+		const rawEnd = String(interval?.raw?.end ?? '');
+		if (
+			/^\d{4}-\d{2}-\d{2}$/.test(rawEnd) &&
+			precisionOf(interval?.endPrecision) === 'day'
+		) {
+			ld.endDate = rawEnd;
+		}
+		const places = ((rec.location as string[] | undefined) ?? [])
+			.map((id) => world.places.get(id))
+			.filter((p): p is Rec => !!p)
+			.map((p) => ({ '@type': 'Place', name: String(p.name_en ?? p.id) }));
+		if (places.length) ld.location = places;
+	}
+
+	const breadcrumb = {
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'DeepTunisia', item: `${SITE_URL}/` },
+			{
+				'@type': 'ListItem',
+				position: 2,
+				name: kind === 'event' ? 'Events' : 'Network',
+				item: kind === 'event' ? `${SITE_URL}/events` : `${SITE_URL}/network`
+			},
+			{ '@type': 'ListItem', position: 3, name: name.en, item: url }
+		]
+	};
+
+	return headShell({ title, description, url, noindex: !INDEXING[kind], jsonLd: [ld, breadcrumb] });
 }
 
 function tail(kind: RecordKind, rec: Rec, name: Name, world: World, sources: string, disputes: string): string {
@@ -728,7 +770,7 @@ export function renderRecord(kind: RecordKind, rec: Rec, world: World): Rendered
 	const tagline = rec.tagline ? `<p class=tag>${esc(rec.tagline)}</p>` : '';
 	const title = `${name.en} · ${one('en', KIND_KEY[kind])} · DeepTunisia`;
 
-	const html = `${head(kind, rec, name, title)}
+	const html = `${head(kind, rec, name, title, world)}
 <body>
 <main class=sheet>
 <header class=head>

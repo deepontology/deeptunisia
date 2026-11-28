@@ -7,7 +7,9 @@
  * worker, which is exactly the coupling the atlas is kept free of.
  *
  * `prerender` stays true so the route's shell is still emitted by the static build:
- * the page exists and loads instantly, then fills in.
+ * the page exists and loads instantly, then fills in. `ssr` is true so the closed
+ * banner, the title and the noindex are in the raw HTML; the open client still
+ * renders on the client, and its API guards are unchanged.
  */
 export const prerender = true;
-export const ssr = false;
+export const ssr = true;

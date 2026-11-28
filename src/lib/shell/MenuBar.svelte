@@ -34,11 +34,10 @@
 
 	/*
 	 * The phone bar names the view the reader is on, not the section: the name is
-	 * the button that opens every other view. The Chronicle lives at /chronicle,
-	 * which the navigation model names by the root route.
+	 * the button that opens every other view.
 	 */
 	const viewName = $derived.by(() => {
-		const path = page.url.pathname === '/chronicle' ? '/' : page.url.pathname;
+		const path = page.url.pathname;
 		// Prerendering forbids reading the query; the tab only refines Agora's name.
 		const tab = browser ? page.url.searchParams.get('tab') : null;
 		// A section with one view is named by the section ("Research", not its
@@ -50,7 +49,7 @@
 </script>
 
 <header class="menubar" data-tour="chrome">
-	<a class="brand" href="/" aria-label={t('brand.home')}>
+	<a class="brand" href="/" data-sveltekit-reload aria-label={t('brand.home')}>
 		<span class="mark" aria-hidden="true">
 			<svg viewBox="0 0 64 64" width="20" height="20">
 				<circle cx="32" cy="32" r="28" fill="none" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="4.5" />

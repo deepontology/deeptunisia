@@ -724,6 +724,9 @@
 
 <svelte:head>
 	<title>{t('research.participate.eyebrow')} · DeepTunisia</title>
+	{#if data.study.slug === 'citizen-budget'}
+		<meta name="robots" content="noindex" />
+	{/if}
 </svelte:head>
 
 <!-- The shell is a fixed window; a document page owns its own scroll. -->
