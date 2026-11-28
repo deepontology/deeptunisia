@@ -11,11 +11,27 @@
 
 	let { data } = $props();
 	const investigation = $derived(data.investigation as unknown as InvestigationBundle);
+
+	const articleLd = $derived({
+		'@context': 'https://schema.org',
+		'@type': 'Article',
+		headline: localized(investigation.meta.title),
+		description: localized(investigation.meta.subtitle),
+		datePublished: investigation.meta.published,
+		inLanguage: 'en',
+		author: { '@type': 'Organization', name: 'DeepTunisia' },
+		publisher: { '@type': 'Organization', name: 'DeepTunisia' },
+		mainEntityOfPage: `https://deeptunisia.org/media/${investigation.slug}/article`,
+		image: 'https://deeptunisia.org/og/default.png',
+		keywords: (investigation.meta.tags ?? []).join(', ')
+	});
+	const articleLdJson = $derived(JSON.stringify(articleLd).replace(/</g, '\\u003c'));
 </script>
 
 <svelte:head>
 	<title>{localized(investigation.meta.title)} · DeepTunisia Media</title>
 	<meta name="description" content={localized(investigation.meta.subtitle)} />
+	{@html `<script type="application/ld+json">${articleLdJson}</script>`}
 </svelte:head>
 
 <ArticleLayout {investigation} />

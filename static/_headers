@@ -87,7 +87,7 @@
   Cache-Control: public, max-age=3600
 
 # The published exports are meant to be taken and reused — that is the whole
-# claim of /data — so these three carry CORS deliberately. Nothing else does.
+# claim of /data — so these carry CORS deliberately. Nothing else does.
 /positions.csv
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
@@ -97,6 +97,18 @@
   Access-Control-Allow-Origin: *
 
 /sources.csv
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
+/events.json
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
+/institutions.json
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
+/records-index.json
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
 

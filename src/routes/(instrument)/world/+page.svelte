@@ -171,6 +171,7 @@
 			: t('world.page.title')
 	);
 	const regionName = $derived(world.region ? nameOf(ds.regions.find((r) => r.id === world.region)) : '');
+
 	const familyOptions = $derived([
 		{ value: 'trade', label: t('world.trade') },
 		{ value: 'energy', label: t('world.energy') },
@@ -352,6 +353,7 @@
 				</button>
 				<button class="dive ghost" onclick={() => enter('parliament')}>{t('world.dive.parliament')}</button>
 				<button class="dive ghost" onclick={() => enter('government')}>{t('world.dive.government')}</button>
+				<a class="dive ghost" href="/world?view=ledger" data-sveltekit-reload>{t('world.view.ledger')}</a>
 			</div>
 		{/if}
 		{#if world.inside}
@@ -515,6 +517,7 @@
 		color: var(--accent-text);
 		font-size: var(--t-sm);
 		font-weight: 600;
+		text-decoration: none;
 		box-shadow: var(--shadow-md, 0 8px 24px rgb(0 0 0 / 0.18));
 		transition: transform var(--dur-fast) var(--ease-out);
 	}

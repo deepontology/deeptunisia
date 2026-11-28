@@ -133,5 +133,50 @@
 		"file": "src/lib/budget-study/BudgetStudy.svelte",
 		"text": "; recadrage du tableau A :",
 		"reason": "French citation of a JORT source, shown in the source language under lang=fr in every locale"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "companies.csv",
+		"reason": "Download file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "contracts.csv",
+		"reason": "Download file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "licences.csv",
+		"reason": "Download file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "declarations.csv",
+		"reason": "Download file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "education.csv",
+		"reason": "Download file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "llms.txt",
+		"reason": "Machine-readable file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "records-index.json",
+		"reason": "Machine-readable file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "events.json",
+		"reason": "Machine-readable file name"
+	},
+	{
+		"file": "src/routes/(read)/data/+page.svelte",
+		"text": "institutions.json",
+		"reason": "Machine-readable file name"
 	}
 ]

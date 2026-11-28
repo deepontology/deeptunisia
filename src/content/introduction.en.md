@@ -60,10 +60,10 @@ We test {hypotheses} hypotheses in public. At the moment the evidence fails to s
 We test {hypotheses} hypotheses in public. The results, good or bad, are on the [evidence page](/evidence).
 
 {#review-none}
-Of {reviewable} records that can be reviewed, {checkedByPerson} have been checked by a person, {passedByAgent} by an agent, and {unstated} carry a review note that does not say who read it. None has yet been independently verified. That number is on our [About page](/about) because it is the only way the promise means anything.
+Of {reviewable} records that can be reviewed, {checkedByPerson} name a human actor, {passedByAgent} name an agent, and {unstated} carry a review note that does not name an actor. None has yet been independently verified. That number is on our [About page](/about) because it is the only way the promise means anything.
 
 {#review-some}
-Of {reviewable} records that can be reviewed, {checkedByPerson} have been checked by a person, {passedByAgent} by an agent, {unstated} carry a review note that does not say who read it, and {independent} have been independently verified. That number is on our [About page](/about) because it is the only way the promise means anything.
+Of {reviewable} records that can be reviewed, {checkedByPerson} name a human actor, {passedByAgent} name an agent, {unstated} carry a review note that does not name an actor, and {independent} have been independently verified. That number is on our [About page](/about) because it is the only way the promise means anything.
 
 ## One organisation, one engine, one country, *four doors.* {#struct-title}
 

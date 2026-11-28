@@ -496,14 +496,17 @@ export interface DocumentHead {
 	description: string;
 	url: string;
 	noindex?: boolean;
-	jsonLd?: unknown;
+	jsonLd?: unknown | unknown[];
 	/** Stylesheets after the record pages' three, in order. */
 	styles?: string[];
 }
 
 export function headShell(o: DocumentHead): string {
 	const robots = o.noindex ? '\n<meta name=robots content=noindex>' : '';
-	const ld = o.jsonLd ? `<script type=application/ld+json>${JSON.stringify(o.jsonLd)}</script>\n` : '';
+	const blocks = o.jsonLd ? (Array.isArray(o.jsonLd) ? o.jsonLd : [o.jsonLd]) : [];
+	const ld = blocks
+		.map((block) => `<script type=application/ld+json>${JSON.stringify(block).replace(/</g, '\\u003c')}</script>\n`)
+		.join('');
 	const styles = (o.styles ?? []).map((href) => `<link rel=stylesheet href=${esc(href)}>\n`).join('');
 	return `<!doctype html>
 <html lang=en dir=ltr>
@@ -547,13 +550,29 @@ function head(kind: RecordKind, rec: Rec, name: Name, title: string): string {
 	);
 	const ld = {
 		'@context': 'https://schema.org',
-		'@type': 'Thing',
+		'@type': kind === 'event' ? 'Event' : 'Thing',
 		name: name.en,
 		alternateName: [...new Set(alternateName)],
 		url,
 		identifier: rec.id
 	};
-	return headShell({ title, description, url, noindex: !INDEXING[kind], jsonLd: ld });
+
+	const breadcrumb = {
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'DeepTunisia', item: `${SITE_URL}/` },
+			{
+				'@type': 'ListItem',
+				position: 2,
+				name: kind === 'event' ? 'Events' : 'Network',
+				item: kind === 'event' ? `${SITE_URL}/events` : `${SITE_URL}/network`
+			},
+			{ '@type': 'ListItem', position: 3, name: name.en, item: url }
+		]
+	};
+
+	return headShell({ title, description, url, noindex: !INDEXING[kind], jsonLd: [ld, breadcrumb] });
 }
 
 function tail(kind: RecordKind, rec: Rec, name: Name, world: World, sources: string, disputes: string): string {

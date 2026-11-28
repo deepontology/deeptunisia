@@ -113,6 +113,13 @@
 		return { rels, posts };
 	});
 
+	function recordLink(e: MouseEvent, id: string) {
+		if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+			e.preventDefault();
+			app.select(id);
+		}
+	}
+
 	const PRESETS: { label: string; run: () => void }[] = [
 		{
 			label: t('investigate.preset.1'),
@@ -266,7 +273,11 @@
 						{#each officeholders as p (p.id)}
 							<tr>
 								<td class="who">
-									<button onclick={() => app.select(p.holder)}>{entityName(p.holder)}</button>
+									<a
+										href={`/e/${encodeURIComponent(p.holder)}`}
+										data-sveltekit-reload
+										onclick={(e) => recordLink(e, p.holder)}>{entityName(p.holder)}</a
+									>
 								</td>
 								<td class="post">{nameOf(roleById.get(p.role)) || p.roleTitle}</td>
 								<td class="inst">{nameOf(institutionById.get(p.institution))}</td>
@@ -290,7 +301,12 @@
 					{#each crossings as c (c.id)}
 						<article>
 							<header>
-								<button class="cname" onclick={() => app.select(c.id)}>{entityName(c.id)}</button>
+								<a
+									class="cname"
+									href={`/e/${encodeURIComponent(c.id)}`}
+									data-sveltekit-reload
+									onclick={(e) => recordLink(e, c.id)}>{entityName(c.id)}</a
+								>
 								<span class="mono ctotal">{durationLabel(c.years)} {t('investigate.total')}</span>
 							</header>
 							<div class="two">
@@ -343,7 +359,11 @@
 					{#each connections.rels as r (r.id)}
 						{@const other = r.from === subject ? r.to : r.from}
 						<li>
-							<button onclick={() => app.select(other)}>{entityName(other)}</button>
+							<a
+								href={`/e/${encodeURIComponent(other)}`}
+								data-sveltekit-reload
+								onclick={(e) => recordLink(e, other)}>{entityName(other)}</a
+							>
 							<span class="rtype">{relLabel(r.type)}</span>
 							<BasisLine record={r} />
 							{#if relKind(r.type) !== 'documented' && r.attributed_to}
@@ -512,12 +532,12 @@
 	td.num {
 		text-align: end;
 	}
-	.who button {
+	.who a {
 		font-weight: 500;
 		text-decoration: underline;
 		text-decoration-color: var(--border-default);
 	}
-	.who button:hover {
+	.who a:hover {
 		text-decoration-color: var(--accent);
 	}
 	.inst,
@@ -589,7 +609,7 @@
 		border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 55%, transparent);
 		padding-bottom: 9px;
 	}
-	ul.plain button {
+	ul.plain a {
 		font-weight: 500;
 		text-decoration: underline;
 		text-decoration-color: var(--border-default);

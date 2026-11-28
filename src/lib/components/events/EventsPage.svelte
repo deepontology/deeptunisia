@@ -4,8 +4,8 @@
 	import { page } from '$app/state';
 	import AboutView from '$lib/shell/AboutView.svelte';
 	import { app } from '$lib/state.svelte';
-	import { t, eventCategoryLabel } from '$lib/t.svelte';
-	import { nameOf } from '$lib/names.svelte';
+	import { t, eventCategoryLabel, formatDate } from '$lib/t.svelte';
+	import { nameOf, eventTitle } from '$lib/names.svelte';
 	import { compact } from '$lib/design/media.svelte';
 	import { applyEntityLink, rewriteUrl } from '$lib/deeplink.svelte';
 	import { ds, personById, institutionById } from '$lib/model';
@@ -83,6 +83,10 @@
 		}
 		return [...m.entries()].sort((a, b) => b[1] - a[1]);
 	});
+
+	const allRecords = $derived(
+		[...ds.events].sort((a, b) => a.interval.startEarliest - b.interval.startEarliest)
+	);
 
 	const threadName = $derived.by(() => {
 		const th = view.thread;
@@ -179,6 +183,20 @@
 	{:else}
 		<EventsTimeline {view} />
 	{/if}
+
+	<details class="records">
+		<summary>{t('events.allRecords')} <span class="mono">{ds.events.length}</span></summary>
+		<ul>
+			{#each allRecords as e (e.id)}
+				<li>
+					<a href={`/e/${encodeURIComponent(e.id)}`} data-sveltekit-reload>
+						<span class="mono">{formatDate(e.interval.startEarliest, 'day')}</span>
+						{eventTitle(e)}
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</details>
 </div>
 
 <style>
@@ -295,6 +313,51 @@
 	.reset {
 		color: var(--accent);
 		border-color: var(--accent-border);
+	}
+
+	/*
+	 * Every event record, in the raw HTML. The timeline and rings print only the
+	 * events in the current lens, so this is the crawlable and no-JS index of the
+	 * whole ledger. Closed by default: one line, no cost to the view.
+	 */
+	.records {
+		flex: 0 0 auto;
+		max-height: 34vh;
+		overflow: auto;
+		border-top: var(--rule);
+		background: var(--surface-raised);
+	}
+	.records summary {
+		position: sticky;
+		top: 0;
+		z-index: 1;
+		cursor: pointer;
+		padding: var(--s-3) var(--s-6);
+		background: var(--surface-raised);
+		font-size: var(--t-xs);
+		color: var(--text-secondary);
+	}
+	.records ul {
+		list-style: none;
+		margin: 0;
+		padding: 0 var(--s-6) var(--s-4);
+	}
+	.records li {
+		padding: 2px 0;
+		font-size: var(--t-xs);
+		line-height: var(--lh-snug);
+	}
+	.records a {
+		color: var(--text-secondary);
+		text-decoration: none;
+	}
+	.records a:hover {
+		color: var(--accent);
+		text-decoration: underline;
+	}
+	.records .mono {
+		color: var(--text-faint);
+		margin-inline-end: var(--s-2);
 	}
 
 	@media (max-width: 900px) {

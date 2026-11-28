@@ -50,13 +50,13 @@ Trois endroits où les modèles touchent l'artefact, et chacun est étiqueté l�
 
 Un humain qui relit un enregistrement peut utiliser une assistance IA pour le faire — pour comparer un décret à l'affirmation, pour faire apparaître une contradiction de dates, pour résumer une source, pour rédiger un falsificateur.
 
-L'assistance ne change pas la règle : l'humain reste responsable du jugement. Le graphe enregistre qu'un humain l'a vérifié, quand, et comment (`method`, `date`) — sans publier de nom personnel sur l'enregistrement public. Une attribution plus complète vit dans le contrôle de version, de sorte que la vérification reste auditable sans exposer les contributeurs. La sortie du modèle n'entre jamais seule dans le graphe ; elle n'y rentre que comme candidate à travers la même porte que chaque autre édition emprunte, où la compilation la vérifie à nouveau.
+L'assistance ne change pas la règle : l'humain reste responsable du jugement. Quand une relecture nomme un acteur humain, le graphe enregistre quand et comment (`method`, `date`), sans publier de nom personnel sur l'enregistrement public. Une attribution plus complète vit dans le contrôle de version, de sorte que la vérification reste auditable sans exposer les contributeurs. La sortie du modèle n'entre jamais seule dans le graphe ; elle n'y rentre que comme candidate à travers la même porte que chaque autre édition emprunte, où la compilation la vérifie à nouveau.
 
 ## Pourquoi nous ne sur-affirmons pas {#why}
 
 Deux chiffres expliquent la retenue :
 
-- Seule une petite fraction des enregistrements porte une note de relecture éditoriale ; une note dit que quelqu'un a lu l'affirmation, pas qu'une personne a ouvert sa source. Les vérifications indépendantes sont à zéro. Les chiffres exacts sont sur [/about](/about) ; ils sont délibérément peu flatteurs, et ventilés par risque — les affirmations `unsubstantiated` et `inferred` restent proches de zéro.
+- Seule une petite fraction des enregistrements porte une note de relecture éditoriale ; une note est une étiquette, pas la preuve qu'une personne a ouvert sa source. Les vérifications indépendantes sont à zéro. Les chiffres exacts sont sur [/about](/about) ; ils sont délibérément peu flatteurs, et ventilés par risque — les affirmations `unsubstantiated` et `inferred` restent proches de zéro.
 - La plupart de la prose du jeu de données n'est pas encore traduite par un humain. Le texte analytique long n'est délibérément pas traduit à la machine, parce que la fluidité ne doit jamais se lire comme une vérification.
 
 L'architecture affichée du projet est *les machines proposent, les humains vérifient*. La seconde moitié est celle qui porte. Presque rien n'est encore passé par une seconde paire d'yeux : l'état par défaut est `unflagged`, et une fiche n'est `verified` que lorsqu'une personne a ouvert sa source selon la méthode `source-check`. Publier le décompte de chacun est la seule façon pour que la première moitié veuille dire quelque chose.

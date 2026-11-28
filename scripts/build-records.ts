@@ -43,7 +43,12 @@ if (!existsSync(join(BUILD, PAGES_DIR, 'record.js'))) fail('build/e/record.js is
 if (!existsSync(TOKENS)) fail('src/lib/design/tokens.css is missing');
 
 interface Dataset {
-	meta: { datasetHash: string; generated?: string };
+	meta: {
+		datasetHash: string;
+		generated?: string;
+		cutoff?: number;
+		parameters?: { time?: { cutoff?: string } };
+	};
 	people: Rec[];
 	institutions: Rec[];
 	events: Rec[];
@@ -55,6 +60,16 @@ interface Dataset {
 }
 
 const data = JSON.parse(readFileSync(DATA, 'utf8')) as Dataset;
+
+/* The day the data last changed, not the day the build ran. The record page's
+   citation date and the sitemap lastmod both come from this value, so a rebuild
+   with no data change does not move 3,090 freshness signals. */
+const cutoffDay =
+	typeof data.meta.parameters?.time?.cutoff === 'string'
+		? data.meta.parameters.time.cutoff
+		: typeof data.meta.cutoff === 'number'
+			? new Date(data.meta.cutoff).toISOString().slice(0, 10)
+			: new Date().toISOString().slice(0, 10);
 
 /* The /e/ space is shared by every kind, so the build stops on a collision
    rather than letting one record replace another's page. */
@@ -92,7 +107,7 @@ const world: World = {
 	eventsByActor: new Map(),
 	eventsByInstitution: new Map(),
 	hash: data.meta.datasetHash,
-	generated: new Date().toISOString().slice(0, 10)
+	generated: cutoffDay
 };
 
 for (const p of data.positions) {

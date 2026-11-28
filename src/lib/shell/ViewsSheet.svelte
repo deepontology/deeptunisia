@@ -52,8 +52,7 @@
 	});
 
 	const tab = $derived(browser ? page.url.searchParams.get('tab') : null);
-	/* The Chronicle lives at /chronicle; the model names it by the root route. */
-	const path = $derived(page.url.pathname === '/chronicle' ? '/' : page.url.pathname);
+	const path = $derived(page.url.pathname);
 
 	function current(item: NavItem): boolean {
 		return isActive(item, path, tab);

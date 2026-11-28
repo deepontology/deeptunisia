@@ -1704,8 +1704,9 @@
 					</thead>
 					<tbody>
 						{#each scene.ties.filter((e) => e.rel.from === focus || e.rel.to === focus) as e (e.id)}
+							{@const other = e.rel.from === focus ? e.rel.to : e.rel.from}
 							<tr>
-								<td>{entityName(e.rel.from === focus ? e.rel.to : e.rel.from)}</td>
+								<td><a href={`/e/${encodeURIComponent(other)}`} data-sveltekit-reload>{entityName(other)}</a></td>
 								<td>{e.bundle ? tf('network.bundle.label', { n: e.bundle }) : relLabel(e.rel.type)}</td>
 								<td>{e.measurement ? t('network.measurement') : basisLineText(e.rel.basis ? e.rel : { basis: 'documented' })}</td>
 								<td>{e.crossLayer ? t('network.table.yes') : t('network.table.no')}</td>
@@ -1730,9 +1731,9 @@
 				<tbody>
 					{#each tableTies as e (e.id)}
 						<tr>
-							<td>{entityName(e.rel.from)}</td>
+							<td><a href={`/e/${encodeURIComponent(e.rel.from)}`} data-sveltekit-reload>{entityName(e.rel.from)}</a></td>
 							<td>{layerLabel(e.a.layer)}</td>
-							<td>{entityName(e.rel.to)}</td>
+							<td><a href={`/e/${encodeURIComponent(e.rel.to)}`} data-sveltekit-reload>{entityName(e.rel.to)}</a></td>
 							<td>{layerLabel(e.b.layer)}</td>
 							<td>{e.bundle ? tf('network.bundle.label', { n: e.bundle }) : relLabel(e.rel.type)}</td>
 							<td>{e.measurement ? t('network.measurement') : basisLineText(e.rel.basis ? e.rel : { basis: 'documented' })}</td>
@@ -1760,7 +1761,7 @@
 						{#if u.chamber}
 							<tr>
 								<td>{layerLabel(u.layer)}</td>
-								<td>{entityName(u.id!)}</td>
+								<td><a href={`/e/${encodeURIComponent(u.id!)}`} data-sveltekit-reload>{entityName(u.id!)}</a></td>
 								<td colspan="2">
 									{tf('network.chamber.named', { n: u.chamber.named, seats: u.chamber.seats })}:
 									{u.chamber.groups.map((g) => `${g.id ? entityName(g.id) : t('parl.unaffiliated')} ${g.n}`).join(', ')}{#if chamberNote(u.chamber)}{'. '}{chamberNote(u.chamber)}{/if}
@@ -1770,8 +1771,14 @@
 						{#each u.seats as s (s.key)}
 							<tr>
 								<td>{layerLabel(u.layer)}</td>
-								<td>{u.id ? entityName(u.id) : groupLabel(u.layer, u.group)}</td>
-								<td>{entityName(s.person)}</td>
+								<td>
+									{#if u.id}
+										<a href={`/e/${encodeURIComponent(u.id)}`} data-sveltekit-reload>{entityName(u.id)}</a>
+									{:else}
+										{groupLabel(u.layer, u.group)}
+									{/if}
+								</td>
+								<td><a href={`/e/${encodeURIComponent(s.person)}`} data-sveltekit-reload>{entityName(s.person)}</a></td>
 								<td>{s.position ? postTitle(s.position) : u.kind === 'chamber' ? t('network.tip.membershort') : '—'}</td>
 							</tr>
 						{/each}

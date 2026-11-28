@@ -235,10 +235,19 @@
 						>
 							<td class="rank mono">{i + 1}</td>
 							<td class="who">
-								<button onclick={() => app.select(row.personId)}>
+								<a
+									href={`/e/${encodeURIComponent(row.personId)}`}
+									data-sveltekit-reload
+									onclick={(e) => {
+										if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+											e.preventDefault();
+											app.select(row.personId);
+										}
+									}}
+								>
 									<i style:background={LAYER_COLOR[(person?.layers[0] ?? 'political') as Layer]}></i>
 									<span>{nameOf(person)}</span>
-								</button>
+								</a>
 								{#if row.detail.layers.length > 1}
 									<Tooltip content={t('rankings.multilayer')}>
 										<Chip variant="outline" size="xs" tint="var(--accent)">{row.detail.layers.length}L</Chip>
@@ -519,14 +528,15 @@
 		padding: 5px 10px;
 		vertical-align: middle;
 	}
-	.who button {
+	.who a {
 		display: inline-flex;
 		align-items: center;
 		gap: 7px;
 		font-weight: 500;
 		text-align: start;
+		text-decoration: none;
 	}
-	.who button:hover span {
+	.who a:hover span {
 		text-decoration: underline;
 		text-decoration-color: var(--accent);
 	}
