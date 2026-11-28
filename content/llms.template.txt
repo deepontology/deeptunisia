@@ -75,7 +75,8 @@ span as a date, or an unsubstantiated claim as a finding, misrepresents the sour
 
 - /records-index.json  every person, institution and event at once, with a one-line
                        detail, basis, record URL and JSON twin. Person rows are
-                       public and indexable, like the other kinds.
+                       public but carry indexed:false and noindex:true; the person
+                       HTML pages are not in the search index.
 - /events.json         every event as a compact row.
 - /institutions.json   every institution as a compact row.
 - /search-index.json   the name-and-one-line index the site search uses.
@@ -88,7 +89,8 @@ span as a date, or an unsubstantiated claim as a finding, misrepresents the sour
 - /e/<record id>   one document per person, institution and event: the record's
                   claims, what each rests on, its sources and a citation block.
                   No JavaScript needed. The same record as data sits beside it at
-                  /e/<record id>.json.
+                  /e/<record id>.json. Person HTML pages carry noindex; their JSON
+                  twins stay open.
 - /              the landing page; the atlas entry point
 - /chronicle     officeholding across time, drawn to scale
 - /events        every recorded event, with a raw-HTML index of the event records
