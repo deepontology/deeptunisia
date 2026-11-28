@@ -1,0 +1,612 @@
+# research-0081-chaabane-verdict: the verdict against Maher Chaabane
+#
+# Mission: research the 15-year sentence and the 500 million dinar fine reported
+#   against the businessman Maher Chaabane by African Manager on 27 November
+#   2026, find independent corroboration for the sentence, the fine, the
+#   charges, the chamber and the date, identify the public bank if any outlet
+#   names it, establish the case history and who Chaabane is, and check the
+#   graph for an existing person or event.
+# Sources used: African Manager (27 November, the seed, which reproduces
+#   Mosaique FM's French text); Mosaique FM French (two items, 27 November);
+#   Babnet French (27 November) and Arabic (updated 27 November); Tunisie
+#   Numerique (27 November); Assabah News (27 November); Business News
+#   (27 November, and its 2025 case reporting and profile); Leconomiste
+#   Maghrebin (28 November); Webdo (17 October 2025); La Presse (6 July and
+#   11 October 2026); Le Courrier de l'Atlas (17 October 2025). Al Chourouk's
+#   27 November index teaser also gives 15 years, but its article page was not
+#   retrieved and it is not cited in a record. No TAP, Webdo, Kapitalis,
+#   Nessma or La Presse item on this verdict was found; the TAP site search
+#   returned unrelated pages.
+# Graph check: no person or event for Maher Chaabane exists in data/people.yaml
+#   or data/events.yaml. sadok-chaabane is a different person, the former
+#   justice minister (1992-1997). maher-gtari, maher-madhioub, maher-zid and
+#   maher-ben-dhia are unrelated namesakes. No stb link is added to the event
+#   because no verdict report read names the bank; Business News names the STB
+#   in its 2025 reporting, and that naming is attributed inside the summary.
+# Screening note: Babnet's related items include a separate 15-year bank-credit
+#   sentence against Hatem Chaabouni (حاتم الشعبوني) in the same week. That is a
+#   different person and a different case. Do not merge the two.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: am-chaabane-verdict-2026-11-27
+    title: "15 ans de prison pour l'homme d'affaires Maher Chaabane"
+    publisher: African Manager
+    date: "2026-11-27"
+    url: https://africanmanager.com/15-ans-de-prison-pour-lhomme-daffaires-maher-chaabane/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a condamné,
+      hier soir, l'homme d'affaires Maher Chaabane, actif dans les secteurs de
+      l'immobilier et du bâtiment, à 15 ans de prison. Le tribunal a également
+      prononcé à son encontre une amende de 500 millions de dinars.
+    note: >-
+      The seed report, read in full. It gives 15 years, a fine of 500 million
+      dinars presented as imposed on him, other accused at 2 to 10 years
+      including former bank executives and employees, and a ban on convicted
+      public officials holding public office. It names no bank and no ruling
+      day beyond "hier soir". Its French text is word for word that of the
+      Mosaique FM item of the same day, so it is one witness, not two.
+
+  - id: mosaique-fr-chaabane-verdict-2026-11-27
+    title: "15 ans de prison et 500 MD d'amende contre Maher Chaabane"
+    publisher: Mosaique FM
+    date: "2026-11-27"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1538416/15-ans-de-prison-et-500-md-d-amende-contre-maher-chaabane
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a condamné,
+      hier soir, l'homme d'affaires Maher Chaabane, actif dans les secteurs de
+      l'immobilier et du bâtiment, à 15 ans de prison.
+    note: >-
+      Published 27 November 2026 at 14:16, read in full. The credited original
+      of the text African Manager reproduces. It gives the personal fine of
+      500 million dinars, the 2 to 10 year terms for the other accused, and the
+      ban on public office. It names no bank.
+
+  - id: mosaique-fr-chaabane-hearing-2026-11-27
+    title: "Maher Chaabane et un ex responsable bancaire auditionnés"
+    publisher: Mosaique FM
+    date: "2026-11-27"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1538413/maher-chaabane-et-un-ex-responsable-bancaire-auditionnes
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a commencé,
+      hier après-midi, l'interrogatoire de l'homme d'affaires Maher Chaabane et
+      de six autres accusés, dont un ancien directeur général d'une banque
+      publique.
+    note: >-
+      Published 27 November 2026 at 13:14, read in full. The only account read
+      of the hearing itself: Chaabane denied all charges and said he had given
+      guarantees, including a mortgage on a high-value property; the former
+      public-bank director general denied granting him advantages and said the
+      guarantees had been provided. "Hier après-midi" places the hearing on
+      26 November. The bank is not named.
+
+  - id: babnet-fr-chaabane-verdict-2026-11-27
+    title: "Maher Chaabane condamné à 15 ans de prison dans une affaire de prêts bancaires"
+    publisher: Babnet
+    date: "2026-11-27"
+    url: https://www.babnet.net/rttdetail-340607.asp
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le tribunal a, par ailleurs, prononcé des amendes financières cumulées à
+      l'encontre des prévenus, d'un montant dépassant 500 millions de dinars, à
+      régler solidairement entre eux.
+    note: >-
+      Published 27 November 2026 at 10:07, read in full. Gives 15 years in
+      first instance and in the presence of the accused, nine other defendants
+      at 2 to 10 years, one co-defendant detained, others at liberty and two
+      tried in absentia, and former executives and employees of the public bank
+      among the convicted. Its fine wording is cumulative and joint, not
+      personal. It gives the investigation's route through the Pôle judiciaire
+      économique et financier and the El Gorjani unit. It does not date the
+      ruling.
+
+  - id: babnet-ar-chaabane-verdict-2026-11-27
+    title: "السجن 15 عاماً لماهر شعبان وخطايا مالية تتجاوز 500 مليون دينار في قضية القروض البنكية"
+    publisher: Babnet
+    date: "2026-11-27"
+    url: https://www.babnet.net/rttdetail-340568.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وقضت المحكمة أيضاً بتسليط خطايا مالية جملية على المتهمين تجاوزت 500
+      مليون دينار، على أن يتم دفعها بالتضامن فيما بينهم.
+    note: >-
+      Arabic counterpart of the French item. The page was updated on Friday
+      27 November 2026 at 09:49; the search index dated the first publication
+      26 November, which is consistent with an evening verdict reported the
+      next morning. Says "خطايا مالية جملية" (total fines) on the defendants,
+      payable jointly. It spells the name ماهر شعبان.
+
+  - id: tn-chaabane-verdict-2026-11-27
+    title: "Tunisie : 15 ans de prison pour Maher Chaabane et plus de 500 millions de dinars d'amendes dans une affaire de crédits bancaires"
+    publisher: Tunisie Numerique
+    date: "2026-11-27"
+    url: https://www.tunisienumerique.com/tunisie-15-ans-de-prison-pour-maher-chaabane-et-plus-de-500-millions-de-dinars-damendes-dans-une-affaire-de-credits-bancaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le tribunal a également prononcé des amendes financières dont le montant
+      cumulé dépasse 500 millions de dinars, à régler solidairement par les
+      condamnés.
+    note: >-
+      Published 27 November 2026 by Yassine Atoui, read in full. Gives ten
+      accused in total, the 2 to 10 year range for the other nine, the
+      cumulative and joint fines, the El Gorjani investigation, and states that
+      the judgment is first instance and open to appeal. No bank named.
+
+  - id: assabah-chaabane-verdict-2026-11-27
+    title: "15 سنة سجنا ضد ماهر شعبان"
+    publisher: Assabah News
+    date: "2026-11-27"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/1124797-25-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86%D8%A7-%D8%B6%D8%AF-%D9%85%D8%A7%D9%87%D8%B1-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت في شانه بالسجن لمدة 15 سنة مع تسليط خطية مالية ضده تتجاوز 500 مليون
+      دينار. يذكر وان القضية التي تعلقت به تخص القروض البنكية دون ضمانات.
+    note: >-
+      Published Friday 27 November 2026 at 12:22, updated at 13:24, read in
+      full. Gives 15 years and a fine against him above 500 million dinars.
+      The article URL still carries a "25 سنة" (25 years) slug while the
+      published headline and text say 15, which is recorded in the reasoning as
+      a possible trace of a corrected early figure, not as proof of one.
+
+  - id: bn-chaabane-verdict-2026-11-27
+    title: "Maher Chaâbane condamné à 25 ans de prison dans une affaire de crédits bancaires"
+    publisher: Business News
+    date: "2026-11-27"
+    url: https://businessnews.com.tn/2026/11/27/maher-chaabane-condamne-a-25-ans-de-prison-dans-une-affaire-de-credits-bancaires/1431097
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'homme d'affaires a écopé d'une peine de 25 ans de prison dans une
+      affaire portant sur l'octroi d'importants crédits bancaires par une
+      banque publique, à son profit et à celui de sociétés lui appartenant,
+      selon des sources concordantes, ce vendredi 27 novembre 2026.
+    note: >-
+      Published 27 November 2026 at 10:39, updated 12:41, read in full. The
+      only early account read giving 25 years; it also gives nine other
+      defendants at 2 to 10 years and fines above 500 million dinars. It
+      attaches "ce vendredi 27 novembre 2026" to the sources' statement, not to
+      a stated ruling day. It does not name the bank.
+
+  - id: leconomiste-chaabane-verdict-2026-11-28
+    title: "Maher Chaâbane condamné à 25 ans de prison pour des crédits bancaires"
+    publisher: Leconomiste Maghrebin
+    date: "2026-11-28"
+    url: https://www.leconomistemaghrebin.com/2026/11/28/maher-chaabane-condamne-a-25-ans-de-prison-pour-des-credits-bancaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'homme d'affaires Maher Chaâbane a été condamné à 25 ans de prison,
+      vendredi 27 novembre 2026, dans une affaire de crédits accordés par une
+      banque publique à lui-même et à ses sociétés, selon des sources
+      concordantes.
+    note: >-
+      Published 28 November 2026 at 08:19, credited to Talel Bahoury, read in
+      full. Repeats the 25 years, the nine other defendants, the fines above
+      500 million dinars and the same "sources concordantes" formula as
+      Business News, and dates the judgment to 27 November. Read as a relay of
+      the Business News account rather than a second witness for 25.
+
+  - id: bn-chaabane-profile-2025-02-18
+    title: "Maher Chaâbane, l'empire d'un magnat rattrapé par la justice"
+    publisher: Business News
+    date: "2025-02-18"
+    url: https://businessnews.com.tn/2025/02/18/maher-chaabane-lempire-dun-magnat-rattrape-par-la-justice/1354296
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Dans le cadre de cette affaire, le pôle judiciaire économique et financier
+      a également ordonné l'arrestation de deux directeurs de la banque publique
+      STB, accusés d'avoir octroyé des prêts de plus de 240 millions de dinars à
+      Maher Chaâbane sans garanties réelles.
+    note: >-
+      Read in full. The profile that identifies the public bank as the STB and
+      gives the credits as above 240 million dinars, and that lists his sectors
+      as real estate, tourism, health, industry and retail, with a start in
+      public-works contracts in the 1990s and the Entreprises magazine
+      "businessman of the year" title in December 2019. The STB naming and the
+      240 million figure are not repeated in any 26 or 27 November verdict
+      report read.
+
+  - id: bn-chaabane-stb-loans-2025-10-17
+    title: "Maher Chaâbane condamné à deux ans de prison pour transferts financiers illicites et corruption"
+    publisher: Business News
+    date: "2025-10-17"
+    url: https://businessnews.com.tn/2025/10/17/maher-chaabane-ecope-de-deux-ans-de-prison-pour-gains-financiers-illicites-a-letranger/1367961
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Dans le cadre de cette affaire, deux directeurs de la banque publique STB
+      ont été arrêtés pour avoir accordé à Maher Chaâbane des prêts dépassant
+      240 millions de dinars sans garanties réelles.
+    note: >-
+      Read in full. Confirms the STB naming a second time and records the
+      16 October 2025 appeal judgment of two years for foreign gains held
+      without prior authorisation of the Central Bank, and the 21 March 2025
+      confirmation of a one-year sentence over the Sousse shopping centre.
+
+  - id: webdo-chaabane-two-years-2025-10-17
+    title: "Tunisie : Maher Chaâbane condamné à deux ans de prison"
+    publisher: Webdo
+    date: "2025-10-17"
+    url: https://www.webdo.tn/fr/actualite/national/tunisie-maher-chaabane-condamne-a-deux-ans-de-prison/385806
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière auprès de la Cour d'appel de Tunis a condamné, jeudi
+      16 octobre, l'homme d'affaires Maher Chaâbane à deux ans de prison.
+    note: >-
+      Published Friday 17 October 2025 at 08:46, read in full. Separate account
+      of the 16 October 2025 judgment for foreign gains without prior Central
+      Bank authorisation. Records the 2 September 2025 deposit warrant and
+      says the bank-credit investigation concerned public credits estimated at
+      nearly 240 million dinars. Gives the December 2023 two-year sentence for
+      non-repatriation of export receipts.
+
+  - id: mosaique-stb-directors-2024-06-25
+    title: "Affaire Maher Chaabane: Deux directeurs d'une banque publique arrêtés"
+    publisher: Mosaique FM
+    date: "2024-06-25"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1284992/affaire-maher-chaabane-deux-directeurs-d-une-banque-publique-arretes
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministère public près du Pôle judiciaire économique et financier a
+      ordonné le placement en garde à vue de deux anciens directeurs d'une
+      banque publique, pour avoir octroyé des crédits dépassant 240 millions de
+      dinars, sans garanties, en faveur de l'homme d'affaires détenu Maher
+      Chaabane.
+    note: >-
+      Published 25 June 2024 at 11:28, read in full. The case-history item,
+      attributed to Mohamed Zitouna, spokesperson of the Tunis Court of First
+      Instance. Confirms the 240 million dinar figure independently of Business
+      News but does not name the bank.
+
+  - id: bn-chaabane-limam-empire-2025-11-07
+    title: "L'affaire Amel Limam : quand la mairie de La Goulette croise l'empire Maher Chaâbane"
+    publisher: Business News
+    date: "2025-11-07"
+    url: https://businessnews.com.tn/2025/11/07/laffaire-amel-limam-quand-la-mairie-de-la-goulette-croise-lempire-maher-chaabane/1371586
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Aux Berges du Lac 2, une zone rattachée administrativement à la
+      municipalité de La Goulette, il détient plusieurs projets d'envergure :
+      l'hôtel Avani, la clinique Myron et surtout la société qui exploite la
+      fourrière des Berges du Lac 2.
+    note: >-
+      Read in full. Names the hotel, the clinic and the impound-lot company, and
+      describes his proximity to Nidaa Tounes and support for several of its
+      regional figures. Used for identification only, not for the verdict.
+
+  - id: lapresse-chaabane-limam-verdict-2026-10-11
+    title: "Tunisie : cinq ans de prison pour Maher Chaabane et l'ancienne maire de La Goulette"
+    publisher: La Presse de Tunisie
+    date: "2026-10-11"
+    url: https://www.lapresse.tn/2026/10/11/tunisie-cinq-ans-de-prison-pour-maher-chaabane-et-lancienne-maire-de-la-goulette
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La quatrième chambre criminelle du tribunal de première instance de Tunis
+      a condamné l'homme d'affaires Maher Chaabane et l'ancienne maire de La
+      Goulette à cinq ans de prison chacun, assortis d'une amende financière
+      dépassant deux millions de dinars pour les deux condamnés.
+    note: >-
+      Published 11 October 2026, read in full. Records the separate 5-year
+      sentence and the fine above 2 million dinars for the two convicted, in
+      the La Goulette municipal-management case. Used for the person's record,
+      not for the November verdict.
+
+  - id: babnet-chaabane-limam-verdict-2026-10-10
+    title: "السجن 5 أعوام لرجل الأعمال ماهر شعبان مع خطية مالية بمليوني دينار"
+    publisher: Babnet
+    date: "2026-10-10"
+    url: https://www.babnet.net/rttdetail-337333.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجنائية الرابعة بالمحكمة الابتدائية بتونس بالسجن مدة خمسة
+      أعوام في حق رجل الأعمال ماهر شعبان، مع تخطئته بمبلغ مليوني دينار، وذلك
+      في قضية تتعلق بشبهات فساد مالي وإداري.
+    note: >-
+      Published Saturday 10 October 2026 at 19:23, read in full. Gives the same
+      5-year sentence and the 2 million dinar fine, with three defendants
+      including a former municipal council president and a dismissed public
+      official, on charges of forming a gang to attack property and of bribery.
+      Confirms the Arabic spelling ماهر شعبان.
+
+  - id: lapresse-chaabane-trial-postponed-2026-07-06
+    title: "Blanchiment, immobilier, banques : que risque Maher Chaaben dans l'une des plus grandes affaires de corruption en Tunisie ?"
+    publisher: La Presse de Tunisie
+    date: "2026-07-06"
+    url: https://www.lapresse.tn/2026/07/06/blanchiment-immobilier-banques-que-risque-maher-chaaben-dans-lune-des-plus-grandes-affaires-de-corruption-en-tunisie
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a décidé de
+      reporter au 24 septembre 2026 le procès de l'homme d'affaires Maher
+      Chaabane et d'une dizaine d'autres prévenus, tout en rejetant les demandes
+      de remise en liberté formulées par la défense.
+    note: >-
+      Published 6 July 2026, read as an excerpt. Fixes the July postponement to
+      24 September 2026 and the number of accused at about ten more than
+      Chaabane. The steps between 24 September and the 26 November hearing are
+      not in hand. Spells the name "Chaaben" in the headline and URL.
+
+  - id: babnet-chaabane-indictment-2025-02-14
+    title: "رفض الإفراج عن رجل الأعمال ماهر شعبان وإحالته على الدائرة الجنائية بتهم فساد مالي"
+    publisher: Babnet
+    date: "2025-02-14"
+    url: https://www.babnet.net/rttdetail-303111.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      رفضت دائرة الاتهام بمحكمة الاستئناف بتونس مطلب الإفراج عن رجل الأعمال
+      ماهر شعبان، وقررت إحالته إلى جانب متهمين آخرين، من بينهم مسؤول سامٍ
+      بإحدى الوزارات، على أنظار الدائرة الجنائية المختصة في قضايا الفساد
+      المالي بالمحكمة الابتدائية بتونس.
+    note: >-
+      Published Friday 14 February 2025 at 12:58, read in full. The indictment
+      chamber's referral for trial, with other defendants including a senior
+      ministry official. Beginning of the procedural history that ends in the
+      26 November 2026 judgment.
+
+  - id: lecourrier-chaabane-profile-2025-10-17
+    title: "Tunisie. Maher Chaâbane, un magnat rattrapé par les affaires"
+    publisher: Le Courrier de l'Atlas
+    date: "2025-10-17"
+    url: https://www.lecourrierdelatlas.com/tunisie-maher-chaabane-un-magnat-rattrape-par-les-affaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      À la tête d'un vaste réseau d'entreprises opérant dans l'immobilier, le
+      tourisme, les travaux publics et la grande distribution, l'homme
+      d'affaires originaire de Sfax a bâti sa fortune dans les années 2000.
+    note: >-
+      Published 17 October 2025, read in full. The only source read that says he
+      is from Sfax and that he stood unsuccessfully in the 2019 legislative
+      elections in Sfax, and the only one that links his name to the Tunisia
+      Mall at Les Berges du Lac. Those biographical details rest on this outlet
+      alone and are attributed in the person record.
+
+events:
+  - id: ev-maher-chaabane-verdict-2026-11-26
+    date: "2026-11-26"
+    title_en: "Tunis court sentences businessman Maher Chaabane to 15 years in the public-bank credit case"
+    title_fr: "Le tribunal de première instance de Tunis condamne l'homme d'affaires Maher Chaabane à 15 ans de prison dans l'affaire des crédits d'une banque publique"
+    title_ar: "الحكم بسجن رجل الأعمال ماهر شعبان 15 عاما في قضية القروض البنكية من بنك عمومي"
+    category: legal
+    subcategory: corruption-verdict
+    location: [gov-tunis]
+    actors: [maher-chaabane]
+    institutions: [judiciary]
+    causes: []
+    consequences: []
+    summary: >-
+      On the evening of 26 November 2026 the criminal chamber specialised in
+      financial-corruption cases at the Tunis Court of First Instance sentenced
+      the businessman Maher Chaabane to 15 years in prison in a case concerning
+      large credits granted by a public bank to him and to companies affiliated
+      with him without sufficient guarantees, with suspicions of corruption,
+      money laundering and abuse of office or position by a public agent or by a
+      director or member of a company with direct or indirect state
+      participation, to obtain an undue advantage and harm the administration.
+      Mosaique FM, in a report reproduced word for word by African Manager on
+      27 November, says the ruling was given "hier soir" and gives 15 years and
+      a fine of 500 million dinars against him. Babnet and Tunisie Numerique
+      give the same 15 years but
+      describe the fines as cumulative against the defendants, above 500
+      million dinars and payable jointly; Babnet counts nine other defendants
+      sentenced to 2 to 10 years, among them former executives and employees of
+      the public bank, with one co-defendant detained, others at liberty and two
+      tried in absentia. Assabah gives 15 years and a fine against him above 500
+      million dinars. Mosaique FM and African Manager add that the chamber
+      banned convicted public officials from holding public office. Business
+      News, followed by Leconomiste Maghrebin, gives 25 years instead of 15.
+      No verdict report read names the public bank; Business News named it as
+      the STB in its 2025 coverage of the investigation, which put the credits
+      above 240 million dinars. The chamber began the hearing on the afternoon
+      of 26 November, when Chaabane and a former director general of the public
+      bank denied the charges. The
+      defendants had been committed for trial by the indictment chamber in
+      February 2025, and La Presse reported on 6 July 2026 that the trial was
+      postponed to 24 September 2026; the steps between those dates are not in
+      hand. This is a first-instance judgment and no source read describes it as
+      final. No judgment text, case number, court communique or hearing minute
+      was retrieved, and no TAP item on the verdict was found.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      African Manager and Mosaique FM for the 15 years, the ruling "hier soir",
+      the personal 500 million dinar fine and the ban on public office; Babnet
+      in French and Arabic and Tunisie Numerique for the 15 years and the
+      cumulative, jointly payable fines; Assabah News for the 15 years and the
+      fine above 500 million dinars; Mosaique FM for the hearing of 26 November
+      and the denials; Business News and Leconomiste Maghrebin for the
+      dissenting 25 years; Business News for the STB naming and the 240 million
+      dinar figure in 2025.
+    reasoning: >-
+      Fifteen years and the chamber are carried by separately written accounts
+      in Mosaique FM, Babnet, Tunisie Numerique and Assabah, so the event is
+      graded B. It does not reach A: no judgment text, court communique, case
+      number or hearing minute was retrieved, no TAP item was found, and the
+      count of outlets overstates the number of witnesses. African Manager
+      reproduces Mosaique FM's French text word for word, and the Babnet and
+      Tunisie Numerique texts are closely similar, so those are read as one
+      body of copy rather than three independent accounts. The 500 million
+      dinars is carried in two incompatible structures: a fine against
+      Chaabane personally in African Manager, Mosaique FM and Assabah, and
+      cumulative fines on all the defendants payable jointly in Babnet and
+      Tunisie Numerique. No outlet read writes 500 thousand dinars or a figure
+      in millimes, and no total is computed here. The 25 years rests on
+      Business News, the earliest verdict account read at 10:39, and on
+      Leconomiste Maghrebin, which repeats its wording and its source formula;
+      Assabah's URL keeps a 25-year slug while its 12:22 article, updated at
+      13:24, says 15, which is consistent with an early 25 figure corrected to
+      15 but does not prove it. The date is an inference: the reports published
+      on 27 November say "hier soir", the hearing item published that day says
+      the interrogation began "hier après-midi", and Assabah's item published
+      on 26 November at 17:33 says the trial opened that day, so the hearing and
+      the verdict are placed on 26 November. Leconomiste's "vendredi 27
+      novembre 2026" reads as taking Business News's "ce vendredi 27 novembre"
+      (the day the sources spoke) for the ruling day. The public bank is left
+      unnamed in the event's institutions because no verdict report read names
+      it; the STB identification rests on Business News's 2025 reporting alone.
+    falsifiable_by: >-
+      The judgment text, the case number, a court communique or a hearing minute
+      from the Tunis Court of First Instance would settle the ruling day, the
+      sentence, the structure of the fines and the number of defendants. A
+      court record placing the ruling on 27 November would move the event date.
+      A judgment showing a 25-year term, or a cumulative structure behind that
+      figure, would change the sentence recorded. A court or bank document
+      naming a public bank other than the STB would correct the attribution. A
+      cassation appeal or a final ruling would change the statement that this is
+      a first-instance judgment.
+    disputes:
+      - claim: "Maher Chaabane was sentenced to 25 years in prison, not 15."
+        held_by: "Business News (27 November 2026, 10:39) and Leconomiste Maghrebin (28 November 2026)"
+        source: bn-chaabane-verdict-2026-11-27
+        assessment: >-
+          Kept open but not adopted. Six accounts read give 15 years (African
+          Manager, Mosaique FM, Babnet in French and Arabic, Tunisie Numerique,
+          Assabah), against Business News and Leconomiste Maghrebin, which
+          closely follows the Business News text. Business News published
+          earliest and may have had an early figure; Assabah's URL retains a
+          25-year slug while its corrected text says 15, which points the same
+          way without proving it. No source explains a cumulative structure
+          that would produce 25 from 15, and Business News's own range of 2 to
+          10 years for the co-defendants is not a term attributed to Chaabane.
+        status: open
+      - claim: "The 500 million dinars is a fine imposed on Chaabane personally."
+        held_by: "African Manager, Mosaique FM and Assabah News"
+        source: mosaique-fr-chaabane-verdict-2026-11-27
+        assessment: >-
+          Not adopted as stated. Babnet in French and Arabic and Tunisie
+          Numerique describe cumulative fines on the defendants above 500
+          million dinars, payable jointly, which is a different liability from
+          a personal fine of that amount. The discrepancy changes the weight of
+          the penalty and is left open. No outlet read gives 500 thousand dinars
+          or a figure in millimes.
+        status: open
+      - claim: "The judgment was given on Friday 27 November 2026."
+        held_by: "Leconomiste Maghrebin"
+        source: leconomiste-chaabane-verdict-2026-11-28
+        assessment: >-
+          Not adopted. The reports published on 27 November say "hier soir",
+          the hearing item says the interrogation began on 26 November
+          afternoon, and Assabah's item of 26 November says the trial opened
+          that day. 27 November 2026 was a Friday. Leconomiste appears to read
+          Business News's "ce vendredi 27 novembre 2026" (the date the sources
+          spoke) as the ruling date. The record uses 26 November as an
+          inference.
+        status: open
+    sources:
+      - am-chaabane-verdict-2026-11-27
+      - mosaique-fr-chaabane-verdict-2026-11-27
+      - mosaique-fr-chaabane-hearing-2026-11-27
+      - babnet-fr-chaabane-verdict-2026-11-27
+      - babnet-ar-chaabane-verdict-2026-11-27
+      - tn-chaabane-verdict-2026-11-27
+      - assabah-chaabane-verdict-2026-11-27
+      - bn-chaabane-verdict-2026-11-27
+      - leconomiste-chaabane-verdict-2026-11-28
+      - mosaique-stb-directors-2024-06-25
+      - lapresse-chaabane-trial-postponed-2026-07-06
+      - babnet-chaabane-indictment-2025-02-14
+
+people:
+  - id: maher-chaabane
+    name_en: Maher Chaabane
+    name_fr: Maher Chaâbane
+    name_ar: ماهر شعبان
+    aliases: [Maher Chaâbane, Maher Châabane, Maher Chaaben]
+    layers: [economic]
+    tagline: "Tunisian property and construction businessman; sentenced to 15 years in the public-bank credit case in November 2026"
+    summary: >-
+      Tunisian businessman described in the verdict reporting as active in real
+      estate and construction, and by Business News as holding interests in
+      tourism, health, industry and retail, with a start in public-works
+      contracts in the 1990s. Business News names the Avani hotel, the Myron
+      clinic and the company that runs the impound lot at Les Berges du Lac 2
+      among his projects, and Le Courrier de l'Atlas links him to the Tunisia
+      Mall and describes him as from Sfax and as an unsuccessful candidate in
+      the 2019 legislative elections in Sfax; the Sfax origin and the candidacy
+      rest on Le Courrier de l'Atlas alone. Webdo reported in
+      October 2025 that he had been in detention for nearly two years. He had a
+      series of convictions before the November 2026 verdict: two years in
+      December 2023 for non-repatriation of export receipts, one year confirmed
+      on appeal in a judgment reported on 21 March 2025 over the construction
+      of a shopping centre in Sousse, two years on 16 October 2025 for foreign
+      gains held without prior
+      authorisation of the Central Bank, and five years with fines above two
+      million dinars in total on 10 October 2026
+      alongside the former mayor of La Goulette, Amel Limam, in the municipal
+      management case. On 26 November 2026 the criminal chamber specialised in
+      financial-corruption cases at the Tunis Court of First Instance sentenced
+      him to 15 years in the case of credits granted by a public bank to him and
+      to affiliated companies without sufficient guarantees, with a fine
+      reported as 500 million dinars against him or as part of cumulative fines
+      above that amount on all the defendants, depending on the outlet. No
+      source read gives a birth date, an age or a place of birth beyond the
+      single Sfax statement, and the Arabic spelling ماهر شعبان is consistent
+      across the Arabic outlets.
+    confidence: B
+    verification: needs-primary-source
+    attributed_to: >-
+      Mosaique FM, African Manager, Babnet, Tunisie Numerique and Assabah News
+      for the identity and the November 2026 sentence; Business News for the
+      sectors, the STB naming and the earlier convictions; Webdo and Le Courrier
+      de l'Atlas for the 2023 and 2025 convictions and the biography; La Presse
+      and Babnet for the October 2026 sentence with Amel Limam.
+    reasoning: >-
+      The identity is consistent across the outlets that name him in the same
+      case: Mosaique FM and African Manager describe a businessman in real
+      estate and construction, Babnet and Assabah name him in the bank-credit
+      file, and Business News and Webdo carry the same person through the 2023
+      to 2026 proceedings. That supports B for the person. It does not reach A:
+      no judgment text, court record or identity document was retrieved, and
+      the biographical details that go beyond the case reporting, the Sfax
+      origin, the 2019 candidacy and the Tunisia Mall link, rest on Le Courrier
+      de l'Atlas alone and are attributed. The prior convictions are reported
+      by at least two outlets each, but this record does not create separate
+      events for them. The arrest date itself is not established in the sources
+      read; Webdo's "nearly two years" in October 2025 is the closest they come.
+      The graph has no person or event for Maher Chaabane;
+      sadok-chaabane is a different person, the former justice minister, and
+      the other Maher records are unrelated namesakes.
+    falsifiable_by: >-
+      A court record or judgment naming Chaabane and this case would confirm the
+      sentence and the charges. A primary record giving a birth date, an age or
+      a different Arabic spelling would correct the identification. Evidence
+      that the 2023, 2025 and 2026 convictions belong to different people with
+      the same name, or a correction by an outlet on the 15-year sentence or the
+      fine, would change the record.
+    sources:
+      - mosaique-fr-chaabane-verdict-2026-11-27
+      - mosaique-fr-chaabane-hearing-2026-11-27
+      - am-chaabane-verdict-2026-11-27
+      - babnet-fr-chaabane-verdict-2026-11-27
+      - assabah-chaabane-verdict-2026-11-27
+      - bn-chaabane-verdict-2026-11-27
+      - bn-chaabane-profile-2025-02-18
+      - bn-chaabane-stb-loans-2025-10-17
+      - webdo-chaabane-two-years-2025-10-17
+      - bn-chaabane-limam-empire-2025-11-07
+      - lapresse-chaabane-limam-verdict-2026-10-11
+      - babnet-chaabane-limam-verdict-2026-10-10
+      - lecourrier-chaabane-profile-2025-10-17

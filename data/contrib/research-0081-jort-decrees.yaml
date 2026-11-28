@@ -1,0 +1,443 @@
+# research-0081-jort-decrees: the three ratification decrees published in
+#   JORT n. 114 of 27 November 2026
+#
+# Mission: verify against the Journal officiel de la République tunisienne the
+#   three ratification decrees published in JORT n. 114 of 27 November 2026 and
+#   reported by African Manager on 28 November 2026: decree 2026-286 of
+#   25 November 2026 on the Tunisia-Brazil cooperation agreement in science,
+#   technology and innovation signed in Brasilia on 27 April 2017; decree
+#   2026-287 of 25 November 2026 on the Dutch grant agreement financing phases
+#   IV and V plus an additional phase of the Tunisian coastline protection
+#   programme, recited as signed in Tunis on 17 September 2026; and decree
+#   2026-288 of 25 November 2026 on an increased KfW contract for expert
+#   services (training and support) under the Fonds de bonne gestion des
+#   systemes d'eau en milieu rural (FBG), recited as signed in Tunis on
+#   31 August 2026. Confirm the issue number and publication date, the three
+#   decree numbers, their titles, the parties, the signature dates and any
+#   amount or term the gazette states; check the graph for duplicates.
+#
+# Sources used: African Manager, 28 November 2026 (the seed, reproducing the TAP
+#   wire text on all three decrees); Webmanagercenter "WMC avec TAP",
+#   28 November 2026 (the readable copy of the same wire); Managers
+#   (managers.tn), 28 November 2026, by Wejden Jlassi (a separately written
+#   account of the same issue, and the only source read that ties EUR 60.92
+#   million to decree 287); Mosaique FM in Arabic, 27 November 2026, TAP byline,
+#   giving all three decrees in Arabic; the Juridoc Africa index entry for JORT
+#   n. 114 (issue number, publication date, Arabic title opening of decree 286,
+#   body paywalled); Tunisie Numerique, 10 November 2026, publishing an account
+#   of a EUR 60,920,000.00 grant signature on that day in the ministry's voice.
+#
+# The gazette itself could not be opened. JORT n. 114 is not in the public legal
+#   mirrors: lake.jort.tn/journal-officiel/{fr,ar}/2026/114.pdf and
+#   ocr.jort.tn/journal-officiel/{fr,ar}/2026/114.md all return 404;
+#   index.jort.tn issues?collection=journal-officiel&lang=fr&year=2026 answers
+#   113 issues, the last being n. 113 of 24 November 2026, and its own note says
+#   the lake syncs from iort.tn every 20 minutes; jort.tn's 2026 browse page
+#   lists 113 issues and its full-text search returns no page from issue 114;
+#   api.jort.tn answers 403 to this host; jort.gov.tn does not resolve;
+#   www.iort.gov.tn is a session-based WebDev application whose gazette pages
+#   could not be addressed directly. The publication on Friday 27 November 2026
+#   fits the gazette's Tuesday and Friday schedule after n. 113 of Tuesday
+#   24 November 2026, which is an argument for the issue and date, not a reading
+#   of the text. No candidate here is grade A.
+#
+# Titles: the French titles in the candidates are the renderings used by the TAP
+#   wire, which the outlet accounts reproduce; they are not certified as the
+#   gazette's own wording. The Arabic title of decree 286 was read only in its
+#   opening, through the Juridoc index; the Arabic titles of decrees 287 and 288
+#   were not read at all, only the Arabic wire's description of their subject.
+#   The KfW candidate keeps the French fund name from the wire because no
+#   Arabic title text was read for that decree.
+#
+# Graph check: netherlands and germany exist in data/institutions.yaml as
+#   foreign-state records with iso2 NL and DE. brazil has NO institution record
+#   in the graph, so the Brazil party is given as the ISO alpha-2 code BR. kfw
+#   has NO institution record either, so the KfW party is given as DE and the
+#   bank is named in the summary. No record in data/agreements.yaml or
+#   data/events.yaml mentions the Tunisian coastline protection programme, the
+#   Dutch grant, the FBG project, Brazil or a KfW expert-services contract. The
+#   only KfW passages in those two files belong to the Chotrana 1 wastewater
+#   grant of 18 November 2026 (agr-tunisia-germany-onas-choutrana-grant-2026-11-18
+#   and the related ev-germany-tunisia-75m-commitment-2026-11-18), a different
+#   instrument and a different sector; "littoral" appears only in
+#   data/institutions.yaml, in the naval coast guard's summary. These three
+#   candidates therefore duplicate no existing agreement record, and none of
+#   them corrects one. The 10 November 2026 Dutch signature is also absent from
+#   the graph, which is a coverage gap, not a duplicate.
+#
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: am-jort-114-2026-11-28
+    title: "Trois décrets approuvant des accords de coopération et de financement avec le Brésil, les Pays-Bas et l'Allemagne"
+    publisher: African Manager
+    date: "2026-11-28"
+    url: https://africanmanager.com/trois-decrets-approuvant-des-accords-de-cooperation-et-de-financement-avec-le-bresil-les-pays-bas-et-lallemagne/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Trois décrets gouvernementaux portant approbation d'accords de coopération
+      et de financement conclus avec le Brésil, les Pays-Bas et l'Allemagne ont
+      été publiés au Journal officiel de la République tunisienne (JORT), dans
+      son numéro 114 paru vendredi.
+    note: >-
+      Read in full. Reproduces the TAP wire text on all three decrees, with their
+      numbers, the common 25 November 2026 date, the counterparties and the three
+      signature dates. It gives no amount for any of the three and no term. One
+      typographical slip in the copy: "n°2026-288 de 2026 du 25 novembre 2026".
+
+  - id: wmc-tap-jort-114-2026-11-28
+    title: "Tunisie : trois accords de coopération et de financement publiés au JORT"
+    publisher: Webmanagercenter (WMC avec TAP)
+    date: "2026-11-28"
+    url: https://www.webmanagercenter.com/2026/11/28/578205/tunisie-trois-accords-de-cooperation-et-de-financement-publies-au-jort/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Quant au troisième décret, n°2026-288 de 2026 du 25 novembre 2026, il porte
+      ratification du contrat d'augmentation relatif aux services d'experts
+      apportés au bénéficiaire pour une mesure de formation et d'accompagnement
+      dans le cadre du projet "Fonds de bonne gestion des systèmes d'eau en
+      milieu rural" (FBG), entre la République tunisienne et La banque allemande
+      pour le développement et la reconstruction (KfW).
+    note: >-
+      Read in full. Carries the TAP byline and is the readable copy of the wire
+      text cited through African Manager above, not an independent account. It
+      gives the fullest French rendering of the 288 formula, including "contrat
+      d'augmentation" and "services d'experts apportés au bénéficiaire". No
+      amount and no term for any of the three decrees.
+
+  - id: managers-jort-114-2026-11-28
+    title: "Pays-Bas, Allemagne, Brésil: le JORT officialise un triple coup de pouce à la Tunisie"
+    publisher: Managers (managers.tn)
+    date: "2026-11-28"
+    url: https://managers.tn/2026/11/28/pays-bas-allemagne-bresil-le-jort-officialise-un-triple-coup-de-pouce-a-la-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le décret n° 287 approuve un accord de don de 60,92 millions d'euros, soit
+      près de 204,9 millions de dinars, destiné à soutenir les quatrième et
+      cinquième phases du programme de protection du littoral tunisien, ainsi
+      qu'une phase additionnelle.
+    note: >-
+      Read in full, by Wejden Jlassi. A separately written account of the same
+      issue, not a copy of the wire. It is the only source read that attaches an
+      amount to decree 287, and it adds the DRIVE facility, Invest International,
+      APAL as implementing agency since 2013, the KfW-financed launch, the
+      Environment Minister's figure of EUR 86 million mobilised from the
+      Netherlands and Germany plus EUR 9 million for Gabès, and the geography of
+      the FBG fund. It gives no year for the Dutch signature date and no amount
+      for the KfW contract. Its rendering of the fund name is "fonds de bonne
+      gouvernance des systèmes d'eau en milieu rural", against "Fonds de bonne
+      gestion" in the wire text.
+
+  - id: mosaique-ar-jort-114-2026-11-27
+    title: "صدور أوامر بالرائد الرسمي تتعلق باتفاقيات تمويل وتعاون مع 3 دول أجنبية"
+    publisher: Mosaique FM
+    date: "2026-11-27"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1538456/%D8%B5%D8%AF%D9%88%D8%B1-%D8%A3%D9%88%D8%A7%D9%85%D8%B1-%D8%A8%D8%A7%D9%84%D8%B1%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D8%AA%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%88%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B9-3-%D8%AF%D9%88%D9%84-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: >-
+      صدر بالرائد الرسمي للجمهورية التونسية، في عدده 114 الصادر اليوم الجمعة،
+      ثلاثة أوامر حكومية تتعلق بالمصادقة على اتفاقيات تعاون وتمويل وعقود مع كل
+      من البرازيل وهولندا وألمانيا.
+    note: >-
+      Read in full, timestamped 2026/11/27 21:50 and credited to TAP (وات). Gives
+      all three decrees in Arabic with the common 25 November 2026 date and the
+      three signature dates. Its 288 wording is "العقد التكميلي" (supplementary
+      contract) for expert services in training and support, within
+      "صندوق الإدارة الرشيدة لنظم المياه في المناطق الريفية", concluded with the
+      German bank for reconstruction and signed in Tunis on 31 August 2026. No
+      amount and no term for any of the three.
+
+  - id: juridoc-jort-114-index-2026-11-27
+    title: "الرائد الرسمي عدد 114 بتاريخ 27 نوفمبر 2026 (JORT n. 114, index entry)"
+    publisher: Juridoc Africa
+    date: "2026-11-27"
+    url: https://www.juridocafrica.com/ar/document/275088/%D8%A7%D9%84%D8%B1%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D8%B9%D8%AF%D8%AF-114-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-27-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026
+    tier: 2
+    lang: ar
+    excerpt: >-
+      المحتوى الأوامر القرارات وزارة الشؤون الخارجية والهجرة والتونسيين بالخارج
+      أمر عدد 286 لسنة 2026 مؤرخ في 25 نوفمبر 2026 يتعلّـق بالمصادقة على اتفاقية
+      التّعاون بين حكومة الجمهورية التونسية وحكومة الجمهورية الفيدرالية
+      البرازيلية للتّعاون في المجال العلمي والتّكنو…
+    note: >-
+      A legal database's index entry for the issue, filed under JO 2026 with
+      reference "J O 114/2026" and publication date 27/11/2026. The body is
+      subscriber-only, so only the issue's table of contents opening was read.
+      It confirms the issue number, the publication date, decree 286's number and
+      25 November 2026 date, the foreign ministry as the sponsoring department
+      and the opening of the Arabic title. It does not carry the text of decrees
+      287 or 288 in the part read.
+
+  - id: tunisienumerique-don-nl-2026-11-10
+    title: "Un don de 60 920 000,00 euros des Pays-Bas à la Tunisie, destiné au financement du littoral tunisien"
+    publisher: Tunisie Numerique
+    date: "2026-11-10"
+    url: https://www.tunisienumerique.com/un-don-de-60-920-00000-euros-des-pays-bas-a-la-tunisie-destine-au-financement-du-littoral-tunisien/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Ministère des Affaires Étrangères, de la Migration et des Tunisiens à
+      l'Étranger a abrité, aujourd'hui 10 novembre 2026, la cérémonie de
+      signature d'un Accord de don accordé par le Gouvernement du Royaume des
+      Pays-Bas à la Tunisie pour contribuer au financement du programme de
+      protection du littoral tunisien, d'un montant de 60 920 000,00 Euros.
+    note: >-
+      Read in full. An account of the foreign ministry ceremony written in the
+      ministry's voice, with no ministry page retrieved to confirm it: the
+      agreement signed by Mohamed Ali Nafti and Melanie Maas Geesteranus, director
+      general of Invest International B.V., in the presence of the designated
+      Dutch ambassador Dewi van de Weerd and the German ambassador Elisabeth
+      Wolbers. It gives the same three phases as decree 287, the three works sites
+      (Bizerte; Sousse-Sud to Skanès and Qaraiya in Monastir; north-east Djerba),
+      the Beni Khiar to Yasmine Hammamet study, and the programme's 2013 launch
+      under Tunisian-German cooperation with KfW financing. It does not name APAL
+      and does not mention any ratification decree.
+
+agreements:
+  - id: agr-tunisia-brazil-science-technology-innovation-2017
+    title_en: "Tunisia-Brazil cooperation agreement in science, technology and innovation (2017)"
+    title_fr: "Accord de coopération entre le gouvernement de la République tunisienne et le gouvernement de la République fédérative du Brésil dans le domaine scientifique, technologique et de l'innovation"
+    kind: other
+    parties: [BR]
+    signed: "2017-04-27"
+    summary: >-
+      The decree ratifies a cooperation agreement between the Government of the
+      Republic of Tunisia and the Government of the Federative Republic of
+      Brazil in the field of science, technology and innovation, signed in
+      Brasilia on 27 April 2017. The instrument dates from 2017; the decree of
+      25 November 2026 is the ratification act, not a new agreement, and the
+      record is dated to the signature. What the decree states, as reported: the
+      two governments, the subject and the 2017 Brasilia signature. What it does
+      not state, in any account read: an amount, a term, a work programme, a
+      financing line or an implementing body. Managers describes the agreement
+      as providing for exchanges between researchers, laboratories and innovation
+      actors, which is the outlet's characterisation, not a quoted clause; no
+      article of the agreement was read. The gazette text was not retrieved.
+      Brazil has no institution record in the graph, so the party is the ISO
+      alpha-2 code BR.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      TAP, in the wire text carried by African Manager (28 November 2026) and
+      Webmanagercenter (28 November 2026) and by Mosaique FM in Arabic
+      (27 November 2026), for the decree number, the 25 November 2026 date, the
+      parties, the subject and the 27 April 2017 Brasilia signature; Managers
+      (28 November 2026) for its separately written account of the same issue;
+      Juridoc Africa for the issue number, the publication date and the opening
+      of the Arabic title in the gazette's table of contents.
+    reasoning: >-
+      The existence of the decree, its number, its 25 November 2026 date, its
+      subject and the 2017 signature are carried by a state wire text published
+      under two mastheads, by Mosaique FM's Arabic copy of the same wire, and by
+      Managers' separate write-up. The Juridoc Africa index entry for issue 114
+      independently reproduces the gazette's own contents line, which opens with
+      the foreign ministry and "أمر عدد 286 لسنة 2026 مؤرخ في 25 نوفمبر 2026
+      يتعلق بالمصادقة على اتفاقية التعاون بين حكومة الجمهورية التونسية وحكومة
+      الجمهورية الفيدرالية البرازيلية". That corroborates the number, date and
+      subject from a legal database rather than from the wire. It does not reach
+      grade A: the gazette text was not read, the decree's operative wording and
+      the agreement's articles are unknown, and two of the three French accounts
+      and the Arabic one derive from a single TAP wire, so their agreement is
+      largely one witness repeated. The 2017 signature date is not an inference: it is recited by
+      every account of the decree and is consistent with a ratification that
+      arrives nine years later. No amount or term is reported anywhere, so the
+      record asserts none.
+    falsifiable_by: >-
+      The JORT n. 114 PDF or the Arabic gazette text for decree 286 would confirm
+      or correct the number, the date, the parties and the title, and would show
+      whether the decree recites any term or condition. The signed 2017 agreement
+      would settle its scope and would show whether the instrument carries an
+      amount. A gazette recital giving a different signature place or date, or
+      naming a different Brazilian counterparty than the federal government,
+      would correct the record.
+    sources:
+      - am-jort-114-2026-11-28
+      - wmc-tap-jort-114-2026-11-28
+      - managers-jort-114-2026-11-28
+      - mosaique-ar-jort-114-2026-11-27
+      - juridoc-jort-114-index-2026-11-27
+
+  - id: agr-tunisia-netherlands-coastline-protection-grant-2026
+    title_en: "Netherlands grant agreement financing phases IV and V and an additional phase of the Tunisian coastline protection programme (2026)"
+    title_fr: "Accord de don entre la Tunisie et le Royaume des Pays-Bas concernant le financement des quatrième et cinquième phases, ainsi que de la phase supplémentaire, du programme de protection du littoral tunisien"
+    kind: other
+    parties: [netherlands]
+    signed: "2026-09-17"
+    summary: >-
+      The decree ratifies a grant agreement between Tunisia and the Kingdom of
+      the Netherlands financing the fourth and fifth phases, and an additional
+      phase, of the Tunisian coastline protection programme. As reported, the
+      decree recites signature in Tunis on 17 September 2026 and states no
+      amount. Managers, in a separately written account of the same issue,
+      reports that decree 287 approves EUR 60.92 million, about TND 204.9
+      million, and places the grant in the Dutch DRIVE facility managed by Invest
+      International; the TAP account of the decree gives no figure, so the amount
+      is attached to the decree by one outlet. The same amount and the same three
+      phases are reported for a grant agreement signed at the foreign ministry on
+      10 November 2026 by Mohamed Ali Nafti and Melanie Maas Geesteranus, director
+      general of Invest International B.V., in an account of that ceremony
+      published in the ministry's voice. Whether the 10 November act is the
+      signature the decree recites, a later act of the same instrument, or a
+      second instrument is unresolved and filed as a dispute; the record keeps
+      the date the decree recites and does not assert that the agreement was
+      concluded in November. No account read gives the grant's term, its
+      disbursement schedule, its conditions or its split by site. Managers
+      describes the programme as launched in 2013 under Tunisian-German
+      cooperation with KfW financing and implemented by the Agence de protection
+      et d'aménagement du littoral (APAL); the 10 November account gives the same
+      launch and financing without naming the agency.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      TAP, in the wire text carried by African Manager, Webmanagercenter and
+      Mosaique FM (27 and 28 November 2026), for the decree number, the 25
+      November 2026 date, the parties, the three phases and the 17 September 2026
+      Tunis signature; Managers (28 November 2026) for the EUR 60.92 million
+      figure, the DRIVE and Invest International framing, APAL and the programme
+      history; Tunisie Numerique (10 November 2026) for the 10 November
+      signature, its two signatories and the same amount, reported in the
+      foreign ministry's voice with no ministry page retrieved.
+    reasoning: >-
+      The decree's number, date, parties, subject and recited signature date are
+      carried by the TAP wire under three mastheads and by Managers' separate
+      account, and the Juridoc Africa index confirms the issue and its date, so B
+      is supported. It is not A: the gazette text was not read, and the decree's
+      operative wording, any amount in the decree and any condition are unknown.
+      The amount is the weaker part. Managers says the decree approves EUR 60.92
+      million; the TAP account of the same decree carries no figure; an exact
+      EUR 60,920,000.00 is documented separately for the 10 November signature.
+      The two descriptions agree on amount and on the three phases, which is why
+      the record treats them as probably the same operation, but the dates do not
+      agree, and no source read reconciles them. Possible readings are a
+      September signature recorded by the decree and a November public ceremony,
+      a November signature with an erroneous September recital in the wire's
+      paraphrase, or two distinct instruments; the record does not choose. The
+      10 November date is not an inference from the decree: it is an account of
+      a ceremony, published in the ministry's voice, with two named signatories
+      and an exact amount. The summary therefore reports both dates and keeps
+      17 September only because that is what the ratification decree recites,
+      and the conflict is an open dispute rather than a silent choice. The APAL
+      and 2013 programme history is Managers' account, not the decree's.
+    falsifiable_by: >-
+      The JORT n. 114 PDF or the Arabic gazette text for decree 287 would settle
+      the recited signature date, the parties as named in the instrument and
+      whether the decree states an amount. The signed grant agreement, an Invest
+      International or Dutch government release, or a foreign ministry statement
+      would settle whether one instrument or two exist and which date belongs to
+      the signature. A text giving a term, a disbursement schedule or a different
+      amount would correct the financing sentences.
+    disputes:
+      - claim: >-
+          The grant agreement that decree 287 ratifies was signed in Tunis on
+          10 November 2026, not on 17 September 2026.
+        held_by: >-
+          Tunisie Numerique, reporting a signing ceremony at the foreign ministry
+          on 10 November 2026 in the ministry's voice, with Mohamed Ali Nafti and
+          Melanie Maas Geesteranus named as signatories and EUR 60,920,000.00 as
+          the amount; the TAP wire and Managers describe the same three phases
+          and Managers gives the same EUR 60.92 million for decree 287.
+        source: tunisienumerique-don-nl-2026-11-10
+        assessment: >-
+          Unresolved and kept open. The decree as reported by TAP recites 17
+          September 2026; the account published in the ministry's voice describes
+          a signing on 10 November 2026. No source read mentions both acts,
+          explains a two-step signature, or distinguishes two instruments. The
+          record keeps 17 September because that is the date the ratification
+          decree recites, and does not assert that the agreement was concluded in
+          September.
+        status: open
+      - claim: >-
+          Decree 287 approves a grant of EUR 60.92 million, about TND 204.9
+          million.
+        held_by: >-
+          Managers, 28 November 2026, in its account of the decree; the same
+          amount in euros is given by the 10 November account for that signature.
+        source: managers-jort-114-2026-11-28
+        assessment: >-
+          The figure is consistent across the two contexts and the exact euro
+          amount appears in the 10 November account, but the TAP account of
+          decree 287 carries no amount, and the gazette text was not read. The
+          record therefore states the amount as reported by one outlet for the
+          decree, and not as a figure the decree is known to contain.
+        status: open
+    sources:
+      - am-jort-114-2026-11-28
+      - wmc-tap-jort-114-2026-11-28
+      - managers-jort-114-2026-11-28
+      - mosaique-ar-jort-114-2026-11-27
+      - juridoc-jort-114-index-2026-11-27
+      - tunisienumerique-don-nl-2026-11-10
+
+  - id: agr-tunisia-kfw-fbg-expert-services-2026
+    title_en: "Increased contract with KfW for expert services, training and support under the Fonds de bonne gestion des systèmes d'eau en milieu rural (2026)"
+    title_fr: "Contrat d'augmentation relatif aux services d'experts apportés au bénéficiaire pour une mesure de formation et d'accompagnement dans le cadre du projet « Fonds de bonne gestion des systèmes d'eau en milieu rural » (FBG)"
+    kind: other
+    parties: [DE]
+    signed: "2026-08-31"
+    summary: >-
+      The decree ratifies an increased contract for expert services supplied to
+      the beneficiary for a training and support measure under the project Fonds
+      de bonne gestion des systèmes d'eau en milieu rural (FBG), between the
+      Republic of Tunisia and the German bank for development and reconstruction
+      (KfW). The Arabic wire calls the instrument a supplementary contract
+      (العقد التكميلي). The contract is recited as signed in Tunis on 31 August
+      2026. The ratified instrument is a contract amendment, not a treaty or a
+      new framework agreement. No account read states the amount of the increase,
+      the original contract value, the revised value, the term, the implementing
+      ministry or the clauses changed; the gazette text was not retrieved. The
+      fund's name is given as Fonds de bonne gestion des systèmes d'eau en milieu
+      rural in the TAP French text, as fonds de bonne gouvernance des systèmes
+      d'eau en milieu rural by Managers, and as صندوق الإدارة الرشيدة لنظم المياه
+      في المناطق الريفية in the Arabic wire; the record keeps the French form used
+      in the decree as reported. Managers, citing KfW, describes the fund as
+      covering the rehabilitation and modernisation of drinking water networks
+      and small irrigation systems in Kairouan, Kasserine, Sidi Bouzid, Sfax and
+      Mahdia, and reports KfW's statement that 130 families who had left their
+      villages for lack of water were able to return; those details describe the
+      fund, not the decree. KfW has no institution record in the graph, so the
+      party is given as DE and the bank is named here.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      TAP, in the wire text carried by African Manager, Webmanagercenter and
+      Mosaique FM (27 and 28 November 2026), for the decree number, the 25
+      November 2026 date, the parties, the contract formula and the 31 August
+      2026 Tunis signature; Managers (28 November 2026) for its separate account,
+      the alternative fund name and the KfW programme description.
+    reasoning: >-
+      The decree's number, date, parties, subject and recited signature date are
+      carried by the TAP wire under three mastheads and by Managers' separately
+      written account, so B is supported; the Arabic and French wire versions
+      agree on the instrument being a supplementary or increased contract with
+      KfW. It is not A: the gazette text was not read, and no account read gives
+      the contract's object in more detail than the formula itself. The record
+      says "contract amendment" on the strength of "contrat d'augmentation" in the
+      French wire and "العقد التكميلي" in the Arabic one, which are the same idea
+      in two languages, not two independent reports; the inference that the
+      original contract predates 31 August 2026 follows from the word
+      "augmentation" and is not otherwise documented. No amount is invented: the
+      decree as reported carries none, and none of the sources read supplies one.
+      The fund's name varies by language and outlet, so the record keeps the
+      French form the wire attributes to the decree and lists the variants in this
+      reasoning rather than choosing one as official.
+    falsifiable_by: >-
+      The JORT n. 114 PDF or the Arabic gazette text for decree 288 would give the
+      decree's exact formula, the parties as named in it, any amount and any
+      term. The amended KfW contract would show the original and revised values
+      and the clauses changed. A KfW or German embassy release on the FBG
+      programme would confirm the fund's official name and its Tunisian
+      counterpart. A decree text showing a different signature date or a
+      different counterparty than KfW would correct the record.
+    sources:
+      - am-jort-114-2026-11-28
+      - wmc-tap-jort-114-2026-11-28
+      - managers-jort-114-2026-11-28
+      - mosaique-ar-jort-114-2026-11-27
+      - juridoc-jort-114-index-2026-11-27

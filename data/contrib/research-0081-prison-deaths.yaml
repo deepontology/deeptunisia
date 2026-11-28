@@ -1,0 +1,420 @@
+# research-0081-prison-deaths: the LTDH report on deaths in Tunisian prisons, summer 2026
+#
+# Mission: on 27 November 2026 Nawaat published an interview with Chedi Trifi
+#   (شادي الطريفي), member of the steering board of the Ligue tunisienne des
+#   droits de l'homme (LTDH), after the LTDH presented its report "تقرير حول
+#   الوفيات في السجون صائفة 2026" at a press conference that Friday. Find the
+#   LTDH primary, the report's exact title and date, the 30 figure and period,
+#   any breakdown by cause, prison or name, and the Justice Minister's
+#   statement; propose one event and one correction flag on
+#   ev-prison-heat-deaths-2026-summer.
+#
+# Sources used: the LTDH report page (ltdh.tn/rapport_morts_prisons_2026) and
+#   the 45-page Arabic PDF, both read in full; Nawaat's interview of 27 November
+#   2026 (Arabic, video with a short written intro); AFP carried by France 24
+#   (English, 27 November 2026); Business News (French, 27 November 2026); the
+#   TAP copy of the Justice Minister's parliamentary statement carried by
+#   Webmanagercenter (23 November 2026); Tuniscope (21 November 2026); La Presse
+#   as republished by AllAfrica (22 November 2026). No TAP item on the press
+#   conference itself was retrieved, and no archive copy of the report page or
+#   the PDF was made.
+#
+# Missing from the graph: Chedi Trifi (شادي الطريفي), LTDH steering-board member
+#   and the interviewee in the Nawaat piece, has no person record in
+#   data/people.yaml, so he is named in the summary but is not an actor. No
+#   other entity cited here is missing: ltdh, gov-tunis and bassem-trifi all
+#   exist.
+#
+# Numbers are claims: the 30, the monthly distribution, the prison population
+#   figures and the minister's mortality rates are each attributed in the text
+#   below to the body that gave them. None is presented as an official record.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: ltdh-prison-deaths-report-2026-11-27
+    title: "تقرير حول الوفيات في السجون صائفة 2026"
+    publisher: Ligue tunisienne des droits de l'homme (LTDH)
+    date: "2026-11-27"
+    url: https://ltdh.tn/rapport_morts_prisons_2026/
+    tier: 2
+    lang: ar
+    excerpt: >-
+      يتناول هذا التقرير، في حدود المعطيات التي جمعتها الرابطة التونسية للدفاع
+      عن حقوق الإنسان، ثلاثين (30) حالة وفاة مرتبطة بمؤسسات سجنية تونسية، خلال
+      الفترة الممتدة من جوان إلى سبتمبر 2026.
+    note: >-
+      Read in full. The report's landing page, in Arabic, with a French and
+      English summary of the opening section. Carries the monthly distribution
+      (1 June, 4 July, "21+1" August, 3 September), the 23 recommendations in
+      three areas, the statement that LTDH field visits have been blocked since
+      November 2025 despite the memorandum of understanding of 10 July 2015, and
+      the note that the report withholds full names, addresses and coordinates.
+      The page is signed by Bassem Trifi as president. The French and English
+      full versions are announced as forthcoming; only the Arabic full text
+      exists. The upload folder is 2026/11.
+
+  - id: ltdh-prison-deaths-report-pdf-2026-11-27
+    title: "تقرير حول الوفيات في السجون صائفة 2026 (النص الكامل، 45 صفحة)"
+    publisher: Ligue tunisienne des droits de l'homme (LTDH), مرصد أمان للحقوق والحريات
+    date: "2026-11-27"
+    url: https://ltdh.tn/wp-content/uploads/2026/11/تقرير-حول-الوفيات-في-السجون-صائفة-2026.pdf
+    tier: 2
+    lang: ar
+    excerpt: >-
+      رصدت الرابطة التونسية للدفاع عن حقوق الإنسان، خلال الفترة الممتدة من جوان
+      إلى سبتمبر 2026، ثلاثين حالة وفاة مرتبطة بالمؤسسات السجنية. [...] فإن
+      الحالات الثلاثين الواردة في هذا التقرير تمثل حصيلة الرصد الذي تمكنت
+      الرابطة من إنجازه خلال الفترة محل الدراسة، ولا تمثل سجلا رسميا شاملا
+      لجميع الوفيات المرتبطة بالمؤسسات السجنية.
+    note: >-
+      Downloaded and read in full (45 pages). PDF metadata records creation on
+      26 November 2026 at 14:42 CET; presented at the press conference on
+      27 November 2026. The report gives no breakdown by cause of death and no
+      per-prison count. It states that heat cannot be treated as a direct cause
+      of death except on medical evidence, that initial data alone cannot
+      establish a causal link between detention conditions and a death, and that
+      some of the recorded deaths occurred after transfer to hospital. It also
+      states that the LTDH wrote to the Directorate-General of Prisons and
+      Reform and the Justice Ministry for official data and had received no
+      reply by the date of writing.
+
+  - id: nawaat-chedi-trifi-prisons-2026-11-27
+    title: "ثلاثون وفاة مؤكدة في السجن بسبب الحر، حوار مع شادي الطريفي"
+    publisher: Nawaat
+    date: "2026-11-27"
+    url: https://nawaat.org/2026/11/27/%d8%ab%d9%84%d8%a7%d8%ab%d9%88%d9%86-%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d8%a4%d9%83%d8%af%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%ac%d9%86-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%ad%d8%b1%d8%8c-%d8%ad/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      كشفت الرابطة التونسية للدفاع عن حقوق الإنسان خلال ندوة صحفية عقدتها
+      الجمعة 27 نوفمبر، عن عدد حالات الوفيات داخل السجون في صيف 2026. وعلى عكس
+      تكذيب وزيرة العدل بعدم وجود وفيات في السجون، أكد "تقرير حول الوفيات في
+      السجون صائفة 2026" أنّه تمّ توثيق 30 حالة وفاة بين جوان وسبتمبر الماضي.
+    note: >-
+      Read. The written text is a short intro to a video interview with Chedi
+      Trifi, a member of the LTDH steering board; the questions and answers are
+      in the video and were not transcribed. The headline reads "Thirty
+      confirmed deaths in prison because of the heat" (ثلاثون وفاة مؤكدة في
+      السجن بسبب الحر), which is the outlet's framing rather than a finding of
+      the report. The same article gives the minister's
+      position as a denial that there were deaths in prison, a characterisation
+      the parliamentary reports below do not fully support.
+
+  - id: afp-prison-deaths-30-2026-11-27
+    title: "Tunisia NGO slams 'inhumane' prison conditions after dozens of detainee deaths"
+    publisher: AFP, carried by France 24
+    date: "2026-11-27"
+    url: https://www.france24.com/en/live-news/20261127-tunisia-ngo-slams-inhumane-prison-conditions-after-dozens-of-detainee-deaths
+    tier: 3
+    lang: en
+    excerpt: >-
+      Tunisia's main rights group on Friday denounced "inhumane" conditions in
+      Tunisian prisons, saying 30 inmates have died since the beginning of
+      summer, the country's hottest on record. [...] "The situation in prisons
+      is inhumane and catastrophic," said Bassem Trifi, head of the Tunisian
+      League for Human Rights.
+    note: >-
+      Read in full. Filed 27 November 2026 at 16:43. The count is "30 inmates
+      have died since the beginning of summer", with the LTDH's September count
+      given as at least 23. It reports Justice Minister Leila Jaffel as saying in
+      a parliamentary address the previous week that some prisons were
+      overcrowded and that there had been "some deaths" among prisoners, but
+      that all had "suffered from chronic illnesses and passed away in
+      hospitals", not in prison. It quotes Trifi answering that it did not
+      matter whether the deaths occurred "in an ambulance or at a hospital".
+      The French edition is carried by TV5Monde at
+      information.tv5monde.com/afrique/tunisie-une-ong-juge-catastrophique-la-
+      situation-dans-les-prisons-apres-avoir-recense-30-deces-cet-ete-2847275;
+      that copy returned 403 from this host, so only the France 24 English copy
+      was read in full.
+
+  - id: businessnews-ltdh-prisons-2026-11-27
+    title: "Prisons tunisiennes : la LTDH appelle à améliorer les conditions de détention"
+    publisher: Business News
+    date: "2026-11-27"
+    url: https://businessnews.com.tn/2026/11/27/prisons-tunisiennes-la-ltdh-appelle-a-ameliorer-les-conditions-de-detention/1431078/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Ligue tunisienne pour la défense des droits de l'Homme (LTDH) a dressé,
+      vendredi 27 novembre 2026, un tableau préoccupant de la situation
+      carcérale, lors d'une conférence de presse consacrée aux conditions de
+      détention, au droit d'accès à l'information et aux garanties en matière de
+      droits humains.
+    note: >-
+      Read in full, by Myriam Ben Zineb, published at 12:42. The only account
+      read that gives the prisons month by month: Belli in June; Messadine,
+      Borj El Amri and Gabès in July; 22 notifications in August; Kairouan,
+      Gafsa and Mornaguia in September. It reports the LTDH as saying the prison
+      population has reached 36,000 against 20,000 in 2021, an 80 per cent rise,
+      with occupancy above 200 per cent in some establishments and Mornaguia at
+      about 7,000 detainees for 3,500 places at its last visit, figures the
+      league attributes to the national torture-prevention body and other
+      organisations. It also reports that publication was brought forward from
+      10 December 2026 after the Justice Minister's statements in Parliament,
+      and that the LTDH says it can no longer visit prisons, a suspension it
+      attributes to the Justice Ministry.
+
+  - id: wmc-tap-jaffel-prisons-2026-11-23
+    title: "Surpopulation carcérale en Tunisie : Leïla Jaffel apporte des précisions au Parlement"
+    publisher: Webmanagercenter (WMC avec TAP)
+    date: "2026-11-23"
+    url: https://www.webmanagercenter.com/2026/11/23/577738/surpopulation-carcerale-en-tunisie-leila-jaffel-apporte-des-precisions-au-parlement/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Elle a également démenti les informations faisant état de 23 décès de
+      détenus durant l'été dernier ou de cas de torture dans les prisons,
+      qualifiant ces informations de « rumeurs » et de « fausses nouvelles ».
+      [...] Les décès enregistrés concernent notamment des détenus souffrant de
+      maladies chroniques et bénéficiant d'un suivi médical, a-t-elle précisé.
+    note: >-
+      Read in full. Carries the TAP copy of the Justice Minister's answers in the
+      joint plenary of the two chambers at the Bardo on Saturday 21 November
+      2026, on the 2027 budget of the justice mission. It gives 23 as the figure
+      she denied, the mortality rates of 0.49 per cent in 2011 and 0.19 per cent
+      in 2026, the statement that no water or electricity cut occurred in
+      prisons during the summer, and more than 2 million dinars spent on
+      mineral water. This is the readable TAP copy; the agency's own page was
+      not retrieved.
+
+  - id: tuniscope-jaffel-prisons-2026-11-21
+    title: "Leila Jaffel : aucune coupure d'eau ou d'électricité dans les prisons durant l'été"
+    publisher: Tuniscope
+    date: "2026-11-21"
+    url: https://www.tuniscope.com/article/445219/actualites/societe/prison-580920
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Au sujet de la situation sanitaire dans les prisons et des décès
+      enregistrés parmi les détenus, la ministre a affirmé que certains décès
+      étaient dus à des maladies graves et chroniques, niant tout lien avec des
+      actes de torture ou les conditions de détention.
+    note: >-
+      Read in full. A single portal's account of the same 21 November plenary,
+      useful because it states plainly that the minister acknowledged some
+      deaths from serious and chronic illness while denying any link with
+      torture or detention conditions. It gives the water and ice purchases as
+      2.6 million dinars between 1 June and 25 September 2026, up 58.6 per cent.
+
+  - id: lapresse-jaffel-prisons-2026-11-22
+    title: "Prisons tunisiennes : la ministre de la Justice dément la mort de 20 détenus durant l'été"
+    publisher: La Presse (Tunis), republished by AllAfrica
+    date: "2026-11-22"
+    url: https://fr.allafrica.com/stories/202611230494.html
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La ministre de la Justice, Leïla Jaffel, a démenti, hier, les informations
+      faisant état du décès de 20 détenus durant l'été dans les prisons
+      tunisiennes, ainsi que les accusations de torture au sein des
+      établissements pénitentiaires. [...] la ministre a qualifié ces
+      informations de « rumeurs » et de « fausses nouvelles ».
+    note: >-
+      Read in full in the AllAfrica republication; the lapresse.tn original
+      returned a transport error from this host. It gives 20, not 23, as the
+      figure the minister denied, which is why the event keeps both numbers in
+      view instead of choosing one.
+
+events:
+  - id: ev-ltdh-prison-deaths-report-2026-11-27
+    date: "2026-11-27"
+    title_en: "LTDH report documents 30 detainee deaths linked to prisons in summer 2026"
+    title_fr: "La LTDH documente 30 décès de détenus liés aux prisons à l'été 2026"
+    title_ar: "الرابطة التونسية للدفاع عن حقوق الإنسان توثّق 30 حالة وفاة في السجون صائفة 2026"
+    category: legal
+    subcategory: civil-society-report
+    location: [gov-tunis]
+    actors: [bassem-trifi]
+    institutions: [ltdh]
+    causes: []
+    consequences: []
+    summary: >-
+      The Tunisian League for the Defence of Human Rights (LTDH) presented a
+      monitoring report at a press conference in Tunis on Friday 27 November
+      2026. The report, "تقرير حول الوفيات في السجون صائفة 2026", covers June to
+      September 2026 and documents 30 deaths linked to Tunisian prison
+      institutions in that period: one in June, four in July, 21 in August plus
+      one case notified in August without a recorded date of death, and three in
+      early September. It places the June death at Belli prison in Nabeul; among
+      the July cases it gives one at Messadine and three at Borj El Amri and
+      Gabès; among the August cases it names Mornaguia, Monastir, Sfax, Gafsa,
+      Belli, Mahdia and Mornag; and for September it gives one each at Kairouan,
+      Gafsa and Mornaguia. The text gives no per-prison count, withholds full
+      names, home addresses and coordinates to protect privacy, and gives no
+      breakdown of deaths by cause. It records heat, overcrowding, poor
+      ventilation, water shortages, oxygen shortages and gaps in healthcare as
+      circumstances requiring verification, and states that heat cannot be
+      treated as a direct cause of death without medical evidence and that
+      initial data alone cannot establish a causal link between detention
+      conditions and a death. Some of the 30 died after transfer to hospital,
+      which the report says requires the notification duty to cover any death in
+      custody whatever its place.
+      The report carries 23 recommendations in three areas: investigation and
+      accountability, healthcare and detention conditions, and independent
+      oversight and transparency. It says the LTDH has been unable to make
+      field visits to prisons since November 2025 despite a memorandum of
+      understanding with the Justice Ministry dated 10 July 2015, and that
+      letters to the Directorate-General of Prisons and Reform and the Justice
+      Ministry requesting official data had received no reply by the date of
+      the report. It is signed by LTDH president Bassem Trifi, who spoke at the
+      conference. Nawaat published an interview that day with Chedi Trifi, a
+      member of the LTDH steering board who has no graph record, and presents
+      the report as contradicting Justice
+      Minister Leila Jaffel, who told a joint plenary at the Bardo on
+      21 November 2026 that reports of 20 (La Presse) or 23 (TAP) deaths of
+      detainees during the summer and of torture were "rumours" and "fake news",
+      while saying the deaths recorded concerned detainees with chronic
+      illnesses under medical follow-up and giving a prison mortality rate of
+      0.19 per cent in 2026 against 0.49 per cent in 2011. AFP reports her as
+      acknowledging "some deaths" but saying all had died of chronic illness in
+      hospitals. The 30 is the LTDH's documented count, not a state figure, and
+      the report says it is not a comprehensive official register of all deaths
+      linked to prison institutions.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Ligue tunisienne des droits de l'homme for the report, the press
+      conference and the 30 deaths (27 November 2026); AFP for the Justice
+      Minister's statement; TAP via Webmanagercenter (23 November 2026),
+      Tuniscope (21 November 2026) and La Presse (22 November 2026) for the
+      21 November parliamentary statement; Nawaat (27 November 2026) for the
+      interview with Chedi Trifi.
+    reasoning: >-
+      The report exists, was read in full as a 45-page Arabic PDF, and its
+      landing page, monthly distribution, recommendations and signature were
+      read. That documents the publication and its contents at the primary
+      level. The record is nonetheless graded B and basis reported, not A,
+      because the number it carries is the claimant's own documentation: 30 is
+      what the LTDH says it recorded, the report says it is not an official
+      register, and no state, prison administration or forensic record confirms
+      any of the 30. The event is corroborated by AFP, Nawaat and Business News,
+      three separate accounts, which fixes the date, the venue, the title and
+      the figure. The 30 is also a rise on the LTDH's own September count of at
+      least 23, carried by AFP, so the movement is in the claimant's count and
+      not a new official disclosure. The report itself
+      refuses the causal reading: it gives no cause breakdown, says heat cannot
+      be a direct cause without medical evidence, and says initial data cannot
+      establish a causal link with detention conditions. The event summary
+      therefore keeps the 30 as deaths linked to prison institutions and does
+      not call them heat deaths. The minister's statement is recorded as two
+      accounts of one sitting, not one: the TAP copy and La Presse report a
+      denial of the 20 or 23 figure and of torture as rumour and fake news,
+      while AFP reports an acknowledgment of some deaths from chronic illness in
+      hospitals. The difference is left open. The prison population figures
+      given at the conference (36,000 against 20,000 in 2021) are Business
+      News's account of what the LTDH said and are not carried into the summary.
+    falsifiable_by: >-
+      The death register of the Directorate-General of Prisons and Reform, the
+      Justice Ministry's own count, or the forensic and judicial files for the
+      30 cases would confirm or correct the figure, the period and the places.
+      The report's interactive case map (ltdh.tn/morts_prisons, which did not
+      load from this host) would give the case-level data and any per-prison
+      count. A transcript or video of the 21 November 2026 plenary would settle
+      the wording of the minister's statement. A corrected or expanded edition
+      of the report, or the promised French and English versions, would change
+      the record if they revise the 30 or add a cause breakdown.
+    contested:
+      - framing: "Thirty prison deaths in summer 2026 were caused by the heat"
+        held_by: "Nawaat, in the headline of its 27 November 2026 interview (ثلاثون وفاة مؤكدة في السجن بسبب الحر)"
+        source: nawaat-chedi-trifi-prisons-2026-11-27
+    disputes:
+      - claim: "The 30 deaths documented by the LTDH are heat-related deaths."
+        held_by: "Nawaat's headline of 27 November 2026; the framing of the conference in several later relays"
+        source: nawaat-chedi-trifi-prisons-2026-11-27
+        assessment: >-
+          Not adopted. The report counts deaths "linked to prison institutions"
+          (مرتبطة بمؤسسات سجنية), lists heat among the circumstances to be
+          verified, gives no cause breakdown, and states that heat cannot be
+          treated as a direct cause of death without medical evidence and that
+          initial data alone cannot establish causation. AFP writes "30 inmates
+          have died since the beginning of summer" without attributing them to
+          heat. The record keeps the 30 as a count of detainee deaths and leaves
+          causation open per case.
+        status: open
+      - claim: >-
+          The Justice Minister denied that any prisoner died in prison during
+          the summer of 2026.
+        held_by: "Nawaat, in its 27 November 2026 intro (تكذيب وزيرة العدل بعدم وجود وفيات في السجون)"
+        source: nawaat-chedi-trifi-prisons-2026-11-27
+        assessment: >-
+          A simplification, left open because no transcript exists. The TAP copy
+          carried by Webmanagercenter and La Presse report a denial of the
+          reported figure (23 in the TAP copy, 20 in La Presse) and of torture,
+          called "rumours" and "fake news", together with a statement that the
+          deaths recorded concerned detainees with chronic illnesses under
+          medical follow-up. Tuniscope reports the same acknowledgment of some
+          deaths from serious and chronic illness. AFP reports her as
+          acknowledging "some deaths" but placing all of them in hospitals. The
+          denial is therefore of the count and of torture, not literally of any
+          death in custody, and the two figures she is reported to have denied
+          differ.
+        status: open
+    sources:
+      - ltdh-prison-deaths-report-2026-11-27
+      - ltdh-prison-deaths-report-pdf-2026-11-27
+      - nawaat-chedi-trifi-prisons-2026-11-27
+      - afp-prison-deaths-30-2026-11-27
+      - businessnews-ltdh-prisons-2026-11-27
+      - wmc-tap-jaffel-prisons-2026-11-23
+      - tuniscope-jaffel-prisons-2026-11-21
+      - lapresse-jaffel-prisons-2026-11-22
+
+flags:
+  - kind: flag
+    id: ev-prison-heat-deaths-2026-summer
+    note: >-
+      NEW CLAIMANT DOCUMENT, correction proposed. On 27 November 2026 the LTDH
+      presented "تقرير حول الوفيات في السجون صائفة 2026" and put its documented
+      count at 30 deaths linked to prison institutions between June and
+      September 2026: one in June, four in July, 21 in August plus one notified
+      in August without a recorded date, and three in early September. This is
+      the same organisation's count, raised from the 23 it gave in September and
+      from the "more than 20 heat-linked deaths" in this record. It is not a
+      state figure and the report states it is not a comprehensive official
+      register. What it adds: a dated, published total and period, the monthly
+      distribution, the prisons named, the statement that the LTDH has had no
+      field access since November 2025 and no reply to its information requests
+      to the Directorate-General of Prisons and Reform and the Justice Ministry,
+      and 23 recommendations. What it does not settle: cause. The report gives
+      no breakdown by cause, states that heat cannot be
+      treated as a direct cause of death without medical evidence, that initial
+      data alone cannot establish a causal link between detention conditions and
+      a death, and that some of the 30 died after transfer to hospital. The
+      30 therefore cannot be read as 30 heat deaths, although Nawaat's 27
+      November 2026 headline says "thirty confirmed deaths in prison because of
+      the heat". What the state says: on 21 November 2026 Justice Minister Leila
+      Jaffel told the joint plenary on the 2027 justice budget that reports of
+      20 (La Presse) or 23 (TAP via Webmanagercenter) deaths of detainees during
+      the summer and of torture were "rumours" and "fake news", that the deaths
+      recorded concerned detainees with chronic illnesses under medical
+      follow-up, and that the prison mortality rate was 0.19 per cent in 2026
+      against 0.49 per cent in 2011. AFP, at the LTDH conference, reports that
+      she acknowledged "some deaths" but said all had died of chronic illness in
+      hospitals, not in prison. No official count of deaths was given, and the
+      state has not confirmed the 30.
+      Proposed replacement for the contested clause "No prison death can be
+      attributed to the heat without forensic confirmation; no official figure
+      is published": "No prison death can be attributed to the heat without
+      forensic confirmation; no official count of prison deaths has been
+      published. On 21 November 2026 Justice Minister Leila Jaffel told
+      Parliament that the deaths recorded concerned detainees with chronic
+      illnesses under medical follow-up and gave a prison mortality rate of 0.19
+      per cent for 2026 against 0.49 per cent in 2011."
+      Proposed replacement for the summary clause "The LTDH counted more than 20
+      heat-linked deaths": "The LTDH counted more than 20 heat-linked deaths in
+      September 2026 and, in a report presented on 27 November 2026, documented
+      30 deaths linked to prison institutions between June and September 2026,
+      while stating that heat could not be treated as a direct cause of death
+      without medical evidence."
+      The record's 16 files before the 11th bureau, its named cases, its
+      September sources and its B grade stand unchanged.
+    sources:
+      - ltdh-prison-deaths-report-2026-11-27
+      - ltdh-prison-deaths-report-pdf-2026-11-27
+      - nawaat-chedi-trifi-prisons-2026-11-27
+      - afp-prison-deaths-30-2026-11-27
+      - wmc-tap-jaffel-prisons-2026-11-23
+      - lapresse-jaffel-prisons-2026-11-22
+      - tuniscope-jaffel-prisons-2026-11-21
