@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:ab1fb25490c22aca",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunis | Projection du film « Un monde fragile et merveilleux » à l’IFT (Bande-annonce)",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/tunis-projection-du-film-un-monde-fragile-et-merveilleux-a-lift-bande-annonce/",
+      "published": "2026-11-28T22:28:43Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:db147b3a76f60647",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Mohamed Absi | la FTF suit de près l’état de santé du jeune joueur",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/soutien-a-mohamed-absi-la-ftf-suit-de-pres-letat-de-sante-du-jeune-joueur/",
+      "published": "2026-11-28T21:55:01Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:a6bb96c26acbd2db",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Building Bridges | Une 3e édition qui confirme un rendez-vous devenu incontournable",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/building-bridges-une-3e-edition-qui-confirme-un-rendez-vous-devenu-incontournable/",
+      "published": "2026-11-28T21:39:20Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:34cc7cc501dfbb03",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Jebel Jelloud | Fin anticipée des travaux et maintien de la circulation sur la RN1 ce samedi",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/jebel-jelloud-fin-anticipee-des-travaux-et-maintien-de-la-circulation-sur-la-rn1-ce-samedi/",
+      "published": "2026-11-28T20:41:29Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:38326bccebfbb076",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Etablissement d’une nouvelle chaire Unesco à l’Ecole supérieure des communications de Tunis",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/etablissement-dune-nouvelle-chaire-unesco-a-lecole-superieure-des-communications-de-tunis/",
+      "published": "2026-11-28T19:03:58Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:76557b1ff4714510",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Drame à Fouchana | Le lourd tribut des violences conjugales en Tunisie",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/drame-a-fouchana-le-lourd-tribut-des-violences-conjugales-en-tunisie/",
+      "published": "2026-11-28T18:16:58Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:4970de63d3177fde",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo | Pluies et baisse des températures cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/11/28/meteo-pluies-et-baisse-des-temperatures-cette-nuit/",
+      "published": "2026-11-28T17:56:19Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:9085d71202adbdba",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11930,76 +12000,6 @@
       "published": "2026-11-03T07:46:06Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f188403f63ba96bc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Ukraine: 26 morts dans une frappe russe",
-      "link": "https://africanmanager.com/ukraine-26-morts-dans-une-frappe-russe/",
-      "published": "2026-11-03T07:44:45Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:db3c7054d6271d6c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le risque d’une attaque américaine contre l’Iran après les élections est « très réel »",
-      "link": "https://africanmanager.com/le-risque-dune-attaque-americaine-contre-liran-apres-les-elections-est-tres-reel/",
-      "published": "2026-11-03T07:43:54Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:5c66fba155b44f08",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les prix du pétrole chutent de 6 %",
-      "link": "https://africanmanager.com/les-prix-du-petrole-chutent-de-6/",
-      "published": "2026-11-03T07:43:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:5ca80ad523800e95",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Iran recherche le dialogue, affirme son Président",
-      "link": "https://africanmanager.com/liran-recherche-le-dialogue-affirme-son-president/",
-      "published": "2026-11-03T07:42:38Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:4d24a3bb76b05863",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des médiateurs qataris à Téhéran pour hâter un accord avec Washington",
-      "link": "https://africanmanager.com/des-mediateurs-qataris-a-teheran-pour-hater-un-accord-avec-washington/",
-      "published": "2026-11-03T07:41:48Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:de07acb4383acd0e",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Pologne | Les dessous de la tentative de coup d’État de l’Européiste Tusk",
-      "link": "https://kapitalis.com/tunisie/2026/11/03/pologne-les-dessous-de-la-tentative-de-coup-detat-de-leuropeiste-tusk/",
-      "published": "2026-11-03T06:11:49Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:61713eb0656a2eee",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Human screen festival | Le cinéma au service des droits humains",
-      "link": "https://kapitalis.com/tunisie/2026/11/02/human-screen-festival-le-cinema-au-service-des-droits-humains/",
-      "published": "2026-11-02T22:01:00Z",
-      "lang": "fr",
-      "author": "Yusra NY"
     }
   ]
 }
