@@ -31,7 +31,7 @@
 # Checked by: npx tsx scripts/check-budget-figures.ts
 
 study: dt-research-003
-document: "Projet de loi de finances 2027 (draft, before parliament)"
+document: "Projet de loi de finances 2027 (amended draft, adopted by the ARP and CNRD finance committees on 25 November 2026; plenary vote due by 10 December 2026)"
 total_label: "Spending excluding debt principal, draft"
 total_md: 68895
 checked: 2026-11-14
