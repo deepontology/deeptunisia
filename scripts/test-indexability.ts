@@ -115,6 +115,7 @@ ok('the sitemap lists every indexable record page', recordLocs.length === expect
 const expectedNoindex = new Set<string>([
 	'/404.html',
 	'/agora.html',
+	'/citizen-budget-video-sources.html',
 	'/police-index-video-sources.html',
 	'/research/citizen-budget/prototype.html',
 	'/research/democracy/withdraw.html',
