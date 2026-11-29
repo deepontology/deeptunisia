@@ -6,7 +6,14 @@
  * month wins, every translatable element has a dictionary key, and no data
  * derived string reaches the markup unescaped.
  */
-import { renderIndexes, INDEX_STRINGS, type Locale } from './landing/indexes.ts';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse as parseYaml } from 'yaml';
+import { renderIndexes, INDEX_STRINGS, COVER, type Locale } from './landing/indexes.ts';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ROOT = join(HERE, '..');
 
 let failures = 0;
 let checks = 0;
@@ -69,6 +76,7 @@ console.log('\n  ── design, fielding, frozen and closed lines ──\n');
 	const d = render(registry(study({ status: 'design' })));
 	check('design: section present', d.startsWith('<section class="sec" id="indexes"'));
 	check('design: shows the design line', d.includes('data-i18n="index.design"'));
+	check('design: quiet badge present', d.includes('card-badge--quiet') && d.includes('data-i18n="index.badge.design"'));
 	check('design: no value', !d.includes('idx-v') && !d.includes('/100') && !d.includes('n = '));
 	const statusText = statusSegment(d).replace(/<[^>]*>/g, '');
 	check('design: status text has no digits', !/\d/.test(statusText), statusText);
@@ -77,22 +85,30 @@ console.log('\n  ── design, fielding, frozen and closed lines ──\n');
 	for (const status of ['proposed', 'ethics-review']) {
 		const html = render(registry(study({ status })));
 		check(`${status}: design line`, html.includes('data-i18n="index.design"'));
+		check(`${status}: quiet design badge`, html.includes('data-i18n="index.badge.design"'));
 	}
 
 	const f = render(registry(study({ status: 'fielding', fielding_window: { start: '2026-11-01', end: null } })));
-	check('fielding: shows the fielding line', f.includes('data-i18n="index.fielding"'));
-	check('fielding: month in English', f.includes('November 2026') && f.includes('data-month="2026-11"'));
+	check('fielding police: shows one-phrase description', f.includes('data-i18n="index.desc.police"'));
+	check('fielding: open badge present', f.includes('card-badge--open') && f.includes('data-i18n="index.badge.open"'));
+	check('fielding: no month displayed on open card', !f.includes('<time') && !f.includes('November 2026'));
 	check('fielding: no value', !f.includes('/100') && !f.includes('idx-v'));
 
-	const noStart = render(registry(study({ status: 'fielding', fielding_window: null })));
-	check('fielding without a start: line without a month', noStart.includes('index.fielding') && !noStart.includes('<time'));
+	const budget = render(registry(study({ slug: 'citizen-budget', title_en: 'Citizen Budget 2027', status: 'fielding', fielding_window: { start: '2026-11-22', end: '2027-10-15' } })));
+	check('fielding citizen-budget: shows one-phrase description', budget.includes('data-i18n="index.desc.citizen-budget"'));
+	check('fielding citizen-budget: no month displayed', !budget.includes('<time') && !budget.includes('November 2026'));
+
+	const genericFielding = render(registry(study({ slug: 'other-open', title_en: 'Other Open', status: 'fielding', fielding_window: null })));
+	check('fielding without custom description: falls back to index.fielding without a month', genericFielding.includes('data-i18n="index.fielding"') && !genericFielding.includes('<time'));
 
 	const frozen = render(registry(study({ status: 'frozen' })));
 	check('frozen: frozen line', frozen.includes('data-i18n="index.frozen"') && !frozen.includes('index.design'));
+	check('frozen: quiet frozen badge', frozen.includes('card-badge--quiet') && frozen.includes('data-i18n="index.badge.frozen"'));
 
 	for (const status of ['closed', 'analyzed', 'published', 'archived']) {
 		const html = render(registry(study({ status })));
 		check(`${status}: closed line`, html.includes('data-i18n="index.closed"'));
+		check(`${status}: quiet closed badge`, html.includes('card-badge--quiet') && html.includes('data-i18n="index.badge.closed"'));
 	}
 }
 
@@ -169,6 +185,22 @@ console.log('\n  ── the cover still ──\n');
 	);
 	check('asset present: checked the cover path', seen.length === 1 && seen[0] === '/research/media/psi-9-still.webp');
 
+	for (const [slug, coverPath] of Object.entries(COVER)) {
+		const checked: string[] = [];
+		const html = render(registry(study({ slug, title_en: slug })), 'en', (p) => {
+			checked.push(p);
+			return true;
+		});
+		check(`cover resolved for ${slug}`, html.includes(`<img class="plate" src="${coverPath}"`) && checked[0] === coverPath, coverPath);
+		const diskPath = join(ROOT, 'static', coverPath);
+		const exists = existsSync(diskPath);
+		check(`cover file exists on disk for ${slug}`, exists, diskPath);
+		if (exists) {
+			const sizeKb = statSync(diskPath).size / 1024;
+			check(`cover file under 150 KB for ${slug}`, sizeKb < 150, `${sizeKb.toFixed(1)} KB`);
+		}
+	}
+
 	const unmapped: string[] = [];
 	const unmappedSpy = (path: string) => {
 		unmapped.push(path);
@@ -209,11 +241,11 @@ console.log('\n  ── escaping ──\n');
 console.log('\n  ── locales ──\n');
 {
 	const fr = render(
-		registry(study({ status: 'fielding', fielding_window: { start: '2026-11-01' } })),
+		registry(study({ status: 'fielding', fielding_window: { start: '2026-11-01' }, outputs: [validResult] })),
 		'fr'
 	);
 	check('fr: French title as the text', fr.includes('>Indice de satisfaction envers la police</span>'));
-	check('fr: French month', fr.includes('novembre 2026'));
+	check('fr: French month on published value', fr.includes('octobre 2026'));
 	check('fr: all three title attributes', fr.includes('data-l10n-fr="Indice') && fr.includes('data-l10n-ar="'));
 
 	const noFr = render(registry(study({ title_fr: null, title_ar: null })), 'fr');
@@ -239,6 +271,61 @@ console.log('\n  ── links, ordering and bad slugs ──\n');
 	check('good slugs link to /research/<slug>', html.includes('href="/research/first"') && html.includes('href="/research/second"'));
 	check('registry order is kept', html.indexOf('/research/first') < html.indexOf('/research/second'));
 	check('one card per usable study', (html.match(/<li /g) ?? []).length === 2);
+
+	const byStatus = render(
+		registry(
+			study({ slug: 'alpha', title_en: 'Alpha', status: 'design' }),
+			study({ slug: 'beta', title_en: 'Beta', status: 'frozen' }),
+			study({ slug: 'gamma', title_en: 'Gamma', status: 'closed' }),
+			study({ slug: 'delta', title_en: 'Delta', status: 'fielding', fielding_window: { start: '2026-10-01' } }),
+			study({ slug: 'epsilon', title_en: 'Epsilon', status: 'fielding', fielding_window: { start: '2026-11-15' } })
+		)
+	);
+	const pos = (slug: string) => byStatus.indexOf(`/research/${slug}`);
+	check(
+		'open studies come before closed, frozen and in-development ones',
+		pos('epsilon') < pos('delta') && pos('delta') < pos('gamma') && pos('gamma') < pos('beta') && pos('beta') < pos('alpha')
+	);
+
+	// Proves ordering follows registry status, not hardcoded slugs: when democracy opens and police closes, democracy comes first.
+	const flipped = render(
+		registry(
+			study({ slug: 'police', title_en: 'Police', status: 'closed' }),
+			study({ slug: 'democracy', title_en: 'Democracy', status: 'fielding', fielding_window: { start: '2026-12-01' } })
+		)
+	);
+	check('ordering is driven by status, not hardcoded slugs', flipped.indexOf('/research/democracy') < flipped.indexOf('/research/police'));
+
+	// Real registry check: open studies first, democracy last, covers resolved for every study that has one.
+	const realStudies = parseYaml(readFileSync(join(ROOT, 'data', 'studies', 'studies.yaml'), 'utf8')) as Record<string, unknown>[];
+	const realHtml = render(realStudies, 'en', (p) => existsSync(join(ROOT, 'static', p)));
+	const realOrder = [...realHtml.matchAll(/href="\/research\/([^"]+)"/g)].map((m) => m[1]);
+	check(
+		'real registry: open studies before in-development ones',
+		realOrder[0] === 'citizen-budget' && realOrder[1] === 'police',
+		realOrder.join(' -> ')
+	);
+	check(
+		'real registry: democracy study is last',
+		realOrder[realOrder.length - 1] === 'democracy',
+		realOrder.join(' -> ')
+	);
+	check(
+		'real registry: both open studies resolve a cover plate',
+		realHtml.includes('src="/research/media/citizen-budget-still.webp"') &&
+			realHtml.includes('src="/research/media/psi-9-still.webp"')
+	);
+	check(
+		'real registry: no invented score or result',
+		!realHtml.includes('idx-v') && !realHtml.includes('/100') && !realHtml.includes('n = ')
+	);
+
+	// Dictionary parity for every INDEX_STRINGS key across en, fr and ar.
+	for (const lang of ['en', 'fr', 'ar'] as const) {
+		const dict = JSON.parse(readFileSync(join(ROOT, 'landing', `_strings.${lang}.json`), 'utf8')) as Record<string, string>;
+		const missing = Object.keys(INDEX_STRINGS).filter((k) => !dict[k]);
+		check(`landing/_strings.${lang}.json covers every INDEX_STRINGS key`, missing.length === 0, missing.join(','));
+	}
 }
 
 console.log('\n  ── every translatable element has a key, and no number is in one ──\n');
@@ -246,6 +333,8 @@ console.log('\n  ── every translatable element has a key, and no number is i
 	const all = render(
 		registry(
 			study({ outputs: [validResult] }),
+			study({ slug: 'police', status: 'fielding', fielding_window: { start: '2026-10-23' } }),
+			study({ slug: 'citizen-budget', title_en: 'Citizen Budget 2027', status: 'fielding', fielding_window: { start: '2026-11-22' } }),
 			study({ slug: 'f', status: 'fielding', fielding_window: { start: '2026-11-01' } }),
 			study({ slug: 'g', status: 'frozen' }),
 			study({ slug: 'h', status: 'closed' }),

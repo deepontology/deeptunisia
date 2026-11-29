@@ -32,15 +32,28 @@ export const INDEX_STRINGS: Record<string, string> = {
 	'index.eyebrow': 'DT Research',
 	'index.title': 'Indexes',
 	'index.read': 'Read the study',
+	'index.badge.open': 'Open now',
+	'index.badge.design': 'In development',
+	'index.badge.frozen': 'Not yet open',
+	'index.badge.closed': 'Closed',
+	'index.desc.citizen-budget': 'Divide the state budget yourself, on one board.',
+	'index.desc.police': 'Trust, service, fear and harm, measured every month in the open.',
 	'index.design': 'In development. The questions and the formula are published before the first answer.',
-	'index.fielding': 'Collecting responses for',
+	'index.fielding': 'Collecting responses now.',
 	'index.frozen': 'The questionnaire is fixed. Collection has not started.',
 	'index.closed': 'Collection has closed. Results are on the study page.',
 	'index.among': 'among respondents to an open online survey'
 };
 
 const SHORT_LABEL: Record<string, string> = { police: 'PSI' };
-const COVER: Record<string, string> = { police: '/research/media/psi-9-still.webp' };
+export const COVER: Record<string, string> = {
+	police: '/research/media/psi-9-still.webp',
+	'citizen-budget': '/research/media/citizen-budget-still.webp'
+};
+const DESCRIPTION_KEY: Record<string, string> = {
+	'citizen-budget': 'index.desc.citizen-budget',
+	police: 'index.desc.police'
+};
 
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 const YEAR_MONTH = /^\d{4}-\d{2}$/;
@@ -106,13 +119,6 @@ function publishedValue(outputs: unknown): MonthlyValue | null {
 	return best;
 }
 
-// The fielding month is the month the window opens; a window without a start has none.
-function fieldingMonth(window: unknown): string | null {
-	if (!isRecord(window) || typeof window.start !== 'string' || !DAY.test(window.start)) return null;
-	const ym = window.start.slice(0, 7);
-	return parseYearMonth(ym) ? ym : null;
-}
-
 // The same text in each language. The page swaps it when the reader changes language.
 interface Texts {
 	en: string;
@@ -160,15 +166,42 @@ function statusSpan(key: string): string {
 	return `<span data-i18n="${key}">${esc(INDEX_STRINGS[key])}</span>`;
 }
 
+// Open studies come first, completed studies next, then frozen, then in-development.
+// Driven solely by registry status so order updates automatically when a study opens or closes.
+function statusRank(status: unknown): number {
+	if (status === 'fielding') return 0;
+	if (status === 'published' || status === 'analyzed' || status === 'closed') return 1;
+	if (status === 'frozen') return 2;
+	if (typeof status === 'string' && DESIGN_STATUSES.has(status)) return 3;
+	return 4;
+}
+
+function fieldingStartDay(window: unknown): string {
+	if (!isRecord(window) || typeof window.start !== 'string' || !DAY.test(window.start)) return '';
+	return window.start;
+}
+
+function badgeMarkup(status: string): string {
+	if (status === 'fielding') {
+		return `<span class="card-badge card-badge--open"><span class="badge-dot" aria-hidden="true"></span>${statusSpan('index.badge.open')}</span>`;
+	}
+	if (DESIGN_STATUSES.has(status)) {
+		return `<span class="card-badge card-badge--quiet">${statusSpan('index.badge.design')}</span>`;
+	}
+	if (status === 'frozen') {
+		return `<span class="card-badge card-badge--quiet">${statusSpan('index.badge.frozen')}</span>`;
+	}
+	return `<span class="card-badge card-badge--quiet">${statusSpan('index.badge.closed')}</span>`;
+}
+
 function statusLine(study: Json, slug: string, titles: Texts, locale: Locale): string {
 	const value = publishedValue(study.outputs);
 	if (value) return valueLine(slug, titles, value, locale);
 
 	const status = typeof study.status === 'string' ? study.status : '';
 	if (status === 'fielding') {
-		const ym = fieldingMonth(study.fielding_window);
-		const when = ym ? ` ${timeTag(ym, locale)}` : '';
-		return `<span data-i18n="index.fielding">${esc(INDEX_STRINGS['index.fielding'])}</span>${when}`;
+		const descKey = own(DESCRIPTION_KEY, slug);
+		return statusSpan(descKey ?? 'index.fielding');
 	}
 	if (DESIGN_STATUSES.has(status)) return statusSpan('index.design');
 	if (status === 'frozen') return statusSpan('index.frozen');
@@ -197,6 +230,7 @@ function renderCard(study: Json, locale: Locale, assetExists: (path: string) => 
 	return [
 		`\t\t<li class="card index-card" data-status="${esc(status)}">`,
 		`\t\t\t<a class="card-link" href="/research/${esc(slug)}">${img}`,
+		`\t\t\t\t${badgeMarkup(status)}`,
 		`\t\t\t\t<span class="card-title"${l10nAttrs(titles)}>${esc(textIn(titles, locale))}</span>`,
 		`\t\t\t\t<span class="card-status">${statusLine(study, slug, titles, locale)}</span>`,
 		`\t\t\t\t<span class="card-cta" data-i18n="index.read">${esc(INDEX_STRINGS['index.read'])}</span>`,
@@ -213,10 +247,23 @@ export function renderIndexes(studies: unknown | null, locale: Locale, assetExis
 	const list = Array.isArray(studies) ? studies : isRecord(studies) && Array.isArray(studies.studies) ? studies.studies : null;
 	if (!list) return '';
 
+	const ordered = list
+		.map((s, idx) => ({ study: s, idx }))
+		.filter((entry): entry is { study: Json; idx: number } => isRecord(entry.study))
+		.sort((a, b) => {
+			const rankDiff = statusRank(a.study.status) - statusRank(b.study.status);
+			if (rankDiff !== 0) return rankDiff;
+			if (a.study.status === 'fielding') {
+				const startA = fieldingStartDay(a.study.fielding_window);
+				const startB = fieldingStartDay(b.study.fielding_window);
+				if (startA !== startB) return startB.localeCompare(startA);
+			}
+			return a.idx - b.idx;
+		});
+
 	const cards: string[] = [];
-	for (const s of list) {
-		if (!isRecord(s)) continue;
-		const card = renderCard(s, locale, assetExists);
+	for (const { study } of ordered) {
+		const card = renderCard(study, locale, assetExists);
 		if (card) cards.push(card);
 	}
 	if (cards.length === 0) return '';

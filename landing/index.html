@@ -988,13 +988,51 @@ html[dir='rtl'] .path-arrow { transform: scaleX(-1); }
 #indexes .sec-head .eyebrow { font-family: var(--font-mono); font-size: var(--micro); letter-spacing: var(--track-caps); text-transform: uppercase; color: var(--accent); margin-block-end: 1rem; }
 #indexes .sec-title { font-family: var(--font-serif); font-weight: 400; font-size: var(--d3); letter-spacing: -0.02em; line-height: 1.1; }
 #indexes .cards { list-style: none; padding: 0; }
-#indexes .card-link { display: grid; gap: 0.6rem; text-decoration: none; color: inherit; }
-#indexes .plate { width: 100%; aspect-ratio: 1.78; object-fit: cover; border-radius: 6px; margin-block-end: 0.6rem; }
-#indexes .card-title { font-family: var(--font-serif); font-size: 1.35rem; letter-spacing: -0.02em; }
+#indexes .index-card { display: flex; }
+#indexes .card-link { display: flex; flex-direction: column; gap: 0.65rem; width: 100%; text-decoration: none; color: inherit; }
+#indexes .plate { width: 100%; aspect-ratio: 1.78; object-fit: cover; border-radius: 6px; margin-block-end: 0.45rem; background: var(--surface-sunken); }
+#indexes .card-badge {
+  display: inline-flex; align-items: center; gap: 0.45rem; align-self: flex-start; justify-self: start;
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; line-height: 1.2;
+  padding: 0.34rem 0.68rem; border-radius: 999px;
+}
+#indexes .card-badge--open {
+  background: var(--accent-muted); border: 1px solid var(--accent-border); color: var(--accent);
+}
+#indexes .card-badge--open .badge-dot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex-shrink: 0;
+}
+#indexes .card-badge--quiet {
+  background: transparent; border: 1px solid var(--border-default); color: var(--text-muted);
+}
+#indexes .card-title { font-family: var(--font-serif); font-size: clamp(1.35rem, 1.7vw, 1.6rem); letter-spacing: -0.02em; line-height: 1.18; }
 #indexes .card-status { font-size: 0.94rem; color: var(--text-secondary); line-height: 1.65; }
 #indexes .idx-value { font-family: var(--font-mono); font-weight: 500; color: var(--text-primary); }
-#indexes .card-cta { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--accent); }
+#indexes .card-cta { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--accent); margin-block-start: auto; padding-block-start: 0.45rem; }
+#indexes .index-card[data-status='design'],
+#indexes .index-card[data-status='proposed'],
+#indexes .index-card[data-status='ethics-review'] { background: var(--surface-sunken); }
+#indexes .index-card[data-status='design']:hover,
+#indexes .index-card[data-status='proposed']:hover,
+#indexes .index-card[data-status='ethics-review']:hover { background: var(--surface-base); }
+#indexes .index-card[data-status='design'] .card-title,
+#indexes .index-card[data-status='proposed'] .card-title,
+#indexes .index-card[data-status='ethics-review'] .card-title { color: var(--text-secondary); font-size: 1.28rem; }
+#indexes .index-card[data-status='design'] .card-cta,
+#indexes .index-card[data-status='proposed'] .card-cta,
+#indexes .index-card[data-status='ethics-review'] .card-cta { color: var(--text-muted); }
+@media (min-width: 760px) {
+  #indexes .index-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  #indexes .index-card:not(:has(.plate)):last-child:nth-child(odd) .card-link {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2rem; row-gap: 0.5rem; align-items: end;
+  }
+  #indexes .index-card:not(:has(.plate)):last-child:nth-child(odd) .card-badge,
+  #indexes .index-card:not(:has(.plate)):last-child:nth-child(odd) .card-title,
+  #indexes .index-card:not(:has(.plate)):last-child:nth-child(odd) .card-status { grid-column: 1; max-width: 46rem; }
+  #indexes .index-card:not(:has(.plate)):last-child:nth-child(odd) .card-cta { grid-column: 2; grid-row: 1 / 4; align-self: center; margin-block-start: 0; padding-block-start: 0; }
+}
 html[lang='ar'] #indexes .sec-title, html[lang='ar'] #indexes .card-title { font-family: var(--font-ar); }
+html[lang='ar'] #indexes .card-badge, html[lang='ar'] #indexes .card-cta { font-family: var(--font-ar); letter-spacing: 0; text-transform: none; font-size: 12px; }
 
 /* ==========================================================================
    17 · CLOSING + FOOTER
@@ -1175,25 +1213,29 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
 		<h2 class="sec-title" id="indexes-title" data-i18n="index.title">Indexes</h2>
 	</header>
 	<ul class="cards index-cards">
-		<li class="card index-card" data-status="design">
-			<a class="card-link" href="/research/democracy">
-				<span class="card-title" data-l10n-en="What Does Democracy Mean to Tunisians?" data-l10n-fr="Que signifie la démocratie pour les Tunisiens ?" data-l10n-ar="ماذا تعني الديمقراطية للتونسيين؟">What Does Democracy Mean to Tunisians?</span>
-				<span class="card-status"><span data-i18n="index.design">In development. The questions and the formula are published before the first answer.</span></span>
+		<li class="card index-card" data-status="fielding">
+			<a class="card-link" href="/research/citizen-budget">
+			<img class="plate" src="/research/media/citizen-budget-still.webp" alt="" loading="lazy" decoding="async">
+				<span class="card-badge card-badge--open"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="index.badge.open">Open now</span></span>
+				<span class="card-title" data-l10n-en="Citizen Budget 2027" data-l10n-fr="Budget citoyen 2027" data-l10n-ar="الميزانية المواطنة 2027">Citizen Budget 2027</span>
+				<span class="card-status"><span data-i18n="index.desc.citizen-budget">Divide the state budget yourself, on one board.</span></span>
 				<span class="card-cta" data-i18n="index.read">Read the study</span>
 			</a>
 		</li>
 		<li class="card index-card" data-status="fielding">
 			<a class="card-link" href="/research/police">
 			<img class="plate" src="/research/media/psi-9-still.webp" alt="" loading="lazy" decoding="async">
+				<span class="card-badge card-badge--open"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="index.badge.open">Open now</span></span>
 				<span class="card-title" data-l10n-en="Police Satisfaction Index" data-l10n-fr="Indice de satisfaction envers la police" data-l10n-ar="مؤشّر الرضا عن الشرطة">Police Satisfaction Index</span>
-				<span class="card-status"><span data-i18n="index.fielding">Collecting responses for</span> <time datetime="2026-10" data-month="2026-10" data-l10n-en="October 2026" data-l10n-fr="octobre 2026" data-l10n-ar="أكتوبر 2026">October 2026</time></span>
+				<span class="card-status"><span data-i18n="index.desc.police">Trust, service, fear and harm, measured every month in the open.</span></span>
 				<span class="card-cta" data-i18n="index.read">Read the study</span>
 			</a>
 		</li>
-		<li class="card index-card" data-status="fielding">
-			<a class="card-link" href="/research/citizen-budget">
-				<span class="card-title" data-l10n-en="Citizen Budget 2027" data-l10n-fr="Budget citoyen 2027" data-l10n-ar="الميزانية المواطنة 2027">Citizen Budget 2027</span>
-				<span class="card-status"><span data-i18n="index.fielding">Collecting responses for</span> <time datetime="2026-11" data-month="2026-11" data-l10n-en="November 2026" data-l10n-fr="novembre 2026" data-l10n-ar="نوفمبر 2026">November 2026</time></span>
+		<li class="card index-card" data-status="design">
+			<a class="card-link" href="/research/democracy">
+				<span class="card-badge card-badge--quiet"><span data-i18n="index.badge.design">In development</span></span>
+				<span class="card-title" data-l10n-en="What Does Democracy Mean to Tunisians?" data-l10n-fr="Que signifie la démocratie pour les Tunisiens ?" data-l10n-ar="ماذا تعني الديمقراطية للتونسيين؟">What Does Democracy Mean to Tunisians?</span>
+				<span class="card-status"><span data-i18n="index.design">In development. The questions and the formula are published before the first answer.</span></span>
 				<span class="card-cta" data-i18n="index.read">Read the study</span>
 			</a>
 		</li>
@@ -2178,8 +2220,14 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "index.eyebrow": "DT Research",
   "index.title": "Indices",
   "index.read": "Lire l'étude",
+  "index.badge.open": "Ouvert maintenant",
+  "index.badge.design": "En développement",
+  "index.badge.frozen": "Pas encore ouvert",
+  "index.badge.closed": "Clos",
+  "index.desc.citizen-budget": "Répartissez vous-même le budget de l'État, sur un seul plateau.",
+  "index.desc.police": "Confiance, service, peur et abus, mesurés chaque mois au grand jour.",
   "index.design": "En cours de conception. Les questions et la formule sont publiées avant la première réponse.",
-  "index.fielding": "Collecte des réponses pour",
+  "index.fielding": "Collecte des réponses en cours.",
   "index.frozen": "Le questionnaire est arrêté. La collecte n'a pas commencé.",
   "index.closed": "La collecte est close. Les résultats sont sur la page de l'étude.",
   "index.among": "parmi les personnes ayant répondu à une enquête en ligne ouverte",
@@ -2436,8 +2484,14 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "index.eyebrow": "DT Research",
   "index.title": "المؤشرات",
   "index.read": "اقرأ الدراسة",
+  "index.badge.open": "مفتوح الآن",
+  "index.badge.design": "قيد الإعداد",
+  "index.badge.frozen": "لم يُفتح بعد",
+  "index.badge.closed": "مغلق",
+  "index.desc.citizen-budget": "وزّع بنفسك ميزانية الدولة، على لوحة واحدة.",
+  "index.desc.police": "الثقة والخدمة والخوف والتجاوزات، تُقاس كل شهر في العلن.",
   "index.design": "قيد الإعداد. تُنشر الأسئلة والمعادلة قبل أول إجابة.",
-  "index.fielding": "جمع الإجابات لشهر",
+  "index.fielding": "جمع الإجابات جارٍ الآن.",
   "index.frozen": "الاستبيان مُثبَّت. لم يبدأ جمع الإجابات بعد.",
   "index.closed": "انتهى جمع الإجابات. النتائج في صفحة الدراسة.",
   "index.among": "بين المستجيبين لاستطلاع مفتوح عبر الإنترنت",
