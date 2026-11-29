@@ -3,6 +3,56 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:91f7df5cc49b2fe3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La BAD accorde un prêt de 71 millions d’euros pour la réalisation d’un complexe de traitement des eaux usées à Monastir-Nord",
+      "link": "https://africanmanager.com/la-bad-accorde-un-pret-de-71-millions-deuros-pour-la-realisation-dun-complexe-de-traitement-des-eaux-usees-a-monastir-nord/",
+      "published": "2026-11-29T17:26:11Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:13a21473e704b611",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "مسيرة صفاقس رفضا للتطبيع مع الاستبداد والرداءة",
+      "link": "https://nawaat.org/2026/11/29/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%b5%d9%81%d8%a7%d9%82%d8%b3-%d8%b1%d9%81%d8%b6%d8%a7-%d9%84%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d8%b9-%d9%85%d8%b9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%a8%d8%af%d8%a7%d8%af/",
+      "published": "2026-11-29T15:42:12Z",
+      "lang": "ar",
+      "author": "Chaker Jahmi"
+    },
+    {
+      "id": "feed:african-manager:77cc907d1021cbb5",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "BCT : La liquidité abonde, Nouri invoque « la raison d’État »",
+      "link": "https://africanmanager.com/bct-la-liquidite-abonde-nouri-invoque-la-raison-detat/",
+      "published": "2026-11-29T14:31:11Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b46113618ae7edf7",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "PLF 2027, le budget des reports en série",
+      "link": "https://africanmanager.com/plf-2027-le-budget-des-reports-en-serie/",
+      "published": "2026-11-29T14:29:30Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:9020bac2b069519a",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Trop-plein de chiffres et trop peu de sens pour le Tunisien lambda",
+      "link": "https://africanmanager.com/trop-plein-de-chiffres-et-trop-peu-de-sens-pour-le-tunisien-lambda/",
+      "published": "2026-11-29T14:00:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:african-manager:bf3e94e9753ae054",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11950,56 +12000,6 @@
       "published": "2026-11-03T11:06:11Z",
       "lang": "fr",
       "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:29774786ca0a46bd",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "O.Kef: Seif Ghezal, nouvel entraîneur",
-      "link": "https://africanmanager.com/o-kef-seif-ghezal-nouvel-entraineur/",
-      "published": "2026-11-03T11:01:49Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:10445880036f4601",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Ligue 2 (7e journée): Le programme",
-      "link": "https://africanmanager.com/ligue-2-7e-journee-le-programme/",
-      "published": "2026-11-03T10:58:55Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:382b20023b7849cd",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie entrera en lice face à l’Egypte le 10 novembre à Sousse",
-      "link": "https://africanmanager.com/la-tunisie-entrera-en-lice-face-a-legypte-le-10-novembre-a-sousse/",
-      "published": "2026-11-03T10:56:33Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ce437ddffffa6ee6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Prêt BAD de 111,5 M€ pour le réseau de la Sonede",
-      "link": "https://africanmanager.com/examen-en-urgence-dun-projet-de-loi-portant-approbation-dun-pret-de-la-bad-pour-moderniser-le-reseau-de-la-sonede/",
-      "published": "2026-11-03T10:46:36Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:de2e87a1681210ac",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Santé mentale: Les troubles dépressifs et de l’anxiété sont les plus fréquents en Tunisie",
-      "link": "https://africanmanager.com/sante-mentale-les-troubles-depressifs-et-de-lanxiete-sont-les-plus-frequents-en-tunisie/",
-      "published": "2026-11-03T10:36:43Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
