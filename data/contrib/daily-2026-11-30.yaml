@@ -820,7 +820,6 @@ events:
       procedures, resource mobilisation and works procurement remain.
     confidence: A
     basis: documented
-    verification: verified
     reasoning: >-
       The graph files signed financing agreements in data/agreements.yaml, and
       there is no signature here. The Bank announces a board approval, Webdo says
