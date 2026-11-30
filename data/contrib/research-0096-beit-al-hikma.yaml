@@ -1,0 +1,395 @@
+# research-0096-beit-al-hikma: the leadership dispute at the Tunisian Academy
+#   Beït al-Hikma
+#
+# Mission: research the dispute around the election of Raja Yassine Bahri as
+#   president of the Académie tunisienne des sciences, des lettres et des arts
+#   Beït al-Hikma and the 18 November 2026 charge sheet that the outgoing
+#   president Mahmoud Ben Romdhane and the director of the humanities
+#   department Abdelhamid Hénia are said to have sent to the academicians
+#   against her. The seed is an opinion tribune by Abdelhamid Larguèche in
+#   Kapitalis on 30 November 2026, "Beït al-Hikma | Un procès sans juge".
+# Sources used: Kapitalis (30 November 2026, the seed tribune, read in full);
+#   the academy's own record of its elective general assembly in French and
+#   Arabic (14 March 2026) and its list of presidents; La Presse (14 March,
+#   3 July and 28 September 2026); Business News (14 March 2026); Al Jomhouria
+#   (14 March 2026); Webmanagercenter with TAP (3 July 2026); L'Economiste
+#   Maghrebin (4 July 2026); Leaders (6 July 2026); Assabah News (3 July 2026);
+#   Flash Radio (30 November 2026, a rewrite of the tribune). TAP's own pages
+#   for the election and the decree timed out and are not cited. The JORT
+#   issue 2026-066 was not read at source; decree 136 of 1 July 2026 is
+#   recorded from the outlets that quote it.
+# Graph check: data/institutions.yaml has no record for Beït al-Hikma under
+#   "beit", "hikma", "academie" or "academy", and the institution type
+#   vocabulary has no academy type. data/people.yaml has no raja-yassine-bahri
+#   and no abdelhamid-henia; mahmoud-ben-romdhane exists as a C-grade record
+#   created from a government composition table for the 2016-2020 Essid
+#   government, and this file does not reuse it because the tribune does not
+#   tie that record to the academy. data/events.yaml, data/positions.yaml,
+#   data/relationships.yaml and data/sources.yaml carry no Beït al-Hikma item.
+#   The academy is in Carthage, which has no place record; gov-tunis is the
+#   governorate record used here.
+# Shape recommendation: one event for the 18 November charge sheet, graded C.
+#   A position record for the presidency is the better long-term shape, since
+#   the election date, the vote counts and the appointment decree are all
+#   documented, but it needs a person record for Raja Yassine Bahri, an
+#   institution record for the academy and a role record, none of which exist.
+#   Writing it now would force three ids. The event therefore carries empty
+#   actors and institutions, and the follow-up is: institution beit-al-hikma,
+#   persons raja-yassine-bahri and abdelhamid-henia, then a position record
+#   from 2026-07-02 with role "president of the academy", and the actor and
+#   institution edges added to this event.
+#   Two date questions stay open for that pass. La Presse puts the start of
+#   her functions on 2 July 2026 and Leaders on 7 July 2026, and both agree
+#   the decree is dated 1 July. Leaders gives Ben Romdhane's tenure as
+#   2019-2026 where the academy's own list gives 2021-2026, which reads as an
+#   election in 2020 and taking office in 2021.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: kapitalis-beit-hikma-tribune-2026-11-30
+    title: "Beït al-Hikma | Un procès sans juge"
+    publisher: Kapitalis
+    date: "2026-11-30"
+    url: https://kapitalis.com/tunisie/2026/11/30/beit-al-hikma-un-proces-sans-juge/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      18 novembre 2026, le président sortant de Beït al-Hikma, Mahmoud Ben
+      Romdhane, et le directeur de son département des sciences humaines,
+      Abdelhamid Hénia, ont adressé aux académiciens un réquisitoire contre la
+      présidente que leurs pairs venaient d'élire.
+    note: >-
+      The seed, read in full. An opinion tribune, signed by a professor emeritus
+      of history who states his sympathy with Bahri and says he does not judge
+      the substance. It gives the sending date, the two signatories, the length
+      of 13 pages, and the words the report is said to use ("faussaire",
+      "faux et usage de faux", "auto-plagiat", "Source ChatGPT"). It says the
+      report examines a 1990 thesis and articles of 1993, 1997 and 2003, that
+      the CV was on the academy's own website, that her candidature was received
+      and validated under Ben Romdhane, that the authors announce "un travail en
+      cours" on her other writings, and that no assembly, commission, university
+      or court had been seized. It gives no election date, no vote count, no
+      copy of the report, no reference number and no reply from Bahri.
+
+  - id: beitalhikma-ag-electorale-2026-03-14
+    title: "Assemblée générale élective - 14 mars 2026"
+    publisher: Beït al-Hikma
+    date: "2026-03-14"
+    url: https://www.beitalhikma.tn/fr/assemblee-generale-elective-14-mars-2026/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      L'Académie tunisienne des sciences, des lettres et des arts Beït al-Hikma a
+      tenu, le samedi 14 mars 2026, une assemblée générale élective. À cette
+      occasion, les membres de l'Académie ont procédé à l'élection de la
+      professeure Raja Yassine Bahri à la présidence de l'institution, en tant
+      que nouvelle présidente de Beït al-Hikma.
+    note: >-
+      The academy's own record, read in full. It gives the four candidacies and
+      their votes: Raja Yassine Bahri 25, Moncef Ben Abdeljalil 22, Khaled
+      Ghedira 17, Hafedh Abdelmalek 3, with a minute of silence for Sadok
+      Belaïd. The page displays 23 February 2026, a month before the assembly it
+      describes, which reads as a content-management date rather than a
+      publication date. It carries no statement on any dispute.
+
+  - id: beitalhikma-ag-electorale-ar-2026-03-14
+    title: "جلسة عامّة انتخابيّة 14 مارس 2026"
+    publisher: Beït al-Hikma
+    date: "2026-03-14"
+    url: https://www.beitalhikma.tn/%D8%AC%D9%84%D8%B3%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-14-%D9%85%D8%A7%D8%B1%D8%B3-2026/
+    tier: 2
+    lang: ar
+    excerpt: >-
+      عقد المجمع التونسي للعلوم والآداب والفنون "بيت الحكمة" يوم السبت 14مارس
+      2026 جلسة عامّة انتخابيّة، أفضت إلى انتخاب الأستاذة رجاء ياسين بحري
+      رئيسة جديدة لأكاديميّة "بيت الحكمة".
+    note: >-
+      Arabic counterpart of the same record, read in full. Same four candidates
+      and the same counts (25, 22, 17, 3). Gives the Arabic spelling رجاء ياسين
+      بحري, which the Arabic outlets keep.
+
+  - id: beitalhikma-presidents
+    title: "Les Présidents de l'Académie"
+    publisher: Beït al-Hikma
+    date: "2026-11-30"
+    url: https://www.beitalhikma.tn/fr/les-presidents-de-lacademie/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      La présidente actuelle : Pr Raja Yassine Bahri. Pr Mahmoud Ben Romdhane
+      (2021-2026).
+    note: >-
+      The academy's list of presidents, read as an excerpt through the search
+      index on 30 November 2026. It gives Bahri as current and Ben Romdhane as
+      2021-2026, then Abdelmajid Charfi 2016-2021, Hichem Djaït 2012-2015 and
+      Abdelwaheb Bouhdiba 1995-2011. It gives years only, not taking-office
+      dates.
+
+  - id: lapresse-bahri-election-2026-03-14
+    title: "Raja Yassine Bahri, première femme élue à la tête de l'Académie Beït al-Hikma"
+    publisher: La Presse de Tunisie
+    date: "2026-03-14"
+    url: https://www.lapresse.tn/2026/03/14/raja-yassine-bahri-premiere-femme-elue-a-la-tete-de-lacademie-beit-al-hikma/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La professeure Raja Yassine Bahri a été élue samedi présidente de
+      l'Académie tunisienne des sciences, des lettres et des arts, Beït al-Hikma,
+      devenant la première femme à diriger cette institution académique
+      tunisienne depuis sa création en 1983.
+    note: >-
+      Read as an excerpt through the search index; the article page itself
+      returned a transport error on 30 November 2026. It gives the same four
+      counts as the academy, dates the election to Saturday 14 March 2026 at the
+      academy's seat in Carthage Hannibal, says Ben Romdhane's mandate ends on
+      14 June 2026, and says this is the third election to the presidency since
+      the mode was introduced in 2015, earlier presidents having been designated
+      by decree.
+
+  - id: bn-bahri-election-2026-03-14
+    title: "Raja Yassine Bahri élue présidente de Beït el Hikma : une première dans le monde arabe et islamique"
+    publisher: Business News
+    date: "2026-03-14"
+    url: https://businessnews.com.tn/2026/03/14/raja-yassine-bahri-elue-presidente-de-beit-el-hikma-une-premiere-dans-le-monde-arabe-et-islamique/1392164/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'académicienne et la directrice du Département des lettres, Raja Yassine
+      Bahri, a été élue, samedi 14 mars 2026, présidente de Beït el Hikma,
+      devenant ainsi la première femme dans le monde arabe et islamique à
+      accéder à cette prestigieuse responsabilité académique.
+    note: >-
+      Read as an excerpt; the article is marked subscriber-only. Gives the
+      department she directed and the claim of a first in the Arab and Islamic
+      world, and says the news was announced by Hamadi Ben Jaballah on his
+      Facebook page. No vote count.
+
+  - id: jomhouria-bahri-election-2026-03-14
+    title: "الأكاديمية والباحثة رجاء ياسين بحري على رأس بيت الحكمة"
+    publisher: Al Jomhouria
+    date: "2026-03-14"
+    url: https://www.jomhouria.com/art173470_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9%20%D8%B1%D8%AC%D8%A7%D8%A1%20%D9%8A%D8%A7%D8%B3%D9%8A%D9%86%20%D8%A8%D8%AD%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%B1%D8%A3%D8%B3%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تم اليوم السبت 14 مارس الجاري انتخاب الأكاديمية والباحثة رجاء ياسين بحري
+      على رأس المجمع التونسي للعلوم والآداب والفنون "بيت الحكمة" خلفا للأستاذ
+      محمود بن رمضان.
+    note: >-
+      Read as an excerpt. Confirms the date and that she had directed the letters
+      department inside the academy. No vote count. Published at 16:59 on the
+      day of the election.
+
+  - id: wmc-decree-136-2026-07-03
+    title: "Beït al-Hikma : Le décret de nomination de la présidente Raja Yassine Bahri publié au JORT"
+    publisher: Webmanagercenter
+    date: "2026-07-03"
+    url: https://www.webmanagercenter.com/2026/07/03/569630/beit-al-hikma-le-decret-de-nomination-de-la-presidente-raja-yassine-bahri-publie-au-jort/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      En vertu du décret n° 136 de l'année 2026, daté du 1er juillet 2026 paru au
+      Journal officiel de la République tunisienne (JORT) et émanant de la
+      Présidence du Gouvernement, Mme Raja Yassine Bahri est officiellement
+      nommée à la tête de cette prestigieuse institution culturelle et
+      scientifique tunisienne, située à Carthage Hannibal dans la banlieue de
+      Tunis.
+    note: >-
+      Read in full, credited "WMC avec TAP". Gives the decree number, its date
+      and the issuing authority, and says it confirms the election of 14 March
+      2026 and that Ben Romdhane's mandate ended in mid-June. The gazette page
+      itself was not read.
+
+  - id: leconomiste-bahri-decree-2026-07-04
+    title: "Raja Yassine nommée présidente de Beït Al-Hikma par décret"
+    publisher: L'Economiste Maghrebin
+    date: "2026-07-04"
+    url: https://www.leconomistemaghrebin.com/2026/07/04/raja-yassine-nommee-presidente-de-beit-al%e2%80%91hikma-par-decret/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le décret n°136 de 2026, publié au JORT le 1er juillet, confirme la
+      nomination de Raja Yassine à la présidence de l'Académie des sciences, des
+      lettres et des arts « Beït Al-Hikma », validant ainsi l'élection qui
+      s'était tenue le 14 mars dernier.
+    note: >-
+      Read in full, credited to Nadia Dejoui. A second outlet quoting the same
+      decree and the same election date.
+
+  - id: leaders-bahri-fonctions-2026-07-06
+    title: "Pr Raja Bahri Yassine prend ses fonctions à la tête de Beït al-Hikma"
+    publisher: Leaders
+    date: "2026-07-06"
+    url: https://www.leaders.com.tn/article/38227-pr-raja-bahri-yassine-prend-ses-fonctions-a-la-tete-de-beit-al-hikma
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La professeure Raja Bahri Yassine, spécialiste en civilisation espagnole,
+      entamera ce mardi 7 juillet ses fonctions de présidente de l'Académie
+      tunisienne des sciences, des lettres et des arts, Beït al-Hikma, pour un
+      mandat de cinq ans.
+    note: >-
+      Read in full. Gives a five-year mandate, membership of the academy since
+      2012, a doctorate in Spanish civilisation in 1990 and an habilitation in
+      2004, and direction of the Spanish department at La Manouba from 1995 to
+      2005. It puts the start of her functions on 7 July 2026, where La Presse
+      puts it on 2 July, and gives Ben Romdhane's tenure as 2019-2026, where the
+      academy's list gives 2021-2026.
+
+  - id: lapresse-bahri-investiture-2026-09-28
+    title: "Conférence inaugurale dédiée à l'éco-innovation : Une ère nouvelle pour Beït al-Hikma"
+    publisher: La Presse de Tunisie
+    date: "2026-09-28"
+    url: https://www.lapresse.tn/2026/09/28/conference-inaugurale-dediee-a-leco-innovation-une-ere-nouvelle-pour-beit-al-hikma/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Élue en mars dernier pour succéder au professeur Mahmoud Ben Romdhane, Raja
+      Yassine Bahri a officiellement pris ses fonctions le 2 juillet 2026, suite
+      à la publication du décret n° 136 au Journal officiel.
+    note: >-
+      Read as an excerpt, credited to Samir Dridi. The source for the 2 July
+      start of her functions. It reports her inaugural lecture of Saturday
+      26 September 2026, where she said the academy does not belong to a small
+      group but to all its members, and announced a roadmap and the relaunch of
+      the Tunisian encyclopedia. Written before the 18 November report and
+      carries no hint of a dispute.
+
+  - id: assabah-bahri-decree-2026-07-03
+    title: "بأمر من الرائد الرسمي.. تعيين رجاء ياسين البحري رئيسة لـ\"بيت الحكمة\""
+    publisher: Assabah News
+    date: "2026-07-03"
+    url: https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/149638-%d8%a8%d8%a3%d9%85%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b1%d8%b3%d9%85%d9%8a-%d8%aa%d8%b9%d9%8a%d9%8a%d9%86-%d8%b1%d8%ac%d8%a7%d8%a1-%d9%8a%d8%a7%d8%b3%d9%8a%d9%86/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      صدر بالرائد الرسمي للجمهورية التونسية الأمر عدد 136 لسنة 2026 المؤرخ في غرة
+      جويلية 2026، والقاضي بتعيين الأستاذة رجاء ياسين البحري رئيسة للأكاديمية
+      التونسية للعلوم والآداب والفنون "بيت الحكمة"، وفق ما أعلنته المؤسسة، اليوم
+      الخميس، عبر صفحاتها الرسمية على مواقع التواصل الاجتماعي.
+    note: >-
+      Read as an excerpt. Third outlet quoting decree 136. Adds that the academy
+      closed its 2025-2026 academic year on 11 June 2026 and that Ben Romdhane's
+      functions ended in mid-June.
+
+  - id: flashradio-beit-hikma-copy-2026-11-30
+    title: "Beït al-Hikma | Un procès sans juge"
+    publisher: Flash Radio
+    date: "2026-11-30"
+    url: https://flashradio.live/actualites/beit-al-hikma-un-proces-sans-juge
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le 18 novembre 2026, Mahmoud Ben Romdhane et Abdelhamid Hénia, anciens
+      présidents de Beït al-Hikma, ont lancé un réquisitoire de 13 pages contre
+      Raja Yassine Bahri, élue présidente de l'Académie Tunisienne.
+    note: >-
+      Read in full. A rewrite of the tribune that repeats its 18 November date
+      and its 13 pages while adding two errors: it calls both men former
+      presidents, where Hénia directs a department, and it says the institution
+      was founded in 1962, where the academy's own record and every outlet read
+      give 1983. It is not a second witness for the report.
+
+events:
+  - id: ev-beit-al-hikma-charge-sheet-2026-11-18
+    date: "2026-11-18"
+    title_en: "Outgoing Beït al-Hikma president and a department head send academicians a charge sheet against president Raja Yassine Bahri"
+    title_fr: "Le président sortant de Beït al-Hikma et un directeur de département adressent aux académiciens un réquisitoire contre la présidente Raja Yassine Bahri"
+    category: political
+    subcategory: academic-institution-dispute
+    location: [gov-tunis]
+    actors: []
+    institutions: []
+    causes: []
+    consequences: []
+    summary: >-
+      According to a tribune by the historian Abdelhamid Larguèche published by
+      Kapitalis on 30 November 2026, Mahmoud Ben Romdhane, president of the
+      Académie tunisienne des sciences, des lettres et des arts Beït al-Hikma
+      until mid-June 2026, and Abdelhamid Hénia, director of its humanities
+      department, sent the academy's members a 13-page report on 18 November
+      2026 that calls Raja Yassine Bahri, elected president on 14 March 2026, a
+      "faussaire" and raises plagiarism, self-plagiarism and "faux et usage de
+      faux". The tribune says the report examines a 1990 thesis and articles of
+      1993, 1997 and 2003, questions her command of English, draws comparisons
+      with Gustave Le Bon and Clément Huart, and closes with a gallery of
+      ministers who resigned, which Larguèche turns against its authors. It says the authors announce further work on her other writings,
+      and that no assembly, ethics commission, university or court had been
+      seized. Larguèche, a professor emeritus of history who writes that he does
+      not judge the substance, argues the report is meant to overturn the vote
+      rather than establish facts, and that her candidature had been received
+      and validated under Ben Romdhane. The election and the appointment are
+      documented: the academy's own record gives Saturday 14 March 2026, with 25
+      votes for Bahri against 22 for Moncef Ben Abdeljalil, 17 for Khaled
+      Ghedira and 3 for Hafedh Abdelmalek, and decree 136 of 1 July 2026,
+      published in the Official Gazette, confirmed the appointment. No copy of
+      the report was obtained. No news outlet, the academy or a public authority
+      reported it in the sources read, and no response by Bahri was found. The
+      existence, authorship, length and content of the report, and any
+      proceeding that followed it, rest on one opinion tribune by a writer who
+      sides with Bahri.
+    confidence: C
+    verification: needs-primary-source
+    attributed_to: >-
+      Abdelhamid Larguèche, professor emeritus of history, in a Kapitalis
+      tribune of 30 November 2026, for the sending date, the two signatories,
+      the length, the wording and the content of the report, and for the
+      statement that no body had been seized. The accusations of plagiarism,
+      self-plagiarism and forgery are those of Mahmoud Ben Romdhane and
+      Abdelhamid Hénia as Larguèche reports them, not findings. The election date
+      and the vote counts are the academy's own record; the decree is quoted by
+      La Presse, Webmanagercenter with TAP, L'Economiste Maghrebin, Leaders,
+      Assabah News and Tunisie Numerique.
+    reasoning: >-
+      Graded C because one source carries the event: an opinion tribune by a
+      writer who states his sympathy with the president under attack, who
+      reports a document he does not quote in full, and who gives no election
+      date, no reference number and no reply from the person accused. Flash
+      Radio repeats the tribune's 18 November date and 13 pages but adds errors
+      about the signatories and the founding year, so it is a rewrite and not a
+      second witness. Searches in French and Arabic on 30 November 2026 returned
+      the tribune and two rewrites of it, and otherwise only the election and
+      decree coverage of March to July from La Presse, Business News, Mosaique
+      FM, Assabah News, Radio Nationale, Leaders, L'Economiste Maghrebin and
+      Webmanagercenter. No news item on the report was found, and the academy's
+      own website carried no statement on it. The plagiarism and forgery claims are
+      therefore recorded as allegations with their authors named, not as facts,
+      and no dispute entry is created because no counter-claim by Bahri or by
+      the academy was found; a dispute record would present the charge as
+      contested when the record only shows it as unanswered. The 18 November
+      date is the tribune's, and is used because it is the only date given for
+      the sending. Actors and institutions are empty on purpose: the graph has
+      no person record for Raja Yassine Bahri or Abdelhamid Hénia and no
+      institution record for Beït al-Hikma, so naming them here would create
+      ids the build cannot resolve, and listing only Mahmoud Ben Romdhane would
+      misstate who the event concerns. The category is political because the
+      event is a contest over the leadership of a public institution and the
+      event taxonomy has no cultural value. The election background is carried
+      in the summary rather than in a position record: the election date, the
+      counts and the decree are documented, but a position needs the three
+      missing records first.
+    falsifiable_by: >-
+      The 13-page report itself would settle its date, its authors, its length
+      and its wording. A communiqué from the academy, its scientific council or
+      the Presidency of the Government would show whether the report was sent
+      and whether any body was seized. A statement by Raja Yassine Bahri would
+      add the response this record lacks. A news report by an outlet that
+      verified the document would raise the grade. A correction by Kapitalis, or
+      evidence that the tribune describes a different document, would change the
+      event. A record showing that Hénia does not direct the humanities
+      department, or that the report was sent on another date, would correct the
+      attribution and the date.
+    sources:
+      - kapitalis-beit-hikma-tribune-2026-11-30
+      - flashradio-beit-hikma-copy-2026-11-30
+      - beitalhikma-ag-electorale-2026-03-14
+      - beitalhikma-ag-electorale-ar-2026-03-14
+      - beitalhikma-presidents
+      - lapresse-bahri-election-2026-03-14
+      - bn-bahri-election-2026-03-14
+      - jomhouria-bahri-election-2026-03-14
+      - wmc-decree-136-2026-07-03
+      - leconomiste-bahri-decree-2026-07-04
+      - leaders-bahri-fonctions-2026-07-06
+      - lapresse-bahri-investiture-2026-09-28
+      - assabah-bahri-decree-2026-07-03

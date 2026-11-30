@@ -1,0 +1,1147 @@
+# daily-2026-11-30: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-11-29T12:59:31Z (the newest feed item of the 2026-11-29
+#   run, ticket 0089, still unmerged at this run) to 2026-11-30T13:54:30Z (the
+#   newest item after this run's refresh). 50 items were screened: African
+#   Manager 43, Kapitalis 6, Nawaat 1; French 49, Arabic 1. Five items from the
+#   afternoon of 29 November (14:00Z to 15:42Z) sit in this window because the
+#   2026-11-29 run stopped at 12:59:31Z; the AfDB loan below is one of them.
+# Sources used: npm run feed in full mode at 2026-11-30 15:0x local (exit 0,
+#   1,200 items at the cap, +28 new, 28 aged out, 432 KB, newest item
+#   2026-11-30T13:54:30Z; languages fr 1,174, ar 22, en 4). The pages read at
+#   source are listed in the sources section and in docs/ops/daily-2026-11-30.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: afdb-monastir, plf-plenary, beit-al-hikma, sfax-protest. The
+#   consolidated records below are the ones that survived the gate; the four
+#   research files stay for detail.
+# Cutoff: time.cutoff is 2026-11-27. The AfDB approval (25 November) is before
+#   it and needs no move. The Sfax march (29 November) is after it, so a merge
+#   would advance the cutoff to 2026-11-29, with scripts/parameters.ts and
+#   scripts/test-parameters.ts. No cutoff move is made at gate 1.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: afdb-tunisia-monastir-nord-2026-11-27
+    title: "Tunisia: African Development Bank commits €71 million to wastewater treatment and reuse in Monastir"
+    publisher: African Development Bank Group
+    date: "2026-11-27"
+    url: https://www.afdb.org/en/news-and-events/press-releases/tunisia-african-development-bank-commits-eu71-98979
+    tier: 2
+    lang: en
+    excerpt: >-
+      On 25 November 2026, the Board of Directors of the African Development Bank
+      Group approved a €71 million loan for a project to build a wastewater
+      treatment complex in the northern part of Monastir, a city on Tunisia's
+      central Mediterranean coast.
+    note: >-
+      The Bank's own release on its own board decision, read in full. It fixes
+      the approval date, the EUR 71 million, the EUR 97.91 million total, the
+      EUR 17 million loan and EUR 1.2 million grant under the Rome
+      Process/Mattei Plan Financing Facility, the EUR 8.71 million ONAS
+      contribution, the two plant capacities, the 80,000 residents, the 70
+      hectares and six industrial enterprises, the 3.6 MWp solar installation,
+      the 1,000 temporary and 50 permanent jobs, and the 500 ONAS staff to be
+      trained. It names no other lender for the EUR 17 million. It says the new
+      facilities replace "among others" the Sayada plant, which leaves room for
+      more than one plant but does not mention Sahline.
+  - id: afdb-fr-tunisia-monastir-nord-2026-11-27
+    title: "Tunisie : la Banque africaine de développement engage 71 millions d'euros pour le traitement et la réutilisation des eaux usées de Monastir"
+    publisher: African Development Bank Group
+    date: "2026-11-27"
+    url: https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-engage-71-98985
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Le Conseil d'administration du Groupe de la Banque africaine de
+      développement a accordé, le 25 novembre 2026 à Abidjan, un prêt de 71
+      millions d'euros pour le complexe épuratoire de Monastir Nord, en Tunisie.
+    note: >-
+      The Bank's French edition of the same release, read in full. It adds the
+      place of the board meeting, Abidjan, and uses the project name "complexe
+      epuratoire de Monastir Nord". It carries the same figures and the same
+      Sayada attribution. It is the same institutional text as the English
+      release, not an independent witness.
+  - id: afdb-pcem-project-doc-2026-06-25
+    title: "Tunisie - Projet du Complexe Epuratoire du Monastir Nord (PCEM) - P-TN-EBA-002"
+    publisher: African Development Bank Group
+    date: "2026-06-25"
+    url: https://www.afdb.org/en/documents/tunisie-projet-du-complexe-epuratoire-du-monastir-nord-pcem-p-tn-eba-002
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Le projet du Pôle Épuratoire de Monastir Nord, porté par l'Office National
+      de l'Assainissement (ONAS), vise à améliorer la gestion des eaux usées dans
+      la région de Monastir et à contribuer à la protection de l'environnement et
+      de la santé publique.
+    note: >-
+      The Bank's project document page, dated 25 June 2026, before the board
+      approval. It gives the official French project name, the Promoter ONAS and
+      the reference P-TN-EBA-002, and links the stakeholder plan, the
+      environmental and social impact study and the environmental and social
+      management plan. It does not give a financing plan, an amount or a board
+      date, so it anchors the project identity and not the approval.
+  - id: onas-ami-p04-2026
+    title: "Avis à manifestation d'intérêt international n° P04/2026, assistance aux marchés des travaux, à la maîtrise d'oeuvre et à l'appui à l'ordonnancement, au pilotage et à la coordination des travaux, PCEM"
+    publisher: Office National de l'Assainissement
+    date: "2026-11-06"
+    url: http://onas.nat.tn/upload/pdf/avis-fr-P04-2026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      L'Office National de l'Assainissement a eu un accord de financement sur
+      les ressources de la Facilité de Financement du plan MATTEI (RPFF), géré
+      par le Groupe de la Banque Africaine de Développement, afin de couvrir le
+      coût de l'Assistance aux Marchés des Travaux (AMT), à la Maîtrise d'Oeuvre
+      (AT/MO) et à l'appui, à l'Ordonnancement, au Pilotage et à la Coordination
+      (AT/OPC) des travaux, du projet de réalisation de station d'épuration
+      industrielle à dominance textile au Pôle Epuratoire Monastir Nord.
+    note: >-
+      An ONAS procurement notice, read in full as a PDF. The 6 November 2026
+      date is the date the AfDB project file lists the notice under; the notice
+      itself carries the 10 December 2026 submission deadline and no issue date.
+      It settles two things: ONAS holds an RPFF financing agreement for the
+      technical assistance on this project, and the project is the PCEM under
+      P-TN-EBA-002. It gives no loan amount, names no board decision and does not
+      describe the 25 November approval.
+  - id: afdb-rpff-facility-page
+    title: "Rome Process / Mattei Plan Financing Facility (RPFF)"
+    publisher: African Development Bank Group
+    date: "?"
+    url: https://www.afdb.org/en/topics-and-sectors/initiatives-and-partnerships/rome-process/mattei-plan-financing-facility-rpff
+    tier: 2
+    lang: en
+    excerpt: >-
+      The Rome Process / Mattei Plan Financing Facility (RPFF) is a multi-donor
+      Special Fund established in 2025. The RPFF is supported by the Government
+      of Italy (including contributions from the Ministry of Foreign Affairs, the
+      Ministry of Environment and Energy Transition and Cassa Depositi e
+      Prestiti, acting as Manager of the Italian Climate Fund), the Government of
+      the United Arab Emirates and the Government of Denmark.
+    note: >-
+      The Bank's facility page, read in full. It establishes that the RPFF is a
+      multi-donor fund administered by the Bank and names its contributors and
+      their instruments. Its investment window provides concessional loans to
+      sovereign and sovereign-guaranteed projects co-financed by the Bank, which
+      is the instrument the release's EUR 17 million loan fits. It does not
+      mention the Monastir project and does not allocate the EUR 17 million loan
+      to any contributor. The page carries no publication date, so the date is
+      unknown rather than guessed.
+  - id: am-bad-monastir-nord-2026-11-29
+    title: "La BAD accorde un prêt de 71 millions d'euros pour la réalisation d'un complexe de traitement des eaux usées à Monastir-Nord"
+    publisher: African Manager
+    date: "2026-11-29"
+    url: https://africanmanager.com/la-bad-accorde-un-pret-de-71-millions-deuros-pour-la-realisation-dun-complexe-de-traitement-des-eaux-usees-a-monastir-nord/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Conseil d'administration du Groupe de la Banque africaine de
+      développement (BAD) a approuvé, le 25 novembre l'octroi à la Tunisie d'un
+      prêt de 71 millions d'euros (environ 236 millions de dinars) pour
+      contribuer au financement d'un projet de réalisation d'un complexe de
+      traitement des eaux usées à Monastir-Nord, dont le coût global est estimé à
+      97,91 millions d'euros (environ 325,4 millions de dinars).
+    note: >-
+      The seed, read in full. It carries the dinar conversions for each
+      component and the total at about 3.32 dinars to the euro, a rate it does
+      not state, and it says the complex replaces the Sahline plant. Its
+      structure, figures and sentences follow the Bank's French release closely
+      and it adds no reporting of its own. It leaves the EUR 17 million lender
+      unnamed, which the Bank's release also does.
+  - id: tn-bad-monastir-nord-2026-11-29
+    title: "Tunisie : la BAD engage 71 millions d'euros pour le traitement et la réutilisation des eaux usées de Monastir"
+    publisher: Tunisie Numerique
+    date: "2026-11-29"
+    url: https://tunisienumerique.com/tunisie-la-bad-engage-71-millions-deuros-pour-le-traitement-et-la-reutilisation-des-eaux-usees-de-monastir
+    tier: 3
+    lang: fr
+    excerpt: >-
+      D'un coût global de 97,91 millions d'euros, le projet bénéficiera
+      également d'un prêt de 17 millions d'euros et d'un don de 1,2 million
+      d'euros au titre du Mécanisme de financement du Processus de Rome/Plan
+      Mattei.
+    note: >-
+      A close French relay of the Bank's release with the same figures and the
+      Sayada attribution, read in full. It repeats the release's sentence order
+      and wording, so it corroborates circulation, not content, and is not an
+      independent witness.
+  - id: businessnews-bad-monastir-2026-11-29
+    title: "Monastir : la BAD mobilise 71 millions d'euros pour traiter et valoriser les eaux usées"
+    publisher: Business News
+    date: "2026-11-29"
+    url: https://businessnews.com.tn/2026/11/29/monastir-la-bad-mobilise-71-millions-deuros-pour-traiter-et-valoriser-les-eaux-usees/1431248/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ces nouvelles installations devraient remplacer plusieurs infrastructures
+      existantes, dont l'ancienne station d'épuration de Sahline, et contribuer à
+      réduire les rejets polluants dans le milieu naturel.
+    note: >-
+      A Tunisian account by Sarra Hlaoui, marked subscriber-only but readable in
+      full, dated 29 November 2026 at 16:44. It follows the release for the
+      amounts and the two plant capacities, dates the Bank's communique to 27
+      November, and adds two divergences: the replaced plant is Sahline, and
+      treated water is to supply at least ten industrial establishments rather
+      than six. It gives no source for either divergence.
+  - id: webdo-monastir-nord-2026-11-27
+    title: "Monastir Nord : 71 millions d'euros de la BAD pour accélérer la dépollution et la réutilisation des eaux"
+    publisher: Webdo Tunisie
+    date: "2026-11-27"
+    url: https://webdo.tn/fr/actualite/regions/monastir-nord-71-millions-deuros-de-la-bad-pour-accelerer-la-depollution-et-la-reutilisation-des-eaux/407831
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Il reste toutefois à franchir les étapes nécessaires à sa concrétisation :
+      mise en oeuvre des procédures contractuelles, mobilisation effective des
+      ressources et réalisation des marchés de travaux.
+    note: >-
+      A Tunisian account dated 27 November 2026 at 19:53, the day the decision
+      was made public, read in full. It gives the same amounts and capacities and
+      states that contractual procedures, resource mobilisation and works
+      procurement remain, which is the clearest statement in the sources read
+      that this is an approval and not a signed agreement. It is a paraphrase of
+      the release, not independent reporting.
+  - id: nawaat-sfax-marche-2026-11-29
+    title: "مسيرة صفاقس رفضا للتطبيع مع الاستبداد والرداءة"
+    publisher: Nawaat
+    date: "2026-11-29"
+    url: https://nawaat.org/2026/11/29/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%b5%d9%81%d8%a7%d9%82%d8%b3-%d8%b1%d9%81%d8%b6%d8%a7-%d9%84%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d8%b9-%d9%85%d8%b9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%a8%d8%af%d8%a7%d8%af/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      شهدت مدينة صفاقس، اليوم الأحد 29 نوفمبر، مسيرة شعبية تحت شعار ”شغل، حرية،
+      كرامة وطنية“، رُفعت خلالها جملة من المطالب الوطنية والجهوية، بدعوة من
+      الإطار التنسيقي الجهوي. وتأتي المسيرة في سياق سلسلة من التحركات الاحتجاجية
+      رفضا لتدهور الأوضاع الاقتصادية والاجتماعية، وتنديدا بسياسات القمع والتضييق
+      على الحقوق والحريات واستهداف مكونات المجتمع المدني.
+    note: >-
+      The seed, read in full. It is a video report whose written text is this one
+      paragraph; the page credits محمد عبّاس and سليم بوخضير as reporters, ملاك
+      بن دخيل for montage, أيمن الرزقي for review and شاكر الجهمي as journalist.
+      It gives the date, the city, the slogan and the caller, places the march in
+      a series of protest movements against economic and social deterioration,
+      repression, restrictions on rights and freedoms and the targeting of
+      civil-society components, and gives no crowd size, no route, no gathering
+      place, no named speaker, no demand beyond "national and regional demands",
+      no police response and no injury.
+
+  - id: bn-sfax-marche-2026-11-29
+    title: "Sfax : une marche de protestation contre la dégradation de la situation économique et sociale"
+    publisher: Business News
+    date: "2026-11-29"
+    url: https://businessnews.com.tn/2026/11/29/sfax-une-marche-de-protestation-contre-la-degradation-de-la-situation-economique-et-sociale/1431239/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le rassemblement a débuté à 10h30 devant le siège de la municipalité de
+      Sfax, sous le slogan « Travail, liberté, dignité nationale ». Cette
+      mobilisation s'inscrit dans le cadre d'une initiative nationale portée par
+      l'Union générale tunisienne du travail (UGTT), l'Ordre national des avocats
+      de Tunisie et la Ligue tunisienne des droits de l'Homme.
+    note: >-
+      Read in full. Published 29 November 2026 at 12:53, by Sarra Hlaoui. The
+      only account read that gives a start time and a gathering place (10h30,
+      in front of the Sfax municipality building) and says the participants
+      walked through the city's streets; it gives no end point and no route
+      beyond that. It names the caller as the Instance de coordination
+      régionale. It lists the demands (price rises, unemployment, deterioration
+      of public services, defence of freedoms, protection of union,
+      journalistic and associative work, an end to restrictions on civil
+      society) and the regional file (cité sportive, Taparura, light metro,
+      environmental crisis, infrastructure), and says the march was held within
+      the call to build "une autre Tunisie possible". No crowd figure, no police
+      response, no arrest, no injury.
+
+  - id: babnet-sfax-marche-2026-11-29
+    title: "صفاقس: مسيرة شعبية ضد التهميش وتعطّل المشاريع.. والاتحاد الجهوي للشغل يعلن عن تحركات جديدة"
+    publisher: Babnet
+    date: "2026-11-29"
+    url: https://www.babnet.net/rttdetail-340747.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أكد الكاتب العام للاتحاد الجهوي للشغل بصفاقس، محمد عباس ، أن المسيرة
+      الشعبية السلمية التي انتظمت اليوم الأحد 29 نوفمبر 2026 ، بدعوة من الإطار
+      التنسيقي الجهوي بصفاقس، تمثل بداية لسلسلة من التحركات التي ستتواصل خلال
+      الفترة القادمة، من خلال تنظيم ندوات وفعاليات في عدة مجالات.
+    note: >-
+      Published Sunday 29 November 2026 at 15:22, read in full. Carries a
+      statement by Mohamed Abbas, secretary general of the Sfax regional labour
+      union, to Diwan FM. Gives the caller's Arabic name (الإطار التنسيقي
+      الجهوي بصفاقس), says the march coincided with the International Day of
+      Solidarity with the Palestinian People, says it opened a series of
+      movements to come (seminars and events in several fields), and lists the
+      stalled projects (Taparura, the light metro) and the environmental
+      situation the union describes as catastrophic since late 2021. It calls
+      the march peaceful and gives no crowd size, no route, no police response.
+
+  - id: aljazeera-sfax-marche-2026-11-29
+    title: "احتجاجات في صفاقس بتونس تطالب بالشغل والحرية"
+    publisher: Al Jazeera Net
+    date: "2026-11-29"
+    url: https://www.aljazeera.net/politics/2026/11/29/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8
+    tier: 3
+    lang: ar
+    excerpt: >-
+      شهدت محافظة صفاقس جنوبي تونس مسيرة احتجاجية حاشدة دعت إليها منظمات
+      المجتمع المدني، بمشاركة الاتحاد العام التونسي للشغل وعمادة المحامين
+      والرابطة التونسية للدفاع عن حقوق الإنسان ونقابة الصحفيين، إلى جانب جمعيات
+      مدنية أخرى، للمطالبة بالشغل والحرية والكرامة الوطنية.
+    note: >-
+      Read in full. Published 29 November 2026, reporting by the channel's
+      correspondent سيف الدين بو علاق. Describes the march as large (حاشدة)
+      without a figure, and names the UGTT, ONAT, LTDH, SNJT and other civil
+      associations as taking part. Quotes Mohamed Abbas on five years he calls
+      barren, on false promises, and on the marginalisation of youth and of
+      industry and agriculture. Quotes a second speaker, حمة حمادي, described
+      as a member of the LTDH, on the framework demanding that the restrictions
+      file be addressed and holding the governing system politically and
+      morally responsible for the situation. Adds that the authorities deny
+      the accusations and affirm the independence of the judiciary. No crowd
+      figure, no route, no police response, no injury. The spelling of the
+      second speaker (حمة حمادي) does not match the graph's hamma-hammami
+      (حمّة الهمامي), so no person id is attached.
+
+  - id: bn-sfax-marche-announcement-2026-11-18
+    title: "Sfax : une marche citoyenne annoncée le 29 novembre contre la dégradation des conditions de vie et les atteintes aux libertés"
+    publisher: Business News
+    date: "2026-11-18"
+    url: https://businessnews.com.tn/2026/11/18/sfax-une-marche-citoyenne-annoncee-le-29-novembre-contre-la-degradation-des-conditions-de-vie-et-les-atteintes-aux-libertes/1429306
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le communiqué précise que le cadre régional de coordination a été
+      constitué le 5 novembre 2026, dans le prolongement de l'initiative
+      nationale portée par l'Union générale tunisienne du travail (UGTT),
+      l'Ordre national des avocats de Tunisie et la Ligue tunisienne des droits
+      de l'Homme (LTDH).
+    note: >-
+      Read in full. Published 18 November 2026 at 11:16, by Myriam Ben Zineb.
+      Reports a joint communiqué dated 17 November 2026 announcing a peaceful
+      popular march in Sfax on Sunday 29 November 2026 under the slogan "Pour
+      une autre Tunisie possible", with the demands and the blocked projects
+      (cité sportive, Taparura, bibliothèque numérique, port de Skhira, métro
+      léger, Groupe chimique tunisien alternatives). Gives the framework as
+      constituted on 5 November 2026 with six structures: the Union régionale
+      du travail de Sfax, the Sfax-Nord and Sfax-Sud sections of the LTDH, the
+      Sfax section of the ATFD, the Sfax-Sidi Bouzid section of the SNJT and the
+      UGET. The 17 November communiqué itself was not retrieved.
+  - id: arp-plf-2027-plenary-8072-2026-11-30
+    title: جلسـة عـامـة مشتركة بدايـة مـن يـوم الإثنين 30 نوفمبر 2026 للنظر فـي
+      أحكام مشروع قانـون الماليـة لسنــة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-11-30"
+    url: https://www.arp.tn/reunion/details/8072
+    tier: 2
+    lang: ar
+    excerpt: >-
+      يعقد مجلس نواب الشعب جلسة عامة مشتركة للنظر في أحكام مشروع قانون المالية
+      لسنة 2027 بداية من يوم الإثنين 30 نوفمبر 2026 والأيام الموالية، وذلك بداية
+      من الساعة العاشرة صباحا.
+    note: >-
+      The Assembly's own page for the joint plenary, read on 30 November 2026. It
+      records a public sitting of the budget type in the plenary hall on bill
+      2026/063, and an agenda in three parts: general debate opened by the report
+      of the two finance committees and closed by the finance minister's statement
+      and answers; the ARP voting, in a first stage, the mission and
+      special-mission appropriations and the articles in turn and then the text as
+      a whole; and the CNRD voting, in a second stage, the text as adopted by the
+      ARP, articles in turn and then as a whole. It fixes the purpose and the
+      order of the sitting. It carries no attendance, no result and no vote. The
+      page's date field reads 2026-11-30 09:00:00 with 10:00 beside it, while the
+      agenda text says ten in the morning.
+
+  - id: am-plf-2027-plenary-opening-2026-11-30
+    title: "ARP-CNRD: Démarrage de la plénière conjointe du PLF 2027 et au vote"
+    publisher: African Manager
+    date: "2026-11-30"
+    url: https://africanmanager.com/arp-cnrd-demarrage-de-la-seance-pleniere-conjointe-consacree-a-lexamen-du-plf2027-et-au-vote/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les travaux de la séance plénière conjointe ont débuté sous la présidence du
+      président de l'ARP, Brahim Bouderbala et du président du CNRD, Imed Derbali,
+      et en présence de la ministre des Finances, Michket Slama Khaldi.
+    note: >-
+      Read in full, published 30 November 2026. Places the opening at the Palace of
+      the Bardo, names the two presiding officers and the minister, and gives the
+      dates the brief asked for: deposit on 14 October 2026, transmission to the two
+      chambers on 16 October, committee work from 12 to 25 November over ten
+      sittings with hearings and article-by-article discussion, and an amended text
+      of 80 articles. It states that the sitting runs in two stages and describes
+      the ARP vote on the articles, the state budget and then the whole text,
+      followed by the CNRD debate and vote. Written during the sitting: it reports
+      the start, the agenda and the programme, not a result.
+
+  - id: am-plf-2027-plenary-figures-2026-11-30
+    title: Les députés examinent chapitre par chapitre, le PLF 2027
+    publisher: African Manager
+    date: "2026-11-30"
+    url: https://africanmanager.com/les-deputes-examinent-chapitre-par-chapitre-le-plf-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le montant global du projet de budget est estimé à 82 402 millions de dinars
+      (MD), soit une hausse de 3,6 %, équivalant à 2 853 MD, par rapport aux
+      résultats prévisionnels de l'année 2026.
+    note: >-
+      Read in full, 30 November 2026. Gives the figures it attributes to the joint
+      finance committee's report: global budget 82,402 MD, up 3.6 per cent or 2,853
+      MD on the expected 2026 outturn; a state budget deficit, hors dons et
+      confiscations, of 11,593 MD or 6.3 per cent of GDP; external borrowing of
+      4,269 MD at 16.5 per cent of borrowing resources and domestic borrowing of
+      21,595 MD at 83.5 per cent; other treasury resources of 1,125 MD; and spending
+      of 68,895 MD. Its spending breakdown repeats 22,437 MD for both operating and
+      intervention spending and sums to 79,194 MD, above the total it states, so the
+      breakdown is not used as a partition. Single outlet for all of these numbers.
+
+  - id: radionationale-plf-2027-plenary-debate-2026-11-30
+    title: "مناقشة مشروع قانون المالية 2027: نواب يدعون إلى سياسة جبائية عادلة
+      ويطرحون مسألة عدم تفعيل بعض القوانين"
+    publisher: الإذاعة الوطنية التونسية
+    date: "2026-11-30"
+    url: https://www.radionationale.tn/article/6b0d6a1e24f658fa46df7cd2/x
+    tier: 3
+    lang: ar
+    excerpt: >-
+      شرع مجلس نواب الشعب والمجلس الوطني للجهات والأقاليم خلال جلسة عامة مشتركة
+      اليوم الاثنين 30 نوفمبر 2026، في مناقشة أحكام مشروع قانون المالية لسنة 2027
+      والتصويت عليها، بحضور وزيرة المالية مشكاة سلامة الخالدي.
+    note: >-
+      Published 30 November 2026 at 13:16, read in full. The day's report from the
+      national radio's correspondent at the Assembly. Deputies raised laws that were
+      passed and never applied, the car-import scheme for people with disabilities
+      among them; called for a fair tax policy that widens the taxpayer base,
+      resists evasion and draws in the informal market; asked for an assessment of
+      past tax advantages and for a clear account of the articles regularising
+      employment situations; and questioned the deficit and the debt and whether the
+      state can carry them without new burdens on the citizen. It reports debate. It
+      reports no vote, no count and no adjournment.
+
+  - id: tap-plf-2027-plenary-opening-2026-11-30
+    title: "مشروع قانون المالية 2027: انطلاق الجلسة العامة المشتركة لمجلس نواب
+      الشعب والمجلس الوطني للجهات والأقاليم لمناقشة المشروع والتصويت عليه"
+    publisher: وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-11-30"
+    url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-Portal-Economy/20859798-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9
+    tier: 2
+    lang: ar
+    excerpt: >-
+      شرع مجلس نواب الشعب والمجلس الوطني للجهات والأقاليم، اليوم الاثنين، خلال
+      جلسة عامة مشتركة، في مناقشة أحكام مشروع قانون المالية لسنة 2027 والتصويت
+      عليها، وذلك إثر استكمال لجنتي المالية والميزانية بالمجلسين أشغالهما
+    note: >-
+      The state agency's opening report, dated 30 November 2026 at 10:32. Its photo
+      gallery item of the same morning (12:23) describes the sitting as chaired by
+      the ARP president Ibrahim Bouderbala and the CNRD president Imed Derbali, with
+      finance minister Michkat Salama Khaldi and ministry officials present. Both
+      pages say the chambers began discussion and voting, which is the programme.
+      Neither carries a result. tap.info.tn refused direct fetches from this host on
+      30 November 2026, so both were read through the search index rather than
+      retrieved whole; that limits what can be quoted but not the finding, since no
+      vote appears in either.
+
+  - id: webdo-plf-2027-plenary-preview-2026-11-30
+    title: "Budget 2027 : 14,6 milliards de dinars de déficit, le Parlement ouvre
+      le débat"
+    publisher: Webdo
+    date: "2026-11-30"
+    url: https://www.webdo.tn/fr/actualite/national/budget-2027-146-milliards-de-dinars-de-deficit-le-parlement-ouvre-le-debat/407918/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une séance plénière conjointe de l'Assemblée des représentants du peuple (ARP)
+      et du Conseil national des régions et des districts (CNRD) débute ce lundi 30
+      novembre.
+    note: >-
+      Published 30 November 2026 at 09:48, before the sitting opened, read in full.
+      Gives the global volume of 82,402 MD, up 3.6 per cent; revenue of 54,280 MD
+      against spending of 68,895 MD and a deficit of 14,615 MD; a financing need of
+      28,122 MD, with 19,845 MD domestic and 6,877 MD external borrowing and 1.4
+      billion of other treasury resources; payroll of 27,349 MD and 32,557
+      recruitments; and a government text of 70 articles from which four were
+      rejected and thirteen added. It says the two chambers "doivent examiner et
+      voter" the text article by article. Filed before the sitting, it carries no
+      outcome.
+
+  - id: webdo-budget-2027-two-perimeters-2026-11-09
+    title: "82,4 ou 68,9 milliards de dinars ? Comment se décompose le budget 2027
+      de la Tunisie"
+    publisher: Webdo
+    date: "2026-11-09"
+    url: https://www.webdo.tn/fr/actualite/national/824-ou-689-milliards-de-dinars-comment-se-decompose-le-budget-2027-de-la-tunisie/406875/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le projet de budget de l'État pour 2027 affiche deux montants qui peuvent
+      sembler contradictoires : 68,895 milliards de dinars de dépenses budgétaires
+      et 82,402 milliards de volume global. Cet écart de 13,507 milliards s'explique
+      principalement par le remboursement du principal de la dette publique, qui
+      obéit à un traitement comptable distinct.
+    note: >-
+      Read in full, 9 November 2026, reading the budget documents put before the
+      ARP. It sets out the two perimeters and makes them add up: 68,895 MD of budget
+      spending plus 13,307 MD of principal public-debt repayment plus 200 MD of net
+      treasury loans and advances equals 82,402 MD. It states that the deficit is
+      computed on the 68,895 MD perimeter and that debt principal is a treasury
+      financing operation, not a budget expenditure. This is the definition that
+      reconciles the two headline figures, and it is the only source read that does
+      the arithmetic.
+
+  - id: terafinances-plf-2027-calendar-2026-11-27
+    title: "PLF 2027 : l'examen en séance commune débutera le 30 novembre"
+    publisher: TeraFinances
+    date: "2026-11-27"
+    url: https://terafinances.com/plf-2027-lexamen-en-seance-commune-debutera-le-30-novembre-698
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le calendrier officiel publié ce vendredi ne fixe toutefois pas de date
+      précise pour le vote final.
+    note: >-
+      Read in full, published 27 November 2026 at 15:38. Reports the ARP bureau's
+      approval that Friday of the calendar for the second part of the joint
+      sitting: examination begins Monday 30 November at 10:00 and continues on the
+      following days; the ARP votes the mission and special-mission appropriations,
+      then the articles, then the whole text; the CNRD then votes the credits and
+      articles of the text approved by the ARP and then the whole text. It gives the
+      constitutional deadline as 10 December 2026 under article 78 and states that
+      the calendar fixes no date for the final vote. Single finance outlet, hence
+      tier 4, but its account of the calendar agrees with the ARP page and with
+      Business News, Radio Nationale and Al Hayet.
+
+  - id: wmc-tap-cnrd-plf-2027-notice-2026-11-28
+    title: "PLF 2027 : l'ARP et le CNRD entament l'examen du budget le 30 novembre"
+    publisher: WebManagerCenter, avec TAP
+    date: "2026-11-28"
+    url: https://www.webmanagercenter.com/2026/11/28/578188/plf-2027-larp-et-le-cnrd-entament-lexamen-du-budget-le-30-novembre
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une séance plénière commune entre l'Assemblée des représentants du peuple
+      (ARP) et le Conseil national des régions et des districts (CNRD) se tiendra à
+      partir du lundi 30 novembre et les jours suivants pour examiner et adopter le
+      projet de loi de finances 2027, a annoncé vendredi le CNRD.
+    note: >-
+      Read in full, 28 November 2026, credited to TAP. Carries the CNRD bureau's
+      communiqué of Friday 27 November: the first stage examines the text as amended
+      by the two finance committees and has the ARP adopt it, the second examines the
+      text as adopted by the ARP before the CNRD votes. It confirms that the CNRD
+      vote is a later stage of the same joint sitting and gives no date for it. It
+      also records the bureau's decision to send seven written questions to
+      ministries.
+  - id: kapitalis-beit-hikma-tribune-2026-11-30
+    title: "Beït al-Hikma | Un procès sans juge"
+    publisher: Kapitalis
+    date: "2026-11-30"
+    url: https://kapitalis.com/tunisie/2026/11/30/beit-al-hikma-un-proces-sans-juge/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      18 novembre 2026, le président sortant de Beït al-Hikma, Mahmoud Ben
+      Romdhane, et le directeur de son département des sciences humaines,
+      Abdelhamid Hénia, ont adressé aux académiciens un réquisitoire contre la
+      présidente que leurs pairs venaient d'élire.
+    note: >-
+      The seed, read in full. An opinion tribune, signed by a professor emeritus
+      of history who states his sympathy with Bahri and says he does not judge
+      the substance. It gives the sending date, the two signatories, the length
+      of 13 pages, and the words the report is said to use ("faussaire",
+      "faux et usage de faux", "auto-plagiat", "Source ChatGPT"). It says the
+      report examines a 1990 thesis and articles of 1993, 1997 and 2003, that
+      the CV was on the academy's own website, that her candidature was received
+      and validated under Ben Romdhane, that the authors announce "un travail en
+      cours" on her other writings, and that no assembly, commission, university
+      or court had been seized. It gives no election date, no vote count, no
+      copy of the report, no reference number and no reply from Bahri.
+
+  - id: beitalhikma-ag-electorale-2026-03-14
+    title: "Assemblée générale élective - 14 mars 2026"
+    publisher: Beït al-Hikma
+    date: "2026-03-14"
+    url: https://www.beitalhikma.tn/fr/assemblee-generale-elective-14-mars-2026/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      L'Académie tunisienne des sciences, des lettres et des arts Beït al-Hikma a
+      tenu, le samedi 14 mars 2026, une assemblée générale élective. À cette
+      occasion, les membres de l'Académie ont procédé à l'élection de la
+      professeure Raja Yassine Bahri à la présidence de l'institution, en tant
+      que nouvelle présidente de Beït al-Hikma.
+    note: >-
+      The academy's own record, read in full. It gives the four candidacies and
+      their votes: Raja Yassine Bahri 25, Moncef Ben Abdeljalil 22, Khaled
+      Ghedira 17, Hafedh Abdelmalek 3, with a minute of silence for Sadok
+      Belaïd. The page displays 23 February 2026, a month before the assembly it
+      describes, which reads as a content-management date rather than a
+      publication date. It carries no statement on any dispute.
+
+  - id: beitalhikma-ag-electorale-ar-2026-03-14
+    title: "جلسة عامّة انتخابيّة 14 مارس 2026"
+    publisher: Beït al-Hikma
+    date: "2026-03-14"
+    url: https://www.beitalhikma.tn/%D8%AC%D9%84%D8%B3%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-14-%D9%85%D8%A7%D8%B1%D8%B3-2026/
+    tier: 2
+    lang: ar
+    excerpt: >-
+      عقد المجمع التونسي للعلوم والآداب والفنون "بيت الحكمة" يوم السبت 14مارس
+      2026 جلسة عامّة انتخابيّة، أفضت إلى انتخاب الأستاذة رجاء ياسين بحري
+      رئيسة جديدة لأكاديميّة "بيت الحكمة".
+    note: >-
+      Arabic counterpart of the same record, read in full. Same four candidates
+      and the same counts (25, 22, 17, 3). Gives the Arabic spelling رجاء ياسين
+      بحري, which the Arabic outlets keep.
+
+  - id: beitalhikma-presidents
+    title: "Les Présidents de l'Académie"
+    publisher: Beït al-Hikma
+    date: "2026-11-30"
+    url: https://www.beitalhikma.tn/fr/les-presidents-de-lacademie/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      La présidente actuelle : Pr Raja Yassine Bahri. Pr Mahmoud Ben Romdhane
+      (2021-2026).
+    note: >-
+      The academy's list of presidents, read as an excerpt through the search
+      index on 30 November 2026. It gives Bahri as current and Ben Romdhane as
+      2021-2026, then Abdelmajid Charfi 2016-2021, Hichem Djaït 2012-2015 and
+      Abdelwaheb Bouhdiba 1995-2011. It gives years only, not taking-office
+      dates.
+
+  - id: lapresse-bahri-election-2026-03-14
+    title: "Raja Yassine Bahri, première femme élue à la tête de l'Académie Beït al-Hikma"
+    publisher: La Presse de Tunisie
+    date: "2026-03-14"
+    url: https://www.lapresse.tn/2026/03/14/raja-yassine-bahri-premiere-femme-elue-a-la-tete-de-lacademie-beit-al-hikma/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La professeure Raja Yassine Bahri a été élue samedi présidente de
+      l'Académie tunisienne des sciences, des lettres et des arts, Beït al-Hikma,
+      devenant la première femme à diriger cette institution académique
+      tunisienne depuis sa création en 1983.
+    note: >-
+      Read as an excerpt through the search index; the article page itself
+      returned a transport error on 30 November 2026. It gives the same four
+      counts as the academy, dates the election to Saturday 14 March 2026 at the
+      academy's seat in Carthage Hannibal, says Ben Romdhane's mandate ends on
+      14 June 2026, and says this is the third election to the presidency since
+      the mode was introduced in 2015, earlier presidents having been designated
+      by decree.
+
+  - id: bn-bahri-election-2026-03-14
+    title: "Raja Yassine Bahri élue présidente de Beït el Hikma : une première dans le monde arabe et islamique"
+    publisher: Business News
+    date: "2026-03-14"
+    url: https://businessnews.com.tn/2026/03/14/raja-yassine-bahri-elue-presidente-de-beit-el-hikma-une-premiere-dans-le-monde-arabe-et-islamique/1392164/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'académicienne et la directrice du Département des lettres, Raja Yassine
+      Bahri, a été élue, samedi 14 mars 2026, présidente de Beït el Hikma,
+      devenant ainsi la première femme dans le monde arabe et islamique à
+      accéder à cette prestigieuse responsabilité académique.
+    note: >-
+      Read as an excerpt; the article is marked subscriber-only. Gives the
+      department she directed and the claim of a first in the Arab and Islamic
+      world, and says the news was announced by Hamadi Ben Jaballah on his
+      Facebook page. No vote count.
+
+  - id: jomhouria-bahri-election-2026-03-14
+    title: "الأكاديمية والباحثة رجاء ياسين بحري على رأس بيت الحكمة"
+    publisher: Al Jomhouria
+    date: "2026-03-14"
+    url: https://www.jomhouria.com/art173470_%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9%20%D8%B1%D8%AC%D8%A7%D8%A1%20%D9%8A%D8%A7%D8%B3%D9%8A%D9%86%20%D8%A8%D8%AD%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%B1%D8%A3%D8%B3%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تم اليوم السبت 14 مارس الجاري انتخاب الأكاديمية والباحثة رجاء ياسين بحري
+      على رأس المجمع التونسي للعلوم والآداب والفنون "بيت الحكمة" خلفا للأستاذ
+      محمود بن رمضان.
+    note: >-
+      Read as an excerpt. Confirms the date and that she had directed the letters
+      department inside the academy. No vote count. Published at 16:59 on the
+      day of the election.
+
+  - id: wmc-decree-136-2026-07-03
+    title: "Beït al-Hikma : Le décret de nomination de la présidente Raja Yassine Bahri publié au JORT"
+    publisher: Webmanagercenter
+    date: "2026-07-03"
+    url: https://www.webmanagercenter.com/2026/07/03/569630/beit-al-hikma-le-decret-de-nomination-de-la-presidente-raja-yassine-bahri-publie-au-jort/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      En vertu du décret n° 136 de l'année 2026, daté du 1er juillet 2026 paru au
+      Journal officiel de la République tunisienne (JORT) et émanant de la
+      Présidence du Gouvernement, Mme Raja Yassine Bahri est officiellement
+      nommée à la tête de cette prestigieuse institution culturelle et
+      scientifique tunisienne, située à Carthage Hannibal dans la banlieue de
+      Tunis.
+    note: >-
+      Read in full, credited "WMC avec TAP". Gives the decree number, its date
+      and the issuing authority, and says it confirms the election of 14 March
+      2026 and that Ben Romdhane's mandate ended in mid-June. The gazette page
+      itself was not read.
+
+  - id: leconomiste-bahri-decree-2026-07-04
+    title: "Raja Yassine nommée présidente de Beït Al-Hikma par décret"
+    publisher: L'Economiste Maghrebin
+    date: "2026-07-04"
+    url: https://www.leconomistemaghrebin.com/2026/07/04/raja-yassine-nommee-presidente-de-beit-al%e2%80%91hikma-par-decret/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le décret n°136 de 2026, publié au JORT le 1er juillet, confirme la
+      nomination de Raja Yassine à la présidence de l'Académie des sciences, des
+      lettres et des arts « Beït Al-Hikma », validant ainsi l'élection qui
+      s'était tenue le 14 mars dernier.
+    note: >-
+      Read in full, credited to Nadia Dejoui. A second outlet quoting the same
+      decree and the same election date.
+
+  - id: leaders-bahri-fonctions-2026-07-06
+    title: "Pr Raja Bahri Yassine prend ses fonctions à la tête de Beït al-Hikma"
+    publisher: Leaders
+    date: "2026-07-06"
+    url: https://www.leaders.com.tn/article/38227-pr-raja-bahri-yassine-prend-ses-fonctions-a-la-tete-de-beit-al-hikma
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La professeure Raja Bahri Yassine, spécialiste en civilisation espagnole,
+      entamera ce mardi 7 juillet ses fonctions de présidente de l'Académie
+      tunisienne des sciences, des lettres et des arts, Beït al-Hikma, pour un
+      mandat de cinq ans.
+    note: >-
+      Read in full. Gives a five-year mandate, membership of the academy since
+      2012, a doctorate in Spanish civilisation in 1990 and an habilitation in
+      2004, and direction of the Spanish department at La Manouba from 1995 to
+      2005. It puts the start of her functions on 7 July 2026, where La Presse
+      puts it on 2 July, and gives Ben Romdhane's tenure as 2019-2026, where the
+      academy's list gives 2021-2026.
+
+  - id: lapresse-bahri-investiture-2026-09-28
+    title: "Conférence inaugurale dédiée à l'éco-innovation : Une ère nouvelle pour Beït al-Hikma"
+    publisher: La Presse de Tunisie
+    date: "2026-09-28"
+    url: https://www.lapresse.tn/2026/09/28/conference-inaugurale-dediee-a-leco-innovation-une-ere-nouvelle-pour-beit-al-hikma/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Élue en mars dernier pour succéder au professeur Mahmoud Ben Romdhane, Raja
+      Yassine Bahri a officiellement pris ses fonctions le 2 juillet 2026, suite
+      à la publication du décret n° 136 au Journal officiel.
+    note: >-
+      Read as an excerpt, credited to Samir Dridi. The source for the 2 July
+      start of her functions. It reports her inaugural lecture of Saturday
+      26 September 2026, where she said the academy does not belong to a small
+      group but to all its members, and announced a roadmap and the relaunch of
+      the Tunisian encyclopedia. Written before the 18 November report and
+      carries no hint of a dispute.
+
+  - id: assabah-bahri-decree-2026-07-03
+    title: "بأمر من الرائد الرسمي.. تعيين رجاء ياسين البحري رئيسة لـ\"بيت الحكمة\""
+    publisher: Assabah News
+    date: "2026-07-03"
+    url: https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/149638-%d8%a8%d8%a3%d9%85%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b1%d8%b3%d9%85%d9%8a-%d8%aa%d8%b9%d9%8a%d9%8a%d9%86-%d8%b1%d8%ac%d8%a7%d8%a1-%d9%8a%d8%a7%d8%b3%d9%8a%d9%86/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      صدر بالرائد الرسمي للجمهورية التونسية الأمر عدد 136 لسنة 2026 المؤرخ في غرة
+      جويلية 2026، والقاضي بتعيين الأستاذة رجاء ياسين البحري رئيسة للأكاديمية
+      التونسية للعلوم والآداب والفنون "بيت الحكمة"، وفق ما أعلنته المؤسسة، اليوم
+      الخميس، عبر صفحاتها الرسمية على مواقع التواصل الاجتماعي.
+    note: >-
+      Read as an excerpt. Third outlet quoting decree 136. Adds that the academy
+      closed its 2025-2026 academic year on 11 June 2026 and that Ben Romdhane's
+      functions ended in mid-June.
+
+  - id: flashradio-beit-hikma-copy-2026-11-30
+    title: "Beït al-Hikma | Un procès sans juge"
+    publisher: Flash Radio
+    date: "2026-11-30"
+    url: https://flashradio.live/actualites/beit-al-hikma-un-proces-sans-juge
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le 18 novembre 2026, Mahmoud Ben Romdhane et Abdelhamid Hénia, anciens
+      présidents de Beït al-Hikma, ont lancé un réquisitoire de 13 pages contre
+      Raja Yassine Bahri, élue présidente de l'Académie Tunisienne.
+    note: >-
+      Read in full. A rewrite of the tribune that repeats its 18 November date
+      and its 13 pages while adding two errors: it calls both men former
+      presidents, where Hénia directs a department, and it says the institution
+      was founded in 1962, where the academy's own record and every outlet read
+      give 1983. It is not a second witness for the report.
+
+events:
+  - id: ev-afdb-monastir-nord-wastewater-approval-2026-11-25
+    date: "2026-11-25"
+    title_en: "AfDB board approves a EUR 71 million loan for the Monastir-Nord wastewater treatment complex"
+    title_fr: "Le conseil d'administration de la BAD approuve un pret de 71 millions d'euros pour le complexe epuratoire de Monastir-Nord"
+    category: economic
+    subcategory: infrastructure
+    location: [gov-monastir]
+    actors: []
+    institutions: [afdb, onas]
+    causes: []
+    consequences: []
+    summary: >-
+      The Board of Directors of the African Development Bank Group approved on
+      25 November 2026, meeting in Abidjan, a EUR 71 million loan to Tunisia for
+      the North Monastir Wastewater Treatment Complex (Projet du Complexe
+      Epuratoire de Monastir Nord, PCEM, project reference P-TN-EBA-002), the
+      Bank announced on 27 November 2026. The Bank puts the total project cost at
+      EUR 97.91 million. Its financing plan, as the Bank gives it, is the EUR 71
+      million Bank loan, a EUR 17 million loan and a EUR 1.2 million grant from
+      the Rome Process/Mattei Plan Financing Facility (RPFF), and EUR 8.71
+      million from the Office National de l'Assainissement (ONAS), which
+      implements the project. The four components add to EUR 97.91 million
+      exactly. African Manager converts the EUR 71 million to about 236 million
+      dinars, the EUR 17 million to about 56.5 million, the EUR 1.2 million to
+      about 3.99 million, the ONAS share to about 28.9 million and the total to
+      about 325.4 million dinars, at a rate it does not state (about 3.32 dinars
+      to the euro by arithmetic). The project is two separate plants: 13,200
+      cubic metres a day for domestic wastewater and 6,000 cubic metres a day
+      for industrial effluent, in particular from the Monastir industrial and
+      technology park. The Bank says the new facilities replace, among others,
+      the ageing Sayada plant; African Manager and Business News say the Sahline
+      plant. The complex is to serve about 80,000 residents of northern Monastir,
+      supply treated water for about 70 hectares of farmland and at least six
+      industrial establishments (Business News says at least ten), and include
+      about 3.6 MWp of solar photovoltaic capacity covering nearly 30 per cent of
+      its electricity needs. The Bank expects about 1,000 temporary jobs during
+      construction, 50 permanent direct jobs in operation and maintenance, and
+      training for 500 ONAS managers and technicians. It places the project under
+      Tunisia's 2026-2030 national development plan, the Water 2050 strategy and
+      the Bank's 2024-2029 country strategy. The release quotes Malinne Blomberg,
+      the Bank's Deputy Director-General for North Africa and country manager for
+      Tunisia. No loan agreement, signature, loan term or JORT ratification law
+      is reported. Webdo, working from the same release, says contractual
+      procedures, resource mobilisation and works procurement remain.
+    confidence: A
+    basis: documented
+    verification: verified
+    reasoning: >-
+      The graph files signed financing agreements in data/agreements.yaml, and
+      there is no signature here. The Bank announces a board approval, Webdo says
+      the contractual steps remain, and no signatory, loan terms or JORT law was
+      found, so an agreement record would assert an instrument no source shows.
+      A signed loan agreement, when it comes, is a separate agreement record.
+      The grade is A because the Bank's own release was read in English and in
+      French, with the Bank's project page giving the project name and reference
+      P-TN-EBA-002 and an ONAS procurement notice confirming that ONAS holds an
+      RPFF financing agreement for the technical assistance. No board resolution,
+      minutes, appraisal report or signed loan document was retrieved, so A rests
+      on the Bank's public record of its own decision, as with
+      agr-tunisia-afdb-sonede-gct-2026, and the summary says as much. The
+      Tunisian texts are relays: Tunisie Numerique follows the French release
+      closely, African Manager and Business News follow it for the figures, and
+      Webdo paraphrases it. They corroborate circulation, not content
+      independently, which is why they are not what lifts the grade. The
+      financing components sum exactly to the total, which is an internal
+      consistency check, not independent confirmation. The EUR 17 million is
+      attributed to the RPFF together with the EUR 1.2 million grant; the release
+      names no other lender, so the second lender the seed leaves unnamed is the
+      facility, not a separate bank. The RPFF page describes a multi-donor fund
+      administered by the Bank and supported by Italy (foreign ministry,
+      environment and energy transition ministry, and Cassa Depositi e Prestiti
+      as manager of the Italian Climate Fund), the United Arab Emirates and
+      Denmark, but neither the release nor the page says which contributor
+      provides this loan, and this record does not allocate it. The six against
+      ten count and Sayada against Sahline are left open in disputes rather than
+      reconciled. gov-monastir exists. There is no place record for Monastir
+      city, Sayada or Sahline, no institution record for the RPFF, for the
+      environment ministry under which ONAS's notice is issued, or for the
+      Monastir industrial and technology park, and no person record for
+      Blomberg; they are named in prose and no id is invented.
+    falsifiable_by: >-
+      The Bank's board resolution or minutes for 25 November 2026, the appraisal
+      report, the signed loan agreement, or a JORT law approving the loan would
+      confirm or correct the date, the amount, the tenor and the co-financiers. A
+      project financing plan in the environmental and social impact study or the
+      stakeholder plan would settle the EUR 17 million attribution and the
+      precise financing shares. An ONAS or environment ministry statement naming
+      the plants replaced, or the project's technical documents, would settle
+      Sayada against Sahline and six against ten.
+    disputes:
+      - claim: >-
+          The new complex replaces the ageing Sahline wastewater treatment
+          plant.
+        held_by: >-
+          African Manager (29 November 2026) and Business News (29 November
+          2026).
+        source: am-bad-monastir-nord-2026-11-29
+        assessment: >-
+          The Bank's release, in both language editions, names the ageing Sayada
+          plant and qualifies the replacement with "among others", so more than
+          one plant may be replaced but Sahline is not named. The two Tunisian
+          texts may be using a district or old name for the same works, or may be
+          wrong. The difference is not reconciled here. The environmental impact
+          study, the ONAS project page or a site document would settle it.
+        status: open
+      - claim: >-
+          Treated water from the complex will supply at least ten industrial
+          establishments.
+        held_by: Business News (29 November 2026).
+        source: businessnews-bad-monastir-2026-11-29
+        assessment: >-
+          The Bank's release and African Manager both say at least six. The
+          record carries six as the Bank's figure and ten as Business News's
+          alone, since Business News gives no source for the higher count and no
+          other text repeats it.
+        status: open
+      - claim: >-
+          The event's location is gov-monastir, the project site, although the
+          board sat in Abidjan.
+        held_by: This research pass, recording a modelling choice rather than a
+          sourced venue.
+        source: afdb-fr-tunisia-monastir-nord-2026-11-27
+        assessment: >-
+          The French release says the board granted the loan on 25 November 2026
+          in Abidjan, and the Bank's seat is in Abidjan. The graph has no place
+          record for Abidjan or for Monastir city, so the event is attached to
+          the governorate where the works will be built and the summary states
+          the meeting place. A board resolution or the Bank's board calendar
+          would confirm the venue.
+        status: open
+    sources:
+      - afdb-tunisia-monastir-nord-2026-11-27
+      - afdb-fr-tunisia-monastir-nord-2026-11-27
+      - afdb-pcem-project-doc-2026-06-25
+      - onas-ami-p04-2026
+      - afdb-rpff-facility-page
+      - am-bad-monastir-nord-2026-11-29
+      - tn-bad-monastir-nord-2026-11-29
+      - businessnews-bad-monastir-2026-11-29
+      - webdo-monastir-nord-2026-11-27
+  - id: ev-sfax-marche-2026-11-29
+    date: "2026-11-29"
+    title_en: "Sfax march demands work, freedom and national dignity at the call of the regional coordination framework"
+    title_fr: "Une marche à Sfax réclame le travail, la liberté et la dignité nationale à l'appel de la coordination régionale"
+    title_ar: "مسيرة بصفاقس تطالب بالشغل والحرية والكرامة الوطنية بدعوة من الإطار التنسيقي الجهوي"
+    category: protest
+    subcategory: regional-march
+    location:
+      - gov-sfax
+    actors: []
+    institutions:
+      - ugtt
+      - ltdh
+      - snjt
+      - atfd
+      - uget
+      - onat
+    causes: []
+    consequences: []
+    summary: >-
+      A popular march took place in Sfax on Sunday 29 November 2026 under the
+      slogan "work, freedom, national dignity" (شغل، حرية، كرامة وطنية;
+      "Travail, liberté, dignité nationale"), called by the Sfax regional
+      coordination framework (الإطار التنسيقي الجهوي بصفاقس, rendered by
+      Business News as "Instance de coordination régionale"), per Nawaat,
+      Business News, Babnet and Al Jazeera Net. Business News places the
+      gathering from 10h30 in front of the Sfax municipality building and says
+      the participants walked through the city's streets; no source gives a
+      route beyond the starting point or an end point. The framework was
+      constituted on 5 November 2026, in the extension of the national
+      coordination initiative carried by the UGTT, ONAT and LTDH, per the joint
+      communiqué of 17 November 2026 as relayed by Business News, which lists
+      six structures: the Sfax regional labour union, the Sfax-Nord and
+      Sfax-Sud sections of the LTDH, the Sfax section of the ATFD, the
+      Sfax-Sidi Bouzid section of the SNJT and the UGET. On the day, Al Jazeera
+      names the UGTT, ONAT, LTDH and SNJT as taking part alongside other civil
+      associations; Nawaat names only the framework. No source read gives a
+      crowd figure: Al Jazeera calls the march large (حاشدة) and Business News
+      writes "plusieurs manifestants". The demands as reported were the rise in
+      prices, unemployment, the deterioration of public services, the defence
+      of freedoms, the protection of union, journalistic and associative work
+      and an end to the restrictions on civil-society actors; for the region,
+      the stalled cité sportive, Taparura, the light metro, the digital library,
+      the Skhira port, the environmental crisis and the deterioration of
+      infrastructure. Mohamed Abbas, secretary general of the Sfax regional
+      labour union, told Diwan FM, as relayed by Babnet, that the march was the
+      beginning of a series of movements to come, that it coincided with the
+      International Day of Solidarity with the Palestinian People, and that
+      Sfax had suffered decades of stalled projects and a catastrophic
+      environmental situation since late 2021. Al Jazeera quotes him on five
+      years he called barren, on false promises and on the marginalisation of
+      youth and of industry and agriculture, and quotes a second speaker,
+      حمة حمادي, described as a member of the LTDH, saying the framework
+      demanded that the restrictions file be addressed and held the governing
+      system politically and morally responsible for the situation. Al Jazeera
+      adds that the authorities deny the accusations and affirm the
+      independence of the judiciary. No source read reports a police response,
+      an arrest, an injury or a ban. Nawaat and Babnet place the march in a
+      series of protest movements, and a Manouba regional march was held on
+      18 November 2026 at the call of the Manouba framework under the same
+      slogan, which Business News reports as a separate regional initiative
+      with common concerns. The 17 October 2026 march in Tunis
+      (ev-march-17-october-2026) was the first march of the same national
+      framework. The regional framework has no graph id, so only its component
+      institutions are cited; Mohamed Abbas has no person record.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Nawaat (29 November 2026) for the march, the slogan and the caller;
+      Business News (29 November 2026) for the 10h30 start in front of the Sfax
+      municipality, the slogan in French and the national initiative framing;
+      Babnet (29 November 2026) for Mohamed Abbas's statement to Diwan FM and
+      the series of movements; Al Jazeera Net (29 November 2026) for the
+      participation of the UGTT, ONAT, LTDH and SNJT, the description of the
+      march as large, the two speakers and the authorities' denial; Business
+      News (18 November 2026) for the 5 November constitution of the framework,
+      its six structures and the 17 November call communiqué.
+    reasoning: >-
+      Three separately written accounts by named reporters, plus the seed,
+      carry the date, the city, the slogan, the caller and the shape of the
+      demands, which is what raises the event to B. It does not reach A: no
+      communiqué of the framework for the march itself, no governorate,
+      interior ministry or police statement and no organiser or police crowd
+      estimate was retrieved, and the 17 November call communiqué is known only
+      through Business News. The four accounts are not four witnesses to every
+      detail. Babnet's political content is one interview relayed from Diwan FM,
+      so the series-of-movements statement, the Palestinian-solidarity
+      coincidence and the "since late 2021" environmental framing are read as
+      the union secretary general's account, not as the record's findings. Al
+      Jazeera and Business News agree on the caller and the national-initiative
+      framing but may draw on the same communiqué for the list of participating
+      organisations; Al Jazeera names four bodies where Business News lists six
+      structures, and the difference is kept rather than resolved by assuming a
+      single list. No number is recorded: "حاشدة" and "plusieurs manifestants"
+      are descriptions, not counts. The event carries no decision, no
+      consequence and no continuity claim beyond what Nawaat and Babnet say
+      about a series, and the Manouba march is recorded as a separate regional
+      initiative on Business News's own reading.
+    falsifiable_by: >-
+      A communiqué or follow-up statement of the Sfax regional coordination
+      framework, a governorate, interior ministry or police statement, or
+      video of the route would confirm or correct the date, the caller's
+      composition, the route and any police response. An organiser or police
+      crowd estimate would add the figure this record does not carry. A
+      correction showing that the march was called by the national framework
+      and not a regional one, or that ONAT did not take part, would change the
+      institutions cited.
+    disputes:
+      - claim: "The 29 November 2026 Sfax march was held under the slogan 'Pour une autre Tunisie possible'."
+        held_by: "Business News (18 November 2026), reporting the 17 November call communiqué"
+        source: bn-sfax-marche-announcement-2026-11-18
+        assessment: >-
+          Not adopted as the march's slogan. "Pour une autre Tunisie possible"
+          is the heading of the call communiqué of 17 November 2026; the two
+          accounts written on 29 November, Nawaat in Arabic and Business News in
+          French, give "work, freedom, national dignity" as the slogan raised,
+          and Business News's own report of the march ends by placing it within
+          the call to build "une autre Tunisie possible", which reads as both
+          texts coexisting rather than as a contradiction. The record uses the
+          raised slogan and keeps the call heading in the summary.
+        status: open
+    sources:
+      - nawaat-sfax-marche-2026-11-29
+      - bn-sfax-marche-2026-11-29
+      - babnet-sfax-marche-2026-11-29
+      - aljazeera-sfax-marche-2026-11-29
+      - bn-sfax-marche-announcement-2026-11-18
+
+notes:
+  - >-
+    Note, not a record: the joint plenary opened on Monday 30 November 2026 and the
+    general debate ran; neither chamber is reported to have voted that day. The
+    ARP's own page gives the agenda and no result. TAP's 10:32 report says the
+    chambers began discussing the provisions and voting on them, which is the
+    programme set out in that agenda, not an outcome. The national radio's 13:16
+    report describes what deputies argued about and records no vote. African
+    Manager's two pieces of the day report the opening and deputies debating
+    chapter by chapter, with one deputy speaking on the sidelines of a sitting
+    "tenue ce lundi 30 novembre 2026". Webdo's piece was filed at 09:48, before the
+    sitting. The committee vice-president expected the plenary to run about six days
+    (Mosaique FM, 25 November 2026), and the bureau's 27 November calendar set no
+    date for the final vote. A record is warranted when a chamber records a vote,
+    with its date and the count if a source states one; on 30 November the honest
+    shape is this note. The committee adoption of 25 November therefore stays the
+    latest PLF 2027 event (ev-arp-cnrd-plf-2027-committee-adoption-2026-11-25), and
+    it is not duplicated here.
+
+  - >-
+    Two perimeters, two deficits, both kept visible. 82,402 MD is the global volume:
+    68,895 MD of budget spending plus 13,307 MD of principal debt repayment plus 200
+    MD of net treasury loans and advances (Webdo, 9 November 2026, working from the
+    budget documents). 14,615 MD is revenue of 54,280 MD against spending of 68,895
+    MD, and that is the deficit on the budget perimeter (Webdo 30 November, La
+    Presse 25 November, TAP). 11,593 MD, or 6.3 per cent of GDP "hors dons et
+    confiscations", is the figure African Manager attributes on 30 November to the
+    joint committee's report. No source read reconciles 11,593 with 14,615: the gap
+    is 3,022 MD, and a deficit measured hors dons et confiscations should be larger
+    than one that counts them, not smaller, so that label alone cannot explain the
+    difference. The borrowing split differs too. African Manager's committee figures
+    give 4,269 MD external at 16.5 per cent and 21,595 MD domestic at 83.5 per cent
+    of a 25,864 MD borrowing total, plus 1,125 MD of other treasury resources, which
+    sums to 26,989 MD. The figures Webdo, La Presse and TAP carry give 6,877 MD
+    external, 19,845 MD domestic and 1,400 MD other, which sums exactly to 28,122
+    MD. Both sets are kept as their sources' claims; neither is chosen over the
+    other, and no source read explains which table is which.
+
+  - >-
+    The spending breakdown in African Manager's 30 November piece cannot be used as
+    a partition: it gives 27,349 MD of remuneration, 22,437 MD of operating
+    spending, 6,971 MD of investment and 22,437 MD of intervention spending, which
+    repeats one figure and sums to 79,194 MD against the 68,895 MD the same article
+    states. Read as a typo for the intervention line it would leave about 12,138 MD
+    for intervention, but nothing read confirms that, so no figure is substituted.
+
+  - >-
+    The hour is reported twice. The ARP page's date field reads 2026-11-30
+    09:00:00 with 10:00 beside it; the agenda text says ten in the morning; and
+    TeraFinances, Business News, Radio Nationale, Al Hayet and African Manager all
+    give 10:00. Webdo on 27 November, reading the same site, says the calendar fixes
+    9 heures. A future record should say 10:00 and note the 09:00 field.
+
+  - >-
+    The amended text is 79 or 80 articles depending on how the added articles are
+    counted: 70 in the government text, four rejected (articles 24, 49, 50 and 63)
+    and thirteen or fourteen added. La Presse and Webdo say thirteen; TeraFinances,
+    Tunisie Numérique and Radio Express FM say fourteen, after a first tally of
+    thirteen on the morning of 25 November; African Manager on 30 November says the
+    committees adopted a version with 80 articles, which implies fourteen. No
+    consolidated text was read, so the count stays open and no figure is fixed here.
+
+  - >-
+    Not established by anything read: any ARP vote on 30 November and its count; the
+    day the ARP finishes; the date of the CNRD stage; whether articles 49 and 50,
+    rejected in committee, were reintroduced in plenary, which the photovoltaic
+    chamber asked for on 27 November and which TeraFinances said was possible; and
+    any plenary record or JORT text. No graph id is missing for a future record:
+    brahim-bouderbala, imed-derbali, michkat-khaldi, legislature, cnrd and
+    ministry-finance all exist in data/people.yaml and data/institutions.yaml.
+  - >-
+    Note, not a record: Beït al-Hikma, the Tunisian Academy of Sciences, Letters
+    and Arts, elected Raja Yassine Bahri president on 14 March 2026 with 25 votes,
+    defeating Moncef Ben Abdeljalil (22), Khaled Ghedira (17) and Hafedh
+    Abdelmalek (3), per the academy's own page and La Presse; decree 136 of
+    1 July 2026, published in the JORT, formalised the appointment. On
+    18 November 2026 the outgoing president Mahmoud Ben Romdhane and the director
+    of the humanities department, Abdelhamid Henia, circulated a 13-page report
+    accusing her of plagiarism and fraud, per a Kapitalis tribune of 30 November
+    2026 by Abdelhamid Largueche. The tribune is an opinion piece by a professor
+    emeritus who sides with Bahri, gives no election date and is the only account
+    read for the charge sheet; Flash Radio repeats it but calls both signatories
+    former presidents and dates the academy to 1962, so it is a rewrite with
+    errors, not a second witness. No news outlet, academy statement or government
+    statement carrying the report was found, and no response by Bahri. The
+    academy has no institution record and the InstitutionType enum has no academy
+    value, so the election would need a person record, an institution record and a
+    vocabulary decision; the charge sheet is not a record until a news source or
+    the academy itself carries the report.
+  - >-
+    Note, not a record: no board resolution, minutes, appraisal report or signed
+    loan agreement was retrieved for the AfDB approval. The event is the board's
+    decision as the Bank's own release records it, not an agreement; Webdo says
+    contractual procedures, resource mobilisation and works procurement remain. A
+    signed loan agreement, when it comes, is a separate agreement record.
+  - >-
+    Note, not a record: no crowd figure, route beyond the 10h30 start in front of
+    the Sfax municipality, end point or police response was found for the Sfax
+    march. Al Jazeera calls it large (حاشدة) and Business News writes "plusieurs
+    manifestants"; those are descriptions, not counts. The 17 November call
+    communique was not retrieved; Business News's account of it is the only source
+    for the framework's six structures.

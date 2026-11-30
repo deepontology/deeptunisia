@@ -1,0 +1,306 @@
+# research-0096-plf-plenary: the joint ARP-CNRD plenary on the 2027 finance bill
+#
+# Mission: the joint plenary of the Assembly of the Representatives of the People
+#   (ARP) and the National Council of Regions and Districts (CNRD) on the 2027
+#   finance bill (PLF 2027), opened at the Bardo on Monday 30 November 2026, and
+#   whether either chamber voted by the end of that day.
+# Sources used, all read on 30 November 2026: the ARP's own meeting page for the
+#   joint plenary (8072, Arabic); African Manager, two pieces of 30 November (the
+#   opening, and the budget figures examined chapter by chapter); the national
+#   radio's report of the day's debate (13:16) and its preview of 27 November;
+#   TAP's opening report (10:32) and its photo gallery item of the same morning;
+#   Webdo, 30 November (filed at 09:48, before the sitting) and 9 November (the
+#   two perimeters of the budget); TeraFinances, 27 November (the ARP bureau's
+#   calendar); WebManagerCenter with TAP, 28 November (the CNRD communiqué).
+#   tap.info.tn refused direct fetches from this host; its two pages were read
+#   through the search index instead, which is said plainly in their notes.
+# Graph check: ev-arp-cnrd-plf-2027-committee-adoption-2026-11-25 is the latest
+#   PLF 2027 event and carries the committee stage. ev-arp-cnrd-budget-2027-
+#   examination-2026-10-21 is the earlier committee calendar. No event exists for
+#   the plenary opening of 9 November or for the session of 30 November. The ids a
+#   future record would need all exist: brahim-bouderbala, imed-derbali,
+#   michkat-khaldi, legislature, cnrd, ministry-finance. Nothing is invented here.
+# Shape of this file: zero records, and that is the finding. The joint plenary
+#   opened on 30 November 2026 and the general debate ran; neither chamber is
+#   reported to have voted that day, so there is no vote to date and no outcome to
+#   grade. A record written today would either restate the committee adoption of
+#   25 November or assert a vote nobody reports. The notes below carry what the
+#   sources settle, the figures that disagree, and what remains open.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plf-2027-plenary-8072-2026-11-30
+    title: جلسـة عـامـة مشتركة بدايـة مـن يـوم الإثنين 30 نوفمبر 2026 للنظر فـي
+      أحكام مشروع قانـون الماليـة لسنــة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-11-30"
+    url: https://www.arp.tn/reunion/details/8072
+    tier: 2
+    lang: ar
+    excerpt: >-
+      يعقد مجلس نواب الشعب جلسة عامة مشتركة للنظر في أحكام مشروع قانون المالية
+      لسنة 2027 بداية من يوم الإثنين 30 نوفمبر 2026 والأيام الموالية، وذلك بداية
+      من الساعة العاشرة صباحا.
+    note: >-
+      The Assembly's own page for the joint plenary, read on 30 November 2026. It
+      records a public sitting of the budget type in the plenary hall on bill
+      2026/063, and an agenda in three parts: general debate opened by the report
+      of the two finance committees and closed by the finance minister's statement
+      and answers; the ARP voting, in a first stage, the mission and
+      special-mission appropriations and the articles in turn and then the text as
+      a whole; and the CNRD voting, in a second stage, the text as adopted by the
+      ARP, articles in turn and then as a whole. It fixes the purpose and the
+      order of the sitting. It carries no attendance, no result and no vote. The
+      page's date field reads 2026-11-30 09:00:00 with 10:00 beside it, while the
+      agenda text says ten in the morning.
+
+  - id: am-plf-2027-plenary-opening-2026-11-30
+    title: "ARP-CNRD: Démarrage de la plénière conjointe du PLF 2027 et au vote"
+    publisher: African Manager
+    date: "2026-11-30"
+    url: https://africanmanager.com/arp-cnrd-demarrage-de-la-seance-pleniere-conjointe-consacree-a-lexamen-du-plf2027-et-au-vote/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les travaux de la séance plénière conjointe ont débuté sous la présidence du
+      président de l'ARP, Brahim Bouderbala et du président du CNRD, Imed Derbali,
+      et en présence de la ministre des Finances, Michket Slama Khaldi.
+    note: >-
+      Read in full, published 30 November 2026. Places the opening at the Palace of
+      the Bardo, names the two presiding officers and the minister, and gives the
+      dates the brief asked for: deposit on 14 October 2026, transmission to the two
+      chambers on 16 October, committee work from 12 to 25 November over ten
+      sittings with hearings and article-by-article discussion, and an amended text
+      of 80 articles. It states that the sitting runs in two stages and describes
+      the ARP vote on the articles, the state budget and then the whole text,
+      followed by the CNRD debate and vote. Written during the sitting: it reports
+      the start, the agenda and the programme, not a result.
+
+  - id: am-plf-2027-plenary-figures-2026-11-30
+    title: Les députés examinent chapitre par chapitre, le PLF 2027
+    publisher: African Manager
+    date: "2026-11-30"
+    url: https://africanmanager.com/les-deputes-examinent-chapitre-par-chapitre-le-plf-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le montant global du projet de budget est estimé à 82 402 millions de dinars
+      (MD), soit une hausse de 3,6 %, équivalant à 2 853 MD, par rapport aux
+      résultats prévisionnels de l'année 2026.
+    note: >-
+      Read in full, 30 November 2026. Gives the figures it attributes to the joint
+      finance committee's report: global budget 82,402 MD, up 3.6 per cent or 2,853
+      MD on the expected 2026 outturn; a state budget deficit, hors dons et
+      confiscations, of 11,593 MD or 6.3 per cent of GDP; external borrowing of
+      4,269 MD at 16.5 per cent of borrowing resources and domestic borrowing of
+      21,595 MD at 83.5 per cent; other treasury resources of 1,125 MD; and spending
+      of 68,895 MD. Its spending breakdown repeats 22,437 MD for both operating and
+      intervention spending and sums to 79,194 MD, above the total it states, so the
+      breakdown is not used as a partition. Single outlet for all of these numbers.
+
+  - id: radionationale-plf-2027-plenary-debate-2026-11-30
+    title: "مناقشة مشروع قانون المالية 2027: نواب يدعون إلى سياسة جبائية عادلة
+      ويطرحون مسألة عدم تفعيل بعض القوانين"
+    publisher: الإذاعة الوطنية التونسية
+    date: "2026-11-30"
+    url: https://www.radionationale.tn/article/6b0d6a1e24f658fa46df7cd2/x
+    tier: 3
+    lang: ar
+    excerpt: >-
+      شرع مجلس نواب الشعب والمجلس الوطني للجهات والأقاليم خلال جلسة عامة مشتركة
+      اليوم الاثنين 30 نوفمبر 2026، في مناقشة أحكام مشروع قانون المالية لسنة 2027
+      والتصويت عليها، بحضور وزيرة المالية مشكاة سلامة الخالدي.
+    note: >-
+      Published 30 November 2026 at 13:16, read in full. The day's report from the
+      national radio's correspondent at the Assembly. Deputies raised laws that were
+      passed and never applied, the car-import scheme for people with disabilities
+      among them; called for a fair tax policy that widens the taxpayer base,
+      resists evasion and draws in the informal market; asked for an assessment of
+      past tax advantages and for a clear account of the articles regularising
+      employment situations; and questioned the deficit and the debt and whether the
+      state can carry them without new burdens on the citizen. It reports debate. It
+      reports no vote, no count and no adjournment.
+
+  - id: tap-plf-2027-plenary-opening-2026-11-30
+    title: "مشروع قانون المالية 2027: انطلاق الجلسة العامة المشتركة لمجلس نواب
+      الشعب والمجلس الوطني للجهات والأقاليم لمناقشة المشروع والتصويت عليه"
+    publisher: وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-11-30"
+    url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-Portal-Economy/20859798-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9
+    tier: 2
+    lang: ar
+    excerpt: >-
+      شرع مجلس نواب الشعب والمجلس الوطني للجهات والأقاليم، اليوم الاثنين، خلال
+      جلسة عامة مشتركة، في مناقشة أحكام مشروع قانون المالية لسنة 2027 والتصويت
+      عليها، وذلك إثر استكمال لجنتي المالية والميزانية بالمجلسين أشغالهما
+    note: >-
+      The state agency's opening report, dated 30 November 2026 at 10:32. Its photo
+      gallery item of the same morning (12:23) describes the sitting as chaired by
+      the ARP president Ibrahim Bouderbala and the CNRD president Imed Derbali, with
+      finance minister Michkat Salama Khaldi and ministry officials present. Both
+      pages say the chambers began discussion and voting, which is the programme.
+      Neither carries a result. tap.info.tn refused direct fetches from this host on
+      30 November 2026, so both were read through the search index rather than
+      retrieved whole; that limits what can be quoted but not the finding, since no
+      vote appears in either.
+
+  - id: webdo-plf-2027-plenary-preview-2026-11-30
+    title: "Budget 2027 : 14,6 milliards de dinars de déficit, le Parlement ouvre
+      le débat"
+    publisher: Webdo
+    date: "2026-11-30"
+    url: https://www.webdo.tn/fr/actualite/national/budget-2027-146-milliards-de-dinars-de-deficit-le-parlement-ouvre-le-debat/407918/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une séance plénière conjointe de l'Assemblée des représentants du peuple (ARP)
+      et du Conseil national des régions et des districts (CNRD) débute ce lundi 30
+      novembre.
+    note: >-
+      Published 30 November 2026 at 09:48, before the sitting opened, read in full.
+      Gives the global volume of 82,402 MD, up 3.6 per cent; revenue of 54,280 MD
+      against spending of 68,895 MD and a deficit of 14,615 MD; a financing need of
+      28,122 MD, with 19,845 MD domestic and 6,877 MD external borrowing and 1.4
+      billion of other treasury resources; payroll of 27,349 MD and 32,557
+      recruitments; and a government text of 70 articles from which four were
+      rejected and thirteen added. It says the two chambers "doivent examiner et
+      voter" the text article by article. Filed before the sitting, it carries no
+      outcome.
+
+  - id: webdo-budget-2027-two-perimeters-2026-11-09
+    title: "82,4 ou 68,9 milliards de dinars ? Comment se décompose le budget 2027
+      de la Tunisie"
+    publisher: Webdo
+    date: "2026-11-09"
+    url: https://www.webdo.tn/fr/actualite/national/824-ou-689-milliards-de-dinars-comment-se-decompose-le-budget-2027-de-la-tunisie/406875/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le projet de budget de l'État pour 2027 affiche deux montants qui peuvent
+      sembler contradictoires : 68,895 milliards de dinars de dépenses budgétaires
+      et 82,402 milliards de volume global. Cet écart de 13,507 milliards s'explique
+      principalement par le remboursement du principal de la dette publique, qui
+      obéit à un traitement comptable distinct.
+    note: >-
+      Read in full, 9 November 2026, reading the budget documents put before the
+      ARP. It sets out the two perimeters and makes them add up: 68,895 MD of budget
+      spending plus 13,307 MD of principal public-debt repayment plus 200 MD of net
+      treasury loans and advances equals 82,402 MD. It states that the deficit is
+      computed on the 68,895 MD perimeter and that debt principal is a treasury
+      financing operation, not a budget expenditure. This is the definition that
+      reconciles the two headline figures, and it is the only source read that does
+      the arithmetic.
+
+  - id: terafinances-plf-2027-calendar-2026-11-27
+    title: "PLF 2027 : l'examen en séance commune débutera le 30 novembre"
+    publisher: TeraFinances
+    date: "2026-11-27"
+    url: https://terafinances.com/plf-2027-lexamen-en-seance-commune-debutera-le-30-novembre-698
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le calendrier officiel publié ce vendredi ne fixe toutefois pas de date
+      précise pour le vote final.
+    note: >-
+      Read in full, published 27 November 2026 at 15:38. Reports the ARP bureau's
+      approval that Friday of the calendar for the second part of the joint
+      sitting: examination begins Monday 30 November at 10:00 and continues on the
+      following days; the ARP votes the mission and special-mission appropriations,
+      then the articles, then the whole text; the CNRD then votes the credits and
+      articles of the text approved by the ARP and then the whole text. It gives the
+      constitutional deadline as 10 December 2026 under article 78 and states that
+      the calendar fixes no date for the final vote. Single finance outlet, hence
+      tier 4, but its account of the calendar agrees with the ARP page and with
+      Business News, Radio Nationale and Al Hayet.
+
+  - id: wmc-tap-cnrd-plf-2027-notice-2026-11-28
+    title: "PLF 2027 : l'ARP et le CNRD entament l'examen du budget le 30 novembre"
+    publisher: WebManagerCenter, avec TAP
+    date: "2026-11-28"
+    url: https://www.webmanagercenter.com/2026/11/28/578188/plf-2027-larp-et-le-cnrd-entament-lexamen-du-budget-le-30-novembre
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une séance plénière commune entre l'Assemblée des représentants du peuple
+      (ARP) et le Conseil national des régions et des districts (CNRD) se tiendra à
+      partir du lundi 30 novembre et les jours suivants pour examiner et adopter le
+      projet de loi de finances 2027, a annoncé vendredi le CNRD.
+    note: >-
+      Read in full, 28 November 2026, credited to TAP. Carries the CNRD bureau's
+      communiqué of Friday 27 November: the first stage examines the text as amended
+      by the two finance committees and has the ARP adopt it, the second examines the
+      text as adopted by the ARP before the CNRD votes. It confirms that the CNRD
+      vote is a later stage of the same joint sitting and gives no date for it. It
+      also records the bureau's decision to send seven written questions to
+      ministries.
+
+notes:
+  - >-
+    Note, not a record: the joint plenary opened on Monday 30 November 2026 and the
+    general debate ran; neither chamber is reported to have voted that day. The
+    ARP's own page gives the agenda and no result. TAP's 10:32 report says the
+    chambers began discussing the provisions and voting on them, which is the
+    programme set out in that agenda, not an outcome. The national radio's 13:16
+    report describes what deputies argued about and records no vote. African
+    Manager's two pieces of the day report the opening and deputies debating
+    chapter by chapter, with one deputy speaking on the sidelines of a sitting
+    "tenue ce lundi 30 novembre 2026". Webdo's piece was filed at 09:48, before the
+    sitting. The committee vice-president expected the plenary to run about six days
+    (Mosaique FM, 25 November 2026), and the bureau's 27 November calendar set no
+    date for the final vote. A record is warranted when a chamber records a vote,
+    with its date and the count if a source states one; on 30 November the honest
+    shape is this note. The committee adoption of 25 November therefore stays the
+    latest PLF 2027 event (ev-arp-cnrd-plf-2027-committee-adoption-2026-11-25), and
+    it is not duplicated here.
+
+  - >-
+    Two perimeters, two deficits, both kept visible. 82,402 MD is the global volume:
+    68,895 MD of budget spending plus 13,307 MD of principal debt repayment plus 200
+    MD of net treasury loans and advances (Webdo, 9 November 2026, working from the
+    budget documents). 14,615 MD is revenue of 54,280 MD against spending of 68,895
+    MD, and that is the deficit on the budget perimeter (Webdo 30 November, La
+    Presse 25 November, TAP). 11,593 MD, or 6.3 per cent of GDP "hors dons et
+    confiscations", is the figure African Manager attributes on 30 November to the
+    joint committee's report. No source read reconciles 11,593 with 14,615: the gap
+    is 3,022 MD, and a deficit measured hors dons et confiscations should be larger
+    than one that counts them, not smaller, so that label alone cannot explain the
+    difference. The borrowing split differs too. African Manager's committee figures
+    give 4,269 MD external at 16.5 per cent and 21,595 MD domestic at 83.5 per cent
+    of a 25,864 MD borrowing total, plus 1,125 MD of other treasury resources, which
+    sums to 26,989 MD. The figures Webdo, La Presse and TAP carry give 6,877 MD
+    external, 19,845 MD domestic and 1,400 MD other, which sums exactly to 28,122
+    MD. Both sets are kept as their sources' claims; neither is chosen over the
+    other, and no source read explains which table is which.
+
+  - >-
+    The spending breakdown in African Manager's 30 November piece cannot be used as
+    a partition: it gives 27,349 MD of remuneration, 22,437 MD of operating
+    spending, 6,971 MD of investment and 22,437 MD of intervention spending, which
+    repeats one figure and sums to 79,194 MD against the 68,895 MD the same article
+    states. Read as a typo for the intervention line it would leave about 12,138 MD
+    for intervention, but nothing read confirms that, so no figure is substituted.
+
+  - >-
+    The hour is reported twice. The ARP page's date field reads 2026-11-30
+    09:00:00 with 10:00 beside it; the agenda text says ten in the morning; and
+    TeraFinances, Business News, Radio Nationale, Al Hayet and African Manager all
+    give 10:00. Webdo on 27 November, reading the same site, says the calendar fixes
+    9 heures. A future record should say 10:00 and note the 09:00 field.
+
+  - >-
+    The amended text is 79 or 80 articles depending on how the added articles are
+    counted: 70 in the government text, four rejected (articles 24, 49, 50 and 63)
+    and thirteen or fourteen added. La Presse and Webdo say thirteen; TeraFinances,
+    Tunisie Numérique and Radio Express FM say fourteen, after a first tally of
+    thirteen on the morning of 25 November; African Manager on 30 November says the
+    committees adopted a version with 80 articles, which implies fourteen. No
+    consolidated text was read, so the count stays open and no figure is fixed here.
+
+  - >-
+    Not established by anything read: any ARP vote on 30 November and its count; the
+    day the ARP finishes; the date of the CNRD stage; whether articles 49 and 50,
+    rejected in committee, were reintroduced in plenary, which the photovoltaic
+    chamber asked for on 27 November and which TeraFinances said was possible; and
+    any plenary record or JORT text. No graph id is missing for a future record:
+    brahim-bouderbala, imed-derbali, michkat-khaldi, legislature, cnrd and
+    ministry-finance all exist in data/people.yaml and data/institutions.yaml.
