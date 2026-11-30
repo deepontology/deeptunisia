@@ -219,12 +219,11 @@ ok('public review labels are role labels, never personal names', badReviewLabels
 const knownNames = ['Aymen Rezgui', 'Chaker Jahmi'];
 const nameLeaks: string[] = [];
 for (const [rel, file] of htmlByPath) {
+	let text = readFileSync(file, 'utf8');
 	// The feed is a third-party news index: its bylines are the outlets' own
-	// credits, not project review metadata. A journalist who shares a name with a
-	// reviewer is not a reviewer-name leak, and the data pages below are still
-	// scanned in full.
-	if (rel === '/feed.html') continue;
-	const text = readFileSync(file, 'utf8');
+	// credits, not project review metadata. Strip only the author span on that
+	// page and keep scanning its titles, outlets and every other page in full.
+	if (rel === '/feed.html') text = text.replace(/<span class="author[^"]*"[^>]*>[\s\S]*?<\/span>/g, '');
 	for (const name of knownNames) if (text.includes(name)) nameLeaks.push(`${rel}: ${name}`);
 }
 for (const file of [join(BUILD, 'dataset.json'), join(BUILD, 'search-index.json'), join(BUILD, 'prose-en.json'), ...walk(join(BUILD, 'e'), (name) => name.endsWith('.json'))]) {
