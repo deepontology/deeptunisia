@@ -31841,3 +31841,321 @@
     returned a transport error from this host. It gives 20, not 23, as the
     figure the minister denied, which is why the event keeps both numbers in
     view instead of choosing one.
+
+# ---------------------------------------------------------------------------
+# Daily sweep 2026-11-30 (data/contrib/daily-2026-11-30.yaml)
+# ---------------------------------------------------------------------------
+
+- id: afdb-tunisia-monastir-nord-2026-11-27
+  title: "Tunisia: African Development Bank commits €71 million to wastewater treatment and reuse in Monastir"
+  publisher: African Development Bank Group
+  date: "2026-11-27"
+  url: https://www.afdb.org/en/news-and-events/press-releases/tunisia-african-development-bank-commits-eu71-98979
+  tier: 2
+  lang: en
+  excerpt: >-
+    On 25 November 2026, the Board of Directors of the African Development Bank
+    Group approved a €71 million loan for a project to build a wastewater
+    treatment complex in the northern part of Monastir, a city on Tunisia's
+    central Mediterranean coast.
+  note: >-
+    The Bank's own release on its own board decision, read in full. It fixes
+    the approval date, the EUR 71 million, the EUR 97.91 million total, the
+    EUR 17 million loan and EUR 1.2 million grant under the Rome
+    Process/Mattei Plan Financing Facility, the EUR 8.71 million ONAS
+    contribution, the two plant capacities, the 80,000 residents, the 70
+    hectares and six industrial enterprises, the 3.6 MWp solar installation,
+    the 1,000 temporary and 50 permanent jobs, and the 500 ONAS staff to be
+    trained. It names no other lender for the EUR 17 million. It says the new
+    facilities replace "among others" the Sayada plant, which leaves room for
+    more than one plant but does not mention Sahline.
+
+- id: afdb-fr-tunisia-monastir-nord-2026-11-27
+  title: "Tunisie : la Banque africaine de développement engage 71 millions d'euros pour le traitement et la réutilisation des eaux usées de Monastir"
+  publisher: African Development Bank Group
+  date: "2026-11-27"
+  url: https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-engage-71-98985
+  tier: 2
+  lang: fr
+  excerpt: >-
+    Le Conseil d'administration du Groupe de la Banque africaine de
+    développement a accordé, le 25 novembre 2026 à Abidjan, un prêt de 71
+    millions d'euros pour le complexe épuratoire de Monastir Nord, en Tunisie.
+  note: >-
+    The Bank's French edition of the same release, read in full. It adds the
+    place of the board meeting, Abidjan, and uses the project name "complexe
+    epuratoire de Monastir Nord". It carries the same figures and the same
+    Sayada attribution. It is the same institutional text as the English
+    release, not an independent witness.
+
+- id: afdb-pcem-project-doc-2026-06-25
+  title: "Tunisie - Projet du Complexe Epuratoire du Monastir Nord (PCEM) - P-TN-EBA-002"
+  publisher: African Development Bank Group
+  date: "2026-06-25"
+  url: https://www.afdb.org/en/documents/tunisie-projet-du-complexe-epuratoire-du-monastir-nord-pcem-p-tn-eba-002
+  tier: 2
+  lang: fr
+  excerpt: >-
+    Le projet du Pôle Épuratoire de Monastir Nord, porté par l'Office National
+    de l'Assainissement (ONAS), vise à améliorer la gestion des eaux usées dans
+    la région de Monastir et à contribuer à la protection de l'environnement et
+    de la santé publique.
+  note: >-
+    The Bank's project document page, dated 25 June 2026, before the board
+    approval. It gives the official French project name, the Promoter ONAS and
+    the reference P-TN-EBA-002, and links the stakeholder plan, the
+    environmental and social impact study and the environmental and social
+    management plan. It does not give a financing plan, an amount or a board
+    date, so it anchors the project identity and not the approval.
+
+- id: onas-ami-p04-2026
+  title: "Avis à manifestation d'intérêt international n° P04/2026, assistance aux marchés des travaux, à la maîtrise d'oeuvre et à l'appui à l'ordonnancement, au pilotage et à la coordination des travaux, PCEM"
+  publisher: Office National de l'Assainissement
+  date: "2026-11-06"
+  url: http://onas.nat.tn/upload/pdf/avis-fr-P04-2026.pdf
+  tier: 2
+  lang: fr
+  excerpt: >-
+    L'Office National de l'Assainissement a eu un accord de financement sur
+    les ressources de la Facilité de Financement du plan MATTEI (RPFF), géré
+    par le Groupe de la Banque Africaine de Développement, afin de couvrir le
+    coût de l'Assistance aux Marchés des Travaux (AMT), à la Maîtrise d'Oeuvre
+    (AT/MO) et à l'appui, à l'Ordonnancement, au Pilotage et à la Coordination
+    (AT/OPC) des travaux, du projet de réalisation de station d'épuration
+    industrielle à dominance textile au Pôle Epuratoire Monastir Nord.
+  note: >-
+    An ONAS procurement notice, read in full as a PDF. The 6 November 2026
+    date is the date the AfDB project file lists the notice under; the notice
+    itself carries the 10 December 2026 submission deadline and no issue date.
+    It settles two things: ONAS holds an RPFF financing agreement for the
+    technical assistance on this project, and the project is the PCEM under
+    P-TN-EBA-002. It gives no loan amount, names no board decision and does not
+    describe the 25 November approval.
+
+- id: afdb-rpff-facility-page
+  title: "Rome Process / Mattei Plan Financing Facility (RPFF)"
+  publisher: African Development Bank Group
+  date: "?"
+  url: https://www.afdb.org/en/topics-and-sectors/initiatives-and-partnerships/rome-process/mattei-plan-financing-facility-rpff
+  tier: 2
+  lang: en
+  excerpt: >-
+    The Rome Process / Mattei Plan Financing Facility (RPFF) is a multi-donor
+    Special Fund established in 2025. The RPFF is supported by the Government
+    of Italy (including contributions from the Ministry of Foreign Affairs, the
+    Ministry of Environment and Energy Transition and Cassa Depositi e
+    Prestiti, acting as Manager of the Italian Climate Fund), the Government of
+    the United Arab Emirates and the Government of Denmark.
+  note: >-
+    The Bank's facility page, read in full. It establishes that the RPFF is a
+    multi-donor fund administered by the Bank and names its contributors and
+    their instruments. Its investment window provides concessional loans to
+    sovereign and sovereign-guaranteed projects co-financed by the Bank, which
+    is the instrument the release's EUR 17 million loan fits. It does not
+    mention the Monastir project and does not allocate the EUR 17 million loan
+    to any contributor. The page carries no publication date, so the date is
+    unknown rather than guessed.
+
+- id: am-bad-monastir-nord-2026-11-29
+  title: "La BAD accorde un prêt de 71 millions d'euros pour la réalisation d'un complexe de traitement des eaux usées à Monastir-Nord"
+  publisher: African Manager
+  date: "2026-11-29"
+  url: https://africanmanager.com/la-bad-accorde-un-pret-de-71-millions-deuros-pour-la-realisation-dun-complexe-de-traitement-des-eaux-usees-a-monastir-nord/
+  tier: 3
+  lang: fr
+  excerpt: >-
+    Le Conseil d'administration du Groupe de la Banque africaine de
+    développement (BAD) a approuvé, le 25 novembre l'octroi à la Tunisie d'un
+    prêt de 71 millions d'euros (environ 236 millions de dinars) pour
+    contribuer au financement d'un projet de réalisation d'un complexe de
+    traitement des eaux usées à Monastir-Nord, dont le coût global est estimé à
+    97,91 millions d'euros (environ 325,4 millions de dinars).
+  note: >-
+    The seed, read in full. It carries the dinar conversions for each
+    component and the total at about 3.32 dinars to the euro, a rate it does
+    not state, and it says the complex replaces the Sahline plant. Its
+    structure, figures and sentences follow the Bank's French release closely
+    and it adds no reporting of its own. It leaves the EUR 17 million lender
+    unnamed, which the Bank's release also does.
+
+- id: tn-bad-monastir-nord-2026-11-29
+  title: "Tunisie : la BAD engage 71 millions d'euros pour le traitement et la réutilisation des eaux usées de Monastir"
+  publisher: Tunisie Numerique
+  date: "2026-11-29"
+  url: https://tunisienumerique.com/tunisie-la-bad-engage-71-millions-deuros-pour-le-traitement-et-la-reutilisation-des-eaux-usees-de-monastir
+  tier: 3
+  lang: fr
+  excerpt: >-
+    D'un coût global de 97,91 millions d'euros, le projet bénéficiera
+    également d'un prêt de 17 millions d'euros et d'un don de 1,2 million
+    d'euros au titre du Mécanisme de financement du Processus de Rome/Plan
+    Mattei.
+  note: >-
+    A close French relay of the Bank's release with the same figures and the
+    Sayada attribution, read in full. It repeats the release's sentence order
+    and wording, so it corroborates circulation, not content, and is not an
+    independent witness.
+
+- id: businessnews-bad-monastir-2026-11-29
+  title: "Monastir : la BAD mobilise 71 millions d'euros pour traiter et valoriser les eaux usées"
+  publisher: Business News
+  date: "2026-11-29"
+  url: https://businessnews.com.tn/2026/11/29/monastir-la-bad-mobilise-71-millions-deuros-pour-traiter-et-valoriser-les-eaux-usees/1431248/
+  tier: 3
+  lang: fr
+  excerpt: >-
+    Ces nouvelles installations devraient remplacer plusieurs infrastructures
+    existantes, dont l'ancienne station d'épuration de Sahline, et contribuer à
+    réduire les rejets polluants dans le milieu naturel.
+  note: >-
+    A Tunisian account by Sarra Hlaoui, marked subscriber-only but readable in
+    full, dated 29 November 2026 at 16:44. It follows the release for the
+    amounts and the two plant capacities, dates the Bank's communique to 27
+    November, and adds two divergences: the replaced plant is Sahline, and
+    treated water is to supply at least ten industrial establishments rather
+    than six. It gives no source for either divergence.
+
+- id: webdo-monastir-nord-2026-11-27
+  title: "Monastir Nord : 71 millions d'euros de la BAD pour accélérer la dépollution et la réutilisation des eaux"
+  publisher: Webdo Tunisie
+  date: "2026-11-27"
+  url: https://webdo.tn/fr/actualite/regions/monastir-nord-71-millions-deuros-de-la-bad-pour-accelerer-la-depollution-et-la-reutilisation-des-eaux/407831
+  tier: 3
+  lang: fr
+  excerpt: >-
+    Il reste toutefois à franchir les étapes nécessaires à sa concrétisation :
+    mise en oeuvre des procédures contractuelles, mobilisation effective des
+    ressources et réalisation des marchés de travaux.
+  note: >-
+    A Tunisian account dated 27 November 2026 at 19:53, the day the decision
+    was made public, read in full. It gives the same amounts and capacities and
+    states that contractual procedures, resource mobilisation and works
+    procurement remain, which is the clearest statement in the sources read
+    that this is an approval and not a signed agreement. It is a paraphrase of
+    the release, not independent reporting.
+
+- id: nawaat-sfax-marche-2026-11-29
+  title: "مسيرة صفاقس رفضا للتطبيع مع الاستبداد والرداءة"
+  publisher: Nawaat
+  date: "2026-11-29"
+  url: https://nawaat.org/2026/11/29/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%b5%d9%81%d8%a7%d9%82%d8%b3-%d8%b1%d9%81%d8%b6%d8%a7-%d9%84%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d8%b9-%d9%85%d8%b9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%a8%d8%af%d8%a7%d8%af/
+  tier: 3
+  lang: ar
+  excerpt: >-
+    شهدت مدينة صفاقس، اليوم الأحد 29 نوفمبر، مسيرة شعبية تحت شعار ”شغل، حرية،
+    كرامة وطنية“، رُفعت خلالها جملة من المطالب الوطنية والجهوية، بدعوة من
+    الإطار التنسيقي الجهوي. وتأتي المسيرة في سياق سلسلة من التحركات الاحتجاجية
+    رفضا لتدهور الأوضاع الاقتصادية والاجتماعية، وتنديدا بسياسات القمع والتضييق
+    على الحقوق والحريات واستهداف مكونات المجتمع المدني.
+  note: >-
+    The seed, read in full. It is a video report whose written text is this one
+    paragraph; the page credits محمد عبّاس and سليم بوخضير as reporters, ملاك
+    بن دخيل for montage, أيمن الرزقي for review and شاكر الجهمي as journalist.
+    It gives the date, the city, the slogan and the caller, places the march in
+    a series of protest movements against economic and social deterioration,
+    repression, restrictions on rights and freedoms and the targeting of
+    civil-society components, and gives no crowd size, no route, no gathering
+    place, no named speaker, no demand beyond "national and regional demands",
+    no police response and no injury.
+
+- id: bn-sfax-marche-2026-11-29
+  title: "Sfax : une marche de protestation contre la dégradation de la situation économique et sociale"
+  publisher: Business News
+  date: "2026-11-29"
+  url: https://businessnews.com.tn/2026/11/29/sfax-une-marche-de-protestation-contre-la-degradation-de-la-situation-economique-et-sociale/1431239/
+  tier: 3
+  lang: fr
+  excerpt: >-
+    Le rassemblement a débuté à 10h30 devant le siège de la municipalité de
+    Sfax, sous le slogan « Travail, liberté, dignité nationale ». Cette
+    mobilisation s'inscrit dans le cadre d'une initiative nationale portée par
+    l'Union générale tunisienne du travail (UGTT), l'Ordre national des avocats
+    de Tunisie et la Ligue tunisienne des droits de l'Homme.
+  note: >-
+    Read in full. Published 29 November 2026 at 12:53, by Sarra Hlaoui. The
+    only account read that gives a start time and a gathering place (10h30,
+    in front of the Sfax municipality building) and says the participants
+    walked through the city's streets; it gives no end point and no route
+    beyond that. It names the caller as the Instance de coordination
+    régionale. It lists the demands (price rises, unemployment, deterioration
+    of public services, defence of freedoms, protection of union,
+    journalistic and associative work, an end to restrictions on civil
+    society) and the regional file (cité sportive, Taparura, light metro,
+    environmental crisis, infrastructure), and says the march was held within
+    the call to build "une autre Tunisie possible". No crowd figure, no police
+    response, no arrest, no injury.
+
+- id: babnet-sfax-marche-2026-11-29
+  title: "صفاقس: مسيرة شعبية ضد التهميش وتعطّل المشاريع.. والاتحاد الجهوي للشغل يعلن عن تحركات جديدة"
+  publisher: Babnet
+  date: "2026-11-29"
+  url: https://www.babnet.net/rttdetail-340747.asp
+  tier: 3
+  lang: ar
+  excerpt: >-
+    أكد الكاتب العام للاتحاد الجهوي للشغل بصفاقس، محمد عباس ، أن المسيرة
+    الشعبية السلمية التي انتظمت اليوم الأحد 29 نوفمبر 2026 ، بدعوة من الإطار
+    التنسيقي الجهوي بصفاقس، تمثل بداية لسلسلة من التحركات التي ستتواصل خلال
+    الفترة القادمة، من خلال تنظيم ندوات وفعاليات في عدة مجالات.
+  note: >-
+    Published Sunday 29 November 2026 at 15:22, read in full. Carries a
+    statement by Mohamed Abbas, secretary general of the Sfax regional labour
+    union, to Diwan FM. Gives the caller's Arabic name (الإطار التنسيقي
+    الجهوي بصفاقس), says the march coincided with the International Day of
+    Solidarity with the Palestinian People, says it opened a series of
+    movements to come (seminars and events in several fields), and lists the
+    stalled projects (Taparura, the light metro) and the environmental
+    situation the union describes as catastrophic since late 2021. It calls
+    the march peaceful and gives no crowd size, no route, no police response.
+
+- id: aljazeera-sfax-marche-2026-11-29
+  title: "احتجاجات في صفاقس بتونس تطالب بالشغل والحرية"
+  publisher: Al Jazeera Net
+  date: "2026-11-29"
+  url: https://www.aljazeera.net/politics/2026/11/29/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8
+  tier: 3
+  lang: ar
+  excerpt: >-
+    شهدت محافظة صفاقس جنوبي تونس مسيرة احتجاجية حاشدة دعت إليها منظمات
+    المجتمع المدني، بمشاركة الاتحاد العام التونسي للشغل وعمادة المحامين
+    والرابطة التونسية للدفاع عن حقوق الإنسان ونقابة الصحفيين، إلى جانب جمعيات
+    مدنية أخرى، للمطالبة بالشغل والحرية والكرامة الوطنية.
+  note: >-
+    Read in full. Published 29 November 2026, reporting by the channel's
+    correspondent سيف الدين بو علاق. Describes the march as large (حاشدة)
+    without a figure, and names the UGTT, ONAT, LTDH, SNJT and other civil
+    associations as taking part. Quotes Mohamed Abbas on five years he calls
+    barren, on false promises, and on the marginalisation of youth and of
+    industry and agriculture. Quotes a second speaker, حمة حمادي, described
+    as a member of the LTDH, on the framework demanding that the restrictions
+    file be addressed and holding the governing system politically and
+    morally responsible for the situation. Adds that the authorities deny
+    the accusations and affirm the independence of the judiciary. No crowd
+    figure, no route, no police response, no injury. The spelling of the
+    second speaker (حمة حمادي) does not match the graph's hamma-hammami
+    (حمّة الهمامي), so no person id is attached.
+
+- id: bn-sfax-marche-announcement-2026-11-18
+  title: "Sfax : une marche citoyenne annoncée le 29 novembre contre la dégradation des conditions de vie et les atteintes aux libertés"
+  publisher: Business News
+  date: "2026-11-18"
+  url: https://businessnews.com.tn/2026/11/18/sfax-une-marche-citoyenne-annoncee-le-29-novembre-contre-la-degradation-des-conditions-de-vie-et-les-atteintes-aux-libertes/1429306
+  tier: 3
+  lang: fr
+  excerpt: >-
+    Le communiqué précise que le cadre régional de coordination a été
+    constitué le 5 novembre 2026, dans le prolongement de l'initiative
+    nationale portée par l'Union générale tunisienne du travail (UGTT),
+    l'Ordre national des avocats de Tunisie et la Ligue tunisienne des droits
+    de l'Homme (LTDH).
+  note: >-
+    Read in full. Published 18 November 2026 at 11:16, by Myriam Ben Zineb.
+    Reports a joint communiqué dated 17 November 2026 announcing a peaceful
+    popular march in Sfax on Sunday 29 November 2026 under the slogan "Pour
+    une autre Tunisie possible", with the demands and the blocked projects
+    (cité sportive, Taparura, bibliothèque numérique, port de Skhira, métro
+    léger, Groupe chimique tunisien alternatives). Gives the framework as
+    constituted on 5 November 2026 with six structures: the Union régionale
+    du travail de Sfax, the Sfax-Nord and Sfax-Sud sections of the LTDH, the
+    Sfax section of the ATFD, the Sfax-Sidi Bouzid section of the SNJT and the
+    UGET. The 17 November communiqué itself was not retrieved.
