@@ -9476,8 +9476,12 @@
     authorises the Central Bank of Tunisia, exceptionally and by derogation
     from its statutes, to grant interest-free treasury facilities of up to 9.8
     billion dinars, repayable over 15 years including three years of grace;
-    the medium-term orientation is to bring public debt to about 82 percent of
-    GDP by 2029.
+    African Manager, citing the joint committee report, gives the article 12
+    vote as five for and two against at the ARP and five for and four against
+    at the CNRD, six of sixteen against in total, while the whole-bill vote
+    remained five for and two abstentions at the ARP and unanimous at the
+    CNRD, per La Presse; the medium-term orientation is to bring public debt
+    to about 82 percent of GDP by 2029.
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -10376,3 +10380,384 @@
     - babnet-sfax-marche-2026-11-29
     - aljazeera-sfax-marche-2026-11-29
     - bn-sfax-marche-announcement-2026-11-18
+
+- id: ev-arp-isie-budget-rejection-2026-12-01
+  date: "2026-12-01"
+  title_en: "ARP rejects the ISIE mission appropriation during the 2027 finance bill vote"
+  title_fr: "L'ARP rejette la mission de l'ISIE lors du vote du projet de loi de finances 2027"
+  title_ar: "مجلس نواب الشعب يرفض اعتمادات مهمة الهيئة العليا المستقلة للانتخابات"
+  category: political
+  subcategory: budget-process
+  location:
+    - gov-tunis
+  actors:
+    - brahim-bouderbala
+    - michkat-khaldi
+  institutions:
+    - legislature
+    - isie
+    - ministry-finance
+  causes: []
+  consequences: []
+  summary: >-
+    On Tuesday 1 December 2026, during the joint plenary's vote on the mission
+    and special-mission appropriations of the 2027 finance bill, the Assembly
+    of the Representatives of the People did not approve the mission of the
+    Independent High Authority for Elections (ISIE). Tunisie Numérique gives
+    the vote as 44 for, 39 against and 6 abstentions, the only count read.
+    Mosaique FM reports that the plenary was lifted at the request of finance
+    minister Mechket Slama after deputies refused to approve the ISIE budget,
+    and that MP Yasser Gourari said some members boycotted the vote because of
+    what he called unacceptable remarks by ISIE president Farouk Bouaskar at
+    the plenary of 25 November 2026. Mosaique adds that the finance ministry
+    would have to enter the ISIE mission under another budget heading, possibly
+    unforeseen expenditure, with releases requested every three months. The
+    Assembly had begun the first-stage vote on the amended text in the morning
+    of 1 December, starting with the mission appropriations, per the ARP page,
+    TAP, African Manager and WebManagerCenter. No source read reports a vote on
+    the articles in turn, a vote on the whole text, or a CNRD vote, and the
+    ARP's legislative file still listed the bill as before the plenary at 15:30
+    Tunis. The finance bill therefore remained unadopted at the close of this
+    window, against the constitutional deadline of 10 December 2026. The event
+    records a parliamentary budget decision, not a finding on the ISIE
+    president's conduct; the boycott reason is one member's account.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: >-
+    Tunisie Numérique (1 December 2026) for the 44-39-6 count and the finance
+    minister's statement that ISIE credits would be adjusted; Mosaique FM
+    (1 December 2026) for the lifting of the plenary at the minister's request,
+    MP Yasser Gourari's account of the boycott over ISIE president Farouk
+    Bouaskar's remarks at the 25 November plenary, and the possible move of the
+    ISIE mission to unforeseen expenditure; TAP, African Manager and
+    WebManagerCenter (1 December 2026) for the start of the first-stage vote on
+    the mission appropriations.
+  reasoning: >-
+    Two independently written outlets carry the refusal and the lifting of the
+    sitting, which raises the event above a single report. The exact count
+    rests on Tunisie Numérique alone, so it is kept as that outlet's figure and
+    not as an agreed tally. The event is not the adoption of the finance bill:
+    the ARP page and the legislative file place the bill before the plenary,
+    and no source read reports the article votes, the whole-text vote or the
+    CNRD stage. The reason for the boycott is attributed to one member and is
+    not presented as established fact. No ARP communiqué or session minutes
+    were retrieved.
+  falsifiable_by: >-
+    An ARP communiqué or session minutes giving the tally and the decision to
+    lift the sitting, a later session record showing the ISIE mission voted or
+    reinstated, a correction of the 44-39-6 count, or a source showing the
+    plenary resumed and voted the finance bill the same day.
+  sources:
+    - tn-isie-mission-rejected-2026-12-01
+    - mosaique-isie-budget-rejected-2026-12-01
+    - arp-plenary-8073-2026-12-01
+    - am-plf-2027-vote-begins-2026-12-01
+    - bn-isie-protest-2026-12-01
+    - arp-plf-2027-project-4328
+- id: ev-medical-equipment-suppliers-arrears-2026-12-01
+  date: "2026-12-01"
+  title_en: "Medical equipment suppliers put public hospital arrears at about 1 billion dinars"
+  title_fr: "Les fournisseurs d'équipements médicaux chiffrent à environ un milliard de dinars les arriérés des hôpitaux publics"
+  title_ar: "مزودو المستلزمات الطبية يقدرون ديون المستشفيات العمومية بنحو مليار دينار"
+  category: economic
+  subcategory: public-finance
+  location: []
+  actors: []
+  institutions:
+    - utica
+    - ministry-health
+  causes: []
+  consequences: []
+  summary: >-
+    On Tuesday 1 December 2026 the Chambre syndicale nationale des équipements
+    médicaux, part of the national health federation within UTICA, held an
+    emergency press conference and put the debts owed by public hospital
+    establishments to its members at about 1 billion dinars. Its president,
+    Lotfi Ben Yedder, said 440 to 450 million dinars concerned the period before
+    31 December 2025 and that hospitals under the health ministry had paid only
+    55 million dinars over recent months, per Mosaique FM and African Manager.
+    The chamber said the main danger was the exhaustion of the strategic stock
+    of medical equipment and the inability of Tunisian firms to pay their
+    foreign suppliers, and asked for a payment schedule including 440 million
+    dinars before the end of 2026, the lifting of tax-identifier freezes and of
+    seizures and legal proceedings, and negotiations with the health, finance
+    and social affairs ministries. No health ministry, finance ministry or
+    hospital statement answering the figures was found. The chamber has no graph
+    record, so the event cites UTICA and the health ministry, and the figure is
+    recorded as the chamber's claim, not as an audited debt.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: >-
+    Lotfi Ben Yedder, president of the Chambre syndicale nationale des
+    équipements médicaux, as reported by Mosaique FM and African Manager
+    (1 December 2026).
+  reasoning: >-
+    Two separately written outlets carry the press conference, the approximate
+    figure and the 440-450 million and 55 million breakdown, which is what
+    raises the event to B. It is not A: no chamber communiqué, no ministry
+    statement and no audited figure was retrieved. The event records what the
+    chamber said about public hospital arrears, not the truth of the debt
+    itself. The chamber is cited through its parent body, UTICA, because it has
+    no institution record of its own; naming a separate chamber record would be
+    a vocabulary decision, not a data edit for this sweep.
+  falsifiable_by: >-
+    A health ministry, finance ministry or hospital statement on the arrears, a
+    chamber communiqué or payment schedule, an audit or budget document giving
+    the stock of unpaid hospital bills, or a corrected figure would confirm or
+    change the record.
+  sources:
+    - mosaique-medical-equipment-debts-2026-12-01
+    - am-medical-equipment-debt-2026-12-01
+    - am-medical-equipment-sos-2026-12-01
+- id: ev-forum-business-tunisia-algeria-libya-2026-12-01
+  date: "2026-12-01"
+  title_en: "Founding of the Tunisian-Algerian-Libyan business forum announced in Tunis"
+  title_fr: "Annonce de la création du Forum des hommes d'affaires tuniso-algéro-libyen à Tunis"
+  title_ar: "الإعلان رسميا بتونس عن تأسيس منتدى رجال الأعمال التونسي الجزائري الليبي"
+  category: economic
+  subcategory: private-sector
+  location: [gov-tunis]
+  actors: [samir-abdelhafidh]
+  institutions: []
+  causes: []
+  consequences: []
+  summary: >-
+    On Tuesday 1 December 2026 in Tunis, the founding of the Forum des hommes
+    d'affaires tuniso-algéro-libyen (Tunisian Algerian Libyan Leaders Business
+    Forum; Arabic منتدى رجال الأعمال التونسي الجزائري الليبي) was officially
+    announced, per Radio Nationale Tunisienne, African Manager in French and
+    Arabic, Mosaique FM and the Algerian outlet DZ Watch. Economy and Planning
+    Minister Samir Abdelhafidh attended and said the creation was an important
+    lever for exchanges and for networking the economic actors of the three
+    countries and showed the political authorities' support for such
+    initiatives. The forum's president, the Tunisian businessman Jalal
+    Boudhina, who has no person record in the graph, told Mosaique FM that the
+    first meeting was meant to present the forum and its programme, to turn
+    bilateral agreements among the three countries into trilateral ones and to
+    form a group of businesspeople from the three countries to move into
+    Africa starting with Niger; he said the forum has an executive bureau of
+    eight members and more than 50 participants. African Manager's Arabic
+    edition lists the aims as consolidating economic
+    relations, activating joint agreements, exchanging expertise, services and
+    products, moving jointly toward Africa, reviving intra-regional trade,
+    setting up free markets and creating jobs. No statutes, founding text,
+    founding-member list or signed instrument was published in the sources
+    read, the eight bureau members are not named, and no Tunisian, Algerian or
+    Libyan employers' organisation is named as a founder or member. African
+    Manager refers to the "first day" of the forum; no source read gives an end
+    date or a programme beyond 1 December. DZ Watch, published on 30 November,
+    already described the forum in the past tense as created "mardi", a
+    dating inconsistency inside that outlet noted in its source entry.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: >-
+    Radio Nationale Tunisienne (1 December 2026, 12:25) for the founding
+    announcement, the English name and the minister's remarks; Mosaique FM
+    (1 December 2026, 13:08) for the president's account of the executive
+    bureau and the first meeting; African Manager, French and Arabic editions
+    (1 December 2026), for the minister's remarks and the stated aims; DZ Watch
+    (30 November 2026) for the Tunis venue and the inaugural meeting.
+  reasoning: >-
+    A body with a named president and an eight-member executive bureau was
+    publicly founded at a dated launch in Tunis, and the launch is reported by
+    several outlets, including the public broadcaster quoting the president
+    directly. That supports grade B rather than C. It is not grade A: no
+    founding text, statutes, registration, member list or communique was
+    published, so nothing primary documents the act itself, and the record
+    carries verification needs-primary-source. It is written as an event and
+    not as an institution record because this run may not create institutions
+    and because no source gives the legal form, seat, membership or governing
+    text that an institution record would need. The forum's president, Jalal
+    Boudhina, has no person record and is named in prose only.
+    The Ministry of Economy and Planning has no institution record either, so
+    the institutions field is empty rather than filled with an invented id.
+    UTICA exists in the graph but no source read links it to the forum, so it is
+    not cited. The 26.54 per cent Tunisia-Libya trade growth given alongside the
+    launch is a figure from the coverage, not a claim of this record.
+  falsifiable_by: >-
+    A founding text, statutes, registration, member list or official
+    communique giving a different founding date, venue, founding body or
+    officeholders; or a source showing that the 1 December 2026 Tunis meeting
+    was a presentation of a body constituted earlier, or that the announced
+    body was never constituted beyond the announcement.
+  disputes: []
+  sources:
+    - radionationale-forum-tripartite-2026-12-01
+    - africanmanager-forum-tripartite-2026-12-01
+    - africanmanager-ar-forum-tripartite-2026-12-01
+    - mosaiquefm-forum-tripartite-2026-12-01
+    - dzwatch-forum-tripartite-2026-11-30
+- id: ev-jort-114-health-senior-appointments-2026-11-25
+  date: "2026-11-25"
+  title_en: "JORT 114 publishes seven health decisions: five senior appointments, a cabinet post and one dismissal"
+  title_fr: "Le JORT n° 114 publie sept décisions de santé : cinq nominations de hauts responsables, une nomination au cabinet et une cessation de fonctions"
+  category: political
+  subcategory: appointments
+  location: []
+  actors: []
+  institutions: [ministry-health]
+  causes: []
+  consequences: []
+  summary: >-
+    JORT n° 114 of 27 November 2026 publishes seven decrees dated 25 November
+    2026, at pages 2758 and 2759, all under the Ministry of Health. Decree
+    2026-289 charges Salem Saber with the functions of president and director
+    general of the Société des industries pharmaceutiques de Tunisie (SIPHAT).
+    Decree 2026-290 charges Ines Ben Moussa, médecin major de la santé
+    publique, with the functions of director general of the Agence nationale
+    de l'évaluation des risques, with effect from 1 April 2026. Decree 2026-291
+    charges Manel Chaâbène, professeur hospitalo-universitaire in pharmacy,
+    with the functions of director general of the Centre national de
+    transfusion sanguine, with effect from 11 March 2026. Decree 2026-292
+    appoints Houcine Othmani, conseiller rapporteur général at the services du
+    contentieux de l'Etat, director general of the legal and litigation unit
+    at the Ministry of Health. Decree 2026-293 charges Kaouther Nahdi, médecin
+    major de la santé publique, with running the coordination unit for the
+    activities of the regional health directorates, with the allowances and
+    advantages of a director general of central administration under decree
+    2014-3939 of 24 October 2014. Decree 2026-295 appoints Jamel Ferchichi
+    chargé de mission at the cabinet of the minister of health. Decree
+    2026-296 ends the functions of doctor Sami Regaieg, inspecteur général de
+    la santé, as regional director of health for Tunis, with effect from 20
+    February 2026. Three of the seven carry an effect date that predates
+    publication, 1 April 2026, 11 March 2026 and 20 February 2026, so the
+    gazette regularises appointments and an ending of functions that had
+    already taken effect.
+    The gazette gives no reason for any of the seven decisions, no biography
+    and no signature block; each is printed as a short formula under the
+    ministry heading. None of the seven people has a record in
+    data/people.yaml, so they are named here in prose and no actor id is
+    invented. SIPHAT, the risk assessment agency, the blood transfusion centre
+    and the ministry's legal and litigation unit have no institution record;
+    the ministry itself is ministry-health.
+  confidence: A
+  basis: documented
+  reasoning: >-
+    The seven instruments, their numbers, their dates, the posts, the
+    establishments and the effect dates are read directly from the signed
+    gazette PDF, so the grade is A. The one limit is that the French edition
+    is labelled a translation for information and the Arabic edition, which is
+    authoritative, was not read; a discrepancy between the two would correct
+    the record. No reason for any decision is asserted, because the gazette
+    gives none, and no reading of the appointments as a political shuffle is
+    offered. The names are reproduced because the gazette names public
+    office-holders, but they carry no ids: none of the seven exists in
+    data/people.yaml. Three of the posts are agency or state-company
+    leadership positions that the graph cannot currently link to an
+    institution record.
+  falsifiable_by: >-
+    The Arabic edition of JORT n° 114, pages 2758 and 2759, would confirm or
+    correct the names, the posts, the effect dates and the decree numbers. A
+    Ministry of Health statement or an appointment announcement would supply
+    the reason the gazette withholds and could show that a post was filled
+    under a different title. Decree texts showing a different effect date for
+    decree 290, 291 or 296 would correct the record.
+  sources:
+    - jort-114-2026-11-27-fr-pdf
+- id: ev-jort-114-health-establishment-directors-2026-11-26
+  date: "2026-11-26"
+  title_en: "JORT 114 appoints the directors of four public health establishments, with effect from October and November 2025"
+  title_fr: "Le JORT n° 114 nomme les directeurs de quatre établissements publics de santé, avec effet en octobre et novembre 2025"
+  category: political
+  subcategory: appointments
+  location: []
+  actors: []
+  institutions: [ministry-health]
+  causes: []
+  consequences: []
+  summary: >-
+    Decree 2026-294 of 26 November 2026, published in JORT n° 114 of 27
+    November 2026 at page 2759, charges four administrators general of public
+    health with the functions of director general of four public health
+    establishments. Najwa Ben Amara goes to the Institut Salah Azaïez de Tunis,
+    Sahbi Dhahri to the Centre de traumatologie et des grands brûlés de Ben
+    Arous, Lotfi Somii to the Institut national Zouhaier Kallel de nutrition
+    et technologie alimentaire, and Naceur Zaidi to the Hôpital Mongi Slim de
+    la Marsa. The first three take effect from 20 October 2025 and the fourth
+    from 5 November 2025, between twelve and thirteen months before
+    publication. The gazette gives no reason and no signature block. None of
+    the four has a record in data/people.yaml and none of the four
+    establishments has an institution record, so they are named in prose and
+    no id is invented; the parent ministry is ministry-health.
+  confidence: A
+  basis: documented
+  reasoning: >-
+    Read directly from the signed gazette PDF, page 2759, so the grade is A.
+    The decree is dated one day after the seven decrees above and is kept as a
+    separate record so that each event date matches its instrument. The
+    backdated effect dates are stated as the gazette gives them and are not
+    read as a sign of anything beyond a regularisation of appointments already
+    in place. No actor or institution id is asserted for the four people or
+    the four establishments because none exists in the graph.
+  falsifiable_by: >-
+    The Arabic edition of JORT n° 114, page 2759, would confirm or correct the
+    four names, the four establishments and the effect dates. An establishment
+    or ministry page naming a different director for the same period would
+    correct the record.
+  sources:
+    - jort-114-2026-11-27-fr-pdf
+- id: ev-cnrps-cessation-paiements-report-2026-11-30
+  date: "2026-11-30"
+  title_en: "Joint finance committee report records the CNRPS as in cessation de paiements"
+  title_fr: "Le rapport conjoint des commissions des finances consigne la CNRPS en cessation de paiements"
+  title_ar: "التقرير المشترك للجنتي المالية والميزانية يثبت توقف الصندوق الوطني للتقاعد والحيطة الاجتماعية عن الدفع"
+  category: economic
+  subcategory: public-finance
+  location:
+    - gov-tunis
+  actors: []
+  institutions:
+    - legislature
+    - cnrd
+    - ministry-finance
+  causes: []
+  consequences: []
+  summary: >-
+    The joint report of the finance and budget committees of the ARP and the
+    CNRD on the 2027 finance bill, presented to the joint plenary on
+    30 November 2026, records finance ministry representatives saying the
+    Caisse nationale de retraite et de prévoyance sociale (CNRPS) is in a
+    situation of cessation de paiements, per African Manager, which cites the
+    report at pp. 115-116. The representatives put the fund's tax debts at
+    about 7.5 billion dinars at end September 2026, more than 4 billion in
+    principal and about 2.9 billion in penalties, and said the situation
+    directly affects its ability to meet commitments, including paying
+    pensions on time. A representative of the ministry's directorate general
+    of participations said the Caisse nationale d'assurance maladie (CNAM)
+    holds more than 12 billion dinars of claims on the social funds, without
+    naming the debtors. The report records that article 52, waiving control
+    and late-payment penalties on the fund's tax debts up to end 2026, was
+    adopted unanimously by those present in both committees, and that articles
+    53 to 57 deal with cross-debts among public entities and the social funds.
+    It gives no detailed plan, cost or timetable. The CNRPS and the CNAM have
+    no institution records, so the event cites the two chambers and the
+    finance ministry, and the phrase cessation de paiements is recorded as the
+    ministry representatives' characterization in a parliamentary report, not
+    as a court finding or an audit.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: >-
+    Finance ministry representatives before the joint finance and budget
+    committees, as recorded in the joint committee report on the 2027 finance
+    bill (November 2026, pp. 115-116) and reported by African Manager
+    (30 November 2026).
+  reasoning: >-
+    One outlet reports the report's passage and gives its page numbers; the
+    official report PDF was not retrieved, so the grade is B and not A. The
+    earlier reporting of a 220 million dinar monthly structural deficit is
+    consistent with the picture but is a different measure and is not used to
+    upgrade the claim. The 7.5 billion figure is a stock of tax debt, not total
+    liabilities, and the CNAM claims are on unnamed social funds. The record
+    does not infer insolvency beyond the ministry representatives' words.
+  falsifiable_by: >-
+    The official joint committee report, pp. 115-116, or an ARP or CNRD
+    communiqué quoting the passage; a finance ministry statement or an audit;
+    a correction of the 7.5 or 12 billion figures; or a later report showing
+    the fund resumed payments or was recapitalised.
+  sources:
+    - am-cnrps-cnam-2026-11-30
+    - arp-plenary-8072-2026-11-30

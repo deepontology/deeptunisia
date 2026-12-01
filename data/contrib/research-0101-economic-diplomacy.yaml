@@ -1,0 +1,394 @@
+# research-0101-economic-diplomacy: economic diplomacy and private-sector power,
+#   30 November to 1 December 2026
+#
+# Mission: verify four leads for ticket 0101, gate 1 only. (1) the founding of
+#   the Forum des hommes d'affaires tuniso-algero-libyen, announced on
+#   1 December 2026 with Economy and Planning Minister Samir Abdelhafidh
+#   speaking; (2) the five CEPEX memorandums announced for the Rencontres
+#   d'affaires tuniso-africaines of 9-10 December 2026; (3) the TABC land
+#   corridor proposal made at the Fezzan economic forum in Sabha on
+#   24-26 November 2026; (4) the Tunisia-Nigeria trade target and the
+#   Tunisia-Hungary 70th anniversary.
+# Sources used, all read at source: Radio Nationale Tunisienne (Arabic),
+#   African Manager in French and Arabic, Mosaique FM (Arabic), DZ Watch
+#   (French), L'Economiste Maghrebin (French), Kapitalis (French), and the
+#   Nigerian Federal Ministry of Information and National Orientation release
+#   in English. One Mosaique FM French page and one Algerian ministry page were
+#   requested and returned no usable body; neither is cited for a claim.
+# Window: 2026-11-30 to 2026-12-01. The Sabha forum itself is 24-26 November
+#   and is reported on 1 December, so it stays a note.
+# Shape: one event candidate (the forum founding announcement) and four notes.
+#   No agreement candidate: no instrument was signed in the window.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: radionationale-forum-tripartite-2026-12-01
+    title: "الإعلان رسميا عن تأسيس منتدى رجال الأعمال التونسي الجزائري الليبي"
+    publisher: الإذاعة التونسية (Radio Nationale Tunisienne)
+    date: "2026-12-01"
+    url: https://www.radionationale.tn/article/6b0ead0f24f658fa4671e8ec/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%B9%D9%86-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تمّ اليوم الثلاثاء 1 ديسمبر 2026، الإعلان رسميا عن تأسيس منتدى رجال الأعمال
+      التونسي الجزائري الليبي (Tunisian Algerian Libyan Leaders Business Forum).
+    note: >-
+      Public broadcaster report, read in full, published 12:25 on 1 December.
+      It gives the founding announcement, the English name, the minister's
+      remarks and a separate quote from the forum's president, Jalal Boudhina,
+      who says trilateral Tunisian-Libyan-Algerian committees will be formed to
+      study the problems raised. It also gives Tunisia-Libya trade at about
+      2,560 million dinars in the first nine months of 2026, up 26.54 per cent,
+      of which 1,801 million dinars of Tunisian exports. It names no founding
+      members, publishes no text and does not mention UTICA or any other
+      employers' organisation.
+
+  - id: africanmanager-forum-tripartite-2026-12-01
+    title: "Création officielle du Forum des hommes d'affaires tuniso-algéro-libyen"
+    publisher: African Manager
+    date: "2026-12-01"
+    url: https://africanmanager.com/creation-officielle-du-forum-des-hommes-daffaires-tuniso-algero-libyen/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre de l'Économie et de la Planification, Samir Abdelhafidh, a
+      estimé, mardi 1er décembre 2026, que la création du Forum d'affaires
+      tuniso-algéro-libyen constitue un levier important pour renforcer les
+      échanges et mettre en réseau les acteurs économiques des trois pays.
+    note: >-
+      Report built on the minister's remarks, read in full. It says the creation
+      "témoigne du soutien des autorités politiques" and refers to the
+      participation of businesspeople from several sectors "lors de la première
+      journée du Forum". It contains no venue, no founder list, no member body,
+      no constitutive document and no signature.
+
+  - id: africanmanager-ar-forum-tripartite-2026-12-01
+    title: "الإعلان رسميا عن تأسيس منتدى رجال الأعمال التونسي الجزائري الليبي"
+    publisher: African Manager (Arabic edition)
+    date: "2026-12-01"
+    url: https://ar.africanmanager.com/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%B9%D9%86-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تم اليوم الثلاثاء، الإعلان رسميا عن تأسيس منتدى رجال الأعمال التونسي
+      الجزائري الليبي، الذي يضم نخبة من رجال الأعمال من البلدان الثلاثة، بحضور
+      وزير الاقتصاد و التخطيط سمير عبد الحفيظ.
+    note: >-
+      Arabic edition of the same outlet, not an independent witness. It adds the
+      stated aims: consolidating economic relations, activating joint
+      agreements, exchanging expertise, services and products, moving jointly
+      toward Africa, reviving intra-regional trade, setting up free markets and
+      creating jobs.
+
+  - id: mosaiquefm-forum-tripartite-2026-12-01
+    title: "الإعلان عن تأسيس منتدى رجال الأعمال التونسي الجزائري الليبي هذه أهدافه"
+    publisher: Mosaique FM
+    date: "2026-12-01"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1538842/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%87%D8%B0%D9%87-%D8%A3%D9%87%D8%AF%D8%A7%D9%81%D9%87
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وبين جلال بوذينة أن المنتدى يضم مكتبا تنفيذيا متكون من 8 أعضاء إلى جانب
+      أكثر من 50 مشاركا.
+    note: >-
+      Independent Tunisian broadcaster, read in full, published 13:08 on
+      1 December. It quotes the forum's president, Jalal Boudhina, on the first
+      meeting's purpose (presenting the forum and its programme, turning
+      bilateral agreements into trilateral ones, forming a group of businesspeople
+      from the three countries to move into Africa starting with Niger) and on
+      the eight-member executive bureau with more than 50 participants. This is
+      the only source read that gives the bureau's size.
+
+  - id: dzwatch-forum-tripartite-2026-11-30
+    title: "Un forum trinational pour stimuler l'investissement régional"
+    publisher: DZ Watch
+    date: "2026-11-30"
+    url: https://dzwatch.dz/fr/algerie/un-forum-trinational-pour-stimuler-l-investissement-regional
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le Forum d'affaires des dirigeants tunisiens, algériens et libyens a été
+      officiellement créé mardi à Tunis, marquant une étape significative vers
+      une intégration économique régionale renforcée.
+    note: >-
+      Algerian outlet, read in full. It is the source read that places the
+      inaugural meeting and the creation in Tunis and describes the
+      participation of government and diplomatic figures and official
+      delegations of the three countries. Its dating is internally inconsistent:
+      it was published on 30 November 2026 at 14:08, the day before the launch it
+      reports in the past tense, and says "mardi" without a date. Used only for
+      the venue and the inaugural meeting, not for the date.
+
+  - id: africanmanager-cepex-mou-2026-12-01
+    title: "CEPEX : Cinq mémorandums d'entente seront signés, lors des « Rencontres d'affaires tuniso-africaines 2026 »"
+    publisher: African Manager
+    date: "2026-12-01"
+    url: https://africanmanager.com/cepex-cinq-memorandums-dentente-seront-signes-lors-des-rencontres-daffaires-tuniso-africaines-2026/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Cinq mémorandums d'entente seront signés par le Centre de Promotion des
+      Exportations (CEPEX) avec des organismes africains homologues, dans le
+      cadre de la quatrième édition des « Rencontres d'affaires
+      tuniso-africaines », qui se tiendra les 9 et 10 décembre 2026, a indiqué le
+      directeur général du CEPEX, Mourad Ben Hassine, mardi, lors d'une
+      conférence de presse.
+    note: >-
+      Press-conference report, read in full. The signing is future tense
+      ("seront signés") and no counterparty, text or date of signature is
+      named. It gives 30 African countries, nearly 200 Tunisian firms, about 130
+      importers, Senegal as guest of honour, coordination with the Ministry of
+      Foreign Affairs, support from the GIZ-funded AfCFTA programme and from the
+      Sahel-Saharan Bank for Investment and Commerce (BSIC).
+
+  - id: leconomiste-cepex-mou-2026-12-01
+    title: "Tunisie-Afrique : 30 pays, 200 entreprises et cinq mémorandums au rendez-vous du CEPEX"
+    publisher: L'Economiste Maghrebin
+    date: "2026-12-01"
+    url: https://www.leconomistemaghrebin.com/2026/12/01/tunisie-afrique-30-pays-200-entreprises-et-cinq-memorandums-au-rendez-vous-du-cepex/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Centre de Promotion des Exportations (CEPEX) paraphera cinq
+      mémorandums d'entente avec des organismes africains homologues à
+      l'occasion de la quatrième édition des « Rencontres d'affaires
+      tuniso-africaines », prévue les 9 et 10 décembre 2026.
+    note: >-
+      Separate outlet at the same press conference, read in full. It uses the
+      future "paraphera", which confirms that nothing was signed on 1 December.
+      Same figures and same list of sectors as African Manager; no counterparty
+      named.
+
+  - id: kapitalis-corridor-fezzan-2026-12-01
+    title: "Vers un corridor terrestre reliant la Tunisie et la Libye au Tchad et au Niger"
+    publisher: Kapitalis
+    date: "2026-12-01"
+    url: https://kapitalis.com/tunisie/2026/12/01/vers-un-corridor-terrestre-reliant-la-tunisie-et-la-libye-au-tchad-et-au-niger/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Tunisia Africa Council Business (TABC) a discuté de la mise en place
+      d'un corridor économique et commercial reliant la Tunisie à la ville de
+      Sabha, en Libye, puis au Tchad et au Niger.
+    note: >-
+      Report attributing the account to Libya Observer, read in full. It is
+      explicit that these are proposals ("les propositions avancées incluent"),
+      made at the International Economic Fezzan Forum held in Sabha from 24 to
+      26 November 2026, with TABC president Anis Jaziri quoted. It reports no
+      signature, no memorandum, no government decision and no funding. Trade
+      figures it gives: Tunisia-Libya trade about 2.89 billion dinars in 2025,
+      Libya Tunisia's 10th partner and 2nd Arab partner after Algeria, Tunisian
+      exports 1.42 billion dinars in the first seven months of 2026, imports
+      481.8 million dinars, an average annual growth of 13.8 per cent over
+      2016-2025 against 8.1 per cent with other partners, 84.9 per cent of
+      exports manufactures, 76.7 per cent of imports crude oil, and unused
+      potential estimated at about 282.1 million dollars.
+
+  - id: africanmanager-nigeria-trade-2026-11-30
+    title: "Tunisie et Nigeria visent 20 M$ d'échanges commerciaux"
+    publisher: African Manager
+    date: "2026-11-30"
+    url: https://africanmanager.com/tunisie-nigeria-demarches-communes-pour-promouvoir-les-echanges-commerciaux/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Nigeria ambitionnent de porter le volume de leurs
+      échanges commerciaux à plus de 200 millions de dollars (l'équivalent de
+      612,8 millions de dinars –MD), d'ici 2028, d'après un communiqué de
+      l'Ambassade de Tunisie au Nigeria.
+    note: >-
+      Read in full. The headline says 20 M$ and the body says more than 200
+      million dollars by 2028, a factor-of-ten inconsistency inside one page. It
+      reports the ambassador Mohsen Antit and Nigerian minister of state for
+      foreign affairs Sola Enikanolaiye agreeing to hold the sixth session of the
+      joint commission in the first quarter of 2027, and trade rising from
+      7 million dinars in 2024 to 98.2 million dinars in 2025. It is a target and
+      a meeting, with no instrument and no new body.
+
+  - id: fmino-nigeria-tunisia-2026-11-26
+    title: "Nigeria, Tunisia Move To Deepen Bilateral Relations Through Trade, Air Connectivity And Education"
+    publisher: Federal Ministry of Information and National Orientation, Nigeria
+    date: "2026-11-26"
+    url: https://fmino.gov.ng/ministry-of-foreign-affairs-nigeria-tunisia-bilateral-relations-trade-air-connectivity-education/
+    tier: 2
+    lang: en
+    excerpt: >-
+      He expressed optimism about the positive trajectory of bilateral trade
+      between the two countries and proposed a target of US$200 million in trade
+      volume by 2028.
+    note: >-
+      Nigerian ministry press release, read in full, signed by its spokesperson
+      and dated 26 November 2026. It dates the courtesy visit to Tuesday
+      24 November 2026, gives the target as US$200 million by 2028, records
+      Nigeria's readiness to convene the sixth joint commission session in the
+      first quarter of 2027, and quotes the Tunisian ambassador saying trade had
+      risen "from US$7 million to more than US$100 million as of 2024". That last
+      figure conflicts with the Tunisian account of 7 million dinars in 2024 and
+      98.2 million dinars in 2025, and the two are not reconciled by any source
+      read.
+
+  - id: africanmanager-hungary-70-2026-12-01
+    title: "Tunisie-Hongrie: 70 ans de diplomatie. Et l'économie ?"
+    publisher: African Manager
+    date: "2026-12-01"
+    url: https://africanmanager.com/tunisie-hongrie-70ans-de-relations-diplomatiques-et-une-volonte-commune-de-renforcer-le-partenariat-bilateral/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et la Hongrie entendent consolider leur coopération bilatérale
+      et diversifier leurs domaines de partenariat, à l'occasion du 70e
+      anniversaire de l'établissement de leurs relations diplomatiques, célébré
+      lors d'un colloque organisé récemment à Budapest par l'ambassade de
+      Tunisie en Hongrie.
+    note: >-
+      Read in full, drawing on a foreign ministry communique of 30 November
+      2026. It records a colloquium at the Karolyi-Csekonics palace with the
+      Hungarian universities of Szeged and Karoli Gaspar, the presence of Nabil
+      Ben Khedher, a working session with HIPA's Martina Almasi and a meeting
+      with deputy state secretary Ivan Medveczky, and a call to revise the
+      Tunisia-EU partnership agreement. No agreement, memorandum or new body is
+      reported.
+
+events:
+  - id: ev-forum-business-tunisia-algeria-libya-2026-12-01
+    date: "2026-12-01"
+    title_en: "Founding of the Tunisian-Algerian-Libyan business forum announced in Tunis"
+    title_fr: "Annonce de la création du Forum des hommes d'affaires tuniso-algéro-libyen à Tunis"
+    title_ar: "الإعلان رسميا بتونس عن تأسيس منتدى رجال الأعمال التونسي الجزائري الليبي"
+    category: economic
+    subcategory: private-sector
+    location: [gov-tunis]
+    actors: [samir-abdelhafidh]
+    institutions: []
+    causes: []
+    consequences: []
+    summary: >-
+      On Tuesday 1 December 2026 in Tunis, the founding of the Forum des hommes
+      d'affaires tuniso-algéro-libyen (Tunisian Algerian Libyan Leaders Business
+      Forum; Arabic منتدى رجال الأعمال التونسي الجزائري الليبي) was officially
+      announced, per Radio Nationale Tunisienne, African Manager in French and
+      Arabic, Mosaique FM and the Algerian outlet DZ Watch. Economy and Planning
+      Minister Samir Abdelhafidh attended and said the creation was an important
+      lever for exchanges and for networking the economic actors of the three
+      countries and showed the political authorities' support for such
+      initiatives. The forum's president, the Tunisian businessman Jalal
+      Boudhina, who has no person record in the graph, told Mosaique FM that the
+      first meeting was meant to present the forum and its programme, to turn
+      bilateral agreements among the three countries into trilateral ones and to
+      form a group of businesspeople from the three countries to move into
+      Africa starting with Niger; he said the forum has an executive bureau of
+      eight members and more than 50 participants. African Manager's Arabic
+      edition lists the aims as consolidating economic
+      relations, activating joint agreements, exchanging expertise, services and
+      products, moving jointly toward Africa, reviving intra-regional trade,
+      setting up free markets and creating jobs. No statutes, founding text,
+      founding-member list or signed instrument was published in the sources
+      read, the eight bureau members are not named, and no Tunisian, Algerian or
+      Libyan employers' organisation is named as a founder or member. African
+      Manager refers to the "first day" of the forum; no source read gives an end
+      date or a programme beyond 1 December. DZ Watch, published on 30 November,
+      already described the forum in the past tense as created "mardi", a
+      dating inconsistency inside that outlet noted in its source entry.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Radio Nationale Tunisienne (1 December 2026, 12:25) for the founding
+      announcement, the English name and the minister's remarks; Mosaique FM
+      (1 December 2026, 13:08) for the president's account of the executive
+      bureau and the first meeting; African Manager, French and Arabic editions
+      (1 December 2026), for the minister's remarks and the stated aims; DZ Watch
+      (30 November 2026) for the Tunis venue and the inaugural meeting.
+    reasoning: >-
+      A body with a named president and an eight-member executive bureau was
+      publicly founded at a dated launch in Tunis, and the launch is reported by
+      several outlets, including the public broadcaster quoting the president
+      directly. That supports grade B rather than C. It is not grade A: no
+      founding text, statutes, registration, member list or communique was
+      published, so nothing primary documents the act itself, and the record
+      carries verification needs-primary-source. It is written as an event and
+      not as an institution record because this run may not create institutions
+      and because no source gives the legal form, seat, membership or governing
+      text that an institution record would need. The forum's president, Jalal
+      Boudhina, has no person record and is named in prose only.
+      The Ministry of Economy and Planning has no institution record either, so
+      the institutions field is empty rather than filled with an invented id.
+      UTICA exists in the graph but no source read links it to the forum, so it is
+      not cited. The 26.54 per cent Tunisia-Libya trade growth given alongside the
+      launch is a figure from the coverage, not a claim of this record.
+    falsifiable_by: >-
+      A founding text, statutes, registration, member list or official
+      communique giving a different founding date, venue, founding body or
+      officeholders; or a source showing that the 1 December 2026 Tunis meeting
+      was a presentation of a body constituted earlier, or that the announced
+      body was never constituted beyond the announcement.
+    disputes: []
+    sources:
+      - radionationale-forum-tripartite-2026-12-01
+      - africanmanager-forum-tripartite-2026-12-01
+      - africanmanager-ar-forum-tripartite-2026-12-01
+      - mosaiquefm-forum-tripartite-2026-12-01
+      - dzwatch-forum-tripartite-2026-11-30
+
+notes:
+  - >-
+    Note, not a record: the CEPEX director-general Mourad Ben Hassine said at a
+    press conference on 1 December 2026 that CEPEX will sign five memorandums of
+    understanding with African counterpart agencies at the fourth Rencontres
+    d'affaires tuniso-africaines (Tunisia Africa Business Meetings) on 9 and
+    10 December 2026, per African Manager and L'Economiste Maghrebin. Both put the
+    signing in the future ("seront signés", "paraphera"); no memorandum, no
+    counterparty, no text and no signature date was published. The event is to
+    gather representatives of 30 African countries, about 200 Tunisian firms and
+    about 130 importers, with Senegal as guest of honour, organised with the
+    Ministry of Foreign Affairs and with support from the GIZ-funded AfCFTA
+    programme and the Sahel-Saharan Bank for Investment and Commerce (BSIC). A
+    forward announcement, not an instrument. It becomes a candidate if the five
+    memorandums are signed and published after 9-10 December. CEPEX has no
+    institution record in the graph.
+  - >-
+    Note, not a record: at the International Economic Fezzan Forum in Sabha,
+    Libya, held 24-26 November 2026, the Tunisia Africa Business Council (TABC,
+    called "Tunisia Africa Council Business" by Kapitalis) put forward a land
+    corridor Tunisia-Sabha-Chad-Niger and a dry-port style logistics zone at
+    Sabha, with joint transport and logistics companies and processing,
+    conditioning and packaging units in southern Libya, per Kapitalis citing
+    Libya Observer. TABC president Anis Jaziri is quoted on Sabha as a regional
+    distribution platform toward Chad, Niger, Mali and Nigeria. Kapitalis calls
+    these "propositions"; no Tunisian or Libyan government act, memorandum,
+    signature or funding is reported, and the item is outside the window by
+    date. TABC has no institution record and Jaziri no person record, so this
+    stays a note. Trade figures quoted: Tunisia-Libya trade about 2.89 billion
+    dinars in 2025, Libya Tunisia's 10th partner and 2nd Arab partner after
+    Algeria, Tunisian exports 1.42 billion dinars in the first seven months of
+    2026 and imports 481.8 million dinars, with about 55 per cent of the
+    available potential used and unused potential estimated at about
+    282.1 million dollars.
+  - >-
+    Note, not a record: African Manager reported on 30 November 2026, from a
+    communique of the Tunisian embassy in Nigeria, that Tunisia and Nigeria aim
+    to raise bilateral trade to more than 200 million dollars (about
+    612.8 million dinars) by 2028, that ambassador Mohsen Antit and Nigerian
+    minister of state for foreign affairs Sola Enikanolaiye agreed to hold the
+    sixth session of the joint commission in the first quarter of 2027, and that
+    trade rose from 7 million dinars in 2024 to 98.2 million dinars in 2025. The
+    page's headline says 20 M$ while its body says 200 M$. The Nigerian Federal
+    Ministry of Information release of 26 November 2026 dates the courtesy visit
+    to 24 November 2026 and gives the target as "US$200 million in trade volume
+    by 2028"; the same release quotes the ambassador saying trade had risen
+    "from US$7 million to more than US$100 million as of 2024", which conflicts
+    with the Tunisian 7 million dinars in 2024 and 98.2 million dinars in 2025
+    and is not reconciled by any source read. No instrument and no new body, so
+    no record.
+  - >-
+    Note, not a record: the 70th anniversary of Tunisia-Hungary diplomatic
+    relations was marked at a colloquium at the Karolyi-Csekonics palace in
+    Budapest, organised by the Tunisian embassy with the Hungarian universities
+    of Szeged and Karoli Gaspar, per African Manager citing a foreign ministry
+    communique of 30 November 2026. Nabil Ben Khedher, director general for
+    bilateral relations with European countries, attended, held a working session
+    with HIPA's executive director for cooperation Martina Almasi and met deputy
+    state secretary Ivan Medveczky, and called for revising the Tunisia-EU
+    partnership agreement. No agreement, memorandum or new body was signed or
+    announced; the item is an anniversary and talks. Nabil Ben Khedher has no
+    person record in the graph.

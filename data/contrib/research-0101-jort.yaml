@@ -1,0 +1,205 @@
+# research-0101-jort: the Journal officiel de la République tunisienne for
+#   Tuesday 1 December 2026 (issue 115) and the 27 November to 1 December gap
+#
+# Mission: daily sweep 2026-12-01, ticket 0101, gate 1. Find issue 115 of
+#   Tuesday 1 December 2026, identify any appointment, dismissal, ratification,
+#   decree or law text it carries, and check the gap since issue 114 of Friday
+#   27 November 2026. The earlier run 0081 covered three ratification decrees
+#   from issue 114 but could not open the gazette itself.
+#
+# Window: publication dates 2026-11-27 to 2026-12-01. Read at 2026-12-01T14:35Z,
+#   which is 15:35 in Tunis.
+#
+# Issue 115: NOT OBSERVED at that time. No page, mirror, index or outlet read
+#   shows an issue 115. The state of each source:
+#   - iort.gov.tn, the Imprimerie Officielle: HTTPS refuses the connection from
+#     this host. HTTP answers 200 with a WebDev session application (title
+#     "المطبعة الرسمية للجمهورية التونسية") whose latest-issue and issue-list
+#     pages are script-driven. They could not be addressed without a rendered
+#     browser session, and none was available to this run. The official site
+#     therefore neither confirms nor excludes issue 115.
+#   - jort.tn, the archive site that cites the Imprimerie Officielle: latest
+#     issue 113, page marked "mis à jour il y a 5 min"; the pages for 114 and
+#     115 both answer 404.
+#   - index.jort.tn issues endpoint for 2026, French collection: count 113,
+#     last issue 113.
+#   - lake.jort.tn PDFs for issues 114 and 115: 404. Issue 114 is four days old
+#     and still absent, so the mirror is not syncing and its silence is not
+#     evidence that 115 does not exist.
+#   - Juridoc Africa, Tunisie, Journaux Officiels: 114 documents, the newest
+#     "Journal officiel n° 114 du 27 novembre 2026", reference J O 114/2026.
+#   - lois.tn: newest issue 104 of 27 October 2026.
+#   - TAP (tap.info.tn): transport error, not readable from this host.
+#   - Presidency (carthage.tn) JORT page: newest listed decree 13 October 2026.
+#   - Presidency of Government (pm.gov.tn): newest items 30 November 2026,
+#     recruitment notices only, nothing on a gazette issue or a decree.
+#   - letemps.news JORT tag: newest JORT item 10 November 2026. espacemanager
+#     JORT page: newest 23 October 2026.
+#   No outlet read reports a 1 December issue. Publication can run into the
+#   afternoon, so this file records the state at 14:35Z, not a finding that
+#   issue 115 will not appear.
+#
+# The 27 November to 1 December gap: no issue dated 28, 29 or 30 November was
+#   found, and the Tuesday and Friday rhythm makes one unlikely. Issue 114 of
+#   Friday 27 November 2026 does exist and is readable. Its French PDF is at
+#   https://www.pist.tn/jort/2026/2026F/Jo1142026.pdf, 959,467 bytes, signed by
+#   the Imprimerie Officielle on 2026.11.27 at 15:37:19 +01, headed "Vendredi 17
+#   joumada II 1448, 27 novembre 2026, 169ème année, N° 114".
+#   That PDF settles three points that run 0081 had to leave open:
+#   - decrees 2026-286, 2026-287 and 2026-288 are all dated 25 November 2026,
+#     signed "Le Président de la République, Kaïs Saïed", printed at page 2754;
+#   - decree 287 recites the agreement as "signé à Tunis le 17 septembre 2026",
+#     so the 10 November signature reported by Tunisie Numerique is a separate
+#     act or a separate account, not the date in the instrument;
+#   - the gazette names the German party "l'Institut allemand de crédit pour la
+#     reconstruction (kfw)", where the TAP wire said "La banque allemande pour
+#     le développement et la reconstruction (KfW)". The title_fr of the 0081
+#     record for decree 288 can be corrected to the gazette wording.
+#   The gazette text of 287 states no amount, which leaves the EUR 60.92
+#   million dispute in 0081 open. Those three records are not duplicated here;
+#   this paragraph is a note for their reviewer.
+#
+# What this run did find, and did not expect: issue 114 carries eight health
+#   appointment decrees, 2026-289 to 2026-296, that no sweep has covered. They
+#   are read directly from the gazette and proposed below as two A records.
+#
+# Sources read at source: the JORT n° 114 French PDF (tier 1); jort.tn archive
+#   pages and the index.jort.tn issues endpoint (tier 2, for the state of the
+#   mirror); Juridoc Africa's Journaux Officiels listing (tier 2); the
+#   Presidency and Presidency of Government portals and the news indexes named
+#   above (tier 2 and 3, for the absence of a reported issue 115).
+#
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: jort-114-2026-11-27-fr-pdf
+    title: "Journal officiel de la République tunisienne n° 114 du 27 novembre 2026, édition française"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-11-27"
+    url: https://www.pist.tn/jort/2026/2026F/Jo1142026.pdf
+    tier: 1
+    lang: fr
+    excerpt: >-
+      Décret n° 2026-289 du 25 novembre 2026. Monsieur Salem Saber est chargé des
+      fonctions de Président-directeur général de la Société des industries
+      pharmaceutiques de Tunisie.
+    note: >-
+      The gazette's French edition, headed "TRADUCTION FRANÇAISE POUR
+      INFORMATION", 169th year, n° 114, Friday 27 November 2026, PDF signed by
+      the Imprimerie Officielle on 27 November 2026 at 15:37. Read directly at
+      pages 2754 (decrees 286 to 288) and 2758 and 2759 (decrees 289 to 296).
+      The file is hosted by pist.tn, a Tunisian documentation site, not by the
+      printer; it is the printer's signed PDF, not a retyped copy. The Arabic
+      edition, which is the authoritative one, was not read.
+
+events:
+  - id: ev-jort-114-health-senior-appointments-2026-11-25
+    date: "2026-11-25"
+    title_en: "JORT 114 publishes seven health decisions: five senior appointments, a cabinet post and one dismissal"
+    title_fr: "Le JORT n° 114 publie sept décisions de santé : cinq nominations de hauts responsables, une nomination au cabinet et une cessation de fonctions"
+    category: political
+    subcategory: appointments
+    location: []
+    actors: []
+    institutions: [ministry-health]
+    causes: []
+    consequences: []
+    summary: >-
+      JORT n° 114 of 27 November 2026 publishes seven decrees dated 25 November
+      2026, at pages 2758 and 2759, all under the Ministry of Health. Decree
+      2026-289 charges Salem Saber with the functions of president and director
+      general of the Société des industries pharmaceutiques de Tunisie (SIPHAT).
+      Decree 2026-290 charges Ines Ben Moussa, médecin major de la santé
+      publique, with the functions of director general of the Agence nationale
+      de l'évaluation des risques, with effect from 1 April 2026. Decree 2026-291
+      charges Manel Chaâbène, professeur hospitalo-universitaire in pharmacy,
+      with the functions of director general of the Centre national de
+      transfusion sanguine, with effect from 11 March 2026. Decree 2026-292
+      appoints Houcine Othmani, conseiller rapporteur général at the services du
+      contentieux de l'Etat, director general of the legal and litigation unit
+      at the Ministry of Health. Decree 2026-293 charges Kaouther Nahdi, médecin
+      major de la santé publique, with running the coordination unit for the
+      activities of the regional health directorates, with the allowances and
+      advantages of a director general of central administration under decree
+      2014-3939 of 24 October 2014. Decree 2026-295 appoints Jamel Ferchichi
+      chargé de mission at the cabinet of the minister of health. Decree
+      2026-296 ends the functions of doctor Sami Regaieg, inspecteur général de
+      la santé, as regional director of health for Tunis, with effect from 20
+      February 2026. Three of the seven carry an effect date that predates
+      publication, 1 April 2026, 11 March 2026 and 20 February 2026, so the
+      gazette regularises appointments and an ending of functions that had
+      already taken effect.
+      The gazette gives no reason for any of the seven decisions, no biography
+      and no signature block; each is printed as a short formula under the
+      ministry heading. None of the seven people has a record in
+      data/people.yaml, so they are named here in prose and no actor id is
+      invented. SIPHAT, the risk assessment agency, the blood transfusion centre
+      and the ministry's legal and litigation unit have no institution record;
+      the ministry itself is ministry-health.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      The seven instruments, their numbers, their dates, the posts, the
+      establishments and the effect dates are read directly from the signed
+      gazette PDF, so the grade is A. The one limit is that the French edition
+      is labelled a translation for information and the Arabic edition, which is
+      authoritative, was not read; a discrepancy between the two would correct
+      the record. No reason for any decision is asserted, because the gazette
+      gives none, and no reading of the appointments as a political shuffle is
+      offered. The names are reproduced because the gazette names public
+      office-holders, but they carry no ids: none of the seven exists in
+      data/people.yaml. Three of the posts are agency or state-company
+      leadership positions that the graph cannot currently link to an
+      institution record.
+    falsifiable_by: >-
+      The Arabic edition of JORT n° 114, pages 2758 and 2759, would confirm or
+      correct the names, the posts, the effect dates and the decree numbers. A
+      Ministry of Health statement or an appointment announcement would supply
+      the reason the gazette withholds and could show that a post was filled
+      under a different title. Decree texts showing a different effect date for
+      decree 290, 291 or 296 would correct the record.
+    sources:
+      - jort-114-2026-11-27-fr-pdf
+
+  - id: ev-jort-114-health-establishment-directors-2026-11-26
+    date: "2026-11-26"
+    title_en: "JORT 114 appoints the directors of four public health establishments, with effect from October and November 2025"
+    title_fr: "Le JORT n° 114 nomme les directeurs de quatre établissements publics de santé, avec effet en octobre et novembre 2025"
+    category: political
+    subcategory: appointments
+    location: []
+    actors: []
+    institutions: [ministry-health]
+    causes: []
+    consequences: []
+    summary: >-
+      Decree 2026-294 of 26 November 2026, published in JORT n° 114 of 27
+      November 2026 at page 2759, charges four administrators general of public
+      health with the functions of director general of four public health
+      establishments. Najwa Ben Amara goes to the Institut Salah Azaïez de Tunis,
+      Sahbi Dhahri to the Centre de traumatologie et des grands brûlés de Ben
+      Arous, Lotfi Somii to the Institut national Zouhaier Kallel de nutrition
+      et technologie alimentaire, and Naceur Zaidi to the Hôpital Mongi Slim de
+      la Marsa. The first three take effect from 20 October 2025 and the fourth
+      from 5 November 2025, between twelve and thirteen months before
+      publication. The gazette gives no reason and no signature block. None of
+      the four has a record in data/people.yaml and none of the four
+      establishments has an institution record, so they are named in prose and
+      no id is invented; the parent ministry is ministry-health.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      Read directly from the signed gazette PDF, page 2759, so the grade is A.
+      The decree is dated one day after the seven decrees above and is kept as a
+      separate record so that each event date matches its instrument. The
+      backdated effect dates are stated as the gazette gives them and are not
+      read as a sign of anything beyond a regularisation of appointments already
+      in place. No actor or institution id is asserted for the four people or
+      the four establishments because none exists in the graph.
+    falsifiable_by: >-
+      The Arabic edition of JORT n° 114, page 2759, would confirm or correct the
+      four names, the four establishments and the effect dates. An establishment
+      or ministry page naming a different director for the same period would
+      correct the record.
+    sources:
+      - jort-114-2026-11-27-fr-pdf
