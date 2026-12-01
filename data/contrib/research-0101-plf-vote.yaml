@@ -1,0 +1,298 @@
+# research-0101-plf-vote: the 2027 finance bill at the joint plenary, 1 December 2026
+#
+# Mission: establish how far the ARP got with the article-by-article vote on the
+#   2027 finance bill (bill 2026/063, amended text) at the joint plenary that
+#   resumed on Tuesday 1 December 2026, and whether the ARP passed the whole text
+#   and the CNRD voted.
+# Sources read, all on 1 December 2026 between about 13:00 and 14:30 UTC (14:00-15:30
+#   Tunis): the ARP meeting page for the sitting (8073, Arabic) and the ARP
+#   legislative file for bill 2026/063; TAP's opening dispatch, read through the
+#   search index because tap.info.tn refused direct fetches; African Manager
+#   (11:40 UTC); WebManagerCenter Arabic, carrying the same TAP dispatch; Le Temps
+#   News (12:53 Tunis); Tunisie Numérique, two pieces (10:27 UTC and 13:49 UTC);
+#   Business News (12:02 UTC); and, for the committee vote split only, allAfrica's
+#   TAP copy and TeraFinances of 25 and 26 November.
+# Window: the sitting was scheduled to resume at 10:00 Tunis time on 1 December
+#   2026; research closed at about 14:30 UTC, 15:30 Tunis.
+# Graph check: ev-arp-cnrd-plf-2027-committee-adoption-2026-11-25 is the latest
+#   PLF 2027 event. It carries the committee stage and the 5-2-0 ARP split. The
+#   ids a future plenary record would need all exist: brahim-bouderbala,
+#   imed-derbali, michkat-khaldi, maher-gtari, dhafer-sghiri, legislature, cnrd,
+#   ministry-finance and isie.
+# Shape of this file: zero records, and that is the finding. The ARP began the
+#   first-stage vote on 1 December, starting with the mission and special-mission
+#   appropriations. By the close of research no source reported the end of the
+#   mission votes, a vote on the articles in turn, a vote on the whole text, or a
+#   CNRD vote. The notes carry what the sources settle, what was voted, and what
+#   remains open.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plenary-8073-2026-12-01
+    title: جلسة عامة مشتركة يوم الثلاثاء 1 ديسمبر 2026 لتصويت أعضاء مجلس نواب
+      الشعب، في مرحلة أولى، على مشروع قانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-01"
+    url: https://www.arp.tn/reunion/details/8073
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تستأنف الجلسة العامة المشتركة أشغالها يوم الثلاثاء غرة ديسمبر 2026 بداية من
+      الساعة العاشرة (10:00) صباحا ويتضمن جدول الأعمال : تصويت أعضاء مجلس نواب
+      الشعب، في مرحلة أولى، على أحكام مشروع قانون المالية لسنة 2027
+    note: >-
+      The Assembly's own page for the sitting, read on 1 December 2026. The date
+      field reads 2026-12-01 09:00:00 with 10:00 beside it; the agenda text says
+      ten in the morning. The agenda has two stages: the ARP votes in the first
+      stage on the mission and special-mission appropriations, the articles in
+      turn and then the whole text; the CNRD votes in the second stage on the text
+      adopted by the ARP, the credits and articles in turn and then the whole text.
+      It fixes the order of the sitting. It carries no attendance, no result and
+      no vote.
+
+  - id: arp-bill-2026-063-stage-2026-12-01
+    title: مشروع قانون عدد 063/ 2026 يتعلّق بقانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-01"
+    url: https://www.arp.tn/loi/project/4328
+    tier: 2
+    lang: ar
+    excerpt: >-
+      المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة
+    note: >-
+      The Assembly's legislative file for the bill, read on 1 December 2026 at
+      about 15:30 Tunis. The page has no publication date; the date here is the
+      read date. Under the legislative path it lists the two plenary meetings of
+      30 November and 1 December 2026 and no later step. It still classes the bill
+      as before the plenary, not as adopted and not as transmitted to the CNRD or
+      to the president. The page is a live status field, not a record of a vote.
+
+  - id: tap-plf-2027-vote-begins-2026-12-01
+    title: "مجلس نواب الشعب يشرع في التصويت على مشروع قانون المالية لسنة 2027"
+    publisher: وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-12-01"
+    url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-Portal-Economy/20864329-%D9%85%D8%AC%D9%84%D8%B3-%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تونس 1 ديسمبر 2026 (وات) - شرع مجلس نواب الشعب، خلال الجلسة العامة المشتركة
+      المنعقدة اليوم الثلاثاء، برئاسة رئيس المجلس إبراهيم بودربالة
+    note: >-
+      The state agency's opening dispatch, dated 1 December 2026. tap.info.tn
+      refused direct fetches from this host on 1 December 2026, so the page was
+      read through the search index rather than retrieved whole. The visible
+      excerpt reports the start of the vote under the ARP president. It carries no
+      count and no result.
+
+  - id: am-plf-2027-vote-begins-2026-12-01
+    title: L’ARP entame le vote de PLF 2027
+    publisher: African Manager
+    date: "2026-12-01"
+    url: https://africanmanager.com/larp-entame-le-vole-de-plf2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée a débuté ses travaux par le vote des budgets alloués aux missions
+      et aux missions spéciales dans le cadre du budget de l’État 2027. Les
+      travaux de la séance se poursuivent, selon l’ordre établi, en vue de
+      finaliser le vote sur le PLF 2027.
+    note: >-
+      Read in full. Published at 11:40 UTC and modified at 11:48 UTC, so 12:40
+      Tunis. It says the ARP began the article-by-article vote on the amended
+      text and started with the mission and special-mission budgets. It reports
+      the sitting as continuing and gives no count and no result.
+
+  - id: wmc-plf-2027-vote-begins-2026-12-01
+    title: مجلس نواب الشعب يشرع في التصويت على مشروع قانون المالية لسنة 2027
+    publisher: المصدر (WebManagerCenter)
+    date: "2026-12-01"
+    url: https://ar.webmanagercenter.com/2026/12/01/431252/%D9%85%D8%AC%D9%84%D8%B3-%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%8A%D8%B4%D8%B1%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      شرع مجلس نواب الشعب، خلال الجلسة العامة المشتركة المنعقدة اليوم الثلاثاء،
+      برئاسة رئيس المجلس إبراهيم بودربالة وبحضور وزيرة المالية مشكاة سلامة
+      الخالدي، في التصويت على مشروع قانون المالية لسنة 2027 في صيغته المعدّلة،
+      فصلا فصلا.
+    note: >-
+      Read in full, 1 December 2026. Carries the same opening as the TAP dispatch,
+      adds the finance minister's presence and says the Assembly began with the
+      mission and special-mission appropriations. It says the sitting continues
+      and gives no result.
+
+  - id: letemps-plf-2027-vote-begins-2026-12-01
+    title: L’ARP entame le vote du projet de loi de finances 2027 (PLF 2027)
+    publisher: Le Temps News
+    date: "2026-12-01"
+    url: https://letemps.news/2026/12/01/larp-entame-le-vote-du-projet-de-loi-de-finances-2027-plf-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les travaux de la séance se poursuivent, selon l’ordre établi, en vue de
+      finaliser le vote sur le PLF 2027.
+    note: >-
+      Read in full. Published 1 December 2026 at 12:53 Tunis, 11:53 UTC, under the
+      same agency-style dispatch as African Manager. It reports the start of the
+      article-by-article vote and the mission budgets, and says the sitting is
+      continuing. No count and no result.
+
+  - id: tn-plenary-interruption-2026-12-01
+    title: "Tunisie : des députés interrompent le vote du projet de loi de finances
+      2027, Bouderbala suspend la séance (vidéo)"
+    publisher: Tunisie Numérique
+    date: "2026-12-01"
+    url: https://www.tunisienumerique.com/tunisie-des-deputes-interrompent-le-vote-du-projet-de-loi-de-finances-2027-bouderbala-suspend-la-seance-video/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Des députés ont interrompu, il y a quelques instants, la séance plénière de
+      l’Assemblée des représentants du peuple, consacrée au vote du projet de loi
+      de finances 2027. ... Le président de l’Assemblée, Brahim Bouderbala, a tenté
+      de calmer la situation et de rétablir le déroulement de la séance. N’y
+      parvenant pas, il a suspendu les travaux pendant dix minutes.
+    note: >-
+      Published 1 December 2026 at 10:27:39 UTC, modified at 10:34:04 UTC. Reports
+      a protest during the vote and a ten-minute suspension by the ARP president.
+      It does not say what the protest was about and does not report a result
+      after the suspension.
+
+  - id: bn-isie-protest-2026-12-01
+    title: "L’Isie provoque un nouveau tollé au Parlement : huées, députés debout et
+      séance suspendue"
+    publisher: Business News
+    date: "2026-12-01"
+    url: https://businessnews.com.tn/2026/12/01/lisie-provoque-un-nouveau-tolle-au-parlement-huees-deputes-debout-et-seance-suspendue/1431544/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Plusieurs députés se sont alors levés de leurs sièges, certains prenant
+      ostensiblement le chemin de la sortie. Des huées et des cris ont également
+      retenti dans l’hémicycle. ... le président de l’ARP a finalement annoncé une
+      suspension de la séance pour dix minutes
+    note: >-
+      Published 1 December 2026 at 12:02:01 UTC. Places the protest at the moment
+      the ARP president announced the vote on the ISIE mission, links it to the
+      earlier dispute between the ISIE president and a deputy on 25 November, and
+      reports the ten-minute suspension. The article is marked as subscriber-only
+      but the quoted passage is visible. It gives no vote count.
+
+  - id: tn-isie-mission-rejected-2026-12-01
+    title: "Loi de finances 2027 : la mission de l’ISIE n’obtient pas l’approbation
+      des députés (Vidéo)"
+    publisher: Tunisie Numérique
+    date: "2026-12-01"
+    url: https://www.tunisienumerique.com/loi-de-finances-2027-la-mission-de-lisie-nobtient-pas-lapprobation-des-deputes-video/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La mission a obtenu 44 voix favorables, contre 39 voix défavorables. Six
+      députés se sont abstenus. ... À la suite de la non-approbation de la mission,
+      la ministre des Finances a annoncé que les crédits alloués à l’ISIE seraient
+      ajustés.
+    note: >-
+      Published 1 December 2026 at 13:49:25 UTC, the latest budget-specific
+      timestamp seen in this run. Reports the rejection of the ISIE mission
+      appropriation with a count and the finance minister's statement that the
+      credits would be adjusted. It is the only source read that gives the count,
+      so the numbers are a single-outlet claim.
+
+  - id: allafrica-tap-committee-split-2026-11-25
+    title: "Tunisie: Le projet de loi de finances 2027 adopté en Commission"
+    publisher: allAfrica, with TAP
+    date: "2026-11-25"
+    url: https://fr.allafrica.com/stories/202611250655.html
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le détail du vote fait état de 5 voix pour et 2 abstentions côté ARP et à
+      l'unanimité des membres présents côté CNRD.
+    note: >-
+      A TAP dispatch syndicated by allAfrica, read on 1 December 2026 and used only
+      to check the committee vote split against the canonical event. It agrees with
+      the 5-2-0 reading.
+
+  - id: terafinances-committee-split-2026-11-26
+    title: PLF 2027 adopté en commission en Tunisie, quatorze ajouts annoncés avant
+      la plénière
+    publisher: TeraFinances
+    date: "2026-11-26"
+    url: https://terafinances.com/plf-2027-adopte-en-commission-en-tunisie-quatorze-ajouts-annonces-avant-la-pleniere-691
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le décompte communiqué à l’issue du vote fait état de cinq voix favorables et
+      de deux abstentions côté ARP, ainsi que d’une adoption à l’unanimité des
+      membres présents côté CNRD.
+    note: >-
+      Read in full, published 26 November 2026 at 16:06. Used only for the
+      committee vote split. It gives the same 5-2-0 reading as the canonical event
+      and allAfrica's TAP copy.
+
+notes:
+  - >-
+    The vote began and had not finished when research closed. The joint plenary
+    resumed at 10:00 on Tuesday 1 December 2026. The ARP page for the sitting gives
+    the order and no result: the ARP votes in a first stage on the mission and
+    special-mission appropriations, then the articles in turn, then the whole text;
+    the CNRD votes in a second stage on the text adopted by the ARP, then on the
+    whole text. African Manager, published at 11:40 UTC, says the ARP began with the
+    mission and special-mission budgets and that the sitting continued.
+    WebManagerCenter Arabic, TAP and Le Temps carry the same opening. Tunisie
+    Numérique reported at 13:49 UTC that the ISIE mission had not been approved,
+    which places the ARP in the mission stage at the time of that report. No
+    source read reports the end of the mission votes, a vote on an article, a vote
+    on the whole text, or a CNRD vote. The ARP's legislative file still listed bill
+    2026/063 among the bills before the plenary when read at about 15:30 Tunis, not
+    among adopted laws, and the ARP blog's newest post remained the one dated 27
+    November. The latest budget-specific timestamp seen is Tunisie Numérique,
+    13:49:25 UTC. The rolling list on Business News reached 14:19 Tunis, 13:19 UTC,
+    with no budget item newer than its 12:02 UTC piece. Research closed at about
+    14:30 UTC, 15:30 Tunis.
+
+  - >-
+    What was voted: the mission and special-mission appropriations, with the ISIE
+    mission among them. Tunisie Numérique gives the ISIE result as 44 for, 39
+    against and 6 abstentions, and says the finance minister announced that the
+    ISIE credits would be adjusted. No other source read gives the count; Business
+    News describes the protest at the announcement of the ISIE vote and the
+    ten-minute suspension but not the count. The count is therefore a single-outlet
+    detail and should not be carried as settled. Business News and Tunisie Numérique
+    agree that deputies stood, jeered and some left, and that Bouderbala suspended
+    the sitting for ten minutes. Tunisie Numérique dates the interruption at 10:27
+    UTC and the ISIE result at 13:49 UTC; that sequence, suspension then vote, is
+    consistent with the timestamps, but no source read narrates the resumption.
+
+  - >-
+    Articles 24, 49, 50 and 63: the joint committees rejected them on 25 November,
+    as the canonical event records and as allAfrica's TAP copy repeats when it says
+    four of the government's 70 articles were rejected. No account read reports
+    their fate in plenary. The last vote reported before the close was a mission
+    appropriation, and the agenda puts the articles after the missions, so nothing
+    read says whether they were reinstated, kept out or voted. No count for any
+    article was published before the close.
+
+  - >-
+    Dispute check: no outlet read describes the committee's two ARP votes as votes
+    against. allAfrica's TAP copy gives "5 voix pour et 2 abstentions côté ARP", TeraFinances gives "cinq voix favorables et de
+    deux abstentions", and Webdo, seen through the search index, gives the same. The
+    African Manager piece of 26 November reports the adoption without a count. The
+    canonical event's 5-2-0 reading is not contradicted by anything read today, so
+    no dispute flag is written. La Presse could not be fetched (transport error), so
+    its 25 November piece was not re-read.
+
+  - >-
+    The research cutoff is 2026-11-29. This file claims no event, so nothing in it
+    requires a cutoff change. If a later run writes the plenary event, the cutoff
+    has to move to at least 2026-12-01, the day the vote began, and probably to the
+    day the vote ends.
+
+  - >-
+    Not established: whether the ARP finished the mission votes; any vote on the
+    articles or on the whole text; the date and result of the CNRD stage; whether
+    the CNRD voted at all; the final article count of the text put to the vote; the
+    fate of articles 24, 49, 50 and 63; and any JORT publication. The figure of 80
+    articles is African Manager's count of 30 November, carried in the baseline
+    event, and was not re-verified today. No graph id is missing for a future
+    record: brahim-bouderbala, imed-derbali, michkat-khaldi, maher-gtari,
+    dhafer-sghiri, legislature, cnrd, ministry-finance and isie all exist in
+    data/people.yaml and data/institutions.yaml.

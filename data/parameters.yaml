@@ -141,9 +141,16 @@ time:
   #   Monastir-Nord approval (25 November) and the Sfax march (29 November).
   #   The Sfax march is the latest dated record, so the cutoff takes the
   #   coverage date 2026-11-29.
+  # Advanced again 2026-12-01 when the 2026-12-01 sweep merged six events and
+  #   one correction: the CNRPS cessation de paiements recorded in the joint
+  #   committee report (30 November), the ARP rejection of the ISIE mission
+  #   (1 December), the medical equipment suppliers' arrears (1 December), the
+  #   Tunisian-Algerian-Libyan business forum (1 December), and the two JORT 114
+  #   health backfills (25 and 26 November). The 1 December records are the
+  #   latest dated records, so the cutoff takes the coverage date 2026-12-01.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-11-29"
+  cutoff: "2026-12-01"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
