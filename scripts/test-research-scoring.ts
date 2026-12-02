@@ -23,6 +23,7 @@ import {
 	channelCode,
 	CHANNELS,
 	consensus,
+	hasScoringIndex,
 	iqrChange,
 	linkCheck,
 	localLevelFilter,
@@ -547,6 +548,9 @@ console.log('\n  ── exclusions ──\n');
 		`${budget.instrument.estimated_minutes} / ${budget.instrument.completion_target_minutes_max}`
 	);
 	ok('an exclusions-only scoring block validates', budgetProblems.length === 0, budgetProblems.join('; '));
+	ok('the index predicate accepts the study-002 index', hasScoringIndex(spec));
+	ok('the index predicate rejects an exclusions-only block', !hasScoringIndex(budget.scoring));
+	ok('the index predicate rejects an absent block', !hasScoringIndex(null));
 	const exclusion = (budget.scoring as { exclusions: { min_completion_seconds: number } }).exclusions;
 	ok('the citizen budget pre-registers a 60-second speed rule', exclusion.min_completion_seconds === 60);
 
