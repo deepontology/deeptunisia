@@ -161,6 +161,12 @@ export interface ScoringExclusions {
  */
 export interface ScoringExclusionsOnly {
 	exclusions: ScoringExclusions;
+	/**
+	 * Optional region groups for released rows, as on a full index. A study
+	 * with no index can still publish its optional governorate item only as
+	 * the grouped regions.
+	 */
+	regions?: ScoringRegions;
 }
 
 export type ScoringBlock = ScoringSpec | ScoringExclusionsOnly;

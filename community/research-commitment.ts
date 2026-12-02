@@ -27,7 +27,7 @@
  * vouch for what entered it.
  */
 
-import { hasScoringIndex, type ScoringBlock } from './research-scoring.ts';
+import type { ScoringBlock } from './research-scoring.ts';
 
 /** The form one stored row is released in, and the only thing fingerprinted. */
 export interface ReleaseRow {
@@ -57,7 +57,7 @@ export interface StoredRowForRelease {
  */
 export function releaseRow(spec: ScoringBlock | null | undefined, row: StoredRowForRelease): ReleaseRow {
 	const answers = { ...row.answers };
-	const regions = spec && hasScoringIndex(spec) ? spec.regions : undefined;
+	const regions = spec?.regions;
 	if (regions) {
 		const value = answers[regions.item];
 		if (typeof value === 'string') {
