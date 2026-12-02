@@ -887,10 +887,28 @@ console.log('\n  ── minimum completion time ──\n');
 	const fastEnv = researchEnv();
 	const fast = await submitAssigned(fastEnv, 'fixture', { completionMs: 119_999 });
 	ok('a completion below the floor is refused 400', fast.status === 400, fast.body.error ?? '');
+	ok(
+		'the too-fast refusal keeps its message',
+		fast.body.error === 'the completion time is below the study minimum',
+		JSON.stringify(fast.body)
+	);
+	ok(
+		'the too-fast refusal carries the remaining milliseconds',
+		fast.body.retry_after_ms === 1,
+		JSON.stringify(fast.body)
+	);
+
+	const early = await submitAssigned(researchEnv(), 'fixture', { completionMs: 30_000 });
+	ok(
+		'the wait is the exact gap to the floor',
+		early.status === 400 && early.body.retry_after_ms === 90_000,
+		JSON.stringify(early.body)
+	);
 
 	const floorEnv = researchEnv();
 	const atFloor = await submitAssigned(floorEnv, 'fixture', { completionMs: 120_000 });
 	ok('a completion at the floor is accepted', atFloor.status === 200, atFloor.body.error ?? '');
+	ok('an accepted answer carries no wait', atFloor.body.retry_after_ms === undefined);
 
 	const devEnv = researchEnv({ RESEARCH_DEV_STUDY: 'fixture', TURNSTILE_VERIFY: undefined });
 	const waived = await post(devEnv, '/api/studies/fixture/submit', submitPayload({ completionMs: 1 }));
@@ -908,7 +926,11 @@ console.log('\n  ── minimum completion time ──\n');
 		instruments: { ...FIXTURE_REGISTRY.instruments, [`${fixtureInstrument.id}@${fixtureInstrument.version}`]: scored }
 	};
 	const bot = await submitAssigned(researchEnv({ STUDIES: scoredRegistry }), 'fixture', { completionMs: 19_999 });
-	ok('a scored study refuses below half its speed rule', bot.status === 400, bot.body.error ?? '');
+	ok(
+		'a scored study refuses below half its speed rule',
+		bot.status === 400 && bot.body.retry_after_ms === 1,
+		JSON.stringify(bot.body)
+	);
 	const human = await submitAssigned(researchEnv({ STUDIES: scoredRegistry }), 'fixture', { completionMs: 25_000 });
 	ok('a fast human above that is accepted, for the published exclusion to count', human.status === 200, human.body.error ?? '');
 }

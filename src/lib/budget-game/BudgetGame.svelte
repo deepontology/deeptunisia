@@ -13,6 +13,7 @@
 		budgetAnswers,
 		channelFromLocation,
 		readLiveStudy,
+		retrySecondsLeft,
 		submissionPayload,
 		submitResponse,
 		tunisiaMonth,
@@ -78,6 +79,13 @@
 	let phase = $state<Phase>('idle');
 	let receipt = $state<string | null>(null);
 	let sending = $state(false);
+	// The wait a too-fast refusal asked for, counted from the moment the refusal
+	// arrived. The send path checks the clock itself, so a disabled button is not
+	// the only thing keeping a second request from leaving early.
+	let retryLeft = $state(0);
+	let retryMs = 0;
+	let retryStart = 0;
+	let retryTimer: ReturnType<typeof setInterval> | null = null;
 	const answeredKey = 'deeptunisia:research:citizen-budget:answered';
 	let answeredMonth = $state<string | null>(null);
 
@@ -185,8 +193,40 @@
 		}
 	}
 
+	function clearRetryTimer() {
+		if (retryTimer !== null) {
+			clearInterval(retryTimer);
+			retryTimer = null;
+		}
+	}
+
+	function resetRetry() {
+		clearRetryTimer();
+		retryMs = 0;
+		retryLeft = 0;
+	}
+
+	/** Count the server's wait down once, from the moment its refusal arrived. */
+	function startRetryCountdown(ms: number) {
+		clearRetryTimer();
+		retryMs = Number.isFinite(ms) ? Math.max(0, ms) : 0;
+		retryStart = Date.now();
+		retryLeft = retrySecondsLeft(retryMs, 0);
+		if (retryLeft === 0) return;
+		retryTimer = setInterval(() => {
+			retryLeft = retrySecondsLeft(retryMs, Date.now() - retryStart);
+			if (retryLeft === 0) clearRetryTimer();
+		}, 250);
+	}
+
+	/** True while the server's wait is still running. Reads the clock, not a tick. */
+	function retryWaiting(): boolean {
+		return retryMs > 0 && retrySecondsLeft(retryMs, Date.now() - retryStart) > 0;
+	}
+
 	async function send() {
 		if (sending) return;
+		if (retryWaiting()) return;
 		if (start !== 'draft') {
 			go('card');
 			return;
@@ -237,12 +277,14 @@
 			if (res.ok) {
 				receipt = res.receipt;
 				phase = 'sent';
+				resetRetry();
 				markAnswered();
 			} else if (res.status === 400 && res.error === 'the completion time is below the study minimum') {
 				// The floor is a data-quality rule, not a network failure. Keep the
-				// answer on screen, say what happened, and leave the send button so a
-				// reader who waited the floor out can send the same answer again.
+				// answer on screen, say how long the server asked for, and enable
+				// Send again only when that wait has run out.
 				phase = 'too-fast';
+				startRetryCountdown(res.retryAfterMs ?? 0);
 			} else if (res.status === 403 && res.error === 'submissions are closed') {
 				phase = 'refused';
 			} else if (res.status === 409) {
@@ -275,6 +317,7 @@
 		withdrawal = false;
 		receipt = null;
 		phase = 'idle';
+		resetRetry();
 		openedAt = Date.now();
 		go('intro');
 	}
@@ -296,6 +339,7 @@
 			const takes = live?.study.accepting ?? live?.study.status === 'fielding';
 			if (takes) startCheck();
 		})();
+		return () => clearRetryTimer();
 	});
 
 	// Load the human-check script quietly, and only when the challenge carried a
@@ -448,7 +492,7 @@
 			{/if}
 			<div class="actions">
 				<button class="quiet" type="button" onclick={() => go('board')}>{c.items.back}</button>
-				<button class="cta" type="button" onclick={() => void send()} disabled={sending}>{itemsSubmitLabel}</button>
+				<button class="cta" type="button" onclick={() => void send()} disabled={sending || retryLeft > 0}>{itemsSubmitLabel}</button>
 			</div>
 		</section>
 	{/if}
@@ -558,9 +602,9 @@
 			{:else if phase === 'not-open'}
 				<p class="note" role="status">{c.study.notOpen}</p>
 			{:else if phase === 'too-fast'}
-				<p class="note" role="status">{c.study.tooFast}</p>
+				<p class="note" role="status">{c.study.tooFast(retryLeft)}</p>
 				<div class="actions">
-					<button class="cta" type="button" data-send-again onclick={() => void send()} disabled={sending}>{c.study.sendAgain}</button>
+					<button class="cta" type="button" data-send-again onclick={() => void send()} disabled={sending || retryLeft > 0}>{c.study.sendAgain}</button>
 				</div>
 			{:else}
 				<p class="note" role="status">{c.study.failed}</p>

@@ -27,6 +27,7 @@ import { landingCopy } from '../src/lib/budget-study/landing-copy.ts';
 import {
 	budgetAnswers,
 	channelFromLocation,
+	retrySecondsLeft,
 	submissionPayload,
 	submitResponse,
 	tunisiaMonth
@@ -168,6 +169,41 @@ console.log('\n  ── the server answer becomes one state ──\n');
 
 	const invalid = await submitResponse('citizen-budget', payload, fake(400, { error: 'invalid-answer: expected an integer' }));
 	ok('400 is a failed send, not a gate refusal', !invalid.ok && invalid.status === 400);
+	ok('a failed send with no clock carries no wait', !invalid.ok && invalid.retryAfterMs === undefined);
+
+	const fast = await submitResponse(
+		'citizen-budget',
+		payload,
+		fake(400, { error: 'the completion time is below the study minimum', retry_after_ms: 9_000 })
+	);
+	ok(
+		'a too-fast 400 carries the message and the wait',
+		!fast.ok &&
+			fast.status === 400 &&
+			fast.error === 'the completion time is below the study minimum' &&
+			fast.retryAfterMs === 9_000
+	);
+
+	const fastNoWait = await submitResponse(
+		'citizen-budget',
+		payload,
+		fake(400, { error: 'the completion time is below the study minimum' })
+	);
+	ok('a too-fast 400 without a wait invents none', !fastNoWait.ok && fastNoWait.retryAfterMs === undefined);
+
+	const fastBadWait = await submitResponse(
+		'citizen-budget',
+		payload,
+		fake(400, { error: 'the completion time is below the study minimum', retry_after_ms: 'soon' })
+	);
+	ok('a malformed wait is ignored', !fastBadWait.ok && fastBadWait.retryAfterMs === undefined);
+
+	ok('the countdown reads whole seconds, rounded up', retrySecondsLeft(9_000, 0) === 9 && retrySecondsLeft(9_001, 0) === 10);
+	ok(
+		'the countdown stays above zero until the wait has passed',
+		retrySecondsLeft(9_000, 8_999) === 1 && retrySecondsLeft(9_000, 9_000) === 0
+	);
+	ok('the countdown is zero without a wait', retrySecondsLeft(0, 0) === 0 && retrySecondsLeft(Number.NaN, 0) === 0);
 
 	const offline = await submitResponse('citizen-budget', payload, fake(0, {}, true));
 	ok('a network failure is status 0', !offline.ok && offline.status === 0);
@@ -198,9 +234,24 @@ console.log('\n  ── the page uses the states and the police path is untouche
 		'the completion floor has its own caption and a send-again control',
 		game.includes("'the completion time is below the study minimum'") &&
 			game.includes("phase = 'too-fast'") &&
-			game.includes('c.study.tooFast') &&
+			game.includes('c.study.tooFast(retryLeft)') &&
 			game.includes('c.study.sendAgain'),
 	);
+	ok(
+		'the refusal start and stops the server wait on the card',
+		game.includes('startRetryCountdown(res.retryAfterMs ?? 0)') &&
+			game.includes('function startRetryCountdown(ms: number)') &&
+			game.includes('retryLeft = retrySecondsLeft(retryMs, Date.now() - retryStart)'),
+	);
+	ok(
+		'Send stays disabled until the countdown reaches zero, on the card and the question step',
+		(game.match(/disabled=\{sending \|\| retryLeft > 0\}/g) ?? []).length === 2,
+	);
+	ok(
+		'the send path itself refuses while the wait runs, not only the button',
+		game.includes('if (retryWaiting()) return;') && game.includes('function retryWaiting(): boolean'),
+	);
+	ok('the countdown is cleared when the component goes away', game.includes('return () => clearRetryTimer()'));
 
 	const copy = readFileSync(join(ROOT, 'src/lib/budget-game/copy.ts'), 'utf8');
 	ok('the copy keeps the state captions in one place', copy.includes('statusPaused') && copy.includes('statusAccepting'));
@@ -220,7 +271,6 @@ console.log('\n  ── the page uses the states and the police path is untouche
 			'refused',
 			'notOpen',
 			'failed',
-			'tooFast',
 			'sendAgain',
 			'prototypeView',
 			'cardNote',
@@ -231,7 +281,22 @@ console.log('\n  ── the page uses the states and the police path is untouche
 			const value = (state as unknown as Record<string, unknown>)[field];
 			return typeof value !== 'string' || value.trim().length === 0;
 		});
+		if (typeof state.tooFast !== 'function' || state.tooFast(9).trim().length === 0) missing.push('tooFast');
 		ok(`the ${locale} state copy is complete`, missing.length === 0, missing.join(', '));
+
+		const kept = {
+			en: 'still on this page',
+			fr: 'toujours sur cette page',
+			ar: 'ما زالت على هذه الصفحة'
+		}[locale];
+		const fast = state.tooFast(9);
+		ok(`the ${locale} too-fast copy gives the seconds`, fast.includes('9'), fast);
+		ok(`the ${locale} too-fast copy says the answers are kept`, fast.includes(kept), fast);
+		ok(
+			`the ${locale} too-fast copy has a send-now state at zero`,
+			state.tooFast(0).length > 0 && !/\d/.test(state.tooFast(0))
+		);
+		ok(`the ${locale} too-fast copy pluralises without a raw count bug`, state.tooFast(1).length > 0);
 	}
 
 	const landing = landingCopy;

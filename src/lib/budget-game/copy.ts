@@ -161,7 +161,8 @@ export interface Copy {
 		refused: string;
 		notOpen: string;
 		failed: string;
-		tooFast: string;
+		/** The wait in seconds before Send is enabled again; 0 means now. */
+		tooFast: (seconds: number) => string;
 		sendAgain: string;
 		prototypeView: string;
 		cardNote: string;
@@ -322,7 +323,10 @@ const en: Copy = {
 		refused: 'The study is not collecting answers right now. Nothing was sent.',
 		notOpen: 'This study is not open for answers yet. Nothing was sent.',
 		failed: 'The answer could not be sent. Nothing was stored.',
-		tooFast: "You finished faster than the study's minimum time. Nothing was stored. Wait a moment and send again.",
+		tooFast: (seconds) =>
+			seconds > 0
+				? `You finished faster than the study's minimum time. Nothing was sent, and your answers are still on this page. Send again in ${seconds} ${seconds === 1 ? 'second' : 'seconds'}.`
+				: "You finished faster than the study's minimum time. Nothing was sent, and your answers are still on this page. You can send again now.",
 		sendAgain: 'Send again',
 		prototypeView: 'This empty-start view is a prototype. The study starts from the draft. Nothing was sent.',
 		cardNote: 'Draft figures, not verified.',
@@ -528,7 +532,10 @@ const fr: Copy = {
 		refused: "L'étude ne collecte pas de réponses pour le moment. Rien n'a été envoyé.",
 		notOpen: "Cette étude n'est pas encore ouverte aux réponses. Rien n'a été envoyé.",
 		failed: "La réponse n'a pas pu être envoyée. Rien n'a été enregistré.",
-		tooFast: "Vous avez terminé plus vite que le temps minimum de l'étude. Rien n'a été conservé. Attendez un instant et renvoyez.",
+		tooFast: (seconds) =>
+			seconds > 0
+				? `Vous avez terminé plus vite que le temps minimum de l'étude. Rien n'a été envoyé et vos réponses sont toujours sur cette page. Renvoyez dans ${seconds} seconde${seconds > 1 ? 's' : ''}.`
+				: "Vous avez terminé plus vite que le temps minimum de l'étude. Rien n'a été envoyé et vos réponses sont toujours sur cette page. Vous pouvez renvoyer maintenant.",
 		sendAgain: 'Renvoyer',
 		prototypeView: "Cette vue avec une bourse vide est un prototype. L'étude part du projet. Rien n'a été envoyé.",
 		cardNote: 'Chiffres du projet, non vérifiés.',
@@ -753,7 +760,19 @@ const ar: Copy = {
 		refused: 'الدراسة لا تجمع إجابات الآن. لم يُرسل شيء.',
 		notOpen: 'هذه الدراسة ليست مفتوحة للإجابات بعد. لم يُرسل شيء.',
 		failed: 'تعذّر إرسال الإجابة. لم يُحفظ شيء.',
-		tooFast: 'أنهيت في وقت أسرع من الحدّ الأدنى المحدّد للدراسة. لم يُحفظ شيء. انتظر قليلًا ثم أرسل مرة أخرى.',
+		tooFast: (seconds) => {
+			const wait =
+				seconds === 1
+					? 'ثانية واحدة'
+					: seconds === 2
+						? 'ثانيتين'
+						: seconds <= 10
+							? `${seconds} ثوانٍ`
+							: `${seconds} ثانية`;
+			return seconds > 0
+				? `أنهيت في وقت أسرع من الحدّ الأدنى المحدّد للدراسة. لم يُرسل شيء، وإجاباتك ما زالت على هذه الصفحة. أرسل مرة أخرى بعد ${wait}.`
+				: 'أنهيت في وقت أسرع من الحدّ الأدنى المحدّد للدراسة. لم يُرسل شيء، وإجاباتك ما زالت على هذه الصفحة. يمكنك الإرسال الآن.';
+		},
 		sendAgain: 'أرسل مرة أخرى',
 		prototypeView: 'هذا العرض ببداية فارغة نموذج أوّلي. تبدأ الدراسة من المشروع. لم يُرسل شيء.',
 		cardNote: 'أرقام المشروع، لم يُتحقق منها.',

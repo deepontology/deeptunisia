@@ -124,7 +124,17 @@ export function submissionPayload(input: SubmitInput): Record<string, unknown> {
 
 export type SubmitResult =
 	| { ok: true; receipt: string }
-	| { ok: false; status: number; error: string };
+	| { ok: false; status: number; error: string; retryAfterMs?: number };
+
+/**
+ * Whole seconds to show while a refused submission's wait runs out. Rounded up,
+ * so the countdown reads 0 only once the server's wait has passed and Send can
+ * be enabled. A missing or malformed wait reads 0 rather than inventing one.
+ */
+export function retrySecondsLeft(ms: number, elapsedMs: number): number {
+	if (!Number.isFinite(ms) || ms <= 0) return 0;
+	return Math.max(0, Math.ceil((ms - Math.max(0, elapsedMs)) / 1000));
+}
 
 /**
  * POST the payload and return what the server said. A network failure is
@@ -142,12 +152,23 @@ export async function submitResponse(
 			headers: { 'content-type': 'application/json' },
 			body: JSON.stringify(payload)
 		});
-		const body = (await res.json().catch(() => ({}))) as { receipt?: unknown; error?: unknown };
+		const body = (await res.json().catch(() => ({}))) as {
+			receipt?: unknown;
+			error?: unknown;
+			retry_after_ms?: unknown;
+		};
 		if (res.ok && typeof body.receipt === 'string') return { ok: true, receipt: body.receipt };
+		const retryAfterMs =
+			typeof body.retry_after_ms === 'number' &&
+			Number.isFinite(body.retry_after_ms) &&
+			body.retry_after_ms > 0
+				? body.retry_after_ms
+				: undefined;
 		return {
 			ok: false,
 			status: res.status,
-			error: typeof body.error === 'string' ? body.error : ''
+			error: typeof body.error === 'string' ? body.error : '',
+			...(retryAfterMs !== undefined ? { retryAfterMs } : {})
 		};
 	} catch {
 		return { ok: false, status: 0, error: 'network' };
