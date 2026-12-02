@@ -1,0 +1,1891 @@
+# daily-2026-12-02: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-01T14:04:00Z (the newest feed item of the 2026-12-01
+#   run, merged as PR 166 at 16:06Z) to 2026-12-02T13:55:04Z (the newest item
+#   after this run's `npm run feed` in full mode). 70 items were screened:
+#   African Manager 53, Kapitalis 16, Nawaat 1. The stale 2026-11-03
+#   `.opencode/state/last-run.json` is not used to decide novelty; every item
+#   was filtered on its own timestamp and screened by title.
+# Sources used: `npm run feed` in full mode at 2026-12-02 15:03 local, 14:03Z, exit 0,
+#   1,200 items at the cap, +61 new, 61 aged out, 432 KB, newest item
+#   2026-12-02T13:55:04Z; languages fr 1,173, ar 22, en 5. Pages read at
+#   source are listed in the sources section and in docs/ops/daily-2026-12-02.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: plf-adoption, jort, judicial, afd. At most 4 live.
+# Cutoff: time.cutoff is 2026-12-01. The candidates dated 1 December are after
+#   it, so a merge would advance the cutoff to the coverage date 2026-12-02,
+#   with scripts/parameters.ts and scripts/test-parameters.ts. No cutoff move is
+#   made at gate 1.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plenary-8074-2026-12-02
+    title: "جلسة عامة مشتركة يوم الأربعاء 2 ديسمبر 2026 لمواصلة تصويت أعضاء مجلس نواب الشعب، في مرحلة أولى، على فصول مشروع قانون المالية لسنة 2027"
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-02"
+    url: https://www.arp.tn/reunion/details/8074
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تستأنف الجلسة العامة المشتركة أشغالها يوم الأربعاء 2 ديسمبر 2026 بداية من
+      الساعة العاشرة (10:00) صباحا لمواصلة تصويت أعضاء مجلس نواب الشعب، في مرحلة
+      أولى، على فصول مشروع قانون المالية لسنة 2027 فصلا فصلا والتصويت على
+      المشروع برمته.
+    note: >-
+      The Assembly's own page for the 2 December sitting, read at 14:55 Tunis.
+      It fixes the order for the day: continue the article-by-article first-stage
+      vote and then vote the bill as a whole. It carries no attendance, no result
+      and no vote, and at the cutoff it had no attached minutes or communique.
+
+  - id: assabah-plenary-suspended-2026-12-02
+    title: 'للتشاور حول الفصول الإضافية لـ"قانون المالية".. وزير المالية تطلب رفع الجلسة العامة'
+    publisher: Assabah News
+    date: "2026-12-02"
+    url: https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1125793-%d9%84%d9%84%d8%aa%d8%b4%d8%a7%d9%88%d8%b1-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d9%81%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%a5%d8%b6%d8%a7%d9%81%d9%8a%d8%a9-%d9%84%d9%80%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      انطلقت، صباح اليوم الأربعاء، أشغال الجلسة العامة المشتركة لمجلس نواب الشعب
+      المخصصة لمواصلة النظر في مشروع قانون المالية لسنة 2027 والتصويت على بقية
+      فصوله، بداية من الفصل 68 إلى الفصل 80، قبل أن تطلب وزيرة المالية، مشكاة
+      سلامة الخالدي، رفع الجلسة للتشاور بشأن الفصول الإضافية المقترحة.
+    note: >-
+      Published 2 December at 11:24 Tunis. Read in full. It gives the 68 to 80
+      range, the minister's request for a suspension, the committee chair Maher
+      Gtari putting the additional proposals at about 100, the committees' 14
+      adopted and four dropped articles, and the previous day's adoption of
+      articles 1 to 12 and 13 to 67 by majority, with the ISIE mission rejected
+      and its credits added to unforeseen expenditure. It reports no vote on
+      articles 68 to 80 and no whole-text vote.
+
+  - id: radionationale-plenary-resume-2026-12-02
+    title: "البرلمان: انطلاق الجلسة العامة لمواصلة النظر في الفصول الإضافية لمشروع قانون المالية"
+    publisher: Radio Nationale Tunisienne
+    date: "2026-12-02"
+    url: https://www.radionationale.tn/article/6b0fe81b24f658fa4606b815/%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D8%A8-%D8%B1%D9%81%D8%B9%D9%87%D8%A7-%D9%84%D9%84%D8%AA%D8%B4%D8%A7%D9%88%D8%B1
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وصادق المجلس، خلال جلسته العامة أمس الثلاثاء، على أحكام الميزانية الواردة
+      بالفصول من 1 إلى 12، وعلى الفصول من 13 إلى 67 من مشروع قانون المالية لسنة
+      2027، بأغلبية الأصوات، كما صادق على اعتمادات مختلف المهمات والمهمات
+      الخاصة، باستثناء اعتمادات المهمة الخاصة للهيئة العليا المستقلة للانتخابات
+      التي رفضها النواب، قبل إضافة اعتماداتها إلى باب النفقات الطارئة.
+    note: >-
+      Published 2 December at 10:41 Tunis. Read in full. It is the clearest
+      confirmation that the 1 December sitting resumed after the ISIE rejection
+      and voted articles 1 to 67. It places the ISIE credits under unforeseen
+      expenditure. It reports no result for the 68 to 80 articles.
+
+  - id: radionationale-plenary-suspended-2026-12-02
+    title: "البرلمان: رفع الجلسة العامة المخصصة لمواصلة النظر في مشروع قانون المالية لسنة 2027"
+    publisher: Radio Nationale Tunisienne
+    date: "2026-12-02"
+    url: https://www.radionationale.tn/article/6b0ff9f324f658fa460f1070/%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%B1-%D9%81%D9%8A-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2027
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أفاد عضو لجنة المالية بالبرلمان عصام شوشان الأربعاء 02 ديسمبر 2026، بأنه
+      تم رفع الجلسة العامة بالبرلمان المخصصة لمواصلة النظر في مشروع قانون المالية
+      لسنة 2027 والتصويت على بقية فصوله إلى الساعة الثانية بعد الظهر بطلب من
+      وزيرة المالية.
+    note: >-
+      Published 2 December at 11:56 Tunis. It fixes the suspension until 14:00
+      and says the minister wanted the article amendments re-read in the finance
+      committee. It gives no result.
+
+  - id: wmc-budget-provisions-2026-12-02
+    title: "PLF 2027 : l'ARP adopte les premières dispositions budgétaires"
+    publisher: WebManagerCenter (with TAP)
+    date: "2026-12-02"
+    url: https://www.webmanagercenter.com/2026/12/02/578442/plf-2027-larp-adopte-les-premieres-dispositions-budgetaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Assemblée a adopté, mardi, lors d'une séance plénière, les dispositions
+      budgétaires prévues aux articles 1 à 12 du projet de loi de finances (PLF)
+      pour l'année 2027, après avoir achevé le vote des crédits alloués aux
+      missions et missions spéciales et approuvé des amendements aux articles 5
+      et 6. ... Le nombre de voix favorables à l'adoption de ces articles a
+      oscillé entre 68 et 75 députés, tandis que les voix contre ont varié entre
+      11 et 25.
+    note: >-
+      Published 2 December, credited "WMC avec TAP". It carries the only count
+      read for articles 1 to 12 and the budget aggregates. It is TAP copy, so it
+      is one witness with the Nessma English and French versions, not several.
+      It reports no whole-text vote.
+
+  - id: am-article-16-stagiaires-2026-12-02
+    title: "ARP : 5 MDT pour les « stagiaires entrepreneurs »"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/adoption-de-larticle-16-relatif-a-la-creation-dune-ligne-de-financement-dun-montant-de-5-millions-dt-pour-encourager-la-creation-des-projets/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Assemblée a adopté l'article 16 du projet de loi de finances pour
+      l'année 2027, relatif à la création d'une ligne de financement d'un montant
+      de 5 millions de dinars au profit des étudiants et des diplômés des centres
+      de formation professionnelle titulaires du statut d'« étudiant
+      entrepreneur » et de « stagiaire entrepreneur ». ... Cet article a été
+      adopté par 85 députés, contre 4 abstentions et 18 votes contre.
+    note: >-
+      Published 2 December. Read in full. It gives the line's terms: resources of
+      the Fonds national de l'emploi, management by the Banque tunisienne de
+      solidarité under a convention with the finance and employment ministries,
+      loans from 1 January 2027 to 31 December 2028. The 85-4-18 count is this
+      outlet's alone.
+
+  - id: am-transport-maritime-aerien-2026-12-02
+    title: "5 mesures pour soutenir le transport maritime et aérien"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/de-nouvelles-mesures-pour-soutenir-le-transport-maritime-et-aerien/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Assemblée des représentants du peuple (ARP) a approuvé, lors d'une
+      séance plénière tenue mardi, au palais du Bardo, les articles 43 à 47 de la
+      loi de finances de 2027, relevant du 4e axe consacré à la promotion de
+      l'investissement public et privé.
+    note: >-
+      Published 2 December. Read in full. It confirms that the 1 December sitting
+      continued into the afternoon and evening and that the transport package was
+      voted that day, not on 2 December. It gives no count.
+
+  - id: am-public-enterprise-debts-2026-12-02
+    title: "L'Etat reprend les dettes CNRPS de l'OCA, la STS et la SNCFT"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/adoption-des-articles-51-a-54-sur-la-restructuration-des-dettes-de-plusieurs-entreprises-publiques/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Assemblée des représentants du peuple (ARP) a adopté mardi les articles
+      51 à 54 du projet de loi de finances 2027, portant notamment sur la
+      restructuration des dettes de plusieurs entreprises publiques,
+      l'augmentation du capital de la Société tunisienne du sucre et l'abandon de
+      créances fiscales dues par l'Office de l'aviation civile et des aéroports
+      (OACA).
+    note: >-
+      Published 2 December. Read in full. Article 51 authorises the finance
+      minister to subscribe to capital increases of the Office des terres
+      domaniales, the SNCFT and Transtu and to increase the own funds of the
+      SNCPA, up to the debts transferred to them towards the CNRPS. Articles 52
+      and 53 move the Société tunisienne du sucre's SNDP debt to the state and
+      raise its capital. Article 54 waives the principal of the OACA's tax debts.
+      The headline says "OCA, la STS et la SNCFT", which does not match the body;
+      the body is used in the record. No amount is given.
+
+  - id: tn-cnrps-debts-2026-12-02
+    title: "L'ARP adopte les articles 49 et 50 du projet de loi de finances 2027 relatifs à l'apurement des dettes de la CNSS"
+    publisher: Tunisie Numérique
+    date: "2026-12-02"
+    url: https://www.tunisienumerique.com/larp-adopte-les-articles-49-et-50-du-projet-de-loi-de-finances-2027-relatifs-a-lapurement-des-dettes-de-la-cnss/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'article 50 prévoit, quant à lui, que l'État se substitue à l'Office des
+      terres domaniales, à la Société nationale des chemins de fer tunisiens
+      (SNCFT), à la Société de transport de Tunis et à la Société nationale de
+      cellulose et de papier alfa pour le règlement de leurs dettes envers la
+      Caisse nationale de retraite et de prévoyance sociale, arrêtées au 31
+      décembre 2026. ... L'article prévoit également la réalisation, par décret,
+      d'une compensation entre l'État et la Caisse nationale de retraite et de
+      prévoyance sociale.
+    note: >-
+      Published 2 December. Read in full. It numbers the package 49 and 50, not
+      51 to 54 as African Manager does. Article 49 waives the CNRPS's own tax
+      control and late-collection penalties on debts registered at 31 December
+      2026. It gives no amount and no count for these articles. The headline says
+      CNSS but the body and the whole article are about the CNRPS.
+
+  - id: am-ministre-khaldi-reserves-2026-12-02
+    title: "La ministre Khaldi émet des réserves sur des articles de loi"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/la-ministre-des-finances-precise-que-les-articles-additionnels-emanent-des-deputes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La ministre des Finances, Mechket Slama Khaldi, a précisé mardi que les
+      articles additionnels proposés dans le cadre du projet de loi de finances
+      2027 émanaient des députés et non de son département, dont la position
+      varie entre acceptation totale ou partielle, réserves et rejet.
+    note: >-
+      Published 2 December. Read in full. It reports the minister saying the
+      ministry would state its reservations article by article at the vote. It
+      does not name the articles or the number of reservations.
+
+  - id: espacemanager-plf-summary-2026-12-02
+    title: "PLF 2027 : les dernières mesures adoptées et rejetées à l'ARP"
+    publisher: Espace Manager
+    date: "2026-12-02"
+    url: https://espacemanager.com/plf-2027-mesures-adoptees-rejetees-budget-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le 1er décembre, l'ARP a également adopté les articles 51 à 54 du PLF 2027.
+      Ces dispositions visent à améliorer la situation financière de plusieurs
+      entreprises publiques. Elles autorisent notamment le ministre des Finances
+      à participer aux augmentations de capital de l'Office des terres domaniales,
+      de la Société nationale des chemins de fer tunisiens (SNCFT) et de la
+      Société des transports de Tunis (Transtu).
+    note: >-
+      Published 2 December at 11:47 Tunis. A synthesis of the 1 December votes.
+      It independently summarises the debt package, the 35 million dinars for
+      community companies (articles 20 and 21, with 5 million in interest-free
+      loans and an extension to 31 December 2028), the 140 million dinars for
+      cattle and olives (articles 34 to 37), and the 55 to 67 tax and customs
+      articles. It gives no count for the debt, community-company or agriculture
+      articles and no whole-text vote.
+
+
+  - id: jort-115-2026-12-01-fr-pdf
+    title: "Journal officiel de la République tunisienne n° 115 du 1er décembre 2026, édition française"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-12-01"
+    url: https://www.pist.tn/jort/2026/2026F/Jo1152026.pdf
+    tier: 1
+    lang: fr
+    excerpt: >-
+      Le colonel pharmacien, Sami Layouni, professeur hospitalo-universitaire en
+      pharmacie, est déchargé des fonctions de chef de service de laboratoire
+      d'hématologie à l'hôpital militaire principal d'instruction de Tunis, à
+      compter du 25 novembre 2026.
+  - id: jort-115-2026-12-01-ar-pdf
+    title: "الرائد الرسمي للجمهورية التونسية عدد 115 مؤرخ في 1 ديسمبر 2026"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-12-01"
+    url: https://lake.jort.tn/journal-officiel/ar/2026/115.pdf
+    tier: 1
+    lang: ar
+    excerpt: >-
+      يُنهى تكليف العقيد صيدلي سامي العيوني، أستاذ استشفائي جامعي في الصيدلة،
+      بمهام رئيس قسم مخبر تحاليل أمراض الدم بالمستشفى العسكري الأصلي للتعليم
+      بتونس، ابتداء من 25 نوفمبر 2026.
+
+
+  - id: bn-joudi-warrants-2026-12-02
+    title: "Blanchiment d'argent : mandats de dépôt contre Moez Joudi et trois cadres de la BTE"
+    publisher: Business News
+    date: "2026-12-02"
+    url: https://businessnews.com.tn/2026/12/02/blanchiment-dargent-mandats-de-depot-contre-moez-joudi-et-trois-cadres-de-la-bte/1431702/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le juge d'instruction du Pôle judiciaire économique et financier a émis,
+      mardi 1er décembre 2026, des mandats de dépôt à l'encontre de l'intéressé
+      et de trois directeurs centraux de la Banque de Tunisie et des Émirats
+      (BTE), dans le cadre d'une enquête portant sur des soupçons de blanchiment
+      d'argent.
+    note: >-
+      Published 2 December 2026 at 10:28, credited to Nadya Jennene, read in
+      full. It names the bank, dates the warrants to Tuesday 1 December, dates
+      the prosecutor's custody order to 22 November and the investigating brigade
+      to El Aouina, and describes the suspicion as an entente to launder money.
+      It gives the BTE shareholding from the accounts closed at 31 December 2025
+      as 32.19 per cent for the Tunisian state, 8.62 per cent for the Tunisian
+      Post and 40.80 per cent for the Abu Dhabi Investment Authority, and dates
+      the bank's creation to 1982 under a state convention with that authority.
+
+  - id: tn-joudi-warrants-2026-12-02
+    title: "Tunisie : mandats de dépôt contre Moez Joudi et trois cadres bancaires"
+    publisher: Tunisie Numerique
+    date: "2026-12-02"
+    url: https://www.tunisienumerique.com/tunisie-mandats-de-depot-contre-moez-joudi-et-trois-cadres-bancaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le premier juge d'instruction auprès du Pôle judiciaire économique et
+      financier a émis, dans la soirée du mardi 1er décembre 2026, des mandats
+      de dépôt en prison à l'encontre de l'expert bancaire et financier Moez
+      Joudi et de trois directeurs centraux d'une banque étrangère dont l'État
+      tunisien détient une participation au capital.
+    note: >-
+      Published 2 December 2026, credited to Yassine Atoui, read in full. It
+      dates the warrants to the evening of 1 December, the prosecutor's custody
+      authorisation to "the end of the previous-but-one week", and the
+      investigation to the El Aouina brigade. It does not name the bank. Its
+      account of the suspicion and its chronology track Babnet closely.
+
+  - id: webdo-joudi-warrants-2026-12-02
+    title: "Affaire Moez Joudi : Quatre mandats de dépôt dans le dossier de blanchiment présumé"
+    publisher: Webdo
+    date: "2026-12-02"
+    url: https://www.webdo.tn/fr/actualite/national/affaire-moez-joudi-quatre-mandats-de-depot-dans-le-dossier-de-blanchiment-presume/408028/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les personnes visées sont Moez Joudi, expert financier et administrateur
+      de la BTE, ainsi que trois responsables de cet établissement bancaire :
+      Taoufik Khemissi, ancien directeur général par intérim, Hanene Laabidi et
+      Salma Zouari.
+    note: >-
+      Published 2 December 2026 at 10:11, credited to Mohamed Fethi, read in
+      full. The only general outlet read that names all three bank executives.
+      It says the warrants were issued by the investigating judge of the first
+      cabinet at the pole on Tuesday evening, gives four warrants, and dates the
+      custody to 23 November. It names Joudi as a BTE director.
+
+  - id: kapitalis-joudi-warrants-2026-12-02
+    title: "Tunis | Mandats de dépôt à l'encontre de Moez Joudi"
+    publisher: Kapitalis
+    date: "2026-12-02"
+    url: https://kapitalis.com/tunisie/2026/12/02/tunis-mandats-de-depot-a-lencontre-de-moez-joudi/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Hier soir, mardi 1er décembre 2026, le premier juge d'instruction du Pôle
+      judiciaire économique et financier a émis des mandats de dépôt à l'encontre
+      de l'expert bancaire et financier Moez Joudi, ainsi que de trois directeurs
+      centraux de la Banque de Tunisie et des Emirats (BTE), cotée à la Bourse
+      de Tunis, dont l'État tunisien détient une partie du capital.
+    note: >-
+      One of the two seeds, credited to I. B., read in full. It names the three
+      executives only by function, names the bank, and adds that it is listed on
+      the Tunis stock exchange with part of its capital held by the state. Its
+      case facts are credited in the text to Babnet. It dates the prosecutor's
+      authorisation "a week ago", which is the outlier in the file.
+
+  - id: mosaique-ar-joudi-warrants-2026-12-02
+    title: "بطاقات إيداع بالسجن في حقّ معز الجودي ومسؤولين ببنك"
+    publisher: Mosaique FM
+    date: "2026-12-02"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1538960/%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%81%D9%8A-%D8%AD%D9%82-%D9%85%D8%B9%D8%B2-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D9%8A-%D9%88%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%A8%D8%A8%D9%86%D9%83
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أصدر قاضي التحقيق بالقطب القضائي الاقتصادي والمالي بطاقات إيداع بالسجن في
+      حقّ الخبير البنكي والمالي معز الجودي وعدد من المسؤولين ببنك ذي مُساهمة
+      أجنبية تملك الدولة جزءًا من رأس ماله، وذلك على خلفية أبحاث تتعلّق «بشبهات
+      فساد مالي وإداري وتبييض أموال».
+    note: >-
+      Published 2 December 2026 at 11:14, read through the AMP page. It gives the
+      bank as one with foreign participation in which the state owns part of the
+      capital, gives no number for the executives, and frames the suspicion as
+      financial and administrative corruption and money laundering. African
+      Manager's French text is a translation of this item.
+
+  - id: am-joudi-warrants-2026-12-02
+    title: "Mandat de dépôt contre un expert financier et des banquiers !"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/mandat-de-depot-contre-un-expert-financier-et-des-banquiers/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le juge d'instruction près du Pôle judiciaire économique et financier a
+      émis des mandats de dépôt contre l'expert financier Moez Joudi et des
+      responsables d'une banque, pour des soupçons de corruption financière et
+      administrative, ainsi que pour blanchiment d'argent, nous apprend mosaique
+      fm.
+    note: >-
+      One of the two seeds, read in full. Credited to African Manager and
+      explicitly sourced to Mosaique FM, whose account it translates. It names no
+      bank, gives no number of executives and adds "corruption financière et
+      administrative" to the money-laundering count.
+
+  - id: babnet-joudi-warrants-2026-12-02
+    title: "إصدار بطاقات إيداع بالسجن في حق معز الجودي وثلاثة مسؤولين ببنك أجنبي"
+    publisher: Babnet
+    date: "2026-12-02"
+    url: https://www.babnet.net/rttdetail-340925.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أصدر قاضي التحقيق الأول بالقطب القضائي الاقتصادي والمالي، مساء الثلاثاء،
+      بطاقات إيداع بالسجن في حق الخبير البنكي والمالي معز الجودي وثلاثة مديرين
+      مركزيين ببنك أجنبي تملك الدولة التونسية نسبة من رأسماله.
+    note: >-
+      Published Wednesday 2 December 2026 at 08:51, read in full after decoding
+      the page from windows-1256. It dates the warrants to Tuesday evening, gives
+      three central directors of a foreign bank in which the state holds part of
+      the capital, dates the prosecutor's authorisation to "the end of the week
+      before last" and describes a "وفاق" (entente) to launder money. It is the
+      origin Kapitalis credits for its case facts. It does not name the bank.
+
+  - id: assabah-joudi-warrants-2026-12-02
+    title: "بطاقات إيداع ضد معز الجودي واطارات بنكية"
+    publisher: Assabah News
+    date: "2026-12-02"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/1125817-%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D8%B6%D8%AF-%D9%85%D8%B9%D8%B2-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D9%8A-%D9%88%D8%A7%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D9%83/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      بإذن من قاضي التحقيق المتعهد بالقطب القضائي الاقتصادي والمالي بتونس تم
+      إصدار بطاقات إيداع بالسجن ضد الخبير البنكي والمالي معز الجودي وكذلك 3
+      اطارات بنكية.
+    note: >-
+      Published 2 December 2026 at 12:17, credited to Saida Missaoui, read in
+      full. It dates the custody to Sunday 22 November and describes the bank as
+      "one of the private banks in Tunisia", a characterisation that sits oddly
+      with the foreign and state-share descriptions elsewhere. It also says the
+      four were referred "under the terrorism law and money laundering", wording
+      that matches the custody regime described by La Presse rather than a
+      charge.
+
+  - id: ultra-joudi-warrants-2026-12-02
+    title: "4 بطاقات إيداع بالسجن في حق معز الجودي و3 إطارات بنكية"
+    publisher: Ultra Tunisia (ultrasawt)
+    date: "2026-12-02"
+    url: https://ultratunisia.ultrasawt.com/4-%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%81%D9%8A-%D8%AD%D9%82-%D9%85%D8%B9%D8%B2-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D9%8A-%D9%883-%D8%A5%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D9%83%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%94%D8%AE%D8%A8%D8%A7%D8%B1
+    tier: 4
+    lang: ar
+    excerpt: >-
+      أصدر قاضي التحقيق الأول بالقطب القضائي الاقتصادي والمالي أربع بطاقات إيداع
+      بالسجن في حق الخبير البنكي والمالي معز الجودي وثلاثة إطارات ببنك تونس
+      والإمارات، وفق منشور لمرصد الحرية لتونس بتاريخ 2 ديسمبر/كانون الأول 2026.
+    note: >-
+      Published 2 December 2026, read in full. It reports a post by the rights
+      monitor Observatoire des libertes de Tunisie and attributes to it both the
+      BTE naming and the four names and posts: Joudi as an independent board
+      member since 2025 and audit committee chair, Tawfik Khemissi as risk head
+      and former acting director general, Hanen Abidi as internal audit director
+      and audit committee secretary, and Salma Zouari as human capital director
+      and appointments committee secretary. It also gives 22 November for the
+      prosecutor's authorisation and the 18-19 November replacement and
+      reinstatement of the director general. The monitor's post itself was not
+      read, and the names are used only where Webdo or the monitor carries them.
+
+  - id: lapresse-joudi-garde-a-vue-2026-11-23
+    title: "Soupçons de blanchiment d'argent : Moez Joudi et trois cadres bancaires arrêtés"
+    publisher: La Presse de Tunisie
+    date: "2026-11-23"
+    url: https://www.lapresse.tn/2026/11/23/soupcons-de-blanchiment-dargent-moez-joudi-et-trois-cadres-bancaires-arretes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'expert bancaire et financier Moez Joudi ainsi que trois cadres bancaires
+      ont été placés en garde à vue dans le cadre d'une enquête portant sur des
+      soupçons de blanchiment d'argent. La mesure a été ordonnée par le ministère
+      public près du Tribunal de première instance de Tunis.
+    note: >-
+      Published 23 November 2026, read through the allAfrica syndication
+      (fr.allafrica.com/stories/202611230481.html) because lapresse.tn refused
+      fetches. It says the prosecutor at the Tunis Court of First Instance
+      ordered the custody, the El Aouina brigade investigates, Joudi is an
+      "administrateur" and the other three are central executives of the bank,
+      and the initial custody was set at five days under the provisions on
+      combating terrorism and preventing money laundering. That last point is the
+      likely source of the "terrorism law" wording in Assabah.
+
+  - id: mosaique-fr-joudi-garde-a-vue-2026-11-23
+    title: "Un expert financier et trois cadres bancaires en garde à vue"
+    publisher: Mosaique FM
+    date: "2026-11-23"
+    url: https://www.mosaiquefm.net/amp/fr/national-tunisie/1537822/un-expert-financier-et-trois-cadres-bancaires-en-garde-a-vue
+    tier: 3
+    lang: fr
+    excerpt: >-
+      D'après une source sécuritaire, l'expert financier Moez Joudi et trois
+      cadres bancaires ont été placés en garde à vue, pour des soupçons de
+      « blanchiment d'argent » et ce, dans le cadre d'une enquête menée par la
+      L'unité nationale de recherches et d'investigations sur les crimes
+      financiers complexes de la Garde nationale.
+    note: >-
+      Published 23 November 2026 at 08:29, read through the AMP page. The first
+      report read of the custody, attributed to a security source. It names the
+      National Guard unit with a slightly different title from the other outlets
+      and gives no bank.
+
+  - id: bn-bte-four-gardes-a-vue-2026-11-24
+    title: "BTE : quatre gardes à vue, une volte-face ministérielle et trop de questions sans réponse"
+    publisher: Business News
+    date: "2026-11-24"
+    url: https://businessnews.com.tn/2026/11/24/bte-quatre-gardes-a-vue-une-volte-face-ministerielle-et-trop-de-questions-sans-reponse/1430291/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Dimanche 22 novembre, Business News révèle que quatre personnes liées à la
+      banque, dont un administrateur, font l'objet de mesures de garde à vue dans
+      une enquête pour soupçons de blanchiment d'argent.
+    note: >-
+      Published 24 November 2026 at 11:01, credited to Raouf Ben Hedi, read in
+      part: the article is subscriber-only after its opening. It dates the
+      custody revelation to Sunday 22 November and records the 18 November
+      replacement of Feriel Chabrak by Taoufik Khemissi and her reinstatement on
+      19 November. It is used for the chronology and the governance context, not
+      for the charges.
+
+  - id: cmf-bte-board-2024-07-30
+    title: "Bulletin Officiel N°7164, liste des membres du conseil d'administration de la BTE"
+    publisher: Conseil du Marché Financier (CMF)
+    date: "2024-07-30"
+    url: https://www.cmf.tn/sites/default/files/pdfs/publications/bulletin-officiel/bo30072024.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      M. Moez JOUDI, Lui même, Administrateur, Président du comité Permanent
+      d'Audit, mandat 2022-2023-2024, activité professionnelle enseignant à
+      l'IHE-IAE Tunis et l'Académie des banques et finances, consultant.
+    note: >-
+      Read as a PDF. The bulletin's board table for the Banque de Tunisie et des
+      Emirats lists Moez Joudi as a director and chair of the permanent audit
+      committee for the 2022-2023-2024 term, with directorships at Land'Or and
+      Air Cargo Express. This is an issuer registry record, so it supports the
+      identity and the board role; it does not cover his status in 2026, which
+      the monitor's post and Webdo give as current.
+
+  - id: mosaique-fr-abdelli-appeal-2026-12-01
+    title: "La condamnation de Samir Abdelli confirmée en appel"
+    publisher: Mosaique FM
+    date: "2026-12-01"
+    url: https://www.mosaiquefm.net/amp/fr/national-tunisie/1538808/la-condamnation-de-samir-abdelli-confirmee-en-appel
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Chambre criminelle spécialisée dans l'examen des affaires de terrorisme,
+      près la Cour d'appel de Tunis a confirmé la condamnation en première
+      instance de l'homme d'affaires et ancien candidat à l'élection
+      présidentielle de 2014, Samir Abdelli, à 18 ans de prison.
+    note: >-
+      Published 1 December 2026 at 08:48, read through the AMP page. It gives the
+      appeal chamber, the confirmation and the 18 years, and lists the charges
+      as disclosure of state secrets, conspiracy against state security,
+      collusion with foreign entities and suspicions of money laundering.
+
+  - id: mosaique-ar-abdelli-appeal-2026-12-01
+    title: "إقرار الحكم بـ18 سنة سجنا في حق المترشح السابق للرئاسة سمير العبدلي"
+    publisher: Mosaique FM
+    date: "2026-12-01"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1538806/%D8%A5%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A8%D9%8018-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86%D8%A7-%D9%81%D9%8A-%D8%AD%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D8%B4%D8%AD-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%84%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D8%AF%D9%84%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجنائية المختصة بالنظر في قضايا الإرهاب بمحكمة الاستئناف
+      بتونس بإقرار الحكم الإبتدائي القاضي بسجن المحامي ورجل الأعمال والمترشح
+      السابق للانتخابات الرئاسية سنة 2014 سمير العبدلي لمدة 18 سنة سجنا.
+    note: >-
+      Published 1 December 2026 at 08:43, read through the AMP page. The Arabic
+      counterpart of the French item; it adds that Abdelli is a lawyer and
+      businessman and repeats the charge list.
+
+  - id: kapitalis-abdelli-appeal-2026-12-01
+    title: "Affaire Samir Abdelli | Verdict de la Cour d'appel"
+    publisher: Kapitalis
+    date: "2026-12-01"
+    url: https://kapitalis.com/tunisie/2026/12/01/affaire-samir-abdelli-verdict-de-la-cour-dappel/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Chambre criminelle spécialisée dans l'examen des affaires de terrorisme
+      près la Cour d'appel de Tunis a en effet confirmé la peine de 18 ans
+      d'emprisonnement prononcée en première instance à l'encontre de l'intéressé,
+      affirme une source citée par Mosaïque FM.
+    note: >-
+      One of the two seeds, credited to Y. N., read in full. It states the
+      chamber, the 18 years and the confirmation, and credits the news to a
+      source cited by Mosaique FM. It describes the charges as grave offences
+      touching national security and other financial offences, including
+      suspicions of money laundering, without listing them.
+
+  - id: bn-abdelli-appeal-2026-12-01
+    title: "Affaire Samir Abdelli : la peine de 18 ans de prison confirmée en appel"
+    publisher: Business News
+    date: "2026-12-01"
+    url: https://businessnews.com.tn/2026/12/01/affaire-samir-abdelli-la-peine-de-18-ans-de-prison-confirmee-en-appel/1431488/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de terrorisme près la
+      Cour d'appel de Tunis a confirmé le jugement de première instance
+      condamnant l'avocat et homme d'affaires Samir Abdelli à 18 ans de prison
+      ferme.
+    note: >-
+      Published 1 December 2026 at 08:03 UTC, credited to N.J, read in full. It
+      recaps the 28 May 2024 deposit warrant, the initial charges, the referral
+      to the terrorism chamber of the Tunis Court of First Instance, and the
+      7 July 2026 first-instance judgment of 18 years with three years for the
+      driver and two years for the secretary, who appeared free. It says Abdelli
+      denied the charges and described his activity as his professional work as a
+      business lawyer.
+
+  - id: assabah-abdelli-appeal-2026-12-01
+    title: "تأييد الحكم بـ18 سنة سجنا ضد المترشح السابق للرئاسة سمير العبدلي"
+    publisher: Assabah News
+    date: "2026-12-01"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/1125566-%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A8%D9%8018-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86%D8%A7-%D8%B6%D8%AF-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D8%B4%D8%AD-%D8%A7%D9%84%D8%B3/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      ايدت دائرة الإرهاب بمحكمة الاستئناف بتونس الحكم الابتدائي الصادر ضد
+      المترشح سابقاً للانتخابات الرئاسية سمير العبدلي والقاضي بسجنه مدة 18 سنة.
+    note: >-
+      Published 1 December 2026 at 10:36, read in full. It states the appeal
+      confirmation and the 18 years and describes the case as offences of a
+      terrorist nature including disclosure of state secrets for the benefit of a
+      terrorist organisation and money laundering, a charge formulation no other
+      outlet read uses.
+
+  - id: ultra-abdelli-appeal-2026-12-01
+    title: "تأييد الحكم بسجن المرشح الرئاسي السابق سمير العبدلي لمدة 18 عامًا"
+    publisher: Ultra Tunisia (ultrasawt)
+    date: "2026-12-01"
+    url: https://ultratunisia.ultrasawt.com/%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A8%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AD-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D8%AF%D9%84%D9%8A-%D9%84%D9%85%D8%AF%D8%A9-18-%D8%B9%D8%A7%D9%85%D9%8B%D8%A7/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%94%D8%AE%D8%A8%D8%A7%D8%B1
+    tier: 4
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجنائية المختصة بالنظر في قضايا الإرهاب بمحكمة الاستئناف
+      بتونس بتأييد الحكم الابتدائي القاضي بسجن المرشح السابق للانتخابات
+      الرئاسية سمير العبدلي لمدة 18 عامًا، في قضية تتعلق «بالإرشاد والتدبير
+      والمساعدة بهدف ارتكاب جريمة إرهابية وغسل الأموال المرتبط بجرائم إرهابية».
+    note: >-
+      Published 1 December 2026, read in full. It gives a narrower formulation of
+      the conviction offences than the other outlets and attributes the case
+      history to the Observatoire des libertes de Tunisie: the May 2024 arrest
+      after a complaint by Abdelli's brother, the August 2025 close of the
+      investigation, the referral, the 7 July 2026 judgment, the 23 years in
+      total for the three defendants, and the defence's intention to appeal in
+      cassation. The monitor's own text was not read.
+
+  - id: lecourrier-abdelli-appeal-2026-12-02
+    title: "Tunisie : la Cour d'appel confirme 18 ans de prison pour Samir Abdelli"
+    publisher: Le Courrier de l'Atlas
+    date: "2026-12-02"
+    url: https://www.lecourrierdelatlas.com/tunisie-la-cour-dappel-confirme-18-ans-de-prison-pour-samir-abdelli/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La justice tunisienne a confirmé le 1er décembre la peine prononcée en
+      première instance à l'encontre de Samir Abdelli.
+    note: >-
+      Published 2 December 2026, credited to Seif Soudani, read in full. The only
+      outlet read that dates the confirmation to 1 December. It reports the
+      appeal chamber, the 18 years, the charges of disclosure of state secrets,
+      conspiracy against state security, presumed links with foreign entities and
+      money laundering, the Panama Papers mention, and the defence's stated
+      intention to seek cassation.
+
+  - id: tunisie-telegraph-abdelli-appeal-2026-11-30
+    title: "تونس- 18 سنة سجنا للمرشح الرئاسي السابق سمير عبدلي"
+    publisher: Tunisie Telegraph
+    date: "2026-11-30"
+    url: https://tunisie-telegraph.com/2026/11/%d8%aa%d9%88%d9%86%d8%b3-18-%d8%b3%d9%86%d8%a9-%d8%b3%d8%ac%d9%86%d8%a7-%d9%84%d9%84%d9%85%d8%b1%d8%b4%d8%ad-%d8%a7%d9%84%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d9%82-%d8%b3/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      كما قضت الدائرة بسجن سائق سمير عبدلي مدة ثلاثة أعوام، فيما صدر حكم بالسجن
+      لمدة عامين في حق الكاتبة الخاصة بمكتب المحاماة. وأيدت الدائرة الجنائية
+    note: >-
+      Used only as date evidence. The article page refused direct fetches (403);
+      the timestamp 2026-11-30T21:49:00+01:00, last modified 22:51, was read from
+      the structured data in the page HTML, and the excerpt is from the search
+      index. It reports the same confirmation and the co-defendants' sentences.
+      On that timestamp a published report existed on the evening of 30 November,
+      which is why the ruling is dated before 1 December here.
+
+  - id: bn-abdelli-profile-2026-07-08
+    title: "L'énigme Samir Abdelli"
+    publisher: Business News
+    date: "2026-07-08"
+    url: https://businessnews.com.tn/2026/07/08/lenigme-samir-abdelli/1409282/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Mardi 7 juillet 2026, la chambre criminelle spécialisée dans les affaires de
+      terrorisme le condamne en première instance à 18 ans de prison.
+    note: >-
+      Published 8 July 2026, credited to Maya Bouallegui, read in full through the
+      Tunisia Times republication, which carries the complete text and links the
+      original. It gives the first-instance judgment of 7 July 2026 and the
+      co-defendants, the 28 May 2024 arrest and initial charges, the August 2025
+      close of the investigation and referral, and the biography: born 12
+      December 1967 in Tunis, lawyer and businessman, 2014 independent
+      presidential candidate with 20,000 sponsorships, 0.15 per cent and 5,054
+      votes, named in SwissLeaks and the Panama Papers.
+
+
+  - id: fr-embassy-afd-conventions-2026-12-01
+    title: "L'Agence francaise de developpement (AFD) renforce son partenariat avec la Tunisie a travers trois nouveaux financements"
+    publisher: Ambassade de France en Tunisie (La France en Tunisie)
+    date: "2026-12-02"
+    url: https://tn.diplomatie.gouv.fr/fr/lagence-francaise-de-developpement-afd-renforce-son-partenariat-avec-la-tunisie-travers-trois
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Tunis, le 1er decembre 2026. En presence du Ministre de l'Economie et la
+      Planification M. Samir Abdelhafidh et de Son Excellence Mme Anne Gueguen,
+      Ambassadrice de France, l'Agence francaise de developpement (AFD),
+      representee par son Directeur executif charge des geographies, M. Mathieu
+      Vasseur, confirme son engagement aux cotes de la Republique tunisienne a
+      travers la signature de trois conventions de financement.
+    note: >-
+      The joint AFD and French foreign ministry communique, read in full on the
+      embassy site. It is datelined Tunis, 1 December 2026, and published on
+      2 December 2026. It gives EUR 42 million to the RFR, EUR 14.5 million for
+      DEPOLMED through ONAS, and a global budget of EUR 21.4 million for the
+      tourism training project, and it quotes Economy and Planning Minister
+      Samir Abdelhafidh putting the financing signed that day at EUR 72.5
+      million. It carries no consolidated total of its own, no loan tenor, rate
+      or grace period, and no signature line naming who signed each instrument.
+      Its framing is three conventions between the AFD and, respectively, the
+      RFR company, ONAS as implementing agency, and AFMT as implementing
+      agency. The page does not carry the EUR 77.9 million figure that the same
+      communique carries where Kapitalis and ilBoursa syndicate it, so either
+      the page is abridged or the total was added in distribution; this record
+      does not decide which.
+  - id: radio-nationale-afd-conventions-2026-12-01
+    title: "وزارة الاقتصاد والتخطيط: توقيع عدد من الاتفاقيات المالية الخاصة بعدد من المشاريع التنموية"
+    publisher: Radio Nationale Tunisienne (الاذاعة الوطنية)
+    date: "2026-12-01"
+    url: https://www.radionationale.tn/article/6b0ef6e124f658fa46935dbe/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%88%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أشرف وزير الاقتصاد والتخطيط سمير عبد الحفيظ اليوم الثلاثاء 1 ديسمبر 2026
+      بمقر الوزارة على توقيع عدد من الاتفاقيات المالية مع المدير التنفيذي بالوكالة
+      الفرنسية للتنمية ماتيو فاسور وبحضور سفيرة فرنسا بتونس آن غيغن والرئيس المدير
+      العام للديوان الوطني للتطهير والرئيس المدير العام لشركة تونس للشبكة الحديدية
+      السريعة ومدير وكالة التكوين في مهن السياحة.
+    note: >-
+      Published 1 December 2026 at 17:22, read in full. This is the economy
+      ministry's own account of the ceremony, carried by the Tunisian national
+      radio: the minister presided at the ministry headquarters over the signing
+      of several financial agreements with AFD executive director Mathieu
+      Vasseur, in the presence of the French ambassador, the chief executive of
+      ONAS, the chief executive of the RFR company and the director of AFMT. It
+      names the three operations, sanitation works at Sousse, Jedaida and South
+      Meliane, the RFR line D extension towards Gobaa, and the tourism training
+      programme, and says the minister and Vasseur would sign the third
+      financing agreement, worded in the future tense, which suggests the piece
+      was filed during the ceremony. It gives no amounts. Its value is the venue
+      and the list of attending signatories.
+  - id: tunisien-tn-afd-conventions-2026-12-02
+    title: "بقيمة 241 مليون دينار: توقيع 3 اتفاقيات تمويل مع الوكالة الفرنسية للتنمية"
+    publisher: Tunisien.tn
+    date: "2026-12-02"
+    url: https://www.tunisien.tn/%d8%aa%d9%88%d9%86%d8%b3/%d8%a8%d9%82%d9%8a%d9%85%d8%a9-241-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%8a%d9%86%d8%a7%d8%b1-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-3-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%aa%d9%85%d9%88
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وقع وزير الإقتصاد والتخطيط سمير عبد الحفيظ وMathieu Vasseur المدير التنفيذي
+      للعمليات الجغرافية بالوكالة الفرنسية للتنمية (AFD) وسفيرة فرنسا بتونس Anne
+      Gueguen بعد ظهر الثلاثاء 01 ديسمبر 2026، على اتفاقيتى ضمان واتفاقية تمويل بين
+      الجمهورية التونسية والوكالة بمبلغ جملي قدره 72,5 مليون أورو.
+    note: >-
+      Read in full at source, last updated 2 December 2026. The clearest
+      statement of the instrument structure found anywhere: two guarantee
+      agreements and one financing agreement concluded between the Tunisian
+      Republic and the agency, EUR 14.5 million for the DEPOLMED sanitation
+      project and EUR 42 million for the RFR as the two guarantees, EUR 16
+      million for the tourism training programme as the financing agreement, plus
+      a EUR 4.4 million grant agreement signed within the same project. It puts
+      the total at EUR 72.5 million, about 240 million dinars, and gives the
+      EUR 4.4 million as a grant, hiba, without naming the grantor. The wording
+      matches the African Manager Arabic dispatch closely, so the two are one
+      origin, not two witnesses.
+  - id: am-afd-conventions-241mdt-2026-12-02
+    title: "Tunisie-France : 241 MDT pour le rail, l'ONAS et l'emploi"
+    publisher: African Manager
+    date: "2026-12-02"
+    url: https://africanmanager.com/tunisie-france-trois-conventions-de-financement-de-241-md-pour-soutenir-le-transport-ferroviaire-lassainissement-et-lemploi-des-jeunes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Trois conventions de financement, ont ete signes, mardi, 1er decembre
+      2026, a Tunis, avec l'Agence francaise de developpement (AFD), moyennant
+      une enveloppe de 72,5 millions d'euros (soit l'equivalant de 241 millions
+      de dinars), destinees a accompagner des projets structurants dans les
+      domaines du transport ferroviaire, de l'assainissement et de la formation
+      aux metiers du tourisme.
+    note: >-
+      One of the two seed pieces, read in full, published 2 December 2026 at
+      08:09. It carries the TAP and ministry figures and wording: EUR 72.5
+      million, about 241 million dinars, EUR 42 million or 140 million dinars for
+      the RFR, EUR 14.5 million or 48.2 million dinars for DEPOLMED, EUR 16
+      million or about 53 million dinars for the tourism training programme. It
+      names the three presences, the minister, the ambassador and Vasseur. It
+      gives the three line items, not a fourth grant, and its three items sum to
+      72.5. It also reports the minister putting the active AFD portfolio in
+      Tunisia at about EUR 2.46 billion with a disbursement rate above 70 per
+      cent. It is a relay of the TAP dispatch, not independent reporting.
+  - id: kapitalis-afd-conventions-2026-12-01
+    title: "Tunisie | Trois nouvelles conventions signees avec l'AFD (Les details)"
+    publisher: Kapitalis
+    date: "2026-12-01"
+    url: https://kapitalis.com/tunisie/2026/12/01/tunisie-trois-nouvelles-conventions-signees-avec-lafd-les-details/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ces accords, d'un montant global de 77,9 millions d'euros, s'articulent
+      autour de trois axes prioritaires.
+    note: >-
+      The second seed piece, read in full, published 1 December 2026 at 22:24
+      and labelled Communique. It runs the AFD text at headline scale, with
+      EUR 42 million for mobility, EUR 14.5 million for DEPOLMED and EUR 21.4
+      million for employment, and states a global figure of EUR 77.9 million.
+      Those three items sum to 77.9 exactly. It is the AFD communique as
+      distributed, not Tunisian reporting, and its employment axis figure is the
+      project's global budget, not the EUR 16 million loan the ministry announced.
+  - id: businessnews-afd-conventions-2026-12-01
+    title: "Tunisie-AFD : 72,5 millions d'euros de nouveaux financements pour le rail, l'assainissement et la formation touristique"
+    publisher: Business News
+    date: "2026-12-01"
+    url: https://businessnews.com.tn/2026/12/01/tunisie-afd-725-millions-deuros-de-nouveaux-financements-pour-le-rail-lassainissement-et-la-formation-touristique/1431597/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      A ce pret s'ajoutent, selon la fiche technique du projet, une subvention de
+      l'AFD d'un million d'euros et une subvention europeenne de 4,4 millions
+      d'euros deleguee a l'agence dans le cadre du programme PEEB Med. Pret et
+      subventions confondus, les financements prevus par l'intermediaire de
+      l'AFD pour ce projet representent ainsi 21,4 millions d'euros.
+    note: >-
+      Read in full at source, by Imen Nouira, last updated 1 December 2026 at
+      18:10. The only text read that reconciles the two circulating totals: the
+      three conventions total EUR 72.5 million of loans, and the tourism project
+      comes to EUR 21.4 million only when the EUR 16 million sovereign loan, a
+      EUR 1 million AFD grant and a EUR 4.4 million EU grant delegated to the
+      AFD under PEEB Med are added. It also calls the rail loan an indirect
+      sovereign loan, puts the completion cost of the RFR first phase at EUR 92.5
+      million, dates the first DEPOLMED loan to 28 November 2016 at EUR 60
+      million for a cumulative EUR 74.5 million, and says SNCFT operates the
+      lines and rolling stock. It notes that the official communique announces a
+      further EU grant for 2027 without saying whether it is the same EUR 4.4
+      million.
+  - id: wmc-tap-afd-conventions-2026-12-02
+    title: "AFD : 72,5 millions d'euros pour le transport, l'assainissement et le tourisme en Tunisie"
+    publisher: WebManagerCenter, with TAP
+    date: "2026-12-02"
+    url: https://www.webmanagercenter.com/2026/12/02/578448/afd-725-millions-deuros-pour-le-transport-lassainissement-et-le-tourisme-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Pour la troisieme convention de financement a ete signee, entre l'Agence
+      de Formation aux Metiers du Tourisme (AFMT) et l'AFD. Moyennant une
+      enveloppe de 16 millions d'euros (pres de 53 millions de dinars), ce
+      financement concerne le projet de reforme et de developpement du dispositif
+      de formation aux metiers du tourisme.
+    note: >-
+      Read in full, credited WMC avec TAP and published 2 December 2026. This is
+      the TAP dispatch as syndicated, the origin of the EUR 72.5 million and
+      241 million dinar figures that African Manager, Le Temps News and others
+      reproduce, including African Manager's unattributed arithmetic. It gives
+      16 million euros for the tourism convention and no grant. The TAP site
+      itself would not load from this machine, so TAP is cited through this
+      syndication and no TAP URL is claimed.
+  - id: espacemanager-afd-conventions-2026-12-01
+    title: "Tunisie-France : trois accords de financement de 72,5 millions d'euros pour les transports, l'assainissement et la formation touristique"
+    publisher: Espacemanager
+    date: "2026-12-01"
+    url: https://espacemanager.com/tunisie-france-trois-accords-de-financement-de-725-millions-deuros-pour-les-transports-lassainissement-et-la-formation-touristique/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ce financement comprend egalement une subvention de 4,4 millions d'euros
+      destinee au projet du RFR.
+    note: >-
+      Read in full, published 1 December 2026. It reports the minister's
+      statement to Mosaique FM on the sidelines of the ceremony, which is the
+      source of the only claim read that the EUR 4.4 million grant belongs to the
+      rail project rather than the tourism project. It also reports an expected
+      additional European Investment Bank financing of about EUR 13.8 million for
+      DEPOLMED, and gives the three loans as 42, 14.5 and 16 million euros for a
+      72.5 million total. It does not name the grantor of the 4.4 million.
+  - id: ilboursa-afd-conventions-2026-12-01
+    title: "L'AFD signe trois conventions de financement de 78 millions d'euros avec la Tunisie"
+    publisher: ilBoursa
+    date: "2026-12-01"
+    url: https://www.ilboursa.com/marches/l-afd-signe-trois-conventions-de-financement-de-78-millions-d-euros-avec-la-tunisie_66065
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ces nouveaux engagements concernent l'achevement de la premiere phase du
+      Reseau Ferroviaire Rapide du Grand Tunis, la lutte contre la pollution du
+      littoral mediterraneen, et la formation professionnelle des jeunes dans le
+      secteur du tourisme, pour un montant total de 77,9 millions d'euros (259,4
+      millions de dinars).
+    note: >-
+      Read in full, published 1 December 2026 at 16:38. It reproduces the AFD
+      communique with the EUR 77.9 million and 259.4 million dinar totals
+      inserted into the opening paragraph, and then quotes the minister at
+      EUR 72.5 million at the end. The two figures sit in the same piece without
+      reconciliation. It is useful as evidence that 77.9 is the sum of the three
+      project envelopes in the AFD text, 42 plus 14.5 plus 21.4, and that the
+      dinar conversion used for it is about 3.33 to the euro.
+  - id: tunisie-numerique-afd-conventions-2026-12-01
+    title: "Tunisie - AFD : trois conventions de financement de 72,5 millions d'euros pour le transport, l'assainissement et le tourisme"
+    publisher: Tunisie Numerique
+    date: "2026-12-01"
+    url: https://www.tunisienumerique.com/tunisie-afd-trois-conventions-de-financement-de-725-millions-deuros-pour-le-transport-lassainissement-et-le-tourisme/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le budget global du projet de formation aux metiers du tourisme ne
+      correspond pas necessairement au montant de la convention signee.
+    note: >-
+      By Mohsen Tiss, published 1 December 2026 at 17:10, read through the search
+      engine's verbatim rendering rather than by opening the page. It attributes
+      the communique to the French embassy and is the only Tunisian text read
+      that warns its readers, in a table note, that the tourism project's global
+      budget is not the same thing as the signed convention amount. That warning
+      is the same distinction this record draws between 72.5 and 77.9.
+  - id: afd-tunisie-country-page
+    title: "Tunisie"
+    publisher: Agence francaise de developpement
+    date: "?"
+    url: https://www.afd.fr/fr/pays-regions/tunisie
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Present en Tunisie depuis 1992, le Groupe Agence Francaise de Developpement
+      (AFD) accompagne le pays vers une croissance plus inclusive et durable. En
+      pres de 35 ans, l'AFD a soutenu environ 200 projets pour pres de 4
+      milliards d'euros (d'engagements financiers).
+    note: >-
+      Read in full on 2 December 2026. Its Tunisia news block listed nothing
+      dated after 7 September 2026 at the time of reading, and its portfolio
+      figures are 83 projects in progress for EUR 2.14 billion, which differs
+      from the EUR 2.46 billion the minister gave at the ceremony. The page
+      carries no publication date, so the date is unknown rather than guessed. It
+      is cited only for the negative finding that the AFD's own site had not
+      published a release on these three conventions when this pass was made.
+
+
+  - id: am-ar-afd-guarantee-agreements-2026-12-02
+    title: "تونس وفرنسا توقعان اتفاقيات تمويل وضمان بقيمة 72،5 مليون أورو"
+    publisher: African Manager (Arabic edition)
+    date: "2026-12-02"
+    url: https://ar.africanmanager.com/%d8%aa%d9%88%d9%86%d8%b3-%d9%88%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%b6%d9%85/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وقع وزير الإقتصاد والتخطيط سمير عبد الحفيظ و Mathieu Vasseur المدير التنفيذي
+      للعمليات الجغرافية بالوكالة الفرنسية للتنمية (AFD) وسفيرة فرنسا بتونس Anne
+      Gueguen بعد ظهر الثلاثاء 01 ديسمبر 2026 على اتفاقيتى ضمان واتفاقية تمويل بين
+      الجمهورية التونسية والوكالة بمبلغ جملي قدره 72,5 مليون أورو اى ما يناهز 240
+      مليون دينار.
+    note: >-
+      Read in full at source, published 2 December 2026, by the same outlet as
+      the French piece. It carries the guarantee agreement dispatch, not the Paris
+      communique: two guarantee agreements, one for EUR 14.5 million of
+      sanitation works and one for EUR 42 million of rail works, one financing
+      agreement for EUR 16 million of tourism training, and a EUR 4.4 million
+      grant agreement inside the same project. Its headline says financing and
+      guarantee agreements. It puts the total at EUR 72.5 million, about 240
+      million dinars, which is the same operation the French edition puts at 241
+      million dinars. Same origin as the Tunisien.tn text.
+
+events:
+  - id: ev-arp-plf-2027-articles-first-reading-2026-12-01
+    date: "2026-12-01"
+    title_en: "ARP votes articles 1 to 67 of the 2027 finance bill in first reading"
+    title_fr: "L'ARP adopte les articles 1 à 67 du projet de loi de finances 2027 en première lecture"
+    title_ar: "مجلس نواب الشعب يصادق على الفصول من 1 إلى 67 من مشروع قانون المالية لسنة 2027 في القراءة الأولى"
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - brahim-bouderbala
+      - maher-gtari
+      - michkat-khaldi
+    institutions:
+      - legislature
+      - cnrd
+      - ministry-finance
+    causes: []
+    consequences: []
+    summary: >-
+      On Tuesday 1 December 2026 the joint plenary of the Assembly of the
+      Representatives of the People and the National Council of Regions and
+      Districts, chaired by Ibrahim Bouderbala, resumed after the rejection of
+      the ISIE mission and the lifting of the sitting, and voted the mission and
+      special-mission appropriations except the ISIE mission, then articles 1 to
+      12 and articles 13 to 67 of the amended 2027 finance bill, by majority,
+      according to Assabah News and Radio Nationale, which both place the resumed
+      votes on the same Tuesday. Radio Nationale and Assabah say the rejected
+      ISIE credits were added to the unforeseen-expenditure chapter. WebManager
+      Center, with TAP, gives the vote on articles 1 to 12 as 68 to 75 for and
+      11 to 25 against depending on the article, after amendments to articles 5
+      and 6. African Manager gives 85 for, 4 abstentions and 18 against on
+      article 16, the 5 million dinar line for student and trainee entrepreneurs
+      managed by the Banque tunisienne de solidarité, which has no institution
+      record, and Tunisie Numérique gives 75 for, 6 abstentions and 6 against on
+      article 48. The sitting did not vote
+      the text as a whole. On Wednesday 2 December the plenary opened at 10:00 to
+      vote articles 68 to 80 and then the whole text, but finance minister
+      Mechket Slama Khaldi asked for a suspension to consult on the additional
+      articles; Radio Nationale and Assabah report the sitting lifted to 14:00,
+      and committee chair Maher Gtari put the number of additional proposals
+      received at about 100, against the 14 the committees had adopted and the
+      four articles they had dropped from the government's 70-article text. At
+      15:30 Tunis no source read reported the vote on articles 68 to 80, the
+      whole-text vote or a CNRD second-stage vote, and the ARP's legislative file
+      still listed bill 063/2026 at the plenary stage. No JORT publication was
+      found in the sources read. The bill therefore remained unadopted, against
+      the constitutional deadline of 10 December 2026. This event records the article vote, not an
+      adoption of the finance bill.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Assabah News and Radio Nationale for the resumption of the 1 December
+      sitting and the adoption of articles 1 to 12 and 13 to 67, and for the
+      ISIE credits being carried under unforeseen expenditure; WebManagerCenter
+      with TAP for the 68-75 and 11-25 ranges on articles 1 to 12; African
+      Manager for the 85-4-18 count on article 16; Tunisie Numérique for the
+      75-6-6 count on article 48; Radio Nationale, Assabah and the ARP page for
+      the 2 December sitting, the 68 to 80 range and the suspension to 14:00;
+      African Manager, Espace Manager and Nessma for the article ranges voted on
+      1 December.
+    reasoning: >-
+      The event is graded B because the resumption of the 1 December sitting and
+      the adoption of articles 1 to 67 are carried by separately written
+      accounts in Assabah and Radio Nationale, and the article ranges are
+      confirmed by African Manager, Espace Manager and the TAP-derived copy in
+      WebManagerCenter and Nessma. It does not reach A: no ARP communique,
+      session minutes, official tally or adopted text was retrieved. The counts
+      are single-outlet figures except the 1 to 12 range, which is TAP copy and
+      therefore one witness across WebManagerCenter, Nessma and allAfrica. The
+      event is not the adoption of the finance bill: the whole-text vote was on
+      the 2 December agenda, the sitting was suspended before it, and no source
+      read reports it. The article numbers in the plenary reports do not match
+      the committee report: the report puts the social-security diversification
+      account at article 24, the battery relief at 49 and the solar relief at 50,
+      while the plenary reports put the Pharmacie centrale at 24 and the CNRPS
+      measures at 49 and 50 or 51 to 54. The amended text has 80 articles, since
+      the 2 December sitting was to take up articles 68 to 80, which is
+      consistent with 70 government articles minus four dropped plus 14
+      additional. The record keeps each outlet's numbering and does not merge
+      them.
+    falsifiable_by: >-
+      An ARP communique, session minutes or official tally giving the article
+      votes and the whole-text vote; a report that the 2 December sitting resumed
+      after 14:00 and voted articles 68 to 80 or the whole text; a CNRD
+      second-stage vote or a JORT publication of the 2027 finance law; a
+      correction of the 85-4-18, 75-6-6 or 68-75 counts; or the adopted text
+      showing that the plenary numbering matches the committee report.
+    sources:
+      - arp-plenary-8073-2026-12-01
+      - arp-plenary-8074-2026-12-02
+      - arp-plf-2027-project-4328
+      - assabah-plenary-suspended-2026-12-02
+      - radionationale-plenary-resume-2026-12-02
+      - radionationale-plenary-suspended-2026-12-02
+      - wmc-budget-provisions-2026-12-02
+      - am-article-16-stagiaires-2026-12-02
+      - am-transport-maritime-aerien-2026-12-02
+      - am-ministre-khaldi-reserves-2026-12-02
+      - espacemanager-plf-summary-2026-12-02
+      - tn-isie-mission-rejected-2026-12-01
+
+  - id: ev-arp-cnrps-public-enterprise-debts-2026-12-01
+    date: "2026-12-01"
+    title_en: "ARP approves the state takeover of four public enterprises' CNRPS debts"
+    title_fr: "L'ARP approuve la reprise par l'État des dettes CNRPS de quatre entreprises publiques"
+    title_ar: "مجلس نواب الشعب يصادق على تحويل ديون أربع مؤسسات عمومية لدى الصندوق الوطني للتقاعد والحيطة الاجتماعية إلى الدولة"
+    category: economic
+    subcategory: public-enterprise-debt
+    location:
+      - gov-tunis
+    actors:
+      - michkat-khaldi
+    institutions:
+      - legislature
+      - cnrd
+      - ministry-finance
+      - sncft
+    causes: []
+    consequences: []
+    summary: >-
+      On Tuesday 1 December 2026 the Assembly of the Representatives of the
+      People, in joint plenary with the National Council of Regions and
+      Districts, adopted the articles of the 2027 finance bill that transfer to
+      the state the CNRPS debts of four public enterprises and turn them into
+      state capital. Tunisie Numérique, numbering the package 49 and 50, says the
+      state substitutes for the Office des terres domaniales, the SNCFT, Transtu
+      and the Société nationale de cellulose et de papier alfa in settling their
+      CNRPS debts as at 31 December 2026, with no corporate-tax effect, and that
+      a decree will fix a compensation between the state and the CNRPS for the
+      transferred debts against the tax receivables the CNRPS owes the state; it
+      adds that article 49 waives the CNRPS's own tax control and
+      late-collection penalties on tax debts registered at 31 December 2026.
+      African Manager, numbering the package 51 to 54, says article 51 authorises
+      the finance minister to subscribe to capital increases of the Office des
+      terres domaniales, the SNCFT and Transtu and to increase the own funds of
+      the SNCPA, up to the debts transferred to them towards the CNRPS; article
+      52 makes the state assume the Société tunisienne du sucre's debt to the
+      SNDP as at 31 December 2025, settled by compensation against the state's
+      share of the SNDP's deferred profits; article 53 authorises the
+      corresponding capital increase of the Société tunisienne du sucre; and
+      article 54 waives the principal of the OACA's tax debts registered at 31
+      December 2026 and the related penalties. Espace Manager summarises the same
+      package, including the OTD, SNCFT, Transtu, SNCPA capital operations, the
+      sugar company's SNDP debt and the OACA waiver. No source read gives the
+      amount of any of these debts. The two detailed accounts differ in article
+      numbers and in their lists: African Manager's headline says the OCA, the
+      STS and the SNCFT, while its body and Tunisie Numérique give the Office des
+      terres domaniales, the SNCFT, Transtu and the SNCPA for the CNRPS
+      operation, and the Société tunisienne du sucre for the separate SNDP
+      operation. Only the SNCFT has an institution record; the CNRPS and the other
+      bodies are named in prose.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Tunisie Numérique for the substitution of the state for the four
+      enterprises, the 31 December 2026 cutoff, the decree-based compensation
+      with the CNRPS and the article 49 penalty waiver; African Manager for the
+      capital increases up to the transferred debts, the sugar company's SNDP
+      debt and capital increase, and the OACA tax waiver; Espace Manager for the
+      synthesis that confirms the OTD, SNCFT, Transtu, SNCPA and sugar-company
+      operations.
+    reasoning: >-
+      The event is graded B because two detailed accounts and one synthesis
+      describe the same decision: the state takes over the CNRPS debts of four
+      enterprises and converts the amounts into capital or own funds, with a
+      separate sugar-company operation towards the SNDP and a tax waiver for the
+      OACA. It does not reach A: no article text, ARP communique, session minute
+      or decree was retrieved, no amount is given by any source, and the article
+      numbers differ between the accounts (49 and 50 in Tunisie Numérique, 51 to
+      54 in African Manager and Espace Manager). The two detailed texts are not
+      identical and cover overlapping but different provisions, which is why
+      they are treated as two accounts rather than one wire; both may still draw
+      on the same parliamentary communication, so the independence is not
+      certain. African Manager's headline names the OCA and the STS among the
+      CNRPS debtors, but its body does not: the body and Tunisie Numérique put
+      the Office des terres domaniales, the SNCFT, Transtu and the SNCPA in the
+      CNRPS operation and the Société tunisienne du sucre in the SNDP operation.
+      The record follows the bodies and keeps the headline discrepancy in the
+      summary. The measure is an authorisation in the finance bill, not an
+      executed transfer: the capital subscriptions and the decree compensation
+      still had to be made.
+    falsifiable_by: >-
+      The adopted article text, the ARP committee report on the amended
+      numbering, session minutes or an ARP communique naming the enterprises and
+      the amounts; a finance-ministry or CNRPS statement giving the debt figures;
+      a decree implementing the compensation; or a correction showing that the
+      state took over different enterprises or that the operation was not
+      adopted on 1 December.
+    sources:
+      - tn-cnrps-debts-2026-12-02
+      - am-public-enterprise-debts-2026-12-02
+      - espacemanager-plf-summary-2026-12-02
+      - assabah-plenary-suspended-2026-12-02
+
+  - id: ev-jort-115-defence-hospital-haematology-2026-11-25
+    date: "2026-11-25"
+    title_en: "Defence Ministry ends the functions of the haematology laboratory chief at the Tunis military instruction hospital"
+    title_fr: "Le ministère de la Défense met fin aux fonctions du chef du laboratoire d'hématologie de l'hôpital militaire d'instruction de Tunis"
+    category: military
+    subcategory: appointments
+    location:
+      - gov-tunis
+    actors: []
+    institutions:
+      - ministry-defence
+    causes: []
+    consequences: []
+    summary: >-
+      An arrêté of the minister of national defence dated 1 December 2026,
+      published in JORT n° 115 at page 2771, ends the functions of colonel
+      pharmacist Sami Layouni, professeur hospitalo-universitaire in pharmacy, as
+      head of the haematology laboratory service at the principal military
+      instruction hospital of Tunis, with effect from 25 November 2026. The
+      gazette gives no reason, no replacement and no signature block beyond the
+      ministry heading. The Arabic edition carries the same decision and gives
+      the name as سامي العيوني. The effect date precedes the arrêté by six days,
+      so the gazette records a decision already in force. Sami Layouni has no
+      record in data/people.yaml and the military hospital has no institution
+      record, so both are named in prose and no id is invented; the parent
+      ministry is ministry-defence.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      The instrument, its date, the post, the hospital and the effect date are
+      read directly from the signed gazette PDF, so the grade is A. The French
+      edition is a translation for information; the Arabic edition was checked
+      for this item and agrees. The record does not treat the ending of functions
+      as a sanction, because the gazette states no ground; a discretionary
+      reassignment and a disciplinary measure would read the same in this
+      formula. The six-day gap between effect and signature is reported as the
+      text gives it and is not read as evidence of anything else.
+    falsifiable_by: >-
+      A defence ministry communiqué or a successor's appointment would give the
+      reason and the replacement that the gazette withholds. The Arabic edition
+      at the corresponding page, if it named a different effect date or post,
+      would correct the record. A hospital or ministry page showing Sami Layouni
+      still in the post after 25 November 2026 would falsify the claim.
+    sources:
+      - jort-115-2026-12-01-fr-pdf
+      - jort-115-2026-12-01-ar-pdf
+
+  - id: ev-jort-115-interior-kasserine-dismissal-2026-11-16
+    date: "2026-11-16"
+    title_en: "Interior Ministry dismisses the Kasserine economic activities chief and grants the exceptional grade to five governorate officials"
+    title_fr: "Le ministère de l'Intérieur décharge le chef de subdivision des activités économiques de Kasserine et attribue la classe exceptionnelle à cinq cadres des gouvernorats"
+    category: political
+    subcategory: appointments
+    location:
+      - gov-kasserine
+    actors: []
+    institutions:
+      - ministry-interior
+    causes: []
+    consequences: []
+    summary: >-
+      Six arrêtés of the minister of the interior dated 16 November 2026,
+      published in JORT n° 115 at page 2771, deal with interior administrators in
+      five governorates. Five grant the exceptional grade of the post of director
+      of central administration to Ridha Daghsen, head of the investors' support
+      unit at Gabès; Olfa Zarrouki, head of the political affairs division at
+      Kairouan; Hayet Hjiri, head of the political affairs division at Monastir;
+      Ahlem Zardi, head of the information and conferences division at Sousse;
+      and Lotfi Haddad, head of the information and conferences division at
+      Gabès. The sixth ends the functions of Ramzi Zidi, administrateur en chef
+      de l'intérieur, as chef de subdivision des activités économiques in the
+      economic action and investment division at the Kasserine governorate, with
+      the rank and prerogatives of head of service of central administration. The
+      gazette gives no reason, no successor and no effect date for the Kasserine
+      decision. The Arabic edition carries the same six decisions. None of the
+      six people has a record in data/people.yaml, so they are named in prose and
+      no id is invented; the ministry is ministry-interior.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      The instruments, their common date, the posts and the governorates are read
+      directly from the signed gazette PDF, so the grade is A. The five grade
+      attributions are kept in the same record as the dismissal because they are
+      one personnel batch from one ministry on one date, and splitting them would
+      produce five near-identical records. The exceptional grade is a grade
+      attached to a post, not a new posting, and the record does not describe the
+      five as promoted to new jobs. The Kasserine dismissal is the only
+      cessation of functions in the interior section and is recorded as such, not
+      as a transfer. No political reading is offered: the gazette states no
+      ground and names no successor.
+    falsifiable_by: >-
+      A later interior arrêté naming a successor at Kasserine would date the
+      vacancy and could show the decision was a transfer rather than a removal. A
+      governorate page listing Ramzi Zidi in the post after 16 November 2026
+      would falsify the claim. The Arabic edition would confirm or correct the
+      six names and the post titles.
+    sources:
+      - jort-115-2026-12-01-fr-pdf
+      - jort-115-2026-12-01-ar-pdf
+
+  - id: ev-jort-115-health-private-practice-2026-12-01
+    date: "2026-12-01"
+    title_en: "Health Ministry rewrites the rules for private practice by doctors in public hospitals"
+    title_fr: "Le ministère de la Santé réécrit les règles de l'exercice à titre privé des médecins dans les établissements hospitaliers"
+    category: political
+    subcategory: regulation
+    location: []
+    actors:
+      - mustapha-ferjani
+    institutions:
+      - ministry-health
+    causes: []
+    consequences: []
+    summary: >-
+      An arrêté of the minister of health dated 1 December 2026, published in
+      JORT n° 115 at pages 2771 and 2772, amends the arrêté of 1 March 1995 on
+      private practice inside hospital establishments. Article 1 replaces the
+      1995 title with "Arrêté du ministre de la santé du 1er mars 1995, fixant
+      les modalités d'application de l'exercice des médecins à titre privé au
+      sein des établissements hospitaliers". Article 2 replaces articles 1 and 2
+      of the 1995 text. The new article 1 lists the doctors covered: maîtres de
+      conférences agrégés hospitalo-universitaires in medicine whose seniority
+      does not exceed five years, hospitalo-universitaire assistants in medicine,
+      médecins principaux des hôpitaux, médecins des hôpitaux, médecins
+      spécialistes majors, médecins spécialistes principaux and médecins
+      spécialistes de la santé publique, working in priority health regions and
+      in the specialties set by the premier minister's arrêté of 1 March 1995.
+      The new article 2 provides that authorisation is granted at the doctor's
+      request after the opinion of a commission chaired by the director general
+      of health and composed of the director general of common services, the
+      director general of public health structures and a representative of the
+      Order of Physicians. The arrêté is signed by Mustapha Ferjani, minister of
+      health, and carries the visa of head of government Sara Zaafarani. The
+      gazette does not print the 1995 articles being replaced, so the change in
+      scope cannot be measured from this issue alone.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      The instrument, its date and the new text are read directly from the signed
+      gazette PDF, so the grade is A. The record does not say the reform widens
+      access to private practice, because only the old title is visible and the
+      old article 1, which defined the covered corps, is not reproduced; the new
+      list adds categories relative to the old title, and that is all the text
+      supports. Mustapha Ferjani is an actor because the gazette prints his
+      signature as the issuing minister; the decision is his ministerial act, not
+      a presidential or cabinet act, and the record says so by naming the
+      instrument an arrêté. The government's visa line is recorded as a fact of
+      the text and is not read as approval by the head of government beyond the
+      constitutional form.
+    falsifiable_by: >-
+      The 1995 arrêté as published, or a consolidated text, would show whether
+      the new article 1 narrowed, widened or preserved the eligible corps and
+      would correct the claim that scope cannot be measured. A later arrêté or a
+      health ministry circular applying the new commission would show how the
+      text is read in practice. The Arabic edition would confirm the categories
+      and the five-year seniority limit.
+    sources:
+      - jort-115-2026-12-01-fr-pdf
+      - jort-115-2026-12-01-ar-pdf
+
+  - id: ev-moez-joudi-bte-deposit-warrants-2026-12-01
+    date: "2026-12-01"
+    title_en: "Tunis investigating judge issues deposit warrants against Moez Joudi and three BTE executives in a money-laundering inquiry"
+    title_fr: "Le juge d'instruction du pôle économique et financier décerne des mandats de dépôt contre Moez Joudi et trois cadres de la BTE"
+    title_ar: "قاضي التحقيق الأول بالقطب القضائي الاقتصادي والمالي يصدر بطاقات إيداع بالسجن في حق معز الجودي وثلاثة إطارات بالبنك التونسي الإماراتي"
+    category: legal
+    subcategory: pre-trial-detention
+    location: [gov-tunis]
+    institutions: [judiciary]
+    causes: []
+    consequences: []
+    summary: >-
+      On the evening of Tuesday 1 December 2026 the first investigating judge
+      at the Pole judiciaire economique et financier issued deposit warrants
+      against the banking and financial expert Moez Joudi and three central
+      directors of the Banque de Tunisie et des Emirats (BTE), on suspicions of
+      forming an entente to launder money by exploiting the facilities offered by
+      their professional and social activity, per Business News, Tunisie
+      Numerique, Webdo, Babnet, Mosaique FM, Kapitalis and Assabah. The public
+      prosecutor at the Tunis Court of First Instance had authorised their garde
+      a vue, which La Presse says was set at five days under the provisions on
+      combating terrorism and preventing money laundering, and the investigation
+      was assigned to the central brigade against complex financial crimes of the
+      National Guard at El Aouina. Business News and Kapitalis name the bank as
+      the BTE, a bank listed on the Tunis stock exchange in which the state holds
+      part of the capital, and Business News gives the holding at 31 December 2025
+      as 32.19 per cent for the state, 8.62 per cent for the Tunisian Post and
+      40.80 per cent for the Abu Dhabi Investment Authority; Babnet describes a
+      foreign bank in which the state owns part of the capital, Mosaique FM a bank
+      with foreign participation and partial state capital, Assabah one of the
+      private banks in Tunisia. Webdo names the three executives as Taoufik
+      Khemissi, a former acting director general, Hanene Laabidi and Salma Zouari;
+      the Observatoire des libertes de Tunisie, as relayed by Ultra Tunisia, gives
+      their posts as head of risk for Khemissi, internal audit for Hanen Abidi and
+      human capital for Zouari, and describes Joudi as an independent BTE board
+      member since 2025 and chair of its audit committee. The offences are
+      described as suspicions only: African Manager and Mosaique FM write of
+      financial and administrative corruption and money laundering, while Babnet,
+      Tunisie Numerique, Business News, Webdo and Assabah write of an entente to
+      launder money. The four warrants belong to one investigation, not two. No
+      outlet read reports charges filed, a referral for trial, a plea or a court
+      statement, and no outlet read says Joudi was abroad or tried in absentia:
+      the warrants place the four in pre-trial detention and the inquiry
+      continues.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Business News, Tunisie Numerique, Webdo, Babnet, Mosaique FM, Kapitalis,
+      Assabah, African Manager and La Presse for the warrants, the court, the
+      prosecutor and the money-laundering suspicion; Business News, Kapitalis and
+      Webdo for the BTE naming and Business News for the shareholding; Webdo for
+      the three executives' names; Ultra Tunisia for the posts and the board
+      role, which it attributes to the Observatoire des libertes de Tunisie; La
+      Presse for the five-day custody under the counter-terrorism and
+      money-laundering provisions; African Manager and Mosaique FM for the added
+      financial and administrative corruption framing.
+    reasoning: >-
+      The event is graded B because the core facts, the court, the date, the
+      number of warrants and the money-laundering suspicion, are carried by
+      separately written accounts in Business News, Tunisie Numerique, Webdo,
+      Babnet, Mosaique FM and La Presse. It does not reach A: no warrant, court
+      record, prosecutor's statement or case number was retrieved, and none of the
+      outlets quotes a judicial document. The outlet count overstates the number
+      of witnesses. African Manager translates the Mosaique FM Arabic item and
+      says so; Kapitalis credits its case facts to Babnet; Tunisie Numerique's
+      chronology and wording closely follow Babnet's; Assabah, La Presse and
+      Business News read as separate editorial work, and Webdo adds the names.
+      The date is solid because the warrants are placed on Tuesday evening by
+      Business News, Tunisie Numerique, Webdo, Babnet and Kapitalis, and 1
+      December 2026 was a Tuesday. The bank is named as the BTE by Business News,
+      Kapitalis and Webdo, and the monitor relayed by Ultra Tunisia, while the
+      outlets that do not name it describe a foreign or private bank with a state
+      stake, which fits the BTE's known shareholding. The charge wording is left
+      as suspicion because every account says "suspicions" or "presumed" and none
+      reports an indictment. Assabah's reference to the terrorism law is read as
+      the custody regime described by La Presse, not as a terrorism charge, and is
+      not adopted as a charge. Kapitalis's "a week ago" for the prosecutor's
+      authorisation conflicts with Business News, Assabah and the monitor, which
+      put the custody on 22 November, and with Webdo, which puts it on
+      23 November. No source read gives a charge sheet, a case number, the
+      four defendants' responses or the outcome of the custody.
+    falsifiable_by: >-
+      The four deposit warrants, the prosecution file or a communique from the
+      Pole judiciaire economique et financier would settle the charges, the
+      legal qualification, the issuing judge and the exact custody dates. A
+      court or BTE statement naming a bank other than the BTE, or showing that
+      the four are not BTE officers, would correct the identification. A public
+      statement by Joudi or his counsel, or a release order, would change the
+      detention position. A charge sheet showing a terrorism offence, rather
+      than a custody regime, would change the description of the case.
+    disputes:
+      - claim: "The four were placed in garde a vue on 22 November 2026."
+        held_by: "Business News (24 November and 2 December), Assabah News and the Observatoire des libertes as relayed by Ultra Tunisia"
+        source: bn-joudi-warrants-2026-12-02
+        assessment: >-
+          Adopted as the majority reading, with the variants recorded. Webdo
+          puts the custody on 23 November, Babnet and Tunisie Numerique put the
+          prosecutor's authorisation at "the end of the week before last", which
+          is consistent with 22 November, and Kapitalis writes "a week ago",
+          which would be about 25 November. La Presse reports the custody without
+          a date. No account gives a custody minute.
+        status: open
+      - claim: "The case is a money-laundering entente and nothing more."
+        held_by: "Babnet, Tunisie Numerique, Business News, Webdo and Assabah News"
+        source: babnet-joudi-warrants-2026-12-02
+        assessment: >-
+          Not adopted as complete. Mosaique FM and African Manager add financial
+          and administrative corruption to the money-laundering suspicion, and
+          La Presse says other financial offences are being examined. All the
+          accounts describe suspicions, so the record lists the money-laundering
+          entente as the reported core and the corruption framing as an addition,
+          without choosing a charge.
+        status: open
+      - claim: "The bank is a private Tunisian bank."
+        held_by: "Assabah News"
+        source: assabah-joudi-warrants-2026-12-02
+        assessment: >-
+          Not adopted. Assabah describes "one of the private banks in Tunisia",
+          while Babnet, Mosaique FM and Tunisie Numerique describe a bank with
+          foreign participation and a state share of the capital, and Business
+          News, Kapitalis and Webdo name the BTE, whose capital Business News
+          gives as 32.19 per cent state, 8.62 per cent Post and 40.80 per cent
+          Abu Dhabi Investment Authority. The descriptions can all fit the same
+          bank, but only the naming outlets identify it.
+        status: open
+    sources:
+      - bn-joudi-warrants-2026-12-02
+      - tn-joudi-warrants-2026-12-02
+      - webdo-joudi-warrants-2026-12-02
+      - kapitalis-joudi-warrants-2026-12-02
+      - mosaique-ar-joudi-warrants-2026-12-02
+      - am-joudi-warrants-2026-12-02
+      - babnet-joudi-warrants-2026-12-02
+      - assabah-joudi-warrants-2026-12-02
+      - ultra-joudi-warrants-2026-12-02
+      - lapresse-joudi-garde-a-vue-2026-11-23
+      - mosaique-fr-joudi-garde-a-vue-2026-11-23
+      - bn-bte-four-gardes-a-vue-2026-11-24
+      - cmf-bte-board-2024-07-30
+
+  - id: ev-samir-abdelli-appeal-confirmation-2026-11-30
+    date: "~2026-11-30"
+    title_en: "Tunis appeal court confirms 18-year sentence against Samir Abdelli in the terrorism case"
+    title_fr: "La cour d'appel de Tunis confirme la peine de 18 ans contre Samir Abdelli dans l'affaire terroriste"
+    title_ar: "محكمة الاستئناف بتونس تؤيد الحكم بسجن سمير العبدلي 18 عاما في قضية إرهابية"
+    category: legal
+    subcategory: appeal-ruling
+    location: [gov-tunis]
+    institutions: [judiciary]
+    causes: []
+    consequences: []
+    summary: >-
+      The criminal chamber specialised in terrorism cases at the Tunis Court of
+      Appeal confirmed the first-instance sentence of 18 years in prison against
+      the lawyer, businessman and 2014 presidential candidate Samir Abdelli, per
+      Mosaique FM in French and Arabic, Business News, Assabah, Ultra Tunisia and
+      Kapitalis, the last attributing the news to a source cited by Mosaique FM.
+      The first-instance judgment was given on 7 July 2026 by the criminal
+      chamber specialised in terrorism cases at the Tunis Court of First
+      Instance, in his presence, and sentenced his driver to three years and his
+      secretary, who appeared free, to two years, per Business News. Abdelli had
+      been arrested on 28 May 2024 and placed under a deposit warrant by the first
+      investigating judge at the Pole judiciaire antiterroriste, on reported
+      initial charges of disclosure of state secrets, conspiracy against state
+      security, dealings with foreign parties and money laundering; Business News
+      says the investigation was closed in August 2025 and the indictment chamber
+      referred him to the terrorism chamber. The offences on which the appeal
+      court confirmed the conviction are reported differently. Assabah writes
+      disclosure of state secrets for the benefit of a terrorist organisation and
+      money laundering. Ultra Tunisia, citing the Observatoire des libertes de
+      Tunisie, writes guidance, management and assistance to bring a person into
+      Tunisia with intent to commit a terrorist offence, and money laundering
+      connected to terrorist offences. Mosaique FM, Business News and Le Courrier
+      de l'Atlas describe a file concerning state security, foreign parties and
+      money laundering. The defence announced a cassation appeal, per Le Courrier
+      de l'Atlas. No judgment text, case number, court communique or hearing
+      minute was retrieved, and no outlet read states what the appeal court did
+      with the driver and the secretary. The ruling day is not stated by any
+      outlet: the earliest report read was published on 30 November 2026 at
+      21:49, and Le Courrier de l'Atlas dates the confirmation to 1 December
+      2026, so the record uses an approximate 30 November.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Mosaique FM in French and Arabic, Business News, Assabah, Ultra Tunisia and
+      Kapitalis for the confirmation and the 18 years; Business News for the
+      7 July 2026 first-instance judgment, the driver's three years and the
+      secretary's two years; Assabah and Ultra Tunisia, the latter citing the
+      Observatoire des libertes de Tunisie, for the two competing formulations of
+      the conviction offences; Le Courrier de l'Atlas for the 1 December date and
+      the cassation intention; Tunisie Telegraph for the 30 November publication
+      that anchors the earlier date.
+    reasoning: >-
+      The event is graded B because the chamber, the confirmation and the 18
+      years are carried by separately written accounts in Mosaique FM, Business
+      News, Assabah, Ultra Tunisia and Le Courrier de l'Atlas, and the
+      first-instance history by Business News's own July profile. It does not
+      reach A: no judgment, court communique, case number or hearing minute was
+      retrieved, and the charge formulations conflict. Kapitalis is a relay of
+      Mosaique FM and is not counted as a second witness for the facts, only for
+      the fact of publication. The date is the weakest element. No outlet states
+      the ruling day. Tunisie Telegraph's article carries a publication timestamp
+      of 30 November 2026 at 21:49, last modified at 22:51, so a report of the
+      confirmation existed before 1 December; the main outlets published on the
+      morning of 1 December, and Le Courrier de l'Atlas states 1 December. The
+      record therefore uses 30 November with a tilde rather than asserting either
+      day. The conviction offences are left plural and attributed, because
+      Assabah's "disclosure of state secrets for the benefit of a terrorist
+      organisation" and the monitor's "guidance, management and assistance to
+      bring a person into Tunisia to commit a terrorist offence" are different
+      offences, and no judgment text is in hand to decide between them. The
+      record states the conviction as a procedural fact and does not adopt the
+      prosecution's characterisation as a finding about Abdelli.
+    falsifiable_by: >-
+      The appeal judgment, the case number or a court communique would settle the
+      ruling day, the offences confirmed, the sentence and the disposition of the
+      driver and the secretary. A judgment dated 1 December 2026 would move the
+      event date. A judgment showing that the conviction rested on conspiracy
+      against state security, rather than on aiding entry for a terrorist
+      offence, would correct the charge description. A cassation filing or
+      ruling would change the statement that the conviction is not final.
+    disputes:
+      - claim: "The appeal court confirmed the sentence on 1 December 2026."
+        held_by: "Le Courrier de l'Atlas (2 December 2026)"
+        source: lecourrier-abdelli-appeal-2026-12-02
+        assessment: >-
+          Not adopted. A report of the confirmation was already published on
+          30 November 2026 at 21:49 by Tunisie Telegraph, so the ruling cannot be
+          later than 30 November unless that timestamp is wrong or the article
+          was rewritten without changing its published date. The main outlets
+          published on the morning of 1 December, which is consistent with a
+          30 November ruling. The record marks the date approximate.
+        status: open
+      - claim: "The conviction was for disclosure of state secrets for the benefit of a terrorist organisation and money laundering."
+        held_by: "Assabah News (1 December 2026)"
+        source: assabah-abdelli-appeal-2026-12-01
+        assessment: >-
+          Not adopted as the offence of conviction. Ultra Tunisia, citing the
+          Observatoire des libertes de Tunisie, gives guidance, management and
+          assistance to bring a person into Tunisia with intent to commit a
+          terrorist offence, and money laundering connected to terrorist
+          offences, while Business News, Mosaique FM and Le Courrier de l'Atlas
+          describe the file more broadly as state security, foreign parties and
+          money laundering. The formulations are not interchangeable and no
+          judgment text was retrieved.
+        status: open
+    sources:
+      - mosaique-fr-abdelli-appeal-2026-12-01
+      - mosaique-ar-abdelli-appeal-2026-12-01
+      - kapitalis-abdelli-appeal-2026-12-01
+      - bn-abdelli-appeal-2026-12-01
+      - assabah-abdelli-appeal-2026-12-01
+      - ultra-abdelli-appeal-2026-12-01
+      - lecourrier-abdelli-appeal-2026-12-02
+      - tunisie-telegraph-abdelli-appeal-2026-11-30
+      - bn-abdelli-profile-2026-07-08
+
+
+  - id: ev-tunisia-afd-financing-conventions-2026-12-01
+    date: "2026-12-01"
+    title_en: "Tunisia and the AFD sign three financing conventions worth EUR 72.5 million for rail, sanitation and tourism training"
+    title_fr: "La Tunisie et l'AFD signent trois conventions de financement de 72,5 millions d'euros pour le rail, l'assainissement et la formation touristique"
+    title_ar: "تونس وفرنسا توقعان ثلاث اتفاقيات تمويل مع الوكالة الفرنسية للتنمية بقيمة 72,5 مليون يورو"
+    category: economic
+    subcategory: sovereign-borrowing
+    location:
+      - gov-tunis
+    actors:
+      - samir-abdelhafidh
+    institutions:
+      - etat-tunisien
+      - france
+      - onas
+    causes: []
+    consequences: []
+    summary: >-
+      Three financing conventions between Tunisia and the Agence francaise de
+      developpement (AFD) were signed on Tuesday 1 December 2026 at the
+      headquarters of the Ministry of Economy and Planning in Tunis, in the
+      presence of Economy and Planning Minister Samir Abdelhafidh, French
+      Ambassador Anne Gueguen and AFD Executive Director for Geographies Mathieu
+      Vasseur, per the joint communique published by the French embassy in Tunis
+      and the ministry's own account carried by Radio Nationale Tunisienne. The
+      three AFD loans total EUR 72.5 million, which the minister and the TAP
+      dispatch put at about 241 million dinars: EUR 42 million, or 140 million
+      dinars, to the Societe du Reseau Ferroviaire Rapide de Tunis (RFR) as
+      additional financing to complete the first phase of the Greater Tunis
+      rapid rail network, lines D and E, and to buy the rolling stock for them;
+      EUR 14.5 million, or 48.2 million dinars, to the Office National de
+      l'Assainissement (ONAS) as additional financing for the DEPOLMED
+      Mediterranean coastal depollution programme; and EUR 16 million, about 53
+      million dinars, for the Agence de Formation aux Metiers du Tourisme (AFMT)
+      to modernise four tourism training establishments at Sousse, Monastir,
+      Tozeur and Ain Draham. The embassy communique gives the tourism project a
+      global budget of EUR 21.4 million, or 71.2 million dinars, and says a
+      European Union grant will complete it in 2027. Business News, citing the
+      AFD project sheet, breaks that budget down as the EUR 16 million sovereign
+      loan plus a EUR 1 million AFD grant plus a EUR 4.4 million EU grant
+      delegated to the AFD under the PEEB Med programme, which sums to 21.4.
+      Adding those two grants to the three loans gives the EUR 77.9 million, or
+      259.4 million dinars, total that the AFD communique carries as syndicated
+      by Kapitalis and ilBoursa, so the two headline totals describe the same
+      operation at different scopes. The Tunisian dispatch, carried by
+      Tunisien.tn and African Manager's Arabic edition, frames the instruments
+      differently: two guarantee agreements for the EUR 14.5 million and EUR 42
+      million loans and one financing agreement for the EUR 16 million, concluded
+      between the Republic of Tunisia and the AFD, plus a EUR 4.4 million grant
+      agreement signed within the tourism project. The embassy communique frames
+      the same instruments as conventions between the AFD and the RFR company,
+      ONAS and AFMT. The AFD has no institution record, nor do RFR, AFMT, PEEB
+      Med or the Ministry of Economy and Planning, so the event cites the
+      Tunisian state, France and ONAS and names the others in prose. The
+      conventions are project financing instruments, not a treaty or an
+      accession, and no JORT ratification text was found.
+    confidence: A
+    basis: documented
+    verification: needs-primary-source
+    reasoning: >-
+      The grade is A because an official French government publication, the
+      embassy communique of 2 December 2026 datelined Tunis the previous day,
+      states the three operations and two of the three amounts, and quotes the
+      Tunisian minister putting the day's financing at EUR 72.5 million, while
+      the economy ministry's own account carried by Radio Nationale fixes the
+      venue at the ministry, names the attending heads of ONAS, RFR and AFMT,
+      and describes the third instrument as signed by the minister and Vasseur.
+      A is not a claim that the signed texts were seen: they were not, no
+      instrument number, loan number, rate, grace period or repayment period
+      appears in any source read, and the record therefore carries
+      needs-primary-source rather than verified. V25 is satisfied by the embassy
+      communique at tier 2. The Tunisian texts fall into two families that are
+      one origin each: the TAP dispatch, which African Manager, WebManagerCenter
+      and Le Temps News reproduce word for word with the EUR 72.5 million and
+      241 million dinars figures, and the ministry dispatch, which Tunisien.tn
+      and African Manager's Arabic edition reproduce with the guarantee
+      agreement framing. They corroborate circulation, not content, so they do
+      not add independent weight. Business News and Espacemanager are the only
+      two texts read that report beyond the handouts, Business News from the AFD
+      project sheet and Espacemanager from the minister's Mosaique FM interview,
+      and they disagree on which project the EUR 4.4 million grant belongs to,
+      which is left as an open dispute rather than reconciled. The dinar
+      conversions, 140 for 42, 48.2 for 14.5, about 53 for 16, 71.2 for 21.4 and
+      241 for 72.5, imply about 3.32 to 3.33 dinars to the euro; no source states
+      a rate. The internal arithmetic is a consistency check, not independent
+      confirmation. On institutions: france is cited because the counterparty is
+      a French public development agency wholly owned by the French state and
+      the French ambassador attended, but the AFD itself is the contracting
+      party and an AFD institution record is needed; onas is cited because it
+      implements DEPOLMED and its chief executive attended; etat-tunisien is
+      cited because the ministry dispatch has the Republic as the contracting
+      party to the two guarantee agreements and the financing agreement. No id
+      was invented for RFR, AFMT, PEEB Med, the Ministry of Economy and Planning,
+      Mathieu Vasseur or Anne Gueguen. No agreement record is proposed: these are
+      financing conventions, and although agr-tunisia-afdb-sonede-gct-2026 files
+      comparable AfDB state-guarantee agreements as agreements with kind other,
+      doing the same here would require either an AFD institution record or
+      naming France as the party to a loan it did not itself sign. That choice is
+      left to a human reviewer.
+    falsifiable_by: >-
+      The three signed conventions and the two guarantee agreements, with their
+      instrument numbers and loan conditions, would confirm or correct the
+      amounts, the parties, the tenor, the rate and the respective scope of the
+      EUR 72.5 million and EUR 77.9 million totals. An AFD project page or
+      appraisal document for the RFR completion, DEPOLMED III or the tourism
+      training project would settle which project carries the EUR 4.4 million
+      grant and whether the 2027 EU grant is the same money. A JORT ratification
+      law or a presidential decree authorising the loans would fix the
+      instruments and their dates. A correction by the ministry or the embassy of
+      the 241 million dinar equivalent, or a statement that one of the three
+      conventions was not in fact signed on 1 December, would correct the record.
+    disputes:
+      - claim: >-
+          The three conventions signed on 1 December 2026 are worth EUR 77.9
+          million, or 259.4 million dinars, in total.
+        held_by: >-
+          The AFD communique as syndicated by Kapitalis (1 December 2026) and
+          ilBoursa (1 December 2026), and the employment axis figure of EUR 21.4
+          million that the French embassy communique itself gives for the tourism
+          project.
+        source: kapitalis-afd-conventions-2026-12-01
+        assessment: >-
+          The ministry, TAP and the minister in the same communique say EUR 72.5
+          million, about 241 million dinars, which is the sum of the three loans,
+          42 plus 14.5 plus 16. The 77.9 figure is the sum of the three project
+          envelopes in the AFD text, 42 plus 14.5 plus 21.4, and Business News
+          explains the 5.4 difference as a EUR 1 million AFD grant and a EUR 4.4
+          million EU grant inside the tourism project. Both totals are therefore
+          arithmetically sound but count different things: loans signed versus
+          project financing including grants. This record carries EUR 72.5
+          million as the amount of the AFD loans, because that is what the
+          minister announced and what the three line items sum to, and records
+          77.9 as the project envelopes including grants. Which figure the graph
+          should treat as the event's amount is a modelling choice a human should
+          make.
+        status: open
+      - claim: >-
+          The EUR 4.4 million grant signed on 1 December 2026 is attached to the
+          RFR rail project.
+        held_by: >-
+          Espacemanager (1 December 2026), reporting Economy and Planning
+          Minister Samir Abdelhafidh's statement to Mosaique FM on the sidelines
+          of the ceremony.
+        source: espacemanager-afd-conventions-2026-12-01
+        assessment: >-
+          Business News reads the AFD project sheet as placing the EUR 4.4
+          million EU grant, delegated to the AFD under PEEB Med, inside the
+          tourism training project, where it joins the EUR 16 million loan and a
+          EUR 1 million AFD grant to make the EUR 21.4 million budget the embassy
+          communique gives for that project. The ministry dispatch carried by
+          Tunisien.tn says the EUR 4.4 million grant agreement was signed within
+          the tourism project, which supports Business News. PEEB Med is an
+          energy efficiency in buildings programme, which fits the tourism
+          establishments, whose energy performance is meant to improve by 63 per
+          cent, better than it fits rail. Espacemanager's attribution is a single
+          report of a spoken statement and is left open rather than preferred.
+        status: open
+      - claim: >-
+          The instruments signed on 1 December 2026 are two guarantee agreements
+          and one financing agreement between the Republic of Tunisia and the
+          AFD, plus a grant agreement.
+        held_by: >-
+          Tunisien.tn (2 December 2026) and African Manager's Arabic edition
+          (2 December 2026), both carrying the ministry dispatch.
+        source: tunisien-tn-afd-conventions-2026-12-02
+        assessment: >-
+          The French embassy communique describes three conventions between the
+          AFD and, respectively, the RFR company, ONAS and AFMT, with no
+          guarantee agreement mentioned, and the ministry's own account on Radio
+          Nationale says only that the minister presided over the signing of
+          several financial agreements with the AFD. Both framings can hold at
+          once: a state-guaranteed loan normally produces a project convention
+          with the implementing entity and a guarantee agreement with the state.
+          No source read lists the full set of instruments, so the count, three
+          or five or six, is left open.
+        status: open
+    sources:
+      - fr-embassy-afd-conventions-2026-12-01
+      - radio-nationale-afd-conventions-2026-12-01
+      - tunisien-tn-afd-conventions-2026-12-02
+      - am-afd-conventions-241mdt-2026-12-02
+      - kapitalis-afd-conventions-2026-12-01
+      - businessnews-afd-conventions-2026-12-01
+      - wmc-tap-afd-conventions-2026-12-02
+      - espacemanager-afd-conventions-2026-12-01
+      - ilboursa-afd-conventions-2026-12-01
+      - am-ar-afd-guarantee-agreements-2026-12-02
+      - tunisie-numerique-afd-conventions-2026-12-01
+      - afd-tunisie-country-page
+
+
+notes:
+  - >-
+    Counts read, for the record: article 16 was adopted 85 for, 4 abstentions
+    and 18 against, per African Manager, the only count found for it. Articles 1
+    to 12 were adopted with 68 to 75 for and 11 to 25 against depending on the
+    article, per WebManagerCenter with TAP. Article 48 was adopted 75 for, 6
+    abstentions and 6 against, per Tunisie Numerique. No count was found for the
+    35 million dinar community-company line (articles 20 and 21 in Espace
+    Manager's numbering, with a 5 million dinar interest-free loan line and an
+    extension to 31 December 2028), for the 40 million dinar cattle line or the
+    100 million dinar olive line (articles 34 to 37), or for the five industry
+    articles (38 to 42) and the five maritime and air transport articles (43 to
+    47).
+  - >-
+    Note, not a record: the article numbering in the plenary reports does not
+    match the joint committee report. The report (ARP document 123130) puts the
+    social-security diversification account at article 24, battery relief at 49,
+    solar-equipment relief at 50 and environmental upgrading finance at 51. The
+    plenary reports put the Pharmacie centrale at 24, the CNRPS penalty waiver
+    and state substitution at 49 and 50 in Tunisie Numerique, and the
+    public-enterprise capital operations at 51 to 54 in African Manager. The
+    amended text has 80 articles, since the 2 December sitting was to take up
+    articles 68 to 80, consistent with 70 government articles minus four dropped
+    plus 14 additional. The mapping between the two numbering systems is not
+    established, and the records keep each outlet's numbering.
+  - >-
+    Note, not a record: no evidence of promulgation. The ARP's list of laws
+    published in the Official Gazette ended at bill 2026/052 when read on
+    2 December, and no JORT entry for the 2027 finance law was found. The CNRD
+    second-stage vote, the presidential signature and the JORT publication remain
+    to be checked after the Assembly completes its vote.
+  - >-
+    Note, not a record: the 2 December sitting was lifted to 14:00. At 15:30
+    Tunis no report of its resumption, of the vote on articles 68 to 80 or of
+    the whole-text vote was found. A later run should check ARP page 8074, the
+    ARP blog and TAP after the sitting closes. The canonical event
+    ev-arp-isie-budget-rejection-2026-12-01 is not contradicted; its closing
+    sentence is time-bound, and a merge should add one sentence pointing to the
+    resumed sitting.
+  - >-
+    Note, not a record: Samir Abdelli, businessman and 2014 presidential
+    candidate, had an 18-year sentence upheld by the criminal chamber for
+    terrorism cases at the Tunis court of appeal, per Kapitalis citing Mosaique
+    FM. The charges include national security offences and money laundering. A
+    single outlet, no court document and no person record, so no event.
+  - >-
+    Note, not a record: on 1 December 2026 the OACA signed a contract with the
+    Artelia-Scet group for the technical, economic and financial studies of the
+    Tunis-Carthage extension: a new terminal of at least 11 million passengers a
+    year plus the reconfiguration of the existing terminal to at least 7 million,
+    for a total capacity above 18 million, over 14 months, per Kapitalis and
+    Diwan FM. No value was published. The OACA, Artelia and Scet have no
+    institution records, so no contract record until those entities exist.
+  - >-
+    Note, not a record: GCT's Mdhilla 1 triple-superphosphate plant stopped after
+    exhausting its boukhara raw-material stock, and 4,000 to 5,000 tonnes were to
+    be imported in the coming days to restart it, per African Manager citing
+    Mosaique FM. One origin and no GCT confirmation, so no event.
+  - >-
+    Note, not a record: King Frederik X of Denmark visits Tunisia from
+    9 December with foreign minister Lars Løkke Rasmussen to inaugurate the
+    Danish embassy. Separately, health minister Mustapha Ferjani met the Danish
+    ambassador and a Novo Nordisk delegation about a memorandum of understanding
+    on medical research, digital health and hospital services, not signed.
+    Future visit and talks, no instrument.
+  - >-
+    Note, not a record: US senior adviser for Arab and African affairs Massad
+    Boulos welcomed Tunisia, Libya and Nigeria's cooperation with AFRICOM ahead
+    of the Flintlock 2027 exercise in a post on X, per African Manager. A
+    statement with no Tunisian confirmation or instrument.
+  - >-
+    Note, not a record: the Conseil de la concurrence has examined 25 cases since
+    the start of 2026 and about 86 consultative files, per its rapporteur
+    general on Diwan FM, cited by Kapitalis. Annual figures, not a decision.
+  - >-
+    Note, not a record: insurance sector turnover above 3.5 billion dinars and
+    tourism arrivals down with receipts up are aggregate figures with no new
+    instrument. The World Bank's four reform priorities are recommendations. The
+    CNAM family-doctor cards, the one-car-per-family conditions, the mobile meat
+    and egg sales points, the community-company support and the agricultural
+    lines are implementation or budget measures already covered by the finance
+    bill events or too granular.
+  - >-
+    Note, not a record: the ISIE budget rejection at 14:59Z on 1 December is
+    already ev-arp-isie-budget-rejection-2026-12-01. The Tunisia-Nigeria
+    200 million dollar trade target of 14:43Z was already noted by the
+    2026-12-01 run.
+  - >-
+    Note, not a record: two further JORT 115 items were read and graded A but
+    are not folded: the 6 November 2026 arrêté putting Mehrez Kallel in charge
+    of the governance cell at the Institut Pasteur de Tunis, and the 1 December
+    2026 arrêtés changing three seats on the Sahloul hospital board in Sousse.
+    Both are single personnel or board acts with no person or institution record
+    for the affected bodies; the maintainer can add them in a later pass.
+  - >-
+    Note, not a record: foreign news (Morocco's finance bill, Algeria's cereal
+    imports, the Israel-Morocco joint venture, the Hormuz attacks and oil prices,
+    Iran, Lebanon, Spain) and culture, sport, weather and crime are outside the
+    graph.
+  - >-
+    Note, not a record: the four Joudi/BTE warrants follow a week of open
+    conflict over the bank's leadership. The finance ministry ended Feriel
+    Chabrak's functions on 18 November and reinstated her on 19 November, and
+    Taoufik Khemissi, one of the four, had been named acting director general in
+    between, per Business News and Ultra Tunisia. La Presse says no link between
+    the administrative episode and the inquiry has been established, and
+    Business News asks the question without answering it. The event does not
+    assert a link.
+  - >-
+    Note, not a record: data/people.yaml has no record for Moez Joudi or Samir
+    Abdelli; abir-abdelli is a different person, a Nidaa Tounes member of the
+    2014 Assembly. Both events leave actors empty and name the people in prose;
+    a later pass that wants actor links needs person records first.
