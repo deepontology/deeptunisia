@@ -943,6 +943,30 @@ sources:
       published a release on these three conventions when this pass was made.
 
 
+  - id: am-ar-afd-guarantee-agreements-2026-12-02
+    title: "تونس وفرنسا توقعان اتفاقيات تمويل وضمان بقيمة 72،5 مليون أورو"
+    publisher: African Manager (Arabic edition)
+    date: "2026-12-02"
+    url: https://ar.africanmanager.com/%d8%aa%d9%88%d9%86%d8%b3-%d9%88%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a7%d8%aa-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%88%d8%b6%d9%85/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وقع وزير الإقتصاد والتخطيط سمير عبد الحفيظ و Mathieu Vasseur المدير التنفيذي
+      للعمليات الجغرافية بالوكالة الفرنسية للتنمية (AFD) وسفيرة فرنسا بتونس Anne
+      Gueguen بعد ظهر الثلاثاء 01 ديسمبر 2026 على اتفاقيتى ضمان واتفاقية تمويل بين
+      الجمهورية التونسية والوكالة بمبلغ جملي قدره 72,5 مليون أورو اى ما يناهز 240
+      مليون دينار.
+    note: >-
+      Read in full at source, published 2 December 2026, by the same outlet as
+      the French piece. It carries the guarantee agreement dispatch, not the Paris
+      communique: two guarantee agreements, one for EUR 14.5 million of
+      sanitation works and one for EUR 42 million of rail works, one financing
+      agreement for EUR 16 million of tourism training, and a EUR 4.4 million
+      grant agreement inside the same project. Its headline says financing and
+      guarantee agreements. It puts the total at EUR 72.5 million, about 240
+      million dinars, which is the same operation the French edition puts at 241
+      million dinars. Same origin as the Tunisien.tn text.
+
 events:
   - id: ev-arp-plf-2027-articles-first-reading-2026-12-01
     date: "2026-12-01"
@@ -1747,6 +1771,7 @@ events:
       - wmc-tap-afd-conventions-2026-12-02
       - espacemanager-afd-conventions-2026-12-01
       - ilboursa-afd-conventions-2026-12-01
+      - am-ar-afd-guarantee-agreements-2026-12-02
       - tunisie-numerique-afd-conventions-2026-12-01
       - afd-tunisie-country-page
 
