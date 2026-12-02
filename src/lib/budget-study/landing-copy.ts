@@ -12,6 +12,19 @@
 
 export type Locale = 'en' | 'fr' | 'ar';
 
+/**
+ * The page does not print how many answers are stored while that number is
+ * below this one. With a single stored answer the count strip reads as a
+ * failed study instead of one in the field, so the page says there are not
+ * enough answers yet. At this number or more the count and its note return
+ * unchanged. This is not the reporting floor: results still need 300 valid
+ * answers.
+ */
+export const COUNT_DISPLAY_MIN = 100;
+
+/** The state the landing page is rendered in. */
+export type LandingState = 'design' | 'paused' | 'accepting';
+
 export interface LandingSection {
 	id: 'question' | 'board' | 'figures' | 'method' | 'questions' | 'stored' | 'cannot' | 'record' | 'take';
 	num: string;
@@ -32,6 +45,7 @@ export interface LandingCopy {
 	statusLive: string;
 	statusPaused: string;
 	countNote: (n: number) => string;
+	countPending: string;
 	countUnknown: string;
 	pausedNote: string;
 	ctaNoteLive: string;
@@ -124,6 +138,31 @@ export interface LandingCopy {
 	};
 }
 
+/**
+ * Whether the stored count may be printed: a number, at or above the display
+ * floor. A null count is unknown, so it is hidden as well.
+ */
+export function countIsPublic(count: number | null): count is number {
+	return count !== null && count >= COUNT_DISPLAY_MIN;
+}
+
+/** The tally pill: the number and its noun, or null when no number may show. */
+export function countBadgeFor(
+	copy: LandingCopy,
+	count: number | null
+): { label: string; noun: string } | null {
+	if (!countIsPublic(count)) return null;
+	return { label: String(count), noun: count === 1 ? copy.tally.answer : copy.tally.answers };
+}
+
+/** The note under the tally, in the state the page is in. */
+export function countNoteFor(copy: LandingCopy, state: LandingState, count: number | null): string {
+	if (state === 'paused') return copy.pausedNote;
+	if (state !== 'accepting') return copy.notCollecting;
+	if (count === null) return copy.countUnknown;
+	return countIsPublic(count) ? copy.countNote(count) : copy.countPending;
+}
+
 export const landingCopy: Record<Locale, LandingCopy> = {
 	en: {
 		kicker: 'DeepTunisia research · 003 · budget study',
@@ -135,6 +174,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 		statusLive: 'In the field · collecting',
 		statusPaused: 'In the field · not collecting right now',
 		countNote: (n) => `${n} ${n === 1 ? 'answer' : 'answers'} stored so far.`,
+		countPending: 'Not enough answers yet',
 		countUnknown: 'The count could not be read.',
 		pausedNote: 'The study is in the field but is not collecting answers right now. Nothing is stored.',
 		ctaNoteLive: 'About six minutes. Draft figures are labelled. A receipt is shown at the end.',
@@ -376,6 +416,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 		statusLive: 'Sur le terrain · collecte en cours',
 		statusPaused: 'Sur le terrain · pas de collecte pour le moment',
 		countNote: (n) => `${n} ${n === 1 ? 'réponse enregistrée' : 'réponses enregistrées'} à ce jour.`,
+		countPending: 'Pas encore assez de réponses',
 		countUnknown: 'Le décompte n’a pas pu être lu.',
 		pausedNote: 'L’étude est sur le terrain mais ne collecte pas de réponses pour le moment. Rien n’est conservé.',
 		ctaNoteLive: 'Environ six minutes. Les chiffres du projet sont étiquetés. Un reçu s’affiche à la fin.',
@@ -626,6 +667,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 						: n % 100 >= 3 && n % 100 <= 10
 							? `${n} إجابات محفوظة حتى الآن.`
 							: `${n} إجابة محفوظة حتى الآن.`,
+		countPending: 'لا توجد إجابات كافية بعد',
 		countUnknown: 'تعذّرت قراءة العدد.',
 		pausedNote: 'الدراسة قيد الميدان لكنها لا تجمع إجابات الآن. لا يُخزَّن شيء.',
 		ctaNoteLive: 'نحو ست دقائق. أرقام المشروع موسومة. يظهر إيصال في النهاية.',
