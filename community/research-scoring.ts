@@ -447,6 +447,58 @@ function checkExclusions(
 }
 
 /**
+ * The optional regional split: every grouped option is a declared option of
+ * the region item, and an option belongs to exactly one group.
+ */
+function checkRegions(
+	rawRegions: unknown,
+	itemIds: Set<string>,
+	items: Map<string, ScoringItemMeta>,
+	violations: string[]
+): void {
+	if (rawRegions === undefined) return;
+	if (!isRecord(rawRegions)) {
+		violations.push('regions is not an object');
+		return;
+	}
+	const regionItem = rawRegions.item;
+	if (typeof regionItem !== 'string' || regionItem.length === 0) {
+		violations.push('regions has no item');
+	} else if (!itemIds.has(regionItem)) {
+		violations.push(`regions references unknown item "${regionItem}"`);
+	}
+	const declared = new Set<string>(
+		typeof regionItem === 'string' ? items.get(regionItem)?.options ?? [] : []
+	);
+	const rawGroups = rawRegions.groups;
+	if (!isRecord(rawGroups)) {
+		violations.push('regions.groups is not an object');
+		return;
+	}
+	const placement = new Map<string, string>();
+	for (const [group, rawOptions] of Object.entries(rawGroups)) {
+		const options = asStringList(rawOptions);
+		if (options === null) {
+			violations.push(`regions group "${group}" is not a list of options`);
+			continue;
+		}
+		for (const option of options) {
+			if (!declared.has(option)) {
+				violations.push(
+					`regions group "${group}" contains "${option}", which is not an option of "${String(regionItem)}"`
+				);
+			}
+			const other = placement.get(option);
+			if (other !== undefined) {
+				violations.push(`option "${option}" sits in both region groups "${other}" and "${group}"`);
+			} else {
+				placement.set(option, group);
+			}
+		}
+	}
+}
+
+/**
  * Every way the study-002 spec could stop being scorable, as sentences.
  *
  * It is used by the build, where a violation fails the instrument, so it never
@@ -473,6 +525,7 @@ export function validateScoringSpec(
 		root.bands !== undefined;
 	if (!carriesIndex && root.exclusions !== undefined) {
 		checkExclusions(root.exclusions, violations, checkItem, false);
+		checkRegions(root.regions, itemIds, items, violations);
 		return violations;
 	}
 
@@ -738,48 +791,7 @@ export function validateScoringSpec(
 
 	// Regions: every grouped option is a declared option of the region item, and
 	// an option belongs to exactly one group.
-	const rawRegions = root.regions;
-	if (rawRegions === undefined) {
-		// No regional split: nothing to check.
-	} else if (!isRecord(rawRegions)) {
-		violations.push('regions is not an object');
-	} else {
-		const regionItem = rawRegions.item;
-		if (typeof regionItem !== 'string' || regionItem.length === 0) {
-			violations.push('regions has no item');
-		} else if (!itemIds.has(regionItem)) {
-			violations.push(`regions references unknown item "${regionItem}"`);
-		}
-		const declared = new Set<string>(
-			typeof regionItem === 'string' ? items.get(regionItem)?.options ?? [] : []
-		);
-		const rawGroups = rawRegions.groups;
-		if (!isRecord(rawGroups)) {
-			violations.push('regions.groups is not an object');
-		} else {
-			const placement = new Map<string, string>();
-			for (const [group, rawOptions] of Object.entries(rawGroups)) {
-				const options = asStringList(rawOptions);
-				if (options === null) {
-					violations.push(`regions group "${group}" is not a list of options`);
-					continue;
-				}
-				for (const option of options) {
-					if (!declared.has(option)) {
-						violations.push(
-							`regions group "${group}" contains "${option}", which is not an option of "${String(regionItem)}"`
-						);
-					}
-					const other = placement.get(option);
-					if (other !== undefined) {
-						violations.push(`option "${option}" sits in both region groups "${other}" and "${group}"`);
-					} else {
-						placement.set(option, group);
-					}
-				}
-			}
-		}
-	}
+	checkRegions(root.regions, itemIds, items, violations);
 
 	// The monthly series: every setting is a positive number the filter can use.
 	const rawSeries = root.series;

@@ -548,6 +548,16 @@ console.log('\n  ── exclusions ──\n');
 		`${budget.instrument.estimated_minutes} / ${budget.instrument.completion_target_minutes_max}`
 	);
 	ok('an exclusions-only scoring block validates', budgetProblems.length === 0, budgetProblems.join('; '));
+	const withBadRegions = {
+		...budget.scoring,
+		regions: { item: 'demo_governorate', groups: { north: ['not_an_option'] } }
+	} as ScoringBlock;
+	const regionProblems = validateScoringSpec(withBadRegions, budgetIds, budgetMeta);
+	ok(
+		'an exclusions-only block still validates its region groups',
+		regionProblems.some((problem) => problem.includes('not_an_option')),
+		regionProblems.join('; ')
+	);
 	ok('the index predicate accepts the study-002 index', hasScoringIndex(spec));
 	ok('the index predicate rejects an exclusions-only block', !hasScoringIndex(budget.scoring));
 	ok('the index predicate rejects an absent block', !hasScoringIndex(null));
