@@ -12,7 +12,14 @@
 	import { fmtMd, signed } from '$lib/budget-game/SystemRow.svelte';
 	import EnvelopeField from './EnvelopeField.svelte';
 	import TryBoard from './TryBoard.svelte';
-	import { landingCopy, type FactKey, type LandingSection } from './landing-copy';
+	import {
+		countBadgeFor,
+		countNoteFor,
+		landingCopy,
+		type FactKey,
+		type LandingSection,
+		type LandingState
+	} from './landing-copy';
 	import ShareMenu from '$lib/ui/ShareMenu.svelte';
 	import type { RuntimeInstrument } from '$lib/research';
 
@@ -160,7 +167,7 @@
 	let count = $state<number | null>(null);
 	const pageStatus = $derived(liveStatus ?? study.status);
 	const accepting = $derived(liveAccepting ?? pageStatus === 'fielding');
-	const pageState = $derived<'design' | 'paused' | 'accepting'>(
+	const pageState = $derived<LandingState>(
 		pageStatus === 'fielding' ? (accepting ? 'accepting' : 'paused') : 'design'
 	);
 	const sec = $derived(
@@ -178,17 +185,8 @@
 	const statusLabel = $derived(
 		pageState === 'accepting' ? copy.statusLive : pageState === 'paused' ? copy.statusPaused : copy.status
 	);
-	const countLabel = $derived(pageState === 'design' ? '0' : count === null ? '?' : String(count));
-	const countNoun = $derived(count === 1 ? copy.tally.answer : copy.tally.answers);
-	const stripNote = $derived(
-		pageState === 'accepting'
-			? count === null
-				? copy.countUnknown
-				: copy.countNote(count)
-			: pageState === 'paused'
-				? copy.pausedNote
-				: copy.notCollecting
-	);
+	const countBadge = $derived(countBadgeFor(copy, count));
+	const stripNote = $derived(countNoteFor(copy, pageState, count));
 	const ctaNote = $derived(pageState === 'design' ? copy.ctaNote : copy.ctaNoteLive);
 
 	onMount(() => {
@@ -277,7 +275,7 @@
 						</div>
 					{/each}
 				</dl>
-				<p class="strip-note"><span class="mono zero">{countLabel} {countNoun}</span> {stripNote}</p>
+				<p class="strip-note">{#if countBadge}<span class="mono zero">{countBadge.label} {countBadge.noun}</span>{/if} {stripNote}</p>
 			</section>
 
 			<div class="body">
