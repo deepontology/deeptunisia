@@ -13,7 +13,7 @@
  */
 import { z } from 'zod';
 import { computeInstrumentHash } from '../community/research-contract.ts';
-import { validateScoringSpec, type ScoringSpec } from '../community/research-scoring.ts';
+import { validateScoringSpec, type ScoringBlock } from '../community/research-scoring.ts';
 
 /*
  * The hash and the runtime compiler live in community/research-contract.ts, which
@@ -513,7 +513,7 @@ export function validateInstrument(doc: InstrumentDoc, options: { frozen?: boole
 
 	if (doc.scoring !== undefined) {
 		for (const problem of validateScoringSpec(
-			doc.scoring as unknown as ScoringSpec,
+			doc.scoring as unknown as ScoringBlock,
 			ids,
 			new Map(doc.items.map((item) => [item.id, { response: item.response, options: item.options }]))
 		)) {

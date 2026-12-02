@@ -27,7 +27,7 @@
  * vouch for what entered it.
  */
 
-import type { ScoringSpec } from './research-scoring.ts';
+import { hasScoringIndex, type ScoringBlock } from './research-scoring.ts';
 
 /** The form one stored row is released in, and the only thing fingerprinted. */
 export interface ReleaseRow {
@@ -55,9 +55,9 @@ export interface StoredRowForRelease {
  * outside every group — "outside Tunisia", "prefer not to answer" — is kept as
  * given, because those options name no place inside the country.
  */
-export function releaseRow(spec: ScoringSpec | undefined, row: StoredRowForRelease): ReleaseRow {
+export function releaseRow(spec: ScoringBlock | null | undefined, row: StoredRowForRelease): ReleaseRow {
 	const answers = { ...row.answers };
-	const regions = spec?.regions;
+	const regions = spec && hasScoringIndex(spec) ? spec.regions : undefined;
 	if (regions) {
 		const value = answers[regions.item];
 		if (typeof value === 'string') {

@@ -18,7 +18,7 @@
 	import { studyShareMessage, studyShareUrl } from '$lib/share';
 	import { content as contentDoc, type ContentInline } from '$lib/content';
 	import type { LiveResults } from './live';
-	import { channelCode, DIRECT_CHANNEL, scoreResponse } from '../../../community/research-scoring.ts';
+	import { channelCode, DIRECT_CHANNEL, scoreResponse, type ScoringSpec } from '../../../community/research-scoring.ts';
 
 	/**
 	 * The index study page: a live public instrument, not an article.
@@ -34,7 +34,8 @@
 	 */
 	let { study, instrument }: { study: StudyRecord; instrument: RuntimeInstrument } = $props();
 
-	const spec = $derived(instrument.scoring!);
+	// The study page mounts this component only when hasScoringIndex holds.
+	const spec = $derived(instrument.scoring as ScoringSpec);
 	const locale = $derived(app.locale);
 
 	/**

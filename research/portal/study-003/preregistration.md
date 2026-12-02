@@ -6,7 +6,7 @@
 **Registered:** 2026-11-22
 **Companion documents:** `protocol.md`, `instrument-v0.yaml` (workshop copy), the frozen copy in `data/studies/dt-research-003/`, `legal-brief.md`, `figures-2027.yaml`.
 
-This document is fixed before the first response is collected. It is committed to the public repository next to the instrument, and the commit date is the registration date. There is no external registry entry and no DOI yet. Section 9 lists the amendments made on 22 and 25 November 2026, before the first answer; they take precedence over the earlier draft text where the two differ.
+This document is fixed before the first response is collected. It is committed to the public repository next to the instrument, and the commit date is the registration date. There is no external registry entry and no DOI yet. Section 9 lists the amendments made on 22 and 25 November 2026, before the first answer, and the technical amendment of 2 December 2026 made after fielding opened; they take precedence over the earlier draft text where the two differ.
 
 This document is the pre-registration plan for DT Research 003. It defines the research questions, estimands, exclusion rules, and analysis plan before data collection begins. No amendments will be made after the fielding window opens, except to repair technical faults that would otherwise invalidate the data, with any amendment logged and published.
 
@@ -64,8 +64,8 @@ Exclusions are applied mechanically. Every exclusion is logged and reported by r
 | Edge challenge | First-party proof of work fails; Turnstile only when the operator switches it on | Blocked at edge |
 | Honeypot | Hidden bot-detection field completed | Excluded |
 | Balance failure | Movable total outside plus or minus 0.5% tolerance | Submission rejected at edge |
-| Speed floor | Completion time below 144 seconds (40% of the estimated 6 minutes; no pretest was run, amendment A3) | Refused at submission, nothing stored |
-| Fast draft | Unchanged draft allocation and completion time below 216 seconds (1.5 times the floor) | Excluded from primary estimands |
+| Speed floor | Completion time below 60 seconds (pre-registered speed exclusion, amendment A9). The submission API refuses only below 30 seconds, half the threshold | Below 30 seconds refused at submission, nothing stored; between 30 and 60 seconds stored, excluded from primary estimands and counted by rule in the published exclusion |
+| Fast draft | Unchanged draft allocation and completion time below 90 seconds (1.5 times the 60-second floor) | Excluded from primary estimands |
 
 ## 6. Estimands and analysis plan
 
@@ -93,9 +93,9 @@ All estimands are pre-specified:
 
 Anonymized microdata (allocation vectors, INS region, month, locale, coarsened completion time) and codebooks will be released under CC BY 4.0 with a DOI. Analysis scripts will be versioned in the project repository with an automated verification script that reproduces all published figures.
 
-## 9. Amendments before the first answer, 22 and 25 November 2026
+## 9. Amendments
 
-These were made before the fielding window opened and before any answer existed.
+Amendments A1 to A8 were made before the fielding window opened and before any answer existed. Amendment A9 repairs a technical fault after fielding opened and is published with the new instrument version.
 
 **A1. Fielding opens on the 2027 draft.** The earlier draft of this document opened fielding only after the 2027 finance law was adopted. The study opens on 22 November 2026 instead. The reason: the respondent's reference on the board is the adopted budgets of 2020 to 2026, shown for every line; the 2027 draft is an extra reference, and each respondent builds their own 2027 budget against all of them. The estimands in section 6 are therefore read relative to the 2027 draft as published at the freeze, and every report says so. When the 2027 finance law is adopted and published, a new instrument version carries the adopted figures. Answers given under version 1.0.0 and under the later version are reported separately, each against the figures its respondents saw, and are never pooled without saying so.
 
@@ -112,3 +112,5 @@ These were made before the fielding window opened and before any answer existed.
 **A7. Reviews and translations.** No external ethics or data-protection review has taken place; the registry states this in the same terms as study 002. French and Arabic are interim project translations, marked as such on screen, not yet reviewed by an independent reader.
 
 **A8. Split of the residual mission group.** Before the first answer, the board's single residual line was split into four named movable lines. The residual line held 532.919 MD: Religious Affairs, Communication Technologies, State Domains, the Court of Accounts, the National Council of Regions and Districts, the Higher Council of Education, the Judicial Council and the Constitutional Court. Their 2027 drafts were reported only as one group, so the board could not show a separate digital or religious line. The split uses each mission's share in the 2026 adopted law (565.076 MD): Religious Affairs 190.883, Communication Technologies 186.105, State Domains and Land Affairs 88.806, and Courts and Oversight 34.977 (Court of Accounts 35.563, Judicial Council 1.525, Constitutional Court 0, scaled). The National Council of Regions and Districts (22.717) is counted with Parliament, and the Higher Council of Education (9.431) with Higher Education and Research. The six derived rows sum to the same 532.919 MD. Every reported 2027 line, the total envelope and the 2026 history are unchanged. The derived rows carry status `draft-derived` and are labelled as derived on screen; they are not reported 2027 figures. The board now shows 30 movable lines. The instrument version is 1.1.0; no answer was collected under 1.0.0.
+
+**A9. Five-minute estimate and 60-second speed exclusion (2 December 2026, after fielding opened).** Technical fault repair; set estimated_minutes to 5 (matching UI copy) and pre-register scoring.exclusions.min_completion_seconds: 60 (30 s API bot floor, 90 s fast-draft rule) after the 144 s floor rejected fast human completions; 1 owner test row under v1.1.0 withdrawn via receipt. The new instrument is version 1.2.0, hash `889fae0ede127da24032627ef9a149be917c2ec5c9b0d0a1e3807804bb1fda75`; answers given under 1.1.0 are reported separately.

@@ -38,7 +38,7 @@ import {
 	type RuntimeInstrument,
 	type StudiesRegistry
 } from './research-contract.ts';
-import { aggregateResponses, aggregateSeries, applyExclusions, applyPublicationFloor, channelCode, periodOf } from './research-scoring.ts';
+import { aggregateResponses, aggregateSeries, applyExclusions, applyPublicationFloor, channelCode, hasScoringIndex, periodOf } from './research-scoring.ts';
 import {
 	commitMonth,
 	periodStart,
@@ -114,7 +114,8 @@ const HOUR_MS = 3_600_000;
 const SERIES_HOURS = 72;
 
 async function liveResults(db: Db, study: StudySummary, instrument: RuntimeInstrument, now: number) {
-	const spec = instrument.scoring!;
+	const spec = instrument.scoring;
+	if (!hasScoringIndex(spec)) throw new Error('live results require an index scoring block');
 	const { results } = await db
 		.prepare(
 			`SELECT answers, completion_ms, submitted_at, channel, revision FROM research_responses
@@ -175,7 +176,8 @@ async function liveResults(db: Db, study: StudySummary, instrument: RuntimeInstr
 
 /** The UTC offset a study counts its months in: the series' own, or Tunisia time. */
 function tallyOffset(instrument: RuntimeInstrument | null | undefined): number {
-	return instrument?.scoring?.series?.utc_offset_minutes ?? 60;
+	const scoring = instrument?.scoring;
+	return (hasScoringIndex(scoring) ? scoring.series?.utc_offset_minutes : undefined) ?? 60;
 }
 
 /**
@@ -965,7 +967,7 @@ export async function handleResearch(
 			const study = findStudy(env.STUDIES, slug);
 			if (!study) throw new ResearchError('no such study', 404);
 			const instrument = instrumentFor(env.STUDIES, study);
-			if (!instrument?.scoring) throw new ResearchError('this study publishes no live results', 404);
+			if (!hasScoringIndex(instrument?.scoring)) throw new ResearchError('this study publishes no live results', 404);
 			// Live results exist only once responses can exist: a study in design
 			// has nothing real to show, and a dev override shows its test rows.
 			const status = effectiveStatus(env, study);
@@ -1219,7 +1221,8 @@ export async function handleResearch(
 			// ends, and it never changes afterwards, so an answer can be deleted
 			// only during the month it was given in. The consent text says so.
 			const instrument = instrumentFor(env.STUDIES, study);
-			const series = instrument?.scoring?.series;
+			const scoring = instrument?.scoring;
+			const series = hasScoringIndex(scoring) ? scoring.series : undefined;
 			if (series) {
 				const row = await env.RESEARCH_DB.prepare(
 					'SELECT submitted_at FROM research_responses WHERE receipt = ? AND study_id = ?'

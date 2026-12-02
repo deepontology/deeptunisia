@@ -15,7 +15,7 @@
  * instead of deleting them, so a future instrument key enters the hash only by a
  * deliberate edit here, and a text or response change always moves the hash.
  */
-import { evaluateCondition, type ScoringSpec } from './research-scoring.ts';
+import { evaluateCondition, type ScoringBlock } from './research-scoring.ts';
 
 export type Locale = 'en' | 'fr' | 'ar';
 
@@ -154,11 +154,13 @@ export interface RuntimeInstrument {
 	maxdiff: RuntimeMaxDiff | null;
 	gap: RuntimeGap | null;
 	/**
-	 * The study's scoring specification, passed through whole so the runner can
-	 * show a respondent their own score with the same engine the results use
-	 * (community/research-scoring.ts). Null for a study that does not score.
+	 * The study's scoring block, passed through whole so the runner can show a
+	 * respondent their own score with the same engine the results use
+	 * (community/research-scoring.ts). An exclusions-only block carries the
+	 * stored-row rules and no index; hasScoringIndex tells the two apart. Null
+	 * for a study that does not score.
 	 */
-	scoring: ScoringSpec | null;
+	scoring: ScoringBlock | null;
 	experiments: Array<{
 		id: string;
 		factor: string;
@@ -266,7 +268,7 @@ export interface InstrumentDocument {
 	maxdiff_priority?: MaxDiffBlockDocument | null;
 	gap_block?: GapBlockDocument | null;
 	experiments?: ExperimentDocument[] | null;
-	scoring?: ScoringSpec | null;
+	scoring?: ScoringBlock | null;
 }
 
 // ---------------------------------------------------------------------------
