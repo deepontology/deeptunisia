@@ -23,6 +23,7 @@ import {
 	channelCode,
 	CHANNELS,
 	consensus,
+	hasScoringIndex,
 	iqrChange,
 	linkCheck,
 	localLevelFilter,
@@ -39,6 +40,7 @@ import {
 	type CasesComponent,
 	type CountComponent,
 	type MeanComponent,
+	type ScoringBlock,
 	type ScoringSpec
 } from '../community/research-scoring.ts';
 
@@ -522,6 +524,55 @@ console.log('\n  ── exclusions ──\n');
 	const ten = { ...flat, pti_g5: null };
 	const boundary = applyExclusions(spec, [{ answers: ten, completionMs: 120_000 }]);
 	ok('fourteen identical answers and a skip are not straight-lining', boundary.kept.length === 1, JSON.stringify(boundary.exclusions.rules));
+}
+
+{
+	// The citizen budget pre-registers the speed rule alone (amendment A9):
+	// 60 seconds, with the API refusing below 30 and a stored 45-second answer
+	// counted in the published exclusion.
+	const budgetPath = join(ROOT, 'data', 'studies', 'dt-research-003', 'dt003-citizen-budget-v1.2.0.yaml');
+	const budget = parseYaml(readFileSync(budgetPath, 'utf8')) as {
+		instrument: { version: string; estimated_minutes: number; completion_target_minutes_max: number };
+		items: InstrumentItem[];
+		scoring: ScoringBlock;
+	};
+	const budgetIds = new Set(budget.items.map((item) => item.id));
+	const budgetMeta = new Map(
+		budget.items.map((item) => [item.id, { response: item.response, options: item.options }])
+	);
+	const budgetProblems = validateScoringSpec(budget.scoring, budgetIds, budgetMeta);
+	ok('the citizen budget instrument is version 1.2.0', budget.instrument.version === '1.2.0');
+	ok(
+		'the citizen budget estimates five minutes and targets eight',
+		budget.instrument.estimated_minutes === 5 && budget.instrument.completion_target_minutes_max === 8,
+		`${budget.instrument.estimated_minutes} / ${budget.instrument.completion_target_minutes_max}`
+	);
+	ok('an exclusions-only scoring block validates', budgetProblems.length === 0, budgetProblems.join('; '));
+	const withBadRegions = {
+		...budget.scoring,
+		regions: { item: 'demo_governorate', groups: { north: ['not_an_option'] } }
+	} as ScoringBlock;
+	const regionProblems = validateScoringSpec(withBadRegions, budgetIds, budgetMeta);
+	ok(
+		'an exclusions-only block still validates its region groups',
+		regionProblems.some((problem) => problem.includes('not_an_option')),
+		regionProblems.join('; ')
+	);
+	ok('the index predicate accepts the study-002 index', hasScoringIndex(spec));
+	ok('the index predicate rejects an exclusions-only block', !hasScoringIndex(budget.scoring));
+	ok('the index predicate rejects an absent block', !hasScoringIndex(null));
+	const exclusion = (budget.scoring as { exclusions: { min_completion_seconds: number } }).exclusions;
+	ok('the citizen budget pre-registers a 60-second speed rule', exclusion.min_completion_seconds === 60);
+
+	const stored = applyExclusions(budget.scoring, [
+		{ answers: {}, completionMs: 45_000 },
+		{ answers: {}, completionMs: 60_000 }
+	]);
+	ok(
+		'a stored 45-second answer is kept in the data and counted in the published exclusion',
+		stored.kept.length === 1 && stored.exclusions.rules.speed === 1 && stored.exclusions.rows_excluded === 1,
+		JSON.stringify(stored.exclusions)
+	);
 }
 
 // ---------------------------------------------------------------------------

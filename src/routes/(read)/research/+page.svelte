@@ -7,6 +7,7 @@
 	import Plate from '$lib/index-study/Plate.svelte';
 	import Ruler from '$lib/index-study/Ruler.svelte';
 	import type { LiveResults } from '$lib/index-study/live';
+	import { hasScoringIndex } from '../../../../community/research-scoring.ts';
 
 	/**
 	 * The research programme, as a front page.
@@ -51,9 +52,9 @@
 	let latest = $state<Record<string, Latest | null>>({});
 	const statusOf = (s: StudyRecord) => serverStatus[s.slug] ?? s.status;
 
-	// Indexes (studies with a scoring block) first, then the rest.
+	// Indexes (studies whose scoring block carries an index) first, then the rest.
 	const ordered = $derived(
-		[...studies].sort((a, b) => Number(!!instrumentFor(b)?.scoring) - Number(!!instrumentFor(a)?.scoring))
+		[...studies].sort((a, b) => Number(hasScoringIndex(instrumentFor(b)?.scoring)) - Number(hasScoringIndex(instrumentFor(a)?.scoring)))
 	);
 	const stageFor = (s: StudyRecord) => stageOf(statusOf(s), serverAccepting[s.slug]);
 	const liveCount = $derived(studies.filter((s) => stageFor(s) === 'live').length);
@@ -67,7 +68,7 @@
 					if (typeof body?.study?.accepting === 'boolean') serverAccepting = { ...serverAccepting, [s.slug]: body.study.accepting };
 				})
 				.catch(() => {});
-			if (!instrumentFor(s)?.scoring) continue;
+			if (!hasScoringIndex(instrumentFor(s)?.scoring)) continue;
 			void fetch(`/api/studies/${s.slug}/live`)
 				.then((r) => (r.ok ? r.json() : null))
 				.then((body: LiveResults | null) => {
@@ -100,7 +101,7 @@
 			new Date(Date.UTC(y, m - 1, 1))
 		);
 	}
-	const shortName = (s: StudyRecord) => (instrumentFor(s)?.scoring ? 'PSI' : `DT-${s.id.split('-').pop()}`);
+	const shortName = (s: StudyRecord) => (hasScoringIndex(instrumentFor(s)?.scoring) ? 'PSI' : `DT-${s.id.split('-').pop()}`);
 
 	let scrollEl = $state<HTMLElement | null>(null);
 	const sections = $derived(
@@ -152,7 +153,7 @@
 		<ul class="cards">
 			{#each ordered as s (s.id)}
 				{@const stage = stageFor(s)}
-				{@const isIndex = !!instrumentFor(s)?.scoring}
+				{@const isIndex = hasScoringIndex(instrumentFor(s)?.scoring)}
 				{@const last = latest[s.slug]}
 				<li class="card" class:index={isIndex}>
 					<a href="/research/{s.slug}" class="card-link">

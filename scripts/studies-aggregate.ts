@@ -48,6 +48,7 @@ import {
 	aggregateSeries,
 	applyExclusions,
 	applyPublicationFloor,
+	hasScoringIndex,
 	periodOf
 } from '../community/research-scoring.ts';
 import { monthDigest, releaseRow } from '../community/research-commitment.ts';
@@ -588,7 +589,7 @@ export async function aggregateScored(
 	options: { studyId: string; now: number; generatedAt: string; firstPeriod?: string }
 ): Promise<ScoredRelease> {
 	const spec = instrument.scoring;
-	if (!spec) throw new Error('this instrument has no scoring block; use the study 001 path');
+	if (!hasScoringIndex(spec)) throw new Error('this instrument has no scoring index; use the study 001 path');
 	// Another study's export is refused, not released under this study's name.
 	const foreign = rows.filter((row) => row.study_id !== options.studyId).length;
 	if (foreign) throw new Error(`${foreign} row(s) belong to another study; export ${options.studyId} on its own`);
@@ -718,7 +719,7 @@ async function main() {
 		process.exit(1);
 	}
 
-	if (instrument.scoring) {
+	if (hasScoringIndex(instrument.scoring)) {
 		const scoredOut = arg(args, '--out') ?? join(DEFAULT_OUT_DIR, studyId, 'published.json');
 		try {
 			const release = await aggregateScored(parseResponses(readFileSync(inPath, 'utf8')), instrument, {

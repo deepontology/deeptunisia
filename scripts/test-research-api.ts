@@ -933,6 +933,36 @@ console.log('\n  ── minimum completion time ──\n');
 	);
 	const human = await submitAssigned(researchEnv({ STUDIES: scoredRegistry }), 'fixture', { completionMs: 25_000 });
 	ok('a fast human above that is accepted, for the published exclusion to count', human.status === 200, human.body.error ?? '');
+
+	// The citizen budget's shape: exclusions only, 60 seconds. The door is 30
+	// seconds, so a 45-second answer is stored and the 60-second rule counts it
+	// in the published exclusion; a 20-second answer is refused with its wait.
+	const exclusionsOnly = {
+		...fixtureInstrument,
+		scoring: { exclusions: { min_completion_seconds: 60 } }
+	} as unknown as typeof fixtureInstrument;
+	const exclusionsRegistry: StudiesRegistry = {
+		...FIXTURE_REGISTRY,
+		instruments: {
+			...FIXTURE_REGISTRY.instruments,
+			[`${fixtureInstrument.id}@${fixtureInstrument.version}`]: exclusionsOnly
+		}
+	};
+	const at45Env = researchEnv({ STUDIES: exclusionsRegistry });
+	const at45 = await submitAssigned(at45Env, 'fixture', { completionMs: 45_000 });
+	ok('a 45-second completion is accepted above the 30-second door', at45.status === 200, at45.body.error ?? '');
+	const stored45 = await allRows(at45Env);
+	ok(
+		'the 45-second answer is stored for the published exclusion to count',
+		stored45.length === 1 && stored45[0].completion_ms === 45_000,
+		JSON.stringify(stored45.map((row) => row.completion_ms))
+	);
+	const at20 = await submitAssigned(researchEnv({ STUDIES: exclusionsRegistry }), 'fixture', { completionMs: 20_000 });
+	ok(
+		'a 20-second completion is refused with the exact wait to the 30-second door',
+		at20.status === 400 && at20.body.retry_after_ms === 10_000,
+		JSON.stringify(at20.body)
+	);
 }
 
 console.log('\n  ── the dev fielding override (local only) ──\n');

@@ -5,6 +5,7 @@
 	import Content from '$lib/ui/Content.svelte';
 	import IndexStudy from '$lib/index-study/IndexStudy.svelte';
 	import BudgetStudy from '$lib/budget-study/BudgetStudy.svelte';
+	import { hasScoringIndex } from '../../../../../community/research-scoring.ts';
 
 	/**
 	 * A study page.
@@ -35,9 +36,11 @@
 	<title>{titleOf(study, app.locale)} · DeepTunisia</title>
 </svelte:head>
 
-<!-- A study that publishes a scoring specification is a live index, and its
-     page is the instrument and its readouts rather than the study case. -->
-{#if instrument?.scoring}
+<!-- A study whose scoring block carries an index is a live index, and its
+     page is the instrument and its readouts rather than the study case. A
+     study that pre-registers exclusions only has no index, so it keeps the
+     study case. -->
+{#if hasScoringIndex(instrument?.scoring)}
 	<IndexStudy {study} {instrument} />
 {:else if allocationStudy}
 	<BudgetStudy {study} {instrument} />

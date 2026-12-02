@@ -149,8 +149,27 @@ export interface ScoringSeries {
  */
 export interface ScoringExclusions {
 	min_completion_seconds: number;
-	straightline_items: string[];
+	/** Optional: a study may pre-register the speed rule alone. */
+	straightline_items?: string[];
 }
+
+/**
+ * A scoring block that carries only the pre-registered exclusions. A study that
+ * publishes no index can still fix its stored-row rules before fielding; the
+ * block is hashed with the instrument like any other scoring content, and
+ * nothing in this module scores it.
+ */
+export interface ScoringExclusionsOnly {
+	exclusions: ScoringExclusions;
+	/**
+	 * Optional region groups for released rows, as on a full index. A study
+	 * with no index can still publish its optional governorate item only as
+	 * the grouped regions.
+	 */
+	regions?: ScoringRegions;
+}
+
+export type ScoringBlock = ScoringSpec | ScoringExclusionsOnly;
 
 export interface ScoringSpec {
 	id: string;
@@ -378,9 +397,105 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 	return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
+/**
+ * Whether a scoring block carries the index. An exclusions-only block is a
+ * valid scoring block for the door and the published exclusions, but it has no
+ * components, bands or plane: everything that scores or draws an index asks
+ * this first, so the two shapes never mix.
+ */
+export function hasScoringIndex(
+	spec: ScoringBlock | null | undefined
+): spec is ScoringSpec {
+	return isRecord(spec) && isRecord((spec as ScoringSpec).index);
+}
+
 function asStringList(value: unknown): string[] | null {
 	if (!Array.isArray(value) || !value.every((entry) => typeof entry === 'string')) return null;
 	return value as string[];
+}
+
+/**
+ * The pre-registered exclusion rules, checked for both block shapes. The speed
+ * rule is always required. A full index also names its straight-line items; an
+ * exclusions-only block may fix the speed rule alone.
+ */
+function checkExclusions(
+	rawExclusions: unknown,
+	violations: string[],
+	checkItem: (owner: string, id: string, response: string) => void,
+	requireStraightline: boolean
+): void {
+	if (rawExclusions === undefined) return;
+	if (!isRecord(rawExclusions)) {
+		violations.push('exclusions is not an object');
+		return;
+	}
+	const seconds = rawExclusions.min_completion_seconds;
+	if (typeof seconds !== 'number' || !(seconds > 0)) {
+		violations.push('exclusions has no positive min_completion_seconds');
+	}
+	if (rawExclusions.straightline_items === undefined) {
+		if (requireStraightline) violations.push('exclusions has no straightline_items list');
+		return;
+	}
+	const straightline = asStringList(rawExclusions.straightline_items);
+	if (straightline === null || straightline.length === 0) {
+		violations.push('exclusions has no straightline_items list');
+		return;
+	}
+	for (const item of straightline) checkItem('exclusions', item, SCALE_RESPONSE);
+}
+
+/**
+ * The optional regional split: every grouped option is a declared option of
+ * the region item, and an option belongs to exactly one group.
+ */
+function checkRegions(
+	rawRegions: unknown,
+	itemIds: Set<string>,
+	items: Map<string, ScoringItemMeta>,
+	violations: string[]
+): void {
+	if (rawRegions === undefined) return;
+	if (!isRecord(rawRegions)) {
+		violations.push('regions is not an object');
+		return;
+	}
+	const regionItem = rawRegions.item;
+	if (typeof regionItem !== 'string' || regionItem.length === 0) {
+		violations.push('regions has no item');
+	} else if (!itemIds.has(regionItem)) {
+		violations.push(`regions references unknown item "${regionItem}"`);
+	}
+	const declared = new Set<string>(
+		typeof regionItem === 'string' ? items.get(regionItem)?.options ?? [] : []
+	);
+	const rawGroups = rawRegions.groups;
+	if (!isRecord(rawGroups)) {
+		violations.push('regions.groups is not an object');
+		return;
+	}
+	const placement = new Map<string, string>();
+	for (const [group, rawOptions] of Object.entries(rawGroups)) {
+		const options = asStringList(rawOptions);
+		if (options === null) {
+			violations.push(`regions group "${group}" is not a list of options`);
+			continue;
+		}
+		for (const option of options) {
+			if (!declared.has(option)) {
+				violations.push(
+					`regions group "${group}" contains "${option}", which is not an option of "${String(regionItem)}"`
+				);
+			}
+			const other = placement.get(option);
+			if (other !== undefined) {
+				violations.push(`option "${option}" sits in both region groups "${other}" and "${group}"`);
+			} else {
+				placement.set(option, group);
+			}
+		}
+	}
 }
 
 /**
@@ -392,13 +507,27 @@ function asStringList(value: unknown): string[] | null {
  * anchor implies and scores them against the spec.
  */
 export function validateScoringSpec(
-	spec: ScoringSpec,
+	spec: ScoringBlock,
 	itemIds: Set<string>,
 	items: Map<string, ScoringItemMeta>
 ): string[] {
 	const violations: string[] = [];
 	if (!isRecord(spec)) return ['scoring is not an object'];
 	const root = spec as unknown as Record<string, unknown>;
+
+	// An exclusions-only block: stored-row rules without an index. Only the
+	// rules apply; the index checks below would all fire on a block that never
+	// claims to score anything.
+	const carriesIndex =
+		root.components !== undefined ||
+		root.index !== undefined ||
+		root.plane !== undefined ||
+		root.bands !== undefined;
+	if (!carriesIndex && root.exclusions !== undefined) {
+		checkExclusions(root.exclusions, violations, checkItem, false);
+		checkRegions(root.regions, itemIds, items, violations);
+		return violations;
+	}
 
 	// Pass one: ids, so a forward reference is still resolvable below.
 	const rawComponents = Array.isArray(root.components) ? (root.components as unknown[]) : null;
@@ -635,24 +764,10 @@ export function validateScoringSpec(
 		}
 	}
 
-	// Pre-registered exclusions: the two stored-row rules must be answerable.
-	const rawExclusions = root.exclusions;
-	if (rawExclusions !== undefined) {
-		if (!isRecord(rawExclusions)) {
-			violations.push('exclusions is not an object');
-		} else {
-			const seconds = rawExclusions.min_completion_seconds;
-			if (typeof seconds !== 'number' || !(seconds > 0)) {
-				violations.push('exclusions has no positive min_completion_seconds');
-			}
-			const straightline = asStringList(rawExclusions.straightline_items);
-			if (straightline === null || straightline.length === 0) {
-				violations.push('exclusions has no straightline_items list');
-			} else {
-				for (const item of straightline) checkItem('exclusions', item, SCALE_RESPONSE);
-			}
-		}
-	}
+	// Pre-registered exclusions: the stored-row rules must be answerable. The
+	// speed floor is required; the straight-line list is optional, so a study
+	// may pre-register the speed rule alone.
+	checkExclusions(root.exclusions, violations, checkItem, true);
 
 	// Report-only items are published as 0-to-10 distributions, so they must be
 	// scale items, and never one the index already scores (it would be counted
@@ -676,48 +791,7 @@ export function validateScoringSpec(
 
 	// Regions: every grouped option is a declared option of the region item, and
 	// an option belongs to exactly one group.
-	const rawRegions = root.regions;
-	if (rawRegions === undefined) {
-		// No regional split: nothing to check.
-	} else if (!isRecord(rawRegions)) {
-		violations.push('regions is not an object');
-	} else {
-		const regionItem = rawRegions.item;
-		if (typeof regionItem !== 'string' || regionItem.length === 0) {
-			violations.push('regions has no item');
-		} else if (!itemIds.has(regionItem)) {
-			violations.push(`regions references unknown item "${regionItem}"`);
-		}
-		const declared = new Set<string>(
-			typeof regionItem === 'string' ? items.get(regionItem)?.options ?? [] : []
-		);
-		const rawGroups = rawRegions.groups;
-		if (!isRecord(rawGroups)) {
-			violations.push('regions.groups is not an object');
-		} else {
-			const placement = new Map<string, string>();
-			for (const [group, rawOptions] of Object.entries(rawGroups)) {
-				const options = asStringList(rawOptions);
-				if (options === null) {
-					violations.push(`regions group "${group}" is not a list of options`);
-					continue;
-				}
-				for (const option of options) {
-					if (!declared.has(option)) {
-						violations.push(
-							`regions group "${group}" contains "${option}", which is not an option of "${String(regionItem)}"`
-						);
-					}
-					const other = placement.get(option);
-					if (other !== undefined) {
-						violations.push(`option "${option}" sits in both region groups "${other}" and "${group}"`);
-					} else {
-						placement.set(option, group);
-					}
-				}
-			}
-		}
-	}
+	checkRegions(root.regions, itemIds, items, violations);
 
 	// The monthly series: every setting is a positive number the filter can use.
 	const rawSeries = root.series;
@@ -882,10 +956,10 @@ export interface ExclusionOutcome<T extends ExcludableRow> {
  * share of the estimated completion time.
  */
 export function applyExclusions<T extends ExcludableRow>(
-	spec: ScoringSpec,
+	spec: { exclusions?: ScoringExclusions } | null | undefined,
 	rows: T[]
 ): ExclusionOutcome<T> {
-	const rules = spec.exclusions;
+	const rules = spec?.exclusions;
 	if (rules === undefined) {
 		return { kept: [...rows], exclusions: { rows_excluded: 0, rules: {} } };
 	}

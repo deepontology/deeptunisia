@@ -13,7 +13,7 @@
 	import type { LiveResults } from '$lib/index-study/live';
 	import type { RuntimeInstrument, RuntimeItem, StudyRecord } from '$lib/research';
 	import { startProofOfWork, type BotCheck } from '$lib/pow';
-	import { channelCode, evaluateCondition, periodOf, scoreResponse } from '../../../../../../community/research-scoring.ts';
+	import { channelCode, evaluateCondition, hasScoringIndex, periodOf, scoreResponse } from '../../../../../../community/research-scoring.ts';
 	import { gapAnswerKey, GAP_ANSWER_PREFIX } from '../../../../../../community/research-contract.ts';
 
 	/**
@@ -73,6 +73,8 @@
 
 	const study = $derived(live?.study ?? data.study);
 	const instrument = $derived(live?.instrument ?? data.instrument);
+	/** The index specification, when the instrument publishes one; exclusions alone are not an index. */
+	const scoring = $derived(hasScoringIndex(instrument?.scoring) ? instrument.scoring : null);
 	/*
 	 * The arms a resumed session was assigned: the saved one wins, because the
 	 * answers being restored were given under it, and a mid-survey change of
@@ -688,8 +690,8 @@
 					errorKey = 'research.participate.error';
 				} else {
 					markAnswered();
-					if (instrument.scoring) {
-						ownScore = scoreResponse(instrument.scoring, payloadAnswers);
+					if (scoring) {
+						ownScore = scoreResponse(scoring, payloadAnswers);
 						void fetch(`/api/studies/${study.slug}/live`)
 							.then((r) => (r.ok ? r.json() : null))
 							.then((body: LiveResults | null) => (crowd = body))
@@ -748,8 +750,8 @@
 				{#if replacedResult !== null}
 					<p class="note">{t(replacedResult ? 'research.participate.replacedDone' : 'research.participate.replacedNone')}</p>
 				{/if}
-				{#if instrument?.scoring && ownScore}
-					{@const band = instrument.scoring.bands.find((b) => b.id === ownScore?.band)}
+				{#if scoring && ownScore}
+					{@const band = scoring.bands.find((b) => b.id === ownScore?.band)}
 					<section class="own" aria-labelledby="own-title">
 						<p class="eyebrow" id="own-title">{t('research.own.title')}</p>
 						{#if ownScore.index !== null}
@@ -1030,12 +1032,12 @@
 			<li class="yes"><span class="mark mono" aria-hidden="true">+</span><span>{t('research.store.kept')}</span></li>
 			<li class="no"><span class="mark mono" aria-hidden="true">×</span><span>{t('research.store.never')}</span></li>
 			<li class="local"><span class="mark mono" aria-hidden="true">~</span><span>{t('research.store.device')}</span></li>
-			{#if instrument?.scoring?.series}
+			{#if scoring?.series}
 				<li><span class="mark mono" aria-hidden="true">#</span><span>{t('research.store.receipt')}</span></li>
 			{/if}
 		</ul>
 		<div class="stored-full prose">
-			<Content view={instrument?.scoring ? 'police-index' : 'research'} section={instrument?.scoring ? 'data' : 'answers'} />
+			<Content view={scoring ? 'police-index' : 'research'} section={scoring ? 'data' : 'answers'} />
 		</div>
 		<footer class="stored-foot">
 			<button type="button" class="solid" onclick={() => storedDialog?.close()}>{t('research.store.ok')}</button>
