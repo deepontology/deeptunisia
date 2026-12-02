@@ -251,6 +251,11 @@ console.log('\n  ── the page uses the states and the police path is untouche
 		'the send path itself refuses while the wait runs, not only the button',
 		game.includes('if (retryWaiting()) return;') && game.includes('function retryWaiting(): boolean'),
 	);
+	ok(
+		'the countdown ticks outside a live region and only start and end are announced',
+		game.includes('<p class="note">{c.study.tooFast(retryLeft)}</p>') &&
+			game.includes('<p class="sr" role="status">{retryAnnounce}</p>')
+	);
 	ok('the countdown is cleared when the component goes away', game.includes('return () => clearRetryTimer()'));
 
 	const copy = readFileSync(join(ROOT, 'src/lib/budget-game/copy.ts'), 'utf8');

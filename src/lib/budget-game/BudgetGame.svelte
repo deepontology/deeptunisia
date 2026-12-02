@@ -83,6 +83,9 @@
 	// arrived. The send path checks the clock itself, so a disabled button is not
 	// the only thing keeping a second request from leaving early.
 	let retryLeft = $state(0);
+	// The screen-reader announcement changes only at the start and the end of the
+	// wait. The visible line ticks every second and stays out of a live region.
+	let retryAnnounce = $state('');
 	let retryMs = 0;
 	let retryStart = 0;
 	let retryTimer: ReturnType<typeof setInterval> | null = null;
@@ -204,6 +207,7 @@
 		clearRetryTimer();
 		retryMs = 0;
 		retryLeft = 0;
+		retryAnnounce = '';
 	}
 
 	/** Count the server's wait down once, from the moment its refusal arrived. */
@@ -212,10 +216,14 @@
 		retryMs = Number.isFinite(ms) ? Math.max(0, ms) : 0;
 		retryStart = Date.now();
 		retryLeft = retrySecondsLeft(retryMs, 0);
+		retryAnnounce = c.study.tooFast(retryLeft);
 		if (retryLeft === 0) return;
 		retryTimer = setInterval(() => {
 			retryLeft = retrySecondsLeft(retryMs, Date.now() - retryStart);
-			if (retryLeft === 0) clearRetryTimer();
+			if (retryLeft === 0) {
+				retryAnnounce = c.study.tooFast(0);
+				clearRetryTimer();
+			}
 		}, 250);
 	}
 
@@ -602,7 +610,8 @@
 			{:else if phase === 'not-open'}
 				<p class="note" role="status">{c.study.notOpen}</p>
 			{:else if phase === 'too-fast'}
-				<p class="note" role="status">{c.study.tooFast(retryLeft)}</p>
+				<p class="note">{c.study.tooFast(retryLeft)}</p>
+				<p class="sr" role="status">{retryAnnounce}</p>
 				<div class="actions">
 					<button class="cta" type="button" data-send-again onclick={() => void send()} disabled={sending || retryLeft > 0}>{c.study.sendAgain}</button>
 				</div>
