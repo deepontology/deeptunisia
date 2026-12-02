@@ -12,7 +12,7 @@
 #   source are listed in the sources section and in docs/ops/daily-2026-12-02.md.
 # Research fanned out to four children with the dt-research brief, one narrow
 #   topic each: plf-adoption, jort, judicial, afd. At most 4 live.
-# Cutoff: time.cutoff is 2026-11-29. The candidates dated 1 December are after
+# Cutoff: time.cutoff is 2026-12-01. The candidates dated 1 December are after
 #   it, so a merge would advance the cutoff to the coverage date 2026-12-02,
 #   with scripts/parameters.ts and scripts/test-parameters.ts. No cutoff move is
 #   made at gate 1.

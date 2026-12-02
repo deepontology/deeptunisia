@@ -148,9 +148,17 @@ time:
   #   Tunisian-Algerian-Libyan business forum (1 December), and the two JORT 114
   #   health backfills (25 and 26 November). The 1 December records are the
   #   latest dated records, so the cutoff takes the coverage date 2026-12-01.
+  # Advanced again 2026-12-02 when the 2026-12-02 sweep merged eight events:
+  #   the ARP first-reading vote on articles 1 to 67 of the 2027 finance bill
+  #   and the public-enterprise CNRPS debt articles (1 December), the three AFD
+  #   financing conventions (1 December), the Joudi/BTE deposit warrants
+  #   (1 December), the Abdelli appeal confirmation (~30 November) and three
+  #   JORT 115 arrêtés (16 and 25 November and 1 December). The 1 December
+  #   records are the latest dated records, so the cutoff takes the coverage
+  #   date 2026-12-02.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-12-01"
+  cutoff: "2026-12-02"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
