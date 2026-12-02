@@ -63,7 +63,9 @@ const MAX_RECEIPT = 64;
 class ResearchError extends Error {
 	constructor(
 		message: string,
-		readonly status: number
+		readonly status: number,
+		/** Whole milliseconds a refused client should wait, when the refusal has a clock. */
+		readonly retryAfterMs?: number
 	) {
 		super(message);
 	}
@@ -1087,7 +1089,14 @@ export async function handleResearch(
 				Number.isFinite(completionMs) &&
 				completionMs < minimumCompletion
 			) {
-				throw new ResearchError('the completion time is below the study minimum', 400);
+				// The wait is the exact gap to the floor, rounded up to the next
+				// whole millisecond: a retry at that point is at or above the
+				// floor, so the client counts to zero and not to a guess.
+				throw new ResearchError(
+					'the completion time is below the study minimum',
+					400,
+					Math.ceil(minimumCompletion - completionMs)
+				);
 			}
 			// 12. the payload against the compiled instrument. The local dev override
 			//     also lets the named study omit its MaxDiff block while the design is
@@ -1249,7 +1258,16 @@ export async function handleResearch(
 
 		return json({ error: 'not found' }, 404);
 	} catch (e) {
-		if (e instanceof ResearchError) return json({ error: e.message }, e.status);
+		if (e instanceof ResearchError) {
+			// A refusal with a clock carries the wait in the same field the rate
+			// limiter uses, so a client reads one shape for both.
+			return json(
+				e.retryAfterMs === undefined
+					? { error: e.message }
+					: { error: e.message, retry_after_ms: e.retryAfterMs },
+				e.status
+			);
+		}
 		if (e instanceof RateLimitError) {
 			return json({ error: e.message, retry_after_ms: e.retryAfterMs }, 429);
 		}
