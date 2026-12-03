@@ -156,9 +156,16 @@ time:
   #   JORT 115 arrêtés (16 and 25 November and 1 December). The 1 December
   #   records are the latest dated records, so the cutoff takes the coverage
   #   date 2026-12-02.
+  # Advanced again 2026-12-03 when the 2026-12-03 sweep merged five events:
+  #   the ARP vote on articles 68 to 79 of the 2027 finance bill and the two
+  #   additional articles adopted on 3 December (2 December), the CPG
+  #   dividend-to-capital conversion (2 December), the China development grant
+  #   (2 December), the Remada solar convention (2 December) and the TAKWEEN
+  #   extension (26 November). The 3 December votes are the latest dated
+  #   material, so the cutoff takes the coverage date 2026-12-03.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-12-02"
+  cutoff: "2026-12-03"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
