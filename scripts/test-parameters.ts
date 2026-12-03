@@ -101,7 +101,7 @@ function coordMessage(schema: { safeParse(v: unknown): { success: boolean; error
 		DEFAULT_PARAMETERS.jurisdiction.gazette.sourcePrefixes.join(', ')
 	);
 	ok('default floor is Tunisian independence', DEFAULT_PARAMETERS.time.floor === '1956-03-20', DEFAULT_PARAMETERS.time.floor);
-	ok('default cutoff', DEFAULT_PARAMETERS.time.cutoff === '2026-12-02', DEFAULT_PARAMETERS.time.cutoff);
+	ok('default cutoff', DEFAULT_PARAMETERS.time.cutoff === '2026-12-03', DEFAULT_PARAMETERS.time.cutoff);
 	ok('default before-window is 8 years', DEFAULT_PARAMETERS.time.beforeWindowYears === 8, `${DEFAULT_PARAMETERS.time.beforeWindowYears} years`);
 	ok(
 		'default approx slack',
