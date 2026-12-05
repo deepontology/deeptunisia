@@ -3,6 +3,146 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:6215133e8bb96bc6",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie-Japon | Hommage aux volontaires de la JICA",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/tunisie-japon-hommage-aux-volontaires-de-la-jica/",
+      "published": "2026-12-05T17:16:48Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:af5c1a3478649c13",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo | Quel temps pour cette nuit ?",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/meteo-quel-temps-pour-cette-nuit/",
+      "published": "2026-12-05T16:37:07Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:e0854179daeaef84",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Au mois de novembre 2026, le taux d’inflation reste inchangé à 5,6%",
+      "link": "https://africanmanager.com/au-mois-de-novembre-2026-le-taux-dinflation-reste-inchange-a-56/",
+      "published": "2026-12-05T14:39:06Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:ce09e6a6846242b8",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Taysir Microfinance obtient l’accord de principe pour s’introduire à la Bourse de Tunis",
+      "link": "https://africanmanager.com/taysir-microfinance-obtient-laccord-de-principe-pour-sintroduire-a-la-bourse-de-tunis/",
+      "published": "2026-12-05T12:30:13Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:dd52654d56bd0653",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Société Ellouhoum: ouverture d’un point de vente directe au consommateur à El Ouardia",
+      "link": "https://africanmanager.com/societe-ellouhoum-ouverture-dun-point-de-vente-directe-au-consommateur-a-el-ouardia/",
+      "published": "2026-12-05T12:04:27Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:3fb4e1843e86eb8a",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’intelligence artificielle, levier majeur pour mieux valoriser l’huile d’olive tunisienne",
+      "link": "https://africanmanager.com/lintelligence-artificielle-levier-majeur-pour-mieux-valoriser-lhuile-dolive-tunisienne/",
+      "published": "2026-12-05T12:02:45Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:16f57394ea7439ce",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le CNRD entame l’examen et le vote des dispositions du PLF 2027",
+      "link": "https://africanmanager.com/le-cnrd-entame-lexamen-et-le-vote-des-dispositions-du-plf-2027/",
+      "published": "2026-12-05T12:00:14Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:7e490f3d2cd2a3c4",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Paiements numériques : Visa réaffirme son engagement pour la modernisation du marché tunisien",
+      "link": "https://africanmanager.com/paiements-numeriques-visa-reaffirme-son-engagement-pour-la-modernisation-du-marche-tunisien/",
+      "published": "2026-12-05T11:59:14Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:0deac01f8329c447",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Une mission économique tunisienne à Nairobi du 24 au 29 janvier 2027",
+      "link": "https://africanmanager.com/une-mission-economique-tunisienne-a-nairobi-du-24-au-29-janvier-2027/",
+      "published": "2026-12-05T11:44:05Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:23e5fa445122d3e6",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Journées du patrimoine tunisien noir",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/journees-du-patrimoine-tunisien-noir/",
+      "published": "2026-12-05T11:31:45Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:c40a6f44d0f6b4fd",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "‘‘Lire et écrire en Tunisie’’ | Une histoire de l’écrit qui oublie la parole",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/lire-et-ecrire-en-tunisie-une-histoire-de-lecrit-qui-oublie-la-parole/",
+      "published": "2026-12-05T10:14:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:ca65a73679541f94",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Décès du Pr Ridha Bel Haj Hamida, l’un des pionniers de la chirurgie tunisienne",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/deces-du-pr-ridha-bel-haj-hamida-lun-des-pionniers-de-la-chirurgie-tunisienne/",
+      "published": "2026-12-05T09:33:37Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:ff6df67643c70a5c",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Initiative du Pnud pour faciliter l’accès des citoyens à la justice",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/tunisie-initiative-du-pnud-pour-faciliter-lacces-des-citoyens-a-la-justice/",
+      "published": "2026-12-05T08:19:15Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:inkyfada:937b0354c532dc78",
+      "outlet": "Inkyfada",
+      "outletId": "inkyfada",
+      "title": "Loi de finances 2027 : les chiffres du budget face aux promesses présidentielles",
+      "link": "https://inkyfada.com/fr/2026/12/05/loi-de-finances-2027-les-chiffres-du-budget-face-aux-promesses-presidentielles/",
+      "published": "2026-12-05T08:10:55Z",
+      "lang": "fr",
+      "author": "Manel Lassoued"
+    },
+    {
       "id": "feed:kapitalis:cbe53ce7b0b0a7e4",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11859,146 +11999,6 @@
       "published": "2026-11-10T08:57:00Z",
       "lang": "fr",
       "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:5e1ce9380f1bf704",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "JOJ Dakar 2026: la Chine domine le tableau des médailles, la Tunisie toujours 60e",
-      "link": "https://africanmanager.com/joj-dakar-2026-la-chine-domine-le-tableau-des-medailles-la-tunisie-toujours-60e/",
-      "published": "2026-11-10T08:53:10Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ec49507443b14096",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le ministère de l’Intérieur obtient le label « Marhaba » pour la qualité de l’accueil",
-      "link": "https://africanmanager.com/le-ministere-de-linterieur-obtient-le-label-marhaba-pour-la-qualite-de-laccueil/",
-      "published": "2026-11-10T08:24:08Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a72a31acbd4a056a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le climat n’est plus un luxe, c’est l’économie, la sécurité énergétique, la sécurité hydrique et la sécurité alimentaire pour la Tunisie",
-      "link": "https://africanmanager.com/le-climat-nest-plus-un-luxe-cest-leconomie-la-securite-energetique-la-securite-hydrique-et-la-securite-alimentaire-pour-la-tunisie/",
-      "published": "2026-11-10T08:24:01Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:dc9b054c86bfe172",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Challenger de Monastir : Aziz Dougaz qualifié pour les huitièmes de finale",
-      "link": "https://africanmanager.com/challenger-de-monastir-aziz-dougaz-qualifie-pour-les-huitiemes-de-finale/",
-      "published": "2026-11-10T08:20:21Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:13fe4d87bccabfe6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie participe à trois grands salons professionnels en Allemagne en novembre 2026",
-      "link": "https://africanmanager.com/la-tunisie-participe-a-trois-grands-salons-professionnels-en-allemagne-en-novembre-2026/",
-      "published": "2026-11-10T08:20:10Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:945059c9be56ed0d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-Islande : une nouvelle liaison aérienne à partir du 21 mai 2027",
-      "link": "https://africanmanager.com/tunisie-islande-une-nouvelle-liaison-aerienne-a-partir-du-21-mai-2027/",
-      "published": "2026-11-10T08:17:07Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:e77778d385112b1d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des députés réclament l’accélération de la conciliation pénale, l’instauration de la Cour constitutionnelle et l’appui aux institutions sécuritaires et militaires",
-      "link": "https://africanmanager.com/des-deputes-reclament-lacceleration-de-la-conciliation-penale-linstauration-de-la-cour-constitutionnelle-et-lappui-aux-institutions-securitaires-et-militaires/",
-      "published": "2026-11-10T08:15:38Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:88ad7452b1d1fea1",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Pourquoi l’Algérie envoie-t-elle son armée au Niger ?",
-      "link": "https://kapitalis.com/tunisie/2026/11/10/pourquoi-lalgerie-envoie-t-elle-son-armee-au-niger/",
-      "published": "2026-11-10T08:03:08Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:898ad54791669866",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Bizerte : Saisie de 30 quintaux de farine subventionnée",
-      "link": "https://africanmanager.com/bizerte-saisie-de-30-quintaux-de-farine-subventionnee/",
-      "published": "2026-11-10T07:58:02Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:92152a098ee53ad2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les députés plaident pour une révision des choix économiques et une relance de l’investissement",
-      "link": "https://africanmanager.com/les-deputes-plaident-pour-une-revision-des-choix-economiques-et-une-relance-de-linvestissement/",
-      "published": "2026-11-10T07:57:51Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1db92618887f1d08",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le gouvernorat de Tataouine examine le projet de la commune de Ghomrassen",
-      "link": "https://africanmanager.com/le-gouvernorat-de-tataouine-examine-le-projet-de-la-commune-de-ghomrassen/",
-      "published": "2026-11-10T07:56:12Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:e530f2ca3a18b430",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sousse : Vaste campagne de contrôle anti-monopole",
-      "link": "https://africanmanager.com/definir-ces-points-de-vente-de-bien-les-preparer-et-dy-consacrer/",
-      "published": "2026-11-10T07:56:05Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:48af2eb6e4dd87fb",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Gafsa : Deux premières cœlioscopies à l’hôpital de Métlaoui",
-      "link": "https://africanmanager.com/gafsa-deux-premieres-coelioscopies-a-lhopital-de-metlaoui/",
-      "published": "2026-11-10T07:53:02Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a2e91ed4aba3cca6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Russie et l’Ukraine font preuve de flexibilité sur le plan territorial, selon un responsable US",
-      "link": "https://africanmanager.com/la-russie-et-lukraine-font-preuve-de-flexibilite-sur-le-plan-territorial-selon-un-responsable-us/",
-      "published": "2026-11-10T07:52:51Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
