@@ -3,6 +3,96 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:9ad9cfc3fb511a2d",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "JCC | Les films sélectionnés dans la section Carthage en héritage",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/jcc-les-films-selectionnes-dans-la-section-carthage-en-heritage/",
+      "published": "2026-12-05T21:50:20Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:c150ed4c1689ed53",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Kteb Tounsi | Rencontre-débat avec Chema Ben Chaabane",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/kteb-tounsi-rencontre-debat-avec-chema-ben-chaabane/",
+      "published": "2026-12-05T21:31:27Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:58488d7c11d2999c",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Trafic de drogue en famille | Deux frères arrêtés à Jendouba",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/trafic-de-drogue-en-famille-deux-freres-arretes-a-jendouba/",
+      "published": "2026-12-05T21:04:01Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:600154dd2c996cf2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La Professeure Afef Ben Halima élue à la tête de la STCCCV",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/la-professeure-afef-ben-halima-elue-a-la-tete-de-la-stcccv/",
+      "published": "2026-12-05T20:37:54Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:263666891253ef94",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Jalel Tebib : « La Tunisie vise 4,8 milliards de dinars d’investissements étrangers en 2027 »",
+      "link": "https://africanmanager.com/jalel-tebib-la-tunisie-vise-48-milliards-de-dinars-dinvestissements-etrangers-en-2027/",
+      "published": "2026-12-05T20:24:25Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:7fd3b6919b59fb8e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Arts martiaux | La Tunisie et le Maroc signent un mémorandum d’entente pour développer le kendo",
+      "link": "https://kapitalis.com/tunisie/2026/12/05/arts-martiaux-la-tunisie-et-le-maroc-signent-un-memorandum-dentente-pour-developper-le-kendo/",
+      "published": "2026-12-05T18:57:19Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:0025a432228b1c89",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le MF sonne la mobilisation générale pour le retour des TRE",
+      "link": "https://africanmanager.com/mobilisation-des-moyens-necessaires-pour-faciliter-le-retour-des-tunisiens-residant-a-letranger-et-les-encourager-a-investir-en-tunisie/",
+      "published": "2026-12-05T18:38:52Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:70139e4dd466d790",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le Club africain se relance face aux Young Africans",
+      "link": "https://africanmanager.com/le-club-africain-se-relance-face-aux-young-africans/",
+      "published": "2026-12-05T18:33:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:84136201cefff380",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "في ذكرى اغتيال حشاد، الاتحاد يندّد بالقمع والتهميش",
+      "link": "https://nawaat.org/2026/12/05/%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%ad%d8%b4%d8%a7%d8%af%d8%8c-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%8a%d9%86%d8%af%d9%91%d8%af-%d8%a8%d8%a7%d9%84/",
+      "published": "2026-12-05T18:10:52Z",
+      "lang": "ar",
+      "author": "Najla Ben Salah"
+    },
+    {
       "id": "feed:kapitalis:6215133e8bb96bc6",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11909,96 +11999,6 @@
       "published": "2026-11-10T11:17:07Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:124d042b794802e0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La culture contribuera à 3% du PIB en 2027, selon la cheffe du gouvernement",
-      "link": "https://africanmanager.com/la-culture-contribuera-a-3-du-pib-en-2027-selon-la-cheffe-du-gouvernement/",
-      "published": "2026-11-10T10:47:21Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d19138ec8e8f8505",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Economie circulaire: jusqu’à 30 % de matériaux recyclés prévus dans les futurs projets routiers",
-      "link": "https://africanmanager.com/economie-circulaire-jusqua-30-de-materiaux-recycles-prevus-dans-les-futurs-projets-routiers/",
-      "published": "2026-11-10T10:45:21Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a54bdc7c6526f85c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le CEPEX organise des rencontres B2B tuniso-irakiennes le 23 novembre",
-      "link": "https://africanmanager.com/le-cepex-organise-des-rencontres-b2b-tuniso-irakiennes-le-23-novembre/",
-      "published": "2026-11-10T10:36:59Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:nawaat:6a2d6e8df14f943c",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "من غزّة إلى ميتشيغان – كيف غيّر السابع من أكتوبر أمريكا",
-      "link": "https://nawaat.org/2026/11/10/%d9%85%d9%86-%d8%ba%d8%b2%d9%91%d8%a9-%d8%a5%d9%84%d9%89-%d9%85%d9%8a%d8%aa%d8%b4%d9%8a%d8%ba%d8%a7%d9%86-%d9%83%d9%8a%d9%81-%d8%ba%d9%8a%d9%91%d8%b1-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d8%b9-%d9%85/",
-      "published": "2026-11-10T10:31:10Z",
-      "lang": "ar",
-      "author": "Haithem Aouina"
-    },
-    {
-      "id": "feed:african-manager:2d0f3123ef0fb064",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie/ Libye : Hausse de 26,5 % des échanges commerciaux à fin septembre 2026",
-      "link": "https://africanmanager.com/tunisie-libye-hausse-de-265-des-echanges-commerciaux-a-fin-septembre-2026/",
-      "published": "2026-11-10T10:20:54Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:f0652856f81efc79",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Ooredoo Tunisie élue Meilleur réseau 5G en Tunisie par Ookla",
-      "link": "https://kapitalis.com/tunisie/2026/11/10/ooredoo-tunisie-elue-meilleur-reseau-5g-en-tunisie-par-ookla/",
-      "published": "2026-11-10T10:04:04Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:d8ba765e6e2f059e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Enseignement secondaire: mobilisation en vue ?",
-      "link": "https://africanmanager.com/enseignement-secondaire-mobilisation-en-vue/",
-      "published": "2026-11-10T09:24:07Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:kapitalis:c8bb87fa5a4d7b57",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Fawzia Zouari, lauréate du Prix Laïcité Culture 2026",
-      "link": "https://kapitalis.com/tunisie/2026/11/10/fawzia-zouari-laureate-du-prix-laicite-culture-2026/",
-      "published": "2026-11-10T09:22:54Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:07d466b06c82fb33",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Vient de paraître | Les «animaux médecins» selon Sofiane Bouhdiba",
-      "link": "https://kapitalis.com/tunisie/2026/11/10/vient-de-paraitre-les-animaux-medecins-selon-sofiane-bouhdiba/",
-      "published": "2026-11-10T08:57:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
     }
   ]
 }
