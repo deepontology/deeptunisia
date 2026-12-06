@@ -114,19 +114,19 @@ try {
 		before
 	);
 
-	await page.goto(`${BASE}/research/citizen-budget/prototype?src=direct`, { waitUntil: 'networkidle' });
+	await page.goto(`${BASE}/research/citizen-budget/participate?src=direct`, { waitUntil: 'networkidle' });
 
 	const status = await page.locator('.game .status').innerText();
 	if (EXPECT === 'accepting' || EXPECT === 'too-fast') ok('the page shows the accepting state', /collecting answers/i.test(status), status);
 	else ok(`the page shows the ${EXPECT} state`, CLOSED[EXPECT].header.test(status), status);
 
-	// Consent: the three real instrument items, then the frame.
+	// Consent: the three real instrument items. One screen now goes straight to
+	// the board, so there is no frame step left to click through.
 	const boxes = page.locator('.consent input[type="checkbox"]');
 	await boxes.nth(0).check();
 	await boxes.nth(1).check();
 	await boxes.nth(2).check();
 	await page.locator('.consent button[type="submit"]').click();
-	await page.locator('.game .actions button.cta').click();
 
 	// The default start is the draft. Keep it explicitly, which is a valid answer.
 	await page.locator('.board .keep-choice input').check();
