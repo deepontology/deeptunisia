@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:987be01eabca486e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’achat d’orge par la Tunisie stimule la demande sur un marché en ralentissement",
+      "link": "https://africanmanager.com/lachat-dorge-par-la-tunisie-stimule-la-demande-sur-un-marche-en-ralentissement/",
+      "published": "2026-12-06T15:48:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:99a06d7b52814e55",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Tunisie 106ème mondiale dans l’Indice de développement humain 2026",
+      "link": "https://africanmanager.com/la-tunisie-106eme-mondiale-dans-lindice-de-developpement-humain-2026/",
+      "published": "2026-12-06T15:44:46Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:ecec72a8f4332996",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie-PLF 2027 : Avantage fiscal pour les installations photovoltaïques domestiques",
+      "link": "https://africanmanager.com/tunisie-plf-2027-avantage-fiscal-pour-les-installations-photovoltaiques-domestiques/",
+      "published": "2026-12-06T15:40:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:c43c4f8f221dd0fe",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Appréciation de la valeur du dinar tunisien de 2% face à l’euro, sur une période d’une année",
+      "link": "https://africanmanager.com/appreciation-de-la-valeur-du-dinar-tunisien-de-2-face-a-leuro-sur-une-periode-dune-annee/",
+      "published": "2026-12-06T14:57:04Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:af2ec637664ef781",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Bourse de Tunis, seule performance positive, en octobre 2026, contre un repli de 13 marchés arabes",
+      "link": "https://africanmanager.com/la-bourse-de-tunis-seule-performance-positive-en-octobre-2026-contre-un-repli-de-13-marches-arabes/",
+      "published": "2026-12-06T14:55:06Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6b36e3ed09bcd6c5",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Nécessité de trouver un équilibre entre la lutte contre la criminalité et la garantie des droits et des libertés",
+      "link": "https://africanmanager.com/necessite-de-trouver-un-equilibre-entre-la-lutte-contre-la-criminalite-et-la-garantie-des-droits-et-des-libertes/",
+      "published": "2026-12-06T14:46:29Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:2638540e4c4e4091",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Des questions clés restent en suspens mais Eisenkot annoncerait avoir réussi à former un gouvernement",
+      "link": "https://africanmanager.com/des-questions-cles-restent-en-suspens-mais-eisenkot-annoncerait-avoir-reussi-a-former-un-gouvernement/",
+      "published": "2026-12-06T14:42:54Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:kapitalis:f8d0e17d0e621788",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11929,76 +11999,6 @@
       "published": "2026-11-11T07:16:11Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:dd29ade7aa860427",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Irak | Guerre ouverte entre le Premier ministre et les Kataeb Hezbollah",
-      "link": "https://kapitalis.com/tunisie/2026/11/11/irak-guerre-ouverte-entre-le-premier-ministre-et-les-kataeb-hezbollah/",
-      "published": "2026-11-11T07:15:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:b87451cfe9855503",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Budget 2027: Les députés réclament des réformes structurelles",
-      "link": "https://africanmanager.com/budget-2027-les-deputes-reclament-des-reformes-structurelles/",
-      "published": "2026-11-11T07:11:47Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:kapitalis:3330a53959acf4b4",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "27ᵉ édition des JTC entre création, mémoire et ouverture",
-      "link": "https://kapitalis.com/tunisie/2026/11/11/27%e1%b5%89-edition-des-jtc-entre-creation-memoire-et-ouverture/",
-      "published": "2026-11-11T07:10:26Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:0bc29a37da2c9498",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunisie | Les entreprises publiques à l’épreuve de la création de valeur",
-      "link": "https://kapitalis.com/tunisie/2026/11/11/tunisie-les-entreprises-publiques-a-lepreuve-de-la-creation-de-valeur/",
-      "published": "2026-11-11T07:09:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:37dc4abcf0c3daa6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Abdelhafidh promet l’accélération des projets d’énergies renouvelables",
-      "link": "https://africanmanager.com/samir-abdelhafidh-promet-lacceleration-des-projets-denergies-renouvelables/",
-      "published": "2026-11-11T07:07:09Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:kapitalis:cc8c42e433c45e21",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Ouverture jeudi de la 3e édition du Festival international du cinéma au Sahara",
-      "link": "https://kapitalis.com/tunisie/2026/11/11/ouverture-jeudi-de-la-3e-edition-du-festival-international-du-cinema-au-sahara/",
-      "published": "2026-11-10T23:15:43Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:db6706b7fbdac0e3",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Protection du littoral | La Tunisie reçoit un don de près de 61 millions d’euros des Pays-Bas",
-      "link": "https://kapitalis.com/tunisie/2026/11/10/protection-du-littoral-la-tunisie-recoit-un-don-de-pres-de-61-millions-deuros-des-pays-bas/",
-      "published": "2026-11-10T22:11:29Z",
-      "lang": "fr",
-      "author": "Yusra NY"
     }
   ]
 }
