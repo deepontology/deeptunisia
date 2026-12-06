@@ -1,0 +1,1980 @@
+# daily-2026-12-04: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-03T14:01:10Z (the newest feed item of the 2026-12-03
+#   run, merged as PR 172 at 549b9fc) to 2026-12-04T13:51:00Z (the newest item
+#   after this run's `npm run feed` in full mode, 15:0x local). 70 items were
+#   screened: African Manager 58, Kapitalis 11, Nawaat 1; French 69, Arabic 1,
+#   English 0. The last-run.json copied in was the stale 2026-12-02 file;
+#   novelty is computed from item timestamps and the previous report.
+# Sources used: `npm run feed` in full mode at 2026-12-04 15:0x local, exit 0,
+#   1,200 items at the cap, +7 Inkyfada, 433 KB. Pages read at source are
+#   listed in the sources section and in docs/ops/daily-2026-12-04.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: plf, chaabane, labour, jort. At most 4 live. The plf, chaabane
+#   and labour children returned before the gate and their findings are folded
+#   here. The jort child was stopped: JORT 116 was unpublished at 15:15 Tunis
+#   and the plf child had already recorded that status.
+# Cutoff: time.cutoff is 2026-12-03. The 3 December records are inside it; the
+#   4 December records would advance it to the coverage date 2026-12-04 at
+#   merge, with scripts/parameters.ts and scripts/test-parameters.ts. No cutoff
+#   move is made at gate 1.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plenary-8075-2026-12-03
+    title: جلسة عامة مشتركة يوم الخميس 3 ديسمبر 2026 لمواصلة تصويت أعضاء مجلس
+      نواب الشعب، في مرحلة أولى، على فصول مشروع قانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-03"
+    url: https://www.arp.tn/reunion/details/8075
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تستأنف الجلسة العامة المشتركة أشغالها يوم الخميس 3 ديسمبر 2026 بداية من
+      الساعة العاشرة (10:00) صباحا لمواصلة تصويت أعضاء مجلس نواب الشعب، في مرحلة
+      أولى، على فصول مشروع قانون المالية لسنة 2027 فصلا فصلا والتصويت على
+      المشروع برمته
+    note: >-
+      The Assembly's own page for the Thursday sitting, read at 15:10 Tunis on
+      4 December 2026. The date field reads 2026-12-03 09:00:00 with 10:00 beside
+      it; the agenda text says ten in the morning. It fixes the order for the day
+      and names bill 2026/063. It carries no attendance, no result and no vote.
+
+  - id: arp-plenary-8076-2026-12-04
+    title: جلسة عامة مشتركة يوم الجمعة 4 ديسمبر 2026 لمواصلة تصويت أعضاء مجلس
+      نواب الشعب، في مرحلة أولى، على فصول مشروع قانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-04"
+    url: https://www.arp.tn/reunion/details/8076
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تستأنف الجلسة العامة المشتركة أشغالها يوم الجمعة 4 ديسمبر 2026 بداية من
+      الساعة العاشرة (10:00) صباحا لمواصلة تصويت أعضاء مجلس نواب الشعب، في مرحلة
+      أولى، على فصول مشروع قانون المالية لسنة 2027 فصلا فصلا والتصويت على
+      المشروع برمته
+    note: >-
+      The Assembly's own page for the Friday sitting, read at 15:10 Tunis on
+      4 December 2026. The date field reads 2026-12-04 09:00:00 with 10:00 beside
+      it; the agenda text says ten in the morning. It schedules the continuation
+      of the article-by-article vote and then the vote on the bill as a whole. It
+      carries no result at the read time.
+
+  - id: arp-blog-feed-2026-12-04
+    title: مدونة مجلس نواب الشعب - آخر المواضيع
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-04"
+    url: https://www.arp.tn/blog/1/feed
+    tier: 2
+    lang: ar
+    excerpt: >-
+      <updated>2026-12-02T18:41:32Z</updated> … ملخّص فعاليّات الجلسة العامة
+      المشتركة ليوم الاربعاء 02 ديسمبر 2026 (مواصلة التصويت على أحكام مشروع قانون
+      المالية لسنة 2027، في مرحلة أولى، من قبل أعضاء مجلس نواب الشعب)
+    note: >-
+      The Assembly's blog feed, read at 15:15 Tunis on 4 December 2026. Its newest
+      entry is the summary of the 2 December sitting, post 9865, dated
+      2026-12-02T18:41:32Z. There is no summary of the 3 or 4 December sitting in
+      the feed at the read time. The date here is the read date, not a publication
+      date.
+
+  - id: arp-bill-2026-063-stage-2026-12-04
+    title: مشروع قانون عدد 063/ 2026 يتعلّق بقانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-04"
+    url: https://www.arp.tn/loi/project/4328
+    tier: 2
+    lang: ar
+    excerpt: >-
+      المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة
+    note: >-
+      The Assembly's legislative file for the bill, read at 15:10 Tunis on
+      4 December 2026. The stage field still classes bill 2026/063 as before the
+      plenary, not as adopted, not as transmitted to the CNRD and not as
+      promulgated. Under the first reading the file lists the plenary meetings of
+      1, 2, 3 and 4 December 2026. The second-reading and adopted-law sections
+      show no content. The page is a live status field, not a record of a vote.
+
+  - id: am-13-additional-articles-2026-12-04
+    title: L’ARP adopte 13 articles additionnels sur 61 soumis au vote
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/larp-adopte-13-articles-additionnels-sur-61-soumis-au-vote/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté 13 articles
+      additionnels sur les 61 soumis au vote dans le cadre de l’examen du projet
+      de loi de finances (PLF) pour 2027, lors d’une séance plénière commune tenue
+      jeudi, a indiqué le Parlement. Au total, 101 propositions d’articles
+      additionnels avaient été présentées par les députés à la commission des
+      finances et du budget de l’ARP.
+    note: >-
+      Published 4 December 2026 at 08:30 UTC, 09:30 Tunis. Attributes the 13 of 61
+      and the 101 filed to the Parliament, without quoting an ARP communique. It
+      lists thirteen adopted measures: gene-bank staff, municipal occasional
+      agents, ISET vacataires, public-works workers, agricultural debts,
+      preference for Tunisian farm products, non-fiscal debts, associative radios,
+      VAT on access to justice, photovoltaic aid, the mineral-water price,
+      newspaper subscriptions and the 3 per cent disability quota. It does not
+      mention article 54. It says the sitting resumes Friday at 10:00 before the
+      vote on the whole bill.
+
+  - id: tn-additional-articles-detail-2026-12-04
+    title: "Loi de finances 2027 : articles additionnels adoptés ou rejetés, le
+      détail des votes"
+    publisher: Tunisie Numérique
+    date: "2026-12-04"
+    url: https://www.tunisienumerique.com/loi-de-finances-2027-articles-additionnels-adoptes-ou-rejetes-le-detail-des-votes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La séance plénière de l’Assemblée des représentants du peuple a examiné
+      plusieurs articles additionnels au projet de loi de finances 2027. Selon
+      les résultats communiqués, 14 propositions ont été adoptées et 34 rejetées.
+    note: >-
+      Published 4 December 2026 at 09:15 UTC, 10:15 Tunis, before the Friday
+      sitting opened. It gives a tally for each of 14 adopted and 34 rejected
+      additional articles, 48 in all, numbered 1 to 60 with gaps. It says the
+      figures are "les résultats communiqués" but names no source. Its 14th
+      adopted article is article 54, at 81 for, 3 abstentions and 11 against. The
+      list does not say which votes fell in the morning and which in the evening.
+
+  - id: nessma-13-additional-articles-2026-12-04
+    title: Adoption de 13 articles additionnels au projet de loi de finances 2027
+    publisher: Nessma
+    date: "2026-12-04"
+    url: https://www.nessma.tv/fr/nationale/actu/adoption-de-13-articles-additionnels-au-projet-de-loi-de-finances-2027/607002
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple a adopté, lors de la séance
+      plénière conjointe tenue jeudi et consacrée à la poursuite de l’examen du
+      projet de loi de finances pour 2027, 13 articles additionnels parmi 61
+      propositions d’articles soumises au vote. Les députés avaient présenté à la
+      commission des finances et du budget … un total de 101 propositions.
+    note: >-
+      Published 4 December 2026 at 08:24 Tunis, a TAP-derived account of the
+      Parliament's statement. It reproduces the same 13 of 61 and 101 filed as
+      African Manager, and the same thirteen measures. It says the plenary resumes
+      Friday 4 December at 10:00 to continue the remaining additional articles
+      before the vote on the bill as a whole.
+
+  - id: nessma-friday-40-remaining-2026-12-04
+    title: "Loi de finances 2027 : examen des articles additionnels"
+    publisher: Nessma
+    date: "2026-12-04"
+    url: https://www.nessma.tv/fr/nationale/actu/loi-de-finances-2027-reprise-de-lexamen-des-articles-additionnels/607070
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La séance plénière conjointe consacrée à la poursuite de l’examen du projet
+      de loi de finances pour 2027 et au vote des 40 articles additionnels
+      restants a repris, ce vendredi matin au palais du Bardo, sous la présidence
+      du président de l’Assemblée des représentants du peuple, Ibrahim
+      Bouderbala.
+    note: >-
+      Published 4 December 2026 at 11:15 Tunis. It says Friday opened with 40
+      additional articles remaining, after 13 of 61 were adopted on Thursday. The
+      40 does not follow arithmetically from 61 minus 13, and no source read
+      explains the difference. It reports no vote on the whole text.
+
+  - id: gnet-evening-two-2026-12-04
+    title: "Loi de finances 2027 : ce que les députés ont adopté et rejeté"
+    publisher: Gnet news, avec TAP
+    date: "2026-12-04"
+    url: https://news.gnet.tn/loi-de-finances-2027-ce-que-les-deputes-ont-adopte-et-rejete/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Lors de sa séance plénière du soir, l’Assemblée des représentants du peuple
+      (ARP) a adopté deux articles additionnels au projet de loi de finances
+      2027 : une TVA allégée pour les services de justice et un régime
+      préférentiel pour les radios associatives.
+    note: >-
+      Published 4 December 2026 at 08:35 UTC, 09:35 Tunis, credited "Avec TAP".
+      It is the clearest statement that a Thursday evening sitting took place. It
+      gives article 36, the associative radios, as 77 for, 19 against and 11
+      abstentions, where Tunisie Numérique gives 77 for, 10 abstentions and 19
+      against. It lists rejected proposals without a tally.
+
+  - id: am-evening-justice-2026-12-04
+    title: L'ARP ramène à 7% la TVA des services de justice
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/larp-ramene-a-7-la-tva-des-services-de-justice/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté ces deux mesures sous
+      forme d’articles additionnels au projet de loi de finances (PLF) 2027 lors
+      de sa séance plénière du soir. … L’article a recueilli 77 voix pour, 19
+      contre et 11 abstentions.
+    note: >-
+      Published 4 December 2026 at 08:26 UTC, 09:26 Tunis. Explicitly places the
+      votes on the associative radios (36) and the 7 per cent VAT on access to
+      justice (40) in the Thursday evening sitting. It gives 36 at 77-19-11,
+      agreeing with Gnet against Tunisie Numérique's 77-10-19.
+
+  - id: bn-article-54-2026-12-04
+    title: "Loi de finances 2027 : l’ARP adopte un dispositif d’abandon des
+      pénalités fiscales et d’échelonnement des dettes"
+    publisher: Business News
+    date: "2026-12-04"
+    url: https://businessnews.com.tn/2026/12/04/loi-de-finances-2027-larp-adopte-un-dispositif-dabandon-des-penalites-fiscales-et-dechelonnement-des-dettes/1432003/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, lors de la séance
+      plénière consacrée à l’examen du projet de loi de finances 2027 le
+      3 décembre 2026, l’article additionnel 54, après son retrait par le
+      ministère des Finances, sa reformulation et sa modification. Ce dispositif
+      vise à faciliter la régularisation de la situation fiscale des
+      contribuables, à travers l’abandon d’une partie des pénalités et des frais
+      liés à leurs dettes fiscales.
+    note: >-
+      Published 4 December 2026 at 07:23 UTC, 08:23 Tunis. Gives the scope of
+      article 54: waiver of control penalties, late-collection penalties and
+      pursuit costs on tax debts entered before 1 January 2027, on payment in one
+      instalment or an instalment plan with the first payment by 30 June 2027;
+      plans of up to five years; 1.25 per cent a month on late payments; waiver
+      of 50 per cent of the remaining administrative tax fines; regularisation of
+      missing or corrective returns between 1 January and 30 September 2027. The
+      article does not state a vote tally in the text read.
+
+  - id: wmc-article-54-58-60-2026-12-04
+    title: "PLF 2027 : soutien à la presse, amnistie fiscale et inclusion
+      professionnelle"
+    publisher: WebManagerCenter, avec TAP
+    date: "2026-12-04"
+    url: https://www.webmanagercenter.com/2026/12/04/578651/plf-2027-soutien-a-la-presse-amnistie-fiscale-et-inclusion-professionnelle/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, jeudi 3 décembre
+      2026, trois articles additionnels au projet de loi de finances 2027 portant
+      sur les abonnements institutionnels à la presse tunisienne, la
+      régularisation des dettes fiscales et l’accès à l’emploi public des
+      diplômés en situation de handicap.
+    note: >-
+      Published 4 December 2026 at 15:05 Tunis, credited "WMC avec TAP". Treats
+      article 54 as adopted on Thursday, "reformulé par le ministère des
+      Finances", with the same scope as Business News. It also covers article 58,
+      public subscriptions to Tunisian newspapers, and article 60, the 3 per cent
+      quota for graduates with disabilities. No tally.
+
+  - id: lapresse-municipal-agents-2026-12-03
+    title: "Tunisie: PLF 2027 - Les agents occasionnels des municipalités bientôt
+      titularisés ?"
+    publisher: La Presse, via allAfrica
+    date: "2026-12-03"
+    url: https://fr.allafrica.com/stories/202612040172.html
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les députés de l'ARP ont adopté, jeudi soir, lors de la reprise de la séance
+      plénière consacrée à l'examen du projet de loi de finances 2027, un article
+      additionnel portant sur la régularisation de la situation professionnelle
+      des agents occasionnels des municipalités. … L'article a été adopté par 67
+      voix pour, contre 11 voix et 12 abstentions.
+    note: >-
+      A La Presse piece of 3 December 2026, read through allAfrica's syndication
+      on 4 December because lapresse.tn could not be fetched. It places the
+      municipal-agents vote in the Thursday evening sitting and gives 67 for, 11
+      against and 12 abstentions, where Tunisie Numérique gives 68 for,
+      11 abstentions and 17 against. It also reports proposals withdrawn by their
+      authors, among them the DGI/DGCPR incentives and the olive-growers' duty
+      exemption.
+
+  - id: tn-friday-live-2026-12-04
+    title: "Loi de finances 2027 : suivez le vote des députés en direct"
+    publisher: Tunisie Numérique
+    date: "2026-12-04"
+    url: https://www.tunisienumerique.com/loi-de-finances-2027-suivez-le-vote-des-deputes-en-direct-2/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de l’Assemblée des représentants du peuple, Ibrahim
+      Bouderbala, a ouvert, vendredi 4 décembre 2026, une séance plénière commune
+      consacrée à l’examen du projet de loi de finances pour 2027 et au vote de
+      ses articles. … Les députés poursuivent le vote sur les articles du projet,
+      un par un. Le texte dans son ensemble sera soumis au vote lors d’une étape
+      ultérieure.
+    note: >-
+      Published 4 December 2026 at 10:15 UTC and modified at 13:40 UTC, 14:40
+      Tunis. The latest version read still describes the Friday sitting as on the
+      articles, with the whole-text vote at a later stage. It reports no
+      whole-text vote.
+
+  - id: tn-ipsi-rejected-2026-12-04
+    title: "Loi de finances 2027 : l’ARP rejette un article sur le recrutement de
+      diplômés de l’IPSI"
+    publisher: Tunisie Numérique
+    date: "2026-12-04"
+    url: https://www.tunisienumerique.com/loi-de-finances-2027-larp-rejette-un-article-sur-le-recrutement-de-diplomes-de-lipsi/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple a rejeté, vendredi 4 décembre 2026,
+      un article additionnel au projet de loi de finances 2027 proposant le
+      recrutement de diplômés de l’Institut de presse et des sciences de
+      l’information (IPSI) dont la période de chômage dépasse dix ans. Le vote
+      s’est soldé par 34 voix contre, 30 voix pour et 17 abstentions.
+    note: >-
+      Published 4 December 2026 at 11:15 UTC, 12:15 Tunis. Shows the Friday
+      sitting still voting additional articles at midday. No whole-text vote.
+
+  - id: jort-latest-2026-12-04
+    title: Dernier numéro du JORT - Journal Officiel n° 115 du 1er décembre 2026
+    publisher: jort.tn, archive numérique du Journal Officiel
+    date: "2026-12-04"
+    url: https://jort.tn/dernier-numero/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Journal Officiel n° 115, 1er décembre 2026. … Le Journal Officiel de la
+      République Tunisienne paraît le mardi et le vendredi. Voici le dernier
+      numéro de chaque série, mis à jour plusieurs fois par jour.
+    note: >-
+      Read at 15:15 Tunis on 4 December 2026. The latest Journal Officiel issue
+      listed is 115 of 1 December 2026; its 31 texts are appointments, ministerial
+      orders and similar instruments, with no finance law. No issue 116 is listed.
+      jort.tn is an independent archive that reproduces the Imprimerie
+      Officielle's PDFs; the official site iort.gov.tn returned no response from
+      this host at the read time.
+
+  - id: rtci-plf-deadline-2026-11-30
+    title: "Loi de finances 2027 : l’examen parlementaire démarre, les allègements
+      fiscaux au cœur des discussions"
+    publisher: RTCI
+    date: "2026-11-30"
+    url: https://www.rtci.tn/article/6b0d1ed824f658fa46bf6da2/loi-de-finances-2027--lexamen-parlementaire-d%C3%A9marre-les-all%C3%A8gements-fiscaux-au-c%C5%93ur-des-discussions
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le projet de loi de finances doit être adopté au plus tard le
+      10 décembre 2026 conformément à l’article 78 de la Constitution.
+    note: >-
+      Published 30 November 2026. Used only for the constitutional deadline. It
+      states the deadline as 10 December 2026 under article 78 and gives no
+      consequence for a missed deadline.
+
+  - id: am-104-proposals-2026-12-03
+    title: 104 articles additionnels proposés par les députés
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/104-articles-additionnels-proposes-par-les-deputes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le nombre d’articles additionnels proposés par les députés de l’Assemblée
+      des représentants du peuple (ARP) dans le cadre du projet de loi de
+      finances 2027 s’élève à 104, dont 35 à 40 portent sur la régularisation de
+      situations professionnelles de travailleurs dans différents secteurs. C’est
+      ce qu’a indiqué le président de la commission parlementaire des finances et
+      du budget, Maher Ketari, dans une déclaration accordée mercredi à l’Agence
+      Tunis Afrique Presse (TAP).
+    note: >-
+      Published 3 December 2026 at 07:59 UTC, 08:59 Tunis. Puts the number of
+      additional proposals filed at 104, against the 101 in the Parliament's
+      4 December statement. It is a TAP-derived account of a statement by the
+      finance committee chair, so the two figures may be counting different
+      things, but no source read reconciles them.
+
+  - id: am-chaabane-palais-verdict-2026-12-04
+    title: "Cession du Palais de Sakher El Materi: 17 ans de prison pour Maher Chaâbane !"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/cession-du-palais-de-sakher-el-materi-17-ans-de-prison-pour-maher-chaabane/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Chambre criminelle spécialisée dans les affaires de corruption
+      financière près le Tribunal de première instance de Tunis a condamné,
+      hier, l'homme d'affaires et promoteur immobilier Maher Chaâbane à 17 ans
+      et six mois de prison, dans le cadre d'une affaire de corruption
+      financière liée à l'acquisition d'un bien immobilier confisqué
+      appartenant à la famille et aux proches de l'ancien président Zine El
+      Abidine Ben Ali.
+    note: >-
+      The seed report, read in full, published 4 December 2026. Its headline
+      rounds to "17 ans" while the body says 17 years and six months. It gives
+      seven years to "plusieurs autres accusés... parmi lesquels figure un
+      expert", names Sakher El Materi as the palace's former owner, and gives
+      the 11 million / 3.9 million dinar valuations with 3.9 million as the
+      auction starting price. Its French text is word for word that of
+      Mosaique FM's 4 December item, so it is one witness, not two.
+
+  - id: mosaique-fr-chaabane-palais-verdict-2026-12-04
+    title: "Cession du palais de Sakher El Materi: Prison pour Maher Chaâbane"
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539245/cession-du-palais-de-sakher-el-materi-prison-pour-maher-chaabane
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une première expertise avait estimé sa valeur à 11 millions de dinars,
+      avant qu'une seconde ne réduise ce montant au tiers (3,9 millions de
+      dinars), retenu comme prix de départ pour la vente aux enchères.
+    note: >-
+      Published 4 December 2026 at 12:56, read in full. The credited original
+      of the African Manager text. It says the chamber ruled "hier", places a
+      palace at Hammamet in Nabeul governorate, names Sakher El Materi as its
+      owner, gives the two valuations, and says three experts were suspected of
+      lowering the value. It gives no fine, no date beyond "hier", no case
+      number and no co-defendant names.
+
+  - id: mosaique-ar-chaabane-palais-verdict-2026-12-04
+    title: "حكم قضائي في ملف فساد مالي يتعلّق بالتفويت في قصر صخر الماطري"
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539246
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت هيئة الدائرة الجنائية المختصة بالنظر في قضايا الفساد المالي
+      بالمحكمة الابتدائية بتونس، أمس بالسجن مدة 17 سنة و6 أشهر في حق رجل
+      الأعمال والناشط في المجال العقاري ماهر شعبان.
+    note: >-
+      Published 4 December 2026 at 12:53, read in full. The Arabic companion of
+      the French item, same facts: "أمس", 17 years six months, seven years for
+      defendants including an expert, Hammamet palace of Sakher El Materi, the
+      first valuation put at "11 مليار مليم" and the second at "3 مليارات و900
+      ألف دينار" as the auction opening price. The units in that sentence are
+      internally inconsistent - 11 billion millimes is 11 million dinars, while
+      3 billion 900 thousand dinars without the millime unit would be a
+      thousand times the French figure. The French text and the auction context
+      give 3.9 million dinars; the Arabic unit slip is recorded, not resolved.
+
+  - id: lapresse-chaabane-palais-verdict-2026-12-04
+    title: "Corruption financière : l'homme d'affaires Maher Chaabane condamné à 17 ans et 6 mois de prison"
+    publisher: La Presse de Tunisie
+    date: "2026-12-04"
+    url: https://www.lapresse.tn/2026/12/04/corruption-financiere-lhomme-daffaires-maher-chaabane-condamne-a-17-ans-et-6-mois-de-prison/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a condamné,
+      jeudi, l'homme d'affaires Maher Chaabane à 17 ans et six mois de prison,
+      assortis d'une amende de 100 millions de dinars.
+    note: >-
+      Published 4 December 2026 at 12:18, read in full. Separately written. It
+      adds the 100 million dinar fine and says two other defendants, appearing
+      at liberty, were sentenced to seven years each. It describes the property
+      only as a confiscated property at Hammamet belonging to one of Ben Ali's
+      brothers-in-law, confiscated in 2011 under a decree, and says the judgment
+      was first instance and open to appeal. It names no defendant and no case
+      number.
+
+  - id: tn-fr-chaabane-palais-verdict-2026-12-04
+    title: "Tunisie : Maher Chaabane condamné à 17 ans et demi de prison et à 100 millions de dinars d'amende"
+    publisher: Tunisie Numerique
+    date: "2026-12-04"
+    url: https://www.tunisienumerique.com/tunisie-maher-chaabane-condamne-a-17-ans-et-demi-de-prison-et-a-100-millions-de-dinars-damende/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le tribunal de première instance de Tunis a condamné,
+      dans la soirée du jeudi 3 décembre 2026, l'homme d'affaires Maher
+      Chaabane à 17 ans et six mois de prison, assortis d'une amende de 100
+      millions de dinars.
+    note: >-
+      Published 4 December 2026 at 11:31 by Yassine Atoui, read in full. The
+      only French account read that fixes the ruling explicitly to the evening
+      of Thursday 3 December 2026. It says the judgment was contradictory
+      (rendered in the accused's presence), first instance, and concerns the
+      acquisition of a confiscated property at Hammamet; it gives two other
+      defendants, at liberty, seven years each, and does not name them.
+
+  - id: tn-ar-chaabane-palais-verdict-2026-12-04
+    title: "السجن 17 عاما ونصف وخطية بـ100 مليون دينار في حق رجل الأعمال ماهر شعبان"
+    publisher: Tunisie Numerique
+    date: "2026-12-04"
+    url: https://ar.tunisienumerique.com/%D8%A7%D9%84%D8%B3%D8%AC%D9%86-17-%D8%B9%D8%A7%D9%85%D8%A7-%D9%88%D9%86%D8%B5%D9%81-%D9%88%D8%AE%D8%B7%D9%8A%D8%A9-%D8%A8%D9%80100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%81/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجنائية المختصة بالنظر في قضايا الفساد المالي بالمحكمة
+      الابتدائية بتونس، مساء الخميس 3 ديسمبر 2026، ابتدائيا وحضوريا، بالسجن
+      لمدة 17 عاما وستة أشهر، مع تسليط خطية مالية قدرها 100 مليون دينار، في
+      حق رجل الأعمال ماهر شعبان.
+    note: >-
+      Published 4 December 2026 at 11:35, read in full. The Arabic companion of
+      the French item, written by the same journalist. It adds that the
+      judgment remains first instance and appealable, and that the available
+      information contained nothing on whether the parties intended to appeal -
+      the closest any outlet read comes to the appeal status.
+
+  - id: bn-chaabane-palais-verdict-2026-12-04
+    title: "Maher Chaâbane : 17 ans de prison de plus, une addition judiciaire qui s'alourdit"
+    publisher: Business News
+    date: "2026-12-04"
+    url: https://businessnews.com.tn/2026/12/04/maher-chaabane-17-ans-de-prison-de-plus-une-addition-judiciaire-qui-salourdit/1432037/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le Tribunal de première instance de Tunis a condamné,
+      jeudi 3 décembre 2026, l'homme d'affaires Maher Chaâbane à 17 ans de
+      prison, en première instance et en présence de l'intéressé.
+    note: >-
+      Published 4 December 2026 at 09:44, updated at 10:44, by Nadya Jennene;
+      read in full. The earliest verdict account read. It rounds the sentence
+      to 17 years, fixes the date to Thursday 3 December 2026, says the accused
+      was present, gives two co-defendants at liberty seven years each, and
+      says the conviction is open to appeal. Its headline frames the sentence
+      as an addition to the earlier one but does not compute a combined term.
+
+  - id: assabah-chaabane-palais-verdict-2026-12-04
+    title: "في قضية ثانية.. 17سنة و6 أشهر سجنا لماهر شعبان"
+    publisher: Assabah News
+    date: "2026-12-04"
+    url: https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%85%d8%ac%d8%aa%d9%85%d8%b9/1126324
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت في شانه بالسجن لمدة 17 سنة و6 أشهر مع تسليط خطية مالية ضده تقدر بـ
+      100 مليون دينار.
+    note: >-
+      Published 4 December 2026 at 10:21 by Saida Missaoui, read in full. Short
+      newsroom item. Its headline calls the case "a second one", which is a
+      second independent statement, after Tunisie Telegraph, that this is a
+      different file from the November credit case. It says the case concerns
+      his purchase of confiscated property. It names no co-defendants and no
+      appeal.
+
+  - id: chourouk-chaabane-palais-verdict-2026-12-04
+    title: "17 سنة و6 أشهر سجنا لرجل الأعمال ماهر شعبان"
+    publisher: Al Chourouk
+    date: "2026-12-04"
+    url: https://www.alchourouk.com/article/17-%D8%B3%D9%86%D8%A9-%D9%886-%D8%A3%D8%B4%D9%87%D8%B1-%D8%B3%D8%AC%D9%86%D8%A7-%D9%84%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%87%D8%B1-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجنائية المختصة في قضايا الفساد المالي بالمحكمة الابتدائية
+      بتونس بسجن رجل الأعمال ماهر شعبان مدة 17 عاما و 6 أشهر مع تخطئته بمبلغ
+      مالي أكثر من 100 مليون دينار تقوم مقام المصادرة
+    note: >-
+      Published 4 December 2026 at 09:38, read in full. The only account read
+      that writes the fine as "more than 100 million dinars" and the only one
+      that adds the formula "standing in place of confiscation" (تقوم مقام
+      المصادرة). It says the investigation covered other parties. It gives no
+      date of its own for the ruling.
+
+  - id: directinfo-chaabane-palais-verdict-2026-12-04
+    title: "Affaire de corruption financière : Maher Chaâbane condamné à 17 ans et six mois de prison"
+    publisher: Direct Info
+    date: "2026-12-04"
+    url: https://directinfo.webmanagercenter.com/2026/12/04/affaire-de-corruption-financiere-maher-chaabane-condamne-a-17-ans-et-six-mois-de-prison/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ce bien immobilier avait été acquis par Maher Chaâbane à l'issue d'une
+      procédure de vente aux enchères, à un prix nettement inférieur à sa
+      première estimation, selon les éléments du dossier.
+    note: >-
+      Published 4 December 2026 at 13:03, read in full. Adds that the palace
+      was acquired through an auction procedure and that the second valuation
+      set the starting price. It names Sakher El Materi and repeats the 11
+      million / 3.9 million figures and the three experts. Its text is close to
+      the Mosaique FM / African Manager body and is counted with that body of
+      copy.
+
+  - id: espacemanager-chaabane-palais-verdict-2026-12-04
+    title: "Acquisition d'un bien immobilier confisqué: l'homme d'affaires Maher Chaabane condamné à 17 ans et 6 mois de prison et à une amende de 100 millions de dinars"
+    publisher: Espace Manager
+    date: "2026-12-04"
+    url: https://espacemanager.com/acquisition-dun-bien-immobilier-confisque-lhomme-daffaires-maher-chaabane-condamne-a-17-ans-et-6-mois-de-prison-et-a-une-amende-de-100-millions-de-dinars/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle spécialisée dans les affaires de corruption
+      financière près le Tribunal de première instance de Tunis a prononcé,
+      jeudi soir, en première instance et en présence de l'accusé, une peine de
+      17 ans et 6 mois de prison.
+    note: >-
+      Published 4 December 2026 at 10:26, read as a page excerpt. Independently
+      worded and short. It gives the 100 million dinar fine, "jeudi soir", first
+      instance and in the accused's presence. The excerpt read stops before any
+      property description.
+
+  - id: leconomiste-chaabane-palais-verdict-2026-12-04
+    title: "Palais de Sakhr El Materi à Hammamet, l'acquéreur écope de 17 ans et demi de prison"
+    publisher: Leconomiste Maghrebin
+    date: "2026-12-04"
+    url: https://www.leconomistemaghrebin.com/2026/12/04/palais-de-sakhr-el-materi-a-hammamet-lacquereur-ecope-de-17-ans-et-demi-de-prison/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une seconde expertise a ramené sa valeur à 3,9 millions de dinars, prix
+      retenu comme mise à prix pour la vente aux enchères.
+    note: >-
+      Published 4 December 2026 at 13:53 by Hamza Marzouk, read in full. Closely
+      follows the Mosaique FM wording and is counted with that body of copy. It
+      gives 17 years six months, seven years to other defendants including an
+      expert, and the three experts investigated. Its page carries an unrelated
+      "affaire du complot" section label, which is a site template artefact and
+      is not read as a statement about the case.
+
+  - id: tunisietelegraph-chaabane-two-verdicts-2026-12-04
+    title: "في أسبوع واحد.. ماهر شعبان يراكم 32 سنة ونصف سجناً وخطايا بـ600 مليون دينار"
+    publisher: Tunisie Telegraph
+    date: "2026-12-04"
+    url: https://tunisie-telegraph.com/2026/12/%d9%81%d9%8a-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-%d9%88%d8%a7%d8%ad%d8%af-%d9%85%d8%a7%d9%87%d8%b1-%d8%b4%d8%b9%d8%a8%d8%a7%d9%86-%d9%8a%d8%b1%d8%a7%d9%83%d9%85-32-%d8%b3%d9%86%d8%a9-%d9%88%d9%86%d8%b5/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      لم تعد القضية تتعلق بحكم قضائي واحد، بل بحكمين ابتدائيين صدرا في حق رجل
+      الأعمال ماهر شعبان خلال أيام قليلة، وفي ملفين منفصلين يتعلقان بشبهات فساد
+      مالي.
+    note: >-
+      Published 4 December 2026 at 12:57, read in full. The clearest statement
+      that this is a second, separate file from the November credit case: two
+      first-instance judgments in a few days in two separate files, and an
+      arithmetic combined total of 32 years six months and 600 million dinars.
+      It also states that the 500 million dinars in the bank case was carried as
+      global fines payable jointly by the defendants, not necessarily as
+      Chaabane's personal fine. The 32.5-year total is the outlet's arithmetic,
+      not a court-ordered cumulative term, and is not adopted in the event.
+
+  - id: bn-chaabane-profile-2025-02-18
+    title: "Maher Chaâbane, l'empire d'un magnat rattrapé par la justice"
+    publisher: Business News
+    date: "2025-02-18"
+    url: https://businessnews.com.tn/2025/02/18/maher-chaabane-lempire-dun-magnat-rattrape-par-la-justice/1354296/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Selon l'Unité nationale de recherche sur les crimes financiers complexes
+      d'El Gorjani, Maher Chaâbane a acheté cette propriété pour 4 millions de
+      dinars avant de la revendre, moins de deux ans plus tard, pour plus de 24
+      millions de dinars.
+    note: >-
+      Published 18 February 2025 by Raouf Ben Hédi and Maya Bouallégui, read in
+      full. The most detailed account of the case's investigation: purchase at
+      4 million dinars, resale within under two years above 24 million, three
+      experts who valued the property at only 4 million placed under a travel
+      ban, first expertise 11 million, second 3.9 million as the auction
+      starting price, investigation for falsification of valuation and
+      diversion of confiscated assets. Its purchase price (4 million) conflicts
+      with the lawyer's 3 million and with the 3.9 million starting price, and
+      the resale price conflicts with the lawyer's 40 million-plus; both are
+      contested figures, not adopted in the event.
+
+  - id: almaghreb-chaabane-case-2023-11-06
+    title: "معطيات جديدة في قضية رجل الاعمال ماهر شعبان"
+    publisher: Al Maghreb
+    date: "2023-11-06"
+    url: https://ar.lemaghreb.tn/%D9%82%D8%B6%D8%A7%D8%A1/item/102354
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وليتم في مناسبة ثانية اعادة الاختبار ولتبلغ قيمته بـ3 مليارات و900 الف
+      دينار كسعر افتتاحي للمزايدة
+    note: >-
+      Published 6 November 2023, read in full, citing Assabah News. The earliest
+      detailed account read of the valuation sequence: first expertise 11
+      milliards, second 3 milliards 900 thousand dinars as the auction opening
+      price, suspicion of manipulation of the second, three experts under
+      investigation, and an El Gorjani unit finding that the property's real
+      value reached 10 milliards 900 thousand dinars. It states the charges as
+      suspicions of financial corruption in acquiring confiscated property and
+      money laundering, and describes the property as a house (منزل) at
+      Hammamet that belonged to Sakher El Materi.
+
+  - id: tun24-khlouli-palais-2023-11-10
+    title: "رجل أعمال يقوم ببيع قصر صهر رئيس الراحل بن علي المصادر من طرف الدولة بأكثر من 40 مليار لرجل أعمال خليجي"
+    publisher: Tunisie Numérique 24
+    date: "2023-11-10"
+    url: https://tun24t.com/%d8%b1%d8%ac%d9%84-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d9%8a%d9%82%d9%88%d9%85-%d8%a8%d8%a8%d9%8a%d8%b9-%d9%82%d8%b5%d8%b1-%d8%b5%d9%87%d8%b1-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%b1%d8%a7%d8%ad%d9%84/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      ساعد رجل الأعمال بتسمية 3 خبراء جدد عينتهم وزارة أملاك الدولة ولجنة
+      التصرف في الأملاك المصادرة.
+    note: >-
+      Published 10 November 2023, read in full. Reports a press conference by
+      the lawyer Abderrazak Khlouli. The only account read that says who
+      appointed the second panel of experts: the Ministry of State Property and
+      the committee managing confiscated property, after a first expert had put
+      the palace at 11 million dinars. It also says Chaabane bought the palace
+      for 3 million dinars and resold it to a Gulf businessman for more than 40
+      million, possibly 70 million. All of this is one lawyer's claim, not a
+      court finding; tier 4 for that reason.
+
+  - id: assarih-khlouli-palais-2023-11-10
+    title: "قصر صخر الماطري..كشف أطوار عملية بيع وشراء غريبة…"
+    publisher: Assarih
+    date: "2023-11-10"
+    url: https://assarih.com/%d9%82%d8%b5%d8%b1-%d8%b5%d8%ae%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d8%b7%d8%b1%d9%8a-%d9%83%d8%b4%d9%81-%d8%a3%d8%b7%d9%88%d8%a7%d8%b1-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d8%a8%d9%8a%d8%b9-%d9%88%d8%b4%d8%b1/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      تم في مرحلة أولى تعيين خبير لتحديد قيمة القصر حيث اكّد انه يٌقدّر بـ 11
+      مليون دينار، لكن الغطاء السياسي والفساد السياسي تدخل في الصفقة لمساعدة
+      رجل الأعمال المذكور بتسمية 3 خبراء جدد عينتهم وزارة أملاك الدولة ولجنة
+      التصرف في الأملاك المصادرة
+    note: >-
+      Published 10 November 2023, read in full. A second write-up of the Khlouli
+      press conference, close to the Tun24 text and counted with it, not as an
+      independent witness. It adds that the first panel was appointed by the
+      confiscation commission and that the experts' revised valuation fell from
+      11 million to 3 million dinars.
+
+  - id: alain-chaabane-arrest-2023-10-27
+    title: "الأموال المصادرة بتونس.. توقيف ماهر يعيد تحريك الملف"
+    publisher: Al Ain
+    date: "2023-10-27"
+    url: https://al-ain.com/article/tunisie-business-men-confiscated-property
+    tier: 3
+    lang: ar
+    excerpt: >-
+      كما تقرر توقيف ثلاثة خبراء عدليين أشرفوا على إعداد اختبار فني لتحديد
+      القيمة المالية للعقار المصادر.
+    note: >-
+      Published 27 October 2023, read in full. Records the start of the public
+      case: Chaabane arrested over suspicions of financial corruption in
+      acquiring confiscated property and money laundering, specifically the
+      purchase of a confiscated property in Nabeul below its real value, and
+      three forensic experts who prepared the technical valuation also
+      arrested. It does not establish that the experts then arrested are the
+      co-defendants sentenced on 3 December 2026.
+
+  - id: chourouk-chaabane-preview-2026-10-22
+    title: "شبهات فساد في اقتناء أملاك مصادرة: ماهر شعبان وآخرون أمام القضاء"
+    publisher: Al Chourouk
+    date: "2026-10-22"
+    url: https://www.alchourouk.com/article/%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D9%81%D8%B3%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A7%D9%82%D8%AA%D9%86%D8%A7%D8%A1-%D8%A3%D9%85%D9%84%D8%A7%D9%83-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%A7%D9%87%D8%B1-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86-%D9%88%D8%A2%D8%AE%D8%B1%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1
+    tier: 3
+    lang: ar
+    excerpt: >-
+      انطلقت الأبحاث في قضية الحال بواسطة الوحدة الوطنية للبحث في الجرائم
+      المالية المتشعّبة اثر ورود معلومات مفادها وجود شبهات تبييض أموال وتهرب
+      ضريبي وجرائم صرف
+    note: >-
+      Published 22 October 2026, read as a page excerpt. A pre-trial item saying
+      the financial-corruption chamber would soon hear the file, and that the
+      El Gorjani unit's investigation concerned suspicions of money laundering,
+      tax evasion and exchange offences. This is the investigation's scope, not
+      the counts of the 3 December judgment; no verdict report read gives the
+      legal counts.
+
+  - id: directinfo-materi-palais-2018-03-22
+    title: "Tunisie : Le palais de Sakher Materi, à Hammamet, a été vendu à un sportif de renom"
+    publisher: Direct Info
+    date: "2018-03-22"
+    url: https://directinfo.webmanagercenter.com/2018/03/22/tunisie-le-palais-de-sakher-materi-a-hammamet-a-ete-vendu-a-un-sportif-de-renom/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Selon le site Al-Jomhouria, le palais de Sakher El-Materi, à Hammamet, a
+      été vendu à un sportif de renom à un prix inimaginable.
+    note: >-
+      Published 22 March 2018, read in full. Cited only for the
+      property-identification conflict in the notes: it says a Hammamet palace
+      of El Materi was sold to a famous sportsman in 2018, which does not fit
+      the later account of Chaabane buying a confiscated Hammamet palace around
+      2019-2020. The article itself relays Al-Jomhouria and Webdo and gives no
+      buyer, price or deed, so it is tier 4 and not used in the event.
+
+  - id: webdo-materi-bayt-el-khir-2019-08-20
+    title: "Luxe et démesure : En photos, à quoi ressemble le palais invendable de Sakher El-Materi ?"
+    publisher: Webdo
+    date: "2019-08-20"
+    url: https://www.webdo.tn/fr/actualite/national/luxe-et-demesure-en-photos-a-quoi-ressemble-le-palais-invendable-de-sakher-el-materi/148625/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Mis en vente depuis près de 4 ans, le palais « Bayt El Khir » du gendre de
+      l'ancien président de la République, Sakher El Materi, ne trouve toujours
+      pas preneur.
+    note: >-
+      Published 20 August 2019, read in full. Cited only for the
+      property-identification conflict: it places El Materi's 45-million-dinar,
+      138-room palace "Bayt El Khir" in Sidi Bou Saïd, not Hammamet, which
+      suggests the 2018 Hammamet sale item may have conflated two properties.
+      The verdict reporting itself consistently places the Chaabane property at
+      Hammamet.
+
+  - id: tap-titularisation-2026-12-04
+    title: "Interdiction de la sous-traitance : Plus de 100 mille travailleurs titularisés dans le secteur privé à la suite des opérations de contrôle (Issam Lahmar)"
+    publisher: Agence Tunis Afrique Presse (TAP)
+    date: "2026-12-04"
+    url: https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20877057-interdiction-de-la
+    tier: 2
+    lang: fr
+    excerpt: >-
+      "Plus de 100 mille travailleurs dans le secteur privé ont été titularisés
+      suite aux opérations de contrôle menées sur terrain par les inspecteurs de
+      travail pour suivre l'application de la loi portant réglementation des
+      contrats de travail et interdiction de la sous-traitance de main-d'œuvre."
+    note: >-
+      State news agency, wire timestamp 04/12/2026 13:00, dateline "Tunis, 4
+      déc. (TAP)". Read through a text-extraction proxy because tap.info.tn
+      refused a direct connection from this host; only the lead paragraph was
+      exposed, the body sits behind a "Plus" link. No venue, attendee list or
+      sector breakdown in the part read.
+
+  - id: tap-plateformes-2026-12-04
+    title: "Un nouveau projet de loi pour encadrer le travail via les plateformes numériques en gestation"
+    publisher: Agence Tunis Afrique Presse (TAP)
+    date: "2026-12-04"
+    url: https://www.tap.info.tn/fr/Portail-Soci%C3%A9t%C3%A9/20876941-un-nouveau-projet
+    tier: 2
+    lang: fr
+    excerpt: >-
+      "Un nouveau projet de loi visant à organiser et à réglementer les
+      relations de travail dans le secteur de l'économie numérique est en cours
+      de préparation pour garantir la protection des droits des travailleurs sur
+      les plateformes numériques."
+    note: >-
+      Wire timestamp 04/12/2026 12:34, dateline Tunis. Read through the same
+      proxy; lead paragraph only. The full text is reproduced by African
+      Manager and Mosaique FM, both credited to TAP.
+
+  - id: africanmanager-titularisation-2026-12-04
+    title: "Plus de 100 mille travailleurs titularisés dans le secteur privé à la suite des opérations de contrôle"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/plus-de-100-mille-travailleurs-titularises-dans-le-secteur-prive-a-la-suite-des-operations-de-controle/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "le ministre a fait savoir qu'en dix mois, 44 mille dossiers de
+      travailleurs ont été traités."
+    note: >-
+      The most complete text read of the regularisation story, and the source
+      that gives the 44,000 figure in French. Attributes the statement to
+      "vendredi" and to the opening of the workshop. Carries no byline beyond
+      the site's generic author label.
+
+  - id: africanmanager-plateformes-2026-12-04
+    title: "Un nouveau projet de loi pour encadrer le travail via les plateformes numériques en gestation"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/un-nouveau-projet-de-loi-pour-encadrer-le-travail-via-les-plateformes-numeriques-en-gestation/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "une première version a été soumise aux différents ministères pour avis
+      exprimant l'espoir de parvenir à recueillir leurs observations et
+      recommandations au cours de la semaine prochaine".
+    note: >-
+      Gives the draft's sequence (ministries, then Council of Ministers, then
+      the legislative circuit) and names the ILO study and the project "Dialogue
+      social responsable et inclusif pour une cohésion sociale durable en
+      Tunisie". The project's official French name uses "pérenne", not
+      "durable"; the ILO's own pages use the latter.
+
+  - id: jawhara-titularisation-2026-12-04
+    title: "الأحمر: ترسيم 100 ألف عامل في القطاع الخاص بفضل قانون منع المناولة"
+    publisher: Jawhara FM
+    date: "2026-12-04"
+    url: https://jawharafm.net/ar/article/%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%AA%D8%B1%D8%B3%D9%8A%D9%85-100-%D8%A3%D9%84%D9%81-%D8%B9%D8%A7%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D9%81%D8%B6%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%84%D8%A9/105/302976
+    tier: 3
+    lang: ar
+    excerpt: >-
+      "أن الوزارة عالجت، خلال عشرة أشهر، ملفات تخص نحو 44 ألف عون" - the
+      ministry processed, over ten months, files concerning about 44,000
+      agents.
+    note: >-
+      Arabic rendering of the TAP story. Says "more than 100,000 regularisation
+      operations for agents in the private sector" (أكثر من 100 ألف عملية
+      ترسيم), and describes the 44,000 as files concerning agents rather than
+      as processed dossiers. Useful check on how loose the unit is.
+
+  - id: assabah-plateformes-2026-12-04
+    title: "وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في الاقتصاد الرقمي"
+    publisher: Assabah News
+    date: "2026-12-04"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1126364-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      "أفاد الوزير بأن صيغته الأولية أصبحت جاهزة وأحيلت على مختلف الوزارات
+      لإبداء الرأي" - the minister said the first version was ready and had been
+      sent to the various ministries for an opinion.
+    note: >-
+      Fullest Arabic text of the platform-draft story. Confirms the sequence and
+      the ILO study, and dates the workshop to Friday. Names no venue and no
+      other participant.
+
+  - id: mosaique-plateformes-2026-12-04
+    title: "Travail sur les plateformes numériques : Un projet de loi en gestation"
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539249/travail-sur-les-plateformes-numeriques-un-projet-de-loi-en-gestation
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "il a indiqué qu'une première version avait été transmise aux différents
+      ministères pour consultation."
+    note: >-
+      Ends "Avec TAP". The page body is script-loaded and returned only its
+      title on a direct fetch; the text was read from the AMP version through a
+      text-extraction proxy. Another radio's Arabic item (1539240) carries the
+      regularisation story.
+
+  - id: jort-2025-061-law-2025-9
+    title: "Journal officiel de la République tunisienne n° 61 du 23 mai 2025 - loi n° 2025-9 du 21 mai 2025"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2025-05-23"
+    url: https://lake.jort.tn/journal-officiel/fr/2025/061.pdf
+    tier: 1
+    lang: fr
+    excerpt: >-
+      "Les salariés employés dans le cadre de la sous-traitance de main-d'œuvre
+      [...] sont réputés titularisés auprès de l'entreprise bénéficiaire à
+      compter de la date d'entrée en vigueur de la présente loi."
+    note: >-
+      Six-page PDF, "TRADUCTION FRANÇAISE POUR INFORMATION", 168th year, "Vendredi
+      25 dhoulkaâda 1446 – 23 mai 2025", law at pages 1296-1299. Articles 8, 9,
+      10 read in full for this file; the Arabic edition, which is authoritative,
+      was not read. lake.jort.tn is a mirror, not the Imprimerie Officielle's
+      own host; no discrepancy with the ISST citation was found.
+
+  - id: isst-law-2025-9
+    title: "Loi N°2025/9 du 21 mai 2025 portant réglementation des contrats de travail et interdiction de la sous-traitance de main d'oeuvre"
+    publisher: Institut de Santé et de Sécurité au Travail (ISST)
+    date: "2026-01-08"
+    url: https://www.isst.nat.tn/fr/article/loi-n-2025-9-du-21-mai-2025
+    tier: 2
+    lang: fr
+    excerpt: >-
+      "JORT N°61 du 21 mai 2025, pages (version française): 1297-1298."
+    note: >-
+      Public research institute's legislation page, last updated 4 December
+      2026. Its citation conflates the law's date (21 May) with the gazette's
+      (23 May) and gives 1297-1298 where the PDF runs 1296-1299. Recorded as a
+      secondary confirmation of the issue number, not of the pagination.
+
+  - id: jort-2025-077-decree-2025-327
+    title: "Décret n° 2025-327 du 17 juin 2025 relatif à l'interdiction de la sous-traitance de main d'œuvre dans le secteur public et à la dissolution de la société Itissalia Services"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2025-06-17"
+    url: https://jort.tn/view/journal-officiel/fr/2025/077/decret-2025-327/
+    tier: 1
+    lang: fr
+    excerpt: >-
+      "L'intégration du personnel est subordonnée à la condition qu'il ait
+      exercé son travail dans le cadre de contrats de sous-traitance de
+      main-d'œuvre, pendant une durée dépassant au moins une année sans
+      interruption."
+    note: >-
+      JORT n° 77 of 17 June 2025, page 2, signed by Kaïs Saïed and Sarra
+      Zaafrani Zenzri. Article 5 extends article 4 to staff whose contracts were
+      terminated or not renewed from 6 March 2024. Public sector only; it is the
+      instrument that carries the public-sector limb that the 4 December
+      statement does not discuss. jort.tn is an independent archive of the
+      gazette; the Arabic text is authoritative.
+
+  - id: letemps-2025-11-11-92000
+    title: "Les augmentations salariales respectent le cadre légal, d'après le ministre des Affaires sociales"
+    publisher: Le Temps News (Dar Assabah)
+    date: "2025-11-11"
+    url: https://letemps.news/2025/11/11/les-augmentations-salariales-respectent-le-cadre-legal-dapres-le-ministre-des-affaires-sociales
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "depuis l'entrée en vigueur du texte et jusqu'au 11 novembre 2025, 92
+      mille travailleurs ont été titularisés, principalement dans le secteur
+      privé, grâce aux interventions des inspections du travail, sans compter
+      les titularisations effectuées directement par les entreprises."
+    note: >-
+      Lahmar at a joint ARP committee hearing on the ministry's 2026 budget,
+      credited "D'après TAP". Establishes that the count was already 92,000 in
+      November 2025, and that the metric excludes direct regularisations by
+      companies - a definition the December statement does not repeat.
+
+  - id: lapresse-2026-04-11-100000
+    title: "Affaires sociales : 100 000 agents titularisés depuis la promulgation de la loi"
+    publisher: La Presse de Tunisie
+    date: "2026-04-11"
+    url: https://lapresse.tn/2026/04/11/affaires-sociales-100-000-agents-titularises-depuis-la-promulgation-de-la-loi
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "la titularisation d'environ 100 000 agents depuis l'entrée en vigueur de
+      la loi sur l'organisation des contrats de travail et l'interdiction de la
+      sous-traitance".
+    note: >-
+      Ministry officials at the ARP health and social affairs committee hearing
+      of Friday 10 April 2026. Corroborated the same day and the next by
+      Tunisie Numerique and African Manager, and on 13 April by Managers with
+      the committee date and the ministry's own caveats (unresolved cases in
+      public establishments, too few inspectors, sanctions too low).
+
+  - id: tunisienumerique-2026-04-11-100000
+    title: "Tunisie : près de 100 mille agents régularisés depuis l'entrée en vigueur de la loi anti-sous-traitance"
+    publisher: Tunisie Numerique
+    date: "2026-04-11"
+    url: https://www.tunisienumerique.com/tunisie-pres-de-100-mille-agents-regularises-depuis-lentree-en-vigueur-de-la-loi-anti-sous-traitance/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "Des responsables du ministère des Affaires sociales ont confirmé la
+      régularisation de près de 100 mille agents depuis la promulgation de la
+      loi relative à l'organisation des contrats de travail et à l'interdiction
+      de la sous-traitance de main-d'œuvre."
+    note: >-
+      Second outlet on the 10 April 2026 hearing, with the committee's full name
+      and the deputies' complaint that public-establishment cases remained
+      unresolved. Supports the finding that the ~100,000 level was reached six
+      months before the December statement.
+
+  - id: managers-2026-04-13-100000
+    title: "Près de 100 000 agents titularisés grâce à la loi sur les contrats de travail, mais…"
+    publisher: Managers
+    date: "2026-04-13"
+    url: https://managers.tn/2026/04/13/pres-de-100-000-agents-titularises-grace-a-la-loi-sur-les-contrats-de-travail-mais
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "Environ 100 000 agents ont été titularisés grâce aux dispositions de
+      cette loi."
+    note: >-
+      Dated account of the 10 April 2026 committee session, and the only source
+      read that records the ministry's own qualifications: unresolved cases in
+      several public establishments, a request for more inspectors, and a call
+      to raise penalties it called too low to deter.
+
+  - id: letemps-2026-11-05-102000
+    title: "Affaires sociales : le budget du ministère devrait progresser de 3,6 % en 2027"
+    publisher: Le Temps News (Dar Assabah)
+    date: "2026-11-05"
+    url: https://letemps.news/2026/11/05/affaires-sociales-le-budget-du-ministere-devrait-progresser-de-36-en-2027
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "des opérations de contrôle menées par les inspecteurs du travail ont
+      permis de régulariser, dans le secteur privé, la situation de 102 mille
+      personnes qui travaillaient dans le cadre de contrats de sous-traitance ou
+      de contrats à durée déterminée."
+    note: >-
+      Lahmar at the joint ARP/CNRD hearing on the 2027 budget, 5 November 2026.
+      This is the decisive check on the December claim: 102,000 was already on
+      the record a month earlier, so "more than 100,000" on 4 December is a
+      restatement, not a new threshold. Also records that public administrations
+      were inspected and the reports sent to them.
+
+  - id: lapresse-2026-07-20-plateformes
+    title: "Télétravail et plateformes numériques : de nouvelles règles arrivent en Tunisie"
+    publisher: La Presse de Tunisie
+    date: "2026-07-20"
+    url: https://lapresse.tn/2026/07/20/teletravail-et-plateformes-numeriques-de-nouvelles-regles-arrivent-en-tunisie
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "deux projets de loi, consacrés au télétravail dans le secteur privé et à
+      l'économie des plateformes, sont sur le point d'être finalisés."
+    note: >-
+      Said at the opening of the 8th Arab conference on pensions and social
+      insurance, Tunis, 20-22 July 2026. Establishes that a platform-economy
+      bill had been announced as nearly final four and a half months before the
+      4 December consultation stage.
+
+  - id: lapresse-2026-10-08-plateformes
+    title: "Issam Lahmar annonce un projet de loi sur le télétravail et une refonte du Code du travail face à l'IA"
+    publisher: La Presse de Tunisie
+    date: "2026-10-08"
+    url: https://lapresse.tn/2026/10/08/issam-lahmar-annonce-un-projet-de-loi-sur-le-teletravail-et-une-refonte-du-code-du-travail-face-a-lia
+    tier: 3
+    lang: fr
+    excerpt: >-
+      "le parachèvement de l'étude et de la facilitation des législations
+      propres à l'économie des plateformes."
+    note: >-
+      Speech to the Tunisian association of labour inspectors (ATIT) seminar,
+      Hammamet, 8-9 October 2026. Shows the platform file still at the study
+      stage in October, two months before the minister described a first
+      complete draft in inter-ministerial consultation.
+
+  - id: africanmanager-monastir-jinan-2026-12-04
+    title: "Tunisie-Liban : Accord de coopération académique entre l’Université de Monastir et l’Université Jinan"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/tunisie-liban-accord-de-cooperation-academique-entre-luniversite-de-monastir-et-luniversite-jinan/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Université de Monastir et l’Université libanaise Jinan ont scellé,
+      récemment, un partenariat visant élargir les domaines de coopération dans
+      l’enseignement supérieur et la recherche scientifique.
+    note: >-
+      Published 4 December 2026 at 09:42Z. It says the agreement was signed by
+      the Monastir president and the Jinan director general on the sidelines of
+      the 58th Association of Arab Universities conference in the UAE; no date,
+      term, amount or text is given.
+
+  - id: africanmanager-pihos-2026-12-04
+    title: "Oasis du Sud : le PIHOS se prépare à entrer en chantier"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/oasis-du-sud-le-pihos-se-prepare-a-entrer-en-chantier/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le projet d’infrastructure hydraulique des oasis du Sud (PIHOS) s’apprête
+      à entrer en chantier. Des comités régionaux et centraux en suivront chaque
+      étape.
+    note: >-
+      Published 4 December 2026 at 07:45Z. It reports a working session at the
+      agriculture ministry, chaired by the water secretary of state, on the
+      EBRD-financed project; deep wells over 2,000 metres, irrigation networks
+      and water coolers in Gabes, Gafsa, Tozeur and Kebili; additional credits
+      are needed for the remaining contracts. No date or amount.
+
+  - id: kapitalis-valeo-chbedda-2026-12-04
+    title: "Nouveau site Valeo à Chbedda tourné vers les technologies de demain"
+    publisher: Kapitalis
+    date: "2026-12-04"
+    url: https://kapitalis.com/tunisie/2026/12/04/nouveau-site-valeo-a-chbedda-tourne-vers-les-technologies-de-demain/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le groupe français Valeo a inauguré, jeudi 3 décembre, ses nouveaux
+      locaux industriels à Chbedda, en présence de Samir Abdelhafidh, ministre
+      de l’Économie et de la Planification.
+    note: >-
+      Published 4 December 2026 at 06:54Z. It gives about 10 hectares of land,
+      20,000 square metres built, 1,500 employees in Tunisia, the fourth
+      Tunisian site, telematics control units, UWB smart keys, electronic
+      cards, a clean room and a qualification laboratory, and the 2021 fire at
+      the historic Ben Arous site.
+
+  - id: africanmanager-valeo-factory-2026-12-03
+    title: "Composants automobiles: Une nouvelle usine ouvre ses portes à Ben Arous"
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/composants-automobiles-une-nouvelle-usine-ouvre-ses-portes-a-ben-arous/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une nouvelle unité industrielle française, spécialisée dans la fabrication
+      de composants automobiles, a été inaugurée ce jeudi 3 décembre 2026 dans
+      la zone de Chbedda, relevant du gouvernorat de Ben Arous.
+    note: >-
+      Published 3 December 2026 at 15:41Z. It reports the same inauguration,
+      with 1,500 employees, 20,000 square metres and a possible extension to
+      10 hectares, and economy minister Samir Abdelhafidh's remarks to the
+      national radio.
+
+  - id: africanmanager-algeria-hydrocarbons-2026-12-04
+    title: "Hydrocarbures : la Tunisie et l’Algérie veulent renforcer leur partenariat énergétique"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/hydrocarbures-la-tunisie-et-lalgerie-veulent-renforcer-leur-partenariat-energetique/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre de l’équipement et de l’habitat, chargé de la gestion du
+      ministère de l’industrie, des mines et de l’énergie, Salah Zouari, a
+      participé, jeudi, à Alger, à une réunion ministérielle avec le ministre
+      d’Etat algérien, ministre des hydrocarbures, Mohamed Arkab.
+    note: >-
+      Published 4 December 2026 at 07:48Z. It reports a meeting on petroleum
+      product and gas supply, joint investment and energy integration, with the
+      STEG, Sonatrach and Naftal CEOs; no signed instrument, amount or timetable.
+
+  - id: africanmanager-scientific-diplomacy-2026-12-04
+    title: "Diplomatie scientifique : la Tunisie resserre ses liens avec trois pays africains"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/diplomatie-scientifique-la-tunisie-resserre-ses-liens-avec-trois-pays-africains/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre de l’enseignement supérieur et de la recherche scientifique,
+      Mondher Belaïd, a discuté avec ses homologues sud-africain, ougandais et
+      tanzanien des moyens de renforcer les liens bilatéraux.
+    note: >-
+      Published 4 December 2026 at 07:45Z. It reports meetings on the sidelines
+      of the first African congress on scientific diplomacy and the South
+      African science forum; Tanzania agreed to set up a formal cooperation
+      framework; no signed instrument.
+
+  - id: africanmanager-salary-2027-2026-12-04
+    title: "Détails sur l’augmentation salariale pour l'année 2027"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/details-sur-laugmentation-salariale-pour-lannee-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Faten Baatout, représentante de l’Ordre des comptables de Tunisie, a
+      présenté les détails de l’augmentation des salaires prévue pour l’année
+      2027.
+    note: >-
+      Published 4 December 2026. It is an explainer of the three-year increase
+      enacted in the 2026 finance law: public-sector tranches of 90 to 120
+      dinars, the solidarity contribution rising from 0.5 to 1 per cent, and a
+      5 per cent private-sector increase from January 2027 for firms under
+      collective agreements.
+
+  - id: africanmanager-icf-results-2026-12-04
+    title: "ICF : L’usine encaisse les coups, Attijari décaisse le cash"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/icf-lusine-encaisse-les-coups-attijari-decaisse-le-cash/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Un tronçon de four à remplacer, des arrêts de production prolongés, une
+      exploitation passée dans le rouge.
+    note: >-
+      Published 4 December 2026 at 13:21Z. A financial analysis of Industries
+      Chimiques du Fluor's 2025 and first-half 2026 accounts, built on the
+      company's own statements; no new dated corporate event.
+
+  - id: africanmanager-sfbt-market-2026-12-03
+    title: "SFBT prend 1,4 %, OTH reste inchangé et Poulina grignote"
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/sfbt-prend-14-oth-reste-inchange-et-poulina-grignote/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a clôturé proche de l’équilibre jeudi (-0,1%), au terme
+      d’une séance sans événement majeur.
+    note: >-
+      Published 3 December 2026 at 17:56Z. A routine market recap with the
+      Tunindex at 19,731.37 points and 7.7 million dinars of volume; no ownership
+      change, no named counterparty.
+
+  - id: africanmanager-cnam-pharmacies-2026-12-03
+    title: "Khelifi : Un retard de 130 jours des délais de paiement des dus des pharmacies par la CNAM"
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/khelifi-un-retard-de-130-jours-des-des-delais-de-paiement-des-dus-des-pharmacies-par-la-cnam/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Un retard de 130 jours des délais de paiement des dus des pharmacies par
+      la CNAM.
+    note: >-
+      Published 3 December 2026 at 15:29Z. A statement on payment delays; no
+      new record.
+
+  - id: africanmanager-zenith-lawyers-2026-12-03
+    title: "Zénith mandate des avocats tunisiens pour un règlement à l’amiable"
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/zenith-commet-un-cabinet-davocats-tunisien-pour-un-reglement-a-lamiable-avec-la-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Zénith mandate des avocats tunisiens pour un règlement à l’amiable avec la
+      Tunisie.
+    note: >-
+      Published 3 December 2026 at 14:14Z. It follows the existing ICSID
+      suspension event ev-zenith-icsid-suspension-2026-11-23; no new legal step
+      is recorded here.
+
+  - id: kapitalis-echaab-plf-2026-12-04
+    title: "Tunisie | Le mouvement Echaâb rejette le projet de loi de finances 2027"
+    publisher: Kapitalis
+    date: "2026-12-04"
+    url: https://kapitalis.com/tunisie/2026/12/04/tunisie-le-mouvement-echaab-rejette-le-projet-de-loi-de-finances-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le mouvement Echaâb rejette le projet de loi de finances 2027.
+    note: >-
+      Published 4 December 2026 at 10:46Z. A party statement; no new record.
+
+  - id: africanmanager-china-africa-fund-2026-12-04
+    title: "Le Fonds de développement Chine-Afrique explore les opportunités d’investissement en Tunisie"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/le-fonds-de-developpement-chine-afrique-explore-les-opportunites-dinvestissement-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Fonds de développement Chine-Afrique explore les opportunités
+      d’investissement en Tunisie.
+    note: >-
+      Published 4 December 2026 at 11:00Z. An exploratory visit; no signed
+      instrument or amount.
+
+  - id: africanmanager-greece-nafti-2026-12-04
+    title: "Tunisie-Grèce : Nafti appelle à concrétiser de nouveaux projets de coopération"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/tunisie-grece-nafti-appelle-a-concretiser-de-nouveaux-projets-de-cooperation/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Nafti appelle à concrétiser de nouveaux projets de coopération.
+    note: >-
+      Published 4 December 2026 at 10:05Z. A ministerial meeting; no signed
+      instrument.
+
+events:
+  - id: ev-arp-plf-2027-additional-articles-third-day-2026-12-03
+    date: "2026-12-03"
+    title_en: >-
+      ARP reports 13 of 61 additional articles adopted on the third day of the
+      2027 finance bill vote
+    title_fr: >-
+      L'ARP annonce 13 articles additionnels adoptés sur 61 lors de la troisième
+      journée de vote du PLF 2027
+    title_ar: >-
+      مجلس نواب الشعب يعلن المصادقة على 13 فصلا إضافيا من 61 في اليوم الثالث
+      للتصويت على مشروع قانون المالية لسنة 2027
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - brahim-bouderbala
+      - michkat-khaldi
+    institutions:
+      - legislature
+      - cnrd
+      - ministry-finance
+    causes:
+      - ev-arp-plf-2027-articles-second-day-2026-12-02
+    consequences: []
+    summary: >-
+      On Thursday 3 December 2026 the joint plenary of the Assembly of the
+      Representatives of the People and the National Council of Regions and
+      Districts, chaired by Ibrahim Bouderbala with finance minister Mechket
+      Slama Khaldi present, resumed at 10:00 at article 79 amended, held a
+      morning sitting on ten additional articles and adopted two, and continued
+      in an evening sitting on the remaining additional articles of the 2027
+      finance bill. By the end of the day the Parliament reported that 13 of the
+      61 additional articles put to the vote had been adopted, out of 101 filed.
+      Tunisie Numérique published per-article tallies the next morning for 14
+      adopted and 34 rejected; its list of 14 adopted articles includes article
+      54, the tax-penalty waiver and instalment scheme, adopted 81-3-11, which
+      African Manager's 13-item account does not mention. The adopted articles and tallies in that table, given as
+      for, abstentions and against, were: article 3, integration of staff on work
+      contracts in National Gene Bank research projects, 65-10-24; article 7,
+      regularisation of public-works contract workers, 58-8-33; article 8,
+      extension of the agricultural-debt settlement to collection, processing,
+      manufacturing, storage and refrigeration operators, 70-6-24; article 19,
+      regularisation of municipal occasional agents, 68-11-17; article 20,
+      regularisation of ISET vacataires, 60-8-21; article 29, preference for
+      Tunisian agricultural products, 71-10-14; article 30, one-year extension of
+      the non-fiscal debt settlement and penalty waiver, 63-3-19; article 36,
+      support for associative radios, 77-10-19; article 40, VAT on access to
+      justice cut to 7 per cent, 74-9-25; article 45, direct aid for household
+      photovoltaic and electricity-storage installation, 72-13-12; article 47,
+      mineral-water price to bottlers raised to 20 dinars a cubic metre with
+      retail prices maintained, 74-11-9; article 54, waiver of part of the
+      penalties and costs on tax debts with payment or instalments, 81-3-11;
+      article 58, public subscriptions to Tunisian newspapers and magazines,
+      55-6-24; and article 60, 3 per cent of annual public recruitment reserved
+      for graduates with disabilities, 57-7-21. The 34 rejected included the
+      Pasteur Institute service-contract staff (41-16-44), the higher-education
+      research contract agents (52-10-33), support for small olive growers
+      (51-13-39), the social-housing VAT suspension (45-16-31), the national
+      rehabilitation mechanism (7-15-46) and Tunisair contract crew (49-7-32).
+      During the day Khaldi opposed several articles as outside the finance law
+      and unfunded, citing articles 10 and 49 of the organic budget law and
+      article 69 of the constitution. The sitting was lifted to Friday
+      4 December at 10:00. No whole-text vote, CNRD second-stage vote or JORT
+      publication was reported by the close of research at 15:45 Tunis on
+      4 December; the legislative file still listed bill 2026/063 before the
+      plenary and the latest JORT issue was 115 of 1 December. This is an
+      additional-article vote, not an adoption of the finance bill.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      The Parliament, for the 13 of 61 adopted and the 101 filed, carried by TAP
+      in Nessma and by African Manager; Tunisie Numérique for the per-article
+      tallies of 14 adopted and 34 rejected; African Manager, Gnet with TAP and
+      La Presse for the Thursday evening sitting and the votes on articles 36,
+      40 and 19; Business News and WebManagerCenter with TAP for article 54 and
+      its scope.
+    reasoning: >-
+      The event is graded B and not A because no ARP summary of the 3 December
+      sitting, no minutes and no adopted text were retrieved: the blog feed's
+      newest entry at the read time was still the 2 December summary, post 9865.
+      The 13-of-61 and 101-filed figures come from a Parliament statement that
+      two outlets carry, one of them through TAP, so it is one origin and not
+      independent corroboration. The per-article tallies are a single outlet's
+      table, published before the Friday sitting and attributed only to "les
+      résultats communiqués". Its totals do not reconcile with the Parliament's:
+      it lists 14 adopted and 34 rejected, 48 votes, where the Parliament reports
+      13 adopted of 61. The difference between 13 and 14 is consistent with
+      article 54 being counted by Tunisie Numérique and omitted from African
+      Manager's list, but no source says so and the point is left open. The
+      tallies also vary by outlet on three articles: article 36 is 77-19-11 in
+      African Manager and Gnet and 77-10-19 in Tunisie Numérique; article 19 is
+      67-11-12 in La Presse and 68-11-17 in Tunisie Numérique; article 7 is
+      58-8-33 in Tunisie Numérique while La Presse describes the second morning
+      adoption as university and research contract staff at 57-33-8. The
+      Tunisie Numérique table is used for the article list because it is the only
+      source with a tally for each article, and its figures are presented as its
+      claims, not as the Assembly's record. The event does not decide whether
+      article 80 was voted, whether the morning's two adoptions are inside the
+      14, or whether every listed article was put to the vote on 3 December.
+    falsifiable_by: >-
+      The ARP's own summary or minutes of the 3 December sitting, giving the
+      additional articles and their tallies; the adopted text; an ARP communique
+      giving article 54's tally; a corrected count of 61 or 48 articles voted and
+      13 or 14 adopted; a record that the evening sitting did not take place; or
+      a source reconciling the 101 and 104 filed figures.
+    sources:
+      - arp-plenary-8075-2026-12-03
+      - arp-plenary-8076-2026-12-04
+      - arp-blog-feed-2026-12-04
+      - arp-bill-2026-063-stage-2026-12-04
+      - am-13-additional-articles-2026-12-04
+      - tn-additional-articles-detail-2026-12-04
+      - nessma-13-additional-articles-2026-12-04
+      - nessma-friday-40-remaining-2026-12-04
+      - gnet-evening-two-2026-12-04
+      - am-evening-justice-2026-12-04
+      - bn-article-54-2026-12-04
+      - wmc-article-54-58-60-2026-12-04
+      - lapresse-municipal-agents-2026-12-03
+      - tn-friday-live-2026-12-04
+      - tn-ipsi-rejected-2026-12-04
+      - jort-latest-2026-12-04
+      - rtci-plf-deadline-2026-11-30
+      - am-104-proposals-2026-12-03
+
+  - id: ev-maher-chaabane-confiscated-property-verdict-2026-12-03
+    date: "2026-12-03"
+    title_en: "Tunis court sentences Maher Chaabane to 17 years and 6 months over the purchase of a confiscated Hammamet palace"
+    title_fr: "Le tribunal de première instance de Tunis condamne Maher Chaâbane à 17 ans et 6 mois pour l'acquisition d'un palais confisqué à Hammamet"
+    title_ar: "الحكم بسجن ماهر شعبان 17 سنة و6 أشهر في قضية اقتناء قصر مصادر بالحمامات"
+    category: legal
+    subcategory: corruption-verdict
+    location: [gov-tunis]
+    actors: [maher-chaabane]
+    institutions: [judiciary]
+    causes: []
+    consequences: []
+    summary: >-
+      On the evening of Thursday 3 December 2026 the criminal chamber
+      specialised in financial-corruption cases at the Tunis Court of First
+      Instance sentenced the businessman Maher Chaabane to 17 years and six
+      months in prison and a fine of 100 million dinars, in a case concerning
+      his acquisition of a confiscated property at Hammamet in Nabeul
+      governorate - a palace that had belonged to Sakher El Materi, son-in-law
+      of the former president Zine El Abidine Ben Ali, and had been confiscated
+      in 2011 under a decree. Two other defendants, tried at liberty, were
+      sentenced to seven years each in the accounts that give a number; the
+      Mosaique FM text, reproduced by African Manager and followed by Direct
+      Info and Leconomiste Maghrebin, says several other defendants including
+      an expert received seven years without giving a number. The file, as the
+      verdict reports describe it, rests on two valuations: a first expertise
+      put the palace at 11 million dinars, a second at 3.9 million, one third
+      of that, and the second figure was retained as the starting price of the
+      auction; the gap raised suspicions that the second valuation had been
+      manipulated, and three experts were investigated. Tunisie Numerique
+      places the ruling in the evening of 3 December and describes it as
+      contradictory (in the accused's presence) and first instance; Business
+      News, the earliest account, rounds the term to 17 years. La Presse and
+      Tunisie Numerique say the judgment is open to appeal, and no appeal
+      filing was reported on 4 December. Al Chourouk gives the fine as more
+      than 100 million dinars and says it stands in place of confiscation. No
+      report read gives the legal counts, the case number or the names of the
+      co-defendants. This is a separate file from the 15-year public-bank
+      credit verdict of 26 November 2026.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      La Presse, Tunisie Numerique in French and Arabic, Business News and
+      Assabah News for the 17 years six months, the 3 December 2026 date, the
+      100 million dinar fine and the seven-year terms of two co-defendants at
+      liberty; Tunisie Numerique for the "evening of Thursday 3 December" and
+      the contradictory, first-instance character; Business News for the
+      rounding to 17 years and the earliest timestamp; Al Chourouk for the fine
+      as more than 100 million dinars standing in place of confiscation;
+      Mosaique FM in French and Arabic, African Manager, Direct Info,
+      Leconomiste Maghrebin, Tunis Now, Realites and Univers News for the
+      Hammamet palace of Sakher El Materi, the two valuations and the three
+      experts; Tunisie Telegraph for the explicit statement that the November
+      and December judgments are two separate files and for the clarification
+      that the 500 million dinars in the bank case was a global joint fine;
+      Business News's 18 February 2025 profile and Al Maghreb's 6 November 2023
+      item for the investigation's history; the lawyer Abderrazak Khlouli,
+      reported by Tun24 and Assarih on 10 November 2023, for the appointment of
+      the second panel of experts by the Ministry of State Property and the
+      committee managing confiscated property.
+    reasoning: >-
+      The event is graded B because the core - the chamber, the 17 years and
+      six months, the ruling on the evening of 3 December 2026 and the
+      Hammamet confiscated-property subject - is carried by at least four
+      separately written newsroom accounts: La Presse, Business News, Assabah
+      News, Al Chourouk and Tunisie Numerique. It does not reach A: no
+      judgment text, court communique, case number or hearing minute was
+      retrieved, and no TAP item was found. The count of outlets overstates
+      the number of witnesses: African Manager reproduces Mosaique FM's French
+      text word for word; Tunisie Tribune, Tunis Now, Realites, Univers News
+      and Hakaekonline are close rewrites of the same body; Direct Info and
+      Leconomiste Maghrebin follow it closely; Daily8 reproduces Babnet. The
+      100 million dinar fine is carried by La Presse, Tunisie Numerique in both
+      languages, Espace Manager, Assabah and Univers News, which is independent
+      support, while Al Chourouk alone writes "more than 100 million" and adds
+      that it stands in place of confiscation. The figure is nonetheless kept
+      as a disputed detail because the accounts differ in wording. Business
+      News's 17 years is read as rounding, not as a competing sentence: its
+      own headline and body frame the term as additional to the November
+      conviction, and every other account that gives months says six. The
+      verdict's separation from the 26 November credit case is explicit in
+      Tunisie Telegraph ("two first-instance judgments... in two separate
+      files"), Assabah's headline ("in a second case") and Business News ("17
+      years more"), and is consistent with the different subject matter, the
+      different co-defendants (experts and property intermediaries rather than
+      bank executives) and the different fine. The 32.5-year total published
+      by Tunisie Telegraph is arithmetic on the two sentences and is not
+      adopted as a legal cumulation. The property is identified as El Materi's
+      by the Mosaique FM / African Manager body, Direct Info, Leconomiste
+      Maghrebin and the Arabic outlets, and independently by Business News's
+      2025 profile; La Presse, Business News and Tunisie Numerique describe the
+      owner only as one of Ben Ali's brothers-in-law. El Materi is named in the
+      summary as the former owner and is not listed as an actor, because he is
+      not a defendant in this case and nothing read implicates him in the
+      acquisition.
+    falsifiable_by: >-
+      The judgment text, the case number, a court communique or a hearing
+      minute from the Tunis Court of First Instance would settle the sentence,
+      the fine and its structure, the counts, the number and identity of the
+      co-defendants and the property. A judgment giving 17 years rather than 17
+      years six months, or a fine of exactly rather than more than 100 million
+      dinars, would change the record. A court document placing the ruling on
+      another day would move the date. An appeal filing, or a later appellate
+      ruling, would change the statement that this is a first-instance judgment
+      open to appeal. A deed, auction record or confiscation file showing that
+      the property Chaabane bought was a different El Materi property, or was
+      bought at a price other than the 3.9 million starting price, would
+      correct the property account.
+    sources:
+      - am-chaabane-palais-verdict-2026-12-04
+      - mosaique-fr-chaabane-palais-verdict-2026-12-04
+      - mosaique-ar-chaabane-palais-verdict-2026-12-04
+      - lapresse-chaabane-palais-verdict-2026-12-04
+      - tn-fr-chaabane-palais-verdict-2026-12-04
+      - tn-ar-chaabane-palais-verdict-2026-12-04
+      - bn-chaabane-palais-verdict-2026-12-04
+      - assabah-chaabane-palais-verdict-2026-12-04
+      - chourouk-chaabane-palais-verdict-2026-12-04
+      - directinfo-chaabane-palais-verdict-2026-12-04
+      - espacemanager-chaabane-palais-verdict-2026-12-04
+      - leconomiste-chaabane-palais-verdict-2026-12-04
+      - tunisietelegraph-chaabane-two-verdicts-2026-12-04
+      - bn-chaabane-profile-2025-02-18
+      - almaghreb-chaabane-case-2023-11-06
+      - tun24-khlouli-palais-2023-11-10
+      - assarih-khlouli-palais-2023-11-10
+      - alain-chaabane-arrest-2023-10-27
+      - chourouk-chaabane-preview-2026-10-22
+    disputes:
+      - claim: "The fine is exactly 100 million dinars."
+        held_by: "La Presse, Tunisie Numerique, Espace Manager, Assabah News and Univers News"
+        source: lapresse-chaabane-palais-verdict-2026-12-04
+        assessment: >-
+          Adopted as the reported figure, with Al Chourouk's variant kept open.
+          Five accounts give 100 million dinars; Al Chourouk, the only one to
+          add that the sum stands in place of confiscation, writes "more than
+          100 million". No judgment text was retrieved, so the exact amount and
+          whether it is a fine or a confiscation-equivalent penalty are
+          unresolved.
+        status: open
+      - claim: "Two co-defendants were sentenced to seven years each."
+        held_by: "La Presse, Tunisie Numerique, Business News, Univers News and Daily8 (after Babnet)"
+        source: bn-chaabane-palais-verdict-2026-12-04
+        assessment: >-
+          Adopted as the numbered account, with the Mosaique FM wording kept
+          open. The Mosaique FM text reproduced by African Manager, and the
+          Direct Info and Leconomiste rewrites, say "several other accused...
+          among them an expert" and give no number. "Several" is compatible
+          with two but does not establish it, and no outlet names the
+          co-defendants. The number is therefore stated as the accounts that
+          give a number, not as certain.
+        status: open
+
+  - id: ev-labour-regularisation-100000-workers-2026-12-04
+    date: "2026-12-04"
+    title_en: "Social affairs minister reports more than 100,000 private-sector regularisations and a platform-work bill in consultation"
+    title_fr: "Le ministre des Affaires sociales annonce plus de 100 000 titularisations dans le secteur privé et un projet de loi sur les plateformes en consultation interministérielle"
+    title_ar: "وزير الشؤون الاجتماعية يعلن ترسيم أكثر من مئة ألف عامل في القطاع الخاص وإحالة مشروع قانون عمل المنصات الرقمية على الوزارات"
+    category: economic
+    subcategory: labour
+    location: [gov-tunis]
+    actors: [issam-lahmar]
+    institutions: []
+    causes: []
+    consequences: []
+    summary: >-
+      On Friday 4 December 2026 Issam Lahmar opened a national workshop on
+      decent work on digital platforms, datelined Tunis and organised by the
+      Ministry of Social Affairs with the International Labour Organization
+      under the project "Un dialogue social responsable et inclusif pour une
+      cohésion sociale pérenne en Tunisie"; no source read names the venue. In his opening address he said that
+      more than 100,000 private-sector workers had been "titularisés" after
+      field inspections enforcing law 2025-9 of 21 May 2025, and that the
+      ministry had processed 44,000 workers' files in ten months, alongside
+      inspection campaigns on the employment of persons with disabilities.
+      Titularisation under this law is not a discretionary appointment: article
+      8 makes workers employed through labour subcontracting "réputés
+      titularisés" with the beneficiary enterprise from the date the law entered
+      into force, and article 9 does the same for fixed-term contracts broken
+      between 6 March 2024 and entry into force where the relationship had
+      lasted four years or more. The total is cumulative and not new: Lahmar put
+      it at 92,000 on 11 November 2025 and at 102,000 on 5 November 2026, both
+      times at the ARP, and ministry officials put it at about 100,000 at a
+      committee hearing on 10 April 2026. The December statement therefore
+      restates a figure already above 100,000 a month earlier. No source read
+      reconciles the 44,000 files with the movement of the cumulative total,
+      defines what a file is, or dates the ten months. At the same workshop
+      Lahmar said the first version of a draft law on work in the digital
+      economy had been sent to the ministries for opinion, that he expected
+      their comments the following week, and that the text would then be
+      finalised, submitted to the Council of Ministers and sent into the
+      legislative circuit; he said it rests on a technical, legal and economic
+      study carried out with the ILO. No bill text, bill number, Council of
+      Ministers communiqué or JORT publication was found, and the same two draft
+      laws had been described as all but final in July 2026.
+    confidence: B
+    basis: reported
+    attributed_to: "Issam Lahmar, ministre des Affaires sociales"
+    reasoning: >-
+      The workshop, its date and the two announcements are reported by the state
+      agency TAP in two wire items timestamped 12:34 and 13:00 on 4 December
+      2026. African Manager and Jawhara FM carry the regularisation item;
+      African Manager, Assabah News and Mosaique FM carry the platform item. The
+      non-TAP outlets reproduce the wire, several of them explicitly "avec TAP",
+      so the press coverage is one origin rather than independent confirmation,
+      which is why the grade is B and not A on the press alone.
+      The counts are administrative claims: no ministry publication of the
+      inspection statistics was reachable, and no outlet read gives the number
+      of files, the number of workers, a sector breakdown or the period. The
+      legal mechanism is read directly from the gazette, so the definition of
+      titularisation does not depend on the minister. The comparison with the
+      earlier figures uses the same minister's statements at the ARP and the
+      April 2026 committee hearing, and is offered as a check on the claim's
+      novelty, not as a refutation of it. No actor or institution id is
+      invented: the Ministry of Social Affairs and the ILO have no institution
+      record in data/institutions.yaml, so institutions is empty and the
+      ministry is named in prose only.
+    falsifiable_by: >-
+      A ministry publication of the inspection statistics for law 2025-9, giving
+      files opened and closed, workers titularisés, sectors and the period
+      covered, would confirm or correct the three figures. The Arabic text of
+      JORT n° 61 of 23 May 2025 would confirm or correct articles 8, 9 and 10 as
+      read in the French translation for information. A Council of Ministers
+      communiqué, a bill number or a JORT publication would fix the
+      platform-work draft's stage and supersede the "consultation" description.
+      A workshop agenda, an ILO Tunisia news item or a report naming the venue
+      and the participants would correct the location and attendance recorded
+      here.
+    sources:
+      - tap-titularisation-2026-12-04
+      - tap-plateformes-2026-12-04
+      - africanmanager-titularisation-2026-12-04
+      - africanmanager-plateformes-2026-12-04
+      - jawhara-titularisation-2026-12-04
+      - assabah-plateformes-2026-12-04
+      - mosaique-plateformes-2026-12-04
+      - jort-2025-061-law-2025-9
+      - letemps-2025-11-11-92000
+      - lapresse-2026-04-11-100000
+      - letemps-2026-11-05-102000
+
+notes:
+  - >-
+    The count conflict, left open. The Parliament's statement, carried by TAP in
+    Nessma and by African Manager on 4 December, says 13 of the 61 additional
+    articles put to the vote were adopted, out of 101 filed. Tunisie Numérique's
+    table, published the same morning, says 14 adopted and 34 rejected, 48 votes
+    in all, numbered up to 60. The two accounts cannot both describe the same
+    set: 13 of 61 leaves 48 not adopted, where Tunisie Numérique lists only 34
+    rejected, and Tunisie Numérique's 14 of 48 is internally consistent at 34
+    rejected but covers 48 of the 61, not 61. Nessma's Friday piece adds a third
+    figure, 40 additional articles remaining, which does not follow from 61
+    minus 13 either. African Manager on 3 December,
+    quoting finance committee chair Maher Ketari through TAP, puts the number
+    filed at 104, not 101. No source read reconciles the 13/14, 61/48, 101/104 or
+    40 figures. The event carries the Parliament's 13 of 61 as the reported
+    headline and Tunisie Numérique's 14 as a per-article table, and does not pick
+    a true count. A future record should use the ARP summary or the adopted text
+    if either appears.
+
+  - >-
+    Article 54, the tax-penalty waiver and instalment scheme. Tunisie Numérique
+    records it as adopted on 3 December by 81 votes for, 3 abstentions and 11
+    against, "dans la version du ministère des Finances". Business News says the
+    Assembly adopted it after the Finance Ministry withdrew it, rewrote it and
+    changed it, and sets out the scope: waiver of control penalties,
+    late-collection penalties and pursuit costs on tax debts entered in the
+    receivers' accounts before 1 January 2027, on payment in full or under an
+    instalment plan with the first instalment paid by 30 June 2027; plans of up
+    to five years; a 1.25 per cent monthly penalty on late instalments; waiver of
+    50 per cent of the remaining administrative tax fines; and regularisation of
+    missing or corrective returns between 1 January and 30 September 2027.
+    WebManagerCenter with TAP carries the same scope. Article 54 is the clearest
+    candidate for the difference between the Parliament's 13 and Tunisie
+    Numérique's 14, because African Manager's list of thirteen adopted measures
+    does not mention it; but African Manager's list is introduced by "notamment"
+    and no source states that article 54 is the fourteenth, so this remains an
+    inference. The 81-3-11 tally is single-outlet: neither Business News nor
+    WebManagerCenter gives a count.
+
+  - >-
+    The Friday 4 December sitting, status at 15:45 Tunis. The ARP page for 4
+    December schedules a sitting at 10:00 to continue the article-by-article
+    vote and then vote the bill as a whole. Tunisie Numérique's live account,
+    published at 10:15 UTC and last modified at 13:40 UTC, 14:40 Tunis, says
+    Bouderbala opened the sitting with the finance minister present and that the
+    deputies were still voting the articles, with the whole text to come at a
+    later stage. Tunisie Numérique reported at 11:15 UTC, 12:15 Tunis, that the
+    Assembly rejected an additional article on recruiting IPSI journalism
+    graduates unemployed for more than ten years, by 34 against, 30 for and 17
+    abstentions. Nessma at 11:15 Tunis said 40 additional articles remained. No
+    source read reports a vote on the whole text, a transmission to the CNRD, a
+    CNRD second-stage vote or a JORT publication. The ARP blog feed at 15:15
+    Tunis still had no 3 or 4 December summary, and the legislative file at
+    15:10 Tunis still classed bill 2026/063 as before the plenary. The Friday
+    sitting may have continued after the read time; nothing here says it ended
+    without a vote.
+
+  - >-
+    JORT 116, not published at the read time. jort.tn's latest Journal Officiel
+    issue at 15:15 Tunis on 4 December was 115 of 1 December 2026, a 10-page
+    issue of 31 texts, all appointments and ministerial orders, with no finance
+    law. No issue 116 was listed. The direct pist.tn URLs for 2026 issue 116 in
+    the French and Arabic series both returned 404 again at 15:09 Tunis, and
+    iort.gov.tn returned no response. The JORT appears on Tuesdays and Fridays,
+    so a 116 could still be published later on 4 December; nothing read shows
+    one, and no finance law text was found in any issue. A publication would
+    carry the law's number and date, neither of which exists yet.
+
+  - >-
+    The 10 December deadline still stands, and the bill is not adopted. RTCI,
+    TeraFinances and other outlets read for the earlier PLF files state that
+    article 78 of the constitution requires adoption by 10 December 2026. No
+    source read on 4 December reports an extension, a postponement or a
+    constitutional ruling on the deadline, and the Assembly's own file still
+    classes the bill as before the plenary. The bill therefore remained
+    unadopted six days before the deadline at the close of research, with the
+    additional articles still being voted on Friday and the whole text, the CNRD
+    stage and promulgation all outstanding. No source read states what follows
+    if 10 December passes without adoption; that question is left open rather
+    than inferred.
+
+  - >-
+    DISTINCTION FROM 26 NOVEMBER 2026. This is a different file from
+    ev-maher-chaabane-verdict-2026-11-26. That event is the public-bank credit
+    case: 15 years and a fine reported as 500 million dinars, with former bank
+    executives and employees among the co-defendants, heard on 26 November and
+    ruled that evening. This event is the confiscated-property case: 17 years
+    six months and a 100 million dinar fine, with property experts and
+    intermediaries among the co-defendants, ruled on the evening of 3 December.
+    Tunisie Telegraph states the two judgments are "in two separate files"
+    (ملفين منفصلين); Assabah's headline calls this "a second case" (قضية
+    ثانية); Business News headlines it "17 years more". The two sentences are
+    not shown to be merged or confused, and the 32.5-year / 600-million total
+    in Tunisie Telegraph is that outlet's arithmetic, not a court-ordered
+    cumulative term. The parent should keep the two events separate and not
+    patch the November record with the December sentence.
+  - >-
+    PERSON RECORD. data/people.yaml id maher-chaabane is not wrong but is now
+    incomplete: its tagline says "sentenced to 15 years in the public-bank
+    credit case in November 2026" and its summary ends with the 26 November
+    sentence. Proposed patch for the merge pass, not made here: add to the
+    summary that on 3 December 2026 the same chamber sentenced him to 17 years
+    six months and a 100 million dinar fine in the confiscated-property case
+    over the Hammamet palace of Sakher El Materi, first instance and appealable,
+    and adjust the tagline to mention two November-December 2026 sentences
+    rather than one. No flag is raised because the existing text is accurate as
+    far as it goes.
+  - >-
+    VALUATION SEQUENCE. The first expertise is reported at 11 million dinars
+    (11 milliards in the Arabic unit "11 مليار مليم"), the second at 3.9
+    million dinars, retained as the auction starting price (mise à prix / سعر
+    افتتاحي للمزايدة). The Arabic reports write the second figure as "3
+    مليارات و900 ألف دينار", which without the millime unit would be 3.9
+    billion dinars; the French text, the auction context and the "one third"
+    formulation give 3.9 million, and the Arabic unit slip is recorded in the
+    Mosaique source note rather than resolved. Who ordered the valuations is
+    not established by the verdict reporting. The only account is the lawyer
+    Abderrazak Khlouli's press conference of 10 November 2023, reported by
+    Tun24 and Assarih: a first expert appointed by the confiscation commission
+    put the palace at 11 million, then three new experts appointed by the
+    Ministry of State Property and the committee managing confiscated property
+    produced the lower figure. That is a lawyer's claim, not a court finding,
+    and it is not adopted in the event.
+  - >-
+    PRICE AND RESALE. The verdict reports give the 3.9 million dinar auction
+    starting price but not the price Chaabane actually paid. The lawyer
+    Khlouli said 3 million dinars in November 2023; Business News's 18 February
+    2025 profile, citing the El Gorjani unit, said 4 million. On resale,
+    Business News says more than 24 million dinars less than two years later,
+    while Khlouli says more than 40 million, possibly 70 million, to a Gulf
+    businessman. These are attributed claims and are not used in the event.
+    No deed, auction record or confiscation file was retrieved.
+  - >-
+    CO-DEFENDANTS. The numbered accounts give two co-defendants at liberty,
+    seven years each; the Mosaique FM body says several, including an expert.
+    No outlet names them or gives their professions beyond "expert". The 2023
+    reporting says three forensic experts were arrested at the start of the
+    case, but nothing read establishes that those three are the co-defendants
+    sentenced on 3 December, or how many experts were eventually tried. An
+    expert among the convicted would be consistent with the case's subject
+    (the contested valuation), but the count and identities are open.
+  - >-
+    CHARGES AND PROCEDURE. No verdict report read gives the legal counts, the
+    case number or the judgment's reasoning. The case is described throughout
+    as "financial corruption" linked to the acquisition of confiscated
+    property, and the 2023 investigation reporting describes suspicions of
+    money laundering, tax evasion and exchange offences and of buying the
+    property below its real value (Al Chourouk, 22 October 2026; Al Maghreb, 6
+    November 2023). Those are the investigation's scope, not the counts of
+    conviction. The ruling was first instance, contradictory (in the accused's
+    presence) and appealable; no appeal filing was reported as of 4 December
+    2026, and Tunisie Numerique's Arabic item explicitly says the available
+    information did not cover an intention to appeal. Chaabane was in detention
+    on other sentences at the time.
+  - >-
+    PROPERTY IDENTIFICATION, OPEN POINT. The verdict reporting consistently
+    places the property at Hammamet in Nabeul governorate and calls it a
+    palace; the 2023 Arabic reporting sometimes calls it a house (منزل) and
+    the lawyer's account places it in the Gulf of Hammamet. La Presse,
+    Business News and Tunisie Numerique describe the owner only as one of Ben
+    Ali's "beaux-frères"; El Materi is his son-in-law (gendre), and the Arabic
+    reports use "أصهار" (in-laws), which covers both, so the French
+    brother-in-law wording is imprecise but the identification is not in
+    doubt where the outlets name him. No address, surface, cadastral reference
+    or deed was found. One conflict is recorded
+    and not resolved: a March 2018 Direct Info item, relaying Al-Jomhouria and
+    Webdo, said a Hammamet palace of El Materi had been sold to a famous
+    sportsman, while Webdo in August 2019 placed El Materi's 45-million-dinar,
+    138-room palace "Bayt El Khir" in Sidi Bou Saïd. The 2018 item may have
+    conflated two properties, and it gives no buyer, price or deed; it is not
+    used in the event. The purchase by Chaabane is placed around 2019-2020 by
+    the 2023 reporting ("since more than three years" as of November 2023), but
+    no precise date was found.
+  - >-
+    SOURCE INDEPENDENCE. African Manager is Mosaique FM's French text word for
+    word, as in the November case; Tunisie Tribune, Tunis Now, Realites,
+    Univers News and Hakaekonline reprint or lightly rewrite the same body;
+    Direct Info and Leconomiste Maghrebin follow it closely; Daily8 reproduces
+    Babnet. The independent witnesses on the core are La Presse, Business News,
+    Assabah News, Al Chourouk and Tunisie Numerique (whose French and Arabic
+    items are the same newsroom). Espace Manager adds an independently worded
+    short item carrying the 100 million fine. This is enough for B, not for A.
+  - >-
+    READ TIME. All pages were read on Friday 4 December 2026 between 14:30 and
+    15:15 Tunis (CET). tap.info.tn refused a direct search fetch; no TAP item
+    on this verdict was found through search or syndication, so TAP's judicial
+    copy could not be used.
+
+  - >-
+    Missing institution record (flag for a data editor): the Ministry of Social
+    Affairs has no id in data/institutions.yaml, though the file carries
+    ministry-defence, ministry-interior, ministry-religious-affairs,
+    ministry-finance, ministry-health and ministry-equipment-housing. A
+    ministry-social-affairs record would let this event and the law 2025-9
+    implementation be attached to the ministry that owns them. The ILO and
+    Itissalia Services are likewise absent; none of the three was invented
+    here.
+  - >-
+    The 44,000-files figure has no second origin. It appears in the TAP wire of
+    4 December 2026 and in every outlet that carried that wire (African Manager
+    in French, Jawhara FM in Arabic), and nowhere else in the sources searched.
+    Searches for an earlier statement of the same number, in French and Arabic,
+    returned nothing. It is a single ministerial claim, and the header sets out
+    why it does not reconcile with the cumulative series.
+  - >-
+    "Ten months" is undefined in every source read. The law was published on 23
+    May 2025, so ten months cannot be the whole implementation period by
+    December 2026. If the ten months are read as the last ten months, the
+    44,000 files overlap a period in which the cumulative total rose by about
+    10,000 (92,000 in November 2025 to 102,000 in November 2026). The ministry's
+    own figure is needed before any period can be recorded.
+  - >-
+    Public-sector implementation is a separate track and is not covered by the 4
+    December statement. Decree 2025-327 of 17 June 2025 bans subcontracting in
+    the public sector, requires more than one year of uninterrupted service for
+    integration, and dissolved Itissalia Services with its non-subcontracted
+    staff moved to the Office national de la poste. At the 10 April 2026 ARP
+    hearing, deputies raised unresolved cases in public establishments and the
+    ministry acknowledged them (Managers, 13 April 2026; Tunisie Numerique, 11
+    April 2026). The 100,000+ figure is described in every source as
+    private-sector.
+  - >-
+    No UGTT or UTICA statement on the 4 December figures was found. The union
+    and the employers' organisation both have records (ugtt, utica) that could
+    carry a reaction if one is published; nothing read attributes a position to
+    either on this announcement, and none is asserted.
+  - >-
+    The platform-work draft has no paper trail. No bill text, number, Council of
+    Ministers item or consultation document appeared in the press, gazette or
+    official-portal results searched. The earliest
+    public marker found is 20 July 2026, when Lahmar described the telework and
+    platform bills as about to be finalised; on 8 October 2026 the platform
+    study was still being completed. The 4 December stage - first version with
+    the ministries, comments expected the following week - is therefore the most
+    concrete point reached in the record, and it is still pre-legislative.
+  - >-
+    Read through a proxy: tap.info.tn and social.gov.tn both refuse this host.
+    TAP's two items were read through a text-extraction proxy on the TAP URLs;
+    the ministry site answers only a Zimbra webmail login. A later pass with a
+    rendered browser, or from a host the two sites accept, should confirm the
+    TAP body text, the venue and any attendee list, and check whether the
+    ministry published its own account of the workshop.
+
+  - >-
+    Monastir-Jinan. Monastir University and the Lebanese Jinan University
+    signed an academic cooperation agreement "recently" on the sidelines of the
+    58th Association of Arab Universities conference in the UAE. No date, term,
+    amount or text; the agreement cannot be dated from the report. Note only.
+
+  - >-
+    Algeria hydrocarbons. Equipment and housing minister Salah Zouari, standing
+    in for the industry and energy portfolio, met Algerian hydrocarbons
+    minister Mohamed Arkab in Algiers on Thursday 3 December with the STEG,
+    Sonatrach and Naftal CEOs, on petroleum-product and gas supply, joint
+    investment and energy integration. No signed instrument, amount or
+    timetable. Note only.
+
+  - >-
+    Scientific diplomacy. Higher education minister Mondher Belaid met his
+    South African, Ugandan and Tanzanian counterparts on the sidelines of the
+    first African congress on scientific diplomacy and the South African
+    science forum; Tanzania agreed to set up a formal cooperation framework.
+    No signed instrument. Note only.
+
+  - >-
+    PIHOS. A working session at the agriculture ministry, chaired by the water
+    secretary of state, reviewed the EBRD-financed oasis hydraulic project:
+    deep wells over 2,000 metres, irrigation networks and water coolers in
+    Gabes, Gafsa, Tozeur and Kebili; additional credits are needed for the
+    remaining contracts. No date or amount. Note only.
+
+  - >-
+    Valeo Chbedda. Valeo inaugurated its new industrial site at Chbedda, Ben
+    Arous, on 3 December: about 10 hectares, 20,000 square metres built, 1,500
+    employees, its fourth Tunisian site, for telematics control units, UWB
+    smart keys and electronic cards, with a clean room and a qualification
+    laboratory. Economy and planning minister Samir Abdelhafidh, Valeo CEO
+    Christophe Perillat and French ambassador Anne Gueguen attended. Valeo has
+    no company record in data/companies.yaml, so this is a note and a graph
+    worklist, not an event.
+
+  - >-
+    NO CHANGE, already covered or outside the graph: the 2027 salary increase
+    explainer (three tranches under the 2026 finance law: 90-120 dinars public,
+    5 per cent private under collective agreements); ICF's 2025 and first-half
+    2026 results; the SFBT/OTH/Poulina market recap; the CNAM pharmacy payment
+    delays; Zenith's appointment of Tunisian counsel for an amicable settlement
+    (the existing ICSID suspension event covers the dispute); Echaab's
+    rejection of the 2027 finance bill; the Bizerte road works; the Kairouan
+    12 million dinar hydraulic, forest and road projects; the China-Africa
+    Development Fund exploratory visit; the Greece-Tunisia Nafti meeting; the
+    producer-to-consumer outlets; the Sousse economic-control visits; olive-oil
+    prices and the Kef AOC; citrus production; the Carthage Cement emissions
+    analysis; the banking-governance opinion; the World Bank growth/employment
+    analysis; the drug-network dismantling; the Sabratha death; the Sousse
+    murder; the prizes and robotics items; sport, weather, culture and foreign
+    news.

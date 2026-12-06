@@ -1,0 +1,1910 @@
+# daily-2026-12-05: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-04T13:51:00Z (the newest feed item of the 2026-12-04
+#   run, still at needs-approval and not merged) to 2026-12-05T12:30:13Z (the
+#   newest item after this run's `npm run feed` in full mode, 15:0x local).
+#   50 items were screened: African Manager 32, Kapitalis 14, Nawaat 2,
+#   Inkyfada 1, Al Jazeera 1; French 48, Arabic 1, English 1. The last-run.json
+#   copied in was the stale 2026-12-02 file; novelty is computed from item
+#   timestamps and the previous report.
+# Sources used: `npm run feed` in full mode at 2026-12-05 15:0x local, exit 0,
+#   1,200 items at the cap, +17 new (African Manager 6, Kapitalis 4, Inkyfada 7),
+#   433 KB, languages fr 1,171, ar 22, en 7. Pages read at source are listed in
+#   the sources section and in docs/ops/daily-2026-12-05.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: plf, chebbi, pasteur, taysir. At most 4 live. All four children
+#   returned before the gate and their findings are folded here; the taysir
+#   child found the BVMT avis de la Bourse and the CMF-registered reference
+#   document, which support a grade A event and the new institution and company
+#   records.
+# Cutoff: time.cutoff is 2026-12-03. The 4-5 December records would advance it
+#   to the coverage date 2026-12-05 at merge, with scripts/parameters.ts and
+#   scripts/test-parameters.ts. No cutoff move is made at gate 1.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plenary-8076-2026-12-04
+    title: >-
+      جلسة عامة مشتركة يوم الجمعة 4 ديسمبر 2026 لمواصلة تصويت أعضاء مجلس نواب
+      الشعب، في مرحلة أولى، على فصول مشروع قانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-04"
+    url: https://www.arp.tn/reunion/details/8076
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تستأنف الجلسة العامة المشتركة أشغالها يوم الجمعة 4 ديسمبر 2026 بداية من
+      الساعة العاشرة (10:00) صباحا لمواصلة تصويت أعضاء مجلس نواب الشعب، في مرحلة
+      أولى، على فصول مشروع قانون المالية لسنة 2027 فصلا فصلا والتصويت على
+      المشروع برمته.
+    note: >-
+      The Assembly's own page for the sitting, read on 5 December 2026. It records
+      a public budget sitting in the plenary hall on bill 2026/063, its date field
+      reading 2026-12-04 09:00:00 with 10:00 beside it, and an agenda that is only
+      "continue the first-stage vote of ARP members on the articles one by one and
+      vote on the bill as a whole". It carries no attendance, no count and no
+      result, and no minutes or communique were attached when read.
+
+  - id: arp-plf-2027-project-4328-2026-12-05
+    title: مشروع قانون عدد 063/ 2026 يتعلّق بقانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-05"
+    url: https://www.arp.tn/loi/project/4328
+    tier: 2
+    lang: ar
+    excerpt: >-
+      المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة
+    note: >-
+      The Assembly's legislative file for the bill, read on 5 December 2026 at
+      about 15:00 Tunis. The page has no publication date; the date here is the
+      read date. Under the first-reading plenary tab it lists five sittings, 30
+      November, 1, 2, 3 and 4 December 2026, the last of them the 4 December
+      sitting 8076. The stage field still classes the bill among the bills before
+      the plenary, not as adopted, and the file records no transmission to the
+      CNRD or to the president. It is a live status field, not a vote record, and
+      it had not been updated after the adoption.
+
+  - id: arp-blog-feed-2026-12-05
+    title: مدونة مجلس نواب الشعب (Atom feed)
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-05"
+    url: https://www.arp.tn/blog/1/feed
+    tier: 2
+    lang: ar
+    excerpt: >-
+      ملخّص فعاليّات الجلسة العامة المشتركة ليوم الاربعاء 02 ديسمبر 2026 (مواصلة
+      التصويت على أحكام مشروع قانون المالية لسنة 2027، في مرحلة أولى، من قبل
+      أعضاء مجلس نواب الشعب)
+    note: >-
+      Read on 5 December 2026. The feed's last build date is 2026-12-02T18:41:32Z
+      and its newest entry is the summary of the 2 December sitting (post 9865).
+      There is no summary for 3 or 4 December, so the Assembly had published no
+      account of the adoption on its blog when this file was written. This is a
+      negative check, used only to explain why the grade is not A.
+
+  - id: tap-plf-2027-adoption-2026-12-04
+    title: Le Parlement adopte le projet de loi de finances 2027 dans son intégralité
+    publisher: وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-12-04"
+    url: https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20878797-le-parlement-adopte
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Le Parlement a adopté vendredi soir le projet de loi de finances (PLF) pour
+      2027 dans son intégralité, avec 83 voix pour, 27 contre et cinq abstentions.
+    note: >-
+      The state agency's adoption dispatch, dated 4 December 2026. tap.info.tn
+      refused direct fetches from this host, so the text was read in full in
+      African Manager's reproduction of 5 December 2026
+      (africanmanager.com/le-parlement-adopte-le-projet-de-loi-de-finances-2027-dans-son-integralite/),
+      which carries no byline and reproduces the agency dispatch. It gives the
+      whole-text count; 80 committee articles with 68 adopted as drafted, 8
+      amended and 4 rejected; 101 deputies' proposals with 22 adopted, 53 rejected
+      and 26 withdrawn; and 9 finance ministry articles with 7 adopted. It also
+      carries Brahim Bouderbala's closing bilan. It gives no hour for the vote.
+
+  - id: mosaique-arp-adoption-2026-12-04
+    title: L’ARP adopte le projet de loi de finances 2027
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539301/l-arp-adopte-le-projet-de-loi-de-finances-2027
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, ce vendredi
+      4 décembre 2026, le projet de loi de finances 2027 dans son intégralité,
+      avec 83 voix pour, 27 contre et cinq abstentions.
+    note: >-
+      Read in full. Filed at 21:30 Tunis on 4 December, the earliest report of the
+      result found in this run, so the vote had concluded by then. Confirms the
+      count and the budget figures: 82.4 billion dinars global, spending 68.895
+      billion, revenue 54.280 billion, deficit 14.615 billion, payroll 27.349
+      billion, subsidies 11.846 billion, development spending 12.530 billion and
+      financing need 28.122 billion. No hour for the vote.
+
+  - id: tn-arp-adoption-2026-12-04
+    title: "Tunisie : le Parlement adopte définitivement le projet de loi de finances 2027"
+    publisher: Tunisie Numérique
+    date: "2026-12-04"
+    url: https://www.tunisienumerique.com/tunisie-le-parlement-adopte-definitivement-le-projet-de-loi-de-finances-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, vendredi soir, dans
+      son intégralité, le projet de loi de finances pour l’année 2027, avec 83 voix
+      pour, 5 abstentions et 27 voix contre.
+    note: >-
+      Read in full, bylined hamza ben khelifa, 4 December 2026. Confirms the count
+      and adds the breakdown: 80 articles from the two finance committees, 68
+      adopted as drafted, 8 amended and 4 rejected; 101 additional proposals, 22
+      retained and 53 rejected, with 26 withdrawn; 9 finance ministry articles, 7
+      adopted and two rejected. It also carries Bouderbala's bilan of 23 joint
+      committee meetings over more than 90 hours, 34 joint meetings of the other
+      standing committees with 31 hearings, 16 joint plenary sittings, 1,538 ARP
+      interventions and 706 CNRD interventions, and five days and about 28 hours
+      of plenary work.
+
+  - id: webdo-arp-adoption-2026-12-04
+    title: "Loi de finances 2027 : L’ARP adopte l’ensemble du projet par 83 voix"
+    publisher: Webdo
+    date: "2026-12-04"
+    url: https://www.webdo.tn/fr/actualite/national/loi-de-finances-2027-larp-adopte-lensemble-du-projet-par-83-voix/408188/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, vendredi
+      4 décembre 2026 au soir, l’ensemble du projet de loi de finances pour
+      l’exercice 2027 dans sa version amendée, par 83 voix pour, 27 contre et cinq
+      abstentions.
+    note: >-
+      Read in full, filed Saturday 5 December 2026 at 06:20. It attributes the
+      article figures to "le bilan officiel publié vendredi soir par l'ARP", the
+      clearest statement found that the Assembly issued its own tally, though that
+      document could not be located on the Assembly's site. It gives the
+      social-security additional article as adopted by 72 votes for, 17 against
+      and 8 abstentions, and lists proposals rejected: a tax on the entry of
+      foreign nationals (44 against, 24 for, 11 abstentions), replacing banknotes
+      (4 for, 68 against, 9 abstentions), removing the olive-oil tax, and direct
+      aid to citizens for photovoltaic self-consumption or electricity storage.
+
+  - id: nessma-tap-100-articles-2026-12-04
+    title: "Projet de loi de finances 2027 : 100 articles après son adoption"
+    publisher: نسمة (Nessma TV), مع وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-12-04"
+    url: https://www.nessma.tv/fr/nationale/actu/projet-de-loi-de-finances-2027-100-articles-apres-son-adoption/607370
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de la commission des finances et du budget à l’ARP, Maher
+      Kettari, a indiqué que le projet de loi de finances pour l’année 2027
+      comporte 100 articles, à l’issue de l’achèvement par la plénière du vote sur
+      ses dispositions et son adoption dans sa globalité, vendredi soir, avec
+      83 voix pour, 5 abstentions et 27 voix contre.
+    note: >-
+      Read in full, filed 4 December 2026 at 23:13 and credited to TAP. The
+      committee chair's declaration to the agency: 100 articles; the committee's
+      administrative services classifying, ordering and preparing the final
+      version for transmission to the CNRD; 80 committee articles, 68 as drafted,
+      8 amended, 4 rejected; 101 proposals, 22 adopted, 53 rejected, 26 withdrawn.
+      It does not repeat the ministry's nine articles.
+
+  - id: djeridfm-ketari-100-2026-12-04
+    title: "ماهر الكتاري: 100 فصل في مشروع قانون المالية بعد المصادقة"
+    publisher: إذاعة الجريد أف أم (Djerid FM)
+    date: "2026-12-04"
+    url: https://djeridfm.com/ماهر-الكتاري-100-فصل-في/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      صادق مجلس نواب الشعب، مساء اليوم الجمعة، على مشروع قانون المالية لسنة 2027
+      برمّته، بأغلبية 83 صوتا موافقا، مقابل 27 صوتا رافضا و5 أصوات محتفظة، وفق ما
+      أفاد به رئيس لجنة المالية والميزانية ماهر الكتاري في تصريح لوكالة تونس
+      إفريقيا للأنباء.
+    note: >-
+      Read in full, filed 4 December 2026. An Arabic rendering of the same TAP
+      declaration, useful because it gives the count in the for/against/abstain
+      order and states that the administrative services are preparing the final
+      text for the CNRD's second stage. Same 80, 101 and 100 figures.
+
+  - id: nessma-tap-additional-articles-2026-12-04
+    title: "مشروع قانون المالية 2027: المصادقة على 21 مقترح فصل إضافي من مجموع 101 مقترح تقدم بها النواب"
+    publisher: نسمة (Nessma TV), مع وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-12-04"
+    url: https://www.nessma.tv/ar/amp/أخبار-وطنية/actu/مشروع-قانون-المالية-2027-المصادقة-على-21-مقترح-فصل-إضافي-من-مجموع-101-مقترح-تقدم-بها-النواب/607246
+    tier: 3
+    lang: ar
+    excerpt: >-
+      نهت الجلسة العامة المشتركة لمجلس نواب الشعب والمجلس الوطني للجهات والأقاليم،
+      المخصصة للنظر في مشروع قانون المالية لسنة 2027، مساء اليوم الجمعة، التصويت
+      على مقترحات الفصول الإضافية الـ101 التي تقدم بها أعضاء مجلس نواب الشعب، حيث
+      حظي 21 مقترحا بالموافقة، مقابل رفض أو سحب 80 مقترحا.
+    note: >-
+      Read in full, filed 4 December 2026 at 17:21, before the whole-text vote. It
+      gives the intermediate tally of 21 adopted and 80 rejected or withdrawn, and
+      reports three articles adopted in the evening sitting: regularisation of
+      contract staff of the youth and sports ministry with more than ten years'
+      service; VAT suspension on donations to sports associations; and the solar
+      article, reducing customs duty on imported collectors from 20 to 10 per
+      cent. The 21 figure is superseded within hours by the final 22, and this
+      file uses the final count.
+
+  - id: leconomiste-100-articles-2026-12-05
+    title: "Loi de finances 2027 : 100 articles dans la version adoptée par l’ARP"
+    publisher: L’Économiste Maghrébin
+    date: "2026-12-05"
+    url: https://www.leconomistemaghrebin.com/2026/12/05/loi-de-finances-2027-100-articles-dans-la-version-adoptee-par-larp/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, vendredi soir, le
+      projet de loi de finances pour l’année 2027 dans son intégralité, avec
+      83 voix pour, 5 abstentions et 27 voix contre. Le texte comprend au total
+      100 articles, a indiqué le président de la Commission des finances et du
+      budget, Maher Ketari.
+    note: >-
+      Read in full, bylined Dorsaf Selmi, filed 5 December 2026 at 10:49. An
+      independent write-up of the same TAP declaration, confirming the count, the
+      100 articles, the 80 committee articles with 68 as drafted, 8 amended and
+      4 rejected, the 101 proposals with 22 adopted, 53 rejected and 26 withdrawn,
+      and the transmission to the CNRD after the committee's administrative
+      services finish classifying and ordering the articles. It does not carry the
+      finance ministry's nine articles.
+
+  - id: africanmanager-article-83-2026-12-05
+    title: >-
+      Adoption de l’article additionnel n° 83 réduisant à 10 % les droits de
+      douane sur les panneaux solaires
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/adoption-de-larticle-additionnel-n-83-reduisant-a-10-les-droits-de-douane-sur-les-panneaux-solaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Cet article vise à réduire à 10 %, contre 20 % auparavant, le taux des droits
+      de douane applicables à l’importation des panneaux solaires relevant de la
+      position tarifaire douanière n° 8541. ... L’article a été adopté par 55 voix
+      pour, contre 37 voix et 12 abstentions.
+    note: >-
+      Read in full, 5 December 2026. Gives the rate change, the tariff heading, the
+      abrogation of the first paragraph of article 62 of the 2026 finance law, the
+      retention of the reduced 7 per cent VAT rate, the fact that the article had
+      been rejected in committee and was re-presented by the finance ministry in
+      an amended version after the author withdrew the original, and the
+      no-debate procedure. The count is the only one carried here.
+
+  - id: businessnews-article-83-2026-12-04
+    title: "Panneaux solaires : l’ARP adopte une réduction des droits de douane à 10%"
+    publisher: Business News
+    date: "2026-12-04"
+    url: https://businessnews.com.tn/2026/12/04/panneaux-solaires-larp-adopte-une-reduction-des-droits-de-douane-a-10/1432219/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La disposition prévoit de fixer à 10% le taux des droits de douane exigibles
+      à l’importation des panneaux solaires relevant de la position tarifaire
+      n°8541 de la nomenclature douanière, contre 20% dans le précédent régime
+      préférentiel. ... L’article additionnel a recueilli 55 voix pour, 37 contre
+      et douze abstentions.
+    note: >-
+      Read in full, bylined Myriam Ben Zineb, filed 4 December 2026 at 18:40 and
+      updated at 18:48, so the solar vote happened before 18:48. Confirms the rate,
+      the heading, the 7 per cent VAT restoration and the 55-37-12 count. Adds the
+      background: the joint committees rejected articles 49 and 50 on 23 November
+      2026, article 49 exempting storage batteries from customs duty and VAT and
+      article 50 cutting the duty on imported solar collectors from 30 to 10 per
+      cent. It states that the adopted article does not settle the tax regime for
+      storage batteries, which remains distinct.
+
+  - id: africanmanager-social-funds-2026-12-05
+    title: Mesures pour renforcer les ressources des caisses sociales
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/mesures-pour-renforcer-les-ressources-des-caisses-sociales/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, lors d’une séance
+      plénière tenue, vendredi soir, au Palais du Bardo ... un article additionnel
+      visant à renforcer les ressources du compte dédié à la diversification des
+      sources de financement de la sécurité sociale.
+    note: >-
+      Read in full, 5 December 2026. The fullest account of the measure: revision
+      of the consumption tax on tariff positions 22.03, 22.04 and 22.08 with the
+      proceeds assigned to the social-security financing diversification account;
+      the duty on games and competitions raised from 40 to 60 per cent; 60 per cent
+      of foreign-travel tax receipts assigned to the same account; amendment of
+      article 96 bis (article 13 bis of the VAT code) to add sports associations to
+      the bodies whose international-cooperation donations are VAT-suspended, up to
+      the donation; amendment of article 32 on recovering state claims from
+      insurance companies; amendment of article 77 on regularising customs
+      offences, with full exemption or reduced fines for cases with customs
+      reports or court decisions before 1 December 2026; amendment of article 58 on
+      confidential procurement for public bodies under defence, interior and
+      finance; and an additional article easing settlements in criminal tax
+      offences. It reports the minister saying the original had been re-submitted
+      after committee rejection, that the travel-tax increase was dropped, and that
+      pensions risked not being paid in June or July 2027 without extra resources.
+
+  - id: mosaique-social-funds-2026-12-04
+    title: "Loi de finances: un article adopté pour soutenir les caisses sociales"
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539308/loi-de-finances-un-article-adopte-pour-soutenir-les-caisses-sociales
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Assemblée des représentants du peuple (ARP) a adopté, vendredi soir au
+      Palais du Bardo, un article additionnel au projet de loi de finances 2027
+      visant à renforcer les ressources du compte dédié à la diversification des
+      sources de financement de la sécurité sociale.
+    note: >-
+      Read in full, filed 4 December 2026 at 23:36. Independently of African
+      Manager it carries the same detail: 22.03, 22.04 and 22.08; games duty 40 to
+      60 per cent; 60 per cent of the travel tax; article 96 bis on sports
+      associations; article 32 on insurance claims; article 77 with the
+      1 December 2026 cut-off; article 58; and the additional article on criminal
+      tax settlements. Two outlets, one wording, so the possibility of a shared
+      agency origin cannot be excluded.
+
+  - id: africanmanager-cnrd-begins-2026-12-05
+    title: Le CNRD entame l’examen et le vote des dispositions du PLF 2027
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/le-cnrd-entame-lexamen-et-le-vote-des-dispositions-du-plf-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Conseil National des Régions et des Districts (CNRD) a entamé, samedi,
+      lors d’une séance plénière conjointe, tenue au Palais du Bardo, l’examen et le
+      vote des dispositions du projet de la Loi de Finances pour l’année 2027
+      (PLF 2027), et ce, suite à l’adoption, vendredi, de ce texte, par
+      l’Assemblée des Représentants du Peuple (ARP), dans son intégralité, avec
+      83 voix pour, 5 abstentions et 27 voix contre.
+    note: >-
+      Read in full, 5 December 2026. Establishes the sequence and the CNRD stage:
+      the Council began examination and vote on Saturday at the Bardo, after the
+      ARP adopted the text on Friday with 83 for, 5 abstentions and 27 against. It
+      reports Imed Derbali's opening speech, which is about the 2026-2030
+      development plan and social policy, and carries no result, no count and no
+      adjournment.
+
+  - id: mosaique-cnrd-begins-2026-12-05
+    title: "Loi de finances 2027 : le Conseil des régions entame l’examen du projet"
+    publisher: Mosaique FM
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539349/loi-de-finances-2027-le-conseil-des-regions-entame-lexamen-du-projet
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les membres du Conseil national des régions et des districts ont entamé, ce
+      samedi 5 décembre 2026, au palais du Bardo, l’examen et le vote des
+      dispositions du projet de loi de finances pour l’année 2027, lors d’une
+      séance plénière, sous la houlette du président du Conseil, Imed Derbali, en
+      présence de la ministre des Finances, Mechket Slama Khaldi.
+    note: >-
+      Read in full, filed 5 December 2026 at 13:30 Tunis. Confirms the date, the
+      place, the presiding officer and the finance minister's presence, and
+      restates the ARP adoption of Friday 4 December with 83 for, 27 against and
+      five abstentions. It gives no adoption and no closing time, so the Council
+      was still sitting when filed.
+
+  - id: babnet-cnrd-begins-2026-12-05
+    title: >-
+      نواب المجلس الوطني للجهات والأقاليم يشرعون في مناقشة أحكام مشروع قانون
+      المالية لسنة 2027 والتصويت عليها
+    publisher: Babnet
+    date: "2026-12-05"
+    url: https://www.babnet.net/cadredetail-341102.asp
+    tier: 4
+    lang: ar
+    excerpt: >-
+      شرع نواب المجلس الوطني للجهات والأقاليم، اليوم السبت، خلال جلسة عامة مشتركة
+      بقصر باردو، في مناقشة أحكام مشروع قانون المالية لسنة 2027 والتصويت عليها.
+    note: >-
+      Read on 5 December 2026, filed at 14:01 Tunis. An Arabic account of the same
+      opening, and it repeats the ARP figures of 83 for, 5 abstentions and 27
+      against. It reports the CNRD still in debate, with no adoption.
+
+  - id: jort-116-2026-12-04
+    title: Journal Officiel de la République Tunisienne, n° 116 du 4 décembre 2026
+    publisher: Journal Officiel de la République Tunisienne (JORT)
+    date: "2026-12-04"
+    url: https://jort.tn/view/journal-officiel/fr/2026/116/
+    tier: 1
+    lang: fr
+    excerpt: >-
+      Journal Officiel n° 116 du 4 décembre 2026. 25 pages, 50 textes. Décret
+      n° 2026-297 du 2 décembre 2026 portant expropriation pour cause d'utilité
+      publique ... Décision de l'Instance supérieure indépendante pour les
+      élections n° 2026-16 du 2 décembre 2026 ...
+    note: >-
+      The issue was read through jort.tn, an independent archive that reproduces
+      the official issue and reports it as published on 4 December 2026, 25 pages
+      and 50 texts.
+      Its summary contains ministerial arrêtés (agriculture, interior, finance,
+      health, industry, education, higher education, employment), decree 2026-297
+      on expropriation for the Jendouba regional road, ISIE decision 2026-16 on the
+      rotation of regional councils, and the central bank's ten-day statement.
+      There is no finance law and no decree or arrêté connected with the 2027
+      finance bill. The pist.tn path given in the brief,
+      https://www.pist.tn/jort/2026/2026F/Jo1162026.pdf, returns 404.
+
+  - id: nawaat-chebbi-rally-2026-12-04
+    title: "لقاء تضامني للمطالبة بالافراج عن أحمد نجيب الشابي"
+    publisher: Nawaat
+    date: "2026-12-04"
+    url: https://nawaat.org/2026/12/04/%d9%84%d9%82%d8%a7%d8%a1-%d8%aa%d8%b6%d8%a7%d9%85%d9%86%d9%8a-%d9%84%d9%84%d9%85%d8%b7%d8%a7%d9%84%d8%a8%d8%a9-%d8%a8%d8%a7%d9%84%d8%a7%d9%81%d8%b1%d8%a7%d8%ac-%d8%b9%d9%86-%d8%a3%d8%ad%d9%85%d8%af/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      بعد مرور سنة على إيقاف أحمد نجيب الشابي، بعد حكم استئنافي يقضي بسجنه 12
+      عاما فيما يُعرف بقضية التآمر، نظمت لجنة مساندة الشابي وعائلته تظاهرة
+      تضامنية بفضاء الريو للتذكير بعبثيّة القضية التي حوكم فيها عشرات المعارضين
+      لاستبداد قيس سعيد. وطالب الحضور بإطلاق سراح الشابي وكل سجناء الرأي، وكان
+      اللقاء مناسبة للتذكير بمسيرة الشابي الممتدة لعقود من الزمن، وللدعوة إلى
+      وحدة القوى السياسية ورفض الاستسلام للظلم والرداءة.
+    note: >-
+      Published 4 December 2026; the earlier feed load gave 21:26 UTC and the
+      reloaded feed no longer carries the item, so the URL was checked directly.
+      A short video report by Nawaat's own team, read in full. It gives the
+      anniversary, the twelve-year appeal sentence, the organisers (Chebbi's
+      support committee and
+      his family), the venue (Espace Rio), and the demands (release of Chebbi and
+      all prisoners of conscience). It gives no attendance figure, no speaker
+      names, no time of day and no title for the event. Its own tags are
+      politics and rights.
+
+  - id: bn-chebbi-anniversary-2026-12-04
+    title: "Un an après l'incarcération de Néjib Chebbi, ses soutiens pointent le coût politique de la répression"
+    publisher: Business News
+    date: "2026-12-04"
+    url: https://businessnews.com.tn/2026/12/04/un-an-apres-lincarceration-de-nejib-chebbi-ses-soutiens-pointent-le-cout-politique-de-la-repression/1432248/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      À travers une rencontre intitulée « Le coût de l'injustice », organisée
+      vendredi 4 décembre 2026 à la salle Le Rio, à Tunis, ils entendent remettre
+      sur la table la situation politique du pays et interroger les conséquences
+      de la répression sur les libertés, les institutions et le quotidien des
+      Tunisiens. Cette rencontre réunit des experts, des juristes et des
+      militants, avec des témoignages à l'appui.
+    note: >-
+      Published 4 December 2026 at 21:34 Tunis, by Sarra Hlaoui. The page is
+      labelled "Article réservé aux abonnés", but the full text was readable in
+      the fetched page. It gives the event title ("Le coût de l'injustice"), the
+      venue (salle Le Rio, Tunis), the date (Friday 4 December 2026), the
+      organisers as "ses soutiens" and "les organisateurs", the format (experts,
+      jurists and activists, with testimonies), and the demands (release of
+      Chebbi and of all political detainees and prisoners of conscience). It
+      gives no attendance figure and names no speakers. It restates the arrest
+      date (4 December 2025) and the twelve-year appeal sentence, which the graph
+      already carries.
+
+  - id: alaraby-chebbi-anniversary-2026-12-04
+    title: "سنة على اعتقال الشابي والهمامي: النهضة تدين اعتقال الرموز السياسية في تونس"
+    publisher: Al-Araby Al-Jadeed (The New Arab)
+    date: "2026-12-04"
+    url: https://www.alaraby.co.uk/politics/%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%A7%D8%A8%D9%8A-%D9%88%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9-%D8%AA%D9%86%D8%AF%D9%91%D8%AF-%D8%A8%D8%A7%D9%84%D9%82%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%81%D9%8A-%D8%AA%D9%88%D9%86%D8%B3
+    tier: 3
+    lang: ar
+    excerpt: >-
+      ندّدت حركة النهضة، في بيان لها اليوم الجمعة، بمواصلة اعتقال الرموز
+      السياسية في تونس، مشيرة إلى أن هذه الفترة تتزامن مع مرور سنة على اعتقال
+      رمزين عُرفا بتاريخهما النضالي، هما رئيس جبهة الخلاص الوطني أحمد نجيب
+      الشابي، والمحامي والناشط الحقوقي العياشي الهمامي.
+    note: >-
+      Background check, not cited in the event record. An anniversary item built
+      on an Ennahda statement; it confirms the arrest date and the twelve-year
+      sentence and covers the one-year anniversary, but it does not report the
+      Rio meeting. Its photo caption is from a demonstration on 5 September 2026.
+      It is not a witness to the rally.
+
+  - id: tap-tb-transfer-2026-12-04
+    title: "Transfer of tuberculosis vaccine production technology to Institut Pasteur of Tunis"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-04"
+    url: https://www.tap.info.tn/en/Portal-Society/20878529-transfer-of
+    tier: 3
+    lang: en
+    excerpt: >-
+      TUNIS, Dec. 4, 2026 (TAP) - Tunisia and the International Vaccine
+      Institute (IVI) agreed to transfer the technology for the production of
+      the tuberculosis vaccine to the Institut Pasteur of Tunis. This agreement
+      will strengthen the institute's...
+    note: >-
+      State news agency, dateline 04/12/2026 20:50. Read at source; the article
+      body sits behind a sign-in prompt and only the headline and the opening
+      paragraph are served to an anonymous request, so TAP is used for the fact
+      and time of the announcement, not for its detail. It calls the instrument
+      an agreement ("agreed to transfer"), names no signatory and gives no text.
+
+  - id: africanmanager-tb-transfer-2026-12-05
+    title: "Transfert à l'Institut Pasteur de Tunis de la technologie de production du vaccin contre la tuberculose"
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/transfert-a-linstitut-pasteur-de-tunis-de-la-technologie-de-production-du-vaccin-contre-la-tuberculose/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et l'Institut international des vaccins (IVI) ont convenu de
+      transférer à l'Institut Pasteur de Tunis la technologie de production du
+      vaccin contre la tuberculose. Cet accord permettra de renforcer les
+      capacités de l'institut en matière de fabrication de ce vaccin et de
+      favoriser son exportation vers les marchés africains, a indiqué le
+      ministère de la Santé dans un communiqué publié vendredi.
+    note: >-
+      Starting source for the ticket, read in full. Attributes the account to a
+      Ministry of Health communiqué "publié vendredi" and reports the three
+      elements: the technology transfer, the technical and financial study for
+      "Tunisia Bio Hub", and support for regulatory and technical capacity in
+      vaccine quality control. Says the IVI mission began on 1 December at the
+      ministry and was closed on Friday by minister Mustapha Ferjani. Uses
+      "ont convenu" and "accord", not "signé", and names no signatory.
+
+  - id: mosaiquefm-tb-transfer-2026-12-04
+    title: "Transfert de la technologie du vaccin antituberculeux à la Tunisie"
+    publisher: Mosaique FM
+    date: "2026-12-04"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539306/transfert-de-la-technologie-du-vaccin-antituberculeux-a-la-tunisie
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et l'Institut international des vaccins (IVI) ont convenu de
+      transférer à l'Institut Pasteur de Tunis la technologie de production du
+      vaccin contre la tuberculose. Cet accord vise à renforcer les capacités de
+      l'Institut Pasteur en matière de fabrication de ce vaccin et à favoriser
+      son exportation vers les marchés africains, a indiqué le ministère de la
+      Santé dans un communiqué publié vendredi.
+    note: >-
+      Private radio, published 04/12/2026 23:05, read in full. Closest
+      reproduction of the ministry communiqué among the outlets read: it keeps
+      the communiqué's sequence and adds that "ces accords" were concluded at
+      the end of the IVI mission, which it dates from 1 December. Plural
+      "accords" is the outlet's wording; no separate instruments are described.
+
+  - id: nessma-tb-transfer-2026-12-04
+    title: "نقل تكنولوجيا إنتاج لقاح السلّ إلى تونس لتعزيز قدراتها على التصدير نحو إفريقيا"
+    publisher: Nessma
+    date: "2026-12-04"
+    url: https://www.nessma.tv/ar/amp/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D9%86%D9%82%D9%84-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D9%84%D9%82%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D9%84-%D8%A5%D9%84%D9%89-%D8%AA%D9%88%D9%86%D8%B3-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D9%86%D8%AD%D9%88-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/607312
+    tier: 3
+    lang: ar
+    excerpt: >-
+      اتفقت تونس مع المعهد الدولي للقاحات على نقل تكنولوجيا إنتاج لقاح السلّ
+      إلى معهد باستور تونس، بما يعزز قدرته على إنتاج هذا اللقاح وتصديره إلى
+      الأسواق الإفريقية... وفق بلاغ صادر، مساء اليوم الجمعة، عن وزارة الصحة.
+    note: >-
+      Private television, Friday 4 December 2026 at 19:46, read in full. The
+      earliest timestamp found for the announcement. Explicitly dates the
+      communiqué to Friday evening and the mission's opening to 1 December at
+      the ministry. Does not name the vaccine as BCG and does not mention a
+      signature.
+
+  - id: assabah-tb-transfer-2026-12-04
+    title: "نحو تطوير صناعة اللقاحات والتصدير إلى إفريقيا"
+    publisher: Assabah News (Dar Assabah)
+    date: "2026-12-04"
+    url: https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126449-%d9%86%d8%ad%d9%88-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%84%d9%82%d8%a7%d8%ad%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a5%d9%84%d9%89/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أشرف وزير الصحّة الدكتور مصطفى الفرجاني، اليوم الجمعة 4 ديسمبر 2026، على
+      اختتام مهمّة وفد المعهد الدوليّ للّقاحات (IVI)... و قد أدّت المهمة إلى
+      الإتفاق على نقل التكنولوجيا لمعهد باستور لتعزيز إنتاج و تصدير لقاح السلّ
+      (BCG)، كما تمّ التّفاهم على مرافقة تونس في إعداد الدّراسة الفنيّة و
+      الماليّة لإحداث منصّة وطنيّة (Tunisia Bio Hub).
+    note: >-
+      Daily, Friday 4 December 2026 at 20:03, read in full. The only Tunisian
+      outlet read that names the vaccine as BCG in the announcement coverage,
+      and the only one that puts the minister's name and the mission's closure
+      in the same sentence. Uses "الإتفاق"
+      (agreement) and "تمّ التّفاهم" (was agreed), not signing. It is a short
+      item, consistent with a rewrite of the ministry communiqué.
+
+  - id: tunisienumerique-tb-transfer-2026-12-04
+    title: "Vaccin contre la tuberculose : la Tunisie obtient le transfert de technologie pour développer sa production"
+    publisher: Tunisie Numérique
+    date: "2026-12-04"
+    url: https://tunisienumerique.com/vaccin-contre-la-tuberculose-la-tunisie-obtient-le-transfert-de-technologie-pour-developper-sa-production
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie a conclu un accord avec l'Institut international des vaccins
+      (IVI) portant sur le transfert de la technologie de production du vaccin
+      contre la tuberculose à l'Institut Pasteur de Tunis... selon un communiqué
+      publié vendredi soir par le ministère de la Santé.
+    note: >-
+      Read in full, by-lined, dated 4 December 2026. Adds the timing "vendredi
+      soir" and uses "a conclu un accord", which is stronger than the
+      communiqué's "ont convenu"; it still names no signatory, text or place of
+      signature. Gives the same three elements as the other rewrites.
+
+  - id: leconomiste-tb-transfer-2026-12-05
+    title: "L'Institut Pasteur de Tunis bientôt producteur du vaccin antituberculeux"
+    publisher: L'Economiste Maghrebin
+    date: "2026-12-05"
+    url: https://leconomistemaghrebin.com/2026/12/05/institut-pasteur-tunis-bientot-producteur-vaccin-antituberculeux/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie a conclu un accord avec l'Institut international des vaccins
+      (IVI) pour le transfert de technologie nécessaire à la production du
+      vaccin contre la tuberculose à l'Institut Pasteur de Tunis... selon un
+      communiqué du ministère de la Santé.
+    note: >-
+      Business daily, 5 December 2026 at 11:58, by-lined, read in full. Adds the
+      ministry's framing that the partnership aims at national manufacturing
+      capacity and "à terme" export to African markets, which makes the export
+      prospective rather than agreed. Separates the technology transfer from the
+      Bio Hub study ("en marge de cette coopération"). No signature, no figure.
+
+  - id: webmanagercenter-ivi-visit-2026-12-03
+    title: "Vaccins à ARNm : l'Institut Pasteur de Tunis explore un partenariat avec l'IVI"
+    publisher: WebManagerCenter
+    date: "2026-12-03"
+    url: https://www.webmanagercenter.com/2026/12/03/578576/vaccins-a-arnm-linstitut-pasteur-de-tunis-explore-un-partenariat-avec-livi/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Institut Pasteur de Tunis (IPT) a accueilli, hier mercredi, une
+      délégation de l'International Vaccine Institute (IVI)... les équipes
+      scientifiques de l'IPT ont présenté leurs activités, leurs projets en
+      cours... notamment dans les domaines de la production du vaccin BCG, du
+      développement de vaccins à ARNm et du développement de vaccins et
+      protéines recombinantes à usage thérapeutique, lit-on dans un communiqué
+      de l'IPT.
+    note: >-
+      Published 3 December 2026, credited "WMC avec TAP", read in full. The
+      clearest record read of the Institut Pasteur de Tunis's own communiqué
+      about the 2 December visit: it names BCG production, mRNA vaccines and
+      therapeutic recombinant vaccines among the institute's presentations, and
+      says the IVI delegation presented its DeCAFx decentralised mRNA project.
+      It describes the visit as exploratory ("explore un partenariat") and
+      reports no agreement, which is the state of play two days before the
+      ministry's announcement.
+
+  - id: dneafrica-tb-transfer-2026-12-05
+    title: "Tunisia TB vaccine technology deal eyes African exports"
+    publisher: DNE Africa (Daily News Egypt)
+    date: "2026-12-05"
+    url: https://africa.dailynewsegypt.com/tunisia-tb-vaccine-transfer/
+    tier: 3
+    lang: en
+    excerpt: >-
+      A Tunisia TB vaccine deal will transfer technology to the Institut Pasteur
+      de Tunis for BCG, the shot against tuberculosis, the health ministry said
+      on 4 December... The ministry's announcement did not give a cost, a
+      funding source, a production volume or a date for the first doses. It also
+      did not say which African markets the country is targeting. The Bio Hub is
+      at the study stage, not yet a funded facility.
+    note: >-
+      Egyptian business outlet, 5 December 2026, read in full. The only source
+      read that states the absences explicitly (no cost, funding, volume, date
+      or named market) and that the Bio Hub is at study stage. It also reports
+      that IPT received the IVI delegation on 2 December and, "according to the
+      institute's statement", presented BCG production, mRNA and recombinant
+      work, with IVI presenting DeCAFx; its photographs are credited to the
+      Tunisian Ministry of Health Facebook page. Secondary on the facts, useful
+      on the limits of the announcement.
+
+  - id: africanmanager-biohub-mission-2026-10-21
+    title: "Des experts internationaux de l'IVI soutiennent « Tunisia BioHub »"
+    publisher: African Manager
+    date: "2026-10-21"
+    url: https://africanmanager.com/des-experts-internationaux-de-livi-en-visite-en-tunisie-en-decembre-prochain-pour-soutenir-le-projet-tunisia-biohub/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Des experts de l'Institut international des vaccins (IVI) effectueront une
+      visite en Tunisie entre le 1er et le 04 décembre prochain pour soutenir le
+      projet « Tunisia BioHub » dans les domaines de la recherche, de la
+      formation et de la production biologique. Cette visite, qui sera financée
+      par la Corée du Sud, a été décidée lors d'un entretien avec des
+      responsables de l'IVI... selon un communiqué du ministère de la santé.
+    note: >-
+      Read in full. Establishes that the mission was planned for 1-4 December
+      2026, South Korean-funded, and decided during the health minister's
+      attendance at the World Bio Summit 2026 in Seoul. It also establishes that
+      "Tunisia Bio Hub" is a pre-existing project, not created on 4 December.
+      Spells the platform "Tunisia BioHub"; the December ministry communiqué is
+      rendered as "Tunisia Bio Hub" by Mosaique and others.
+
+  - id: pasteur-tn-bcg-production
+    title: "Service de Production du Vaccin et Immun BCG"
+    publisher: Institut Pasteur de Tunis
+    date: "?"
+    url: https://pasteur.tn/production/activites-de-developpement
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Les Vaccin BCG : BCG intradermique. Démarrage: 1927. Souche: Souche Pasteur
+      1173 P2. Présentation: Produit lyophilisé 20 doses/ flacon en injection
+      intradermique. BCG frais pour Immunothérapie. Suspension à 75 mg/ml. Forme
+      liquide. Instillation intra vésicale lors du traitement anti-tumoral des
+      tumeurs vésicales.
+    note: >-
+      Institutional page of the institute, read in full, undated. It establishes
+      that IPT already manufactures BCG, since 1927, from the Pasteur 1173 P2
+      strain, in an intradermal lyophilisate and a fresh suspension for bladder
+      cancer immunotherapy. This is why the 4 December transfer concerns an
+      existing production line and not a new vaccine. No export claim on the
+      page.
+
+  - id: pasteur-tn-mission
+    title: "La mission de l'Institut Pasteur de Tunis"
+    publisher: Institut Pasteur de Tunis
+    date: "?"
+    url: https://pasteur.tn/miss
+    tier: 2
+    lang: fr
+    excerpt: >-
+      L'Institut Pasteur de Tunis (IPT) est un établissement de santé publique
+      relevant du ministère de la Santé... L'IPT fabrique également des vaccins
+      et des sérums pour les besoins du pays. Affilié à l'Université de Tunis El
+      Manar... L'institut est également membre du Pasteur Network qui regroupe
+      32 instituts à travers le monde.
+    note: >-
+      Institutional page, read in full, undated. Gives the legal status needed
+      for an institution record (public health establishment under the Ministry
+      of Health), the university affiliation, the Pasteur Network membership and
+      the stated purpose of vaccine and serum production for national needs.
+      The site footer gives the address as 13, place Pasteur, B.P. 74, 1002
+      Tunis, Belvédère.
+
+  - id: ivi-about
+    title: "About IVI"
+    publisher: International Vaccine Institute
+    date: "?"
+    url: https://www.ivi.int/who-we-are/about-ivi/
+    tier: 2
+    lang: en
+    excerpt: >-
+      The International Vaccine Institute (IVI) is a treaty-based international
+      organization established in 1997 with a not-for-profit mission to
+      discover, develop, and deliver safe, effective, and affordable
+      vaccines... IVI is headquartered in Seoul, Republic of Korea, with a
+      regional office for Europe in Stockholm, Sweden; a regional office for
+      Africa in Kigali, Rwanda.
+    note: >-
+      Institutional page, read in full, undated. Used only for IVI's legal
+      character, founding year, seat and Africa office, which an institution
+      record would need. It states that IVI works along the vaccine value chain
+      including technology transfer. It says nothing about Tunisia or the
+      December 2026 mission.
+
+  - id: ivi-tunisia-relations
+    title: "IVI and Tunisia"
+    publisher: International Vaccine Institute
+    date: "?"
+    url: https://www.ivi.int/who-we-are/ivi-and-tunisia/
+    tier: 2
+    lang: en
+    excerpt: >-
+      In August 2022, the Ministry of Health of Tunisia communicated Tunisia's
+      intention to become an IVI member State. On 23 September 2022, the IVI
+      Board of Trustees voted to approve Tunisia as an IVI member state. Tunisia
+      has not yet deposited an instrument of accession to the IVI Establishment
+      Agreement with the United Nations Treaty Office.
+    note: >-
+      Institutional page, read in full, undated. Gives the membership status
+      that an IVI institution record would need, and shows that the page was not
+      updated with the December 2026 mission or the technology transfer when it
+      was read on 5 December 2026. Consistent with the absence of any IVI
+      statement on the transfer.
+
+  - id: ipt-facebook-ivi-visit-2026-12-02
+    title: "L'Institut Pasteur de Tunis a accueilli, le 2 décembre 2026, une délégation de l'International Vaccine Institute (IVI)"
+    publisher: Institut Pasteur de Tunis (official Facebook page)
+    date: "2026-12-02"
+    url: https://www.facebook.com/InstitutPasteurDeTunis/posts/1481576820827862/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      L'Institut Pasteur de Tunis a accueilli, le 2 décembre 2026, une délégation
+      de l'International Vaccine Institute (IVI) dans le cadre d'une mission
+      visant à identifier les perspectives de coopération...
+    note: >-
+      The institute's own social post, dated 2 December 2026. Read only as the
+      public preview text served to an anonymous request; the post body and its
+      comments sit behind a login wall, so the fuller wording is taken from
+      WebManagerCenter's reproduction of the IPT communiqué. Cited as
+      first-party evidence that IPT hosted the delegation on 2 December and
+      posted about it, not for any detail beyond the opening sentence.
+
+  - id: am-fao-tunisia-project-2026-12-04
+    title: "Tunisie- FAO : Signature d'un projet de coopération technique"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/tunisie-fao-signature-dun-projet-de-cooperation-technique/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Un projet de coopération technique entre la Tunisie et l'Organisation des
+      Nations unies pour l'alimentation et l'agriculture (FAO) a été signé pour
+      l'élaboration de la Stratégie agricole tunisienne 2026-2035 et de la
+      Stratégie nationale de sécurité et de souveraineté alimentaires et
+      nutritionnelles à l'horizon 2040.
+    note: >-
+      Read 5 December 2026. The FAO communiqué, carried by African Manager, says
+      the project was signed by agriculture minister Ezzeddine Ben Cheikh and
+      FAO representative in Tunisia and North Africa coordinator Nabil Assaf. No
+      text, amount or budget line was published. The Ministry of Agriculture and
+      the FAO have no institution record in data/institutions.yaml.
+
+  - id: am-uskudar-el-manar-agreement-2026-12-05
+    title: "Signature d'un accord de coopération entre l'Université Tunis El Manar et l'Université turque d'Üsküdar"
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/signature-dun-accord-de-cooperation-entre-luniversite-tunis-el-manar-et-luniversite-turque-duskudar/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'université de Tunis El-Manar a signé ce vendredi, à son siège, un
+      accord-cadre de coopération avec l'université turque d'Üsküdar, en présence
+      de l'ambassadeur de la République turque en Tunisie.
+    note: >-
+      Read 5 December 2026. A framework agreement covering student mobility,
+      exchanges of professors and researchers, joint research projects and
+      international conferences. No text, term or amount. Neither university has
+      an institution record in data/institutions.yaml.
+
+  - id: am-cea-tunisia-partnerships-2026-12-05
+    title: "La CEA entend renforcer les partenariats économiques avec la Tunisie dans les secteurs prioritaires"
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/la-cea-entend-renforcer-les-partenariats-economiques-avec-la-tunisie-dans-les-secteurs-prioritaires/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Directeur du Bureau de la Commission économique pour l'Afrique (CEA) en
+      Afrique du Nord, Nassim Oulmane a indiqué que les efforts se poursuivront
+      afin d'explorer les opportunités de mise en place de partenariats
+      économiques avec la Tunisie dans différents secteurs prioritaires.
+    note: >-
+      Read 5 December 2026. A meeting on the evening of Thursday 3 December in
+      Tunis between the CEA North Africa director and trade minister Samir Abid,
+      on the sidelines of a workshop on a CEA study of diversifying Tunisia's
+      African supply sources under the African Continental Free Trade Area. No
+      signed instrument.
+
+  - id: kapitalis-pnud-legal-aid-2026-12-05
+    title: "Tunisie | Initiative du Pnud pour faciliter l'accès des citoyens à la justice"
+    publisher: Kapitalis
+    date: "2026-12-05"
+    url: https://kapitalis.com/tunisie/2026/12/05/tunisie-initiative-du-pnud-pour-faciliter-lacces-des-citoyens-a-la-justice/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Programme des Nations Unies pour le développement (Pnud) organise, les
+      7, 8 et 9 décembre 2026, à Dar Lasram, dans la médina de Tunis, un événement
+      de sensibilisation intitulé « Les portes de l'aide juridique ».
+    note: >-
+      Read 5 December 2026. An awareness event under the UNDP-World Bank joint
+      legal-aid and social-protection project launched in August 2023, funded by
+      the Netherlands and run with the justice ministry, the administrative
+      tribunal, the social affairs ministry and the bar. A future event, no
+      instrument.
+
+  - id: am-higher-education-south-africa-2026-12-05
+    title: "Le ministre de l'enseignement supérieur visite 4 établissements de recherche en Afrique du sud"
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/le-ministre-de-lenseignement-superieur-visite-4-etablissements-de-recherche-en-afrique-du-sud/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre de l'enseignement supérieur et de la recherche scientifique
+      Mondher Belaid s'est rendu, dans le cadre de sa visite de travail en
+      Afrique du sud, à 4 établissements de référence dans le système
+      sud-africain de recherche et d'innovation.
+    note: >-
+      Read 5 December 2026. The ministry communiqué, carried by African Manager,
+      names the Technology Innovation Agency, the Academy of Sciences, the
+      National Research Foundation and the national space agency, under the
+      2025-2027 joint action plan. No signed instrument.
+
+  - id: am-banque-de-tunisie-award-2026-12-04
+    title: "La Banque de Tunisie réalise un triplé historique en remportant pour la troisième année consécutive le prix Bank of the Year - Tunisia décerné par The Banker"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/la-banque-de-tunisie-realise-un-triple-historique-en-remportant-pour-la-troisiemeannee-consecutive-le-prix-bank-of-the-year-tunisia-decerne-par-the-banker/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Pour la troisième année consécutive, l'institution bancaire tunisienne a été
+      sacrée « Bank of the Year - Tunisia » par le magazine The Banker, édité par
+      le groupe Financial Times.
+    note: >-
+      Read 5 December 2026. Corporate award coverage: 2024, 2025 and 2026 titles;
+      H1 2026 net income 95.6 million dinars, net banking income 292.1 million
+      dinars. No graph change.
+
+  - id: am-platform-work-workshop-2026-12-04
+    title: "Le travail sur les plateformes numériques a favorisé l'émergence de nouvelles formes de précarité sur le marché de l'emploi"
+    publisher: African Manager
+    date: "2026-12-04"
+    url: https://africanmanager.com/le-travail-sur-les-plateformes-numeriques-a-favorise-lemergence-de-nouvelles-formes-de-precarite-sur-le-marche-de-lemploi/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre des affaires sociales Issam Lahmar a souligné, vendredi, à
+      l'ouverture d'un atelier national sur « le travail décent sur les
+      plateformes numériques », qu'une étude technique, juridique et économique
+      élaborée par son département en collaboration avec l'Organisation
+      internationale du travail (OIT) a fait ressortir des transformations au
+      niveau des relations professionnelles.
+    note: >-
+      Read 5 December 2026. The same 4 December workshop already covered by the
+      2026-12-04 run's labour candidate; the article adds the study's findings on
+      misclassification of dependent workers as independent, foreign platforms
+      recruiting without a local establishment, and journalists. No new
+      announcement or instrument; NO CHANGE.
+
+  - id: kapitalis-ilyes-bellagha-book-2026-12-05
+    title: "Ilyes Bellagha n'est pas un parti, mais il a un programme"
+    publisher: Kapitalis
+    date: "2026-12-05"
+    url: https://kapitalis.com/tunisie/2026/12/05/ilyes-bellagha-nest-pas-un-parti-mais-il-a-un-programme/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ilyes Bellagha est architecte. Il a publié de nombreux articles dans
+      Kapitalis consacrés à l'urbanisme et l'aménagement du territoire en Tunisie.
+      Le fruit de ses réflexions, il vient de les synthétiser dans un livre
+      intitulé « Je ne suis pas un parti, mais j'expose un programme politique ».
+    note: >-
+      Read 5 December 2026. A book publication and author interview, not a party
+      or an organised political structure. No graph change.
+
+  - id: kapitalis-ridha-bel-haj-hamida-obituary-2026-12-05
+    title: "Décès du Pr Ridha Bel Haj Hamida, l'un des pionniers de la chirurgie tunisienne"
+    publisher: Kapitalis
+    date: "2026-12-05"
+    url: https://kapitalis.com/tunisie/2026/12/05/deces-du-pr-ridha-bel-haj-hamida-lun-des-pionniers-de-la-chirurgie-tunisienne/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie vient de perdre aujourd'hui, samedi 5 décembre 2026, un grand
+      praticien, pionnier de la chirurgie tunisienne, le professeur Ridha Bel Haj
+      Hamida, ancien chef de service de chirurgie de l'hôpital Sahloul de Sousse
+      de 1991 à 2011.
+    note: >-
+      Read 5 December 2026. An obituary by a colleague; the person has no record
+      in data/people.yaml and the death is outside the power graph. NO CHANGE.
+
+  - id: kapitalis-chebba-shipwreck-2026-12-04
+    title: "Drame au large de Chebba | Plusieurs migrants périssent dans un naufrage"
+    publisher: Kapitalis
+    date: "2026-12-04"
+    url: https://kapitalis.com/tunisie/2026/12/04/drame-au-large-de-chebba-plusieurs-migrants-perissent-dans-un-naufrage/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Un nouveau drame de la migration s'est produit au large de Chebba, où
+      plusieurs migrants ont péri dans le naufrage d'une embarcation.
+    note: >-
+      Read 5 December 2026. No institutional record, no count of the dead in the
+      piece read. See the Al Jazeera item for a count; the two accounts are not
+      reconciled.
+
+  - id: aljazeera-tunisia-shipwreck-2026-12-04
+    title: "Four children among 23 migrants found dead after boat sinks off Tunisia"
+    publisher: Al Jazeera
+    date: "2026-12-04"
+    url: https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia
+    tier: 3
+    lang: en
+    excerpt: >-
+      Four children are among 23 migrants found dead after a boat sank off the
+      coast of Tunisia, according to the country's maritime guard.
+    note: >-
+      Read 5 December 2026. A migration death toll outside the power graph; the
+      count is not reconciled with the Kapitalis Chebba report. NO CHANGE.
+
+  - id: inkyfada-plf-2027-budget-analysis-2026-12-05
+    title: "Loi de finances 2027 : les chiffres du budget face aux promesses présidentielles"
+    publisher: Inkyfada
+    date: "2026-12-05"
+    url: https://inkyfada.com/2026/12/05/loi-de-finances-2027-les-chiffres-du-budget-face-aux-promesses-presidentielles/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Alors que le président affirme que « les citoyens ne sont pas de simples
+      chiffres, mais des êtres humains ayant des droits naturels », le budget
+      2027 les réduit à des tableaux comptables austéritaires. En confrontant les
+      chiffres au discours officiel, Inkyfada interroge les choix budgétaires de
+      l'État.
+    note: >-
+      Read 5 December 2026. An analysis of the ARP-published budget figures:
+      82.4 billion dinars in resources, 68.895 billion in spending, 54.280
+      billion in revenue, a 14.615 billion deficit, 26.722 billion in borrowing
+      and 25.82 per cent of resources to debt service. No new fact beyond the
+      figures already recorded in the 25 November committee event; NO CHANGE.
+
+
+  - id: bvmt-avis-taysir-admission-2026-12-04
+    title: "TAYSIR MICROFINANCE (Hors Cote) - Admission de la Société Taysir Microfinance"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-04"
+    url: https://tunis-stockexchange.com/taysir-microfinance-hors-cote-admission-de-la-soci%C3%A9t%C3%A9-taysir-microfinance
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Lors de sa réunion du 04 Décembre 2026, le Conseil d'Administration de la
+      Bourse a donné son accord de principe pour l'admission au Marché Principal
+      de la Cote de la Bourse des 2 630 000 actions constituant le capital actuel
+      de la société Taysir Microfinance, de nominal dix dinars chacune.
+    note: >-
+      The exchange's own avis, read as the web page and as the linked PDF
+      (https://tunis-stockexchange.com/sites/default/files/2026-12/Taysir-fr_0.pdf),
+      which was extracted in full. It adds, beyond the excerpt: the public offer
+      covers 526 000 shares, 20.0 per cent of the capital; the procedure is an
+      offre à prix ouvert; the introducing intermediary is Tunisie Valeurs; a
+      document de référence registered by the CMF on 30 November 2026 is
+      available on the CMF and exchange sites; and the opening of the public
+      offer and the definitive admission depend on a note d'opération visaed by
+      the CMF. The avis carries no separate issue date, only the 4 December
+      meeting date. bvmt.com.tn did not respond on 5 December 2026 (connection
+      timed out); the exchange's avis was read on tunis-stockexchange.com, the
+      site the exchange itself links and the one the Tunisian press cites.
+  - id: bvmt-avis-taysir-admission-ar-2026-12-04
+    title: "تيسير للقروض الصغرى (السوق الموازية) - إدراج شركة تيسير للقروض الصغرى"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-04"
+    url: https://tunis-stockexchange.com/ar/%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1-%D9%84%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%8A%D8%A9-%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1-%D9%84%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89
+    tier: 2
+    lang: ar
+    excerpt: >-
+      أعطى مجلس إدارة بورصة تونس خلال اجتماعه المنعقد بتاريخ 04 ديسمبر 2026،
+      موافقته المبدئية على إدراج 000 630 2 سهم ذات قيمة اسمية قدرها عشرة (10)
+      دنانير للسهم الواحد بالسّوق الرئيسية بتسعيرة البورصة المكوّنة للرأس المال
+      الحالي لشركة تيسير للقروض الصغرى.
+    note: >-
+      The Arabic edition of the same avis, read in full. It fixes the exchange's
+      Arabic name for the company, "تيسير للقروض الصغرى", and the same 4 December
+      2026 date and 2,630,000 shares at 10 dinars. The numerals are printed in
+      Arabic grouping ("000 630 2"). The page's own label still calls the stock
+      "السوق الموازية" (the parallel/OTC market), while the sentence says the
+      admission is to the main market; the same OTC label appears in the French
+      page title, which is the pre-listing segment of the issuer, not the market
+      of admission. It is the same institutional text as the French avis, not an
+      independent witness.
+  - id: cmf-ddr-taysir-2026-11-30
+    title: "Document de référence « TAYSIR MICROFINANCE 2026-2 »"
+    publisher: Conseil du Marché Financier (document de référence déposé par Taysir Microfinance)
+    date: "2026-11-30"
+    url: https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/references/ddr_taysir_microfinance_2026-2.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Créée en 2013 sous forme de société anonyme avec un capital social initial
+      de 3 MDT, Taysir Microfinance a tout d'abord obtenu l'approbation du projet
+      par l'Autorité de Contrôle de la Microfinance (ACM) en février 2014, puis a
+      été autorisée à exercer son activité par le ministère des Finances le 28
+      mars 2014, devenant ainsi la première institution de microfinance agréée en
+      Tunisie dans le cadre de la nouvelle loi portant organisation de l'activité
+      des institutions de microfinance.
+    note: >-
+      The issuer's reference document, registered by the CMF on 30 November 2026
+      and linked from the CMF page "Document de référence « TAYSIR MICROFINANCE
+      2026-2 »" (https://www.cmf.tn/?q=document-de-r%C3%A9f%C3%A9rence-taysir-microfinance-2026-2).
+      The PDF is 214 pages and was extracted and read for the general company
+      data (§2.1), capital history (§2.3), shareholders (§2.4), Horchani group and
+      Horchani Finance (§2.5-2.7), branch network (§3.2.5), staffing (§3.7),
+      due diligence (§3.8) and the 2025 and 30 September 2026 figures. It is an
+      issuer filing registered by the regulator, not a CMF audit or approval of
+      the figures. Its metadata still names a 2023 template; the cover and the
+      CMF page say 2026-2.
+  - id: cmf-visas-capital-2026-12-05
+    title: "Visas accordés par le CMF: actions et autres titres de capital"
+    publisher: Conseil du Marché Financier
+    date: "2026-12-05"
+    url: https://www.cmf.tn/?q=visas-capital
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Visa n° 26 - 1189 en date du 27 novembre 2026 : Augmentation de capital en
+      numéraire de la Société Al Jazira de Transport et Tourisme.
+    note: >-
+      The CMF's list of equity visas, checked on 5 December 2026. The most recent
+      entry was visa 26-1189 of 27 November 2026 for Al Jazira de Transport et
+      Tourisme; no Taysir entry appeared. The date in this source row is the
+      retrieval date, not a publication date. This is what establishes that the
+      note d'opération had not been visaed at the time of writing; it is a
+      negative check of a list page, not a statement by the CMF about Taysir.
+  - id: kapitalis-taysir-2026-12-05
+    title: "Taysir Microfinance prépare son introduction à la Bourse de Tunis"
+    publisher: Kapitalis
+    date: "2026-12-05"
+    url: https://kapitalis.com/tunisie/2026/12/05/taysir-microfinance-prepare-son-introduction-a-la-bourse-de-tunis/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Taysir Microfinance a annoncé le 4 décembre 2026 avoir obtenu de la Bourse
+      des Valeurs Mobilières de Tunis (BVMT) l'accord de principe pour
+      l'introduction de ses actions sur le marché principal de la Cote.
+    note: >-
+      Read in full. It dates the company's announcement to 4 December 2026, the
+      day of the BVMT board meeting, and carries the company's figures: created
+      2013, first licensed microfinance institution, subsidiary of the Horchani
+      group through Horchani Finance, about 50,000 active clients and 35 branches
+      in 22 governorates at 30 September 2026, gross loans 252 MDT (+25.5 per
+      cent), net product 35.3 MDT (+13.3 per cent), 2025 net result 17.5 MDT
+      (+22.6 per cent), equity 47.9 MDT at end-2025, about 400 staff of whom 58
+      per cent women, 2030 target of 50 branches, Tunisie Valeurs as intermediary,
+      CMF visa still required. The text is the company's press release carried
+      almost verbatim, not independent reporting; its figures were checked against
+      the CMF-registered document de référence.
+  - id: africanmanager-taysir-2026-12-05
+    title: "Taysir Microfinance obtient l’accord de principe pour s’introduire à la Bourse de Tunis"
+    publisher: African Manager
+    date: "2026-12-05"
+    url: https://africanmanager.com/taysir-microfinance-obtient-laccord-de-principe-pour-sintroduire-a-la-bourse-de-tunis/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Taysir Microfinance annonce avoir obtenu de la Bourse des Valeurs
+      Mobilières de Tunis (BVMT) l'accord de principe pour l'introduction de ses
+      actions sur le marché principal de la Cote.
+    note: >-
+      Read in full. The body is the same company release as Kapitalis, with the
+      same sentences, figures and section headings, so the two corroborate
+      circulation of one company text, not its content independently. It carries
+      no publication time and does not itself date the announcement; the page date
+      is 5 December 2026.
+  - id: webmanagercenter-taysir-feu-vert-2026-12-05
+    title: "Taysir Microfinance : feu vert de principe pour son introduction à la Bourse de Tunis"
+    publisher: Webmanagercenter
+    date: "2026-12-05"
+    url: https://www.webmanagercenter.com/2026/12/05/578725/taysir-microfinance-feu-vert-de-principe-pour-son-introduction-a-la-bourse-de-tunis
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La BVMT a précisé, dans un communiqué, que l'Offre au public porte sur
+      526 000 actions, soit 20% du capital social, ajoutant que la société Taysir
+      Microfinance sera introduite en Bourse au moyen d'une Offre à Prix Ouvert.
+    note: >-
+      Read in full. Written from the BVMT communiqué rather than from the company
+      release: it gives the 2,630,000 shares of 10 dinars, the 526,000 shares
+      offered (20 per cent), the OPO, the CMF-visa condition and the 30 November
+      2026 registration of the document de référence. It is the clearest press
+      statement of the sequence (agreement in principle now, visa and definitive
+      admission later).
+  - id: lapresse-taysir-2026-12-05
+    title: "Bourse de Tunis : Taysir Microfinance obtient l’accord de principe pour son introduction"
+    publisher: La Presse de Tunisie
+    date: "2026-12-05"
+    url: https://www.lapresse.tn/2026/12/05/bourse-de-tunis-taysir-microfinance-obtient-laccord-de-principe-pour-son-introduction
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Selon le communiqué de la Bourse de Tunis, le capital actuel de Taysir
+      Microfinance est constitué de 2 630 000 actions, d'une valeur nominale de
+      10 dinars chacune, soit un capital social de 26,3 millions de dinars.
+    note: >-
+      Read in full. Based on the BVMT communiqué. It states that the decision is a
+      first regulatory step and does not mean the operation is completed, and that
+      the note d'opération will carry the offer price and subscription calendar.
+      It repeats "créée en 2013" but gives no ownership or financial detail.
+  - id: tap-taysir-admission-2026-12-05
+    title: "Admission de la Société Taysir Microfinance au Marché principal de la Cote de la Bourse"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-05"
+    url: https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20879729-admission-de-la
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Conseil d'Administration de la Bourse (BVMT) a donné son accord de
+      principe, lors de sa réunion, tenue vendredi, pour l'admission au Marché
+      Principal de la Cote de la Bourse des 2 630 000 actions constituant le
+      capital actuel...
+    note: >-
+      The state news agency's item, dated 5 December 2026 at 11:18. Only the
+      teaser is public without a subscription; the body was not readable, so the
+      excerpt stops where the public text stops. It confirms the agency carried
+      the admission the day after the board meeting and independently dates the
+      meeting to "vendredi" (Friday 4 December 2026).
+
+events:
+  - id: ev-arp-plf-2027-adoption-2026-12-04
+    date: "2026-12-04"
+    title_en: >-
+      ARP adopts the 2027 finance bill as a whole by 83 votes to 27 with
+      5 abstentions and sends it to the CNRD
+    title_fr: >-
+      L'ARP adopte le projet de loi de finances 2027 dans son intégralité par
+      83 voix contre 27 et 5 abstentions et le transmet au CNRD
+    title_ar: >-
+      مجلس نواب الشعب يصادق على مشروع قانون المالية لسنة 2027 برمّته بـ83 صوتا
+      مقابل 27 و5 محتفظين ويحيله على المجلس الوطني للجهات والأقاليم
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - brahim-bouderbala
+      - michkat-khaldi
+      - maher-gtari
+    institutions:
+      - legislature
+      - cnrd
+      - ministry-finance
+    causes:
+      - ev-arp-plf-2027-articles-second-day-2026-12-02
+    consequences: []
+    summary: >-
+      On the evening of Friday 4 December 2026 the Assembly of the Representatives
+      of the People, sitting jointly with the National Council of Regions and
+      Districts at the Bardo, adopted the 2027 finance bill (bill 2026/063) as a
+      whole by 83 votes for, 27 against and 5 abstentions, according to the state
+      agency's dispatch quoting the finance and budget committee chair Maher
+      Ketari. The vote closed the first parliamentary stage and the text went to
+      the CNRD for the second. The figures carried with the result are 80 articles
+      from the two finance committees, of which 68 were adopted as drafted, 8
+      amended and 4 rejected; 101 additional articles proposed by deputies, of
+      which 22 were adopted, 53 rejected and 26 withdrawn by their authors; and 9
+      articles submitted by the finance ministry, of which 7 were adopted and 2
+      rejected. Ketari put the adopted text at 100 articles and said the
+      committee's administrative services were classifying, ordering and drafting
+      the final version before transmission to the CNRD. Brahim Bouderbala, closing
+      the stage, reported 23 joint committee meetings totalling more than 90 hours,
+      34 joint meetings of the other standing committees including 31 hearings, 16
+      joint plenary sittings, 1,538 ARP interventions and 706 CNRD interventions,
+      and five days and about 28 hours of plenary examination. In the same sitting
+      the Assembly adopted additional article 83, setting the customs duty on solar
+      panels under tariff heading 8541 at 10 per cent instead of 20 per cent while
+      keeping VAT at 7 per cent, by 55 votes for, 37 against and 12 abstentions;
+      and an additional article on social-security financing that revises the
+      consumption tax on tariff positions 22.03, 22.04 and 22.08, raises the duty
+      on games and competitions from 40 to 60 per cent and assigns 60 per cent of
+      the foreign-travel tax to the social-security financing diversification
+      account. The text was not published: the Journal Officiel of 4 December 2026,
+      issue 116, carries 25 pages of decrees, arrêtés and decisions and no finance
+      law. The Assembly's legislative file still classed bill 2026/063 as before the
+      plenary when read on 5 December, and its blog's newest sitting summary was
+      the one for 2 December. The CNRD opened its examination and vote on Saturday
+      5 December under Imed Derbali, and no adoption had been reported when
+      research closed at about 15:10 Tunis.
+    confidence: B
+    basis: reported
+    attributed_to: >-
+      TAP, for the whole-text count of 83 for, 27 against and 5 abstentions, the
+      article breakdowns and Maher Ketari's 100-article figure, the dispatch
+      reproduced in full by African Manager because tap.info.tn refused direct
+      fetches; Mosaique FM, Tunisie Numérique, Webdo, Nessma with TAP, Djerid FM,
+      L'Économiste Maghrébin and Babnet, which repeat the count; African Manager
+      and Business News, for the 55-37-12 count on additional article 83; Mosaique FM and African Manager,
+      for the social-security article; Webdo, for attributing the article figures
+      to an official Assembly tally published on Friday evening, a document not
+      located on the Assembly's site.
+    reasoning: >-
+      The adoption, its date and its count are reported identically by the state
+      agency, which quotes the committee chair, and by every outlet read, across
+      French and Arabic and across outlets of different ownership, so the fact of
+      the vote is not in doubt. The grade is B, not A, because no Assembly or
+      Journal Officiel record of the vote was found: the meeting page for 4
+      December carries only the agenda, the legislative file still classes the bill
+      as before the plenary and lists the sitting as a scheduled meeting, the
+      blog's newest sitting summary is 2 December, and issue 116 of the Journal
+      Officiel contains no finance law. Webdo says the Assembly published an
+      official tally on Friday evening, which would support an A, but the document
+      itself was not found, so the count rests on press reports of it. The
+      breakdown of the 80 committee articles, the 101 proposals and the 9 ministry
+      articles comes from the same agency dispatch and is repeated by Tunisie
+      Numérique and Webdo; those are not independent of one another, so they are
+      carried as the chair's figures rather than as separately verified ones. The
+      three sub-votes are reported with counts by at least two outlets each, but
+      the solar count of 55-37-12 and the social-security count of 72-17-8 appear
+      in wording close enough that a shared origin cannot be excluded. No hour is
+      given by any source: Mosaique FM's report was filed at 21:30 Tunis, so the
+      vote had concluded by then, and Business News filed the solar vote at 18:40,
+      which places the article votes in the afternoon or early evening. The one
+      cause named is the canonical second-day event, which narrates the first stage
+      through 3 December; the third-day candidate for 3 December is not used
+      because it is not merged.
+    falsifiable_by: >-
+      The Assembly's minutes or official tally for the 4 December sitting, or a
+      published summary of it, giving the whole-text count and the article
+      breakdowns; the consolidated adopted text, which would settle the 100-article
+      figure and the numbering of additional article 83; a Journal Officiel issue
+      publishing the 2027 finance law, with its promulgation decree; a CNRD record
+      of its second-stage vote; or a corrected count for the whole text, for
+      additional article 83 or for the social-security article.
+    sources:
+      - arp-plenary-8076-2026-12-04
+      - arp-plf-2027-project-4328-2026-12-05
+      - arp-blog-feed-2026-12-05
+      - tap-plf-2027-adoption-2026-12-04
+      - mosaique-arp-adoption-2026-12-04
+      - tn-arp-adoption-2026-12-04
+      - webdo-arp-adoption-2026-12-04
+      - nessma-tap-100-articles-2026-12-04
+      - djeridfm-ketari-100-2026-12-04
+      - leconomiste-100-articles-2026-12-05
+      - nessma-tap-additional-articles-2026-12-04
+      - africanmanager-article-83-2026-12-05
+      - businessnews-article-83-2026-12-04
+      - africanmanager-social-funds-2026-12-05
+      - mosaique-social-funds-2026-12-04
+      - africanmanager-cnrd-begins-2026-12-05
+      - mosaique-cnrd-begins-2026-12-05
+      - babnet-cnrd-begins-2026-12-05
+      - jort-116-2026-12-04
+
+  - id: ev-chebbi-anniversary-rally-2026-12-04
+    date: "2026-12-04"
+    title_en: "Solidarity rally in Tunis one year after Ahmed Néjib Chebbi's arrest"
+    title_fr: "Rassemblement de solidarité à Tunis un an après l'arrestation d'Ahmed Néjib Chebbi"
+    title_ar: "لقاء تضامني بتونس بعد سنة على إيقاف أحمد نجيب الشابي"
+    category: political
+    subcategory: detention-solidarity
+    location:
+      - gov-tunis
+    actors:
+      - ahmed-nejib-chebbi
+    institutions: []
+    causes:
+      - nejib-chebbi-arrested-2025
+    consequences: []
+    summary: >-
+      On Friday 4 December 2026, one year after Ahmed Néjib Chebbi's arrest on
+      4 December 2025, Nawaat reports that his support committee and family
+      organised a solidarity meeting at the Espace Rio in Tunis; Business News
+      reports the same date and venue (salle Le Rio) and describes the organisers
+      as his supporters. Business News gives the meeting the title "Le coût de
+      l'injustice". Nawaat says the meeting was held to recall what Nawaat called
+      the arbitrariness of the conspiracy case against dozens of opponents of
+      President Kaïs Saïed, and that it called for unity of the political forces
+      and a refusal to surrender to injustice; Business News says the meeting
+      brought together experts, jurists and activists, with testimonies, to
+      discuss the political, institutional and social costs of repression.
+      Both report that those present demanded the release of Chebbi and of all
+      political detainees and prisoners of conscience. Neither report gives an
+      attendance figure, names speakers or dates the appeal sentence beyond
+      saying it was twelve years. The rally is a distinct public event, not a
+      duplicate of the arrest or the appeal and cassation rulings already
+      recorded in nejib-chebbi-arrested-2025, conspiracy-appeal-2025 and
+      ev-complot-cassation-2026-09-03; no new judicial step is reported around
+      the anniversary.
+    confidence: B
+    basis: reported
+    falsifiable_by: >-
+      The support committee's or family's announcement, programme or poster for
+      the meeting, a video naming the date and venue, or a report giving
+      attendance or the speakers would confirm the details left unstated here.
+      A statement that no such meeting was held, or that it took place on another
+      date or at another venue, would refute the record.
+    sources:
+      - nawaat-chebbi-rally-2026-12-04
+      - bn-chebbi-anniversary-2026-12-04
+
+  - id: ev-taysir-microfinance-bvmt-listing-approval-2026-12-04
+    date: "2026-12-04"
+    title_en: "Tunis Stock Exchange board gives agreement in principle to Taysir Microfinance's main-market listing"
+    title_fr: "La BVMT donne son accord de principe à l'admission de Taysir Microfinance au marché principal de la Cote"
+    title_ar: "بورصة تونس تمنح موافقة مبدئية على إدراج أسهم تيسير للقروض الصغرى بالسوق الرئيسية"
+    category: economic
+    subcategory: capital-markets
+    location: [gov-tunis]
+    actors: []
+    institutions: [bvmt, tunisie-valeurs, taysir-microfinance]
+    causes: []
+    consequences: []
+    summary: >-
+      On 4 December 2026 the board of the Tunis Stock Exchange (Bourse des
+      Valeurs Mobilières de Tunis, BVMT) gave its agreement in principle to the
+      admission of Taysir Microfinance's 2,630,000 shares, nominal value 10 dinars
+      each, to the main market of the Cote, the exchange's avis de la Bourse
+      states. The shares make up the company's current capital of TND 26.3
+      million. The public offer covers 526,000 shares, 20.0 per cent of the
+      capital, and the listing will be carried out through an offre à prix ouvert
+      (open-price offer); Tunisie Valeurs is the introducing intermediary. The
+      avis adds that the opening of the public offer and the definitive admission
+      both depend on the public being given a note d'opération visaed by the
+      Conseil du Marché Financier (CMF). Taysir's document de référence was
+      registered by the CMF on 30 November 2026. The CMF's list of equity visas
+      checked on 5 December 2026 carried no Taysir entry, the most recent being
+      visa 26-1189 of 27 November 2026 for Al Jazira de Transport et Tourisme, so
+      the offer price and subscription calendar were not yet public. The company
+      announced the agreement on 4 December 2026, and Tunisian outlets carried it
+      on 4 and 5 December.
+
+      Taysir Microfinance is a société anonyme constituted on 26 March 2013 and
+      authorised to operate by the Ministry of Finance on 28 March 2014. At 30
+      September 2026 Horchani Finance, the Horchani group holding company, held
+      99.9954 per cent of its capital. The institution reported 49,614 active
+      clients, 35 branches in 22 governorates and TND 252.0 million of gross
+      loans (+25.48 per cent year on year) at 30 September 2026; its 2025 net
+      result was TND 17.5 million (+22.6 per cent) and its equity stood at TND
+      47.9 million at end-2025.
+
+      The company and the outlets carrying its release present the operation as
+      the first listing of a Tunisian microfinance institution on the Cote. The
+      BVMT avis does not make that claim, and it was not checked against a
+      complete list of listed issuers: the exchange's issuer page renders its
+      table client-side and returned no rows to a static fetch. It is therefore
+      carried as the company's framing, not as a verified fact.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      This is an event, not a licence or an agreement: the BVMT board's agreement
+      in principle is a dated gate in the listing process, while the CMF visa,
+      the note d'opération and the definitive admission are still outstanding, so
+      no admission or listing record would be accurate yet. The grade is A
+      because the exchange's own avis was read in French and in Arabic with the
+      French PDF, and the company's capital, ownership and licence data were
+      checked against the CMF-registered reference document. The press texts are
+      relays: Kapitalis and African Manager carry the company release almost
+      verbatim, Webmanagercenter and La Presse work from the BVMT communiqué, and
+      TAP's public teaser repeats it. The "first microfinance institution listed"
+      formulation is the company's, not the exchange's, and no complete issuer
+      list was obtained to test it, so the summary attributes it rather than
+      asserting it. taysir-microfinance is proposed in this same file; the event
+      references it on the understanding that the institution and company records
+      land with it. cmf has no institution record, so the regulator is named in
+      prose and no id is invented.
+    falsifiable_by: >-
+      The BVMT board minutes of 4 December 2026 or its definitive admission
+      notice would confirm the decision, the share count and the market. The
+      CMF-visaed note d'opération would give the offer price, the subscription
+      calendar and whether the 526,000 shares are new or existing. A CMF visa
+      entry for Taysir, or a complete BVMT list of listed issuers, would confirm
+      or refute the "first microfinance institution" framing.
+    sources:
+      - bvmt-avis-taysir-admission-2026-12-04
+      - bvmt-avis-taysir-admission-ar-2026-12-04
+      - cmf-ddr-taysir-2026-11-30
+      - cmf-visas-capital-2026-12-05
+      - kapitalis-taysir-2026-12-05
+      - africanmanager-taysir-2026-12-05
+      - webmanagercenter-taysir-feu-vert-2026-12-05
+      - lapresse-taysir-2026-12-05
+      - tap-taysir-admission-2026-12-05
+
+institutions:
+  - id: taysir-microfinance
+    name_en: Taysir Microfinance
+    name_fr: Taysir Microfinance
+    name_ar: تيسير للقروض الصغرى
+    aliases:
+      - Taysir
+    type: company
+    layer: economic
+    parent: null
+    active:
+      start: "2013-03-26"
+      end: ongoing
+    summary: >-
+      Tunisian microfinance institution. A société anonyme constituted on 26
+      March 2013, it was authorised to operate by the Ministry of Finance on 28
+      March 2014 under the microfinance framework of décret-loi 2011-117 (later
+      amended by law 2014-46) and began lending on 19 May 2014. Horchani Finance,
+      the Horchani group holding company, held 99.9954 per cent of its capital at
+      30 September 2026. At that date it reported 49,614 active clients, 35
+      branches in 22 governorates and TND 252.0 million of gross loans; its 2025
+      net result was TND 17.5 million and its equity TND 47.9 million at end-2025.
+      On 4 December 2026 the BVMT board gave its agreement in principle to the
+      admission of its 2,630,000 shares to the main market, subject to a
+      CMF-visaed note d'opération.
+    confidence: A
+    basis: documented
+    notes:
+      - >-
+        Proposed to anchor the company record and the 4 December 2026 event. No
+        institution record existed for Taysir Microfinance at the time of
+        writing. Horchani Finance, the 99.9954 per cent shareholder, also has no
+        institution id, so parent is null rather than invented.
+      - >-
+        The company's own reference document calls Taysir the first microfinance
+        institution licensed in Tunisia under the sector framework; the
+        authorisation date (28 March 2014) is documented, while the "first"
+        ranking rests on the issuer's own text.
+    reasoning: >-
+      The institution is typed company rather than bank: the reference document
+      describes a société anonyme de microfinance regulated by décret-loi
+      2011-117, not a bank. The summary's dates, ownership and scale all come
+      from the CMF-registered reference document and the BVMT avis; the "first
+      licensed" sentence is marked as the company's own claim. The record is
+      graded A on the tier-2 filing, not on the press release.
+    falsifiable_by: >-
+      The RCC/BRCT extract, the Ministry of Finance authorisation or the ACM
+      agrément file would confirm the constitution and licence dates; a registry
+      record would also settle the legal name and registration number.
+    sources:
+      - cmf-ddr-taysir-2026-11-30
+      - bvmt-avis-taysir-admission-2026-12-04
+
+
+companies:
+  - id: taysir-microfinance
+    legal_name_en: Taysir Microfinance
+    legal_name_fr: Taysir Microfinance
+    legal_name_ar: تيسير للقروض الصغرى
+    legal_form: "SA (société anonyme)"
+    status: active
+    founded: "2013-03-26"
+    capital: { amount: 26300000, currency: TND, date: "2025-12-31" }
+    state_owned: false
+    activities:
+      - microfinance
+      - microcredit
+      - financial inclusion
+    confidence: A
+    basis: documented
+    notes:
+      - >-
+        Objet et forme : société anonyme de microfinance régie par le décret-loi
+        n° 2011-117 du 5 novembre 2011, modifié par la loi n° 2014-46 du 24
+        juillet 2014 ; date de constitution 26/03/2013 ; siège social 2, place
+        Mendès France, Mutuelleville, 1082 Tunis ; identifiant unique 1292840N.
+        Le numéro RCC n'est pas donné dans les sources lues : le champ
+        `registration` est omis plutôt que rempli par approximation, et un extrait
+        BRCT/RNE reste à demander.
+      - >-
+        Agrément : approbation du projet par l'Autorité de Contrôle de la
+        Microfinance (ACM) en février 2014, autorisation d'exercer du ministère
+        des Finances le 28 mars 2014, début de l'activité de microcrédit le 19 mai
+        2014. Le document de référence présente Taysir comme la première
+        institution de microfinance agréée en Tunisie au titre du décret-loi
+        2011-117 ; la date d'autorisation est documentée, le rang de « première »
+        est la formulation de la société.
+      - >-
+        Actionnariat au 30/09/2026 : Horchani Finance SARL, 2 629 880 actions
+        (26 298 800 DT, 99,9954 %) ; Horchani Pêches, Horchani Distribution des
+        Produits de la Mer, Société Tunisienne de Matériaux de Constructions,
+        Rached Horchani, Naila Bsiri Horchani et Rim Loukil, 20 actions chacun
+        (0,0008 %), soit 7 actionnaires (4 personnes morales, 3 personnes
+        physiques). Le document de référence décrit Horchani Finance comme une
+        SARL créée en novembre 2013, elle-même détentrice au 31/12/2025 de
+        participations dans BH Bank (18,55 %), BIAT (7,17 %), Amen Bank (5,00 %),
+        Tunisie Leasing (8,66 %), Attijari Leasing (9,09 %) et STAR (4,15 %).
+      - >-
+        Aucun lien de famille ou de propriété entre le groupe Horchani de Rached
+        Horchani et la fiche personne farhat-horchani n'est établi par les sources
+        lues ; aucun lien n'est affirmé ici.
+      - >-
+        Capital : 3 000 000 DT à la constitution (AGC du 26/03/2013, 30 000
+        actions de 100 DT) ; 26 300 000 DT au 31/12/2025 (263 000 actions de
+        100 DT) ; l'AGE du 16/10/2026 a divisé la valeur nominale de 100 DT à
+        10 DT, portant le nombre d'actions à 2 630 000 sans changer le capital.
+        L'offre au public de 526 000 actions (20,0 %) est décrite par l'avis de la
+        BVMT sans préciser s'il s'agit d'actions nouvelles ou d'actions cédées par
+        les actionnaires existants ; le point n'est pas tranché ici.
+      - >-
+        Chiffres clés au 30/09/2026 : 49 614 clients actifs (43 593 un an plus
+        tôt, +13,8 %) ; 35 agences dans 22 gouvernorats (33 agences à fin 2025) ;
+        encours brut de crédits 252,0 MDT (200,8 MDT un an plus tôt, +25,48 %) ;
+        produit net des activités de microfinance 35,3 MDT (+13,34 %) ; résultat
+        net 2025 17,5 MDT (14,3 MDT en 2024, +22,6 %) ; fonds propres 47,9 MDT à
+        fin 2025 ; 398 salariés au 31/12/2025 dont 58 % de femmes ; objectif de
+        50 agences à fin 2030 et projet de transformation digitale.
+      - >-
+        Introduction en Bourse : accord de principe du conseil d'administration
+        de la BVMT le 4 décembre 2026 pour l'admission de 2 630 000 actions au
+        marché principal ; offre au public de 526 000 actions (20,0 %) par offre à
+        prix ouvert, Tunisie Valeurs comme intermédiaire introducteur ; note
+        d'opération visée par le CMF encore requise. Document de référence 2026-2
+        enregistré par le CMF le 30 novembre 2026.
+      - >-
+        Due diligence Grant Thornton disclosed in the reference document: an
+        uncovered additional tax risk of 742 kDT at 31/12/2025, raised to 930 kDT
+        at 30/06/2026; an uncovered additional social risk of 22 kDT at
+        30/06/2026; an adjusted net asset of 47,9 MDT at 31/12/2025 and 57,2 MDT
+        at 30/06/2026. MicroRate institutional rating β+ with stable outlook,
+        October 2025. These are issuer-disclosed items, not a court or
+        administration finding.
+    reasoning: >-
+      The record is graded A because every field it asserts (legal form,
+      constitution date, capital and its balance-sheet date, state ownership,
+      activities) comes from the CMF-registered reference document, a tier-2
+      filing, cross-checked against the BVMT avis for the share count and
+      capital. The reference document is the issuer's own declaration registered
+      by the regulator, not an independent audit, which is why the notes keep
+      that distinction and why no RCC number or unstated ownership link is
+      supplied. The schema's `registration` object is left out rather than
+      guessed.
+    falsifiable_by: >-
+      The BRCT/RNE extract or the company's statutes would give the RCC number
+      and the exact registration date. The ACM agrément and the Ministry of
+      Finance authorisation would confirm or correct the 2014 dates. The audited
+      2025 financial statements and the 30 September 2026 interim statements
+      would confirm the capital, equity and result figures.
+    sources:
+      - cmf-ddr-taysir-2026-11-30
+      - bvmt-avis-taysir-admission-2026-12-04
+
+flags:
+  - kind: flag
+    id: nejib-chebbi-arrested-2025
+    note: >-
+      DATE DISCREPANCY, for a data editor. The canonical record says Ahmed Néjib
+      Chebbi was arrested on 4 December 2025 following the appeal ruling of
+      27 November 2025. The canonical event ev-complot-cassation-2026-09-03 says
+      the appeal-court verdicts were 28 November 2025, and Al-Arabi Al-Jadeed's
+      4 December 2026 anniversary piece also gives 28 November 2025. The
+      discrepancy is inside the graph, not between the graph and today's news:
+      either the arrest record's "27 November" or the cassation record's
+      "28 November" is wrong. The anniversary coverage supports the arrest date
+      (4 December 2025) and the twelve-year sentence but does not settle the
+      appeal-verdict day. Proposed action: read the appeal ruling or a court
+      report and correct one of the two records; do not change the arrest date.
+    sources:
+      - nawaat-chebbi-rally-2026-12-04
+      - bn-chebbi-anniversary-2026-12-04
+      - alaraby-chebbi-anniversary-2026-12-04
+
+notes:
+  - >-
+    The vote and the hour. Every source says Friday evening. No source read gives
+    a time. Mosaique FM filed at 21:30 Tunis and Babnet at 23:22, so the whole-text
+    vote had concluded by 21:30; Business News filed the solar article at 18:40,
+    so the article votes ran through the afternoon and early evening. The counts
+    cast sum to 115 votes, against 161 Assembly seats, and no source gives the
+    number of members present, so attendance is unknown and no quorum claim is
+    made. The sitting is described as a joint plenary with the CNRD, and the
+    Assembly's own page calls it a joint public sitting, but only ARP members voted
+    in this first stage.
+
+  - >-
+    The article arithmetic does not close. The published components are 80
+    committee articles (68 as drafted, 8 amended, 4 rejected), 22 adopted
+    additional articles and 7 adopted ministry articles. That gives 76 retained
+    committee articles plus 22 plus 7, or 105, not the 100 that Maher Ketari told
+    TAP the text contains. No source read explains the five-article gap: it could
+    be mergers, renumbering, or articles counted twice between the additional and
+    ministry series, but nothing read says so. The 100 stays as the chair's figure,
+    attributed, and no consolidated text was read. An earlier agency dispatch,
+    filed at 17:21 on 4 December, gave 21 adopted additional articles and 80
+    rejected or withdrawn, before three more were adopted in the evening sitting;
+    the final count of 22 adopted, 53 rejected and 26 withdrawn is the one used
+    here, and the intermediate 21 is recorded only as the sequence of the count.
+
+  - >-
+    Additional article 83, solar panels. Adopted by 55 votes for, 37 against and 12
+    abstentions, on an amended version presented by the finance ministry after the
+    author withdrew the original, without debate. It sets the customs duty on solar
+    panels under tariff heading 8541 at 10 per cent, against 20 per cent, and
+    abrogates the first paragraph of article 62 of the 2026 finance law, which had
+    itself removed the advantages of article 60 of the 2019 finance law; the effect
+    is that the reduced 7 per cent VAT rate continues to apply while the customs
+    duty falls to 10 per cent. Scope: heading 8541 covers photovoltaic cells and
+    panels, and no source says the article reaches inverters (heading 8504) or
+    storage batteries (heading 8507). Business News states expressly that the
+    adopted article does not settle the battery regime, which remains distinct, and
+    that the joint committees had rejected article 49 (customs and VAT exemption
+    for storage batteries) and article 50 (cutting the duty on imported collectors
+    from 30 to 10 per cent) on 23 November. The measure is therefore a partial
+    reinstatement of article 50's substance by another route, at a different rate
+    from the one article 50 proposed, and it leaves article 49's subject untouched.
+    Its number is that of the additional series; the final text will renumber it.
+
+  - >-
+    The social-security article. Adopted in the same sitting, reported by Webdo as
+    72 votes for, 17 against and 8 abstentions, a count no other source read
+    repeats. It revises the consumption tax on products under tariff positions
+    22.03 (beer), 22.04 (wine) and 22.08 (spirits and liqueurs), assigns the extra
+    revenue to the account for diversifying social-security financing, raises the
+    duty on games and competitions from 40 to 60 per cent, and assigns 60 per cent
+    of foreign-travel tax receipts to the same account. The finance minister,
+    presenting the amended version, said the government had re-submitted it after
+    the finance committee rejected it, that the proposed increase in the
+    foreign-travel tax was dropped, and that pensions risked not being paid in June
+    or July 2027 without additional resources. The same sitting amended article 96
+    bis (article 13 bis of the VAT code) to add sports associations to the bodies
+    whose international-cooperation donations are VAT-suspended up to the donation
+    amount; article 32 on recovering state claims from insurers; article 77 on
+    customs offences, with full exemption or reduced fines for cases with customs
+    reports or court decisions before 1 December 2026; and article 58 on
+    confidential procurement for bodies under defence, interior and finance; and
+    adopted an additional article easing settlements in criminal tax offences.
+
+  - >-
+    The CNRD stage was open, not decided, at the close of research. The Council
+    began examining and voting the bill's provisions on Saturday 5 December 2026 in
+    a plenary at the Bardo, chaired by Imed Derbali with finance minister Mechket
+    Slama Khaldi present, according to Mosaique FM at 13:30, African Manager and
+    Babnet at 14:01. Derbali's opening speech, as reported, is about the 2026-2030
+    development plan, social protection, agriculture, energy transition and
+    investment climate; no source read reports a CNRD count, a CNRD adoption, an
+    adjournment or a closing time. Research closed at about 15:10 Tunis, so the
+    Council may have adopted later the same day, and a later run should check TAP,
+    the CNRD site and the Assembly's blog. The CNRD site's feed was last built on
+    14 November 2026 and carried nothing on the 2027 finance bill.
+
+  - >-
+    Publication and file status. Issue 116 of the Journal Officiel, dated 4
+    December 2026, carries 25 pages and 50 texts: ministerial arrêtés, decree
+    2026-297 on expropriation for the Jendouba regional road, ISIE decision 2026-16
+    on the rotation of regional councils and local councils, and the central bank's
+    ten-day statement. No finance law and no related decree appear, which is
+    expected while the CNRD stage is unfinished. The pist.tn path named in the
+    brief returns 404 and was not used. The Assembly's legislative file for bill
+    2026/063 still read "bills and proposals before the plenary" at 15:00 on
+    5 December and listed the 4 December sitting among its meetings without an
+    adoption or transmission step, so it does not record the bill as adopted or
+    sent to the CNRD. The Assembly's blog feed had no post later than 2 December.
+
+  - >-
+    Not established: the number of members present and whether the 83 votes
+    command a majority of the Assembly's membership; the exact hour of the
+    whole-text vote; the consolidated text and the real article count, given the
+    105-versus-100 gap; whether articles 24, 49, 50 and 63, rejected in committee,
+    were put to the plenary at all; the final numbering of additional article 83;
+    the CNRD's result and time; promulgation; and any Journal Officiel publication
+    of the law. Webdo's reference to an official Assembly tally published on Friday
+    evening is the most promising route to an A grade and was not found; it should
+    be looked for on the Assembly's site and its Facebook page before the next
+    merge pass.
+  - >-
+    Note, not a record: on the evening of Friday 4 December 2026 the Ministry of
+    Health issued a communiqué announcing that Tunisia and the International
+    Vaccine Institute (IVI) had agreed to transfer the technology for producing
+    the tuberculosis vaccine to the Institut Pasteur de Tunis (IPT), to
+    strengthen the institute's capacity to manufacture the vaccine and to favour
+    its export to African markets. The same communiqué, as carried by TAP,
+    Mosaique FM, Nessma, Assabah News, Tunisie Numérique, L'Economiste Maghrebin
+    and African Manager, says it was also agreed to support Tunisia in preparing
+    a technical and financial study for a national biotechnology platform called
+    "Tunisia Bio Hub", and to support the strengthening of regulatory and
+    technical capacity for vaccine quality control. The announcement closed an
+    IVI delegation mission that opened at the Ministry of Health on 1 December
+    2026 and whose work health minister Mustapha Ferjani closed on Friday
+    4 December. The mission had been announced in October 2026 as running 1-4
+    December and as funded by South Korea. The brief's "1-5 December" is not
+    supported by any source read: 4 December 2026 was a Friday, and both the
+    October preview and the December coverage give 1-4 December.
+  - >-
+    Note, not a record, on what the sources do not establish. No signed
+    instrument, memorandum or convention is reported by any source read. The
+    ministry's verb is "agreed" (اتفقت / ont convenu); Tunisie Numérique and
+    L'Economiste render it as "a conclu un accord", which is stronger, but
+    neither names a signatory, a text, a duration or a place of signature, and
+    no source reports a ceremony. IVI had published no statement on the transfer
+    on ivi.int as of 5 December 2026 (its press-release list ends 24 November
+    2026), and no IVI confirmation was located on any platform. The ministry's
+    own page and Facebook post could not be retrieved: sante.tn returns no
+    matching news item in its search, and the ministry page
+    (facebook.com/santetunisie.rns.tn) serves only a login wall to anonymous
+    requests, so the communiqué is cited here through the outlets that reproduce
+    it with attribution. No cost, funding source, production volume, first-dose
+    date or named target market appears in the coverage; DNE Africa, which read
+    the same communiqué, says so explicitly. "Export to African markets" is an
+    objective stated by the ministry, not a secured arrangement or a signed
+    offtake. Proposed grade for the announcement as an event: B, basis reported,
+    verification needs-primary-source: a state agency, a private television, a
+    private radio, a daily and the business press carry the same evening
+    communiqué, but all derive from the single ministry statement and no
+    instrument or counterparty confirmation exists. The ministry's own text,
+    if retrieved, would support A.
+  - >-
+    Note, not a record, on the vaccine. The vaccine concerned is BCG. Assabah
+    News is the Tunisian outlet read that names it explicitly ("لقاح السلّ (BCG)"),
+    and DNE Africa independently states that the transfer covers BCG. IPT already
+    manufactures BCG: its own production page lists an intradermal BCG
+    lyophilisate of 20 doses per vial, produced since 1927 from the Pasteur
+    1173 P2 strain, and a fresh 75 mg/ml BCG suspension for intravesical
+    immunotherapy of bladder tumours. The 4 December announcement therefore
+    concerns the existing BCG line, strengthening it and aiming at export, not
+    the introduction of a new or experimental TB vaccine. No source read
+    mentions a novel TB vaccine candidate, and the DeCAFx project that IVI
+    presented during the 2 December visit is an mRNA platform, not a TB vaccine.
+    IPT describes itself as a public health establishment under the Ministry of
+    Health, affiliated to the University of Tunis El Manar and a member of the
+    Pasteur Network.
+  - >-
+    Graph worklist item, not a record: no event candidate is proposed because
+    the two principals of the transfer have no institution record, and this run
+    may write only its own outbox file. The Ministry of Health (ministry-health)
+    and Mustapha Ferjani (mustapha-ferjani) exist in the graph and would anchor
+    the announcement, but the Institut Pasteur de Tunis and the International
+    Vaccine Institute do not, so an event would name both only in prose. Two
+    institution records would unblock it, with the sources already gathered in
+    this file. First, the Institut Pasteur de Tunis: a public health
+    establishment under the Ministry of Health, at 13 place Pasteur, Belvédère,
+    Tunis, affiliated to the University of Tunis El Manar and a member of the
+    Pasteur Network, which has produced BCG since 1927. Second, the
+    International Vaccine Institute: a treaty-based international organization
+    established in 1997 at the initiative of the UNDP, headquartered in Seoul
+    with an Africa regional office in Kigali, which Tunisia joined as a member
+    state by a Board of Trustees vote on 23 September 2022 without having
+    deposited its instrument of accession. Once both records exist, the
+    announcement can be filed as an event dated 2026-12-04, category economic
+    with subcategory biotechnology (the event schema has no health category),
+    location gov-tunis, actors [mustapha-ferjani], institutions
+    [ministry-health] plus the two new ids, grade B, basis reported,
+    verification needs-primary-source.
+
+  - >-
+    FAO technical cooperation project. On Friday 4 December 2026 Tunisia and the
+    Food and Agriculture Organization signed a technical cooperation project for
+    the Tunisian Agricultural Strategy 2026-2035 and the National Food Security
+    and Nutrition Strategy 2040, per the FAO communiqué carried by African
+    Manager. Agriculture minister Ezzeddine Ben Cheikh and FAO representative in
+    Tunisia and North Africa coordinator Nabil Assaf signed it. The project is
+    meant to give the country a coherent strategic framework, set investment
+    priorities and strengthen planning and governance capacity, and to inform
+    the next five-year development plan. No text, amount, duration or budget
+    line was published, and the Ministry of Agriculture and the FAO have no
+    institution record in data/institutions.yaml, so this stays a note and a
+    graph worklist item, not an event.
+
+  - >-
+    Tunis El Manar and Üsküdar framework agreement. On Friday 4 December 2026
+    the University of Tunis El Manar signed a framework cooperation agreement
+    with Üsküdar University of Turkey at its Tunis headquarters, in the presence
+    of the Turkish ambassador, per the university communiqué carried by African
+    Manager. The agreement covers student mobility, exchanges of professors and
+    researchers, joint research projects and international conferences. No
+    text, term or amount was published, and neither university has an
+    institution record, so this is a note, not an event.
+
+  - >-
+    CEA and ZLECAf. On the evening of Thursday 3 December 2026 the director of
+    the United Nations Economic Commission for Africa's North Africa office,
+    Nassim Oulmane, met trade and export development minister Samir Abid in
+    Tunis, on the sidelines of a workshop presenting a CEA study with the trade
+    ministry on diversifying Tunisia's sources of African products under the
+    African Continental Free Trade Area. The two discussed priority sectors,
+    access to African markets, value chains and regional integration. No signed
+    instrument, programme or amount was reported; note only.
+
+  - >-
+    UNDP legal aid event. The UNDP runs "Les portes de l'aide juridique" at Dar
+    Lasram in the Tunis medina on 7, 8 and 9 December 2026, an awareness event
+    under its joint legal-aid and social-protection project with the World Bank,
+    launched in August 2023, funded by the Netherlands and run with the justice
+    ministry, the administrative tribunal, the social affairs ministry and the
+    bar. It coincides with the 16 days of activism against gender-based
+    violence. A future event with no instrument; note only.
+
+  - >-
+    Higher education and South Africa. Higher education and research minister
+    Mondher Belaid visited four South African research institutions during his
+    working visit: the Technology Innovation Agency, the Academy of Sciences,
+    the National Research Foundation and the national space agency, per the
+    ministry communiqué carried by African Manager. The talks covered research
+    valorisation, joint programmes, researcher and doctoral mobility, research
+    evaluation and Earth-observation and space applications, under the
+    2025-2027 joint action plan. No signed instrument; note only.
+
+  - >-
+    JORT 116 of 4 December 2026. The issue carries 25 pages and 50 texts:
+    ministerial arrêtés, decree 2026-297 expropriating land in Jendouba Sud and
+    Bou-Salem for the rehabilitation of regional road 75E2, ISIE decision
+    2026-16 on the rotation of the composition of regional councils and the
+    presidencies of local and regional councils for 5 December 2026 to 4 March
+    2027, and the central bank's ten-day statement. The personnel arrêtés are
+    mid-level appointments and promotions in the interior, finance, health,
+    education, agriculture and employment ministries; none is a governor, judge,
+    prosecutor, police commander or senior security appointment, so none is
+    proposed as a record. No finance law and no related decree appear, as
+    expected while the CNRD stage is unfinished. The issue was read on jort.tn;
+    the pist.tn French PDF path returned 404.
+
+  - >-
+    Migration. Two reports of migrant deaths off Chebba on 4 December 2026:
+    Kapitalis reports several migrants dead in a shipwreck without a count, and
+    Al Jazeera reports 23 dead, including four children, after a boat sank off
+    Tunisia, attributing the figure to the maritime guard. The counts are not
+    reconciled and the reports may describe the same or different incidents.
+    Migration deaths are outside the power graph and have been notes in previous
+    runs; no record is proposed.
+
+  - >-
+    NO CHANGE, already covered or outside the graph: the Banque de Tunisie's
+    third consecutive "Bank of the Year - Tunisia" award from The Banker (2024,
+    2025 and 2026; H1 2026 net income 95.6 million dinars, net banking income
+    292.1 million dinars); Inkyfada's budget analysis, which restates the
+    ARP-published 82.4 billion dinar budget and 14.615 billion dinar deficit
+    already carried by the 25 November committee event; the 4 December
+    platform-work workshop, already the 2026-12-04 labour candidate; Ilyes
+    Bellagha's book "Je ne suis pas un parti, mais j'expose un programme
+    politique", a publication and not a party; the death of surgeon Ridha Bel Haj
+    Hamida, who has no person record; the first doctoral school in the north-west
+    at the Béja biotechnology institute; organic date production in Kebili at
+    18,000 tonnes; the Rejiche youth complex inauguration; the Ellouhoum direct
+    sales point at El Ouardia; Visa's statement on digital payments; the Tunisian
+    economic mission to Nairobi on 24-29 January 2027; the agriculture
+    ministry's call to accelerate hydraulic and agricultural projects; the COMAR
+    marathon, weather, culture, sport and foreign news (Israel, Gaza, Iran,
+    bitcoin, the United States).

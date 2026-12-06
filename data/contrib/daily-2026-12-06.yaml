@@ -1,0 +1,988 @@
+# daily-2026-12-06: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-05T12:30:13Z (the newest feed item of the 2026-12-05
+#   run, still at needs-approval and not merged) to 2026-12-06T09:12:22Z (the
+#   newest item after this run's `npm run feed` in full mode, 15:0x local).
+#   35 items were screened: African Manager 22, Kapitalis 12, Nawaat 1;
+#   French 34, Arabic 1. The last-run.json copied in was the stale 2026-12-02
+#   file; novelty is computed from item timestamps and the previous report.
+# Sources used: `npm run feed` in full mode at 2026-12-06 15:0x local, exit 0,
+#   1,200 items at the cap, +6 new (Inkyfada), 6 aged out, 432 KB, languages
+#   fr 1,173, ar 20, en 7. Pages read at source are listed in the sources
+#   section and in docs/ops/daily-2026-12-06.md.
+# Research fanned out to three children with the dt-research brief, one narrow
+#   topic each: plf-cnrd, ugtt-hached, jort. At most 4 live. The jort child
+#   returned zero records; the results of the other two are folded below.
+# Cutoff: time.cutoff is 2026-12-03. The 5-6 December records would advance it
+#   to the coverage date 2026-12-06 at merge, with scripts/parameters.ts and
+#   scripts/test-parameters.ts. No cutoff move is made at gate 1.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: africanmanager-cnrd-29-2026-12-06
+    title: "PLF 2027: le CNRD adopte 29 articles, en rejette deux"
+    publisher: African Manager
+    date: "2026-12-06"
+    url: https://africanmanager.com/plf-2027-le-cnrd-adopte-29-articles-en-rejette-deux/
+    tier: 3
+    lang: fr
+    excerpt: Réunis en séance plénière, samedi soir, pour voter le projet de loi de finances
+      (PLF) 2027, les membres du Conseil national des régions et des districts (CNRD)
+      ont adopté les articles 42 à 72. En revanche, ils ont rejeté les articles 54 et
+      66.
+    note: 'The starting lead, read in full. Filed 6 December 2026 at 08:12Z (09:12 Tunis);
+      the page carries only the date. It gives the 42-72 batch as 29 adopted and two
+      rejected, lists the measures, and describes article 54 (tax deduction for
+      individuals buying self-consumption photovoltaic stations or domestic storage) and
+      article 66 (VAT cut to 7 per cent for lawyers, notaries, bailiffs and court
+      experts). Its closing sentence, "Les deux dispositions sortiront donc du projet",
+      overstates the position: the text still has to go through a joint committee. It
+      gives no whole-text count and no hour.'
+  - id: arp-plenary-8077-2026-12-05
+    title: جلسة عامة مشتركة يوم السبت 5 ديسمبر 2026 لتصويت أعضاء المجلس الوطني للجهات
+      والأقاليم، في مرحلة ثانية، على المهمات والمهمات الخاصة وعلى مشروع قانون المالية
+      لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-05"
+    url: https://www.arp.tn/reunion/details/8077
+    tier: 2
+    lang: ar
+    excerpt: تستأنف الجلسة العامة المشتركة أشغالها يوم السبت 5 ديسمبر 2026 بداية من الساعة
+      العاشرة (10:00) صباحا لتصويت أعضاء المجلس الوطني للجهات والأقاليم، في مرحلة ثانية،
+      على مشروع قانون المالية لسنة 2027 المصادق عليه من قبل مجلس نواب الشعب، بما في ذلك
+      اعتمادات المهمات والمهمات الخاصة وعلى فصول مشروع قانون المالية لسنة 2027 فصلا فصلا
+      والتصويت على المشروع برمته.
+    note: The Assembly's own page for the sitting, read on 6 December 2026. The date field
+      reads 2026-12-05 09:00:00 with 10:00 beside it; the room is the plenary hall; the
+      bill is 2026/063. The agenda is exactly the second-stage CNRD vote on the mission
+      and special-mission appropriations, the articles one by one and the bill as a
+      whole. It carries no attendance, count or result.
+  - id: arp-plf-2027-project-4328-2026-12-06
+    title: مشروع قانون عدد 063/ 2026 يتعلّق بقانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-06"
+    url: https://www.arp.tn/loi/project/4328
+    tier: 2
+    lang: ar
+    excerpt: "المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة"
+    note: The Assembly's legislative file for the bill, read on 6 December 2026 at about
+      15:00 Tunis. The page has no publication date; the date here is the read date. The
+      stage field still classes bill 2026/063 among the bills before the plenary, not as
+      adopted. Under the first-reading plenary tab it lists six ARP sittings, 30
+      November to 4 December, and one CNRD-stage sitting, 8077 of 5 December; it records
+      no result, no transmission to the president and no whole-text vote.
+  - id: arp-blog-feed-2026-12-06
+    title: مدونة مجلس نواب الشعب (Atom feed)
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-06"
+    url: https://www.arp.tn/blog/1/feed
+    tier: 2
+    lang: ar
+    excerpt: ملخّص فعاليّات الجلسة العامة المشتركة ليوم الاربعاء 02 ديسمبر 2026 (مواصلة
+      التصويت على أحكام مشروع قانون المالية لسنة 2027، في مرحلة أولى، من قبل أعضاء مجلس
+      نواب الشعب)
+    note: Read on 6 December 2026. The feed's updated field is 2026-12-02T18:41:32Z and its
+      newest entry is the summary of the 2 December sitting (post 9865). There is no
+      summary for 3, 4, 5 or 6 December, so the Assembly had published no account of the
+      CNRD stage when this file was written. A negative check, used to explain the
+      grade.
+  - id: mosaique-cnrd-opening-2026-12-05
+    title: مجلس الجهات والأقاليم ينطلق في التصويت على ميزانية الدولة لسنة 2027
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539370/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85-%D9%8A%D9%86%D8%B7%D9%84%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2027
+    tier: 3
+    lang: ar
+    excerpt: شرع نواب المجلس الوطني للجهات والأقاليم، مساء السبت، في التصويت على مشروع قانون
+      المالية لسنة 2027، فصلاً فصلاً. ... وصادق النواب على عنوان المشروع بإجماع
+      الحاضرين، أيّ 57 صوتا موافقا.
+    note: "TAP text, credited at the foot, filed 5 December 2026 at 17:16 Tunis. It places
+      the joint plenary at the Bardo under Imed Derbali with Mechket Slama Khaldi
+      present, states that the vote runs by majority of those present with a quorum of
+      one third of the Council (26 members), and gives the order: title, mission
+      appropriations, articles and amendments, additional articles, then the bill as a
+      whole. It records the start of the article vote, not a result."
+  - id: mosaique-cnrd-budget-provisions-2026-12-05
+    title: "مشروع قانون المالية: مجلس الجهات والأقاليم يُصادق على أحكام الميزانية"
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539378/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85-%D9%8A-%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: صادق نواب المجلس الوطني للجهات والأقاليم، اليوم السبت، على أحكام الميزانيّة
+      الواردة بمشروع قانون المالية لسنة 2027 والتي تضبط مداخيل ميزانية الدولة في حدود 54
+      مليارا و280 مليون دينار، مقابل نفقات بقيمة 68 مليارا و895 مليون دينار.
+    note: TAP text, filed 5 December 2026 at 19:14. The budget-provisions block, reported at
+      committee stage as articles 1 to 12, was adopted with revenue 54.280 billion
+      dinars, spending 68.895 billion, a 14.615 billion deficit, 28.122 billion of
+      financing, 692,702 authorised staff, a 9 billion state guarantee ceiling and a 9.8
+      billion central-bank facility. No count on this vote.
+  - id: mosaique-cnrd-articles-13-41-2026-12-05
+    title: "مشروع قانون المالية: مجلس الجهات يُصادق على الفصول من 13 إلى 41"
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539385/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%8A-%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%B5%D9%88%D9%84-%D9%85%D9%86-13-%D8%A5%D9%84%D9%89-41
+    tier: 3
+    lang: ar
+    excerpt: صادق نواب المجلس الوطني للجهات والأقاليم، مساء السبت بقصر باردو، باغلبية
+      الاصوات على الفصول من 13 إلى 41 من مشروع قانون المالية لسنة 2027.
+    note: TAP text, filed 5 December 2026 at 20:06. It lists the articles 13-41 measures
+      article by article, SME and startup credit lines, the social security financing
+      account, the first-home tax relief, the 3 per cent disability recruitment quota,
+      the car-purchase advantage, the livestock fund and the olive-oil financing line,
+      and records no rejection in this batch.
+  - id: mosaique-cnrd-missions-2026-12-05
+    title: مجلس الجهات يُصادق على اعتمادات كافة مُهمات ميزانية الدولة لسنة 2027
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539396/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%8A-%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D8%A7%D8%AA-%D9%83%D8%A7%D9%81%D8%A9-%D9%85-%D9%87%D9%85%D8%A7%D8%AA-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2027
+    tier: 3
+    lang: ar
+    excerpt: صادق نواب المجلس الوطني للجهات والأقاليم على اعتمادات كافة مهمات ميزانية الدولة
+      لسنة 2027.
+    note: TAP text, filed 5 December 2026 at 22:18. All mission and special-mission
+      appropriations were adopted, including the ISIE mission after its reinsertion,
+      before the Council moved to the remaining articles. It gives no count for the
+      mission votes.
+  - id: assarih-cnrd-missions-isie-2026-12-05
+    title: مجلس الجهات والأقاليم يصادق على قانون المالية 2027 واعتمادات المهمات والمهمات
+      الخاصة
+    publisher: Assarih (with TAP)
+    date: "2026-12-05"
+    url: https://assarih.com/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%86%D9%88%D9%86/
+    tier: 3
+    lang: ar
+    excerpt: وأعاد المجلس إدراج اعتمادات الهيئة العليا المستقلة للانتخابات، بقيمة 57,724
+      مليون دينار للتعهد ومثلها للدفع، بعد أن رفض مجلس نواب الشعب المصادقة عليها يوم 1
+      ديسمبر الجاري. ... وصادق النواب على مقترح تعديل ثان يتعلق بمهمة النفقات الطارئة
+      وغير الموزعة، وذلك بـ47 صوتا موافقا مقابل احتفاظ 7 نواب ورفض 3.
+    note: TAP text, filed 5 December 2026. It gives the ISIE reinsertion (57.724 MD in
+      commitment and payment credits), the seven-member amendment defended by Jemai
+      Zouidi, the offsetting cut in the emergency/unallocated mission (commitment
+      credits 1,868.790 to 1,811.066 MD; payment credits 1,052.249 to 994.525 MD) passed
+      47-7-3, and the mission totals (education 9,469.5 MD; financing 7,968 MD; industry
+      7,884.221 MD; defence 7,097.679 MD; interior 6,701.33 MD). It is written after the
+      mission votes but before the 42-72 result.
+  - id: mosaique-cnrd-art54-2026-12-05
+    title: مجلس الجهات يرفض الفصل المتعلق بدعم تركيب منظومات الطاقة الشمسية
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539410/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D8%AF%D8%B9%D9%85-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: أسقط نواب المجلس الوطني للجهات والأقاليم الفصل 54 المتعلق بدعم اقتناء وتركيب
+      محطات الطاقة الفولطاضوئية.
+    note: TAP text, filed 5 December 2026 at 22:54. It describes article 54 as direct
+      support to individuals for buying and installing self-consumption photovoltaic
+      stations or domestic electricity storage, and reports the finance ministry's
+      reservations about the budget impact and the risk of tax evasion through the
+      personal-income-tax deduction. No count in this piece; the count is in the CNRD
+      communiqué carried by Diwan FM.
+  - id: mosaique-cnrd-art66-2026-12-05
+    title: مجلس الجهات والأقاليم يُسقط الفصل 66 من مشروع قانون المالية
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539392/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85-%D9%8A%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D9%81%D8%B5%D9%84-66-%D9%85%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: أسقط نواب المجلس الوطني للجهات والأقاليم، خلال الجلسة العامة المنعقدة مساء
+      السبت، والمُخصّصة للتصويت على مشروع قانون المالية لسنة 2027، الفصل 66 المتعلق
+      بالتخفيض في نسبة الأداء على القيمة المضافة الموظفة على خدمات النفاذ إلى العدالة.
+    note: TAP text, filed 5 December 2026 at 23:51. It gives the content, VAT at 7 per cent
+      instead of the general rate, which it puts at 19 per cent, for services by
+      lawyers, public witnesses, bailiffs and court experts, and records that the CNRD's
+      rejection aligned with finance minister Mechket Slama Khaldi, who had opposed the
+      article before the ARP on 4 December and defended the general rate.
+  - id: mosaique-cnrd-cmp-2026-12-06
+    title: "قانون المالية: لجنة متناصفة للحسم في نقاط الخلاف بين المجلسَيْن"
+    publisher: Mosaique FM (with TAP)
+    date: "2026-12-06"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539445/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%AC%D9%86%D8%A9-%D9%85%D8%AA%D9%86%D8%A7%D8%B5%D9%81%D8%A9-%D9%84%D9%84%D8%AD%D8%B3%D9%85-%D9%81%D9%8A-%D9%86%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A8%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D9%8A-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA
+    tier: 3
+    lang: ar
+    excerpt: قال رئيس لجنة المالية بالمجلس الوطني للجهات والأقاليم، علي الحسومي البيولي، إن
+      نقاط الخلاف بين المجلسين حول مشروع قانون المالية لسنة 2027، وأبرزها اعتمادات
+      الهيئة العليا المستقلة للانتخابات، سيتم إحالتها على لجنة متناصفة تتولى إعداد صيغة
+      موحدة بشأن الأحكام محل الخلاف.
+    note: TAP interview with Ali Hassoumi Bayouli, filed 6 December 2026 at 13:12. The joint
+      committee has ten members, five from each chamber, is named by the two presidents,
+      had not been formed because it is created only after the CNRD completes adoption,
+      and has three days to agree; a second joint plenary must then be held within three
+      days. If it fails, or the ARP does not approve the unified text, the ARP version
+      is adopted. The piece says the CNRD resumes at 14:00 on 6 December from article 73
+      of the 100-article ARP text, and gives the ISIE reinsertion as 54 for, 3
+      abstentions and 4 against.
+  - id: diwan-cnrd-69-2026-12-06
+    title: مجلس الجهات يصادق على 69 فصلاً من مشروع قانون المالية ويرفض فصلين
+    publisher: Diwan FM (citing a CNRD communiqué)
+    date: "2026-12-06"
+    url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-69-%D9%81%D8%B5%D9%84%D8%A7%D9%8B-%D9%85%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D9%8A%D8%B1%D9%81%D8%B6-%D9%81%D8%B5%D9%84%D9%8A%D9%86
+    tier: 3
+    lang: ar
+    excerpt: صادق المجلس الوطني للجهات والأقاليم خلال جلسة عامة مساء أمس السبت 5 ديسمبر
+      2026، على 69 فصلا من مجموع 72 فصلا، من مشروع قانون المالية لسنة 2027، منها 67 فصلا
+      في صيغتها الأصلية وفصلان بعد تعديلهما.
+    note: "Filed 6 December 2026 at 13:51, citing a CNRD communiqué issued that day and
+      linking to its Facebook post, which could not be read directly. It gives the
+      rejection counts: article 54, 3 for, 4 abstentions, 51 against; article 66, 5 for,
+      6 abstentions, 43 against. The total does not reconcile: 69 adopted plus 2
+      rejected is 71 of 72, while the published batches give 41 adopted in articles 1-41
+      plus 29 in 42-72, i.e. 70 adopted and 2 rejected."
+  - id: radionationale-cnrd-42-72-2026-12-06
+    title: "مشروع قانون المالية لسنة 2027: مجلس الجهات والأقاليم يصادق على الفصول من 42 إلى
+      72 ويسقط فصلين"
+    publisher: الإذاعة الوطنية (Radio Nationale)
+    date: "2026-12-06"
+    url: https://www.radionationale.tn/article/6b151262da2f5e5f98ce8585/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2027-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%B5%D9%88%D9%84-%D9%85%D9%86-42-%D8%A5%D9%84%D9%89-72-%D9%88%D9%8A%D8%B3%D9%82%D8%B7-%D9%81%D8%B5%D9%84%D9%8A%D9%86
+    tier: 3
+    lang: ar
+    excerpt: صادق نواب المجلس الوطني للجهات والأقاليم، خلال الجلسة العامة المنعقدة مساء أمس
+      السبت والمخصصة للتصويت على مشروع قانون المالية لسنة 2027، على الفصول من 42 إلى 72،
+      في حين أسقطوا الفصلين 54 و66.
+    note: "Public broadcaster, filed 6 December 2026 at 08:37. The fullest list of the 42-72
+      measures: VAT suspension or reduction on imported equipment with no local
+      equivalent; zero duty on leather, footwear, perfume, cosmetics, wood and furniture
+      inputs; exemption for technopole laboratory equipment; 50 per cent state cover of
+      export insurance premiums to Africa; relief for milk-derivative inputs; VAT
+      suspension on ship repair, flight simulators and pilot training; the CTN
+      extension; public projects financed by grants or foreign loans; solar collectors
+      at 10 per cent; renewables and storage in the investment code with the 50 per cent
+      incentive ceiling; the STS, OACA, CPG and SNCPA operations; restructuring benefits
+      to 2029; the marble and granite duty to 2031; leasing/ijara VAT unification;
+      e-invoicing deferred to 1 January 2028; continuing-training financing; and secret
+      procurement. No byline or agency credit is visible, but the text matches the TAP
+      dispatches."
+  - id: leconomiste-cnrd-29-2026-12-06
+    title: "PLF 2027 : le CNRD adopte 29 articles, mais rejette le solaire domestique et la
+      TVA réduite pour les auxiliaires de justice"
+    publisher: L'Économiste Maghrébin
+    date: "2026-12-06"
+    url: https://www.leconomistemaghrebin.com/2026/12/06/plf-2027-le-cnrd-adopte-29-articles-mais-rejette-le-solaire-domestique-et-la-tva-reduite-pour-les-auxiliaires-de-justice/
+    tier: 3
+    lang: fr
+    excerpt: Réunis en séance plénière dans la soirée du samedi 5 courant pour examiner le
+      projet de loi de finances (PLF) 2027, les élus du Conseil national des régions et
+      des districts (CNRD) ont validé 29 dispositions (articles 42 à 72), tout en
+      retoquant les articles 54 et 66.
+    note: Bylined Talel Bahoury, filed 6 December 2026 at 10:52. Confirms the 29/2 count and
+      repeats the measure list. It says the two rejected measures "disparaissent donc du
+      texte", which is premature given the joint committee. It gives no whole-text
+      count.
+  - id: mosaique-khaldi-figures-2026-12-05
+    title: "وزيرة المالية: ارتفاع النفقات التنموية بنسبة 7.6% في ميزانية 2027"
+    publisher: Mosaique FM
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/amp/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1539361/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D9%81%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%88%D9%8A%D8%A9-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-7-6-%D9%81%D9%8A-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-2027
+    tier: 3
+    lang: ar
+    excerpt: وكشفت الخالدي أن النفقات ذات الصبغة التنموية سجلت ارتفاعاً بنسبة 7.6% لتبلغ
+      12.530 مليون دينار ... كما أفادت بأن ميزانية الدولة تضمنت اعتمادات بقيمة 11.846
+      مليون دينار لدعم المحروقات والمواد الأساسية والنقل ... إلى جانب تخصيص 5.090 مليون
+      دينار للتدخلات الاجتماعية.
+    note: "Bylined Salah Eddine Karimi, filed 5 December 2026 at 16:31, reporting Mechket
+      Slama Khaldi's remarks to CNRD members on Saturday: development spending up 7.6
+      per cent to 12,530 MD, 11,846 MD for fuel, basic-goods and transport subsidies,
+      and 5,090 MD for social interventions. No TAP credit. These are her figures, not
+      an official table, and no source read reports Derbali giving figures."
+  - id: businessnews-cnrd-begins-2026-12-05
+    title: "Loi de finances 2027 : après l’ARP, le Conseil des régions entre en scène"
+    publisher: Business News
+    date: "2026-12-05"
+    url: https://businessnews.com.tn/2026/12/05/loi-de-finances-2027-apres-larp-le-conseil-des-regions-entre-en-scene/1432331/
+    tier: 3
+    lang: fr
+    excerpt: Le lendemain matin, les élus du CNRD ont entamé l'examen des articles au palais
+      du Bardo, lors d'une séance plénière présidée par Imed Derbali, en présence de la
+      ministre des Finances, Mechket Slama Khaldi.
+    note: Bylined Raouf Ben Hedi, filed 5 December 2026 at 15:56 and updated at 16:28. It
+      confirms the ARP adoption on Friday 4 December and the CNRD sitting the next day
+      at the Bardo. It records Derbali's opening themes, health, transport, housing,
+      education, employment, social protection, food and water sovereignty, renewables,
+      the business climate and the 2026-2030 development plan, with no figures, and
+      describes the joint committee mechanism in general terms.
+  - id: businessnews-69-72-2026-12-06
+    title: "Avocats et photovoltaïque : deux mesures fiscales adoptées par l’ARP rejetées
+      par le Conseil des régions"
+    publisher: Business News
+    date: "2026-12-06"
+    url: https://businessnews.com.tn/2026/12/06/avocats-et-photovoltaique-deux-mesures-fiscales-adoptees-par-larp-rejetees-par-le-conseil-des-regions/1432430/
+    tier: 3
+    lang: fr
+    excerpt: "Le Conseil national des régions et des districts a achevé, samedi 5 décembre
+      2026, l’examen du projet de loi de finances 2027. Réuni en séance plénière
+      commune, il a approuvé 69 des 72 articles soumis à son vote, mais en a rejeté deux
+      : les articles 54 et 66, portant respectivement sur les incitations fiscales à
+      l’installation d’équipements photovoltaïques domestiques et la réduction de la TVA
+      sur les services liés à l’accès à la justice."
+    note: Bylined Sarra Hlaoui, published and updated 6 December 2026 at 14:42 Tunis. It
+      gives 69 adopted of 72, 67 in their initial version and two amended, and the
+      rejection counts 51 votes against, 3 for and 4 abstentions (article 54) and 43
+      against, 5 for and 6 abstentions (article 66). It says a commission paritaire will
+      examine the divergences "avant la poursuite du processus d'adoption définitive"
+      and reports no whole-text vote or count. Its "achevé ... l'examen" covers the
+      Saturday tranche and is not evidence of final adoption.
+  - id: businessnews-isie-cmp-2026-12-05
+    title: "Le budget de l’Isie recalé par l’ARP, repêché par le Conseil des régions : qui
+      aura le dernier mot ?"
+    publisher: Business News
+    date: "2026-12-05"
+    url: https://businessnews.com.tn/2026/12/05/le-budget-de-lisie-recale-par-larp-repeche-par-le-conseil-des-regions-qui-aura-le-dernier-mot/1432365/
+    tier: 3
+    lang: fr
+    excerpt: Réunis en séance plénière commune, samedi 5 décembre 2026, les membres du
+      Conseil national des régions et des districts ont approuvé la réintégration des
+      crédits de la mission spéciale de l’Isie dans le projet de loi de finances 2027.
+      Le premier vote a recueilli 54 voix pour, trois abstentions et quatre voix contre.
+    note: "Bylined Nadya Jennene, published 5 December 2026 at 19:06. It gives the ISIE
+      reinsertion 54-3-4, the amended mission credits 53-3-4, and 57.724 MD in
+      commitment and payment credits. It sets out articles 14-18 of décret-loi 2024-1: a
+      commission paritaire of both chambers, three days, a second joint plenary, and
+      transmission to the president only if both chambers approve; if the ARP rejects
+      the common text or the committee fails, the ARP version goes to the president.
+      This is the clearest statement found that the CNRD's rejection of articles 54 and
+      66 is not final."
+  - id: jort-116-2026-12-04
+    title: Journal Officiel de la République Tunisienne, n° 116 du 4 décembre 2026
+    publisher: Journal Officiel de la République Tunisienne (JORT)
+    date: "2026-12-04"
+    url: https://jort.tn/view/journal-officiel/fr/2026/116/
+    tier: 1
+    lang: fr
+    excerpt: Journal Officiel n° 116 du 4 décembre 2026. 25 pages, 50 textes. Décret n°
+      2026-297 du 2 décembre 2026 portant expropriation pour cause d'utilité publique
+      ... Décision de l'Instance supérieure indépendante pour les élections n° 2026-16
+      du 2 décembre 2026 ...
+    note: Read on 6 December 2026. The issue contains ministerial arrêtés, decree 2026-297,
+      the ISIE decision on the rotation of regional councils and the central bank's
+      ten-day statement. There is no finance law and no text connected with bill
+      2026/063. It is the latest issue on jort.tn.
+  - id: jort-home-2026-12-06
+    title: jort.tn, derniers numéros
+    publisher: Journal Officiel de la République Tunisienne (jort.tn archive)
+    date: "2026-12-06"
+    url: https://jort.tn/
+    tier: 1
+    lang: fr
+    excerpt: Derniers numéros ... 116 Journal Officiel 2026 · français · arabe.
+    note: Read 6 December 2026 at about 14:00 UTC (15:00 Tunis); the page said it had been
+      updated seven minutes earlier. The latest issue was still 116 of 4 December, with
+      no issue 117 and no special issue. The PIST path
+      https://www.pist.tn/jort/2026/2026F/Jo1172026.pdf returns 404, the same result the
+      5 December run got for issue 116.
+  - id: cnrd-site-2026-12-06
+    title: المجلس الوطني للجهات والأقاليم, آخر الأحداث
+    publisher: المجلس الوطني للجهات والأقاليم (CNRD)
+    date: "2026-12-06"
+    url: https://www.cnrd.tn/
+    tier: 2
+    lang: ar
+    excerpt: رئيس المجلس الوطني للجهات والأقاليم ورئيس مجلس نواب الشعب يستقبلان رئيسة
+      الحكومة, الاثنين 09 نوفمبر 2026.
+    note: "The Council's homepage, read on 6 December 2026. Its latest item is dated 9
+      November 2026; it carries no page, communiqué, agenda or result for the 5-6
+      December sitting. A negative check: the first-party communiqué cited by Diwan FM
+      was posted on Facebook, not on the site."
+  - id: tap-hached-march-2026-12-05
+    title: "Commémoration du 74e anniversaire de l'assassinat de Hached: Marche syndicale à
+      la capitale"
+    publisher: وكالة تونس إفريقيا للأنباء (TAP)
+    date: "2026-12-05"
+    url: https://www.tap.info.tn/fr/Portail-Soci%C3%A9t%C3%A9/20880330-comm%C3%A9moration-du
+    tier: 2
+    lang: fr
+    excerpt: Une marche syndicale a démarré, samedi matin, de la place Mohamed Ali (siège de
+      l'Union générale tunisienne du travail (UGTT), à Tunis, afin de commémorer le 74e
+      anniversaire de l'assassinat du leader syndical national Farhat...
+    note: State agency dispatch, dated 05/12/2026 16:13 Tunis. Read on 6 December 2026; only
+      the opening paragraph is served without a subscription, and the "Plus" link does
+      not expand for an anonymous request, so the excerpt stops where the public text
+      stops. It confirms the agency, the date, the starting point and the anniversary.
+      Its English edition (item 20880640, "UGTT stages march marking 74th anniversary of
+      Farhat Hached's assassination", 05/12/2026 17:00) carries the same truncated
+      opening and adds no detail. Neither edition can be cited for the route's end, the
+      speakers or the demands. TAP describes the start as "samedi matin", where La
+      Presse, Webdo and Babnet give midday.
+  - id: nawaat-hached-march-2026-12-05
+    title: في ذكرى اغتيال حشاد، الاتحاد يندّد بالقمع والتهميش
+    publisher: Nawaat
+    date: "2026-12-05"
+    url: https://nawaat.org/2026/12/05/%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%ad%d8%b4%d8%a7%d8%af%d8%8c-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%8a%d9%86%d8%af%d9%91%d8%af-%d8%a8%d8%a7%d9%84/
+    tier: 3
+    lang: ar
+    excerpt: نفّذ اتحاد الشغل، السبت 5 ديسمبر، مسيرته السنوية في ذكرى اغتيال حشاد، انطلاقا
+      من بطحاء محمد علي وصولا إلى ضريح مؤسس الاتحاد بالقصبة. المسيرة النقابية أعلت
+      شعارات تطالب بالقطع مع العبث والاستبداد، مطالبة بحرية العمل النقابي والسياسي وعودة
+      الحوار والمفاوضات الاجتماعية، لإنقاذ البلاد من الوضع المتردي الذي بلغته.
+    note: "Independent Tunisian outlet, bylined Najla Ben Salah, published 5 December 2026,
+      read in full. A single-paragraph report: it fixes the date, the annual character
+      of the march, the start at Mohamed Ali Square and the end at the founder's
+      mausoleum in the Kasbah, and gives the slogans and demands in its own words (a
+      break with \"chaos and despotism\", union and political freedoms, a return to
+      social dialogue and negotiations). It gives no attendance figure, no speaker, no
+      time of day and no decision."
+  - id: lapresse-hached-march-2026-12-05
+    title: "Commémoration du 74e anniversaire de l'assassinat de Farhat Hached : Marche au
+      centre-ville de Tunis de la place Mohamed Ali à la Kasbah"
+    publisher: La Presse de Tunisie
+    date: "2026-12-05"
+    url: https://www.lapresse.tn/2026/12/05/commemoration-du-74e-anniversaire-de-lassassinat-de-farhat-hached-marche-au-centre-ville-de-tunis-de-la-place-mohamed-ali-a-la-kasbah/
+    tier: 3
+    lang: fr
+    excerpt: En guise de commémoration du soixante-quatorzième anniversaire de l'assassinat
+      du leader syndical et national Farhat Hached, une marche syndicale a pris le
+      départ, ce samedi 5 décembre 2026 à midi, depuis le siège historique de l'Union
+      générale tunisienne du travail (UGTT) à la place Mohamed Ali El Hammi au
+      centre-ville de Tunis.
+    note: "National daily, bylined Abir Chemli, 5 December 2026, read in full. The fullest
+      account of the route: start at midday at the UGTT's historic headquarters, Avenue
+      Mongi Slim to Bab Souika, then rue Bab Benat to the Hached mausoleum on the Kasbah
+      square; barriers and marking tape along about two-thirds of Avenue Mongi Slim,
+      security units and civil protection escorting. It puts the crowd at \"plusieurs
+      dizaines de syndicalistes\" and reports Slaheddine Selmi's address before the
+      mausoleum, with the Fatiha recited. It gives no official crowd figure."
+  - id: babnet-hached-march-2026-12-05
+    title: مسيرة نقابية بالعاصمة ترفع شعار "شغل، حرية، كرامة وطنية"
+    publisher: Babnet
+    date: "2026-12-05"
+    url: https://www.babnet.net/cadredetail-341110.asp
+    tier: 4
+    lang: ar
+    excerpt: انطلقت، ظهر اليوم السبت، مسيرة نقابية من أمام مقر الاتحاد العام التونسي للشغل
+      ببطحاء محمد علي الحامي بالعاصمة، إحياءً للذكرى الرابعة والسبعين لاغتيال الزعيم
+      النقابي الوطني فرحات حشاد.
+    note: Filed Saturday 5 December 2026 at 14:43 Tunis, read in full after decoding the
+      page's cp1256 text. It carries the noon start, the same route in the same order
+      and the same security detail as La Presse's French account, so the two are treated
+      as one line of transmission rather than as independent witnesses. It adds the
+      Arabic wording of the slogan "شغل، حرية، كرامة وطنية", "عشرات النقابيين" for the
+      crowd, Selmi's criticism of the 2027 budget and the announcement of the 17
+      December march.
+  - id: businessnews-hached-march-2026-12-05
+    title: "Farhat Hached, la faim et les libertés : le réquisitoire de Selmi contre le
+      pouvoir"
+    publisher: Business News
+    date: "2026-12-05"
+    url: https://businessnews.com.tn/2026/12/05/farhat-hached-la-faim-et-les-libertes-le-requisitoire-de-selmi-contre-le-pouvoir/1432310/
+    tier: 3
+    lang: fr
+    excerpt: À l'occasion du 74e anniversaire de l'assassinat de Farhat Hached, l'Union
+      générale tunisienne du travail (UGTT) a fait de la commémoration de son fondateur
+      un moment de mobilisation et de contestation sociale.
+    note: "By Nadya Jennene, filed 5 December 2026 at 14:36 and updated at 17:51, read in
+      full behind an \"abonnés\" label that did not block the text. The most detailed
+      account of the speech: the day began with the executive bureau meeting Hached's
+      family; Selmi spoke after the march and before the family and unionists; he called
+      for the fight against poverty, marginalisation, repression and injustice, for
+      public and individual freedoms, and said the 2027 budget answered neither
+      employment nor prices nor wages. It quotes \"La Tunisie d'abord ! Le peuple avant
+      tout !\" and reports the banner ban in Tunis and Sfax with Selmi's ironic thanks
+      to the executive. It says the president had visited the mausoleum earlier and that
+      no union representative appeared to be present."
+  - id: espacemanager-hached-march-2026-12-05
+    title: "UGTT : Marche à l'occasion du 74ᵉ anniversaire de l'assassinat de Farhat Hached"
+    publisher: Espace Manager
+    date: "2026-12-05"
+    url: https://espacemanager.com/ugtt-marche-a-loccasion-du-74%E1%B5%89-anniversaire-de-lassassinat-de-farhat-hached/
+    tier: 3
+    lang: fr
+    excerpt: À l'occasion du 74ᵉ anniversaire de l'assassinat de Farhat Hached, l'Union
+      Générale Tunisienne du Travail a organisé une marche sur un parcours reliant le
+      siège de la centrale syndicale au mausolée du leader syndicaliste, place de la
+      Kasbah.
+    note: "Business news site, 5 December 2026, no byline and no publication time, read in
+      full. Independent short write-up: it confirms the route from the union
+      headquarters to the mausoleum at the Kasbah, Selmi's address, his statement that
+      the state budget does not meet expectations on employment, prices and wages, and
+      the announcement of a new peaceful, civil and social march on 17 December."
+  - id: anadolu-hached-march-2026-12-05
+    title: نقابيون تونسيون يتظاهرون للمطالبة بتحسين الأوضاع المعيشية
+    publisher: Anadolu Agency (AA)
+    date: "2026-12-05"
+    url: https://www.aa.com.tr/ar/%D8%AA%D9%88%D9%86%D8%B3/%D9%86%D9%82%D8%A7%D8%A8%D9%8A%D9%88%D9%86-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D9%88%D9%86-%D9%8A%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88%D9%86-%D9%84%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9/4149139
+    tier: 3
+    lang: ar
+    excerpt: تظاهر مئات النقابيين بالعاصمة التونسية، السبت، في الذكرى الـ74 لاغتيال مؤسس
+      الاتحاد العام التونسي للشغل فرحات حشاد، مطالبين بتحسين الأوضاع المعيشية.
+    note: Turkish international agency, bylined Adel Bin Ibrahim Bin Elhady Elthabti,
+      published 5 December 2026 at 21:38, read in full. Its correspondent reports
+      "hundreds" of unionists, the only independent witness read that gives that scale,
+      against "several dozen" in La Presse and Babnet. It confirms the start at the
+      union headquarters, the destination "at the government square in the Kasbah", the
+      slogan "شغل حرية، كرامة وطنية", Selmi's speech and the 17 December march. It
+      states that as of 17:00 GMT the Tunisian authorities had not commented on the
+      march or its demands.
+  - id: webdo-hached-march-advance-2026-11-28
+    title: "UGTT : Une marche syndicale à Tunis le 5 décembre"
+    publisher: Webdo
+    date: "2026-11-28"
+    url: https://www.webdo.tn/fr/actualite/national/ugtt-une-marche-syndicale-a-tunis-le-5-decembre/407864/
+    tier: 3
+    lang: fr
+    excerpt: Le rendez-vous est fixé à midi sur la place Mohamed Ali Hammi, devant le siège
+      de la centrale syndicale. Les participants prendront ensuite la direction de la
+      Kasbah, en empruntant successivement l'avenue Mongi Slim, Bab Souika et l'avenue
+      Bab Bnet, jusqu'au mausolée de Farhat Hached.
+    note: "By Mohamed Fethi, published 28 November 2026 at 12:26, read in full. It reports
+      the national executive bureau's call, published on Friday 27 November, for union
+      structures and Greater Tunis workers: the 74th anniversary, Saturday 5 December,
+      noon at Mohamed Ali Hammi square, then the route quoted above. It also announces
+      the 17 December mobilisation of the Cadre national de coordination \"Pour la
+      Tunisie et les Tunisiens\", in which the UGTT takes part. This is a pre-event
+      announcement, not a witness to the march, but it independently fixes the planned
+      date, time and route."
+  - id: leconomiste-hached-banners-2026-12-05
+    title: L'UGTT empêchée de rendre hommage à Farhat Hached à Tunis et à Sfax
+    publisher: L'Économiste Maghrébin
+    date: "2026-12-05"
+    url: https://www.leconomistemaghrebin.com/2026/12/05/farhat-hached-lugtt-empechee-de-rendre-hommage-a-son-fondateur-a-tunis-et-a-sfax/
+    tier: 3
+    lang: fr
+    excerpt: L'Union générale tunisienne du travail (UGTT) a annoncé, vendredi 4 décembre
+      2026, que ses responsables n'avaient pas été autorisés à installer des banderoles
+      en hommage à son fondateur, aussi bien à Tunis qu'à Sfax.
+    note: By Talel Bahoury, published 5 December 2026 at 11:42, before the march, read in
+      full. It reports the UGTT's own statement that a banner meant for the mausoleum
+      esplanade at the Kasbah was refused in Tunis, and a Sfax regional union communiqué
+      accusing the municipal secretary-general of refusing commemorative supports on
+      Avenue de la Liberté. It states that no official reason had been given at that
+      stage. This is context for the march, not a report of it.
+  - id: leconomiste-hached-17december-2026-12-05
+    title: "Commémoration de Farhat Hached : l'UGTT annonce une marche le 17 décembre"
+    publisher: L'Économiste Maghrébin
+    date: "2026-12-05"
+    url: https://www.leconomistemaghrebin.com/2026/12/05/commemoration-de-farhat-hached-lugtt-appelle-a-une-marche-le-17-decembre/
+    tier: 3
+    lang: fr
+    excerpt: Il a indiqué que le Bureau exécutif avait décidé de fixer désormais la marche
+      commémorative au 5 décembre, date de l'assassinat. Elle fait suite à celle du 17
+      octobre. Une nouvelle marche est prévue le 17 décembre, en coordination avec des
+      composantes de la société civile.
+    note: By Nadia Dejoui, published 5 December 2026 at 15:57, read in full. It reports
+      Selmi speaking at the 5 December march in the presence of Hached's family, and
+      carries the decision that the executive bureau would henceforth fix the
+      commemorative march on 5 December, the date of the assassination; that this march
+      followed the 17 October one; and that a new march is set for 17 December with
+      civil-society components. It also reports the banner refusals and says the
+      authorities had not been reached for comment.
+  - id: rtci-saied-hached-homage-2026-12-05
+    title: Le président de la République rend hommage à Farhat Hached à l'occasion du 74e
+      anniversaire de son assassinat
+    publisher: Radio Tunisienne (RTCI)
+    date: "2026-12-05"
+    url: https://www.rtci.tn/article/6b13f579da2f5e5f98484ff8/le-pr%C3%A9sident-de-la-r%C3%A9publique-rend-hommage-%C3%A0-farhat-hached-%C3%A0-loccasion-du-74e-anniversaire-de-son-assassinat
+    tier: 3
+    lang: fr
+    excerpt: Le président de la République, Kaïs Saïed, s'est rendu, samedi 5 décembre 2026
+      au matin, au mausolée du leader syndicaliste Farhat Hached, dans la capitale, à
+      l'occasion de la commémoration du 74e anniversaire de son assassinat.
+    note: "State radio, published 5 December 2026 at 12:26, read in full. It reports the
+      president's separate morning homage: wreath, Fatiha, Hached's family, the governor
+      of Tunis and the official in charge of the municipality of Tunis, followed by a
+      tour of Bab Jedid, Bab El Fellah and the central market on prices and purchasing
+      power. Its account does not mention the UGTT march or its demands, which is why
+      the homage is kept separate from the march record and is not treated as a
+      government response to it."
+  - id: mosaique-saied-hached-2026-12-05
+    title: Saïed à la cérémonie de commémoration de l'assassinat de Farhat Hached
+    publisher: Mosaique FM
+    date: "2026-12-05"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539346/saied-a-la-ceremonie-de-commemoration-de-l-assassinat-de-farhat-hached
+    tier: 3
+    lang: fr
+    excerpt: Le président de la République, Kais Saïed, s'est rendu, ce samedi 5 décembre
+      2026 au matin, au mausolée du leader syndicaliste Farhat Hached, à Tunis, à
+      l'occasion de la commémoration du 74e anniversaire de son assassinat.
+    note: "Private radio, published 5 December 2026 at 12:55, read in full. It covers the
+      president's separate morning ceremony at the mausoleum: wreath, Fatiha, Hached's
+      family, the governor of Tunis and the official in charge of the municipality. It
+      does not mention the UGTT march and is cited only for the official commemoration
+      that preceded it, not as a response to the march's demands."
+  - id: tunisiefocus-hached-family-2026-12-06
+    title: La famille du martyr Farhat Hached a participé, au premier rang, à la marche de
+      l'UGTT
+    publisher: Tunisie Focus
+    date: "2026-12-06"
+    url: https://www.tunisiefocus.com/politique/la-famille-du-martyr-farhat-hached-a-participe-au-premier-rang-a-la-marche-de-lugtt-330181/
+    tier: 4
+    lang: fr
+    excerpt: À midi, mon frère et moi avons rejoint la marche de l'UGTT, comme nous le
+      faisons chaque année depuis des décennies, pour perpétuer une tradition que nos
+      enfants poursuivront après nous.
+    note: First-person account by Farah Hached, published 6 December 2026, read in full. She
+      writes that the family received the president at the mausoleum in the morning and
+      the UGTT executive bureau at 9:30 at the family house in Montfleury, and that she
+      and her brother joined the noon march. A family testimony, not independent
+      reporting; cited for the family's participation and the noon timing only.
+events:
+  - id: ev-cnrd-plf-2027-articles-42-72-2026-12-05
+    date: "2026-12-05"
+    title_en: CNRD adopts 29 of the 31 articles 42 to 72 of the 2027 finance bill and
+      rejects the solar self-consumption deduction and the 7 per cent VAT on legal
+      services
+    title_fr: Le CNRD adopte 29 des 31 articles 42 à 72 du projet de loi de finances 2027 et
+      rejette la déduction pour le solaire domestique et la TVA à 7 % sur les services
+      juridiques
+    title_ar: المجلس الوطني للجهات والأقاليم يصادق على 29 من 31 فصلا بين الفصول 42 و72 من
+      مشروع قانون المالية لسنة 2027 ويسقط الفصلين 54 و66
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - imed-derbali
+      - michkat-khaldi
+    institutions:
+      - cnrd
+      - legislature
+      - ministry-finance
+    causes:
+      - ev-arp-plf-2027-articles-second-day-2026-12-02
+    consequences: []
+    summary: >-
+      On Saturday 5 December 2026 the National Council of Regions and Districts (CNRD)
+      sat in joint plenary at the Palace of the Bardo, under its president Imed Derbali
+      and in the presence of finance minister Michket Slama Khaldi, for the second-stage
+      vote on the 2027 finance bill (bill 2026/063), which the Assembly of the
+      Representatives of the People had adopted on 4 December. The Assembly's meeting
+      page fixes the sitting for 10:00 in the plenary hall; TAP's dispatches, carried by
+      Mosaique FM and Radio Nationale, place the start of the article-by-article vote in
+      the evening. The Council first adopted the bill's title unanimously, 57 votes for,
+      then the mission and special-mission appropriations, including the reinsertion of
+      the ISIE mission at 57.724 million dinars, by 54 votes for, 3 abstentions and 4
+      against, after the ARP had rejected that appropriation on 1 December. The budget
+      provisions, reported at committee stage as articles 1 to 12, were adopted at
+      19:14; articles 13 to 41 at 20:06; and articles 42 to 72 late in the evening.
+
+      In that last batch the CNRD adopted 29 of the 31 articles and rejected two.
+      Article 54, which would have given individuals a tax deduction for buying and
+      installing self-consumption photovoltaic stations or domestic electricity storage,
+      was rejected by 3 votes for, 4 abstentions and 51 against. Article 66, which would
+      have cut VAT on access-to-justice services to 7 per cent for lawyers, notaries,
+      bailiffs and court experts, was rejected by 5 votes for, 6 abstentions and 43
+      against. African Manager, L'Économiste Maghrébin, Radio Nationale and the TAP
+      dispatches carried by Mosaique FM and Assarih give the 42-72 batch as 29 adopted
+      and two rejected; Business News and a CNRD communiqué issued on Sunday 6 December,
+      carried by Diwan FM, give the same two rejections and a 69-of-72 total for the
+      Saturday tranche, 67 as drafted and two amended. The two counts describe different
+      scopes, not the same vote: 29/31 is the evening batch of articles 42-72; 69/72 is
+      all 72 articles put to the Council on Saturday. They reconcile only if one of the
+      72 was withdrawn or not put to the vote, 69 adopted + 2 rejected + 1 withdrawn =
+      72, and no source read names that article or reports a withdrawal; the published
+      batches (12 budget articles, 29 in 13-41 and 29 in 42-72) otherwise sum to 70
+      adopted and two rejected. The point is left open rather than resolved by
+      inference.
+
+      The adopted articles carry the measures TAP lists: suspension or reduction of VAT
+      on imported equipment with no local equivalent; zero customs duty on raw materials
+      for leather and footwear, perfumes and cosmetics, wood and furniture; exemption of
+      technopole management companies from duties on imported laboratory equipment with
+      no local equivalent; state cover of 50 per cent of export insurance premiums for
+      sales to Africa; exemption of milk-derivative inputs from the duty introduced by
+      the 2023 finance law; VAT suspension on repair and maintenance of ships used in
+      international maritime transport and on flight simulators and pilot training;
+      extension to end-2027 of the cost relief on the national shipping company's (CTN)
+      acquisitions; continued relief for public projects financed by grants or foreign
+      loans; a cut in customs duty on solar collectors to 10 per cent; inclusion of
+      renewable-energy and storage investment in the investment code with the ceiling on
+      combined incentives raised to 50 per cent of cost; settlement of the Tunisian
+      sugar company's debt to the petroleum distribution company; waiver of tax claims
+      on the civil aviation and airports office (OACA); conversion of the Gafsa
+      phosphate company's debt into capital; exemption of the national alfa cellulose
+      and paper company (SNCPA) from corporate tax on the school-paper subsidy;
+      extension of financial-restructuring benefits to end-2029; removal of the
+      consumption duty on locally worked marble and granite until 2031; a single VAT
+      treatment for leasing and ijara; deferral of the e-invoicing sanction to 1 January
+      2028; revision of continuing-training financing; and simplified secret procurement
+      for the defence, interior and finance ministries.
+
+      The article vote was not the end of the stage, and no whole-text vote is reported.
+      Business News wrote at 14:42 on 6 December that the CNRD had "achevé" its
+      examination on Saturday, but it gives no whole-text vote or count, and TAP's 13:12
+      interview with the chair of the CNRD finance committee, Ali Hassoumi Bayouli, says
+      the Council was to resume at 14:00 that afternoon from article 73 of the
+      100-article ARP text. The Saturday tranche therefore covered 72 of the 100
+      articles, not the whole bill. Bayouli said the differences between the two
+      chambers, namely the ISIE reinsertion and the two dropped articles, would go to a
+      10-member joint committee (five ARP, five CNRD) once the CNRD completed its
+      adoption. The committee had not been formed at 13:12; it has three days to produce
+      a unified text and a second joint plenary must be held within three days; if it
+      fails or the ARP does not approve the unified text, the ARP version is adopted.
+      The rejection of articles 54 and 66 is therefore not final, and the bill has not
+      been adopted in final form. No source read reports the vote on articles 73-100 or
+      on the bill as a whole: at the close of research at about 15:30 Tunis on 6
+      December the CNRD stage was still open. No transmission to the president,
+      promulgation or Journal Officiel publication was found; the latest JORT issue is
+      116 of 4 December 2026, which contains no finance law, and the PIST path for issue
+      117 returns 404.
+
+      In her reply to CNRD members on 5 December, Khaldi said development spending rose
+      7.6 per cent to 12,530 million dinars, that 11,846 million dinars were provided
+      for fuel, basic-goods and transport subsidies, and that 5,090 million dinars were
+      allocated to social interventions, according to Mosaique FM's account. Derbali's
+      opening speech, as reported by Business News, set out themes: health, transport,
+      housing, education, employment, social protection, food and water sovereignty,
+      renewables and the business climate, without figures.
+    confidence: B
+    basis: reported
+    attributed_to: TAP, for the 42-72 batch and the article details, carried by Mosaique FM,
+      Assarih and Radio Nationale; African Manager and L'Économiste Maghrébin for the
+      29/2 count; Business News and a CNRD communiqué issued on 6 December, reproduced
+      by Diwan FM, for the 69-of-72 total and the counts on articles 54 and 66; Ali
+      Hassoumi Bayouli, in a TAP interview carried by Mosaique FM, for the
+      joint-committee procedure and the Sunday resumption at article 73; Business News
+      for the 54-3-4 and 43-5-6 counts and for the provisional character of the
+      rejection; Mosaique FM for Khaldi's 12,530 / 11,846 / 5,090 MD figures; Business
+      News for Derbali's opening themes.
+    reasoning: >-
+      The date and place are fixed by the Assembly's own meeting page, which schedules
+      the CNRD's second-stage vote for Saturday 5 December at 10:00 in the plenary hall.
+      The sequence and the 42-72 result are reported by TAP's running dispatches,
+      carried by Mosaique FM and Assarih, by Radio Nationale, and by African Manager and
+      L'Économiste Maghrébin. The rejected articles and their counts are given by
+      Business News and by a CNRD communiqué issued on Sunday and reproduced by Diwan
+      FM; the two agree on 51-3-4 and 43-5-6, but Business News may be drawing on the
+      same communiqué, so they are not treated as independent. The grade is B, not A,
+      because no official record of the sitting was found: the CNRD site's latest item
+      is 9 November, the ARP blog's newest sitting summary is 2 December, the ARP
+      legislative file still classes bill 2026/063 as before the plenary, and the
+      meeting page carries only the agenda.
+
+      The 29/31 and 69/72 figures are not competing counts of the same vote. 29/31 is
+      the evening batch of articles 42-72. 69/72 is all 72 articles put to the Council
+      on Saturday, 67 as drafted and two amended. They reconcile only if one of the 72
+      was withdrawn or not put to the vote (69 adopted + 2 rejected + 1 withdrawn = 72);
+      no source read names that article, and the published batches otherwise sum to 70
+      adopted. The file therefore carries both figures with their scopes and leaves the
+      missing article open rather than inventing a withdrawal or choosing a total. The
+      29 figure is not the whole Saturday vote: articles 1-12 and 13-41 were adopted
+      earlier the same day, so 72 of the 100 articles had been put to the vote by the
+      end of Saturday.
+
+      No whole-text vote is reported. Business News's "achevé ... l'examen" at 14:42 on
+      Sunday is not a whole-text count, and TAP's 13:12 interview says the Council was
+      to resume at 14:00 from article 73 of the 100-article ARP text. The rejection of
+      54 and 66 is provisional: because the CNRD version differs from the ARP's, a joint
+      committee can restore them, and if it fails the ARP version prevails; the bill has
+      not been adopted in final form. No transmission to the president, promulgation or
+      JORT publication follows: issue 116 of 4 December is the latest and contains no
+      finance law.
+    falsifiable_by: The CNRD's minutes, or an official communiqué with the full tally, would
+      identify the article missing from the 69-of-72 count (withdrawn, not voted, or a
+      miscount) and fix the exact time of the 42-72 vote. A report of the whole-text
+      vote on 6 December, with its count, would close the stage. The joint committee's
+      composition and text, or a second joint plenary, would show whether articles 54
+      and 66 return. A JORT issue publishing the 2027 finance law and its promulgation
+      decree would supersede this record. Evidence that the CNRD did not sit on 5
+      December, or that it voted articles 1-41 on another date, would refute the
+      sequence.
+    sources:
+      - africanmanager-cnrd-29-2026-12-06
+      - arp-plenary-8077-2026-12-05
+      - arp-plf-2027-project-4328-2026-12-06
+      - arp-blog-feed-2026-12-06
+      - mosaique-cnrd-opening-2026-12-05
+      - mosaique-cnrd-budget-provisions-2026-12-05
+      - mosaique-cnrd-articles-13-41-2026-12-05
+      - mosaique-cnrd-missions-2026-12-05
+      - assarih-cnrd-missions-isie-2026-12-05
+      - mosaique-cnrd-art54-2026-12-05
+      - mosaique-cnrd-art66-2026-12-05
+      - mosaique-cnrd-cmp-2026-12-06
+      - diwan-cnrd-69-2026-12-06
+      - radionationale-cnrd-42-72-2026-12-06
+      - leconomiste-cnrd-29-2026-12-06
+      - mosaique-khaldi-figures-2026-12-05
+      - businessnews-cnrd-begins-2026-12-05
+      - businessnews-69-72-2026-12-06
+      - businessnews-isie-cmp-2026-12-05
+      - jort-116-2026-12-04
+      - jort-home-2026-12-06
+      - cnrd-site-2026-12-06
+  - id: ev-ugtt-hached-anniversary-march-2026-12-05
+    date: "2026-12-05"
+    title_en: UGTT marks the 74th anniversary of Farhat Hached's assassination with a march
+      from Mohamed Ali Square to the Kasbah
+    title_fr: L'UGTT commémore le 74e anniversaire de l'assassinat de Farhat Hached par une
+      marche de la place Mohamed Ali à la Kasbah
+    title_ar: اتحاد الشغل يحيي الذكرى 74 لاغتيال فرحات حشاد بمسيرة من بطحاء محمد علي إلى القصبة
+    category: protest
+    subcategory: labour-commemoration
+    location:
+      - gov-tunis
+    actors:
+      - slaheddine-selmi
+    institutions:
+      - ugtt
+    causes: []
+    consequences: []
+    summary: >-
+      On Saturday 5 December 2026 the Tunisian General Labour Union (UGTT) held its
+      annual commemorative march for the 74th anniversary of the assassination of its
+      founder Farhat Hached, killed on 5 December 1952. The national executive bureau
+      had called on union structures and Greater Tunis workers to take part in the
+      march. It set off from the UGTT's historic headquarters on Mohamed Ali (El Hammi)
+      Square, went up Avenue Mongi Slim to Bab Souika and reached the Hached mausoleum
+      on the Kasbah square by rue Bab Benat, where the participants recited the Fatiha.
+      La Presse, Webdo's pre-march call and Babnet give a midday start; TAP describes
+      the march as having set off on Saturday morning. La Presse describes barriers and
+      marking tape along about two-thirds of Avenue Mongi Slim and a security and
+      civil-protection escort.
+
+
+      Estimates of the crowd differ and no official figure was published. La Presse and
+      Babnet both describe "several dozen" trade unionists; Anadolu Agency's
+      correspondent reports "hundreds". The march was led by the union's leadership and
+      Hached's family took part, according to Business News and a first-person account
+      by Farah Hached.
+
+
+      Speaking before the mausoleum, the UGTT secretary-general Slaheddine Selmi said
+      the commemoration could not be reduced to a ritual, a march and the Fatiha, and
+      called for the fight to continue against poverty, marginalisation, repression and
+      injustice. He defended public and individual freedoms, naming expression, opinion,
+      thought, belief and conscience, and said the 2027 state budget did not meet
+      citizens' expectations on employment, prices and wages. Business News quotes him
+      with "La Tunisie d'abord ! Le peuple avant tout !", and reports his ironic thanks
+      to the executive for refusing UGTT banners in Tunis and Sfax the day before. La
+      Presse and Babnet report the slogan "Work, freedom, national dignity"; Nawaat
+      reports slogans calling for a break with "chaos and despotism" and demands for
+      union and political freedoms and a return to social dialogue and negotiations.
+
+
+      Two decisions were reported. Selmi said the executive bureau had decided to fix
+      the commemorative march on 5 December, the date of the assassination, from now on,
+      and that this march followed the 17 October one; he announced a new peaceful,
+      civil and social march on 17 December in coordination with civil-society
+      components. Anadolu Agency reported that, as of 17:00 GMT on 5 December, the
+      Tunisian authorities had not commented on the march or its demands. President Kaïs
+      Saïed had visited the mausoleum earlier that morning in a separate ceremony: RTCI,
+      the state radio, reports the wreath, the Fatiha and the presence of Hached's
+      family, the governor of Tunis and the municipal official, and its account does not
+      mention the UGTT march; Business News says no UGTT representative appeared to be
+      present at that ceremony. The homage is noted here as a separate event, not as a
+      response to the march's demands.
+    confidence: B
+    basis: reported
+    attributed_to: La Presse de Tunisie, Webdo and Babnet, for the date, the midday start
+      and the route via Avenue Mongi Slim, Bab Souika and rue Bab Benat; TAP, for the
+      agency's confirmation that the march set off on Saturday from Mohamed Ali Square;
+      Anadolu Agency, for "hundreds" of participants, the slogans and the absence of an
+      official response by 17:00 GMT; La Presse and Babnet, for "several dozen";
+      Business News, Espace Manager and L'Économiste Maghrébin, for Selmi's speech, the
+      quotations and the 17 December announcement; L'Économiste Maghrébin, for the
+      executive bureau's decision to hold the march on 5 December from now on and for
+      the banner refusals in Tunis and Sfax; Nawaat, for its own wording of the slogans
+      and demands; RTCI, for the president's separate morning homage and its silence on
+      the march; Business News, for the absence of a UGTT representative at that
+      ceremony; Mosaique FM, for the same separate ceremony; Tunisie Focus, for the
+      family's account.
+    reasoning: "This is recorded as an event rather than as a statement: it is a dated
+      public march with a route, a leadership presence, slogans and announced decisions.
+      It is not a duplicate of any canonical record. data/events.yaml contains no event
+      mentioning Hached, his assassination or a 5 December march, and the UGTT events
+      already in the graph concern strikes, strike notices and union instances, not the
+      anniversary. data/institutions.yaml has the ugtt id, which is used here. Farhat
+      Hached has no person record in data/people.yaml, so no actor id is invented for
+      him and he is named in prose; Slaheddine Selmi does have a record
+      (slaheddine-selmi) and is the only actor cited. The grade is B, not A, because the
+      record rests on press reports: TAP's dispatch is truncated behind its
+      subscription, no UGTT communiqué, video or full speech transcript was read, and no
+      police or municipal crowd estimate was published. Independence is limited in two
+      places. La Presse and Babnet carry the same sentences in the same order, down to
+      the barriers on two-thirds of Avenue Mongi Slim and the civil protection escort,
+      so they are treated as one line of transmission, not as two witnesses; Webdo's
+      pre-march call independently confirms the planned date, time and route but not the
+      march itself. On the crowd, Anadolu's \"hundreds\" and La Presse/Babnet's
+      \"several dozen\" are left side by side rather than reconciled, because neither is
+      an official count. TAP's \"samedi matin\" conflicts with the midday start given by
+      La Presse, Webdo and Babnet and by Farah Hached's account; the summary records
+      both. The president's morning ceremony is not treated as a government response to
+      the march: no authority statement on the demands was found, and Anadolu says none
+      had been made by 17:00 GMT. The slogans and demands are given in the words of the
+      outlets that report them, since the Arabic and French accounts do not use
+      identical formulations. The presidential homage is a distinct ceremony: RTCI's
+      account of it never mentions the UGTT march, and carthage.tn carried no December
+      2026 Hached communiqué that could be found when searched on 6 December, so the two
+      are not merged and the presidency text is not cited as if it were the presidency's
+      own record."
+    falsifiable_by: The UGTT's call, communiqué or a full video of the march and Selmi's
+      speech would confirm the date, time, route, slogans and decisions; a police or
+      Tunis governorate crowd estimate would settle the attendance; an official
+      statement responding to the demands would complete the government side; the 17
+      December march would confirm or refute the announced follow-up. Evidence that the
+      march took place on another date, followed another route, or that the executive
+      bureau did not adopt the 5 December date would refute the record.
+    sources:
+      - tap-hached-march-2026-12-05
+      - nawaat-hached-march-2026-12-05
+      - lapresse-hached-march-2026-12-05
+      - babnet-hached-march-2026-12-05
+      - businessnews-hached-march-2026-12-05
+      - espacemanager-hached-march-2026-12-05
+      - anadolu-hached-march-2026-12-05
+      - webdo-hached-march-advance-2026-11-28
+      - leconomiste-hached-banners-2026-12-05
+      - leconomiste-hached-17december-2026-12-05
+      - rtci-saied-hached-homage-2026-12-05
+      - mosaique-saied-hached-2026-12-05
+      - tunisiefocus-hached-family-2026-12-06
+notes:
+  - The window and the state file. The 2026-12-05 run's newest feed item was
+    2026-12-05T12:30:13Z and its research closed at about 15:10 Tunis (14:10Z), so items
+    filed between those times are inside this window and were screened. The inherited
+    `.opencode/state/last-run.json` was the stale 2026-12-02 file for the fourth run in
+    a row; it was not used to decide novelty, every item was filtered on its own
+    timestamp and screened by title, and the file is rewritten at the end of this run.
+    The 2026-12-04 and 2026-12-05 candidates remain at needs-approval and unmerged; they
+    are not repeated here.
+  - Feed reload. `npm run data` reloads `feed/feed.json` from `origin/feed`, so the
+    window was counted before the first data run. After the reload the archive still
+    ended at 2026-12-06T09:12:22Z but the six Inkyfada items the fetch had added were
+    not in the reloaded file; the newest Inkyfada item is 2026-12-05T08:10:55Z, before
+    this window, so none of the six was a window item.
+  - Finance minister Michket Slama Khaldi, answering CNRD members in the same plenary on
+    Saturday 5 December, said the state would provide the means to facilitate the return
+    of Tunisians abroad, temporary or definitive, and encourage them to invest in
+    Tunisia. She put 2027 development spending at 12,530 million dinars, up 7.6 per
+    cent, subsidies for hydrocarbons, basic goods and transport at 11,846 million
+    dinars, and social interventions at 5,090 million dinars, within the 2026-2030
+    development plan. African Manager, single outlet; a statement in the sitting, not a
+    separate record.
+  - "Jalel Tebib, interim president of the Tunisian Investment Authority and director
+    general of FIPA, gave African Manager an interview published on 5 December: the 2027
+    target is 4.5 to 4.8 billion dinars of foreign direct investment; the first nine
+    months of 2026 recorded 3,014.2 million dinars, up about 14 per cent year on year,
+    49.2 per cent on the same period of 2024 and 62.7 per cent on 2023; industry takes
+    the largest share; declared investment in the interior regions exceeded the coastal
+    belt and Grand Tunis in the nine months; automotive components count more than 300
+    firms, 120,000 direct jobs and about 4 billion euros of annual exports; the unified
+    investment platform launched in June 2026 is operational. Single outlet and an
+    interview, so a note, not a record; the figures are the agency head's."
+  - "Other economic and social items, all single-outlet and below the record bar: 94
+    SMEs investing in green and sustainable sectors; a personalised carbon diagnostic
+    for about ten Tunisian firms; the renovation of the paediatric cardiac surgery
+    service at the Bechir Hamza children's hospital; the second social-housing batch at
+    El Fejja in Manouba; a Djerba forum on security in tourist establishments; three
+    hectares reforested at Hazoua in Tozeur; an updated guide to pharmacy procedures; a
+    youth hall and house opened in Tataouine by the youth and sports minister; a
+    possible extension of the Sfax integrated agricultural project to Skhira and
+    Ghraiba; the November inflation rate unchanged at 5.6 per cent; and the tripling of
+    drug cases. Afef Ben Halima's election to the head of the STCCCV is a medical
+    society, not a power-graph institution; the Tunisia-Morocco kendo memorandum is
+    sport."
+  - Official records. No Journal Officiel issue 117 was published on 5 or 6 December;
+    jort.tn still showed issue 116 of 4 December as the latest at 15:08 Tunis, and the
+    issue-117 page and the pist.tn PDF both returned 404. The presidency's newest item
+    was 2 December, the government's last update 30 November, the ISIE's newest item 3
+    December (decision 2026-16 is dated 2 December), the central bank's listed ten-day
+    statement 20 November, the ARP blog 2 December, the CNRD site 9 November, and the
+    interior, justice, finance and defence ministries carried nothing in the window that
+    met the record bar. La Presse on 6 December re-reported two JORT 116 board
+    designations dated 3 December, Khalifa El Mili to the IFEDA board and Asma Hafsaoui
+    to the Radio tunisienne board; they are outside the window and below the bar. Zero
+    official records.
+  - "NO CHANGE: the Comar marathon; the Polish-supplier B2B meeting; Saudi, Ukrainian,
+    Iranian, Lebanese, Israeli and US foreign news; Bizerte history; AI labelling; the
+    Sunday poem; the JCC Carthage heritage selection; the Kteb Tounsi debate; the
+    Jendouba drug arrests; Club Africain football; the JICA volunteers; the weather; and
+    the culture, sport and crime items."
