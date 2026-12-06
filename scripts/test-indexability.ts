@@ -118,6 +118,7 @@ const expectedNoindex = new Set<string>([
 	'/citizen-budget-video-sources.html',
 	'/police-index-video-sources.html',
 	'/research/citizen-budget/prototype.html',
+	'/research/citizen-budget/participate.html',
 	'/research/democracy/withdraw.html',
 	'/research/police/withdraw.html',
 	'/research/citizen-budget/withdraw.html'
@@ -139,13 +140,13 @@ const unexpectedNoindex = [...actualNoindex].filter((rel) => !expectedNoindex.ha
 ok('every expected noindex page carries it', missingNoindex.length === 0, missingNoindex.length ? sample(missingNoindex) : `${actualNoindex.size} pages`);
 ok('no page is noindex by accident', unexpectedNoindex.length === 0, unexpectedNoindex.length ? sample(unexpectedNoindex) : '');
 
-const participateRedirect = join(BUILD, 'research/citizen-budget/participate.html');
+const participate = join(BUILD, 'research/citizen-budget/participate.html');
 const prototype = join(BUILD, 'research/citizen-budget/prototype.html');
 ok(
-	'the citizen-budget participate stub redirects to a noindex board',
-	existsSync(participateRedirect) &&
-		/url=\/research\/citizen-budget\/prototype/.test(readFileSync(participateRedirect, 'utf8')) &&
-		hasNoindex(readFileSync(prototype, 'utf8'))
+	'the old citizen-budget prototype address forwards to the clean noindex board',
+	existsSync(prototype) &&
+		readFileSync(prototype, 'utf8').includes('/research/citizen-budget/participate') &&
+		hasNoindex(readFileSync(participate, 'utf8'))
 );
 
 /* Every record link must resolve, and must be a real full-page load. */

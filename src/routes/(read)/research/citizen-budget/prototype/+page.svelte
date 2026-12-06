@@ -1,65 +1,29 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import BudgetGame from '$lib/budget-game/BudgetGame.svelte';
-	import { app } from '$lib/state.svelte';
-	import { boardCopyFor } from '$lib/budget-game/board-copy';
-	import { copyFor } from '$lib/budget-game/copy';
-	import { DEFAULT_RULE, type MoveRule, type StartMode } from '$lib/budget-game/board';
+	import { onMount } from 'svelte';
+	import { goto } from '$app/navigation';
+	import { t } from '$lib/t.svelte';
 
 	/**
-	 * The default start is the draft (owner decision D2): every system at its
-	 * plan and the purse empty. ?start=empty is the flag for the empty start.
-	 *
-	 * The default move rule is the 100 MD coin (option A). ?rule=step switches
-	 * to 5% steps (option B) so the owner can play both.
-	 *
-	 * Queries are read in the browser only, because the page is prerendered.
+	 * The old board address. Links already handed out still arrive here, so the
+	 * page forwards to the clean participation route and carries the query with
+	 * it: ?src= is the only attribution the study has, and dropping it here would
+	 * store every social referral as direct. The static _redirects file answers
+	 * the same path at the edge; this page is the answer when the site is served
+	 * without that file, such as a local preview.
 	 */
-	let { data } = $props();
-	let start = $state<StartMode>('draft');
-	let rule = $state<MoveRule>(DEFAULT_RULE);
-	let playing = $state(false);
-	$effect(() => {
-		if (!browser) return;
-		const q = new URLSearchParams(window.location.search);
-		start = q.get('start') === 'empty' ? 'empty' : 'draft';
-		rule = q.get('rule') === 'step' ? 'step' : q.get('rule') === 'coin' ? 'coin' : DEFAULT_RULE;
+	const TARGET = '/research/citizen-budget/participate';
+	let target = $state(TARGET);
+
+	onMount(() => {
+		const query = window.location.search;
+		target = `${TARGET}${query}`;
+		void goto(target, { replaceState: true });
 	});
 </script>
 
 <svelte:head>
-	<title>{copyFor(app.locale).title} · DeepTunisia</title>
+	<title>DeepTunisia</title>
 	<meta name="robots" content="noindex" />
 </svelte:head>
 
-<div class="scroll" class:playing>
-	<p class="back"><a href="/research/citizen-budget">{boardCopyFor(app.locale).back}</a></p>
-	{#key `${start}-${rule}`}
-		<BudgetGame {start} {rule} study={data.study} instrument={data.instrument} onstep={(s) => (playing = s === 'board')} />
-	{/key}
-</div>
-
-<style>
-	.back {
-		flex: none;
-		max-inline-size: 46rem;
-		margin: var(--s-6) auto 0;
-		padding-inline: var(--s-6);
-	}
-	.scroll {
-		flex: 1;
-		min-height: 0;
-		overflow-y: auto;
-		display: flex;
-		flex-direction: column;
-	}
-	/* The board is one screen. The intro, questions and result screens scroll. */
-	.scroll.playing {
-		overflow: hidden;
-	}
-	@media (max-width: 900px) {
-		.scroll.playing .back {
-			display: none;
-		}
-	}
-</style>
+<p><a href={target}>{t('research.budget.continue')}</a></p>

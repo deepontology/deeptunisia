@@ -588,6 +588,19 @@ html[dir='rtl'] .path-arrow { transform: scaleX(-1); }
   box-shadow: inset 0 0 0 1.5px var(--accent), 0 14px 38px -18px var(--accent-muted);
 }
 
+/* The study CTA sits beside the atlas entry, but reads as an invitation to do
+   something rather than a second front door: outlined, accent text, no sheen. */
+.enter--study {
+  background: transparent;
+  color: var(--text-primary);
+  box-shadow: inset 0 0 0 1.5px var(--accent-border);
+}
+.enter--study::before { display: none; }
+.enter--study:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 0 0 1.5px var(--accent), 0 14px 38px -18px var(--accent-muted);
+}
+
 /* Header CTA — the one that makes it unmistakable that the landing is a front
    door, not the house. Same pill as the hero but compact: it has to sit in a
    62px bar beside the wordmark, locale and theme without pushing the five
@@ -1122,6 +1135,7 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
     <nav aria-label="Sections" data-i18n-label="ui.sections">
       <a href="#memory" data-i18n="top.1">Memory</a>
       <a href="#evidence" data-i18n="top.2">Evidence</a>
+      <a href="/research/citizen-budget" data-i18n="top.budget">Citizen Budget</a>
       <a href="#agora" data-i18n="top.3">Agora</a>
       <a href="#identity" data-i18n="top.4">Identity</a>
       <a href="#support" data-i18n="top.5">Support</a>
@@ -1167,6 +1181,12 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
            /chronicle so the front door could belong to the argument. -->
       <a class="enter" href="/chronicle">
         <span data-i18n="cta.enter">Enter the atlas</span>
+        <svg class="chev" width="17" height="12" viewBox="0 0 17 12" fill="none" aria-hidden="true">
+          <path d="M1 6h14M10.5 1L15.5 6l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </a>
+      <a class="enter enter--study" href="/research/citizen-budget">
+        <span data-i18n="cta.budget">Divide the 2027 budget</span>
         <svg class="chev" width="17" height="12" viewBox="0 0 17 12" fill="none" aria-hidden="true">
           <path d="M1 6h14M10.5 1L15.5 6l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
         </svg>
@@ -2006,6 +2026,7 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "misc.1": "Aller au contenu",
   "top.1": "Mémoire",
   "top.2": "Preuves",
+  "top.budget": "Budget citoyen",
   "top.3": "Agora",
   "top.4": "Identité",
   "top.5": "Soutenir",
@@ -2015,6 +2036,7 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "surface.4": "Lire l'argument",
   "surface.5": "Descendre",
   "cta.enter": "Entrer dans l'atlas",
+  "cta.budget": "Répartir le budget 2027",
   "cta.paper": "Lire l'article sur les systèmes",
   "cta.releasepaper": "Lire l'article de version, V1.0.0",
   "ledger.1": "Personnes",
@@ -2270,6 +2292,7 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "misc.1": "انتقل إلى المحتوى",
   "top.1": "الذاكرة",
   "top.2": "الأدلة",
+  "top.budget": "الميزانية المواطنة",
   "top.3": "الأغورا",
   "top.4": "الهوية",
   "top.5": "الدعم",
@@ -2279,6 +2302,7 @@ html.js .in .curtain > span, html.js .curtain.in > span { transform: none; }
   "surface.4": "اقرأ الحجّة",
   "surface.5": "انزل",
   "cta.enter": "ادخل إلى الأطلس",
+  "cta.budget": "وزّع ميزانية 2027",
   "cta.paper": "اقرأ ورقة الأنظمة",
   "cta.releasepaper": "اقرأ ورقة الإصدار، V1.0.0",
   "ledger.1": "أشخاص",

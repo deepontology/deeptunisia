@@ -115,9 +115,9 @@ async function assertNoPageScroll(page: Page, name: string) {
 	return m;
 }
 
-/** Consent, submit, and the frame step, which is where the board starts. */
+/** Consent, then straight to the board: the intro and frame share one screen. */
 async function openBoard(page: Page, query = ''): Promise<void> {
-	await page.goto(`${BASE}/research/citizen-budget/prototype${query}`, { waitUntil: 'networkidle' });
+	await page.goto(`${BASE}/research/citizen-budget/participate${query}`, { waitUntil: 'networkidle' });
 	const boxes = page.locator('.consent input[type="checkbox"]');
 	await boxes.first().waitFor({ state: 'visible' });
 	const count = await boxes.count();
@@ -126,8 +126,6 @@ async function openBoard(page: Page, query = ''): Promise<void> {
 	await boxes.nth(1).check();
 	await boxes.nth(2).check();
 	await page.locator('.consent button[type="submit"]').click();
-	await page.locator('#h-frame').waitFor({ state: 'visible' });
-	await page.locator('.game .actions button.cta').click();
 	await page.locator('.board').waitFor({ state: 'visible' });
 	await settle(page);
 }

@@ -22,10 +22,11 @@ export interface Copy {
 	unreviewed: string | null;
 	title: string;
 	status: string;
-	stepLabels: { intro: string; frame: string; board: string; items: string; card: string };
+	stepLabels: { intro: string; board: string; items: string; card: string };
 	intro: {
 		whatWeAsk: string;
 		whatWeAskBody: string;
+		details: string;
 		stored: string;
 		storedBody: string;
 		who: string;
@@ -179,11 +180,12 @@ const en: Copy = {
 	unreviewed: null,
 	title: 'Citizen budget board',
 	status: 'Design prototype. Not fielded. Not collecting.',
-	stepLabels: { intro: 'About', frame: 'Frame', board: 'Board', items: 'Questions', card: 'Result' },
+	stepLabels: { intro: 'About', board: 'Board', items: 'Questions', card: 'Result' },
 	intro: {
 		whatWeAsk: 'What we ask',
 		whatWeAskBody:
 			'How you would move money between the lines of the 2027 state budget, as a citizen. About five minutes. There is no right answer and no score.',
+		details: 'Read the full study details and privacy',
 		stored: 'What is stored',
 		storedBody:
 			'In this prototype, nothing. In the real study: your budget as shares of each line, two short answers, your governorate if you give it, the version of the study and how long it took. No name, email, IP address or device details.',
@@ -377,11 +379,12 @@ const fr: Copy = {
 	unreviewed: 'Traduction française provisoire, pas encore relue par un relecteur indépendant.',
 	title: 'Plateau budgétaire du citoyen',
 	status: 'Prototype de conception. Non lancé. Aucune collecte.',
-	stepLabels: { intro: 'Présentation', frame: 'Cadre', board: 'Plateau', items: 'Questions', card: 'Résultat' },
+	stepLabels: { intro: 'Présentation', board: 'Plateau', items: 'Questions', card: 'Résultat' },
 	intro: {
 		whatWeAsk: 'Ce que nous demandons',
 		whatWeAskBody:
 			"Comment vous déplaceriez l'argent entre les lignes du budget de l'État 2027, en tant que citoyen. Environ cinq minutes. Il n'y a pas de bonne réponse et pas de score.",
+		details: "Lire les détails complets de l'étude et la confidentialité",
 		stored: 'Ce qui est conservé',
 		storedBody:
 			"Dans ce prototype, rien. Dans l'étude réelle : votre budget en parts de chaque ligne, deux courtes réponses, votre gouvernorat si vous le donnez, la version de l'étude et sa durée. Ni nom, ni e-mail, ni adresse IP, ni détails de l'appareil.",
@@ -586,11 +589,12 @@ const ar: Copy = {
 	unreviewed: 'ترجمة عربية مؤقّتة، لم يراجعها بعد مراجع مستقلّ.',
 	title: 'لوحة الخزينة للمواطن',
 	status: 'نموذج تصميمي. لم يُطلق. لا يجمع أي بيانات.',
-	stepLabels: { intro: 'تعريف', frame: 'الإطار', board: 'اللوحة', items: 'أسئلة', card: 'النتيجة' },
+	stepLabels: { intro: 'تعريف', board: 'اللوحة', items: 'أسئلة', card: 'النتيجة' },
 	intro: {
 		whatWeAsk: 'ما نطلبه',
 		whatWeAskBody:
 			'كيف ستنقل المال بين بنود ميزانية الدولة لسنة 2027، كمواطن. نحو خمس دقائق. لا توجد إجابة صحيحة ولا نقاط.',
+		details: 'اقرأ تفاصيل الدراسة والخصوصية كاملة',
 		stored: 'ما يُحفظ',
 		storedBody:
 			'في هذا النموذج الأوّلي، لا شيء. في الدراسة الحقيقية: ميزانيتك كنسب من كل بند، وإجابتان قصيرتان، وولايتك إن ذكرتها، ونسخة الدراسة ومدّتها. لا اسم، ولا بريد إلكتروني، ولا عنوان IP، ولا تفاصيل الجهاز.',

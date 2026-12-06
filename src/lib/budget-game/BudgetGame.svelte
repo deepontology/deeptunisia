@@ -46,9 +46,9 @@
 		onstep?: (step: string) => void;
 	} = $props();
 
-	type Step = 'intro' | 'frame' | 'board' | 'items' | 'card' | 'out';
+	type Step = 'intro' | 'board' | 'items' | 'card' | 'out';
 	type Phase = 'idle' | 'sending' | 'sent' | 'refused' | 'not-open' | 'too-fast' | 'failed';
-	const STEPS: Exclude<Step, 'out'>[] = ['intro', 'frame', 'board', 'items', 'card'];
+	const STEPS: Exclude<Step, 'out'>[] = ['intro', 'board', 'items', 'card'];
 
 	const c = $derived(copyFor(app.locale));
 	const t = $derived(boardCopyFor(app.locale));
@@ -407,22 +407,35 @@
 
 	{#if step === 'intro'}
 		<section class="block" aria-labelledby="h-about">
-			<h2 id="h-about">{c.intro.whatWeAsk}</h2>
+			<h2 id="h-about" bind:this={headingEl} tabindex="-1">{c.frame.title}</h2>
+			<p>{c.frame.body}</p>
 			<p>{c.intro.whatWeAskBody}</p>
-			<h3>{c.intro.stored}</h3>
-			<p>{storedBody}</p>
-			<h3>{c.intro.who}</h3>
-			<p>{whoBody}</p>
-			<h3>{c.intro.figures}</h3>
-			<p>{c.intro.figuresBody}</p>
-			<h3>{c.intro.sample}</h3>
-			<p>{c.intro.sampleBody}</p>
+			<details class="study-details">
+				<summary>{c.intro.details}</summary>
+				<div class="study-details-body">
+					<h3>{c.intro.stored}</h3>
+					<p>{storedBody}</p>
+					<h3>{c.intro.who}</h3>
+					<p>{whoBody}</p>
+					<h3>{c.intro.figures}</h3>
+					<p>{c.intro.figuresBody}</p>
+					<h3>{c.intro.sample}</h3>
+					<p>{c.intro.sampleBody}</p>
+					<h3>{c.frame.factsHeading}</h3>
+					<ul class="facts">
+						<li>{c.frame.fact1(fmt(draftTotal))}</li>
+						<li>{c.frame.fact2}</li>
+						<li>{c.frame.fact3}</li>
+					</ul>
+					<p class="note">{c.frame.placeholder}</p>
+				</div>
+			</details>
 		</section>
 		<form
 			class="consent"
 			onsubmit={(e) => {
 				e.preventDefault();
-				go(adult ? 'frame' : 'out');
+				go(adult ? 'board' : 'out');
 			}}
 		>
 			<label class="check"><input type="checkbox" bind:checked={readInfo} /><span>{c.intro.consentRead}</span></label>
@@ -430,31 +443,13 @@
 			<label class="check"><input type="checkbox" bind:checked={adult} /><span>{c.intro.consentAge}</span></label>
 			<p class="consent-note">{consentNote}</p>
 			<div class="actions">
-				<button class="cta" type="submit" disabled={!readInfo || !withdrawal}>{c.intro.start}</button>
+				<button class="cta" type="submit" disabled={!readInfo || !withdrawal}>{c.frame.next}</button>
 			</div>
 		</form>
 	{/if}
 
 	{#if step === 'out'}
 		<section class="block" aria-live="polite"><p>{c.intro.under18}</p></section>
-	{/if}
-
-	{#if step === 'frame'}
-		<section class="block" aria-labelledby="h-frame">
-			<h2 id="h-frame" bind:this={headingEl} tabindex="-1">{c.frame.title}</h2>
-			<p>{c.frame.body}</p>
-			<h3>{c.frame.factsHeading}</h3>
-			<ul class="facts">
-				<li>{c.frame.fact1(fmt(draftTotal))}</li>
-				<li>{c.frame.fact2}</li>
-				<li>{c.frame.fact3}</li>
-			</ul>
-			<p class="note">{c.frame.placeholder}</p>
-			<div class="actions">
-				<button class="quiet" type="button" onclick={() => go('intro')}>{c.frame.back}</button>
-				<button class="cta" type="button" onclick={() => go('board')}>{c.frame.next}</button>
-			</div>
-		</section>
 	{/if}
 
 	{#if step === 'board'}
@@ -687,8 +682,8 @@
 		font-size: var(--t-md);
 	}
 	.unreviewed {
-		color: var(--rupture);
-		font-size: var(--t-md);
+		color: var(--text-muted);
+		font-size: var(--t-sm);
 	}
 	/* Result: a one-line summary, the biggest rise and cut, then every change as a bar from a centre line. */
 	.summary {
@@ -919,6 +914,23 @@
 	}
 	.block {
 		border-block-start: var(--rule);
+		padding-block-start: var(--s-2);
+	}
+	.study-details {
+		margin-block: var(--s-5);
+		padding-block: var(--s-3);
+		border-block: var(--rule);
+	}
+	.study-details summary {
+		cursor: pointer;
+		min-block-size: var(--touch);
+		display: flex;
+		align-items: center;
+		color: var(--text-secondary);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	.study-details-body {
 		padding-block-start: var(--s-2);
 	}
 	.facts {

@@ -6,3 +6,8 @@
 # stand at /share/entity/<id> is gone; links already handed out answer 301 to the record.
 # Relationship shares keep their preview page and are not listed here.
 /share/entity/* /e/:splat 301
+
+# The citizen budget board moved off "prototype". Links already handed out keep
+# working, and the query string (?src=instagram and the rest) is preserved by
+# the platform, so an old link still records the channel it came from.
+/research/citizen-budget/prototype /research/citizen-budget/participate 301

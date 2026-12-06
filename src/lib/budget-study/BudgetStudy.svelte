@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { app } from '$lib/state.svelte';
+	import { query } from '$lib/query.svelte';
+	import { channelCode, DIRECT_CHANNEL } from '../../../community/research-scoring.ts';
 	import Ruler from '$lib/index-study/Ruler.svelte';
 	import { FIGURES, HISTORY, type FigureRow } from './figures';
 	import { REVENUE } from './revenue';
@@ -52,7 +54,15 @@
 	const bc = $derived(boardCopyFor(lang));
 
 	const LANDING_URL = 'https://deeptunisia.org/research/citizen-budget';
-	const BOARD_URL = '/research/citizen-budget/prototype';
+	/**
+	 * The board link carries the channel this reader arrived through, exactly as
+	 * the police index does. The board stores what its own URL says, so a link
+	 * that dropped ?src= would file every social referral under direct.
+	 */
+	const srcCode = $derived(channelCode(query().get('src') ?? ''));
+	const boardUrl = $derived(
+		`/research/citizen-budget/participate${srcCode === DIRECT_CHANNEL ? '' : `?src=${srcCode}`}`
+	);
 
 	const sections = $derived(copy.sections.map((s) => ({ id: `sec-${s.id}`, num: s.num, label: s.label })));
 	let currentId = $state('sec-question');
@@ -251,7 +261,7 @@
 						<p class="cover-line">{copy.cover}</p>
 						<p class="meta">
 							<span class="tag mono"><span class="dot" aria-hidden="true"></span>{statusLabel}</span>
-							<a class="cta" href={BOARD_URL}>{copy.ctaBoard}</a>
+							<a class="cta" href={boardUrl} data-sveltekit-reload>{copy.ctaBoard}</a>
 						</p>
 					</div>
 					<div class="hero-field">
@@ -311,7 +321,7 @@
 							names={Object.fromEntries(demoLines.map((l) => [l.id, names.lines[l.id].name]))}
 							words={{ ...copy.demo, plan: bc.plan, yours: bc.yours, more: bc.more, less: bc.less, same: bc.same, legendPlan: bc.legendPlan, legendYours: bc.legendYours, unit: copy.unit, took: bc.took, gave: bc.gave, moved: bc.moved }}
 						/>
-						<p><a class="cta" href={BOARD_URL}>{copy.demo.fullBoard}</a> <span class="note">{ctaNote}</span></p>
+						<p><a class="cta" href={boardUrl} data-sveltekit-reload>{copy.demo.fullBoard}</a> <span class="note">{ctaNote}</span></p>
 					</div>
 
 					<div class="example">
@@ -545,7 +555,7 @@
 					<p class="closing-line">{copy.closing[0]}<br />{copy.closing[1]}</p>
 					<h2>{sec.take.heading}</h2>
 					{#each sec.take.body as p, i (i)}<p>{p}</p>{/each}
-					<p><a class="cta" href={BOARD_URL}>{copy.ctaBoard}</a></p>
+					<p><a class="cta" href={boardUrl} data-sveltekit-reload>{copy.ctaBoard}</a></p>
 					<p class="mono small">{ctaNote}</p>
 				</div>
 			</section>
