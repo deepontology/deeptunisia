@@ -193,7 +193,13 @@ fs.mkdirSync(OUT, { recursive: true });
   page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
 
   await page.goto(ORIGIN + '/', { waitUntil: 'networkidle' });
-  ok(await page.locator('a.enter').count() === 6, 'the landing page rendered');
+  // The count grows with deliberate CTAs (the citizen budget CTA made it 7), so
+  // pin that the page rendered and the study CTA is present, not an exact total.
+  ok(await page.locator('a.enter').count() >= 6, 'the landing page rendered');
+  ok(
+    await page.locator('a.enter[href="/research/citizen-budget"]').count() >= 1,
+    'the landing page links to the citizen budget study',
+  );
   /*
    * The dial is generated at runtime from the graph arrays the build embeds,
    * so the edge count grows with the data and a hardcoded count goes stale on
