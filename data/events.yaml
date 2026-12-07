@@ -12968,3 +12968,425 @@
     - rtci-saied-hached-homage-2026-12-05
     - mosaique-saied-hached-2026-12-05
     - tunisiefocus-hached-family-2026-12-06
+- id: ev-gabes-roullier-vigilance-notice-2026-12-05
+  date: "2026-12-05"
+  title_en: >-
+    Three associations serve a formal notice on the Roullier group and GCT
+    over Gabès pollution under the French duty-of-vigilance law
+  title_fr: >-
+    Trois associations mettent en demeure le groupe Roullier et le GCT sur la
+    pollution de Gabès au titre du devoir de vigilance
+  category: economic
+  subcategory: corporate-accountability
+  location:
+    - gov-gabes
+  actors: []
+  institutions:
+    - crldht
+    - gct
+  causes: []
+  consequences: []
+  summary: >-
+    Three associations, Nomad08 and the FTDES, both Tunisian, and the CRLDHT,
+    an association under French law, signified a formal notice (mise en
+    demeure) on the Compagnie financière et de participations Roullier (CFPR),
+    the parent company of the Roullier group, and on its supplier the Groupe
+    chimique tunisien (GCT), over the environmental and health effects of
+    phosphate operations at Gabès. The notice rests on the
+    French law 2017-399 of 27 March 2017 on the duty of vigilance of parent
+    companies and contracting firms. The associations say no publicly
+    accessible vigilance plan was identified and demand that the group
+    publish one within three months, assessing the risks and setting out
+    concrete prevention, alert and monitoring measures; failing compliance,
+    they say they can seize the Paris judicial tribunal under article
+    L. 225-102-1 III of the commercial code. The notice concerns Timab
+    Industries (Phosphea), a CFPR subsidiary that the associations say has
+    run two plants in the Gabès chemical complex since the early 2000s,
+    supplied with phosphoric acid by GCT. The joint communiqué is dated
+    5 December 2026; the AFP copy already reported the notice on 3 December
+    2026, so it was signified on or before that date. Roullier told AFP it was
+    examining the notice to answer "dans les meilleurs délais", was aware of
+    the environmental and health stakes for local populations and took the
+    concerns "très au sérieux". No response from Timab Industries, Phosphea,
+    GCT or a Tunisian authority was found.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: >-
+    The joint communiqué of the CRLDHT, the FTDES and Nomad08, published
+    5 December 2026, for the parties, the legal basis, the three-month demand
+    and the route to the Paris tribunal judiciaire; AFP, in the copies
+    carried by ID l'Info Durable (3 December 2026) and Africanews
+    (4 December 2026), for the same facts and for Roullier's response;
+    Kapitalis (7 December 2026), for the CFPR parentage, the Timab
+    Industries (Phosphea) name and the GCT supply relationship.
+  reasoning: >-
+    This is recorded as a dated legal act, not as a finding on the pollution.
+    The pollution of Gabès by the phosphate complex is documented over
+    decades and is not the news here; the news is that three organisations
+    have opened a duty-of-vigilance procedure against the French parent and
+    named the Tunisian supplier. The event is dated 2026-12-05, the date of
+    the joint communiqué, because the exact date of signification is not
+    stated in any document read: the AFP copy carried by ID l'Info Durable is
+    dated 3 December 2026 and already uses the past tense ("ont mis en
+    demeure"), which places signification on or before 3 December. Kapitalis
+    published on 7 December, four days after AFP, so 7 December is a
+    publication date and not the date of the act; the id records the
+    communiqué date instead. The grade is B: the communiqué itself is
+    published and was read (as page scans, by OCR), and two independent
+    editorial operations carry the story, AFP and Kapitalis, but the AFP
+    copies are one wire and the communiqué is the claimants' own document,
+    so neither the claim nor its supporting facts reach the primary-record
+    standard for A. The corporate chain is stated differently by different
+    documents and is kept as each states it: the communiqué and Kapitalis
+    name CFPR as the parent company that received the notice and Timab
+    Industries (Phosphea) as the operating subsidiary; AFP names "Roullier"
+    and "la maison mère du groupe Roullier" and says the group has operated
+    in Gabès since 2003 through Phosphea, "anciennement Timab". The
+    "since 2003" of AFP and the "since the early 2000s" of the communiqué are
+    compatible but not identical, and both are left as attributed. The
+    plants are placed in the Ghannouch industrial zone inside the Gabès
+    chemical complex; no plant id exists in data/places.yaml, so the record
+    carries the governorate only. FTDES and Nomad08 have no institution
+    record and CFPR, Roullier, Timab and Phosphea have no company record, so
+    none is invented: the record cites crldht and gct and names the others in
+    the summary. The pollution background is kept out of the summary: the
+    phosphogypsum sea discharges, atmospheric releases, pressure on water,
+    damage to farm land and the 2025-2026 asphyxia episodes are the
+    associations' allegations in the notice, reported by Kapitalis and AFP,
+    and they are long documented independently of this act. The legal
+    instrument is given as the communiqué gives it, law 2017-399 of 27 March
+    2017 and article L. 225-102-1 III of the commercial code; the text of
+    either instrument was not read for this record. CRLDHT is described here
+    as an association under French law on the communiqué's own wording and
+    its Paris address, which conflicts with the canonical institution record;
+    the conflict is flagged in this file's header and the canonical file was
+    not edited.
+  falsifiable_by: >-
+    The notice itself, with its date of signification and the identity of the
+    addressee, would fix the date and the parties; a Roullier, CFPR, Timab
+    Industries, Phosphea or GCT statement, or a Tunisian environment
+    ministry or Gabès governorate statement, would complete the response
+    side; a publicly accessible vigilance plan published by the group within
+    three months would show the demand was met, and a filing at the tribunal
+    judiciaire de Paris after the deadline would show it was not. Evidence
+    that the notice was addressed only to CFPR and not to GCT, or only to
+    Roullier and not to CFPR, would correct the party list; evidence that
+    Timab Industries is not the CFPR subsidiary operating the Ghannouch
+    plants would correct the corporate chain.
+  sources:
+    - kapitalis-gabes-roullier-2026-12-07
+    - crldht-roullier-mise-en-demeure-2026-12-05
+    - africanews-roullier-mise-en-demeure-2026-12-04
+    - linfodurable-roullier-mise-en-demeure-2026-12-03
+- id: ev-cnrd-plf-2027-whole-text-adoption-2026-12-06
+  date: "2026-12-06"
+  title_en: CNRD adopts the 2027 finance bill as a whole by 50 votes to 5 with
+    3 abstentions, rejecting four articles the ARP had passed
+  title_fr: Le CNRD adopte le projet de loi de finances 2027 dans son intégralité
+    par 50 voix contre 5 et 3 abstentions et rejette les articles 54, 66, 94 et 97
+  title_ar: المجلس الوطني للجهات والأقاليم يصادق على مشروع قانون المالية لسنة 2027
+    برمّته بـ50 صوتا مقابل 5 و3 محتفظين ويسقط الفصول 54 و66 و94 و97
+  category: political
+  subcategory: budget-process
+  location:
+    - gov-tunis
+  actors:
+    - imed-derbali
+  institutions:
+    - cnrd
+    - legislature
+    - ministry-finance
+    - isie
+  causes:
+    - ev-cnrd-plf-2027-articles-42-72-2026-12-05
+  consequences: []
+  summary: >-
+    On Sunday 6 December 2026 the National Council of Regions and Districts
+    (CNRD), sitting in joint plenary at the Bardo under its president Imed
+    Derbali, adopted the 2027 finance bill (bill 2026/063) as a whole by 50
+    votes for, 3 abstentions and 5 against, the state agency TAP reported at
+    21:37 Tunis. The vote closed the second chamber's stage, but not the bill's
+    passage: the CNRD's version differed from the ARP's, so the disputed
+    provisions were to go to a joint committee and the text was not adopted in
+    final form. The two chambers' counts are distinct and must not be merged: the
+    ARP had adopted the whole text on 4 December by 83 votes for, 27 against
+    and 5 abstentions, with 100 articles.
+
+    The same sitting had resumed the article-by-article vote at article 73 and
+    examined articles 73 to 99 of the ARP text. It adopted 25 of those articles
+    and rejected 94 and 97, TAP reported at 16:36, Mosaique FM at 19:58 and La
+    Presse the same day. TAP's dispatch at 21:37 states the four articles the
+    CNRD dropped after the ARP had adopted them: 54, 66, 94 and 97. Article 54
+    would have given individuals a tax deduction for buying and installing
+    self-consumption photovoltaic stations or domestic electricity storage.
+    Article 66 would have cut VAT on access-to-justice services to 7 per cent
+    for lawyers, notaries, bailiffs and court experts. Article 94 would have
+    fixed a parliamentary-work indemnity for the agents and workers of the
+    ARP. Article 97 would have given community radio stations holding a valid
+    licence a preferential tariff for radio and television transmission, 20
+    per cent of the advertising space of public establishments and enterprises
+    free of charge, and a rescheduling of their debts and late penalties owed
+    to the Office national de la télédiffusion (ONT); the article text carried
+    by La Presse and Mosaique includes a clause rescheduling those debts
+    "jusqu'au 31 décembre 2026" over a period of at least ten years. No source
+    read gives the vote counts on 94 and 97, and none gives a reason for
+    either rejection.
+
+    On the ISIE, the CNRD had reinstated the credits of the authority's
+    special mission on 5 December, by 54 votes for, 3 abstentions and 4
+    against, after the ARP had refused them on 1 December. Tunisie Numérique
+    reported on 7 December that the ARP vote was 44 for, 39 against and 6
+    abstentions, below the 54-vote threshold it said article 84 of the
+    Constitution requires, and that the ARP then raised the "unforeseen and
+    unallocated" line by about 57.724 million dinars, 89 for, 6 abstentions
+    and 13 against, before adopting the amended mission credits 85-11-15. The
+    CNRD reinsertion was 54-3-4 and the amended credits 53-3-4, with the
+    unforeseen line cut by almost the same amount. The mission is 57.724
+    million dinars against 27.703 million in 2026, including 30 million for the
+    first round of the 2027 legislative elections. In the ARP version no direct
+    ISIE credits appear and the unforeseen line is 1,868.790 million dinars in
+    commitment credits and 1,052.249 million in payment credits; in the CNRD
+    version the ISIE gets 57.724 million in both and the unforeseen line falls
+    to 1,811.066 million and 994.525 million.
+
+    In the same second-stage examination the Council adopted three additional
+    articles out of 24 proposals by members: a customs-duty exemption for
+    firms manufacturing or assembling motor vehicles, the regularisation of
+    the professional situation of a number of Pasteur Institute agents, and the
+    regularisation of contractual agents working in university establishments
+    under the Ministry of Higher Education, TAP reported and Tunisie
+    Numérique, WebManagerCenter and Tunisie Tribune repeated. No source read
+    numbers the three, says whether they are new articles or replacements, or
+    accounts for article 100 of the ARP's 100-article text; TAP and La Presse
+    give the 6 December range as 73 to 99. Those points are left open.
+
+    Because the versions differed, the bill was to go to a joint committee of
+    ten members, five from each chamber, named by the two presidents, with
+    three days from its referral to produce a unified text; a second joint
+    plenary must then be held within three days. If the committee fails, or the ARP
+    does not adopt the unified text, the ARP version goes to the president of
+    the Republic. The committee had not been constituted at the close of
+    research on 7 December: Ali Hassoumi Bayouli, the CNRD finance committee
+    chair, said on 6 December that it would be created only after the CNRD
+    completed adoption, and Maher Ketari, the ARP finance committee chair, told
+    Tunisie Numérique on 7 December that the five ARP members had not yet been
+    designated, that the ARP president could name them or ask the blocs to
+    propose names, that he had not been told which course was chosen, and that
+    the CNRD component had reportedly already been formed. That last point is
+    one outlet's report of Ketari's information and is carried as such.
+
+    The Constitution sets 10 December as the deadline for adoption of the
+    finance bill (article 78) and 31 December as the outer limit for
+    promulgation; Webdo and the TAP dispatch apply the 10 December date to
+    final adoption. No transmission to the president, promulgation or Journal
+    Officiel publication was found: jort.tn's latest issue on 7 December was
+    still 116 of 4 December 2026, which carries decrees, arrêtés and ISIE
+    decision 2026-16 and no finance law; the jort.tn page for issue 117
+    returned 404 on 7 December, as did the PIST PDF paths for issue 117 in
+    French and Arabic, while the PIST path for issue 116 returned a 1.3 MB PDF.
+    The ARP's legislative file for bill 2026/063 still classed it as before the
+    plenary on 7 December, and the ARP blog's newest sitting summary was still
+    2 December.
+  confidence: A
+  basis: reported
+  attributed_to: >-
+    TAP, for the whole-text count of 50 for, 3 abstentions and 5 against, the
+    four rejected articles with their descriptions, the ISIE reinsertion, the
+    three additional articles out of 24, and the joint-committee rule, in the
+    agency's dispatch of 6 December 2026 at 21:37, reproduced in full by
+    Mosaique FM, WebManagerCenter, African Manager and Tunisie Numérique;
+    TAP and La Presse, for the 73-99 range, the 25-2 tally and the text of
+    articles 94 and 97, TAP's 16:36 dispatch being carried in full by Assabah
+    and Mosaique's 19:58 French account giving the same range and tally; Webdo,
+    for the five points of divergence, counting the four rejected articles and
+    the ISIE appropriation;
+    Tunisie Numérique, for the 1 December ARP vote on the ISIE mission
+    (44-39-6), the 54-vote threshold, the amendment to the unforeseen line
+    (89-6-13), the amended mission credits (85-11-15), the CNRD votes
+    (54-3-4 and 53-3-4) and the two versions' figures; Tunisie Numérique, for
+    Maher Ketari's declaration of 7 December that the five ARP members of the
+    joint committee had not been designated and that the CNRD component had
+    reportedly been formed, a single-outlet report carried as C; Nessma and
+    Mosaique FM, for Ali Hassoumi Bayouli's TAP declaration of 6 December that
+    the committee was not yet constituted and that it has ten members, three
+    days and a second joint plenary; the ARP meeting page 8084, for the date
+    and the agenda of the sitting; jort.tn and the PIST paths, for the absence
+    of issue 117; article 78 of the 2022 Constitution, for the 10 December and
+    31 December dates.
+  reasoning: >-
+    The date is fixed by the Assembly's own meeting page for the sitting
+    (8084), which schedules the CNRD's second-stage article-by-article vote
+    and the whole-text vote for Sunday 6 December 2026; the page gives 15:00
+    and the legislative file's meeting list gives 14:00 for the same sitting, a
+    one-hour discrepancy that does not affect the date. The count and the four
+    rejected articles are reported identically by TAP's whole-text dispatch
+    and by every outlet read, French and Arabic, across outlets of different
+    ownership; Webdo's write-up reads as an independent account, though a
+    shared origin cannot be excluded. The grade is A under the rule
+    that a TAP dispatch giving the count supports it, and because the ARP's own
+    page corroborates the date and the agenda; the underlying record is
+    nevertheless a dispatch, not the minutes, and no CNRD or ARP tally of the
+    vote was found, so the count rests on the agency and its relays.
+    The 50-3-5 sum is 58 votes cast; no source read gives attendance, so the
+    record does not state a turnout.
+    The 73-99 range and the 25-2 tally come from TAP's 16:36 dispatch, carried
+    in full by Assabah and matching La Presse and Mosaique FM; 73 to 99 is 27
+    articles, of which 25 were adopted and two rejected, which is internally
+    consistent. The range stops at 99 although the ARP text has 100 articles,
+    and no source read accounts for article 100; the file leaves that open
+    rather than inferring a withdrawal or a vote with the whole text. The three
+    additional articles are reported by TAP's whole-text dispatch and repeated
+    by four outlets, but no source numbers them; they are not counted among
+    Webdo's five divergence points, and their relation to the 100-article
+    numbering is left open.
+    The five points of divergence are kept as Webdo states them: articles 54,
+    66, 94 and 97 rejected, plus the ISIE mission reinstated. The rejection of
+    the four articles is provisional, because the joint committee can restore
+    them and, if it fails, the ARP version prevails; the bill is therefore not
+    in final form on 7 December.
+    The joint committee's state on 7 December is the weakest part of the
+    record. Bayouli's 6 December declaration (TAP, carried by Nessma and
+    Mosaique FM) says it was not yet constituted because creation follows the
+    completion of adoption. Ketari's 7 December declaration to Tunisie
+    Numérique says the five ARP members were still undesignated and that the
+    CNRD component had reportedly been formed; that is a single outlet
+    reporting what Ketari had heard, so the CNRD-side claim is C and is
+    attributed in the summary. No list of members, first meeting or statement
+    from a committee member was found. The record therefore says the committee
+    was not confirmed constituted, not that it was not constituted.
+    The deadline is in article 78 of the 2022 Constitution, which sets
+    10 December for adoption and 31 December for the outer limit of
+    promulgation; Webdo and TAP apply the 10 December date to final adoption.
+    Two three-day windows counted from a referral still outstanding on
+    7 December leave little margin before 10 December, but no source read
+    addresses how the conciliation timetable interacts with the constitutional
+    date, so no conclusion is drawn. The JORT check is a real absence: issue
+    116 exists and was read, issue 117 returns 404 on jort.tn and on the PIST
+    French and Arabic paths, so no finance law was published by the close.
+    The ARP's 4 December count (83-27-5, 100 articles) is used only to
+    distinguish the chambers; it is not a second count of the CNRD vote.
+  falsifiable_by: >-
+    The CNRD's minutes or official tally for the 6 December sitting, giving the
+    whole-text count, the counts on articles 94 and 97, and attendance, would
+    confirm or correct this record. A JORT issue 117 or 118 publishing the 2027
+    finance law and its promulgation decree would supersede it. The joint
+    committee's composition, first meeting or unified text, or a second joint
+    plenary, would show whether articles 54, 66, 94 and 97 return and whether
+    the three additional articles survive. A corrected count for the whole
+    text, or evidence that the sitting was held on another date, would refute
+    it. The consolidated CNRD text would settle the fate of article 100, the
+    numbering of the three additional articles, and whether the 6 December
+    range was 73-99 or 73-100.
+  sources:
+    - tap-cnrd-plf-2027-whole-text-2026-12-06
+    - tap-cnrd-plf-2027-73-99-2026-12-06
+    - arp-plenary-8084-2026-12-06
+    - mosaique-cnrd-whole-text-2026-12-06
+    - mosaique-cnrd-73-99-2026-12-06
+    - assabah-cnrd-94-97-2026-12-06
+    - lapresse-cnrd-94-97-2026-12-06
+    - webdo-cnrd-five-points-2026-12-07
+    - tn-cnrd-plf-2027-whole-text-2026-12-07
+    - wmc-cnrd-four-articles-2026-12-07
+    - africanmanager-cnrd-whole-text-2026-12-07
+    - nessma-cnrd-joint-committee-2026-12-07
+    - tn-ketari-joint-committee-2026-12-07
+    - tn-isie-credits-2026-12-07
+    - constitution-2022-art78
+    - jort-home-2026-12-06
+    - jort-116-2026-12-04
+    - arp-plf-2027-project-4328
+    - arp-blog-feed-2026-12-06
+    - tap-plf-2027-adoption-2026-12-04
+    - leconomiste-100-articles-2026-12-05
+    - mosaique-cnrd-cmp-2026-12-06
+    - businessnews-isie-cmp-2026-12-05
+- id: ev-sousse-sidi-abdelhamid-desalination-start-2026-09-28
+  date: "2026-09-28"
+  title_en: "Sidi Abdelhamid desalination plant begins supplying the SONEDE network in Sousse"
+  title_fr: "La station de dessalement de Sidi Abdelhamid commence à alimenter le réseau de la SONEDE à Sousse"
+  category: economic
+  subcategory: infrastructure
+  location: [gov-sousse]
+  actors: []
+  institutions: [sonede]
+  causes: []
+  consequences: []
+  summary: >-
+    The Sidi Abdelhamid seawater desalination plant in the Sousse governorate
+    began supplying the SONEDE network on 28 September 2026, the Ministry of
+    Agriculture, Water Resources and Fisheries said in answer to a written
+    question from the MP for Sousse-Riadh, Hela Jabballah, as relayed by RTCI
+    and African Manager on 7 December 2026. The ministry calls the start a
+    semi-industrial operating phase and says the plant was officially
+    inaugurated on 16 October 2026. SONEDE's project page calls it the
+    "station de dessalement d'eau de mer de Sousse" and gives a nominal
+    capacity of 50,000 cubic metres a day, expandable to 100,000; SONEDE chief
+    executive Abdelhamid Mnaja put output at 600 litres a second in an
+    inauguration-day report, running 24 hours a day. The plant uses reverse
+    osmosis
+    and draws seawater from the cooling canal of the STEG Sidi Abdelhamid
+    thermal power plant, according to Business News. SONEDE is the operator
+    and client. Business News names the builders as a consortium of the
+    Spanish group Abengoa and the Tunisian company EPPM; Cox, in its own
+    release dated Madrid, 17 November 2026, says it took part in the
+    engineering and construction contract with EPPM, that its scope included
+    design, equipment supply and supervision of commissioning, and that the
+    plant was then operational. SONEDE puts the cost at 133 million dinars,
+    financed by the state budget. La Presse gives 130.5 million dinars, also
+    on the state budget, with a breakdown of 115 million for the plant, 11.7
+    million for connection pipes, 2 million for electrical works and 2.6
+    million for connection works; Business News says about 132 million;
+    African Manager says 130 million; Cox puts the investment at nearly 40
+    million euros. SONEDE says the plant serves 3.7 million people directly
+    and 7 million through the interconnected northern water system; La Presse
+    says 3.1 million and adds Nabeul and northern Sfax to Sousse, Monastir and
+    Mahdia. Business News reports that the project was launched in 2018, was
+    delayed by Covid-19, an international arbitration and problems with
+    seawater pretreatment, and that former Attayar official Mejdi Ben Ghezala
+    raised an unconfirmed incompatibility claim in August 2026. African
+    Manager reported on 27 November 2026 that the plant had produced and
+    injected about 3 million cubic metres, a round figure equal to 50,000
+    cubic metres a day over 60 days.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  reasoning: >-
+    An event is justified because the plant's entry into service is a dated
+    change in the Sousse water system, not a one-off report: the ministry's
+    written answer gives 28 September for the start of distribution, RTCI
+    relays the same day, and Business News reported on 6 October that the
+    plant had entered effective operation on 28 September. The exact day
+    therefore rests on two relays of one ministry text plus an earlier
+    Business News report, not on the answer document itself; hence B with
+    verification needs-primary-source rather than A. The 16 October
+    inauguration is kept inside the summary rather than made a second event:
+    it is a ceremonial act two and a half weeks after the operational start,
+    and splitting it would create two records for one commissioning. If the
+    merge wants the ceremony as its own record, split it, but do not move the
+    operational date to 16 October. No place record exists for the plant and
+    no coordinates were found in the sources read, so the event is attached to
+    gov-sousse and not to place-sousse-power, which is the STEG thermal plant
+    at the same coastal site, a different asset. The plant has no company or
+    institution record; SONEDE is the only actor with an id, so the builders
+    and officials are named in prose only.
+  falsifiable_by: >-
+    The ministry's written answer, a SONEDE commissioning or reception report,
+    or a JORT or ministry text giving a different date for the start of
+    distribution would correct the record. Evidence that the plant did not
+    supply the SONEDE network on 28 September 2026, or that the 16 October
+    ceremony was the operational start rather than a ceremony after it, would
+    correct it. A financing agreement naming a donor for this plant would
+    correct the funding note; a surveyed place record with coordinates would
+    replace gov-sousse as the location.
+  sources:
+    - sonede-sousse-project-page
+    - africanmanager-desalination-sidi-abdelhamid-2026-12-07
+    - rtci-sidi-abdelhamid-2026-12-07
+    - tap-sidi-abdelhamid-2026-12-06
+    - lapresse-sousse-inauguration-2026-10-16
+    - businessnews-sousse-desalination-2026-10-06
+    - africanmanager-sousse-service-2026-10-06
+    - africanmanager-sousse-3m3-2026-11-27
+    - cox-sidi-abdelhamid-2026-11-17

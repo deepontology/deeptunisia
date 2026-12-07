@@ -172,9 +172,15 @@ time:
   #   (4 December), and the CNRD article vote and the UGTT Hached march
   #   (5 December). The 6 December cutoff takes the coverage date of the last
   #   sweep rather than the latest record date.
+  # Advanced again 2026-12-07 when the 2026-12-07 sweep merged three events:
+  #   the CNRD whole-text adoption of the 2027 finance bill (6 December), the
+  #   Roullier/Timab and GCT duty-of-vigilance notice (5 December) and the Sidi
+  #   Abdelhamid desalination plant entering service (28 September). The 6
+  #   December adoption is the latest dated record, so the cutoff takes the
+  #   coverage date 2026-12-07.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-12-06"
+  cutoff: "2026-12-07"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
