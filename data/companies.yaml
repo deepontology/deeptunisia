@@ -950,3 +950,101 @@
     Aksa/Akkök corporate statement, would confirm or correct the record; a
     record showing no lease or a different investor would refute it.
   sources: [kapitalis-aksa-composites-2026-09-25]
+
+
+- id: taysir-microfinance
+  legal_name_en: Taysir Microfinance
+  legal_name_fr: Taysir Microfinance
+  legal_name_ar: تيسير للقروض الصغرى
+  legal_form: "SA (société anonyme)"
+  status: active
+  founded: "2013-03-26"
+  capital: { amount: 26300000, currency: TND, date: "2025-12-31" }
+  state_owned: false
+  activities:
+    - microfinance
+    - microcredit
+    - financial inclusion
+  confidence: A
+  basis: documented
+  notes:
+    - >-
+      Objet et forme : société anonyme de microfinance régie par le décret-loi
+      n° 2011-117 du 5 novembre 2011, modifié par la loi n° 2014-46 du 24
+      juillet 2014 ; date de constitution 26/03/2013 ; siège social 2, place
+      Mendès France, Mutuelleville, 1082 Tunis ; identifiant unique 1292840N.
+      Le numéro RCC n'est pas donné dans les sources lues : le champ
+      `registration` est omis plutôt que rempli par approximation, et un extrait
+      BRCT/RNE reste à demander.
+    - >-
+      Agrément : approbation du projet par l'Autorité de Contrôle de la
+      Microfinance (ACM) en février 2014, autorisation d'exercer du ministère
+      des Finances le 28 mars 2014, début de l'activité de microcrédit le 19 mai
+      2014. Le document de référence présente Taysir comme la première
+      institution de microfinance agréée en Tunisie au titre du décret-loi
+      2011-117 ; la date d'autorisation est documentée, le rang de « première »
+      est la formulation de la société.
+    - >-
+      Actionnariat au 30/09/2026 : Horchani Finance SARL, 2 629 880 actions
+      (26 298 800 DT, 99,9954 %) ; Horchani Pêches, Horchani Distribution des
+      Produits de la Mer, Société Tunisienne de Matériaux de Constructions,
+      Rached Horchani, Naila Bsiri Horchani et Rim Loukil, 20 actions chacun
+      (0,0008 %), soit 7 actionnaires (4 personnes morales, 3 personnes
+      physiques). Le document de référence décrit Horchani Finance comme une
+      SARL créée en novembre 2013, elle-même détentrice au 31/12/2025 de
+      participations dans BH Bank (18,55 %), BIAT (7,17 %), Amen Bank (5,00 %),
+      Tunisie Leasing (8,66 %), Attijari Leasing (9,09 %) et STAR (4,15 %).
+    - >-
+      Aucun lien de famille ou de propriété entre le groupe Horchani de Rached
+      Horchani et la fiche personne farhat-horchani n'est établi par les sources
+      lues ; aucun lien n'est affirmé ici.
+    - >-
+      Capital : 3 000 000 DT à la constitution (AGC du 26/03/2013, 30 000
+      actions de 100 DT) ; 26 300 000 DT au 31/12/2025 (263 000 actions de
+      100 DT) ; l'AGE du 16/10/2026 a divisé la valeur nominale de 100 DT à
+      10 DT, portant le nombre d'actions à 2 630 000 sans changer le capital.
+      L'offre au public de 526 000 actions (20,0 %) est décrite par l'avis de la
+      BVMT sans préciser s'il s'agit d'actions nouvelles ou d'actions cédées par
+      les actionnaires existants ; le point n'est pas tranché ici.
+    - >-
+      Chiffres clés au 30/09/2026 : 49 614 clients actifs (43 593 un an plus
+      tôt, +13,8 %) ; 35 agences dans 22 gouvernorats (33 agences à fin 2025) ;
+      encours brut de crédits 252,0 MDT (200,8 MDT un an plus tôt, +25,48 %) ;
+      produit net des activités de microfinance 35,3 MDT (+13,34 %) ; résultat
+      net 2025 17,5 MDT (14,3 MDT en 2024, +22,6 %) ; fonds propres 47,9 MDT à
+      fin 2025 ; 398 salariés au 31/12/2025 dont 58 % de femmes ; objectif de
+      50 agences à fin 2030 et projet de transformation digitale.
+    - >-
+      Introduction en Bourse : accord de principe du conseil d'administration
+      de la BVMT le 4 décembre 2026 pour l'admission de 2 630 000 actions au
+      marché principal ; offre au public de 526 000 actions (20,0 %) par offre à
+      prix ouvert, Tunisie Valeurs comme intermédiaire introducteur ; note
+      d'opération visée par le CMF encore requise. Document de référence 2026-2
+      enregistré par le CMF le 30 novembre 2026.
+    - >-
+      Due diligence Grant Thornton disclosed in the reference document: an
+      uncovered additional tax risk of 742 kDT at 31/12/2025, raised to 930 kDT
+      at 30/06/2026; an uncovered additional social risk of 22 kDT at
+      30/06/2026; an adjusted net asset of 47,9 MDT at 31/12/2025 and 57,2 MDT
+      at 30/06/2026. MicroRate institutional rating β+ with stable outlook,
+      October 2025. These are issuer-disclosed items, not a court or
+      administration finding.
+  reasoning: >-
+    The record is graded A because every field it asserts (legal form,
+    constitution date, capital and its balance-sheet date, state ownership,
+    activities) comes from the CMF-registered reference document, a tier-2
+    filing, cross-checked against the BVMT avis for the share count and
+    capital. The reference document is the issuer's own declaration registered
+    by the regulator, not an independent audit, which is why the notes keep
+    that distinction and why no RCC number or unstated ownership link is
+    supplied. The schema's `registration` object is left out rather than
+    guessed.
+  falsifiable_by: >-
+    The BRCT/RNE extract or the company's statutes would give the RCC number
+    and the exact registration date. The ACM agrément and the Ministry of
+    Finance authorisation would confirm or correct the 2014 dates. The audited
+    2025 financial statements and the 30 September 2026 interim statements
+    would confirm the capital, equity and result figures.
+  sources:
+    - cmf-ddr-taysir-2026-11-30
+    - bvmt-avis-taysir-admission-2026-12-04

@@ -6535,3 +6535,56 @@
     - >-
       The company record carries the corporate fields; this institution record
       carries the summary the company kind has no field for.
+
+
+- id: taysir-microfinance
+  name_en: Taysir Microfinance
+  name_fr: Taysir Microfinance
+  name_ar: تيسير للقروض الصغرى
+  aliases:
+    - Taysir
+  type: company
+  layer: economic
+  parent: null
+  active:
+    start: "2013-03-26"
+    end: ongoing
+  summary: >-
+    Tunisian microfinance institution. A société anonyme constituted on 26
+    March 2013, it was authorised to operate by the Ministry of Finance on 28
+    March 2014 under the microfinance framework of décret-loi 2011-117 (later
+    amended by law 2014-46) and began lending on 19 May 2014. Horchani Finance,
+    the Horchani group holding company, held 99.9954 per cent of its capital at
+    30 September 2026. At that date it reported 49,614 active clients, 35
+    branches in 22 governorates and TND 252.0 million of gross loans; its 2025
+    net result was TND 17.5 million and its equity TND 47.9 million at end-2025.
+    On 4 December 2026 the BVMT board gave its agreement in principle to the
+    admission of its 2,630,000 shares to the main market, subject to a
+    CMF-visaed note d'opération.
+  confidence: A
+  basis: documented
+  notes:
+    - >-
+      Proposed to anchor the company record and the 4 December 2026 event. No
+      institution record existed for Taysir Microfinance at the time of
+      writing. Horchani Finance, the 99.9954 per cent shareholder, also has no
+      institution id, so parent is null rather than invented.
+    - >-
+      The company's own reference document calls Taysir the first microfinance
+      institution licensed in Tunisia under the sector framework; the
+      authorisation date (28 March 2014) is documented, while the "first"
+      ranking rests on the issuer's own text.
+  reasoning: >-
+    The institution is typed company rather than bank: the reference document
+    describes a société anonyme de microfinance regulated by décret-loi
+    2011-117, not a bank. The summary's dates, ownership and scale all come
+    from the CMF-registered reference document and the BVMT avis; the "first
+    licensed" sentence is marked as the company's own claim. The record is
+    graded A on the tier-2 filing, not on the press release.
+  falsifiable_by: >-
+    The RCC/BRCT extract, the Ministry of Finance authorisation or the ACM
+    agrément file would confirm the constitution and licence dates; a registry
+    record would also settle the legal name and registration number.
+  sources:
+    - cmf-ddr-taysir-2026-11-30
+    - bvmt-avis-taysir-admission-2026-12-04
