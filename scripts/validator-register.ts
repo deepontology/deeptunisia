@@ -105,8 +105,8 @@ export const VALIDATOR_REGISTER: ValidatorEntry[] = [
 		status: 'enforced',
 		gate: 'fail',
 		site: {
-			file: 'scripts/build-data.ts',
-			anchor: 'every claim record must cite at least one source, or be listed in data/source-exceptions.yaml'
+			file: 'node_modules/deepepisteme/src/kernel/rules.ts',
+			anchor: 'every claim record must cite at least one source, or be listed in the exception register with an owner and a deadline'
 		}
 	},
 	{
@@ -124,7 +124,10 @@ export const VALIDATOR_REGISTER: ValidatorEntry[] = [
 		rule: 'directed edge endpoints have the kinds fixed by the ontology',
 		status: 'enforced',
 		gate: 'fail',
-		site: { file: 'scripts/build-data.ts', anchor: 'is directed: "from" must be a person' }
+		site: {
+			file: 'node_modules/deepepisteme/src/atlas/rules/edge-direction.ts',
+			anchor: 'is directed: "from" must be a person'
+		}
 	},
 	{
 		id: 'V15',
@@ -201,7 +204,10 @@ export const VALIDATOR_REGISTER: ValidatorEntry[] = [
 		rule: 'a grade A claim cites a tier-1 or tier-2 source or holds a live exception',
 		status: 'enforced',
 		gate: 'fail',
-		site: { file: 'scripts/build-data.ts', anchor: 'grade A must cite at least one tier-1 or tier-2 source (V25)' }
+		site: {
+			file: 'node_modules/deepepisteme/src/kernel/rules.ts',
+			anchor: 'grade A must cite at least one tier-1 or tier-2 source (V25); it cites'
+		}
 	},
 	{
 		id: 'V26',
@@ -263,8 +269,8 @@ export const VALIDATOR_REGISTER: ValidatorEntry[] = [
 		status: 'enforced',
 		gate: 'fail',
 		site: {
-			file: 'scripts/build-data.ts',
-			anchor: 'actor human and method source-check'
+			file: 'node_modules/deepepisteme/src/kernel/rules.ts',
+			anchor: 'verification "verified" needs a review with actor human and method source-check (V33)'
 		}
 	}
 ];

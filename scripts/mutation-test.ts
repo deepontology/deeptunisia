@@ -74,6 +74,10 @@ const ENGINE_UNMOORED_INFLUENCE = '../node_modules/deepepisteme/src/atlas/rules/
 const ENGINE_EVENT_CAUSAL = '../node_modules/deepepisteme/src/atlas/rules/event-causal.ts';
 const ENGINE_EVENT_RUPTURE = '../node_modules/deepepisteme/src/atlas/rules/event-rupture.ts';
 const ENGINE_RELATIONSHIP_DUPLICATES = '../node_modules/deepepisteme/src/atlas/rules/relationship-duplicates.ts';
+const ENGINE_EDGE_DIRECTION = '../node_modules/deepepisteme/src/atlas/rules/edge-direction.ts';
+const ENGINE_RULES = '../node_modules/deepepisteme/src/kernel/rules.ts';
+const ENGINE_ORIGINS = '../node_modules/deepepisteme/src/kernel/origins.ts';
+const ENGINE_CONSISTENCY = '../node_modules/deepepisteme/src/atlas/consistency.ts';
 
 const hash = (p: string) => {
 	if (!existsSync(p)) return 'missing';
@@ -248,10 +252,10 @@ const MUTATIONS: Mutation[] = [
 	},
 	// --- build-data.ts: the pipeline ---------------------------------------------
 	{
-		id: 'm21', file: 'build-data.ts', expect: 'test-data V14 (direction on every edge)',
-		label: 'emitted relationships stop carrying a direction',
-		from: '\t\tdirection: EDGE_DIRECTION[rel.type],\n',
-		to: ''
+		id: 'm21', file: ENGINE_EDGE_DIRECTION, expect: 'test-pipeline (injected reversed prosecution)',
+		label: 'directed endpoint checks are skipped for every relationship (V14)',
+		from: 'if (!Object.hasOwn(DEFAULT_DIRECTION_ENDPOINTS, relType)) continue;',
+		to: 'if (true) continue;'
 	},
 	{
 		id: 'm22', file: ENGINE_EVENT_CAUSAL, expect: 'test-pipeline (injected causal cycle)',
@@ -296,7 +300,7 @@ const MUTATIONS: Mutation[] = [
 		to: "if (false) {"
 	},
 	{
-		id: 'm60', file: 'build-data.ts', expect: 'test-pipeline (injected reversed prosecution)',
+		id: 'm60', file: ENGINE_EDGE_DIRECTION, expect: 'test-pipeline (injected reversed prosecution)',
 		label: 'a directed edge may run from a person where an institution is required (V14)',
 		from: "if (rule.from === 'institution' && fromPerson) {",
 		to: "if (false && rule.from === 'institution' && fromPerson) {"
@@ -368,16 +372,16 @@ const MUTATIONS: Mutation[] = [
 		to: 'if (gap > thresholds.gapYears * 2) {'
 	},
 	{
-		id: 'm31', file: 'build-data.ts', expect: 'the build gate (grade-A primary rule)',
+		id: 'm31', file: ENGINE_RULES, expect: 'the build gate (grade-A primary rule)',
 		label: 'grade-A records no longer checked for a tier-1/2 source',
-		from: '\t\tif (tiers.some((t) => t <= 2)) continue;',
-		to: '\t\tif (false) continue;'
+		from: 'if (citedTiers.some((tier) => tier <= 2)) continue;',
+		to: 'if (false) continue;'
 	},
 	{
-		id: 'm32', file: 'build-data.ts', expect: 'the build gate (no-source exception register)',
+		id: 'm32', file: ENGINE_RULES, expect: 'the build gate (no-source exception register)',
 		label: 'no-source exception register stops being consulted',
-		from: '\t\tif (emptySourceKeys.has(`${kind}:${record.id}`)) continue;',
-		to: '\t\tif (false) continue;'
+		from: '? missingSourceCitation(kind, { id, sources: record.sources }, ctx.exceptions)',
+		to: '? missingSourceCitation(kind, { id, sources: record.sources }, undefined)'
 	},
 	// --- engine time.ts: fuzzy grammar (V21/V22) and the certainty horizon -------
 	{
@@ -466,19 +470,19 @@ const MUTATIONS: Mutation[] = [
 	},
 	// --- origins.ts: independent-origin counting (V29) ---------------------------
 	{
-		id: 'm46', file: 'origins.ts', expect: 'test-validators V29 origins (publisher dedupe)',
+		id: 'm46', file: ENGINE_ORIGINS, expect: 'test-validators V29 origins (publisher dedupe)',
 		label: 'same-publisher evidence entries stop merging into one origin',
 		from: "const sharesPublisher = pub !== '' && groups.some((g) => g.publishers.has(pub));",
 		to: 'const sharesPublisher = false;'
 	},
 	{
-		id: 'm47', file: 'origins.ts', expect: 'test-validators V29 origins (host identity)',
+		id: 'm47', file: ENGINE_ORIGINS, expect: 'test-validators V29 origins (host identity)',
 		label: 'a shared origin host no longer collapses a renamed publisher',
 		from: "const sharesHost = host !== '' && groups.some((g) => g.hosts.has(host));",
 		to: 'const sharesHost = false;'
 	},
 	{
-		id: 'm48', file: 'origins.ts', expect: 'test-validators V29 origins (wire counts once)',
+		id: 'm48', file: ENGINE_ORIGINS, expect: 'test-validators V29 origins (wire counts once)',
 		label: 'the last lineage step is counted as the origin instead of the first',
 		from: 'const origin = entry.lineage?.[0];',
 		to: 'const origin = entry.lineage?.[entry.lineage.length - 1];'
@@ -542,7 +546,7 @@ const MUTATIONS: Mutation[] = [
 			to: '\tif (false) acc.nonzero++;'
 		},
 		{
-			id: 'm57', file: 'consistency.ts', expect: 'test-consistency (the pre-correction Bennour reference)',
+			id: 'm57', file: ENGINE_CONSISTENCY, expect: 'test-consistency (the pre-correction Bennour reference)',
 			label: 'the interval comparison always passes, so a contradictory date is never seen',
 			from: 'return at >= from && at <= to;',
 			to: 'return true;'
@@ -553,6 +557,8 @@ const MUTATIONS: Mutation[] = [
 const SUITES_FOR: Record<string, string[]> = {
 	'schema.ts': ['test-data.ts', 'test-validators.ts'],
 	'build-data.ts': ['test-data.ts', 'test-validators.ts', 'test-pipeline.ts'],
+	[ENGINE_RULES]: ['test-data.ts', 'test-validators.ts', 'test-pipeline.ts'],
+	[ENGINE_EDGE_DIRECTION]: ['test-data.ts', 'test-pipeline.ts'],
 	[ENGINE_CANONICAL]: ['test-data.ts', 'test-pipeline.ts'],
 	[ENGINE_BASIS]: ['test-data.ts', 'test-validators.ts'],
 	[ENGINE_REVIEW]: ['test-data.ts', 'test-validators.ts'],
@@ -573,11 +579,11 @@ const SUITES_FOR: Record<string, string[]> = {
 	[ENGINE_EVIDENCE]: ['test-validators.ts', 'test-data.ts'],
 	[ENGINE_EVENT_RUPTURE]: ['test-data.ts', 'test-pipeline.ts'],
 	[ENGINE_RELATIONSHIP_DUPLICATES]: ['test-data.ts', 'test-pipeline.ts'],
-	'origins.ts': ['test-validators.ts'],
+	[ENGINE_ORIGINS]: ['test-validators.ts'],
 	'review-coverage.ts': ['test-data.ts', 'test-validators.ts', 'test-emit.ts'],
 	'network-continuity.ts': ['test-network-continuity.ts'],
 	'coverage.ts': ['test-validators.ts', 'test-data.ts'],
-	'consistency.ts': ['test-consistency.ts'],
+	[ENGINE_CONSISTENCY]: ['test-consistency.ts'],
 	[ENGINE_TIME]: ['test-validators.ts', 'test-engine-conformance.ts']
 };
 const SYNTHETIC_SUITES = new Set(['test-validators.ts', 'test-pipeline.ts', 'test-engine-conformance.ts']);

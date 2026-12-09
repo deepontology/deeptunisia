@@ -6,23 +6,27 @@ import {
 	REQUIRED_SOURCE_KINDS,
 	ReviewActor,
 	ReviewMethod,
+	SourceExceptionRule,
+	SourceExceptionSchema,
 	SourceRelation,
 	TRANSLATION_TIERS,
 	TranslatedBy,
 	Verification as VerificationStatus,
-	createReviewSchema,
 	dateToken,
 	deriveBasis,
 	isBasisUpgrade,
 	nonBlank,
 	reviewerLabelPattern,
 	slug,
+	translatable,
+	verifiedGrounded,
 	EvidenceSchema,
 	NarrativeReferenceSchema,
 	isArchiveSnapshot,
 	type ExceptionRegister,
 	type HypothesisRecord,
 	type QuestionRecord,
+	type SourceException,
 	type SourceRelationValue,
 	type SourceRecord,
 	type VerificationRecord
@@ -125,15 +129,19 @@ export {
 	REQUIRED_SOURCE_KINDS,
 	ReviewActor,
 	ReviewMethod,
+	SourceExceptionRule,
+	SourceExceptionSchema,
 	SourceRelation,
 	TRANSLATION_TIERS,
 	TranslatedBy,
 	VerificationStatus as Verification,
 	deriveBasis,
 	isBasisUpgrade,
-	nonBlank
+	nonBlank,
+	translatable,
+	verifiedGrounded
 };
-export type { SourceRelationValue };
+export type { SourceException, SourceRelationValue };
 
 /**
  * Validation schema for the DeepTunisia knowledge graph.
@@ -232,25 +240,6 @@ export { EvidenceSchema };
 export type TranslatedByValue = z.infer<typeof TranslatedBy>;
 
 /**
- * The `_fr` / `_ar` / `_by` siblings for one prose field.
- *
- * Spread into a schema: `...translatable('summary')`. Generated rather than written
- * out because there are eleven such fields across six record types, and four keys
- * each hand-written is forty-four chances to typo one into silence — a misspelled
- * `summary_ar` is not a validation error, it is an unknown key that Zod strips and
- * nobody ever sees again.
- */
-export function translatable(name: string, kind: 'string' | 'list' = 'string') {
-	const value = kind === 'list' ? z.array(z.string()) : z.string();
-	return Object.fromEntries(
-		TRANSLATED_LOCALES.flatMap((loc) => [
-			[`${name}_${loc}`, value.optional()],
-			[`${name}_${loc}_by`, TranslatedBy.optional()]
-		])
-	) as Record<string, z.ZodTypeAny>;
-}
-
-/**
  * Every prose field that carries translations, by record type.
  *
  * One list, used by the schemas, the build's coverage counter and the tests, so the
@@ -344,12 +333,12 @@ export const NO_RAW_MACHINE = new Set(['hypotheses', 'eras']);
 export const REVIEWER_LABEL = reviewerLabelPattern(REVIEWER_LABELS);
 
 /**
- * The strict review object is built by the engine from the labels above, so the
- * engine and this tree sign reviews with the same pattern and the same messages.
+ * The strict review object, owned by the engine instance from the labels above,
+ * so the engine and this tree sign reviews with the same pattern and messages.
  * `actor` is optional so every review written before the field existed stays
  * valid; a `verified` record must name a human actor (V33).
  */
-export const ReviewSchema = createReviewSchema(REVIEWER_LABELS);
+export const ReviewSchema = engine.envelope.ReviewSchema;
 
 /**
  * A review note may not claim a verification the record cannot support.
@@ -369,21 +358,6 @@ export const ReviewSchema = createReviewSchema(REVIEWER_LABELS);
  */
 export function reviewOverclaims(method: string | undefined, sources: string[]): boolean {
 	return engine.envelope.reviewOverclaims(method, sources);
-}
-
-/**
- * V33: a record may say `verified` only when a person opened its source and
- * confirmed it. The review that carries the check must name a human actor and
- * the `source-check` method; an agent pass, a review of another method, or no
- * review at all cannot make a record verified. The rule is true of the word
- * everywhere, so it lives here where the editorial tool can read it too.
- */
-export function verifiedGrounded(record: {
-	verification?: string;
-	review?: { actor?: string; method?: string };
-}): boolean {
-	if (record.verification !== 'verified') return true;
-	return record.review?.actor === 'human' && record.review?.method === 'source-check';
 }
 
 // ---------------------------------------------------------------------------
@@ -648,7 +622,7 @@ export const RegionSchema = z.strictObject({
 	 * z.object strips it on parse and the notes vanish from the graph.
 	 */
 	notes: z.array(z.string()).default([]),
-	...translatable('notes', 'list')
+	...translatable('notes', TRANSLATED_LOCALES, 'list')
 });
 
 // ---------------------------------------------------------------------------
@@ -662,71 +636,6 @@ export const RegionSchema = z.strictObject({
 export function configureSchemaExceptions(exceptions: SchemaExceptions): void {
 	schemaExceptions = exceptions;
 }
-
-// ---------------------------------------------------------------------------
-// Explicit escapes
-//
-// The build must fail on every new violation, and it must not pretend that
-// legacy violations do not exist. `data/source-exceptions.yaml` is the register:
-// one entry per known record, each naming an owner, a deadline and a reason.
-// An exception that has passed its deadline is a build failure, so the register
-// cannot quietly become permanent. (V25/V27)
-// ---------------------------------------------------------------------------
-
-export const SourceExceptionRule = z.enum(['no-source', 'grade-a-primary', 'basis-override']);
-
-export const SourceExceptionSchema = z
-	.strictObject({
-		rule: SourceExceptionRule,
-		/** Record kind, matching the build's kind name (e.g. "person", "event"). */
-		kind: z.string().min(1),
-		id: slug,
-		/** Who owns the work of removing the exception. */
-		owner: z
-			.string()
-			.refine((v) => nonBlank(v, 2), 'owner must be at least 2 non-blank characters'),
-		/** ISO date after which the exception stops working and the build fails. */
-		deadline: z
-			.string()
-			.regex(/^\d{4}-\d{2}-\d{2}$/, 'deadline must be an ISO date (YYYY-MM-DD)')
-			.refine((d) => {
-				const [y, mo, da] = d.split('-').map(Number);
-				const t = new Date(Date.UTC(y, mo - 1, da));
-				return t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === da;
-			}, 'deadline must be a calendar-valid date'),
-		reason: z
-			.string()
-			.refine(
-				(v) => nonBlank(v, 10),
-				'reason must state, in at least 10 non-blank characters, why the exception exists'
-			),
-		/** basis-override entries only: the grade-implied baseline. */
-		implied: Basis.optional(),
-		/** basis-override entries only: the authored basis. */
-		authored: Basis.optional()
-	})
-	.superRefine((e, ctx) => {
-		if (e.rule === 'basis-override') {
-			if (!e.implied || !e.authored) {
-				ctx.addIssue({
-					code: 'custom',
-					message: 'a basis-override exception must name implied and authored bases'
-				});
-			} else if (!isBasisUpgrade(e.authored, e.implied)) {
-				ctx.addIssue({
-					code: 'custom',
-					message: `basis-override exception is not an upgrade: "${e.implied}" → "${e.authored}"`
-				});
-			}
-		} else if (e.implied || e.authored) {
-			ctx.addIssue({
-				code: 'custom',
-				message: `implied/authored are only valid on basis-override entries (rule "${e.rule}")`
-			});
-		}
-	});
-
-export type SourceException = z.infer<typeof SourceExceptionSchema>;
 
 export type Place = Narrow<AtlasRecord<typeof placeSchema>, { kind: z.infer<typeof PlaceKind> }>;
 export const PlaceSchema = atlasSchema<Place>('place');

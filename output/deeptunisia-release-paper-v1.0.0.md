@@ -763,9 +763,9 @@ This table is generated from `scripts/validator-register.ts` by `npm run paper:a
 | V9 | an influence-family edge needs a position or a documented edge on one endpoint | `deepepisteme/src/atlas/rules/unmoored-influence.ts` | **fail** or **warn**, by branch |
 | V10 | a place parent chain terminates at a region and point places carry coordinates | `deepepisteme/src/atlas/rules/place-geography.ts` | **fail** or **warn**, by branch |
 | V11 | events with no participants, organisations, documents or recorded disputes are orphaned | `deepepisteme/src/atlas/rules/event-orphan.ts` | **warn** |
-| V12 | every claim record cites a source or holds a live exception | `scripts/build-data.ts` | **fail** |
+| V12 | every claim record cites a source or holds a live exception | `deepepisteme/src/kernel/rules.ts` | **fail** |
 | V13 | finance metadata only on funding, sponsorship or ownership, and equity percentages are in bounds | `deepepisteme/src/atlas/kinds/relationship.ts` | **fail** |
-| V14 | directed edge endpoints have the kinds fixed by the ontology | `scripts/build-data.ts` | **fail** |
+| V14 | directed edge endpoints have the kinds fixed by the ontology | `deepepisteme/src/atlas/rules/edge-direction.ts` | **fail** |
 | V15 | an interval may not end before it begins | `deepepisteme/src/kernel/time.ts` | **fail** |
 | V16 | duplicate relationships on the same key with overlapping intervals fail | `deepepisteme/src/atlas/rules/relationship-duplicates.ts` | **fail** |
 | V17 | a rupture event not linked into the causal graph is flagged | `deepepisteme/src/atlas/rules/event-rupture.ts` | **warn** |
@@ -776,7 +776,7 @@ This table is generated from `scripts/validator-register.ts` by `npm run paper:a
 | V22 | an interval contradiction fails unless disputed, and every clamp is published | `scripts/build-data.ts` | **fail** or **warn**, by branch |
 | V23 | review dates are calendar-valid, methods are an enum, and a gazette claim must be supported | `deepepisteme/src/kernel/review.ts` | **fail** |
 | V24 | succession thresholds are published and the counts recompute from them | `scripts/test-data.ts` | **fail** |
-| V25 | a grade A claim cites a tier-1 or tier-2 source or holds a live exception | `scripts/build-data.ts` | **fail** |
+| V25 | a grade A claim cites a tier-1 or tier-2 source or holds a live exception | `deepepisteme/src/kernel/rules.ts` | **fail** |
 | V26 | source relation, independence count and basis cannot contradict each other | `deepepisteme/src/kernel/envelope.ts` | **fail** or **warn**, by branch |
 | V27 | an authored basis stronger than the grade needs review, reasoning, falsifier, source and reason | `deepepisteme/src/kernel/envelope.ts` | **fail** |
 | V28 | undeclared keys in a claim record and its nested objects fail | `deepepisteme/src/kernel/kinds.ts` | **fail** |
@@ -784,5 +784,5 @@ This table is generated from `scripts/validator-register.ts` by `npm run paper:a
 | V30 | grade B corroboration needs two sources or an attribution | — | reserved, not implemented |
 | V31 | no record interval begins past the research cutoff | `deepepisteme/src/atlas/rules/horizon.ts` | **fail** |
 | V32 | a vacancy names a known non-seated role and does not overlap a holder | `deepepisteme/src/atlas/rules/vacancy-overlap.ts` | **fail** |
-| V33 | a record marked verified carries a review made by a human as a source check | `scripts/build-data.ts` | **fail** |
+| V33 | a record marked verified carries a review made by a human as a source check | `deepepisteme/src/kernel/rules.ts` | **fail** |
 <!--appendix-a:end-->

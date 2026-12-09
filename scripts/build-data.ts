@@ -51,10 +51,8 @@ import {
 	EDGE_DIRECTION,
 	deriveBasis,
 	isBasisUpgrade,
-	REQUIRED_SOURCE_KINDS,
 	SourceExceptionSchema,
 	reviewOverclaims,
-	verifiedGrounded,
 	configureSchemaExceptions,
 	TRANSLATABLE_FIELDS,
 	TRANSLATED_LOCALES,
@@ -238,7 +236,6 @@ const sourceExceptions: SourceException[] = [];
 }
 
 const emptySourceKeys = new Set<string>();
-const gradeAPrimaryKeys = new Set<string>();
 const basisOverrideKeys = new Set<string>();
 const todayISO = new Date().toISOString().slice(0, 10);
 for (const ex of sourceExceptions) {
@@ -249,7 +246,6 @@ for (const ex of sourceExceptions) {
 		);
 	}
 	if (ex.rule === 'no-source') emptySourceKeys.add(`${ex.kind}:${ex.id}`);
-	if (ex.rule === 'grade-a-primary') gradeAPrimaryKeys.add(`${ex.kind}:${ex.id}`);
 	if (ex.rule === 'basis-override' && ex.implied && ex.authored) {
 		basisOverrideKeys.add(`${ex.kind}:${ex.id}:${ex.implied}>${ex.authored}`);
 	}
@@ -485,23 +481,23 @@ function resolveGroups(): Map<string, string> {
 const groupMap = resolveGroups();
 
 // ---------------------------------------------------------------------------
-// Rule 2 / V25 — sources are required, and grade A means a primary record.
+// Rule 2 / V12 and V25 run from the engine (`engine.validate` below).
 //
 // `checkSources` below verifies that every listed source id exists. It says
 // nothing about an empty list, and the independent review removed a person's
-// sources entirely and watched the record ship as `documented`. So:
+// sources entirely and watched the record ship as `documented`. The engine
+// rules close that gap: every required claim kind must cite at least one
+// source (V12), and every `confidence: A` record must cite at least one
+// tier-1 or tier-2 source (V25), unless the register in
+// data/source-exceptions.yaml holds a live exception for the record.
 //
-//   * Every required claim kind must cite at least one source, unless the
-//     record has a live `no-source` entry in data/source-exceptions.yaml.
-//   * Every `confidence: A` record must cite at least one tier-1 or tier-2
-//     source, unless it has a live `grade-a-primary` entry. Grade A is the
-//     strongest label this site has; it means a primary record, not "we are
-//     confident". (V25)
+// Roles, questions, regions, eras and institutions are scaffolding kinds:
+// their standing is carried by the records inside them, so they are outside
+// the required-source rule. They are still inside V25: a grade-A institution
+// with only tier-3 citations is exactly the defect the rule exists to catch.
 //
-// Roles, questions, regions, eras and institutions are scaffolding kinds: their
-// standing is carried by the records inside them, so they are outside the
-// required-source rule. They are still inside V25: a grade-A institution with
-// only tier-3 citations is exactly the defect the rule exists to catch.
+// The registry below is retained for the basis-override worklist CSV, which
+// enumerates the same kinds to list every authored basis upgrade.
 // ---------------------------------------------------------------------------
 
 const claimKindRegistry: [string, any[]][] = [
@@ -522,48 +518,6 @@ const claimKindRegistry: [string, any[]][] = [
 	['place', places],
 	['era', eras]
 ];
-
-for (const [kind, rows] of claimKindRegistry) {
-	if (!REQUIRED_SOURCE_KINDS.has(kind)) continue;
-	for (const record of rows) {
-		if ((record.sources?.length ?? 0) > 0) continue;
-		if (emptySourceKeys.has(`${kind}:${record.id}`)) continue;
-		fail(
-			`${kind} ${record.id}`,
-			'no sources — every claim record must cite at least one source, or be listed in data/source-exceptions.yaml (rule 2, V12)'
-		);
-	}
-}
-
-const sourceTierById = new Map(sources.map((s) => [s.id, s.tier]));
-for (const [kind, rows] of claimKindRegistry) {
-	for (const record of rows) {
-		if (record.confidence !== 'A') continue;
-		const tiers = (record.sources ?? [])
-			.map((id: string) => sourceTierById.get(id))
-			.filter((t): t is number => typeof t === 'number');
-		if (tiers.some((t) => t <= 2)) continue;
-		if (gradeAPrimaryKeys.has(`${kind}:${record.id}`)) {
-			// V26 companion warning: a live exception can hold a grade-A record
-			// whose kind is a report. The exception keeps the build green; the
-			// warning keeps the mismatch visible until RESEARCH sources it.
-			if (deriveBasis(record.confidence, record.verification, record.basis) === 'reported') {
-				warn(
-					`${kind} ${record.id}`,
-					'grade A with a reported kind and no tier-1/2 source (V26): the exception is live, but the claim reads stronger than its evidence'
-				);
-			}
-			continue;
-		}
-		const shown = tiers.length
-			? `tier ${[...new Set(tiers)].sort().join('/')}`
-			: 'no resolvable source tier';
-		fail(
-			`${kind} ${record.id}`,
-			`grade A must cite at least one tier-1 or tier-2 source (V25); it cites ${shown} and is not listed in data/source-exceptions.yaml`
-		);
-	}
-}
 
 // ---------------------------------------------------------------------------
 // Basis-override register (V27). Every authored basis stronger than the
@@ -1216,42 +1170,9 @@ const interpretationAudit = auditInterpretationPaths(
 	}))
 );
 
-// V14 — direction semantics. `directed` means from→to is the claim and reversing
-// it makes a different claim; for the types whose orientation is fixed by the
-// ontology (a board seat is held by a person, a prosecution is aimed at a person,
-// an ownership points at an entity), the build checks the endpoints' kinds so a
-// reversed edge cannot land silently. `appointment`/`succession`/`dismissal` are
-// directed but endpoint-flexible in the legacy data — "appointed BY" (appointer →
-// appointee) and "appointed TO" (person → body) are both legitimate uses, told
-// apart by description and subtype, not by the type alone — so they carry no
-// endpoint rule, only the direction in the published table.
-const DIRECTION_ENDPOINTS: Record<string, { from?: 'person' | 'institution'; to?: 'person' | 'institution' }> = {
-	prosecution: { from: 'institution', to: 'person' },
-	board: { from: 'person' },
-	ownership: { to: 'institution' },
-	shareholder: { to: 'institution' },
-	oversight: { from: 'institution', to: 'institution' },
-	'regulatory-authority': { from: 'institution', to: 'institution' }
-};
-
-for (const rel of resolvedRelationships) {
-	const rule = DIRECTION_ENDPOINTS[rel.type];
-	if (!rule) continue;
-	const fromPerson = personById.has(rel.from);
-	const toPerson = personById.has(rel.to);
-	if (rule.from === 'person' && !fromPerson) {
-		fail(`relationship ${rel.id}`, `${rel.type} is directed: "from" must be a person, got "${rel.from}" (V14)`);
-	}
-	if (rule.from === 'institution' && fromPerson) {
-		fail(`relationship ${rel.id}`, `${rel.type} is directed: "from" must be an institution, got "${rel.from}" (V14)`);
-	}
-	if (rule.to === 'person' && !toPerson) {
-		fail(`relationship ${rel.id}`, `${rel.type} is directed: "to" must be a person, got "${rel.to}" (V14)`);
-	}
-	if (rule.to === 'institution' && toPerson) {
-		fail(`relationship ${rel.id}`, `${rel.type} is directed: "to" must be an institution, got "${rel.to}" (V14)`);
-	}
-}
+// V14 (directed edge endpoints) runs from the engine rule below. The types
+// whose orientation is fixed by the ontology cannot land reversed silently,
+// and `appointment`/`succession`/`dismissal` stay endpoint-flexible there.
 
 const resolvedEvents = events.map((ev) => ({
 	...ev,
@@ -1417,25 +1338,50 @@ const resolvedEducation = education.map((e) => ({
 //   V4/V5: a contract value is attributed — there is no "value filled from
 //   memory". A contract carrying `award` names who reports the figure or draws
 //   on a primary source (tier 1/2).
-const engineResolved = engine.resolve({
-	source: sources,
-	contract: contracts,
-	place: places,
-	person: people,
-	institution: institutions,
-	role: roles,
-	relationship: relationships,
-	event: events,
-	company: companies,
-	position: positions,
-	vacancy: vacancies,
-	era: eras,
-	education,
-	licence: licences
-});
+const registerSourceExceptions = new Map<string, { rule: string; expires: string; reason: string }>();
+const registerBasisOverrides = new Map<string, { reason: string; source: string; expires: string }>();
+for (const ex of sourceExceptions) {
+	if (ex.rule === 'basis-override' && ex.implied && ex.authored) {
+		registerBasisOverrides.set(`${ex.kind}:${ex.id}:${ex.implied}>${ex.authored}`, {
+			reason: ex.reason,
+			source: ex.deadline,
+			expires: ex.deadline
+		});
+	} else {
+		registerSourceExceptions.set(`${ex.kind}:${ex.id}`, { rule: ex.rule, expires: ex.deadline, reason: ex.reason });
+	}
+}
+const exceptionRegister = { sourceExceptions: registerSourceExceptions, basisOverrides: registerBasisOverrides };
+const engineResolved = engine.resolve(
+	{
+		source: sources,
+		contract: contracts,
+		place: places,
+		person: people,
+		institution: institutions,
+		role: roles,
+		relationship: relationships,
+		event: events,
+		company: companies,
+		position: positions,
+		vacancy: vacancies,
+		era: eras,
+		education,
+		licence: licences,
+		agreement: agreements,
+		'world-claim': worldClaims,
+		declaration: declarations,
+		question: questions,
+		region: regions
+	},
+	exceptionRegister
+);
 {
 	// V22 is not run here: its findings are the clamp report, published below.
-	for (const f of engine.validate(engineResolved, { only: ['V4', 'V10', 'V16', 'V17', 'V8', 'V3', 'V11', 'V1', 'V7', 'V31', 'V32', 'V9'] })) {
+	for (const f of engine.validate(engineResolved, {
+		only: ['V4', 'V10', 'V16', 'V17', 'V8', 'V3', 'V11', 'V1', 'V7', 'V31', 'V32', 'V9', 'V12', 'V25', 'V33', 'V14'],
+		verifiedExceptions: new Set(VERIFIED_EXCEPTIONS.ids)
+	})) {
 		if (f.severity === 'error') fail(f.record ? `${f.record.kind} ${f.record.id}` : f.rule, f.message);
 		else warn(f.record ? `${f.record.kind} ${f.record.id}` : f.rule, f.message);
 	}
@@ -1753,14 +1699,10 @@ for (const issue of narrative.errors) fail(issue.where, issue.message);
 for (const issue of narrative.warnings) warn(issue.where, issue.message);
 
 // ---------------------------------------------------------------------------
-// V33: `verified` is a person's check.
-//
-// Every kind that can carry a review is checked here, so no record can reach
-// the graph wearing the word without one. Eras, questions and regions carry the
-// field but no review field: for them `verified` is unimplementable until a
-// review field exists, which is the honest consequence of the rule. The check
-// sits before the error report so a V33 failure is reported in the same pass as
-// every other validation error.
+// V33 (`verified` is a person's check) runs from the engine rule above, over
+// every kind passed to `engine.resolve`, regions included. What stays here
+// is deployment-specific: the expiry of the verified-exceptions list in
+// scripts/verified-exceptions.ts, and the Arabic role-title exception below.
 //
 // Values written before the rule could be listed with an expiry in
 // scripts/verified-exceptions.ts. The list is empty; a line that returns fails
@@ -1775,7 +1717,6 @@ for (const issue of narrative.warnings) warn(issue.where, issue.message);
 			`the "${VERIFIED_EXCEPTIONS.reason}" exception expired on ${VERIFIED_EXCEPTIONS.expires} (V33): the list must be empty before release`
 		);
 	}
-	const excepted = new Set<string>(VERIFIED_EXCEPTIONS.ids);
 	// Arabic role titles: a dated exception to the Arabic prose ceiling on /methodology
 	// (scripts/prose-exceptions.ts). The count is the work; the date is the deadline.
 	{
@@ -1793,35 +1734,6 @@ for (const issue of narrative.warnings) warn(issue.where, issue.message);
 				`the "${ARABIC_TITLE_EXCEPTION.reason}" exception expired on ${ARABIC_TITLE_EXCEPTION.expires} with ${missing} of ${roles.length} roles still without title_ar: add the titles to data/roles.yaml`
 			);
 		}
-	}
-	const sections: [string, { id?: string; verification?: string; review?: { actor?: string; method?: string } }[]][] = [
-		['institution', resolvedInstitutions],
-		['person', resolvedPeople],
-		['position', resolvedPositions],
-		['relationship', resolvedRelationships],
-		['event', resolvedEvents],
-		['agreement', resolvedAgreements],
-		['world-claim', resolvedWorldClaims],
-		['company', resolvedCompanies],
-		['contract', resolvedContracts],
-		['licence', resolvedLicences],
-		['vacancy', resolvedVacancies],
-		['declaration', resolvedDeclarations],
-		['education', resolvedEducation],
-		['place', places],
-		['era', eras],
-		['question', questions],
-		['region', regions]
-	];
-	for (const [kind, records] of sections) {
-		records.forEach((record, i) => {
-			if (record.id && excepted.has(record.id)) return;
-			if (verifiedGrounded(record)) return;
-			fail(
-				`${kind} ${record.id ?? `at index ${i}`}`,
-				'verification "verified" needs a review with actor human and method source-check (V33); an agent pass or an unrecorded check cannot make a record verified'
-			);
-		});
 	}
 }
 
