@@ -42,7 +42,12 @@ const STEPS: Step[] = [
 	{ table: 'threads', column: 'author_name', definition: 'TEXT', why: 'as for posts' },
 	{ table: 'threads', column: 'author_note', definition: 'TEXT', why: 'as for posts' },
 	{ table: 'prs', column: 'author_name', definition: 'TEXT', why: 'as for posts' },
-	{ table: 'prs', column: 'author_note', definition: 'TEXT', why: 'as for posts' }
+	{ table: 'prs', column: 'author_note', definition: 'TEXT', why: 'as for posts' },
+	{ table: 'identities', column: 'banned', definition: 'INTEGER NOT NULL DEFAULT 0', why: 'moderator ban flag enforced on every write' },
+	{ table: 'prs', column: 'intent', definition: 'TEXT', why: 'typed proposal intent from deepepisteme/agora' },
+	{ table: 'prs', column: 'proposed_tier', definition: 'INTEGER', why: 'tier of the proposed source, 1 strongest' },
+	{ table: 'prs', column: 'existing_tier', definition: 'INTEGER', why: 'strongest tier the record already rests on' },
+	{ table: 'prs', column: 'source_conflict', definition: 'TEXT', why: 'supersede or dispute outcome of classifySourceConflict' }
 ];
 
 async function columns(db: Db, table: string): Promise<Set<string>> {

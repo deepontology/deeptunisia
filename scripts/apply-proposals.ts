@@ -22,7 +22,7 @@
  * was accepted; this script checks the record still says what the proposal claimed
  * before touching it, and refuses if it has moved.
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -30,6 +30,13 @@ import { parse as parseYaml } from 'yaml';
 import { applyEdit, EmitError } from './emit.ts';
 import { editsFor } from './proposal-edit.ts';
 import { signAction, toB64u, fromB64u } from '../community/identity.ts';
+import {
+	ProposalIntent,
+	createRegisterLine,
+	parseRegisterJsonl,
+	verifyRegisterChain,
+	type CorrectionRegisterLine
+} from 'deepepisteme/agora';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 /**
@@ -112,6 +119,61 @@ async function post(path: string, data: unknown, key: Awaited<ReturnType<typeof 
  * The mapping lives in proposal-edit.ts so the test suite can exercise it
  * without running this CLI or touching data/.
  */
+
+/**
+ * The corrections register: one hash-chained JSONL line per applied
+ * proposal, in ledger/corrections.jsonl at the repository root. It sits
+ * outside data/ on purpose, so recording a correction never moves the
+ * dataset hash, and rejected or applied history stays readable after the
+ * proposal itself has left the queue. Lines carry an origin class only
+ * (anonymous-community): never a handle or an email, and never a commit
+ * SHA, because the commit made here is on the operator branch and may
+ * never reach main; a post-merge SHA can be derived later if one is
+ * ever needed.
+ */
+const LEDGER_PATH = join(ROOT, 'ledger', 'corrections.jsonl');
+
+function readRegister(): CorrectionRegisterLine[] {
+	if (!existsSync(LEDGER_PATH)) return [];
+	const lines = parseRegisterJsonl(readFileSync(LEDGER_PATH, 'utf8'));
+	const check = verifyRegisterChain(lines);
+	if (!check.ok) throw new Error(`corrections register chain is broken: ${check.errors.join('; ')}`);
+	return lines;
+}
+
+function appendCorrectionRegister(pr: any): void {
+	const lines = readRegister();
+	if (lines.some((l) => l.id === pr.id)) return;
+	const parsedIntent = ProposalIntent.safeParse(pr.intent);
+	const intent = parsedIntent.success
+		? parsedIntent.data
+		: pr.operation === 'append-record'
+			? 'add-record'
+			: 'erratum';
+	const reason = String(pr.reason ?? '').trim().length >= 10 ? String(pr.reason) : `${String(pr.reason ?? 'applied proposal')} (applied proposal)`;
+	const previous = lines.length ? lines[lines.length - 1].hash : 'genesis';
+	const line = createRegisterLine(previous, lines.length + 1, {
+		id: pr.id,
+		date: new Date().toISOString().slice(0, 10),
+		target: { kind: pr.target_type, id: pr.target_id ?? pr.id },
+		intent,
+		outcome: 'applied',
+		origin: 'community',
+		changes: (pr.changes ?? []).map((c: any) => ({
+			field: c.field,
+			old: c.old_value ?? null,
+			new: c.new_value ?? null
+		})),
+		sources: (pr.sources ?? []).map((s: any) => s.url || s.source_id).filter((s: unknown) => typeof s === 'string' && s.length > 0),
+		reason,
+		decided_by: 'reviewer',
+		origin_class: 'anonymous-community'
+	});
+	mkdirSync(dirname(LEDGER_PATH), { recursive: true });
+	appendFileSync(LEDGER_PATH, `${JSON.stringify(line)}\n`, 'utf8');
+	const check = verifyRegisterChain(parseRegisterJsonl(readFileSync(LEDGER_PATH, 'utf8')));
+	if (!check.ok) throw new Error(`corrections register chain is broken after append: ${check.errors.join('; ')}`);
+}
 
 /** git, with the repo root as cwd, returning stdout. */
 function git(args: string[]): string {
@@ -277,6 +339,19 @@ for (const pr of items) {
 			throw new Error(`git commit failed: ${(e as Error).message.split('\n')[0]}`);
 		}
 		const sha = git(['rev-parse', 'HEAD']).trim();
+
+		/*
+		 * The register line is appended after the commit exists and carries
+		 * no commit SHA of its own, so a branch that is never merged leaves
+		 * no dead SHA in the permanent history. A register failure is
+		 * reported rather than hiding the applied mark: the graph change is
+		 * already committed and verified by the build gate.
+		 */
+		try {
+			appendCorrectionRegister(pr);
+		} catch (e) {
+			console.log(`    applied, but the corrections register refused the line: ${(e as Error).message}\n`);
+		}
 
 		const marked = await post('/api/pr/applied', { pr_id: pr.id, sha }, key!);
 		if (marked.status !== 200) {

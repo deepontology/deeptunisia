@@ -18,6 +18,7 @@ import { esc, tri, triRaw, triEach, one, loc } from './labels.ts';
 import { standingLines, isShown, restsOnEncyclopediaOnly, type Omitted } from './standing.ts';
 import { describeInterval } from '../../src/lib/model.ts';
 import { deriveBasis } from '../schema.ts';
+import type { CorrectionRegisterLine } from 'deepepisteme/agora';
 
 /* The dataset is a plain graph; these are the parts this file reads. */
 export interface Interval {
@@ -40,6 +41,8 @@ export interface Name {
 }
 
 export interface World {
+	/** Applied corrections by `${target_kind}:${target_id}`, newest first. Absent means no register was loaded. */
+	corrections?: ReadonlyMap<string, readonly CorrectionRegisterLine[]>;
 	people: Map<string, Rec>;
 	institutions: Map<string, Rec>;
 	events: Map<string, Rec>;
@@ -462,6 +465,41 @@ function proseBlock(rec: Rec, field: string): string {
 		.join('\n');
 }
 
+/**
+ * The applied-corrections history for this record, from the hash-chained
+ * register built by buildCorrectionsIndex. A record with no entries renders
+ * nothing at all, so its page is byte-identical to one built before the
+ * register existed. Lines are data (dates, intents, outcomes, reasons and
+ * field changes), escaped like every other value; the heading is the only
+ * interface word.
+ */
+function correctionsFor(kind: RecordKind, rec: Rec, world: World): CorrectionRegisterLine[] {
+	const index = world.corrections;
+	if (!index || index.size === 0) return [];
+	const exact = index.get(`${kind}:${rec.id}`);
+	if (exact && exact.length) return [...exact];
+	for (const [key, lines] of index) {
+		if (key.endsWith(`:${rec.id}`) && lines.length) return [...lines];
+	}
+	return [];
+}
+
+function correctionsSection(kind: RecordKind, rec: Rec, world: World): string {
+	const lines = correctionsFor(kind, rec, world);
+	if (!lines.length) return '';
+	const items = lines.map((line) => {
+		const changes = (line.changes ?? [])
+			.map(
+				(c) =>
+					`<li><code>${esc(c.field)}</code>: ${esc(c.old == null ? '(unset)' : String(c.old))} -&gt; ${esc(c.new == null ? '(unset)' : String(c.new))}</li>`
+			)
+			.join('');
+		const sources = (line.sources ?? []).filter(Boolean);
+		return `<li class=corr><p class=corrmeta><span class=cdate>${esc(line.date)}</span> <span class=cintent>${esc(line.intent)}</span> <span class=coutcome>${esc(line.outcome)}</span></p><p class=reason>${esc(line.reason)}</p>${changes ? `<ul class=cchanges>${changes}</ul>` : ''}${sources.length ? `<p class=csources>${sources.map((s) => esc(s)).join(', ')}</p>` : ''}</li>`;
+	});
+	return section('corrections', 'rec.section.corrections', `<ul class=corrections>${items.join('')}</ul>`);
+}
+
 function disputesBlock(items: Rec[], idx: SourceIndex): string {
 	const rows = items
 		.filter((d) => d && d.claim)
@@ -588,7 +626,7 @@ function tail(kind: RecordKind, rec: Rec, name: Name, world: World, sources: str
 <h2>${tri('rec.section.sources')}</h2>
 ${sources}
 </section>
-${section('disputes', 'rec.section.disputes', disputes)}
+${section('disputes', 'rec.section.disputes', disputes)}${(() => { const c = correctionsSection(kind, rec, world); return c ? `\n${c}` : ''; })()}
 <section id=cite>
 <h2>${tri('rec.section.cite')}</h2>
 <p class=cite>${esc(line)}</p>
@@ -777,6 +815,7 @@ ${tail(kind, rec, name, world, sourcesHtml, disputesHtml)}
 		relationships: claims.relationships,
 		events: eventsShown.map((e) => ({ id: e.id, title_en: e.title_en, title_fr: e.title_fr, title_ar: e.title_ar, date: e.date })),
 		sources: idx.order.map((id) => world.sources.get(id)).filter(Boolean),
+		corrections: correctionsFor(kind, rec, world),
 		omitted: claims.omitted,
 		meta: {
 			datasetHash: world.hash,

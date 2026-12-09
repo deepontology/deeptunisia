@@ -548,7 +548,7 @@ async function main(argv: string[]): Promise<number> {
 	}
 
 	say('\n  deployed and verified: no study closed, the live changelog is this build.');
-	say('  Next, the public gate: node scripts/verify-deploy.cjs ' + opts.host + ' off\n');
+	say('  Next, the public gate: node scripts/verify-deploy.cjs ' + opts.host + ' beta\n');
 	return 0;
 }
 

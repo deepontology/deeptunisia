@@ -2,7 +2,7 @@
    scripts/verify-deploy.cjs — the gate, run against the live deployment
    ============================================================================
 
-       node scripts/verify-deploy.cjs https://deeptunisia.org off <dataset-hash>
+       node scripts/verify-deploy.cjs https://deeptunisia.org beta <dataset-hash>
 
    Everything else verifies something we control. This verifies the thing the
    public will actually get: real DNS, real TLS, real headers from the real

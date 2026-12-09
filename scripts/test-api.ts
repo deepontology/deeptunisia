@@ -1167,9 +1167,11 @@ console.log('\n  ── the per-identity hourly allowance ──\n');
 console.log('\n  ── proposed changes ──\n');
 
 {
-	const env = freshEnv(alice.pubkey);
+	const carol = await createIdentity();
+	const env = freshEnv(`${alice.pubkey},${carol.pubkey}`);
 	await call(env, alice.keys, alice.pubkey, '/api/whoami');
 	await call(env, mallory.keys, mallory.pubkey, '/api/whoami');
+	await call(env, carol.keys, carol.pubkey, '/api/whoami');
 
 	// Proposing needs an established identity: it costs a reviewer's attention.
 	const early = await call(env, mallory.keys, mallory.pubkey, '/api/pr', {
@@ -1246,7 +1248,9 @@ console.log('\n  ── proposed changes ──\n');
 	});
 	ok('a non-reviewer cannot decide', notReviewer.status === 403);
 
-	const accepted = await call(env, alice.keys, alice.pubkey, '/api/pr/review', {
+	// Carol reviews it: Alice is a moderator too, but a reviewer never decides
+	// their own proposal, so her own sourced proposal is Carol's to accept.
+	const accepted = await call(env, carol.keys, carol.pubkey, '/api/pr/review', {
 		pr_id: sourced.body.id,
 		decision: 'accept',
 		reason: 'Checked against the gazette index; the decree is dated 26 July.'
@@ -1274,7 +1278,7 @@ console.log('\n  ── proposed changes ──\n');
 		pr_id: unsourced.body.id,
 		sha: 'deadbeef'
 	});
-	ok('only an accepted proposal can be marked applied', tooEarly.status === 400);
+	ok('only an accepted proposal can be marked applied', tooEarly.status === 409, tooEarly.body.error);
 
 	const applied = await call(env, alice.keys, alice.pubkey, '/api/pr/applied', {
 		pr_id: sourced.body.id,
@@ -1287,7 +1291,7 @@ console.log('\n  ── proposed changes ──\n');
 		decision: 'reject',
 		reason: 'changed my mind after it was already in the graph'
 	});
-	ok('an applied proposal cannot be re-decided', frozen.status === 400, frozen.body.error);
+	ok('an applied proposal cannot be re-decided', frozen.status === 409, frozen.body.error);
 
 	// Withdrawal belongs to the author, not the reviewer.
 	const notMine = await call(env, alice.keys, alice.pubkey, '/api/pr/withdraw', { pr_id: unsourced.body.id });
