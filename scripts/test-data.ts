@@ -1997,8 +1997,8 @@ ok(
 	`${encyclopediaSpellings.length} spellings, ${uncovered.length} uncovered${uncovered.length ? `: ${uncovered.join(', ')}` : ''}`
 );
 ok(
-	'the 27 encyclopedia spellings collapse to two origins (D3)',
-	encyclopediaSpellings.length === 27 &&
+	'the 28 encyclopedia spellings collapse to two origins (D3)',
+	encyclopediaSpellings.length === 28 &&
 		new Set(encyclopediaSpellings.map((p) => originOf(p).origin)).size === 2,
 	`${encyclopediaSpellings.length} spellings, ${new Set(encyclopediaSpellings.map((p) => originOf(p).origin)).size} origins`
 );
