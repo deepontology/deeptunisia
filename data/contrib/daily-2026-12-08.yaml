@@ -1,0 +1,837 @@
+# daily-2026-12-08: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-07T13:59:58Z (the newest feed item of the 2026-12-07
+#   run) to 2026-12-08T14:01:19Z (the newest item after this run's `npm run
+#   feed` in full mode, 15:0x local). 70 items were screened: African Manager
+#   57, Kapitalis 11, Nawaat 1, Inkyfada 1. The last-run.json copied in was the
+#   stale 2026-12-02 file; novelty is computed from item timestamps. The
+#   2026-12-07 report closed after 14:00Z on 7 December, so the 14:00Z items
+#   are in the gap and screened here.
+# Sources used: `npm run feed` in full mode at 2026-12-08 15:0x local, exit 0,
+#   1,200 items at the cap, +58 new (African Manager 46, Kapitalis 5, Inkyfada
+#   7), 58 aged out, 434 KB, languages fr 1,179, ar 16, en 5. Pages read at
+#   source are listed in the sources section and in docs/ops/daily-2026-12-08.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: joint-committee, jort-117, pharmacy-cnam, cnrd-tally. At most 4
+#   live. The joint-committee, pharmacy-cnam and cnrd-tally results are folded
+#   below. The jort-117 child did not return before the gate; the JORT note is
+#   the parent's own check of jort.tn at 15:35 local.
+# Cutoff: time.cutoff is 2026-12-07. The committee's first meeting (7 December)
+#   is inside it. Any 8 December record needs a cutoff move at merge.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-file-4328-2026-12-08
+    title: مشروع قانون عدد 063/ 2026 يتعلّق بقانون المالية لسنة 2027
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-08"
+    url: https://www.arp.tn/loi/project/4328
+    tier: 2
+    lang: ar
+    excerpt: >-
+      المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة
+    note: >-
+      The Assembly's legislative file for the bill, read on 8 December 2026. The
+      page carries no publication date; the date here is the read date. Under
+      the legislative path it lists the joint committee sittings of 12 to 25
+      November and the joint plenary sittings of 30 November to 6 December, and
+      stops at 6 December. It records no sitting of the joint committee and no
+      second joint plenary, and it still classes the bill as before the plenary,
+      not as adopted. It is a live status field, not a record of the committee.
+
+  - id: arp-blog-9863-2026-12-01
+    title: ملخص فعاليات الجلسة العامة لليوم الثلاثاء 01 ديسمبر 2026 (مشروع قانون المالية لسنة 2027)
+    publisher: مجلس نواب الشعب (ARP)
+    date: "2026-12-01"
+    url: https://www.arp.tn/blog/1/post/01-2026-2027-9863
+    tier: 2
+    lang: ar
+    excerpt: >-
+      من الفصل الأول إلى الفصل 12 في صيغتها الأصليّة. باستثناء الفصلين 5 و6 في
+      صيغتهما المعدّلة.
+    note: >-
+      The Assembly's own summary of the first day of the first-stage vote. Used
+      only to anchor the "two modified articles": it records that articles 1 to
+      12 were adopted as drafted except articles 5 and 6, which were adopted
+      amended. It says nothing about the joint committee.
+
+  - id: mosaique-joint-committee-2026-12-07
+    title: "PLF 2027 : la commission paritaire examine les points de divergence"
+    publisher: Mosaique FM
+    date: "2026-12-07"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1539621/plf-2027-la-commission-paritaire-examine-les-points-de-divergence
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La commission paritaire réunissant des membres de l'Assemblée des
+      représentants du peuple (ARP) et du Conseil national des régions et des
+      districts (CNRD) a entamé, lundi soir, l'examen des points de divergence
+      entre les deux chambres concernant le projet de loi de finances (PLF)
+      2027, après l'adoption de deux versions distinctes du texte.
+    note: >-
+      Published 7 December 2026 at 20:25 Tunis. Credits a declaration by Ali
+      Hassoumi Bayouli to the Agence TAP. Carries the three categories, the
+      article numbers 5, 6, 54, 66, 94, 97 and additional articles 8, 10 and 11,
+      the ten names, the three-day rule, the ARP fallback and the 10 December
+      date. Bayouli's declaration as carried does not mention the bureau.
+
+  - id: africanmanager-joint-committee-communique-2026-12-08
+    title: La commission paritaire met l'accent sur l'intérêt national pour
+      surmonter les divergences
+    publisher: African Manager
+    date: "2026-12-08"
+    url: https://africanmanager.com/la-commission-paritaire-met-laccent-sur-linteret-national-pour-surmonter-les-divergences/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Réunie pour la première fois, la commission a engagé l'examen de neuf
+      dispositions faisant l'objet de divergences ... indique un communiqué du
+      Parlement publié lundi soir. ... la présidence a été confiée à Dhafer
+      Sghiri, la vice-présidence à Ali Hassoumi Bayouli et les fonctions de
+      rapporteure à Dalel Lammouchi.
+    note: >-
+      Published 8 December 2026 at 08:48 UTC. The clearest relay read of the
+      Parliament communiqué: it names the communiqué, dates its publication to
+      Monday evening, gives the first meeting, the presence of the ten members,
+      the bureau, the 2+4+3 division and the nine provisions.
+
+  - id: wmc-joint-committee-tap-2026-12-08
+    title: "PLF 2027 en Tunisie : l'ARP et le CNRD examinent leurs points de
+      divergence"
+    publisher: WebManagerCenter (WMC avec TAP)
+    date: "2026-12-08"
+    url: https://www.webmanagercenter.com/2026/12/08/578852/plf-2027-en-tunisie-larp-et-le-cnrd-examinent-leurs-points-de-divergence/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Il s'agit, également, de quatre articles adoptés par l'ARP avant d'être
+      rejetés par le CNRD lors de la plénière conjointe, à savoir les articles
+      54, 66, 94 et 97. ... la mise en place d'un régime douanier et fiscal
+      préférentiel visant à encourager la fabrication et l'assemblage de
+      véhicules automobiles (article 8) ... (article 10) ... (article 11).
+    note: >-
+      Published 8 December 2026 at 09:44, a full reproduction of the TAP text.
+      Confirms the numbering of the three additional articles as 8, 10 and 11,
+      which most relays leave out. The text describes the committee as having
+      begun on Monday evening.
+
+  - id: nessma-joint-committee-tap-2026-12-08
+    title: "مشروع قانون المالية 2027: اللجنة المتناصفة تنظر في نقاط الخلاف"
+    publisher: نسمة (Nessma)
+    date: "2026-12-08"
+    url: https://www.nessma.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-2027-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A7%D8%B5%D9%81%D8%A9-%D8%AA%D9%86%D8%B8%D8%B1-%D9%81%D9%8A-%D9%86%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81/607862
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وتضم اللجنة المتناصفة 5 أعضاء عن مجلس نواب الشعب، وهم فخري عبد الخالق
+      وظافر الصغيري ومحمد أمين الورغي وأيمن بن صالح ومحمد علي، و5 أعضاء عن
+      المجلس الوطني للجهات والأقاليم، وهم علي الحسومي البيولي ودلال اللموشي
+      والجمعي الزويدي وكمال الأحمر وحسان العامري.
+    note: >-
+      Published 8 December 2026 at 07:00, with a TAP credit. Carries the Arabic
+      names of all ten members and the article descriptions. It says the
+      committee began "مساء الاثنين" (Monday evening).
+
+  - id: tn-joint-committee-nine-2026-12-08
+    title: تسعة فصول خلافية على طاولة اللجنة المتناصفة لقانون المالية 2027
+    publisher: تونس الرقمية (Tunisie Numérique)
+    date: "2026-12-08"
+    url: https://ar.tunisienumerique.com/%D8%AA%D8%B3%D8%B9%D8%A9-%D9%81%D8%B5%D9%88%D9%84-%D8%AE%D9%84%D8%A7%D9%81%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AA/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      عقدت اللجنة اجتماعها الأول، الاثنين 7 ديسمبر 2026، بمشاركة أعضائها
+      العشرة، بواقع خمسة أعضاء عن كل مجلس. ... وأسفر الاجتماع عن إسناد رئاسة
+      اللجنة إلى ظافر الصغيري، وخطة نائب الرئيس إلى علي الحسومي البيولي، فيما
+      تولّت دلال اللموشي مهمة المقرر.
+    note: >-
+      Published 8 December 2026 at 09:56 Tunis. Written independently of the TAP
+      dispatch and fixes the first meeting to Monday 7 December with all ten
+      members and the bureau. It still describes the committee as studying the
+      disputed articles, with the unified text to go to a joint plenary later.
+
+  - id: daily8-parliament-communique-2026-12-07
+    title: أعضاء اللجنة المتناصفة يؤكدون ضرورة تغليب المصلحة الوطنية في معالجة
+      الفصول الخلافية بمشروع قانون المالية 2027
+    publisher: Daily8 (نقلا عن باب نات)
+    date: "2026-12-07"
+    url: https://www.daily8.com/article/d8_b5166a06e4b68041fd78d6e344f5a97ae849c4501f39e2d11e4cae06f93ed411
+    tier: 4
+    lang: ar
+    excerpt: >-
+      وفق بلاغ للبرلمان تم نشره مساء اليوم. وشرعت اللجنة ... في النظر في تسعة
+      فصول خلافية، تتوزع بين تعديل فصلين وحذف أربعة فصول وإضافة ثلاثة فصول جديدة
+    note: >-
+      Published 7 December 2026 at 19:30, an aggregator carrying Babnet. It
+      states in terms that the text is a Parliament communiqué published that
+      evening and gives the 2+4+3 division. Tier 4, used to corroborate the
+      communiqué's existence and timing, not as the primary record.
+
+  - id: medinafm-joint-committee-adjourn-2026-12-07
+    title: "قانون المالية | رفع أشغال اللجنة المتناصفة إلى صباح الغد لمواصلة النظر
+      في النقاط الخلافية"
+    publisher: مدينة أف أم (Medina FM)
+    date: "2026-12-07"
+    url: https://medinafm.tn/?p=49641
+    tier: 4
+    lang: ar
+    excerpt: >-
+      رُفعت أشغال اللجنة المتناصفة المكلّفة بالنظر في المسائل الخلافية المتعلقة
+      بمشروع قانون المالية، على أن تُستأنف صباح يوم غد، لمواصلة التداول
+      والتوصل إلى صيغة توافقية
+    note: >-
+      Published 7 December 2026 at 17:33 UTC, 18:33 Tunis. The only source read
+      that states the Monday sitting was adjourned and would resume on the
+      morning of 8 December. It also summarises articles 14 to 20 of the
+      relations decree and dates that decree to 5 February 2024, against 13
+      September 2024 everywhere else.
+
+
+  - id: lapresse-spot-motion-2026-12-07
+    title: "Pharmacies : brassards rouges, enseignes éteintes… le SPOT annonce trois jours de protestation"
+    publisher: La Presse de Tunisie
+    date: "2026-12-07"
+    url: https://www.lapresse.tn/2026/12/07/pharmacies-brassards-rouges-enseignes-eteintes-le-spot-annonce-trois-jours-de-protestation/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Syndicat des pharmaciens d'officine de Tunisie (SPOT) a appelé, lundi,
+      au versement intégral des sommes dues aux pharmacies par la Caisse
+      nationale d'assurance maladie (CNAM).
+    note: >-
+      Read in full, published 7 December 2026, no byline beyond "La Presse".
+      Carries the motion, the 5 December extraordinary assembly, the demand for
+      full payment, the refusal to resume the tiers payant or renew the
+      sectoral convention without concrete guarantees, the 15-17 December red
+      armband, the one-hour switch-off of pharmacy signs over three days, and
+      the rally at the Health Ministry followed by a march to the Social
+      Affairs Ministry. It also carries the veterinary-order demands and the
+      call for prior consultation. It gives no CNAM or ministry response.
+
+  - id: bn-spot-motion-2026-12-07
+    title: "Pharmacies en crise : après les alertes, le Spot passe à la protestation"
+    publisher: Business News
+    date: "2026-12-07"
+    url: https://businessnews.com.tn/2026/12/07/pharmacies-en-crise-apres-les-alertes-le-spot-passe-a-la-protestation/1432624/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Dans une motion publiée lundi 7 décembre 2026, le Syndicat tunisien des
+      propriétaires de pharmacies privées (Spot) annonce une série de
+      mouvements protestataires à l'échelle nationale.
+    note: >-
+      Read in full, by Imen Nouira, published 7 December 2026 at 13:45 and
+      updated at 14:45. The most detailed account read. It places the
+      extraordinary assembly in Tunis on Saturday 5 December and reports the
+      union's claim of an unprecedented turnout of pharmacists from all
+      regions. It adds that no strike or pharmacy closure was announced at this
+      stage, recalls the 30 October suspension of the tiers payant from
+      1 November, and records Aymen Khelifi's late-October figures (about 300
+      of some 2,500 pharmacies in difficulty; CNAM delays of 90 to 100 days).
+      It also covers the wholesalers' late-November warning and the wider
+      regulatory grievances in the motion (veterinary drugs, the 9 November
+      2026 joint order, the 50-dinar fee, ANMPS, consultation).
+
+  - id: radionationale-spot-motion-2026-12-07
+    title: "نقابة أصحاب الصيدليات الخاصة تطالب بخلاص المستحقات المالية للصيدليات وتعلن الدخول في سلسلة تحركات احتجاجية"
+    publisher: Radio Nationale (Radio Tunisienne)
+    date: "2026-12-07"
+    url: https://www.radionationale.tn/article/6b16d276da2f5e5f98acf6de/%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AE%D9%84%D8%A7%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84-%D9%81%D9%8A-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D9%8A%D8%A9
+    tier: 2
+    lang: ar
+    excerpt: >-
+      وأعلنت، في لائحة صادرة اليوم الاثنين عن مكتبها الوطني عقب انعقاد
+      جلستها العامة الخارقة للعادة يوم السبت 5 ديسمبر الجاري، عن الدخول في
+      سلسلة تحركات احتجاجية تنطلق أيام 15 و16 و17 ديسمبر الجاري بحمل الشارة
+      الحمراء في كافة الصيدليات بكامل تراب الجمهورية.
+    note: >-
+      Read in full, published 7 December 2026 at 16:34 by the public
+      broadcaster. Gives the Arabic motion wording: full payment without
+      deduction from the CNAM, categorical refusal to return to the tiers
+      payant or renew the sectoral convention without real guarantees, red
+      armband on 15, 16 and 17 December in all pharmacies nationwide, then the
+      signs switched off for one hour over three days, then a rally at the
+      Health Ministry and a march to the Social Affairs Ministry. Adds the
+      demand to activate full digitalisation of transactions. No CNAM or
+      ministry response.
+
+  - id: africanmanager-khelifi-2026-12-03
+    title: "Khelifi : Un retard de 130 jours des des délais de paiement des dus des pharmacies par la CNAM"
+    publisher: African Manager
+    date: "2026-12-03"
+    url: https://africanmanager.com/khelifi-un-retard-de-130-jours-des-des-delais-de-paiement-des-dus-des-pharmacies-par-la-cnam/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Aymen Khelifi, secrétaire général adjoint du Syndicat tunisien des
+      propriétaires de pharmacies privées a confirmé, ce jeudi 3 décembre 2026,
+      que les délais de paiement des dus des pharmacies privées par la Caisse
+      nationale d'assurance-maladie (CNAM) oscillent actuellement entre 120 et
+      130 jours, alors que l'accord conclu entre les deux parties prévoit un
+      délai de 14 jours.
+    note: >-
+      Read in full, published 3 December 2026 by "Africanmanager", no byline.
+      A write-up of Khelifi's interview on Express FM. It identifies him as
+      deputy secretary general of the Syndicat tunisien des propriétaires de
+      pharmacies privées and gives the range 120-130 days, not a single
+      130-day figure; the headline's 130 is the top of the range. He attributes
+      part of the crisis to the social funds' failure to transfer health
+      insurance contributions directly to the CNAM. The item also refers to
+      "le projet de loi de finances pour 2024", which reads as stale copy in a
+      2026 article and is not used. This is one official's statement, not an
+      independent measurement.
+
+  - id: webdo-lahmar-suspension-2026-11-05
+    title: "Tiers payant : Le gouvernement bloque à son tour les paiements aux pharmacies privées"
+    publisher: Webdo
+    date: "2026-11-05"
+    url: https://www.webdo.tn/fr/actualite/national/tiers-payant-le-gouvernement-bloque-a-son-tour-les-paiements-aux-pharmacies-privees/406688/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre des Affaires sociales, Issam Lahmar, a annoncé, jeudi
+      5 novembre 2026, avoir ordonné la suspension du versement des sommes dues
+      aux pharmacies privées dans le cadre du système du tiers payant.
+    note: >-
+      Read in full, by Wided Belhaj, 5 November 2026 at 18:17. The minister,
+      speaking before the parliamentary health commission, said payments would
+      stay blocked until the pharmacies lifted their suspension of the tiers
+      payant, and that he had given the order hours before a tranche due on
+      Tuesday 3 November was to be paid. The article also records the union's
+      30 October suspension decision and the union president Zoubeïr Guiga's
+      July estimate of about 80 million dinars for two months of 2025
+      reimbursements. This is the official-side act that frames the December
+      motion; the order is the social affairs minister's, not the health
+      ministry's.
+
+  - id: ulysse-fm-payments-2026-11-06
+    title: "بداية من اليوم الجمعة : صرف المستحقات المالية المتخلدة بذمة “الكنام” لفائدة الصيدليات الخاصة"
+    publisher: Ulysse FM
+    date: "2026-11-06"
+    url: https://ulysse-fm.net/?p=314132
+    tier: 4
+    lang: ar
+    excerpt: >-
+      أفاد مقرر لجنة الصحة وشؤون المرأة والأسرة والشؤون الاجتماعية وذوي
+      الإعاقة بالبرلمان، رؤوف الفقيري، بأنه يجري العمل على صرف المستحقات
+      المالية المتخلدة بذمة الصندوق الوطني للتأمين على المرض “الكنام” لفائدة
+      الصيدليات الخاصة، بداية من اليوم الجمعة.
+    note: >-
+      Read in full, published 6 November 2026. The rapporteur of parliament's
+      health committee says payments were being released from Friday
+      6 November after he and the committee chair, Ezzedine Tayeb, contacted
+      the social affairs minister, the pharmacy union and the CNAM
+      director-general. This is a parliamentary account, not a CNAM statement,
+      and it is the only indication found that the 5 November suspension was
+      followed by a release of funds. It does not give an amount or a schedule.
+
+  - id: webdo-cnam-14-days-2026-11-06
+    title: "Pharmacies privées : Le SPOT rappelle à la CNAM son obligation de paiement sous 14 jours"
+    publisher: Webdo
+    date: "2026-11-06"
+    url: https://www.webdo.tn/fr/actualite/national/pharmacies-privees-le-spot-rappelle-a-la-cnam-son-obligation-de-paiement-sous-14-jours/406764/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les arriérés de la CNAM envers les pharmacies étaient alors estimés à
+      plus de 180 millions de dinars, avec des retards de paiement pouvant
+      atteindre six mois.
+    note: >-
+      Read in full, by Mohamed Fethi, 6 November 2026 at 19:50. Records the
+      14-working-day payment clause (article 40 of the 14 February 2019
+      sectoral convention), the union's account of promises since September and
+      its 19 October letters, and the July 2026 ARP data: more than
+      180 million dinars of arrears, delays of up to six months, and about 300
+      of nearly 2,000 contracted pharmacies already suspending the tiers
+      payant. It also gives the late-October figure of about 300 of some
+      2,500 pharmacies with 90 to 100 days of delay. The 180 million figure is
+      the union's, presented to the ARP; the article does not attribute it to
+      the CNAM.
+
+  - id: marsad-diwan-keddachi-2026-12-07
+    title: "كاتب عام نقابة أصحاب الصيدليات: مستحقاتنا لدى 'الكنام' تتجاوز 180 مليون دينار"
+    publisher: Diwan FM, via Marsad
+    date: "2026-12-07"
+    url: http://marsad.app/news/6b1709c57664bfaba30f583c/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      قال الكاتب العام للنقابة التونسية لأصحاب الصيدليات الخاصة محمد صالح
+      الكداشي لدى تدخله الاثنين ببرنامج في 60 دقيقة ان مستحقات الصيدليات
+      الخاصة لدى الصندوق الوطني للتأمين على المرض تتجاوز 180 مليون دينار.
+    note: >-
+      Read in full, added to Marsad on 7 December 2026 at 19:32, sourced to
+      Diwan FM. Mohamed Salah Keddachi, secretary general of the union, restates
+      the arrears as above 180 million dinars and says pharmacists are angry;
+      the assembly decided on protest action to demand the law be applied and
+      the arrears paid. It confirms the 15-17 December red armband. This is a
+      second union voice on the figure, on the day of the motion, but still a
+      union claim, not a CNAM figure.
+
+  - id: spot-historique
+    title: "Historique"
+    publisher: Syndicat des Pharmaciens d'Officine de Tunisie (SPOT)
+    date: "2017-07-18"
+    url: https://www.spot.tn/index.php?id=5&mayor=articles
+    tier: 2
+    lang: fr
+    excerpt: >-
+      la dénomination en arabe du syndicat a été changée: النقابة التونسية
+      لأصحاب الصيدليات الخاصة, ainsi que celle du « Bureau Exécutif » devenue
+      « Bureau National ».
+    note: >-
+      Read in full; page marked modified 18 July 2017. The union's own history
+      records the 24 September 2011 extraordinary congress in Sousse, the new
+      statutes, and the change of the Arabic name to النقابة التونسية لأصحاب
+      الصيدليات الخاصة, with the "Bureau Exécutif" becoming "Bureau National".
+      This is the document that shows the French name used by La Presse
+      ("Syndicat des pharmaciens d'officine de Tunisie") and the Arabic-derived
+      name used by Business News and Tunisie Numérique ("Syndicat tunisien des
+      propriétaires de pharmacies privées") are one organisation, not two. The
+      page gives no current office-holders.
+
+  - id: spot-convocation-age-2026-11-20
+    title: "CONVOCATION Assemblée Générale Extraordinaire 05/12/2026"
+    publisher: Syndicat des Pharmaciens d'Officine de Tunisie (SPOT)
+    date: "2026-11-20"
+    url: https://spot.tn/?mayor=articles&id=1344
+    tier: 2
+    lang: fr
+    excerpt: >-
+      CONVOCATION Assemblée Générale Extraordinaire 05 /12/2026
+    note: >-
+      Read at source; the page is marked modified 20 November 2026 and its body
+      did not render in the retrieval, so only the title and date are used. It
+      is the union's own notice convening an extraordinary general assembly for
+      5 December 2026, which corroborates the assembly date independently of
+      the press. The motion itself was not found on the site on 8 December.
+
+  - id: lemaghreb-spot-2026-12-08
+    title: "مطالبة باستخلاص مستحقاتها المالية: نقابة الصيدليات الخاصة تقرر التصعيد"
+    publisher: Le Maghreb
+    date: "2026-12-08"
+    url: https://ar.lemaghreb.tn/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8/item/121076-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D9%84%D8%A7%D8%B5-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وفق تصريحات سابقة فان نحو 350 صيدلية في مختلف أنحاء الجمهورية أصبحت
+      عاجزة عن الإيفاء بالتزاماتها المالية تجاه المزودين ... الى جانب ارتفاع
+      آجال خلاص مستحقات الصيادلة من 14 يوما إلى نحو 160وما.
+    note: >-
+      Read in full, by Karima el-Majri, 8 December 2026 at 13:34. Carries the
+      motion and the 5 December assembly, but gives higher figures than the
+      other accounts (about 350 pharmacies in difficulty; delays of about
+      160 days, attributed to earlier statements) and reverses the final
+      sequence, placing the rally at the Social Affairs Ministry and the march
+      toward the Health Ministry. It is used for the discrepancy and the
+      figures, not for the sequence, which the other accounts and the motion's
+      reported wording give the other way round.
+
+events:
+  - id: ev-arp-cnrd-plf-2027-joint-committee-first-meeting-2026-12-07
+    date: "2026-12-07"
+    title_en: >-
+      ARP-CNRD joint committee holds its first meeting on the 2027 finance bill,
+      forms its bureau under Sghiri and lists nine disputed provisions
+    title_fr: >-
+      La commission paritaire ARP-CNRD tient sa première réunion sur le projet
+      de loi de finances 2027, forme son bureau sous Dhafer Sghiri et recense
+      neuf dispositions en litige
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - fakhri-abdelkhalek
+      - dhafer-sghiri
+      - mohamed-amin-ouerghi
+      - aymen-ben-salah
+      - mohamed-ali
+      - ali-hssoumi-bayouli
+      - dalel-lemmouchi
+      - jemai-zouidi
+      - kamel-lahmar
+      - hassene-amri
+    institutions:
+      - legislature
+      - cnrd
+    causes:
+      - ev-cnrd-plf-2027-whole-text-adoption-2026-12-06
+    consequences: []
+    summary: >-
+      On Monday 7 December 2026 the ten-member joint committee (commission
+      paritaire) of the Assembly of the Representatives of the People and the
+      National Council of Regions and Districts held its first meeting on the
+      2027 finance bill (bill 2026/063), with all ten members present, according
+      to a Parliament communiqué published that evening and to the state
+      agency's account of a declaration by Ali Hassoumi Bayouli. The committee
+      formed its bureau with Dhafer Sghiri (ARP) as president, Ali Hassoumi
+      Bayouli (CNRD) as vice-president and Dalel Lammouchi (CNRD) as rapporteur.
+      It began with nine
+      disputed provisions in three categories. Two articles were amended,
+      articles 5 and 6, through which the ARP version restored the ISIE
+      appropriation and placed the authority's commitment and payment credits
+      among unforeseen and unallocated expenditure. Four articles adopted by the
+      ARP had been struck by the CNRD: 54, on tax relief for households buying
+      solar photovoltaic equipment and domestic electricity storage; 66, on VAT
+      at 7 per cent for lawyers, notaries, bailiffs and judicial experts; 94, on
+      the parliamentary work allowance for ARP staff and workers; and 97, on
+      support for community radio, including a preferential transmission tariff,
+      20 per cent of public advertising space free of charge and rescheduling of
+      debts to the Office national de la télédiffusion. Three additional articles
+      introduced and adopted by the CNRD were in dispute: additional article 8,
+      creating a preferential customs and tax regime for manufacturing and
+      assembling vehicles; article 10, regularising health-ministry contract
+      agents working at the Institut Pasteur; and article 11, regularising
+      contract agents in higher education and research. Under decree-law 1 of
+      2024 the committee must rule on the disputed points and prepare a report
+      within three days of referral; a unified text goes to the two presidents
+      for a second joint plenary within three days, and if no agreement is
+      reached, or the ARP does not adopt the unified text, the ARP version
+      prevails. Article 78 of the 2022 Constitution sets 10 December for
+      adoption and 31 December for promulgation. The committee adjourned on
+      Monday evening to resume on the morning of 8 December.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      The Parliament, for the first meeting, the presence of all ten members,
+      the bureau and the 2+4+3 division of the nine provisions, through its
+      communiqué of the evening of 7 December 2026 as carried by African
+      Manager, Daily8 (from Babnet) and WebManagerCenter Arabic; Ali Hassoumi
+      Bayouli, for the three categories and the article descriptions, in a
+      declaration to TAP carried in full by Mosaique FM, WebManagerCenter,
+      Nessma, Jawhara FM and Nefzawa; Tunisie Numérique, for the meeting date
+      and the bureau in its own wording. The rule on the three-day report, the
+      second joint plenary and the ARP fallback is stated by the same TAP
+      declaration and repeated by the Parliament communiqué relays.
+    reasoning: >-
+      B, not A. The core facts rest on the Parliament's communiqué of 7
+      December, but the communiqué itself was not retrieved: the ARP blog's
+      newest post on 8 December was still the sitting summary of 2 December,
+      the CNRD site's news page stopped at 9 November, and the ARP legislative
+      file for bill 2026/063, read on 8 December, lists no joint committee
+      sitting and still places the bill before the plenary. TAP's site refused
+      direct fetches, so its dispatch was read through full reproductions. What
+      supports B rather than C is that the communiqué is quoted in the same
+      terms by relays of different ownership and in two languages, and that the
+      TAP declaration is reproduced in full by five outlets: the ten names, the
+      bureau, the 2+4+3 division and the article numbers agree everywhere. The
+      timing is coherent: Maher Ketari told Tunisie Numérique at 13:34 on 7
+      December that the five ARP members had not yet been designated, and by
+      the evening the communiqué had all ten present; Tunisie Numérique had
+      reported the first meeting as expected that afternoon. No source read
+      gives the hour of the sitting, so the record does not fix one. The one
+      contradiction is Webdo, which on 7 December wrote that the CNRD had
+      restored the ISIE credits "contrary to the ARP"; the TAP text and the
+      canonical 6 December record say the ARP restored them through articles 5
+      and 6 and the unforeseen line, and that reading is followed here. The
+      three-day clock is not dated from a specific referral in any source read;
+      if referral was on 7 December the three days would end on 10 December,
+      the constitutional deadline itself, so the file states the rule without
+      computing a closing date.
+    falsifiable_by: >-
+      The Parliament communiqué on arp.tn or cnrd.tn, the TAP dispatch on
+      tap.info.tn, the committee's report or minutes, or a notice convening the
+      second joint plenary would confirm or correct the date, the membership,
+      the bureau and the list of nine provisions. A first meeting on another
+      day, a different chair, vice-chair or rapporteur, or a different count of
+      modified, deleted and added articles would refute it. A committee report
+      issued on 8 December, or a second joint plenary, would supersede the
+      statement that neither had been reported by the close.
+    sources:
+      - arp-file-4328-2026-12-08
+      - arp-blog-9863-2026-12-01
+      - mosaique-joint-committee-2026-12-07
+      - africanmanager-joint-committee-communique-2026-12-08
+      - wmc-joint-committee-tap-2026-12-08
+      - nessma-joint-committee-tap-2026-12-08
+      - tn-joint-committee-nine-2026-12-08
+      - daily8-parliament-communique-2026-12-07
+      - medinafm-joint-committee-adjourn-2026-12-07
+  - id: ev-spot-motion-2026-12-07
+    date: "2026-12-07"
+    title_en: "Pharmacy union publishes motion after extraordinary assembly and announces 15-17 December protests"
+    title_fr: "Le syndicat des pharmaciens publie une motion après son assemblée générale et annonce des protestations du 15 au 17 décembre"
+    title_ar: "نقابة الصيدليات الخاصة تصدر لائحة بعد جلستها العامة الخارقة للعادة وتعلن تحركات احتجاجية أيام 15 و16 و17 ديسمبر"
+    category: protest
+    subcategory: protest-announcement
+    location:
+      - gov-tunis
+    actors: []
+    institutions:
+      - ministry-health
+    causes: []
+    consequences: []
+    summary: >-
+      The private pharmacy owners' union, the Syndicat des pharmaciens
+      d'officine de Tunisie (SPOT), published a motion on Monday 7 December
+      2026 after an extraordinary general assembly held in Tunis on Saturday
+      5 December 2026, and announced a protest calendar. The motion demands
+      full payment, without any deduction, of the sums owed to pharmacies by
+      the Caisse nationale d'assurance maladie (CNAM); rejects categorically
+      any return to the third-party payment (tiers payant) system and any
+      renewal of the sectoral convention without concrete guarantees for the
+      sustainability of the pharmaceutical public service and the health
+      insurance system; and denounces what it calls an asphyxiating economic,
+      legal, professional and fiscal situation threatening the sector and
+      patients' access to medicines. The calendar: a red armband in all
+      pharmacies nationwide on 15, 16 and 17 December 2026; then, in a second
+      phase, the pharmacy signs switched off for one hour of the working day
+      over three days; the movement to culminate in a rally in front of the
+      Health Ministry followed by a march to the Social Affairs Ministry. The
+      national bureau was mandated to set the final dates of the remaining
+      actions and decide any other form of protest. Business News reports that
+      no strike or pharmacy closure was announced at this stage. The motion
+      also demands immediate application of the joint order of 12 February
+      2000 on the supply of veterinary pharmaceutical products, an audit of
+      operations under it, withdrawal of articles 4 and 5 of the joint order of
+      9 November 2026, restoration of prior consultation on draft legislation,
+      and urgent measures on the liquidity crisis, the sector's economic model
+      and shortages of imported medicines in the south and north-west. The
+      assembly itself was convened by the union for 5 December (SPOT
+      convocation notice, 20 November 2026). Context: the union suspended the
+      tiers payant from 1 November 2026, announced on 30 October; on
+      5 November the social affairs minister, Issam Lahmar, said he had ordered
+      the suspension of payments to private pharmacies until they resumed the
+      system; on 6 November the rapporteur of parliament's health committee,
+      Raouf Feqiri, said payments were being released from that day after
+      contacts with the minister, the union and the CNAM director-general. No
+      CNAM statement or circular on the motion or the arrears was found by
+      8 December. The figures in circulation are the union's: arrears above
+      180 million dinars, presented at the Assembly of People's Representatives
+      in July 2026 and restated by secretary-general Mohamed Salah Keddachi on
+      7 December, and payment delays of 120-130 days against a 14-day
+      contractual deadline, given by deputy secretary-general Aymen Khelifi on
+      Express FM on 3 December. The date of this record is the publication of
+      the motion; the assembly that mandated it was 5 December. The announced
+      actions had not taken place by the 8 December cutoff.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      SPOT's motion as reported by La Presse de Tunisie (7 December 2026),
+      Business News (7 December 2026), Radio Nationale (7 December 2026) and
+      Le Maghreb (8 December 2026); the 5 December assembly date is also
+      carried by the union's own convocation notice (20 November 2026). The
+      dispute context is attributed to Webdo (5 and 6 November 2026), Ulysse FM
+      (6 November 2026) and Business News (7 December 2026). The figure above
+      180 million dinars is the union's, restated by Mohamed Salah Keddachi to
+      Diwan FM (7 December 2026); the 120-130 day figure is Aymen Khelifi's to
+      Express FM, written up by African Manager (3 December 2026). The
+      one-organisation reading of the union's two names rests on SPOT's own
+      "Historique" page.
+    reasoning: >-
+      The publication, the assembly date and the calendar are carried by at
+      least four separately written outlets: two French-language outlets (La
+      Presse, Business News), the Arabic-language public broadcaster (Radio
+      Nationale), and Le Maghreb. Business News adds original detail absent
+      from the others (the assembly in Tunis, the absence of a strike call, the
+      30 October suspension, the wholesalers' warning), and the union's own
+      site corroborates that it convened an extraordinary assembly for
+      5 December. That is enough for B. It is not A: the motion itself was not
+      retrieved on spot.tn by 8 December, so the demands and calendar are read
+      through the press; the accounts appear to draw on the same union text for
+      those items and are not four independent witnesses to every detail; no
+      CNAM, Health Ministry or Social Affairs Ministry response was found; and
+      no authorisation or security plan for the rally and march was reported.
+      The dating is deliberate: 7 December is the public act (publication of
+      the motion), while 5 December is the assembly that mandated it, and the
+      summary says so. The figures are not adopted as facts: the delay moved
+      from six months in July to 90-100 days in late October to 120-130 days on
+      3 December and about 160 days in Le Maghreb on 8 December, while the count
+      of pharmacies in difficulty moved from about 300 of about 2,500 to about
+      350. No CNAM figure was found, so the record carries the union's figures
+      as attributed claims and does not reconcile them.
+    falsifiable_by: >-
+      The motion itself, if published on spot.tn, with a different date,
+      calendar or set of demands; a CNAM communiqué or circular, or a Health or
+      Social Affairs Ministry statement, on the motion or the arrears; a dated
+      payment schedule or a CNAM figure for the arrears; evidence that the
+      15-17 December actions were called off, rescheduled or held; and evidence
+      of a second, distinct pharmacy union issuing its own call, which would
+      change the one-organisation reading.
+    sources:
+      - lapresse-spot-motion-2026-12-07
+      - bn-spot-motion-2026-12-07
+      - radionationale-spot-motion-2026-12-07
+      - africanmanager-khelifi-2026-12-03
+      - webdo-lahmar-suspension-2026-11-05
+      - ulysse-fm-payments-2026-11-06
+      - webdo-cnam-14-days-2026-11-06
+      - marsad-diwan-keddachi-2026-12-07
+      - spot-historique
+      - spot-convocation-age-2026-11-20
+      - lemaghreb-spot-2026-12-08
+
+notes:
+  - >-
+    The SPOT motion of 7 December. The private pharmacy owners' union, the
+    Syndicat des pharmaciens d'officine de Tunisie, published a motion on
+    7 December after its extraordinary general assembly of 5 December and
+    announced a red armband on 15, 16 and 17 December, then one-hour sign
+    switch-offs, a rally at the Health Ministry and a march to the Social
+    Affairs Ministry. It demands full payment of CNAM dues and refuses any
+    return to third-party payment or renewal of the sectoral convention without
+    guarantees. The apparent second union, the 'Syndicat tunisien des
+    propriétaires de pharmacies privées', is the same body under the French
+    rendering of its post-2011 Arabic name; no separate organisation was found.
+    The 180 million dinars of arrears and the 120-130 day delay are the union's
+    figures, not a CNAM figure; no CNAM or ministry statement was found. The
+    event is the publication of the motion, not the protest, which had not
+    taken place by the cutoff.
+  - >-
+    Joint-committee research caveats. The Parliament communiqué of 7 December
+    was read only through relays, not on arp.tn or cnrd.tn; TAP's site refused
+    direct fetches, so its dispatch was read through full reproductions. The
+    bureau (Sghiri president, Bayouli vice-president, Lammouchi rapporteur) rests
+    on the communiqué relays and on Tunisie Numérique's independent wording; the
+    TAP declaration as carried by Mosaique and WebManagerCenter does not mention
+    it. The three additional articles are numbered 8, 10 and 11 in TAP's text,
+    and no source read maps them onto the 100-article ARP numbering. No source
+    dates the referral that starts the three-day clock. Medina FM dates
+    decree-law 1 of 2024 to 5 February 2024; ARP, Business News, Mosaique, TAP
+    and Tunisie Numérique say 13 September 2024, and the event uses the latter.
+    Webdo wrote that the CNRD restored the ISIE credits "contrary to the ARP";
+    the TAP text and the canonical 6 December record say the ARP's amended
+    version placed the credits among unforeseen expenditure, and that reading is
+    followed. No unified text, committee report, second joint plenary or
+    transmission to the president was reported by the close on 8 December; the
+    committee adjourned on Monday evening to resume on the morning of 8 December.
+  - >-
+    The window and the state file. The 2026-12-07 run's newest feed item was
+    2026-12-07T13:59:58Z and its report closed after 14:00Z on 7 December, so
+    the items filed from 14:00Z on 7 December are inside this window and were
+    screened. The inherited `.opencode/state/last-run.json` was the stale
+    2026-12-02 file; it was not used to decide novelty, every item was filtered
+    on its own timestamp and screened by title, and the file is rewritten at
+    the end of this run.
+  - >-
+    Feed reload. `npm run data` reloads `feed/feed.json` from `origin/feed`, so
+    the window was counted before the first data run. After the reload the
+    archive ended at 2026-12-07T22:04:05Z and the 8 December fetch additions
+    were gone; the window and item list in this file were taken before that
+    reload.
+  - >-
+    CNRD 73-99 tally resolved. The 25/2 tally in
+    ev-cnrd-plf-2027-whole-text-adoption-2026-12-06 is supported: TAP's 16:36
+    dispatch, carried in full by Assabah at 18:07 and WebManagerCenter at 19:22,
+    gives 25 adopted and 94 and 97 rejected for the 27-article 73-99 tranche.
+    African Manager's "29 adopted and two rejected" headline is the 5 December
+    42-72 tranche of 31 articles, already carried by
+    ev-cnrd-plf-2027-articles-42-72-2026-12-05. The ranges are consecutive and
+    the arithmetic is exact (29+2=31 and 25+2=27), so the two tallies are
+    different votes, not the same vote counted differently. Article 100 is the
+    final article of the 100-article ARP text, outside the reported 73-99
+    tranche, and it is not one of the four rejected articles. The three CNRD
+    additions are outside the 100-article ARP text and are numbered 8, 10 and 11
+    in the additional-article proposals, not in a consolidated text. No
+    correction or dispute is needed. At merge, the canonical event's sentence
+    that no source numbers the three or accounts for article 100 should be
+    replaced with the verified wording, and a line should say the 29 headline is
+    the 42-72 tranche. No separate vote or count on article 94, 97 or 100 was
+    found; no CNRD minutes or consolidated text were published by the close.
+  - >-
+    BCT reserve requirement. African Manager 7 December 14:02Z analyses
+    circular 2026-11 of 9 October 2026, which raised the reserve requirement on
+    demand deposits from 1 to 3 per cent from 1 November 2026 and makes the
+    first reserve at the new rate on December. Canonical
+    ev-bct-reserve-requirement-tripled-2026-10-09 already carries the circular,
+    the rate change and the derived quantities. The new item uses all AID
+    demand deposits (37,932 MDT at end-October) and derives about 759 MDT
+    immobilised, or up to 837 MDT with other sums due; a different base from
+    the 2.2 bn TND of listed-bank deposits in the canonical record. NO CHANGE,
+    note.
+  - >-
+    2027 finance bill analysis. African Manager 7 December 14:03Z: the ARP took
+    the text from 70 to 100 articles, adding 32, removing two and modifying
+    six, while the budget stayed at 54,280 MDT revenue, 68,895 MDT spending,
+    14,615 MDT deficit, 9,800 MDT BCT facilities and 692,702 staff. It lists the
+    revenue losses (VAT 19 to 7 per cent on legal services, the family car at
+    10 per cent consumption duty and 7 per cent VAT, the photovoltaic
+    deduction, road tractors, the olive-oil duty and the travel stamp). It was
+    written before the 6 December CNRD vote and says the text still had to go
+    before the Council. Note for the merge; the canonical CNRD event already
+    carries the vote.
+  - >-
+    Zouari and the industry ministry. African Manager 8 December 07:54Z has
+    Salah Zouari, equipment and housing minister, running Industry, Mines and
+    Energy. Canonical p-industry-interim-zouari records the interim since
+    27 April 2026 under decree 2026-60. NO CHANGE.
+  - >-
+    Taysir Microfinance. African Manager 8 December 13:05Z analyses the
+    November 2026 DDR: the ACM ordered a rate cut on 17 November 2025, the
+    finance minister's arrêté of 26 December 2025 set a rolling cap from
+    15 January 2026, 2025 net profit was 17.5 MDT with ROE 57.56 per cent, Slah
+    Gafsia has been DG since 1 October 2026 and Naila Bsiri Horchani is deputy
+    DG, five Horchani companies subscribed 10 MDT of treasury bills, and the
+    IPO is by open-price offer. Canonical
+    ev-taysir-microfinance-bvmt-listing-approval-2026-12-04 and the company
+    record already carry the DDR, the ownership and the listing approval. NO
+    CHANGE, note.
+  - >-
+    City Cars block sale. African Manager 8 December 13:09Z: Automobile
+    Investment Company (AIC), controlled by HBG Holding (Hédi Bouchammaoui),
+    sold 853,210 shares, 4.74 per cent of the capital, at 18 DT on 1 December,
+    for 15,357,780 DT, and disclosed it to the BVMT on 7 December. AIC kept
+    61.76 per cent, or 63.67 per cent with HBG; the buyer is unnamed. City Cars
+    has no company record, so this is a backlog note, not an event.
+  - >-
+    Air Liquide Tunisie. African Manager 7 December 14:00Z: related-party
+    invoicing of 12.6 MDT out and 4.8 MDT in in the first half of 2026, 68.4
+    MDT of exposure to its 99.99 per cent marketing subsidiary, revenue down
+    8.5 per cent to 17.0 MDT, operating profit down 25.5 per cent to 0.63 MDT
+    and net profit 16.9 MDT, 83.4 per cent of it the subsidiary's dividends.
+    Corporate analysis below the power-graph bar; note.
+  - >-
+    EU budget aid retrospective. Inkyfada 7 December 14:15Z: the July 2023
+    memorandum announced 150 M EUR of immediate budget aid, disbursed to the
+    BCT on 1 March 2024; 60 M EUR of budget aid was refused by the Tunisian
+    authorities in 2023; the 900 M EUR macro-financial assistance never went
+    ahead for lack of an IMF programme; 53 M EUR of the 105 M EUR migration
+    package is traceable in contracts and 52 M EUR is not; an 80 M EUR
+    social-inclusion package was announced on 24 October 2024; and the ELMED
+    grant is 307.6 M EUR. The graph has no EU-Tunisia MoU record, so this is a
+    research backlog item, not a dated event in this window.
+  - >-
+    Canada climate support. African Manager 8 December 14:01Z: Louise Wallace
+    of the Canadian Federation of Municipalities told Mosaique FM that a
+    climate-action programme in nine Tunisian municipalities is supported by
+    nearly 9 M CAD, at a seminar in Tunis on 8-9 December. A statement without
+    an instrument in the window; note.
+  - >-
+    Tunisia-China parliamentary meeting. African Manager 8 December 07:58Z:
+    CNRD president Imed Derbali met a Chinese Communist Party delegation led by
+    Jin Xin, vice-minister of the International Department of the CPC Central
+    Committee, on 7 December. They discussed Chinese investment in green
+    economy, electric vehicles and AI, the Bizerte bridge and the El Menzah
+    stadium redevelopment, the 2026-2030 development plan, and parliamentary
+    exchanges. A meeting without a signed instrument; note.
+  - >-
+    JORT check. jort.tn's latest issue at 15:35 local on 8 December was still
+    number 116 of 4 December; issue 117 was not published. The 116 sommaire
+    carries decree 2026-297 of 2 December expropriating land in Jendouba South
+    and Bou-Salem for the regional road 75E2, decision 2026-16 of 2 December on
+    the lottery for the rotating presidency of the regional and local councils
+    for 5 December 2026 to 4 March 2027, the government chief's arrêté of
+    4 December authorising a 150 kV line from the Mdhila substation to the
+    El Ksar photovoltaic plant in Gafsa, and the interim industry minister's
+    arrêté of 27 November already recorded in p-industry-interim-zouari. No
+    appointment, ratification, finance-law promulgation or other power record
+    was found in the issue. Issue 117 remains for the next run.
+  - >-
+    Below the record bar, single outlet or routine: the Senegal trade
+    minister's meeting at the fourth Tunisian-African business meetings; the
+    Tripoli trade fair; the Arab tourism capital 2027 preparation; the
+    insurance market's 11.07 per cent growth in 2025 and 26.67 per cent profit
+    rise; customs seizures above 63 MDT in 2026; the Bizerte bridge's early
+    2028 completion; the Aïn Mdhaker and south-Tunis road works; the
+    public-procurement colloquium; the Ariana louage licence list; the
+    university-scholarships petition; the 'une voiture pour chaque famille'
+    price details (5,000 to 10,000 DT lower, consumption duty 20 to 10 per cent
+    and VAT 19 to 7 per cent, quotas to be set by a Commerce Ministry note);
+    the tax information centre's 25,000 calls; the Kef subsidies; the Bizerte
+    coral governance meeting; the Jendouba bootcamp; the cultural-property
+    trafficking training; and the Nabeul peanut, Sfax eclipse and weather
+    items. Sport, Israeli, Iranian, Moroccan, Algerian, French,
+    Canadian-recruitment, culture, crime and accident items are out of scope.
