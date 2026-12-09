@@ -1048,3 +1048,31 @@
   sources:
     - cmf-ddr-taysir-2026-11-30
     - bvmt-avis-taysir-admission-2026-12-04
+- id: stia
+  legal_name_fr: Société tunisienne d'industrie automobile (STIA)
+  legal_name_ar: الشركة التونسية لصناعة السيارات
+  legal_form: SA (société anonyme)
+  status: liquidated
+  founded: '1961-03-30'
+  state_owned: false
+  confidence: B
+  notes:
+  - 'Identity and registry gap. Société anonyme, registered office Avenue Taha Hussein, 4000 Sousse; the CMF public-offering list gives Rue Taha Houcine, Khezama Est, 4000 Sousse. The CMF notice and the 7 December 2026 convocation both describe the company as "en liquidation". No RCC/CIN number, registration date or capital fixed in a primary document was found: the `registration` and `cin` fields are omitted, not guessed, and a BRCT/RNE extract remains to be requested.'
+  - Founding and activity. Founded at Sousse on 30 March 1961 (Wikipedia FR; African Manager; Leaders, 19 December 2008). It assembled Renault 4 from January 1964, Citroën 2CV and 3CV from 1972 and Renault and Peugeot models; from 1987 it stopped passenger cars and light vans and concentrated on buses, coaches, trucks and other heavy vehicles in CKD. Leaders (19 December 2008) gives a capital of TND 20 million, presented as current at that date; no balance-sheet date was found, so the capital is kept in this note as a reported figure, not as a structured field.
+  - Privatisation and the 2009 asset sale. The state launched privatisation in 2006. The CAREPP decided on 25 November 2008 to privatise STIA by sale of assets by tender to Société Le Moteur (pm.gov.tn). Wikipedia FR and African Manager say the Mabrouk group, through ICAR, took over all assets and activity in February 2009; Leaders reported on 19 December 2008 that Mabrouk was the sole second-round bidder for 99.99 per cent of STIA. Tustex (4 March 2009) announces an extraordinary general meeting for 27 March 2009 with the sale of the company's assets on the agenda, and L'Économiste (26 December 2025) describes the 2009 transfer of operating assets to ICAR, including premises, stocks and goodwill, at more than TND 31 million. The sources therefore describe an asset sale, not a documented transfer of the liquidating entity's shares. Price estimates differ (TND 4.5 million in February 2008, about TND 20 million in December 2008, more than TND 31 million in 2025), so no price is recorded.
+  - 'Liquidation and residual ownership. The CMF lists STIA as "en liquidation" and published its 2012-2017 accounts for approval at ordinary general meetings in January and December 2025. L''Économiste places the start of the anticipated dissolution in March 2018; the CMF convocation''s first accounting period ends on 7 March 2018, with the next running from 8 March 2018, consistent with a March 2018 dissolution, but the extraordinary general meeting date is not stated in the sources read. STB''s audited consolidated accounts for 2025 list STIA among the companies excluded from the consolidation scope as being in liquidation or a compromised situation, so STB appears to retain an equity interest in the shell; the percentage is not stated. The same report describes GEVE, a company owned 50/50 by STB and BNA, created to hold and resell STIA assets. `state_owned: false` describes the privatised operating business, not a documented absence of a residual State/STB stake in the liquidating entity;
+    the point is recorded as an open dispute on this record.'
+  - Detention lead, not a record. On 27 November 2024 an investigating judge at the Sousse 1 court placed a former STIA chief executive under a detention warrant on suspicion of financial and administrative corruption, according to Mosaique FM as relayed by DirectInfo (28 November 2024) and African Manager (9 December 2026). No name, court record or person id exists in the graph. DirectInfo calls the company "Société tunisienne de fabrication de voitures", while African Manager calls it STIA, and both cite the same court, date and radio source. The draft resolutions do not say whether the detained former chief executive is the manager blamed for the accounting delay.
+  - The 16 December 2026 meeting is a future scheduled act, not a completed one. The convocation itself is the dated act recorded in the event candidate. The liquidator's name, the successor auditor's name and the measures the liquidator is asked to take are left blank in the draft resolutions.
+  sources:
+  - cmf-avis-ago-stia-2026-12-07
+  - cmf-bo-7752-2026-12-07
+  - cmf-liste-ape-2026-11-18
+  - pm-tunisie-privatisation-stia
+  - wikipedia-fr-stia
+  - africanmanager-stia-2026-12-09
+  - leaders-stia-mabrouk-2008-12-19
+  - leconomiste-stia-liquidation-2025-12-26
+  - tustex-stia-age-2009-03-27
+  - stb-rapport-annuel-2025
+  - directinfo-stia-detention-2024-11-28

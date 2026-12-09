@@ -876,3 +876,41 @@
     a different value would correct the record.
   sources:
   - am-el-menzah-stadium-2026-10-31
+- id: ctr-kairouan-roi-salman-hospital-2025
+  title_en: Construction contract for the King Salman bin Abdulaziz University Hospital in Kairouan
+  title_fr: Contrat de construction de l'hôpital universitaire Roi Salman Ibn Abdelaziz à Kairouan
+  title_ar: عقد إنجاز المستشفى الجامعي الملك سلمان بن عبد العزيز بالقيروان
+  institution: ministry-health
+  kind: construction
+  award:
+    value: '143986316.73'
+    currency: USD
+    year: 2025
+  status: signed
+  start: '2026-01-19'
+  notes:
+  - The construction contract was signed on 10 December 2025 at the Ministry of Health between the ministry and the Saudi-Tunisian groupement of Al Qasabi Contracting (Saudi Arabia) and Bouzguenda Frères (Tunisia), in the presence of Saudi ambassador Abdulaziz Al-Saqr. Neither firm has an institution record in the graph, so no id exists for either and `winner` is left unset; a company record is keyed by an institution id and would dangle, and no legal-form, capital or registry data was sourced, so none is proposed. This is the 2025 relaunch; the SFD witnessed an earlier construct-and-equip contract on 5 September 2024 that did not proceed.
+  - The award value is USD 143,986,316.73 excluding medical equipment, the figure Tunisie Telegraph reports from the ministry's project data at the signing and the one on the site board. The term is 36 months / 1,095 days; the board dates commencement to 19 January 2026, which puts contractual delivery in January 2029 on its arithmetic. The programme is 500 beds (expandable to 700), 16 operating rooms and about 70,000 m2 covered on a 14-hectare site. The equipment minister said in August 2026 that the firms had committed to shorten the term; a deputy expected completion in mid-2028, while the health minister spoke of first patients in 2029.
+  - The project is financed by a USD 85 million Saudi grant through the Saudi Fund for Development, unchanged from the 2017 agreement. The contract exceeds the grant by about USD 59 million. At the signing, Ferjani said the Tunisian state would cover the difference in project cost; a later La Presse piece describes the financing as the SFD grant completed by Tunisian funds and equipment credits. No financing agreement, budget line or disbursement schedule for the gap was found. The total project cost was put at 500 MTD by Ferjani at the December 2025 signing and at about 450 MTD by equipment minister Salah Zouari on 5 August 2026; both are total-project figures, not the contract value.
+  - 'No tender notice, award decision, contract text or JORT publication was found, so the award mechanism is not asserted and `procurement` is omitted. The 10 December 2025 signing is corroborated by La Presse, L''Economiste Maghrébin and SPA; the SFD''s own release covers the earlier 5 September 2024 contract. The design-office attribution is unresolved: the site board as read by African Manager names Dar Engineering, IDC and Sotuprec, while Tunisie Telegraph''s account of the December 2025 signing names SITE Tunisie as the design office. The record does not pick one.'
+  confidence: B
+  basis: reported
+  attributed_to: Ministry of Health project data at the 10 December 2025 signing, as reported by Tunisie Telegraph and La Presse (5 August 2026); the site board as read by African Manager (9 December 2026); financing statement by Minister Mustapha Ferjani reported by La Presse (11 December 2025).
+  falsifiable_by: The signed contract, an award or JORT notice, or an SFD/ministry release giving the contract value, parties and commencement would confirm or correct the record. A different groupement, a contract value other than USD 143,986,316.73, a commencement date other than 19 January 2026, or a financing arrangement that does not leave the balance to the Tunisian state would falsify the corresponding claims. A grant agreement or disbursement record showing USD 144m would resolve the Anadolu variant in its favour.
+  disputes:
+  - claim: The Saudi grant for the hospital rose from USD 85m in 2017 to USD 144m at the December 2025 signing.
+    held_by: Anadolu Agency (11 December 2025), quoting Health Minister Mustapha Ferjani.
+    source: aa-roi-salman-2025-12-11
+    assessment: SPA, the SFD and the 9 December 2026 site board keep the grant at USD 85m and put the construction contract at USD 143,986,316.73. The Anadolu wording appears to conflate the contract value with the grant. The record uses the official Saudi figure and leaves the discrepancy open.
+    status: open
+  sources:
+  - africanmanager-roi-salman-2026-12-09
+  - lapresse-roi-salman-2025-12-11
+  - lapresse-bouzguenda-2025-12-20
+  - spa-roi-salman-2025-12-11
+  - sfd-roi-salman-2024-09-05
+  - tunisietelegraph-roi-salman-2025-12-10
+  - lapresse-roi-salman-2026-08-05
+  - mosaiquefm-zouari-2026-08-05
+  - leconomiste-roi-salman-2025-12-10
+  - aa-roi-salman-2025-12-11

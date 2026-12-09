@@ -6588,3 +6588,33 @@
   sources:
     - cmf-ddr-taysir-2026-11-30
     - bvmt-avis-taysir-admission-2026-12-04
+- id: stia
+  name_en: Société Tunisienne d'Industrie Automobile (STIA)
+  name_fr: Société tunisienne d'industrie automobile (STIA)
+  name_ar: الشركة التونسية لصناعة السيارات
+  aliases:
+  - STIA
+  - Société Tunisienne d'Industrie Automobiles
+  - الشركة التونسية لصناعة السيارات
+  type: company
+  layer: economic
+  active:
+    start: '1961-03-30'
+    end: ongoing
+  summary: Tunisian vehicle assembler and bodybuilder, founded at Sousse on 30 March 1961. It assembled Renault, Citroën and Peugeot models and, after 1987, concentrated on buses, coaches, trucks and other heavy vehicles in CKD. A subsidiary of the Société Tunisienne de Banque, it was privatised by a sale of assets in 2008-2009; the Mabrouk group's ICAR took over the operating assets. The remaining legal entity is in liquidation, with accumulated losses of TND 97.9 million at end-2020 and a shareholders' meeting convened for 16 December 2026.
+  confidence: B
+  notes:
+  - Proposed to anchor the company record and the 7 December 2026 event. The id `stia` is new; the institution and the company record are the same legal entity.
+  - The company is the liquidating legal entity, not the ICAR operating business. The 2009 transaction is described as a sale of assets. ICAR has no institution id, and no ownership edge to the Mabrouk group is proposed.
+  - RCC/CIN, registration date and capital at a balance-sheet date are not documented in a primary source read here; the company record leaves them out rather than guessing.
+  sources:
+  - cmf-avis-ago-stia-2026-12-07
+  - cmf-bo-7752-2026-12-07
+  - cmf-liste-ape-2026-11-18
+  - pm-tunisie-privatisation-stia
+  - wikipedia-fr-stia
+  - africanmanager-stia-2026-12-09
+  - leaders-stia-mabrouk-2008-12-19
+  - leconomiste-stia-liquidation-2025-12-26
+  - tustex-stia-age-2009-03-27
+  - stb-rapport-annuel-2025
