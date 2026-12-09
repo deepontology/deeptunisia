@@ -13508,3 +13508,60 @@
   - cmf-avis-ago-stia-2026-12-07
   - cmf-bo-7752-2026-12-07
   - africanmanager-stia-2026-12-09
+- id: ev-arp-cnrd-plf-2027-joint-committee-second-session-2026-12-08
+  date: '2026-12-08'
+  title_en: Joint committee resumes on 8 December over the ISIE budget and solar support
+  title_fr: La commission paritaire reprend le 8 décembre sur le budget de l’ISIE et l’aide au solaire
+  title_ar: اللجنة المتناصفة تواصل أعمالها في 8 ديسمبر حول ميزانية الهيئة العليا المستقلة للانتخابات ودعم الطاقة الشمسية
+  category: political
+  subcategory: legislature
+  location:
+  - gov-tunis
+  actors: []
+  institutions:
+  - legislature
+  - cnrd
+  causes: []
+  consequences: []
+  summary: The joint committee of the Assembly of the Representatives of the People and the National Council of Regions and Districts met again on Tuesday 8 December 2026 to continue examining the disputed provisions of the 2027 finance bill, Mosaique FM and Tunisie Numérique reported the next day. The discussion centred on the budget mission of the ISIE, where the National Council's members argued that the Assembly's narrow vote against approval did not amount to a consensus for rejection, and on article 54, the direct support for household photovoltaic and storage installations that the National Council rejected over tax-fraud risk, the absence of a cap and the difficulty of policing the five-year non-transfer condition. The committee had not produced a unified text by the end of that session. The adoption deadline under article 78 of the constitution is 10 December.
+  confidence: B
+  sources:
+  - mosaiquefm-ar-joint-committee-8-dec-2026-12-09
+  - tunisienumerique-joint-committee-8-dec-2026-12-09
+- id: ev-jort-117-published-2026-12-08
+  date: '2026-12-08'
+  title_en: Official Gazette 117 of 8 December carries decrees and ISIE board minutes, no finance law
+  title_fr: Le Journal Officiel n° 117 du 8 décembre ne contient que décrets, arrêtés et procès-verbaux de l’ISIE, pas de loi de finances
+  title_ar: الرائد الرسمي عدد 117 المؤرخ في 8 ديسمبر يتضمن قرارات وأوامر ومحضر اجتماع الهيئة العليا المستقلة للانتخابات دون قانون المالية
+  category: political
+  subcategory: official-gazette
+  location:
+  - gov-tunis
+  actors: []
+  institutions:
+  - isie
+  causes: []
+  consequences: []
+  summary: 'The Journal Officiel of the Republic of Tunisia published issue 117 on 8 December 2026: 37 pages and 49 texts in the French translation, with the Arabic edition cited by the dailies as 39 pages and 51 texts. The contents are decrees and arrêtés of the Presidency of the Government and the ministries, plus the minutes of the ISIE board meeting of 2 December 2026, decision 16/2026, on the rotation of the regional councils. The issue carries no law, no finance law, no promulgation decree, no ratification and no concession, which is what the 2027 finance bill would have produced had it been adopted by then.'
+  confidence: A
+  sources:
+  - jort-117-2026-12-08
+- id: ev-arp-cnrd-plf-2027-joint-committee-no-agreement-2026-12-09
+  date: '2026-12-09'
+  title_en: Joint committee ends without a unified text on the 2027 finance bill
+  title_fr: La commission paritaire achève ses travaux sans texte unifié sur la loi de finances 2027
+  title_ar: اللجنة المتناصفة تنهي أعمالها دون نص موحد حول قانون المالية لسنة 2027
+  category: political
+  subcategory: legislature
+  location:
+  - gov-tunis
+  actors: []
+  institutions:
+  - legislature
+  - cnrd
+  causes: []
+  consequences: []
+  summary: The joint committee of the Assembly of the Representatives of the People and the National Council of Regions and Districts ended its work on the evening of Wednesday 9 December 2026 without agreeing a unified text on the 2027 finance bill, its chair Dhafer Sghiri told Agence Tunis Afrique Presse, as relayed by Tunisie Numérique. Under article 18 of decree-law 1 of 2024 on relations between the two chambers, the finance bill as adopted by the Assembly is then transmitted by the speaker to the President of the Republic for signature. The article 78 deadline for adoption is 10 December.
+  confidence: B
+  sources:
+  - tunisienumerique-ar-no-agreement-2026-12-09
