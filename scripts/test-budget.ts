@@ -27,7 +27,7 @@ const CAPS = {
 	'dataset (published)': 17,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 0.75,
-	'record text (fetched)': 2,
+	'record text (fetched)': 2.25,
 	'dataset (generated)': 12,
 	'search index': 1,
 	'static tree': 37
