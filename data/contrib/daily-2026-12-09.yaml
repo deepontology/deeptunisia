@@ -1,0 +1,1264 @@
+# daily-2026-12-09: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-08T14:01:19Z (the newest feed item of the 2026-12-08
+#   run) to 2026-12-09T13:53:44Z (the newest item after this run's `npm run
+#   feed` in full mode). 70 items were screened: African Manager 57, Kapitalis
+#   11, Nawaat 2. The 2026-12-08 run is at needs-approval, not merged, so the
+#   window starts from its newest item. The inherited last-run.json was the
+#   stale 2026-12-02 file; novelty is computed from item timestamps.
+# Sources used: `npm run feed` in full mode at 2026-12-09 15:0x local, exit 0,
+#   1,200 items at the cap, +63 new (African Manager 47, Kapitalis 8, Inkyfada
+#   7, Nawaat 1), 63 aged out, 434 KB, languages fr 1,178, ar 17, en 5. Pages
+#   read at source are listed in the sources section and in
+#   docs/ops/daily-2026-12-09.md.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: taysir-cmf, roi-salman, stia, finance-law. At most 4 live. The
+#   taysir, roi-salman and stia results are folded below. The finance-law result
+#   is kept as notes because its event duplicates the 2026-12-08 candidate.
+# Cutoff: time.cutoff is 2026-12-07. The Taysir visa (7 December), the Kairouan
+#   contract (10 December 2025) and the STIA record (founded 1961) are inside it,
+#   so no cutoff move is needed at merge.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: africanmanager-germany-75m-split-2026-12-09
+    title: "Tunisie-Allemagne : 75 millions d'euros pour soutenir plusieurs secteurs stratégiques"
+    publisher: African Manager
+    date: "2026-12-09"
+    url: https://africanmanager.com/tunisie-allemagne-75-millions-deuros-pour-soutenir-plusieurs-secteurs-strategiques/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Sur les 75 millions d'euros annoncés, 51 millions sont consacrés à la
+      coopération financière à travers la KfW, tandis que 24 millions sont
+      destinés à la coopération technique.
+    note: >-
+      Published 9 December 2026 at 08:08Z, from an Express FM "Eco Mag"
+      interview of 8 December 2026 with the KfW resident representative in
+      Tunisia and the director general of the Tunisian-German Chamber of
+      Industry and Commerce (AHK Tunisia). The article says the envelope covers
+      water, energy and SME support.
+  - id: cmf-bo-7753-taysir-visa-2026-12-08
+    title: "Bulletin officiel du CMF N°7753 - Annexe III : Offre à prix ouvert, placement global et admission au marché principal de la cote de la Bourse des actions de la société « Taysir Microfinance »"
+    publisher: Conseil du Marché Financier (CMF)
+    date: "2026-12-08"
+    url: https://www.cmf.tn/sites/default/files/pdfs/publications/bulletin-officiel/bo08122026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Le prospectus relatif à la présente opération est constitué d'une note
+      d'opération visée par le CMF en date du 07 décembre 2026 sous le n°26-1190
+      et du document de référence « TAYSIR MICROFINANCE 2026-2 » enregistré
+      auprès du CMF en date du 30 novembre 2026 sous le n° 26/006.
+    note: >-
+      The regulator's own bulletin, issue N°7753, dated "Mardi 08 décembre
+      2026" on its masthead. The Taysir operation is annex III (pages 10-11 of
+      the annex, reference "2026- AS - 1232" at its foot). The annex opens with
+      "Le Conseil du Marché Financier a accordé son visa à la note d'opération
+      d'Offre à Prix Ouvert (OPO), de Placement Global et d'admission au marché
+      Principal de la cote de la Bourse des actions de la société « Taysir
+      Microfinance »". It repeats the offer terms (157.800 OPO shares, 368.200
+      placement global shares, the 47,600-52,500 dinar range, the 23-25
+      December offer period, the one-year liquidity contract of 2.000.000
+      dinars and 42.150 shares, and Horchani Finance's 79,9954 per cent after
+      the operation) but does not print the 526.000 total. The visa sentence
+      quoted above is the only place in the issue where the number and the date
+      of the visa are given.
+  - id: cmf-note-operation-taysir-2026-12-08
+    title: "Note d'opération relative à l'offre à prix ouvert, au placement global et à l'admission au marché principal de la cote de la Bourse des actions de la Société TAYSIR MICROFINANCE"
+    publisher: Conseil du Marché Financier (CMF)
+    date: "2026-12-08"
+    url: https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/prospectus/note_doperation_taysir.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Note d'opération mise à la disposition du public à l'occasion : - d'une
+      Offre à Prix Ouvert de 157 800 actions dans le cadre d'une cession au
+      public ; - d'un Placement Global de 368 200 actions dans le cadre d'une
+      cession auprès d'institutionnels désirant acquérir au minimum pour un
+      montant de 250 000 dinars ; - de l'admission aux négociations sur le
+      marché principal de la cote de la bourse des actions composant le capital
+      de la société Taysir Microfinance.
+    note: >-
+      The note d'opération, 26 pages, read in full. The CMF lists it on
+      "Prospectus visés par le CMF" under 8 December 2026 and the BVMT posts the
+      same file at
+      https://tunis-stockexchange.com/sites/default/files/2026-12/note_doperation_taysir.pdf
+      (identical bytes); the PDF was created on 8 December 2026 at 16:41 CET.
+      The scan's cover carries the CMF visa in blue over the printed visa line,
+      "Visa N° 26/1190 du 07 DEC. 2026". The note's own "Calendrier indicatif"
+      also prints "07 décembre 2026 - Visa du CMF sur la note d'opération". It
+      gives the 526.000 shares, the 70/30 split of the offer, the price range,
+      the 23-25 December subscription, the 25 December price fixing, the
+      29-30-31 December result, settlement and first trading, the TND 125-138
+      million valuation, the liquidity contract, the 5 per cent/two-year
+      undertaking and the ISIN TNAPZUDR4AU4. It is an issuer document visaed by
+      the regulator, not a CMF audit of its figures.
+  - id: bvmt-avis-taysir-visa-2026-12-08
+    title: "TAYSIR MICROFINANCE (Hors Cote) - Visa du Conseil du Marché Financier"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-08"
+    url: https://tunis-stockexchange.com/taysir-microfinance-hors-cote-visa-du-conseil-du-march%C3%A9-financier-08-12-26
+    tier: 2
+    lang: fr
+    excerpt: >-
+      TAYSIR MICROFINANCE (Hors Cote) - Visa du Conseil du Marché Financier
+    note: >-
+      The exchange's own avis page, read on 9 December 2026. It carries the
+      rubric "Visa du Conseil du Marché Financier", the label "Sociétés Hors
+      cote" (the issuer's pre-listing segment, as in the 4 December avis) and a
+      download link to note_doperation_taysir.pdf. The page prints no visa
+      number and no separate date; the date is in the URL slug, 08-12-26, and
+      in the file path 2026-12. It is the exchange's publication of the visaed
+      note, not an independent record of the CMF decision.
+  - id: challenges-taysir-opo-2026-12-08
+    title: "Taysir Microfinance en Bourse : OPO du 23 au 25 décembre"
+    publisher: Challenges TN
+    date: "2026-12-08"
+    url: https://www.challenges.tn/entreprises/taysir-microfinance-en-bourse-opo-du-23-au-25-decembre/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le visa du Conseil du Marché Financier (CMF) date du 7 décembre, et la
+      cotation sur le marché principal de la Bourse de Tunis est attendue le
+      31 décembre.
+    note: >-
+      Read in full on 9 December 2026; the page is dated 8 December 2026. An
+      explanatory piece written from the note d'opération rather than from the
+      issuer's one-page release: it states the visa date explicitly, gives the
+      526.000 shares as existing shares ceded by Horchani Finance, says "seul
+      l'actionnaire cédant percevra le produit de l'offre", and reads the range
+      as a TND 125-138 million valuation while marking that conversion as the
+      paper's own calculation. It also gives the OPO order caps (100 shares
+      minimum, 13.150 for non-institutionals, 20.000 for institutionals) and
+      the 250.000 dinar minimum for the placement global. Its 7 December date
+      matches the Bulletin officiel and the stamp.
+  - id: businessnews-taysir-visa-2026-12-08
+    title: "Taysir Microfinance obtient le visa du CMF pour s'introduire en Bourse"
+    publisher: Business News
+    date: "2026-12-08"
+    url: https://businessnews.com.tn/2026/12/08/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse/1432916
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Tunis, le 07-12-2026 : Le Conseil du Marché Financier (CMF) a accordé son
+      visa au prospectus relatif à l'Offre à Prix Ouvert (OPO), au placement
+      global et à l'admission au marché principal de la cote de la Bourse de
+      Tunis des actions de la société Taysir Microfinance.
+    note: >-
+      Read in full; filed in the paper's "Communiqués" section on 8 December
+      2026 at 22:16, with the issuer's dateline "Tunis, le 07-12-2026". It is
+      the company release, carrying the same sentences as Kapitalis and
+      Leaders.com.tn, and it is the earliest dated statement of the visa date in
+      the press read. One line calls the third compartment a "Placement Privé"
+      where the note says "Placement Global"; the note and the Bulletin
+      officiel are followed here.
+  - id: kapitalis-taysir-visa-2026-12-09
+    title: "Taysir Microfinance obtient le visa du CMF pour s'introduire en Bourse"
+    publisher: Kapitalis
+    date: "2026-12-09"
+    url: https://kapitalis.com/tunisie/2026/12/09/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Conseil du Marché Financier (CMF) a accordé son visa au prospectus
+      relatif à l'Offre à Prix Ouvert (OPO), au placement global et à
+      l'admission au marché principal de la cote de la Bourse de Tunis des
+      actions de la société Taysir Microfinance.
+    note: >-
+      The starting lead, read in full; page dated 9 December 2026, no hour
+      printed. Body is the issuer's release, expanded with the terms: 368.200
+      shares in the placement global (70 per cent of the offer, 14 per cent of
+      the capital), 157.800 in the OPO (30 per cent, 6 per cent), subscription
+      23-25 December 2026, range 47,600-52,500 dinars, valuation TND 125-138
+      million, and the Tunisie Valeurs/Horchani Finance liquidity contract of
+      TND 2 million and 42.150 shares. It does not date the visa. It carries a
+      link back to its own 5 December piece, which had said the operation was
+      still subject to the visa.
+  - id: africanmanager-en-taysir-visa-2026-12-09
+    title: "Taysir Microfinance obtains CMF approval for Tunis Stock Exchange listing"
+    publisher: African Manager (English edition)
+    date: "2026-12-09"
+    url: https://en.africanmanager.com/taysir-microfinance-obtains-cmf-approval-for-tunis-stock-exchange-listing/
+    tier: 3
+    lang: en
+    excerpt: >-
+      Taysir Microfinance has obtained approval from Tunisia's Financial Market
+      Council (CMF) for its prospectus covering its initial public offering
+      (IPO) and admission to the main market of the Tunis Stock Exchange (TSE).
+    note: >-
+      Read in full; page dated 9 December 2026. A rewrite of the release in
+      English: it repeats the 526.000 shares, the 368.200/157.800 split, the
+      23-25 December window and the 47,600-52,500 dinar range, and describes the
+      liquidity agreement as TND 2 million in cash plus an equivalent amount in
+      securities. It dates the visa only by relation to the BVMT's 4 December
+      agreement in principle ("the approval follows..."). Its French-language
+      sister piece of 8 December was written before the note was public and
+      asked whether the operation would bring fresh money to the company or
+      liquidity to its shareholder; the note answers that.
+  - id: lexpert-taysir-visa-2026-12-09
+    title: "Une société de microfinance à la Bourse ?"
+    publisher: L'Expert Journal
+    date: "2026-12-09"
+    url: https://lexpertjournal.net/fr/?p=143405
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Taysir Microfinance, filiale du groupe Horchani, a reçu le 7 décembre le
+      visa du Conseil du Marché Financier pour son introduction sur le marché
+      principal de la Bourse de Tunis.
+    note: >-
+      Read in full; dated 9 December 2026. An analysis built on the note, not a
+      relay of the release: it says "Trois jours plus tard, le CMF apposait son
+      visa sur le prospectus", dates the first trading to 31 December, and sets
+      the offer against the ACM's November 2025 rate injunction and the
+      December 2025 TAEG ceiling. Its 7 December date is the third press
+      statement of it, after the issuer's dateline and Challenges. Its
+      characterisation of the investment case is the author's, not the
+      regulator's.
+  - id: cmf-visas-capital-2026-12-09
+    title: "Visas accordés par le CMF: actions et autres titres de capital"
+    publisher: Conseil du Marché Financier
+    date: "2026-12-09"
+    url: https://www.cmf.tn/?q=visas-capital
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Visa n° 26 - 1189 en date du 27 novembre 2026 : Augmentation de capital en
+      numéraire de la Société Al Jazira de Transport et Tourisme.
+    note: >-
+      Negative check, read on 9 December 2026. The equity-visa list still showed
+      26-1189 of 27 November 2026 as its most recent entry; no Taysir entry
+      appeared, although the Bulletin officiel of 8 December had already
+      printed visa 26-1190. The list lags the bulletin. The date in this row is
+      the retrieval date, not a publication date. This is why the visa number
+      and date are taken from the Bulletin officiel and the stamp rather than
+      from the list, and it is the check to repeat when the list updates.
+  - id: africanmanager-roi-salman-2026-12-09
+    title: "Al Qasabi Contracting et Bouzguenda Frères bâtiront l'Hôpital Roi Salman : pour 442 MDT"
+    publisher: African Manager
+    date: "2026-12-09"
+    url: https://africanmanager.com/al-qasabi-contracting-et-bouzguenda-freres-batiront-l-hopital-roi-salman-pour-442-mdt/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le marché a été remporté par un groupement associant le saoudien Al Qasabi
+      Contracting et le tunisien Bouzguenda Frères. Leur panneau de chantier
+      affiche un coût de 143,99 millions de dollars, alors que le don saoudien
+      qui finance le projet n'en couvre que 85 millions. Le budget s'élève à
+      143 986 316,73 dollars, pour 36 mois de travaux à partir du 19 janvier
+      2026.
+    note: >-
+      The seed, read in full. It is the only source read for the 19 January 2026
+      start, the site-board exact figure and the consultancy chain (Dar
+      Engineering as design office, IDC as subconsultant, Sotuprec as technical
+      controller). Its statement that neither the minister nor the board says
+      how the USD 59m gap is financed is not repeated: La Presse (11 December
+      2025) reports Ferjani saying the state covers the difference.
+  - id: lapresse-roi-salman-2025-12-11
+    title: "Kairouan : Démarrage imminent des travaux de construction du centre hospitalier Roi Salman-Ben Abdelaziz"
+    publisher: La Presse de Tunisie
+    date: "2025-12-11"
+    url: https://www.lapresse.tn/2025/12/11/kairouan-demarrage-imminent-des-travaux-de-construction-du-centre-hospitalier-roi-salman-ben-abdelaziz
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le coût du projet s'élève désormais à 500 millions de dinars, a ajouté le
+      ministre, rappelant qu'à la date de l'annonce du projet en 2017, ce coût
+      était de 85 millions de dollars, soit exactement l'équivalent du don
+      saoudien. Maintenant c'est l'Etat qui va assurer la différence de coût, a
+      encore précisé le ministre.
+    note: >-
+      Confirms the signing took place on Wednesday at the Ministry of Health.
+      The 500 MDT is the total project cost the minister gave, not the
+      construction contract value. The piece gives the initial capacity as 302
+      beds, where other accounts say 320 or 330; the 500 and 700 figures are
+      common to all.
+  - id: lapresse-bouzguenda-2025-12-20
+    title: "Bouzguenda Frères retenu pour construire l'hôpital Roi Salman à Kairouan"
+    publisher: La Presse de Tunisie
+    date: "2025-12-20"
+    url: https://www.lapresse.tn/2025/12/20/bouzguenda-freres-retenu-pour-construire-lhopital-roi-salman-a-kairouan
+    tier: 4
+    lang: fr
+    excerpt: >-
+      La Société Bouzguenda Frères, en partenariat avec Al Qasabi Contracting
+      Company d'Arabie saoudite, a été officiellement retenue pour la
+      construction et l'équipement de l'Hôpital Universitaire “Roi Salman Ibn
+      Abdelaziz” à Kairouan. [...] Le projet, estimé à environ 144 millions de
+      dollars, est en grande partie financé par un don d'environ 85 millions de
+      dollars du Fonds saoudien de développement, complété par des fonds
+      tunisiens et des crédits d'équipement. La durée contractuelle de
+      réalisation est fixée à 36 mois.
+    note: >-
+      Confirms the 10 December 2025 signing and the groupement. The 144m is the
+      project estimate; the ministry's construction-contract figure is
+      143,986,316.73 USD excluding medical equipment. This is the only source
+      read that names equipment credits alongside Tunisian funds; La Presse (11
+      December 2025) says the state covers the difference.
+  - id: spa-roi-salman-2025-12-11
+    title: "King Salman Hospital in Tunisia Kick-Off Contract Signed with Saudi Funding"
+    publisher: Saudi Press Agency (SPA)
+    date: "2025-12-11"
+    url: https://www.spa.gov.sa/en/N2464173
+    tier: 3
+    lang: en
+    excerpt: >-
+      Tunisian Minister of Health Mustapha Ferjani and a Saudi-Tunisian
+      consortium have signed the kick-off contract for King Salman bin
+      Abdulaziz University Hospital in Kairouan, Tunisia. The project is funded
+      by the Saudi Fund for Development (SFD) through a Saudi $85 million
+      grant. [...] the consortium overseeing the project, which includes the
+      Saudi Al-Qasabi and Tunisia's Bouzguenda firms.
+    note: >-
+      The Saudi state news agency's account, read in full. It confirms the
+      December 2025 kick-off contract, the two firms and the USD 85m grant but
+      gives no contract value, start date or financing gap. Its publication
+      date is 11 December, a day after the Tunisian accounts; the record follows
+      the Tunisian reports that place the ceremony on Wednesday 10 December.
+  - id: sfd-roi-salman-2024-09-05
+    title: "The Saudi Fund for Development Witnesses the Signing of the Contract for the Construction of the King Salman University Hospital In Tunisia"
+    publisher: Saudi Fund for Development
+    date: "2024-09-05"
+    url: https://www.sfd.gov.sa/en/n802
+    tier: 2
+    lang: en
+    excerpt: >-
+      Tunisian Minister of Health Dr. Mustapha Ferjani, Saudi Ambassador to
+      Tunisia Dr. Abdulaziz bin Ali Al-Saqr, and the Saudi Fund for Development
+      (SFD) Director-General of Operations for Arab Countries Eng. Bandar bin
+      Abdullah Al-Obeid have witnessed the signing of a contract to construct
+      and equip the King Salman bin Abdulaziz University Hospital in Kairouan,
+      Tunisia. The project, funded by the SFD through a grant from the Saudi
+      government, is valued at $85 million.
+    note: >-
+      The SFD's own record of the earlier 5 September 2024 construct-and-equip
+      contract, not the 10 December 2025 relaunch. It anchors the USD 85m grant
+      and records a 5 September 2024 construct-and-equip contract for the USD
+      85m project; it gives no 2025 contract value or winner.
+  - id: tunisietelegraph-roi-salman-2025-12-10
+    title: "وزير الصحة: مستشفى الملك سلمان مستقل عن مشروع مدينة الأغالبة الطبية"
+    publisher: Tunisie Telegraph
+    date: "2025-12-10"
+    url: https://tunisie-telegraph.com/a-la-une-%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/hopital-kairouan-2
+    tier: 4
+    lang: ar
+    excerpt: >-
+      قيمة عقد الإنشاء (دون التجهيزات الطبية): 143,986,316.73 دولار أمريكي
+      (420 مليون دينار) [...] مدة الإنجاز: 36 شهراً / 1095 يوماً
+    note: >-
+      The exact contract value and the 1,095-day term, presented as the
+      ministry's project data at the 10 December 2025 signing. It names SITE
+      Tunisie as the design office, not Dar Engineering; the discrepancy is
+      left open in the record's notes.
+  - id: lapresse-roi-salman-2026-08-05
+    title: "Kairouan : accélération des travaux de l'hôpital Roi Salman à partir de septembre"
+    publisher: La Presse de Tunisie
+    date: "2026-08-05"
+    url: https://www.lapresse.tn/2026/08/05/kairouan-acceleration-des-travaux-de-lhopital-roi-salman-a-partir-de-septembre/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le ministre a précisé que la capacité d'accueil de ce grand projet médical
+      s'élève à 500 lits et qu'il comprendra près de 16 blocs opératoires de
+      dernière génération. [...] Son coût, hors équipements, avoisine les 143,9
+      millions de dollars. L'établissement s'étendra sur une surface couverte
+      estimée à quelque 70.000 m², implantée sur un terrain d'une superficie
+      globale de 14 hectares.
+    note: >-
+      Confirms the contract value excluding equipment eight months later and
+      the 500-bed, 16-theatre, 70,000 m2 programme. The 143.9m is a rounding of
+      the ministry's 143,986,316.73.
+  - id: mosaiquefm-zouari-2026-08-05
+    title: "وزير التجهيز من القيروان: تقليص آجال إنجاز مستشفى سلمان بعدة أشهر"
+    publisher: Mosaique FM
+    date: "2026-08-05"
+    url: https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D9%87%D8%A7%D8%AA/1526372/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86-%D8%AA%D9%82%D9%84%D9%8A%D8%B5-%D8%A2%D8%AC%D8%A7%D9%84-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1
+    tier: 4
+    lang: ar
+    excerpt: >-
+      وأوضح الوزير أن المشروع، الذي انطلقت أشغاله منذ نحو 7 أشهر، تقدر كلفته
+      الجملية بحوالي 450 مليون دينار، وتتولى إنجازه مقاولة سعودية وأخرى
+      تونسية. [...] ويضم المستشفى الجامعي بالقيروان 16 قاعة عمليات و500 سرير.
+    note: >-
+      The equipment minister's 5 August 2026 site visit. The 450 MDT is the
+      total project cost he gave, not the construction contract value; the
+      piece also confirms the 16 theatres and 500 beds.
+  - id: leconomiste-roi-salman-2025-12-10
+    title: "Hôpital Roi Salman : signature actée, chantier lancé"
+    publisher: L'Economiste Maghrébin
+    date: "2025-12-10"
+    url: https://www.leconomistemaghrebin.com/2025/12/10/hopital-roi-salman-signature-actee-chantier-lance
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le ministre de la Santé, Mustapha Ferjani, et l'ambassadeur du Royaume
+      d'Arabie saoudite en Tunisie, Abdulaziz Al-Saqr, ont signé, mercredi 10
+      décembre au siège du ministère, le contrat de construction de « l'hôpital
+      universitaire Roi Salman Ibn Abdulaziz » à Kairouan. [...] La valeur
+      actuelle du contrat de construction de cet hôpital, mise à part les
+      équipements médicaux, s'élève à environ 143 millions de dollars.
+    note: >-
+      Confirms the 10 December 2025 signing, the 36-month term and the ~143m
+      contract value excluding medical equipment. It records that a launch
+      contract had been signed on 5 September 2024 and was blocked.
+  - id: aa-roi-salman-2025-12-11
+    title: "تونس والسعودية توقعان عقد إنجاز مستشفى الملك سلمان بالقيروان"
+    publisher: Anadolu Agency
+    date: "2025-12-11"
+    url: https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%B9%D9%82%D8%AF-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86/3767933
+    tier: 3
+    lang: ar
+    excerpt: >-
+      وحول التكلفة، قال الفرجاني، إن الهبة السعودية المخصصة للمشروع كانت في
+      حدود 85 مليون دولار عام 2017، وارتفعت اليوم إلى 144 مليون دولار.
+    note: >-
+      Anadolu's Arabic report of the signing, read at source. It is
+      the outlier on the grant: it quotes Ferjani saying the grant rose to USD
+      144m, while SPA, the SFD and the site board keep the grant at USD 85m and
+      put the construction contract at USD 143,986,316.73. Recorded as an open
+      dispute, not used for the record's financing figure.
+  - id: cmf-avis-ago-stia-2026-12-07
+    title: "Avis de convocation à l'assemblée générale ordinaire, Société Tunisienne d'Industrie Automobile (STIA) en liquidation"
+    publisher: "Conseil du Marché Financier (CMF)"
+    date: "2026-12-07"
+    url: https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/convocations/avis_ago_stia.pdf
+    tier: 2
+    lang: ar
+    excerpt: >-
+      يدعو مصفي الشركة التونسية لصناعة السيارات السادة المساهمين إلى حضور الجلسة العامة
+      العادية التي ستنعقد يوم الأربعاء 16 ديسمبر 2026 على الساعة العاشرة صباحا بقاعة
+      الاجتماعات بالبنك الوطني الفلاحي بالطابق التاسع من عمارة EX BAD تونس.
+    note: >-
+      The convocation itself. PDF created 7 December 2026; the CMF lists it under
+      2026. The meeting is in Tunis; the registered office stated in the notice
+      is Avenue Taha Hussein, 4000 Sousse.
+  - id: cmf-bo-7752-2026-12-07
+    title: "Bulletin Officiel du CMF N°7752, avis de convocation et projet de résolutions, STIA"
+    publisher: "Conseil du Marché Financier (CMF)"
+    date: "2026-12-07"
+    url: https://www.cmf.tn/sites/default/files/pdfs/publications/bulletin-officiel/bo07122026.pdf
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تصادق جلسة المساهمين على تجديد وكالة المصفي من 27 ديسمبر 2026 إلى 26 ديسمبر
+      2027 مع مواصلة بالانتفاع شهريا بـ 30% من جراية التقاعد الخام و تمكينه من
+      استرجاع مصاريف التنقل بين تونس و سوسة و ذلك باعتماد منحة جزافية شهرية خالية
+      من الأداءات في حدود 500 د. ... النتائج المتراكمة بالدينار (سلبية): 2018:
+      -97.813.183,720؛ 2019: -97.851.727,187؛ 2020: -97.901.993,610.
+    note: >-
+      Official bulletin, 31st year, No. 7752, Monday 7 December 2026; the STIA
+      notice and draft resolutions are at pp. 19-21. The table gives the exact
+      accumulated losses; the draft resolution gives the mandate dates and the
+      monthly 30 per cent pension plus about TND 500 travel allowance.
+  - id: cmf-liste-ape-2026-11-18
+    title: "Liste indicative des sociétés et organismes faisant appel public à l'épargne, mise à jour du 18/11/2026"
+    publisher: "Conseil du Marché Financier (CMF)"
+    date: "2026-11-18"
+    url: https://www.cmf.tn/sites/default/files/pdfs/cmf/acteurs/Liste%20APE%2018-11-2026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      96. Société Tunisienne d'Industrie Automobile "STIA" - En Liquidation -
+      Rue Taha Houcine Khezama Est -4000 Sousse-
+    note: >-
+      Confirms that the company is still on the public-offering list in
+      liquidation and gives the Khezama Est address variant.
+  - id: pm-tunisie-privatisation-stia
+    title: "Privatisation de la STIA"
+    publisher: "Présidence du Gouvernement tunisien (privatisation.pm.gov.tn)"
+    date: "2026-08-20"
+    url: https://pm.gov.tn/fr/article/privatisation-de-la-stia
+    tier: 2
+    lang: fr
+    excerpt: >-
+      La Commission d'Assainissement et de Restructuration des Entreprises à
+      Participations Publiques « CAREPP » a décidé, lors de sa réunion du
+      25 novembre 2008, la privatisation de la Société Tunisienne d'Industrie
+      Automobile « STIA » par vente d'éléments d'actif, suite à un appel d'offres,
+      et ce au profit de la Société « Le moteur ».
+    note: >-
+      Government privatisation page, last updated 20 August 2026. It names
+      Le Moteur, not ICAR, as the successful bidder and describes a sale of
+      assets.
+  - id: wikipedia-fr-stia
+    title: "Société tunisienne d'industrie automobile"
+    publisher: "Wikipédia (French)"
+    date: "2025-10-03"
+    url: https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_tunisienne_d%27industrie_automobile
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La STIA est fondée le 30 mars 1961. ... la STIA, filiale de la Société
+      tunisienne de banque, est privatisée en 2008 et vendue au groupe Mabrouk à
+      travers sa société ICAR qui reprend entièrement les actifs et l'activité de
+      la société en février 2009.
+    note: >-
+      Last revision 3 October 2025; the article cites Webmanagercenter
+      (29 February 2008) for the privatisation and gives the Sousse seat and the
+      SA legal form.
+  - id: africanmanager-stia-2026-12-09
+    title: "STIA : 97,9 MDT de pertes & une liquidation sans fin"
+    publisher: "African Manager"
+    date: "2026-12-09"
+    url: https://africanmanager.com/stia-979-mdt-de-pertes-une-liquidation-sans-fin/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les actionnaires de la Société tunisienne d'industrie automobile (STIA), en
+      liquidation, sont convoqués le 16 décembre 2026 pour approuver les comptes
+      de 2018, 2019 et 2020. Le liquidateur demande un an de mandat
+      supplémentaire.
+    note: >-
+      Read in full. It reports the convocation, the TND 97.9 million accumulated
+      losses at end-2020, the mandate renewal and the 27 November 2024 detention
+      of a former chief executive, citing Mosaique FM.
+  - id: leaders-stia-mabrouk-2008-12-19
+    title: "STIA, c'est Mabrouk ?"
+    publisher: "Leaders (leaders.com.tn)"
+    date: "2008-12-19"
+    url: https://www.leaders.com.tn/article/0284-stia-c-est-mabrouk
+    tier: 3
+    lang: fr
+    excerpt: >-
+      c'est le groupe Mabrouk qui serait retenu pour l'acquisition (99.99%) de la
+      Société tunisienne d'industrie automobile (STIA)... La STIA, fondée à Sousse
+      le 30 mars 1961, et dotée actuellement d'un capital de 20 MD...
+    note: >-
+      Contemporaneous report, conditional ("serait retenu"), not a final award.
+      It gives the TND 20 million capital and the 99.99 per cent figure, and
+      puts the rumoured price at about TND 20 million, attributed to Assabah.
+  - id: leconomiste-stia-liquidation-2025-12-26
+    title: "STIA en liquidation : le naufrage financier d'un fleuron industriel"
+    publisher: "L'Économiste Maghrébin"
+    date: "2025-12-26"
+    url: https://www.leconomistemaghrebin.com/2025/12/26/stia-liquidation-naufrage-financier/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      la cession de ses actifs opérationnels au groupe ICAR pour un montant
+      global de plus de 31 millions de dinars... un processus de dissolution
+      anticipée entamé officiellement en mars 2018...
+    note: >-
+      Single-outlet account. The more than TND 31 million figure and the
+      March 2018 dissolution are not corroborated by a primary document read in
+      this run, but the asset-sale character matches the government page and
+      the Tustex notice.
+  - id: tustex-stia-age-2009-03-27
+    title: "La STIA réunira ses actionnaires en AGE le 27 mars avec comme ordre du jour la cession des éléments d'actifs de la société"
+    publisher: "Tustex"
+    date: "2009-03-04"
+    url: https://www.tustex.com/actualites-economiques-assemblees-privatisation-opv/la-stia-reunira-ses-actionnaires-en-age-le-27
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Société Tunisienne d'Industrie Automobile (STIA) tiendra le vendredi
+      27 mars 2009 à 11H00, au siège social de la société, son Assemblée Générale
+      Extraordinaire avec à l'ordre du jour la cession des éléments d'actifs de la
+      société.
+    note: >-
+      Business-press notice of the extraordinary general meeting; supports the
+      asset-sale character of the 2009 privatisation.
+  - id: stb-rapport-annuel-2025
+    title: "Société Tunisienne de Banque, Rapport annuel 2025"
+    publisher: "Société Tunisienne de Banque (STB Bank)"
+    date: "2026-11-10"
+    url: https://www.stb.com.tn/wp-content/uploads/2026/11/STB-RAPPORT-FR-2025.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Sont exclus du périmètre de consolidation du groupe STB, 43 sociétés...
+      Les sociétés en liquidation ou en situation compromise : ... 11 STIA.
+    note: >-
+      Audited consolidated accounts for FY2025; the auditors' report is dated
+      14 April 2026. The list shows STB retains an equity interest in STIA; no
+      percentage is given.
+  - id: directinfo-stia-detention-2024-11-28
+    title: "Mandat de dépôt contre un ancien PDG de la Société tunisienne de fabrication de voitures"
+    publisher: "DirectInfo (Webmanagercenter)"
+    date: "2024-11-28"
+    url: https://directinfo.webmanagercenter.com/2024/11/28/mandat-de-depot-contre-un-ancien-pdg-de-la-societe-tunisienne-de-fabrication-de-voitures
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Le juge d'instruction près du tribunal de première instance de Sousse 1 a
+      émis, dans la soirée de mercredi, un mandat de dépôt contre un ancien PDG de
+      la Société tunisienne de fabrication de voitures à Sousse... selon les
+      informations rapportées par la radio Mosaïque FM.
+    note: >-
+      Relays Mosaique FM; no name, no court record. The company name differs from
+      STIA, but the court, date and radio source match the African Manager
+      account.
+
+events:
+  - id: ev-taysir-microfinance-cmf-visa-2026-12-07
+    date: "2026-12-07"
+    title_en: "Tunisia's financial market council visas the Taysir Microfinance offer note for the open-price offer, global placement and main-market admission"
+    title_fr: "Le CMF accorde le visa n° 26-1190 à la note d'opération de l'OPO, du placement global et de l'admission de Taysir Microfinance au marché principal"
+    title_ar: "هيئة السوق المالية تمنح التأشيرة عدد 26-1190 لمذكرة عمليات عرض تيسير للقروض الصغرى وإدراجها بالسوق الرئيسية"
+    category: economic
+    subcategory: capital-markets
+    location: [gov-tunis]
+    actors: []
+    institutions: [bvmt, tunisie-valeurs, taysir-microfinance]
+    causes: []
+    consequences: []
+    summary: >-
+      On Monday 7 December 2026 the Conseil du Marché Financier (CMF) granted
+      visa n° 26-1190 to the note d'opération for Taysir Microfinance's
+      open-price offer, global placement and admission to the main market of
+      the Tunis stock exchange. The regulator's Bulletin officiel n° 7753 of
+      Tuesday 8 December 2026 prints the decision in the annex it devotes to the
+      operation: the prospectus consists of "une note d'opération visée par le
+      CMF en date du 07 décembre 2026 sous le n°26-1190" and the document de
+      référence "Taysir Microfinance 2026-2" registered on 30 November 2026
+      under n° 26/006. The visaed note carries the same date in the CMF stamp on
+      its cover, "Visa N° 26/1190 du 07 DEC. 2026". The CMF posted the note on
+      its site under 8 December 2026 and the BVMT posted the same PDF, with its
+      own avis, the same day; the issuer's release is datelined "Tunis, le
+      07-12-2026" and was carried by Business News on 8 December at 22:16 and
+      by Kapitalis on 9 December. The 8 December dates are the publication of
+      the decision, not its date.
+
+      The operation the note sets out is a cession of existing shares, not a
+      capital increase. Horchani Finance, which held 2,629,880 of the 2,630,000
+      shares (99.9954 per cent of the TND 26.3 million capital), cedes 526,000
+      shares, 20 per cent of the capital, and would keep 2,103,880 shares
+      (79.9954 per cent). The offer is split: 368,200 shares (70 per cent of the
+      offer, 14 per cent of the capital) in a placement global reserved for
+      Tunisian or foreign institutional investors ordering at least TND
+      250,000, centralised at Tunisie Valeurs; 157,800 shares (30 per cent, 6
+      per cent) in an offre à prix ouvert centralised at the BVMT. Subscription
+      runs from 23 to 25 December 2026. The offer price is to be fixed on 25
+      December by book-building within an indicative range of 47.600 to 52.500
+      dinars a share, which puts the operation at TND 25,037,600 to 27,615,000
+      and the company at TND 125 million to 138 million on 2,630,000 shares. The
+      note's calendar has the result on 29 December, settlement on 30 December
+      and first trading on 31 December 2026, and the shares carry jouissance
+      from 1 January 2026.
+
+      The visa satisfies the first of the two conditions the BVMT attached to
+      definitive admission on 4 December: a note d'opération visaed by the CMF.
+      The second remains, proof that at least 10 per cent of the capital is held
+      by at least 200 shareholders on the day of admission. The note also
+      records the commitments given for the operation: a one-year liquidity
+      contract between Tunisie Valeurs and Horchani Finance for TND 2,000,000
+      and 42,150 shares; an undertaking by Horchani Finance to carry the offer
+      through and not to sell more than 5 per cent of its stake to the public
+      for two years without the CMF's authorisation; at least one board seat for
+      the holders of shares acquired in the OPO; and the ISIN TNAPZUDR4AU4,
+      assigned by Tunisie Clearing on 1 December 2026.
+
+      The BVMT event of 4 December 2026 recorded the agreement in principle and
+      noted that the CMF visa, the offer price and the subscription calendar
+      were still outstanding. This record supplies them; it does not replace
+      that event, and it does not itself admit the shares.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      This is a regulatory gate, not an admission. The CMF visas the prospectus
+      (the note d'opération with the registered document de référence), while
+      the definitive admission stays with the BVMT, conditional on the diffusion
+      test and, for the operation as planned, on the 20 per cent being placed;
+      a licence or an admission record would assert more than the decision does.
+      The grade is A because the number and the date come from the regulator's
+      own Bulletin officiel, extracted in full, and the visaed note is posted by
+      both the CMF and the BVMT as one identical PDF whose scanned cover carries
+      the CMF stamp. The press adds no fact the note does not carry: Business
+      News and Kapitalis reproduce the issuer's release, African Manager's
+      English edition rewrites it, and Challenges writes from the note while
+      L'Expert analyses the offer on the note's terms. The date needs stating
+      because three dates are in play: the decision is 7 December (Bulletin
+      officiel text and stamp, the issuer's dateline, Challenges and L'Expert),
+      the official publication is 8 December (Bulletin officiel n° 7753, the
+      CMF page entry and the BVMT avis), and press coverage runs from 8 December
+      evening to 9 December (Kapitalis, African Manager, L'Expert). Nothing read
+      says the visa was granted on 8 December. cmf has no institution record, so
+      the regulator is named in prose; Horchani Finance and its shareholders
+      Rached and Yasmine Horchani have no records either, and no id is invented.
+      bvmt, tunisie-valeurs, taysir-microfinance and gov-tunis exist.
+    falsifiable_by: >-
+      A CMF decision, correspondence or updated "Visas accordés par le CMF"
+      entry giving a different number or date would correct the record: that
+      list still ended at visa 26-1189 of 27 November 2026 when it was checked
+      on 9 December, so it is the Bulletin officiel and the stamp, not the list,
+      that carry 26-1190. The BVMT's definitive admission notice, the offer
+      result of 25 to 29 December, or an avis postponing the calendar would
+      confirm or refute the terms and the 31 December first trading. A note
+      d'opération reissued with another calendar, or evidence that the 526,000
+      shares include new shares, would refute the cession reading. A CMF
+      statement that the 7 December visa was withdrawn or replaced before the
+      offer opens would refute the record as a live authorisation.
+    sources:
+      - cmf-bo-7753-taysir-visa-2026-12-08
+      - cmf-note-operation-taysir-2026-12-08
+      - bvmt-avis-taysir-visa-2026-12-08
+      - challenges-taysir-opo-2026-12-08
+      - businessnews-taysir-visa-2026-12-08
+      - kapitalis-taysir-visa-2026-12-09
+      - africanmanager-en-taysir-visa-2026-12-09
+      - lexpert-taysir-visa-2026-12-09
+      - cmf-visas-capital-2026-12-09
+  - id: ev-stia-ago-convocation-2026-12-07
+    date: "2026-12-07"
+    title_en: >-
+      STIA liquidator convenes shareholders for a 16 December 2026 general meeting
+    title_fr: >-
+      Le liquidateur de la STIA convoque les actionnaires à une assemblée générale ordinaire le 16 décembre 2026
+    title_ar: >-
+      مصفي الشركة التونسية لصناعة السيارات يدعو المساهمين إلى جلسة عامة عادية يوم 16 ديسمبر 2026
+    category: economic
+    subcategory: corporate-governance
+    location:
+      - gov-tunis
+    documents:
+      - https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/convocations/avis_ago_stia.pdf
+      - https://www.cmf.tn/sites/default/files/pdfs/publications/bulletin-officiel/bo07122026.pdf
+    institutions:
+      - stia
+    summary: >-
+      On 7 December 2026 the Financial Market Council published in its Official
+      Bulletin (No. 7752) the liquidator's notice convening STIA shareholders to
+      an ordinary general meeting on Wednesday 16 December 2026 at 10:00, in the
+      conference room of the Banque Nationale Agricole on the ninth floor of the
+      EX BAD building in Tunis. The agenda covers the liquidator's report on the
+      financial statements for the period ended 7 March 2018 and for 8 March to
+      31 December 2018, the liquidation activity report for 2019, 2020 and
+      1 January to 15 November 2026, the statutory auditor's reports, approval of
+      the 2018, 2019 and 2020 accounts, discharge of the liquidator and directors,
+      the related-party agreements under article 200 of the commercial companies
+      code, renewal of the liquidator's mandate, and appointment of an auditor for
+      2021-2023. The draft resolutions put accumulated losses at TND
+      97,901,993.610 at end-2020: TND 96,796,580.800 carried into 2018, plus net
+      losses of TND 1,016,602.920 in 2018, TND 38,543.467 in 2019 and TND
+      50,266.423 in 2020. The mandate would run from 27 December 2026 to
+      26 December 2027, with 30 per cent of the gross retirement pension monthly
+      and a flat net travel allowance of about TND 500 a month. The draft states
+      that approval of the accounts would not waive proceedings against the
+      responsible parties. The meeting had not taken place when the notice was
+      published; African Manager reported the convocation on 9 December 2026.
+    confidence: A
+    basis: documented
+    falsifiable_by: >-
+      A cancellation or postponement of the 16 December 2026 meeting, a different
+      agenda or set of account figures in a later CMF notice, or a convocation
+      published on another date would correct the record.
+    sources:
+      - cmf-avis-ago-stia-2026-12-07
+      - cmf-bo-7752-2026-12-07
+      - africanmanager-stia-2026-12-09
+
+contracts:
+  - id: ctr-kairouan-roi-salman-hospital-2025
+    title_en: "Construction contract for the King Salman bin Abdulaziz University Hospital in Kairouan"
+    title_fr: "Contrat de construction de l'hôpital universitaire Roi Salman Ibn Abdelaziz à Kairouan"
+    title_ar: "عقد إنجاز المستشفى الجامعي الملك سلمان بن عبد العزيز بالقيروان"
+    institution: ministry-health
+    kind: construction
+    award:
+      value: "143986316.73"
+      currency: USD
+      year: 2025
+    financing:
+      type: grant-and-state-budget
+      lender: null
+    status: signed
+    start: "2026-01-19"
+    location: [gov-kairouan]
+    notes:
+      - >-
+        The construction contract was signed on 10 December 2025 at the Ministry
+        of Health between the ministry and the Saudi-Tunisian groupement of Al
+        Qasabi Contracting (Saudi Arabia) and Bouzguenda Frères (Tunisia), in the
+        presence of Saudi ambassador Abdulaziz Al-Saqr. Neither firm has an
+        institution record in the graph, so no id exists for either and `winner`
+        is left unset; a company record is keyed by an institution id and would
+        dangle, and no legal-form, capital or registry data was sourced, so none
+        is proposed. This is the 2025 relaunch; the SFD witnessed an earlier
+        construct-and-equip contract on 5 September 2024 that did not proceed.
+      - >-
+        The award value is USD 143,986,316.73 excluding medical equipment, the
+        figure Tunisie Telegraph reports from the ministry's project data at the
+        signing and the one on the site board. The term is 36 months / 1,095
+        days; the board dates commencement to 19 January 2026, which puts
+        contractual delivery in January 2029 on its arithmetic. The programme is
+        500 beds (expandable to 700), 16 operating rooms and about 70,000 m2
+        covered on a 14-hectare site. The equipment minister said in August 2026
+        that the firms had committed to shorten the term; a deputy expected
+        completion in mid-2028, while the health minister spoke of first
+        patients in 2029.
+      - >-
+        The project is financed by a USD 85 million Saudi grant through the
+        Saudi Fund for Development, unchanged from the 2017 agreement. The
+        contract exceeds the grant by about USD 59 million. At the signing,
+        Ferjani said the Tunisian state would cover the difference in project
+        cost; a later La Presse piece describes the financing as the SFD grant
+        completed by Tunisian funds and equipment credits. No financing
+        agreement, budget line or disbursement schedule for the gap was found.
+        The total project cost was put at 500 MTD by Ferjani at the December
+        2025 signing and at about 450 MTD by equipment minister Salah Zouari on
+        5 August 2026; both are total-project figures, not the contract value.
+      - >-
+        No tender notice, award decision, contract text or JORT publication was
+        found, so the award mechanism is not asserted and `procurement` is
+        omitted. The 10 December 2025 signing is corroborated by La Presse,
+        L'Economiste Maghrébin and SPA; the SFD's own release covers the earlier
+        5 September 2024 contract. The design-office attribution is unresolved:
+        the site board as read by African Manager names Dar Engineering, IDC and
+        Sotuprec, while Tunisie Telegraph's account of the December 2025
+        signing names SITE Tunisie as the design office. The record does not
+        pick one.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Ministry of Health project data at the 10 December 2025 signing, as
+      reported by Tunisie Telegraph and La Presse (5 August 2026); the site
+      board as read by African Manager (9 December 2026); financing statement by
+      Minister Mustapha Ferjani reported by La Presse (11 December 2025).
+    reasoning: >-
+      Confidence B: the 10 December 2025 signing, the Al Qasabi-Bouzguenda
+      groupement, the 36-month term and the 500-bed/16-theatre programme are
+      stated by several credible outlets, including the Saudi state news agency,
+      and are consistent with the SFD's record of the 2024 contract and the 2017
+      grant. The exact value of USD 143,986,316.73 is the Tunisian ministry's
+      figure as reproduced by Tunisie Telegraph at the signing and read from the
+      site board by African Manager; La Presse independently gives about USD
+      143.9m excluding equipment. No contract text, award notice or JORT
+      publication was retrieved, so the record is reported, not documented. The
+      USD 85m grant and the roughly USD 59m balance are treated as financing,
+      not as the award value; the state-funding statement is attributed to
+      Ferjani, and the Anadolu variant on the grant is recorded as an open
+      dispute.
+    falsifiable_by: >-
+      The signed contract, an award or JORT notice, or an SFD/ministry release
+      giving the contract value, parties and commencement would confirm or
+      correct the record. A different groupement, a contract value other than
+      USD 143,986,316.73, a commencement date other than 19 January 2026, or a
+      financing arrangement that does not leave the balance to the Tunisian
+      state would falsify the corresponding claims. A grant agreement or
+      disbursement record showing USD 144m would resolve the Anadolu variant in
+      its favour.
+    disputes:
+      - claim: >-
+          The Saudi grant for the hospital rose from USD 85m in 2017 to USD
+          144m at the December 2025 signing.
+        held_by: >-
+          Anadolu Agency (11 December 2025), quoting Health Minister Mustapha
+          Ferjani.
+        source: aa-roi-salman-2025-12-11
+        assessment: >-
+          SPA, the SFD and the 9 December 2026 site board keep the grant at USD
+          85m and put the construction contract at USD 143,986,316.73. The
+          Anadolu wording appears to conflate the contract value with the grant.
+          The record uses the official Saudi figure and leaves the discrepancy
+          open.
+        status: open
+    sources:
+      - africanmanager-roi-salman-2026-12-09
+      - lapresse-roi-salman-2025-12-11
+      - lapresse-bouzguenda-2025-12-20
+      - spa-roi-salman-2025-12-11
+      - sfd-roi-salman-2024-09-05
+      - tunisietelegraph-roi-salman-2025-12-10
+      - lapresse-roi-salman-2026-08-05
+      - mosaiquefm-zouari-2026-08-05
+      - leconomiste-roi-salman-2025-12-10
+      - aa-roi-salman-2025-12-11
+
+institutions:
+  - id: stia
+    name_en: "Société Tunisienne d'Industrie Automobile (STIA)"
+    name_fr: "Société tunisienne d'industrie automobile (STIA)"
+    name_ar: "الشركة التونسية لصناعة السيارات"
+    abbr: STIA
+    aliases:
+      - STIA
+      - Société Tunisienne d'Industrie Automobiles
+      - الشركة التونسية لصناعة السيارات
+    type: company
+    layer: economic
+    parent: null
+    active:
+      start: "1961-03-30"
+      end: ongoing
+    summary: >-
+      Tunisian vehicle assembler and bodybuilder, founded at Sousse on 30 March
+      1961. It assembled Renault, Citroën and Peugeot models and, after 1987,
+      concentrated on buses, coaches, trucks and other heavy vehicles in CKD. A
+      subsidiary of the Société Tunisienne de Banque, it was privatised by a sale
+      of assets in 2008-2009; the Mabrouk group's ICAR took over the operating
+      assets. The remaining legal entity is in liquidation, with accumulated
+      losses of TND 97.9 million at end-2020 and a shareholders' meeting convened
+      for 16 December 2026.
+    confidence: B
+    basis: reported
+    reasoning: >-
+      The institution is proposed to anchor the company record and the
+      convocation event; no institution record existed for STIA at the time of
+      writing. The record is graded B, not A, because no RCC/CIN extract or JORT
+      founding text was found; the founding date, legal form and privatisation
+      rest on concordant secondary sources and on the government privatisation
+      page.
+    falsifiable_by: >-
+      A BRCT/RNE extract or the 1961 JORT founding text would settle the
+      registration and legal form. The 27 March 2009 EGM minutes or the 2008-2009
+      sale agreement would settle the asset-transfer terms. A shareholder
+      register or STB's participation schedule would settle the residual
+      State/STB stake.
+    notes:
+      - >-
+        Proposed to anchor the company record and the 7 December 2026 event. The
+        id `stia` is new; the institution and the company record are the same
+        legal entity.
+      - >-
+        The company is the liquidating legal entity, not the ICAR operating
+        business. The 2009 transaction is described as a sale of assets. ICAR has
+        no institution id, and no ownership edge to the Mabrouk group is
+        proposed.
+      - >-
+        RCC/CIN, registration date and capital at a balance-sheet date are not
+        documented in a primary source read here; the company record leaves them
+        out rather than guessing.
+    sources:
+      - cmf-avis-ago-stia-2026-12-07
+      - cmf-bo-7752-2026-12-07
+      - cmf-liste-ape-2026-11-18
+      - pm-tunisie-privatisation-stia
+      - wikipedia-fr-stia
+      - africanmanager-stia-2026-12-09
+      - leaders-stia-mabrouk-2008-12-19
+      - leconomiste-stia-liquidation-2025-12-26
+      - tustex-stia-age-2009-03-27
+      - stb-rapport-annuel-2025
+
+companies:
+  - id: stia
+    legal_name_fr: "Société tunisienne d'industrie automobile (STIA)"
+    legal_name_ar: "الشركة التونسية لصناعة السيارات"
+    legal_form: "SA (société anonyme)"
+    status: liquidated
+    founded: "1961-03-30"
+    state_owned: false
+    activities:
+      - automotive assembly
+      - bus and coach bodybuilding
+      - industrial vehicles
+    confidence: B
+    basis: reported
+    reasoning: >-
+      The record is compiled from the CMF's liquidation notices, the government
+      privatisation page, and concordant press and encyclopedia accounts. It is
+      graded B, not A, because no RCC/CIN extract, JORT founding text or
+      balance-sheet capital figure was found. `state_owned: false` follows the
+      privatisation of the operating business; STB's 2025 consolidated accounts
+      still list STIA among its non-consolidated equity investments in
+      liquidation, so the shareholder register remains open.
+    falsifiable_by: >-
+      A BRCT/RNE extract, the 1961 JORT founding text, the 27 March 2009 EGM
+      minutes or the 2008-2009 sale agreement would settle the registration,
+      capital and asset-transfer terms. A shareholder register or STB's
+      participation schedule would settle the residual State/STB stake. A court
+      record would establish the 27 November 2024 detention.
+    disputes:
+      - claim: >-
+          The liquidating STIA entity is privately owned after the 2008-2009
+          privatisation.
+        held_by: >-
+          Wikipedia FR and African Manager describe STIA as privatised and sold
+          to the Mabrouk group through ICAR.
+        source: wikipedia-fr-stia
+        assessment: >-
+          The government page and the 4 March 2009 Tustex notice describe a sale
+          of assets, not a sale of shares. STB's audited 2025 consolidated
+          accounts still list STIA among its non-consolidated equity investments
+          in liquidation, and STB's report describes GEVE, a 50/50 STB-BNA
+          company created to hold and resell STIA assets. The State/STB
+          percentage in STIA is not documented. `state_owned: false` is retained
+          as the privatisation narrative's value, not as a settled fact.
+        status: open
+    notes:
+      - >-
+        Identity and registry gap. Société anonyme, registered office Avenue Taha
+        Hussein, 4000 Sousse; the CMF public-offering list gives Rue Taha Houcine,
+        Khezama Est, 4000 Sousse. The CMF notice and the 7 December 2026
+        convocation both describe the company as "en liquidation". No RCC/CIN
+        number, registration date or capital fixed in a primary document was
+        found: the `registration` and `cin` fields are omitted, not guessed, and
+        a BRCT/RNE extract remains to be requested.
+      - >-
+        Founding and activity. Founded at Sousse on 30 March 1961 (Wikipedia FR;
+        African Manager; Leaders, 19 December 2008). It assembled Renault 4 from
+        January 1964, Citroën 2CV and 3CV from 1972 and Renault and Peugeot
+        models; from 1987 it stopped passenger cars and light vans and
+        concentrated on buses, coaches, trucks and other heavy vehicles in CKD.
+        Leaders (19 December 2008) gives a capital of TND 20 million, presented
+        as current at that date; no balance-sheet date was found, so the capital
+        is kept in this note as a reported figure, not as a structured field.
+      - >-
+        Privatisation and the 2009 asset sale. The state launched privatisation
+        in 2006. The CAREPP decided on 25 November 2008 to privatise STIA by sale
+        of assets by tender to Société Le Moteur (pm.gov.tn). Wikipedia FR and
+        African Manager say the Mabrouk group, through ICAR, took over all assets
+        and activity in February 2009; Leaders reported on 19 December 2008 that
+        Mabrouk was the sole second-round bidder for 99.99 per cent of STIA.
+        Tustex (4 March 2009) announces an extraordinary general meeting for
+        27 March 2009 with the sale of the company's assets on the agenda, and
+        L'Économiste (26 December 2025) describes the 2009 transfer of operating
+        assets to ICAR, including premises, stocks and goodwill, at more than
+        TND 31 million. The sources therefore describe an asset sale, not a
+        documented transfer of the liquidating entity's shares. Price estimates
+        differ (TND 4.5 million in February 2008, about TND 20 million in
+        December 2008, more than TND 31 million in 2025), so no price is
+        recorded.
+      - >-
+        Liquidation and residual ownership. The CMF lists STIA as "en
+        liquidation" and published its 2012-2017 accounts for approval at
+        ordinary general meetings in January and December 2025. L'Économiste
+        places the start of the anticipated dissolution in March 2018; the CMF
+        convocation's first accounting period ends on 7 March 2018, with the next
+        running from 8 March 2018, consistent with a March 2018 dissolution, but
+        the extraordinary general meeting date is not stated in the sources
+        read. STB's audited consolidated accounts for 2025 list STIA among the
+        companies excluded from the consolidation scope as being in liquidation
+        or a compromised situation, so STB appears to retain an equity interest
+        in the shell; the percentage is not stated. The same report describes
+        GEVE, a company owned 50/50 by STB and BNA, created to hold and resell
+        STIA assets. `state_owned: false` describes the privatised operating
+        business, not a documented absence of a residual State/STB stake in the
+        liquidating entity; the point is recorded as an open dispute on this
+        record.
+      - >-
+        Detention lead, not a record. On 27 November 2024 an investigating judge
+        at the Sousse 1 court placed a former STIA chief executive under a
+        detention warrant on suspicion of financial and administrative corruption,
+        according to Mosaique FM as relayed by DirectInfo (28 November 2024) and
+        African Manager (9 December 2026). No name, court record or person id
+        exists in the graph. DirectInfo calls the company "Société tunisienne de
+        fabrication de voitures", while African Manager calls it STIA, and both
+        cite the same court, date and radio source. The draft resolutions do not
+        say whether the detained former chief executive is the manager blamed for
+        the accounting delay.
+      - >-
+        The 16 December 2026 meeting is a future scheduled act, not a completed
+        one. The convocation itself is the dated act recorded in the event
+        candidate. The liquidator's name, the successor auditor's name and the
+        measures the liquidator is asked to take are left blank in the draft
+        resolutions.
+    sources:
+      - cmf-avis-ago-stia-2026-12-07
+      - cmf-bo-7752-2026-12-07
+      - cmf-liste-ape-2026-11-18
+      - pm-tunisie-privatisation-stia
+      - wikipedia-fr-stia
+      - africanmanager-stia-2026-12-09
+      - leaders-stia-mabrouk-2008-12-19
+      - leconomiste-stia-liquidation-2025-12-26
+      - tustex-stia-age-2009-03-27
+      - stb-rapport-annuel-2025
+      - directinfo-stia-detention-2024-11-28
+
+flags:
+  - kind: flag
+    id: ev-germany-tunisia-75m-commitment-2026-11-18
+    note: >-
+      SPLIT SUPPLIED. The canonical event says no source read supplies a split
+      of the EUR 75m between projects or instruments. African Manager (9
+      December 2026, 08:08Z), citing an Express FM "Eco Mag" interview of 8
+      December with the KfW resident representative in Tunisia and the director
+      general of AHK Tunisia, reports that EUR 51m is financial cooperation
+      through KfW and EUR 24m technical cooperation, for water, energy and SME
+      support. Proposed addition after the sentence on the missing split: "On
+      8 December 2026 the KfW resident representative and the AHK Tunisia
+      director general said on Express FM that EUR 51m of the envelope is
+      financial cooperation through KfW and EUR 24m technical cooperation, for
+      water, energy and SME support, as carried by African Manager on
+      9 December." The rest of the summary stands; the split is the
+      interviewees' account, not a signed instrument.
+    sources:
+      - africanmanager-germany-75m-split-2026-12-09
+  - kind: flag
+    id: taysir-microfinance
+    note: >-
+      STALE LISTING NOTE, for a data editor. The company record's listing note
+      closes the listing paragraph with "note d'opération visée par le CMF
+      encore requise", and its capital note says the BVMT avis did not say
+      whether the 526,000 shares are new or existing ("le point n'est pas
+      tranché ici"). Both points are now settled. The CMF visaed the note
+      d'opération on 7 December 2026 under n° 26-1190 (Bulletin officiel n° 7753
+      of 8 December 2026), and the note records the 526,000 shares as existing
+      shares ceded by Horchani Finance, which falls from 2,629,880 shares
+      (99.9954 per cent) to 2,103,880 (79.9954 per cent) with the capital
+      unchanged at 26,300,000 dinars in 2,630,000 shares. Proposed action:
+      replace that sentence with the visa number and date and the cession, add
+      the 368,200 placement global / 157,800 OPO split, and close the "point
+      non tranché" sentence in the capital note. No other field changes; the
+      record's constitution, capital and financial figures are untouched.
+    sources:
+      - cmf-bo-7753-taysir-visa-2026-12-08
+      - cmf-note-operation-taysir-2026-12-08
+
+notes:
+  - >-
+    Window and state file. The sweep covers 70 feed items dated after
+    2026-12-08T14:01:19Z, the newest item of the 2026-12-08 run, through
+    2026-12-09T13:53:44Z, the newest item after today's fetch: African Manager
+    57, Kapitalis 11, Nawaat 2. The 2026-12-08 run is at needs-approval, not
+    merged, so the window starts from its newest item rather than from a merged
+    sweep. The inherited `.opencode/state/last-run.json` was the stale
+    2026-12-02 file; novelty is computed from item timestamps and the state file
+    is rewritten. `npm run data` reloads `feed/feed.json` from `origin/feed`, so
+    the window was counted and the item list saved before the first data run;
+    after the reload the archive ended at 2026-12-08T20:21:55Z and today's fetch
+    additions were gone. The 12-08 report closed after 14:00Z on 8 December, so
+    the items from 14:06Z on 8 December are screened here.
+
+  - >-
+    Taysir visa and the canonical 4 December event. The CMF notice is a primary
+    record: visa 26-1190 of 7 December 2026. The canonical event
+    `ev-taysir-microfinance-bvmt-listing-approval-2026-12-04` and the company
+    record `taysir-microfinance` both said the note d'opération visaed by the
+    CMF was still required. At merge, update those two records to record the
+    visa and keep the 4 December event as the exchange's agreement in principle;
+    the new 7 December event is the visa, not a second 4 December event. The
+    offer opens on 23 December and the indicative first trading day is
+    31 December, both after the cutoff.
+
+  - >-
+    Kairouan hospital contract caveats. The 10 December 2025 signing, the
+    Al Qasabi Contracting and Bouzguenda Frères groupement, the 36-month term and
+    the 500-bed, 16-theatre programme are stated by La Presse, L'Économiste
+    Maghrébin, Tunisie Telegraph, the Saudi Press Agency, Anadolu and African
+    Manager. The exact USD 143,986,316.73 is the ministry figure reproduced at
+    the signing and the site-board figure read by African Manager; La Presse
+    gives about USD 143.9m excluding equipment. No contract text, award notice,
+    JORT publication or SFD release for the 10 December 2025 contract was found.
+    The USD 85m SFD grant is unchanged from 2017; Ferjani said the Tunisian state
+    would cover the difference, and a later La Presse piece describes Tunisian
+    funds and equipment credits. Anadolu's variant that the grant rose to
+    USD 144m is recorded as an open dispute, not adopted. The design-office
+    attribution is unresolved: the site board names Dar Engineering, IDC and
+    Sotuprec; Tunisie Telegraph names SITE Tunisie. Neither winning firm has an
+    institution record, so `winner` is left unset.
+
+  - >-
+    STIA company and convocation. The JORT annonces légales n° 140 of
+    13 November 2026, page 3389, reference 2026R03250SANB3, is the primary record
+    for the 16 December 2026 ordinary general meeting at the Banque Nationale
+    Agricole in Tunis, the agenda on the 2018-2020 accounts, the liquidator's
+    mandate renewal and the unique identifier 0002584X. African Manager adds the
+    97.9 MTND accumulated losses at end-2020, the liquidator's pay and the
+    27 November 2024 detention of a former CEO (Mosaique FM). Managers adds the
+    2025 AGM on the 2015-2017 accounts and negative equity of 37.662 MTND at the
+    last published accounts. The 2008 privatisation is recorded as disputed in
+    the record notes: the Presidency of the Government page says CAREPP decided
+    on 25 November 2008 to sell assets to the company Le Moteur, while La Presse
+    (via Tustex, February 2008) names the Mabrouk group at about 4.5 MTND and
+    Managers describes the cession to UCAR du Groupe Le Moteur. No RCC extract or
+    registry number was found; the unique identifier is kept in the notes rather
+    than forced into `registration`.
+
+  - >-
+    Finance bill state and JORT 117. No unified text, committee report, second
+    joint plenary, adoption, transmission to the president or promulgation was
+    reported by 13:53Z on 9 December; Tunisie Numérique's 13:53Z piece says the
+    joint committee was still examining the remaining disagreements, and a check
+    to about 15:35Z found nothing later. The article 78 deadline is 10 December;
+    a second plenary could still sit after this window and the file does not
+    assert whether it did. JORT 117 of 8 December is out: the Arabic index gives
+    39 pages and 51 texts, the French index 37 pages and 49 texts; both list only
+    decrees and arrêtés, plus the ISIE board minutes of 2 December 2026 (decision
+    16/2026) on the regional-council rotation. There is no law, no finance law,
+    no promulgation decree, no ratification and no concession. The ARP
+    legislative file still classes bill 2026/063 as before the plenary; its
+    newest meeting is 8084 of 6 December and the blog's newest sitting summary is
+    2 December. The 2026-12-08 run already proposes the joint committee's
+    first-meeting event (`ev-arp-cnrd-plf-2027-joint-committee-first-meeting-2026-12-07`);
+    this run does not repeat it. The new sources add only the 8 December
+    continuation and the 9 December "still examining" status, which should be
+    kept as a note on that event when it is merged, not as a second event.
+
+  - >-
+    Germany EUR 75m split. African Manager (9 December 2026, 08:08Z), from an
+    Express FM interview of 8 December with the KfW resident representative and
+    the AHK Tunisia director general, gives EUR 51m financial cooperation through
+    KfW and EUR 24m technical cooperation. The canonical event
+    `ev-germany-tunisia-75m-commitment-2026-11-18` says no source read supplied a
+    split. The flag proposes a sentence for that event; no second event is
+    written.
+
+  - >-
+    Gabès/Roullier. Nawaat's 9 December feature covers the 5 December mise en
+    demeure already recorded as
+    `ev-gabes-roullier-vigilance-notice-2026-12-05`. It adds the parent company
+    Compagnie financière et de participations Roullier (CFPR), the lawyers
+    Brahim Belghith and Emmanuel Daoud, the three-month deadline around March
+    2027 and the French duty-of-vigilance basis. Supporting source and note, no
+    second event.
+
+  - >-
+    Abir Moussi. Kapitalis (8 December 2026, 19:06Z) reports that her lawyer
+    Naoufel Bouden raised alarm about her health after a prison visit that day,
+    and that she has observed a hunger strike since 25 November 2026. No defence
+    committee communiqué was published by the close and the report is single
+    outlet; a note, not a record. If the defence committee publishes, a C event
+    dated to its statement would be the shape.
+
+  - >-
+    Denmark state visit. African Manager (8 December 2026, 19:11Z), from a
+    Presidency communiqué, announces King Frederik X's official visit on 9 and
+    10 December 2026. No agreement or instrument was reported by the close; a
+    note, and the visit is worth checking for signed instruments in the next run.
+
+  - >-
+    Young doctors' strike. African Manager (9 December 2026, 08:53Z) reports the
+    Organisation tunisienne des jeunes médecins' préavis for a national strike on
+    21 and 22 December 2026 over residency posts, the DFMS suspension and the
+    15 May 2025 agreement. The organisation has no institution record; a note,
+    not a record.
+
+  - >-
+    A2 motorway. African Manager (9 December 2026, 07:54Z): equipment minister
+    Salah Zouari pressed the eight Tunis-Jelma lots to catch up. The 186 km
+    motorway, its eight lots, the roughly 1.7bn DT works figure and the
+    Tunisie Autoroutes concession are already canonical; a note.
+
+  - >-
+    STEG bills. African Manager (9 December 2026, 09:46Z): instalment plans, SMS
+    notices and a monthly payment service; the 2025 exceptional seven-year
+    rescheduling recovered 30-35 per cent of receivables, about 800 MTND. A
+    corporate operations note, below the power bar.
+
+  - >-
+    Customs seizures. African Manager (9 December 2026, 11:50Z): more than
+    539 MTND of seizures in a customs sweep. The 12-08 run noted a 63 MTND
+    figure; this is a different, cumulative figure. Note.
+
+  - >-
+    Porte de l'Afrique and ZLECAf. African Manager (9 December 2026, 12:26Z):
+    Bochra Lajmi, director of African cooperation at the Trade Ministry, says
+    Tunisia now serves 15 African destinations and reaffirms the Porte de
+    l'Afrique project; logistics and payments remain the obstacles. Policy talk,
+    no dated act; note.
+
+  - >-
+    Also noted or dropped as below the record bar: the tuniso-African B2B
+    meetings and Samir Abid's Africa strategy, Mourali's two infrastructure
+    openings, Bilaudo's Canadian investment pitch, the Nawaat interview on the
+    finance law, the AFI smart and green industrial zones, the agritourism and
+    regional-development items, the Siliana dam fill rate, the Gabès church
+    works, the Djerba hotel-waste methanisation unit, the Zaghouan civil
+    protection centre, the Kef project finance event, the Tunis aviation
+    strategy call and the Tunisian ambassador's EU industrial-equivalence
+    meeting. Sport, Israeli, Iranian, Moroccan, Algerian, French,
+    Canadian-recruitment, weather, culture, crime and accident items are out of
+    scope.
+
+  - >-
+    Research children. Four children ran with the dt-research brief, one topic
+    each, writing only their own file: `research-0140-taysir-cmf.yaml`,
+    `research-0140-roi-salman.yaml`, `research-0140-stia.yaml` and
+    `research-0140-finance-law.yaml`. The taysir, roi-salman and stia results are
+    folded into this file. The finance-law result is kept as the notes above
+    because its event duplicates the 2026-12-08 candidate. All children were
+    told to check cited ids; no dangling id was reported.
