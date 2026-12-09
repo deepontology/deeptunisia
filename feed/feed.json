@@ -3,6 +3,86 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:4c94d37acb7298a2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunis | Campagne gratuite de vaccination antirabique à Bab Souika",
+      "link": "https://kapitalis.com/tunisie/2026/12/08/tunis-campagne-gratuite-de-vaccination-antirabique-a-bab-souika/",
+      "published": "2026-12-08T20:21:55Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:47e161985b6a3a5d",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "CTN | Changement d’horaire sur la ligne Tunis-Marseille ce jeudi 10 décembre",
+      "link": "https://kapitalis.com/tunisie/2026/12/08/ctn-changement-dhoraire-sur-la-ligne-tunis-marseille-ce-jeudi-10-decembre/",
+      "published": "2026-12-08T20:03:50Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:0af018e305fc707b",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Dette extérieure : la Tunisie a honore ses engagements malgré l’ absence de programme avec le FMI",
+      "link": "https://africanmanager.com/dette-exterieure-la-tunisie-a-honore-ses-engagements-malgre-l-absence-de-programme-avec-le-fmi/",
+      "published": "2026-12-08T19:18:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a9a7d54d274babe0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le TUNINDEX clôture la séance en baisse de 0,32 %",
+      "link": "https://africanmanager.com/le-tunindex-cloture-la-seance-en-baisse-de-032/",
+      "published": "2026-12-08T19:13:21Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:1aa384d701e3d0e9",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le roi du Danemark en visite officielle en Tunisie les 9 et 10 décembre",
+      "link": "https://africanmanager.com/le-roi-du-danemark-en-visite-officielle-en-tunisie-les-9-et-10-decembre/",
+      "published": "2026-12-08T19:11:35Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:873d586b1acb4de8",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "SFBT lâche du terrain, Amen Bank glisse et Biat s’effrite",
+      "link": "https://africanmanager.com/sfbt-lache-du-terrain-amen-bank-glisse-et-biat-seffrite/",
+      "published": "2026-12-08T19:07:58Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:4da3294f40cbac08",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Me Bouden alerte sur l’état de santé d’Abir Moussi après une visite en prison",
+      "link": "https://kapitalis.com/tunisie/2026/12/08/me-bouden-alerte-sur-letat-de-sante-dabir-moussi-apres-une-visite-en-prison/",
+      "published": "2026-12-08T19:06:04Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:nawaat:fafd7095a9d2f47a",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "قانون المالية سيعمّق الأزمة الاقتصادية، حوار مع حسام الحامي",
+      "link": "https://nawaat.org/2026/12/08/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%b3%d9%8a%d8%b9%d9%85%d9%91%d9%82-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/",
+      "published": "2026-12-08T18:32:05Z",
+      "lang": "ar",
+      "author": "Najla Ben Salah"
+    },
+    {
       "id": "feed:african-manager:1ea97432e1bdd304",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11918,86 +11998,6 @@
       "title": "Kaabia presse l’achèvement du projet d’eau potable",
       "link": "https://africanmanager.com/le-kef-le-gouverneur-presse-lachevement-du-projet-deau-potable/",
       "published": "2026-11-19T07:57:16Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:e7e40ff6465f30dc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Décarbonation : Le guide du PNUD aux entreprises",
-      "link": "https://africanmanager.com/decarbonation-un-guide-du-pnud-pour-accompagner-les-entreprises-tunisiennes-dans-leur-transition/",
-      "published": "2026-11-19T07:55:19Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:8fd861dabbf3bacf",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Xi, Trump et Poutine réunis pour un sommet inédit face à des crises multiples",
-      "link": "https://africanmanager.com/xi-trump-et-poutine-reunis-pour-un-sommet-inedit-face-a-des-crises-multiples/",
-      "published": "2026-11-19T07:55:12Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:5711f6fc04f2093f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les Houthis ciblent un site dans la région de Jizan, la base aérienne de Khamis Mushait",
-      "link": "https://africanmanager.com/les-houthis-ciblent-un-site-dans-la-region-de-jizan-la-base-aerienne-de-khamis-mushait/",
-      "published": "2026-11-19T07:45:52Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ca6e173b00218e5a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Hakeem Jeffries en passe de devenir le premier président noir de la Chambre américaine des représentants",
-      "link": "https://africanmanager.com/hakeem-jeffries-en-passe-de-devenir-le-premier-president-noir-de-la-chambre-americaine-des-representants/",
-      "published": "2026-11-19T07:45:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:2d41894e7c52e50e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le chef de la sécurité intérieure américaine rejette le rapport sur la « bombe sale » iranienne",
-      "link": "https://africanmanager.com/le-chef-de-la-securite-interieure-americaine-rejette-le-rapport-sur-la-bombe-sale-iranienne/",
-      "published": "2026-11-19T07:44:14Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:83b24b42f995dcad",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les assurances pour le détroit d’Ormuz atteignent 64 millions de dollars",
-      "link": "https://africanmanager.com/les-assurances-pour-le-detroit-dormuz-atteignent-64-millions-de-dollars/",
-      "published": "2026-11-19T07:43:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3743fb1588c675e6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des pétroliers en feu pour après avoir ignoré les avertissements",
-      "link": "https://africanmanager.com/des-petroliers-en-feu-pour-apres-avoir-ignore-les-avertissements/",
-      "published": "2026-11-19T07:42:27Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a801440e64281b82",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Recrudescence des attaques contre les Palestiniens plus d’un an après le cessez-le-feu",
-      "link": "https://africanmanager.com/recrudescence-des-attaques-contre-les-palestiniens-plus-dun-an-apres-le-cessez-le-feu/",
-      "published": "2026-11-19T07:40:42Z",
       "lang": "fr",
       "author": "African Manager"
     }
