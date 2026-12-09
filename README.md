@@ -37,14 +37,13 @@ npm run audit:probes  # reproduce the external code review's compiler probes
 
 The atlas itself needs no server, no database, no API and no accounts — the
 static site ships as files. The discussion layer (Agora) is separate: a
-community API with a D1 database and pseudonymous identity, **closed in
-production by a server-enforced mode**. `COMMUNITY_MODE=off` in `wrangler.toml`
-makes every Agora `/api/*` route answer the same 404 before it touches the database
-(research routes under `/api/studies/` have their own closed-by-default gate);
-the interface only reports that state and cannot open it. `npm start` runs both
-halves of the dev loop as `beta` so the Agora tab is reachable during
-development; a reader on deeptunisia.org never touches it. The mode contract is
-`docs/agora-deployment.md`.
+community API with a D1 database and pseudonymous identity, **governed in
+production by a server-enforced mode**. `COMMUNITY_MODE=beta` in `wrangler.toml`
+serves the signed Agora API (research routes under `/api/studies/` have their
+own closed-by-default gate); the interface only reports that state and cannot
+open it, and the production build is compiled with the matching client
+mode set to `beta`. `npm start` runs both halves of the dev loop as
+`beta` too. The mode contract is `docs/agora-deployment.md`.
 
 The complete graph is <!--stat:graphKB-->16080<!--/stat--> KB as the internal
 bundle, and the public exports (dataset, CSVs, geographic layers, changelog)

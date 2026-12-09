@@ -22,6 +22,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KINDS, INDEXING, SITE_URL, PAGES_DIR, type RecordKind } from './records/config.ts';
 import { renderRecord, type Rec, type World } from './records/page.ts';
+import { parseRegisterJsonl, verifyRegisterChain, buildCorrectionsIndex } from 'deepepisteme/agora';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -94,7 +95,28 @@ function add(map: Map<string, Rec[]>, key: string, value: Rec) {
 	else map.set(key, [value]);
 }
 
+/*
+ * The corrections register, when it exists. Absent or empty is a normal
+ * state (no proposal has been applied yet) and every page then renders
+ * without a Corrections section. A register that exists must verify: a
+ * broken hash chain stops the build rather than publishing a history that
+ * does not recompute. The register lives in ledger/, outside data/, so
+ * reading it here never moves the dataset hash.
+ */
+const LEDGER = join(ROOT, 'ledger', 'corrections.jsonl');
+let correctionsIndex: ReturnType<typeof buildCorrectionsIndex> = new Map();
+if (existsSync(LEDGER)) {
+	const text = readFileSync(LEDGER, 'utf8');
+	if (text.trim()) {
+		const lines = parseRegisterJsonl(text);
+		const check = verifyRegisterChain(lines);
+		if (!check.ok) fail(`ledger/corrections.jsonl does not verify: ${check.errors.join('; ')}`);
+		correctionsIndex = buildCorrectionsIndex(lines);
+	}
+}
+
 const world: World = {
+	corrections: correctionsIndex,
 	people: new Map(data.people.map((r) => [r.id, r])),
 	institutions: new Map(data.institutions.map((r) => [r.id, r])),
 	events: new Map(data.events.map((r) => [r.id, r])),

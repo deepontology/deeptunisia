@@ -29,7 +29,7 @@ interface WorkerEnv {
 	MODERATORS?: string;
 	/**
 	 * The enforced community mode, a plain Worker variable in wrangler.toml.
-	 * Absent or unrecognised resolves to `off`. Production v0.1.3 runs `off`.
+	 * Absent or unrecognised resolves to `off`. Production runs `beta`.
 	 */
 	COMMUNITY_MODE?: string;
 	/** Static assets binding — the built atlas. */

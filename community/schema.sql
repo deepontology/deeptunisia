@@ -38,7 +38,8 @@ CREATE TABLE IF NOT EXISTS identities (
   reports_rejected  INTEGER NOT NULL DEFAULT 0,
   prs_accepted      INTEGER NOT NULL DEFAULT 0,
   banned_at         INTEGER,
-  banned_reason     TEXT
+  banned_reason     TEXT,
+  banned            INTEGER NOT NULL DEFAULT 0
 );
 
 -- Replay guard. A signature over a body can be replayed by anyone who saw it, so an
@@ -206,6 +207,14 @@ CREATE TABLE IF NOT EXISTS prs (
   reason        TEXT NOT NULL,
   status        TEXT NOT NULL DEFAULT 'pending'
                 CHECK (status IN ('pending','under-review','needs-evidence','accepted','rejected','superseded','withdrawn','applied')),
+  -- Typed intent and source-tier conflict, from deepepisteme/agora. Legacy
+  -- stored statuses above map onto the shared 14-state machine in api.ts
+  -- (pending is open, needs-evidence is needs-source); the conflict outcome
+  -- is supersede or dispute, recorded so a reviewer sees it before deciding.
+  intent          TEXT,
+  proposed_tier   INTEGER,
+  existing_tier   INTEGER,
+  source_conflict TEXT,
   -- Set when the operator has actually written it into the YAML and committed.
   applied_at    INTEGER,
   applied_sha   TEXT,

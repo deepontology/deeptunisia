@@ -18,8 +18,8 @@
  *   beta                           → the live client
  *
  * `npm start` sets VITE_COMMUNITY_MODE=beta for the dev loop alongside the local
- * server's COMMUNITY_MODE, so the two halves of development agree. A production
- * build is given neither unless it deliberately wants them, and
+ * server's COMMUNITY_MODE, so the two halves of development agree. The
+ * production build sets VITE_COMMUNITY_MODE=beta to match wrangler.toml, and
  * scripts/verify-deploy.cjs fails a deployment whose client mode and server mode
  * disagree — that mismatch is the defect this arrangement exists to prevent.
  *

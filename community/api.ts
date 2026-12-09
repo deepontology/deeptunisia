@@ -35,7 +35,14 @@ import {
 import { bucketKey, consume, RateLimitError, type Bucket, type BucketStore } from './ratelimit.ts';
 import { rank, reportPressure, type Sort } from './ranking.ts';
 import { checkHoneypot, checkInterval, checkLinkCount, countLinks, isDuplicate, AbuseError } from './abuse.ts';
-import { isPublicRead, modeUnavailable, type CommunityMode } from './mode.ts';
+import { isPublicRead, modeAllows, modeUnavailable, type CommunityMode } from './mode.ts';
+import {
+	assertReviewerNotAuthor,
+	canTransition,
+	classifySourceConflict,
+	ProposalIntent,
+	type ProposalStatusValue
+} from 'deepepisteme/agora';
 import {
 	PUBLIC_FIELDS,
 	REQUIRED_FIELDS,
@@ -173,6 +180,56 @@ class ApiError extends Error {
 	}
 }
 
+/**
+ * Legacy stored proposal statuses, mapped onto the shared 14-state machine
+ * in deepepisteme/agora. The stored vocabulary stays as it is (a live D1
+ * CHECK constraint cannot be rewritten additively), so `pending` reads as
+ * `open`, `under-review` reads as `open` and `needs-evidence` reads as
+ * `needs-source`; every other stored value is already a shared state.
+ * Responses keep the stored words, so existing readers see no change.
+ */
+const LEGACY_TO_ENGINE: Record<string, ProposalStatusValue> = {
+	pending: 'open',
+	'under-review': 'open',
+	'needs-evidence': 'needs-source',
+	'needs-source': 'needs-source',
+	accepted: 'accepted',
+	rejected: 'rejected',
+	withdrawn: 'withdrawn',
+	applied: 'applied',
+	superseded: 'superseded',
+	disputed: 'disputed',
+	submitted: 'submitted',
+	screened: 'screened',
+	declined: 'declined',
+	lapsed: 'lapsed',
+	open: 'open',
+	stale: 'stale',
+	closed: 'closed'
+};
+
+function engineStatus(stored: unknown): ProposalStatusValue {
+	return LEGACY_TO_ENGINE[String(stored ?? '')] ?? 'closed';
+}
+
+/**
+ * Refuse an illegal proposal transition with 409, consulting the shared
+ * machine. A stay in place is allowed only for the two non-terminal holding
+ * states (asking for evidence again, or keeping a proposal under review);
+ * terminal states have no outgoing transitions, so withdrawn -> accepted
+ * and applied -> anything are refused. One legacy reopen is preserved: an
+ * accepted proposal whose application failed the build gate returns to
+ * needs-evidence, which is the path scripts/apply-proposals.ts drives.
+ */
+function requireTransition(fromStored: unknown, to: ProposalStatusValue): void {
+	const from = engineStatus(fromStored);
+	if (from === to && (to === 'open' || to === 'needs-source')) return;
+	if (from === 'accepted' && to === 'needs-source') return;
+	if (!canTransition(from, to)) {
+		throw new ApiError(`invalid proposal transition: ${String(fromStored)} -> ${to}`, 409);
+	}
+}
+
 const json = (body: unknown, status = 200) =>
 	new Response(JSON.stringify(body), {
 		status,
@@ -305,7 +362,7 @@ async function authenticate(env: Env, request: Request, action: SignedAction, no
 		identity.trust_level = earned;
 	}
 
-	if (identity.banned_at) throw new ApiError('this identity is banned', 403);
+	if (identity.banned_at || identity.banned) throw new ApiError('this identity is banned', 403);
 	return identity;
 }
 
@@ -395,6 +452,10 @@ async function expandPr(db: Db, pr: any) {
 		updated_at: pr.updated_at,
 		applied_at: pr.applied_at,
 		applied_sha: pr.applied_sha,
+		intent: pr.intent ?? null,
+		proposed_tier: pr.proposed_tier ?? null,
+		existing_tier: pr.existing_tier ?? null,
+		source_conflict: pr.source_conflict ?? null,
 		from_thread: pr.from_thread,
 		author: await publicAuthor(db, pr.created_by, {
 			name: pr.author_name,
@@ -467,7 +528,7 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 		 * else with the same response.
 		 */
 		const mode = env.mode ?? 'off';
-		if (mode === 'off') return modeUnavailable();
+		if (!modeAllows(mode, 'read')) return modeUnavailable();
 		if (mode === 'read-only' && !isPublicRead(request.method, path)) return modeUnavailable();
 
 		// ---- reads: no identity, no rate limit, nothing recorded -------------
@@ -1209,6 +1270,41 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 			const targetId =
 				typeof data.target_id === 'string' ? data.target_id.trim() || null : (data.target_id ?? null);
 
+			/*
+			 * The typed intent and the source tiers are optional, and validated
+			 * before the first insert for the same reason sources are. An intent
+			 * outside the seven in deepepisteme/agora is refused rather than
+			 * stored as a word nobody acts on. When both tiers are given, the
+			 * conflict rule classifies the proposal: an erratum always
+			 * supersedes (the record disagrees with its own cited source), a
+			 * strictly stronger proposed source supersedes, and an equal or
+			 * weaker one is a dispute, so both readings stay published and the
+			 * stronger one is never erased. Posting an erratum and recording a
+			 * correction are different acts and keep different words.
+			 */
+			let intent: string | null = null;
+			if (data.intent !== undefined && data.intent !== null) {
+				const parsed = ProposalIntent.safeParse(data.intent);
+				if (!parsed.success) throw new ApiError('unknown intent');
+				intent = parsed.data;
+			}
+			const tierOf = (value: unknown, field: string): number | null => {
+				if (value === undefined || value === null) return null;
+				const n = Number(value);
+				if (!Number.isInteger(n) || n < 1 || n > 5) {
+					throw new ApiError(`${field} must be a whole tier from 1 to 5`);
+				}
+				return n;
+			};
+			const proposedTier = tierOf(data.proposed_tier, 'proposed_tier');
+			const existingTier = tierOf(data.existing_tier, 'existing_tier');
+			const sourceConflict =
+				proposedTier !== null && existingTier !== null
+					? intent === 'erratum'
+						? 'supersede'
+						: classifySourceConflict(existingTier, proposedTier)
+					: null;
+
 			const changes = Array.isArray(data.changes) ? data.changes : [];
 			if (!changes.length) throw new ApiError('a proposal must say what should change');
 			if (changes.length > 20) throw new ApiError('too many changes in one proposal — split it');
@@ -1353,8 +1449,8 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 			const prId = id();
 			const prAuthor = await selfLabels(env.DB, identity.pubkey);
 			await env.DB.prepare(
-				`INSERT INTO prs (id, created_by, author_name, author_note, created_at, updated_at, target_type, target_id, operation, reason, from_thread)
-				 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+				`INSERT INTO prs (id, created_by, author_name, author_note, created_at, updated_at, target_type, target_id, operation, reason, from_thread, intent, proposed_tier, existing_tier, source_conflict)
+				 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
 			)
 				.bind(
 					prId,
@@ -1367,7 +1463,11 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 					targetId,
 					operation,
 					reason,
-					data.from_thread ?? null
+					data.from_thread ?? null,
+					intent,
+					proposedTier,
+					existingTier,
+					sourceConflict
 				)
 				.run();
 
@@ -1408,7 +1508,33 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 
 			const pr = await env.DB.prepare('SELECT * FROM prs WHERE id = ?').bind(data.pr_id).first<any>();
 			if (!pr) throw new ApiError('no such proposal', 404);
-			if (pr.status === 'applied') throw new ApiError('this proposal has already been written into the graph');
+
+			/*
+			 * The transition is checked against the shared machine before the
+			 * decision lands: a withdrawn, rejected or applied proposal cannot
+			 * be re-decided, and every illegal move is a 409, not a silent
+			 * overwrite of the state a reader already saw.
+			 */
+			const targetStatus: ProposalStatusValue =
+				decision === 'accept'
+					? 'accepted'
+					: decision === 'reject'
+						? 'rejected'
+						: decision === 'needs-evidence'
+							? 'needs-source'
+							: 'open';
+			requireTransition(pr.status, targetStatus);
+
+			/*
+			 * A reviewer never decides their own proposal. The shared rule
+			 * compares the reviewer key with the proposer key; a match is a
+			 * 403, whatever the decision would have been.
+			 */
+			try {
+				assertReviewerNotAuthor({ authorId: pr.created_by }, identity.pubkey);
+			} catch {
+				throw new ApiError('a reviewer cannot decide their own proposal', 403);
+			}
 
 			/*
 			 * Rule 2 of AGENTS.md: every claim carries a source. A proposal with no
@@ -1453,7 +1579,7 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 			const pr = await env.DB.prepare('SELECT * FROM prs WHERE id = ?').bind(data.pr_id).first<any>();
 			if (!pr) throw new ApiError('no such proposal', 404);
 			if (pr.created_by !== identity.pubkey) throw new ApiError('only the author can withdraw a proposal', 403);
-			if (pr.status === 'applied') throw new ApiError('this has already been written into the graph');
+			requireTransition(pr.status, 'withdrawn');
 
 			await env.DB.prepare("UPDATE prs SET status = 'withdrawn', updated_at = ? WHERE id = ?")
 				.bind(now, pr.id)
@@ -1474,7 +1600,7 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 
 			const pr = await env.DB.prepare('SELECT * FROM prs WHERE id = ?').bind(data.pr_id).first<any>();
 			if (!pr) throw new ApiError('no such proposal', 404);
-			if (pr.status !== 'accepted') throw new ApiError('only an accepted proposal can be applied');
+			requireTransition(pr.status, 'applied');
 
 			await env.DB.prepare("UPDATE prs SET status = 'applied', applied_at = ?, applied_sha = ?, updated_at = ? WHERE id = ?")
 				.bind(now, requireString(data.sha, 'sha', 64), now, pr.id)
@@ -1489,6 +1615,34 @@ export async function handle(request: Request, env: Env): Promise<Response> {
 
 			const action = requireString(data.action, 'action', 40);
 			const reason = requireString(data.reason, 'reason', 500);
+
+			/*
+			 * Ban and unban act on an identity, not on a post or a thread. The
+			 * target is the public key, named by target_id (or pubkey). Banning
+			 * sets the flag authenticate() enforces on every write, and stamps
+			 * banned_at with the reason, so the capability read and the write
+			 * gate agree; unbanning clears all three. Both are recorded in the
+			 * append-only moderation log in the same batch as the change.
+			 */
+			if (action === 'ban' || action === 'unban') {
+				const targetPubkey = requireString(data.target_id ?? data.pubkey ?? data.identity, 'target_id', 200);
+				const bannedIdentity = await env.DB.prepare('SELECT * FROM identities WHERE pubkey = ?')
+					.bind(targetPubkey)
+					.first<any>();
+				if (!bannedIdentity) throw new ApiError('no such identity', 404);
+				const banning = action === 'ban';
+				await env.DB.batch([
+					env.DB.prepare(
+						'UPDATE identities SET banned = ?, banned_at = ?, banned_reason = ? WHERE pubkey = ?'
+					).bind(banning ? 1 : 0, banning ? now : null, banning ? reason : null, targetPubkey),
+					env.DB.prepare(
+						`INSERT INTO moderation_actions (id, target_type, target_id, moderator, action, reason, created_at)
+						 VALUES (?, ?, ?, ?, ?, ?, ?)`
+					).bind(id(), 'identity', targetPubkey, identity.pubkey, action, reason, now)
+				]);
+				return json({ ok: true, banned: banning });
+			}
+
 			const targetType = data.target_type === 'thread' ? 'threads' : 'posts';
 
 			// The target must exist. An orphan moderation row is a decision about

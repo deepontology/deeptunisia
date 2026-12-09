@@ -37,7 +37,7 @@ not_found_handling = "404-page"
 # This is a deployment control, not a build flag: closing Agora must never
 # require rebuilding the atlas.
 [vars]
-COMMUNITY_MODE = "off"
+COMMUNITY_MODE = "beta"
 
 [[d1_databases]]
 binding = "DB"

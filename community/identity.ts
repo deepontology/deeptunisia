@@ -36,6 +36,8 @@ export interface Identity {
 	prs_accepted: number;
 	banned_at: number | null;
 	banned_reason: string | null;
+	/** Set by a moderator ban; absent on rows created before the column existed. */
+	banned?: number | null;
 }
 
 /**
@@ -340,8 +342,10 @@ export function cleanLabel(
 	return value;
 }
 
-export function capabilitiesFor(identity: Pick<Identity, 'trust_level' | 'banned_at'>): Capabilities {
-	if (identity.banned_at) {
+export function capabilitiesFor(
+	identity: Pick<Identity, 'trust_level' | 'banned_at'> & { banned?: number | null }
+): Capabilities {
+	if (identity.banned_at || identity.banned) {
 		return {
 			comment: false,
 			vote: false,
@@ -389,7 +393,7 @@ export function capabilitiesFor(identity: Pick<Identity, 'trust_level' | 'banned
  * nothing. Level 3 is absent because it is granted by a human or not at all.
  */
 export function earnedLevel(identity: Identity, now: number): number {
-	if (identity.banned_at) return TRUST.NEW;
+	if (identity.banned_at || identity.banned) return TRUST.NEW;
 	const ageDays = (now - identity.created_at) / 86_400_000;
 
 	if (

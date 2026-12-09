@@ -34,6 +34,7 @@
 	 */
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
+	import { browser } from '$app/environment';
 	import { onMount, untrack } from 'svelte';
 	import Button from '$lib/ui/Button.svelte';
 	import Tooltip from '$lib/ui/Tooltip.svelte';
@@ -69,7 +70,13 @@
 
 	/* ---- URL is the state ---- */
 
-	const params = $derived(page.url.searchParams);
+	/*
+	 * The shell is prerendered, and reading searchParams during prerendering
+	 * throws. On the server the params are empty (every read below falls back
+	 * to its default); in the browser they are the live URL. The live client
+	 * only ever runs in the browser, so nothing is lost.
+	 */
+	const params = $derived(browser ? page.url.searchParams : new URLSearchParams());
 	const tab = $derived(params.get('tab') ?? 'discussion');
 	const threadId = $derived(params.get('thread'));
 	const prId = $derived(params.get('pr'));

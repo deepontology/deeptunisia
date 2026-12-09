@@ -10,7 +10,6 @@
  *
  *   off        every Agora `/api/*` route returns the same 404 before any database
  *              access, signature check, nonce write, or moderation action.
- *              This is the production mode for v0.1.3.
  *   read-only  the public GET reads are served; every write and every identity
  *              action is refused with the same 404. No new data is created.
  *   beta       the current signed API. The posting budget, ten-minute hold and
@@ -22,7 +21,19 @@
  * close.
  */
 
+import { isModeAllowed as engineModeAllows, type CommunityAction } from 'deepepisteme/agora';
+
 export type CommunityMode = 'off' | 'read-only' | 'beta';
+
+/**
+ * Whether a mode permits an action class, delegated to the shared gate in
+ * deepepisteme/agora so the client rule, this server rule and the engine
+ * rule cannot drift apart. `off` permits nothing, `read-only` permits
+ * reads, `beta` permits every action.
+ */
+export function modeAllows(mode: CommunityMode, action: CommunityAction): boolean {
+	return engineModeAllows(mode, action);
+}
 
 /**
  * The routes a reader may call in `read-only`. These are the public reads the
