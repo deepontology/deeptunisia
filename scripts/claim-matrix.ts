@@ -263,7 +263,7 @@ export const CLAIM_MATRIX: MatrixRow[] = [
 		claim_text:
 			'Grade A means a primary record: every `confidence: A` claim cites a tier-1 or tier-2 source, or carries a live, dated exception.',
 		status: 'shipped+tested',
-		code_pointer: 'scripts/build-data.ts :: grade A must cite at least one tier-1 or tier-2 source',
+		code_pointer: 'node_modules/deepepisteme/src/kernel/rules.ts :: grade A must cite at least one tier-1 or tier-2 source',
 		test_pointer:
 			'scripts/test-pipeline.ts :: a grade-A record without a tier-1/2 source fails and names the record (V25); scripts/test-data.ts :: every grade-A record without a tier-1/2 source is on the exception register (V25)',
 		notes:
@@ -376,7 +376,7 @@ export const CLAIM_MATRIX: MatrixRow[] = [
 		claim_text:
 			'A record marked verified carries a review whose actor is a human and whose method is a source check; a verified mark with no such review fails the build. No record is verified by default.',
 		status: 'shipped+tested',
-		code_pointer: 'scripts/build-data.ts :: actor human and method source-check',
+		code_pointer: 'node_modules/deepepisteme/src/kernel/rules.ts :: actor human and method source-check',
 		test_pointer:
 			'scripts/test-validators.ts :: V33: verified with no review fails; scripts/test-pipeline.ts :: a verified record with no review fails and names the record (V33); scripts/test-pipeline.ts :: the verified error is the V33 human-review message; scripts/test-desk.ts :: the written record passes V33',
 		notes:
