@@ -98,7 +98,7 @@
         "d3-geo": "3.1.1",
         "d3-scale": "4.0.2",
         "d3-shape": "3.2.0",
-        "deepepisteme": "github:deepontology/deepepisteme#cdc9a7de2baef45d6a081917b79341eba976c875",
+        "deepepisteme": "github:deepontology/deepepisteme#b642ef638e2b2abb6bdbaae75317c846064384e4",
         "graphology": "0.26.0",
         "graphology-metrics": "2.4.0",
         "minisearch": "7.2.0",
