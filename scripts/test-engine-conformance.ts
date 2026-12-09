@@ -375,7 +375,7 @@ ok('engine: the floor follows the configured parameters', engine.time.floor === 
 		.sort();
 	ok(
 		'no consumer schema is constructed for an engine kind',
-		isEqualList(constructed, ['CountriesFileSchema', 'RegionSchema', 'ReviewSchema', 'SourceExceptionRule', 'SourceExceptionSchema']),
+		isEqualList(constructed, ['CountriesFileSchema', 'RegionSchema']),
 		constructed.join(', ')
 	);
 	const mod = schemaModule as Record<string, z.ZodType>;
@@ -540,11 +540,8 @@ ok('engine: the floor follows the configured parameters', engine.time.floor === 
 	}
 	/** Hand-named, each with its reason; an entry that stops shadowing must be removed. */
 	const intended: Record<string, string> = {
-		'scripts/dates.ts': 'parseDateEdge resolveInterval applyOngoingObservation certainlyActive possiblyActive durationYears configureTime', // each delegates to engine.time
 		'scripts/emit.ts': 'applyEdit assertOnlyTargetChanged', // each delegates to engine.splicer
-		'scripts/parameters.ts': 'ParametersSchema DEFAULT_PARAMETERS', // reads data/parameters.yaml; the engine's v0.1 copy is removed in its slice 3
-		'scripts/schema.ts': 'translatable ReviewSchema reviewOverclaims', // translatable serves Region, which names no engine kind; ReviewSchema is built from the deployment's labels and pinned above; reviewOverclaims delegates to engine.envelope
-		'scripts/vocabulary.ts': 'Layer InstitutionType RelationshipType EDGE_DIRECTION INFLUENCE_CHANNELS TRANSLATED_LOCALES' // the deployment's declared lists; the engine's are its generic defaults
+		'scripts/schema.ts': 'reviewOverclaims' // delegates to engine.envelope with two arguments
 	};
 	const named = Object.entries(intended).flatMap(([file, names]) => names.split(' ').map((n) => `${file} ${n}`));
 	ok(

@@ -35,9 +35,9 @@
  * graph (src/generated/dataset.json) in memory, mutating the emitted
  * parameters object the client reads and resetting the indices memo between
  * runs (clearIndicesMemo — the memo key excludes the discount by design).
- * For window/slack, intervals are recomputed in-memory via resolveInterval
- * with reconfigured time globals, then indices and succession gaps are
- * recomputed from those intervals. `npm run data` output is byte-identical before and after.
+ * For window/slack, intervals are recomputed in-memory with an isolated
+ * createTime instance built from the dataset parameters, then indices and
+ * succession gaps are recomputed from those intervals. `npm run data` output is byte-identical before and after.
  *
  * The baseline is the all-time ranking (whole timeline, no instant filter):
  * the most stable reference for an audit of constants, and the posture the
@@ -53,7 +53,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { computeIndices, clearIndicesMemo, composite, DEFAULT_WEIGHTS, INDEX_KEYS, type IndexKey } from '../src/lib/indices.ts';
 import { LAYERS, ds, type Basis } from '../src/lib/model.ts';
-import { configureTime, resolveInterval, BEFORE_WINDOW_YEARS, APPROX_SLACK_DAYS, DATASET_FLOOR, DATASET_CUTOFF } from './dates.ts';
+import { createTime } from 'deepepisteme/kernel/time';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -71,11 +71,9 @@ const shipped: Record<Basis, number> = {
 	unsubstantiated: ds.meta.parameters?.index?.discount?.unsubstantiated ?? 0
 };
 
-const shippedWindow = ds.meta.parameters?.time?.beforeWindowYears ?? BEFORE_WINDOW_YEARS;
-const shippedSlack = {
-	year: ds.meta.parameters?.time?.approxSlackDays?.year ?? APPROX_SLACK_DAYS.year,
-	month: ds.meta.parameters?.time?.approxSlackDays?.month ?? APPROX_SLACK_DAYS.month
-};
+const baseTime = ds.meta.parameters.time;
+const shippedWindow = baseTime.beforeWindowYears;
+const shippedSlack = { ...baseTime.approxSlackDays };
 
 const shippedWeights: Record<IndexKey, number> = { ...DEFAULT_WEIGHTS };
 
@@ -222,22 +220,18 @@ for (const key of DISCOUNT_KEYS) {
 }
 
 // Window and slack perturbations: recompute intervals in-memory, then indices.
-// For each, we reconfigure the time globals, recompute every position's interval
-// from its raw tokens, and recompute the ranking. This is the correct sensitivity
-// for §5.4's modelling assumptions — the published successionGaps and the
-// rankings both move when the window/slack do, and the appendix reports how.
+// For each, we build an isolated time model from the dataset parameters with the
+// window/slack override, recompute every position's interval from its raw
+// tokens with that model, and recompute the ranking. No global state is touched,
+// so the published successionGaps and the rankings both move when the window or
+// slack does, and the appendix reports how.
 function recomputeWithTime(beforeYears: number, slack: { year: number; month: number }): typeof baseline {
-	configureTime({
-		floor: new Date(DATASET_FLOOR).toISOString().slice(0, 10),
-		cutoff: new Date(DATASET_CUTOFF).toISOString().slice(0, 10),
-		beforeWindowYears: beforeYears,
-		approxSlackDays: slack
-	});
+	const t = createTime({ ...baseTime, beforeWindowYears: beforeYears, approxSlackDays: slack });
 	// Patch the in-memory ds intervals in place for this run (clone first to restore after)
 	const originalIntervals = ds.positions.map((p: any) => p.interval);
 	for (const p of ds.positions as any[]) {
 		try {
-			p.interval = resolveInterval({ start: p.interval.raw.start, end: p.interval.raw.end });
+			p.interval = t.resolveInterval(p.interval.raw.start, p.interval.raw.end);
 		} catch {
 			// Contradiction without dispute would throw — keep original for sensitivity
 		}
@@ -246,12 +240,6 @@ function recomputeWithTime(beforeYears: number, slack: { year: number; month: nu
 	const result = computeIndices(OPTS);
 	// Restore
 	for (let i = 0; i < ds.positions.length; i++) (ds.positions as any[])[i].interval = originalIntervals[i];
-	configureTime({
-		floor: new Date(DATASET_FLOOR).toISOString().slice(0, 10),
-		cutoff: new Date(DATASET_CUTOFF).toISOString().slice(0, 10),
-		beforeWindowYears: shippedWindow,
-		approxSlackDays: shippedSlack
-	});
 	clearIndicesMemo();
 	return result;
 }
