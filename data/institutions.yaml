@@ -94,6 +94,7 @@
   sources:
     - wikipedia-arp-presidents
     - enwiki-arp
+    - arp-presentation
 - id: cnrd
   name_en: National Council of Regions and Districts
   name_fr: Conseil National des Régions et des Districts
@@ -1215,6 +1216,7 @@
   sources:
     - leaders-bct-governors
     - wikipedia-central-bank-ar
+    - bct-musee-presentation
 - id: orange-tunisie
   name_en: Orange Tunisie
   name_fr: Orange Tunisie
@@ -1229,6 +1231,7 @@
   confidence: A
   sources:
     - webdo-orange-mabrouk
+    - pist-jort-orange-tunisie
 - id: tunisair
   name_en: Tunisair
   name_fr: Société Tunisienne de l'Air
@@ -1262,6 +1265,7 @@
   sources:
     - wikipedia-tunisair
     - wikipedia-tunisair-ar
+    - tunisair-histoire-1948
 - id: steg
   name_en: STEG
   name_fr: Société Tunisienne de l'Électricité et du Gaz
@@ -1294,6 +1298,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-steg
+    - steg-historiques
 - id: sonede
   name_en: SONEDE
   name_fr: Société Nationale d'Exploitation et de Distribution des Eaux
@@ -1318,6 +1323,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-sonede
+    - sonede-profil
 - id: sncft
   name_en: SNCFT
   name_fr: Société Nationale des Chemins de Fer Tunisiens
@@ -1342,6 +1348,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-sncft
+    - sncft-historique
 - id: onas
   name_en: ONAS
   name_fr: Office National de l'Assainissement
@@ -1381,6 +1388,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-la-poste-tunisienne
+    - poste-tunisienne-histoire
 - id: office-des-cereales
   name_en: Office des Céréales
   name_fr: Office des Céréales
@@ -1445,6 +1453,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-stb
+    - tunisie-gov-stb-annuaire
 - id: bna
   name_en: BNA
   name_fr: Banque Nationale Agricole
@@ -1470,6 +1479,7 @@
   sources:
     - wikipedia-bna
     - ilboursa-bna-profil
+    - bna-identite
 - id: bh-bank
   name_en: BH Bank
   name_fr: Banque de l'Habitat
@@ -1491,6 +1501,7 @@
   sources:
     - wikipedia-bh-bank
     - frwiki-bh-bank
+    - bhbank-presentation
 - id: bvmt
   name_en: BVMT
   name_fr: Bourse des Valeurs Mobilières de Tunis
@@ -1511,6 +1522,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-bvmt
+    - cmf-bvmt-marche
 - id: utica
   name_en: UTICA
   name_fr: Union tunisienne de l'industrie, du commerce et de l'artisanat

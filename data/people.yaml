@@ -258,7 +258,7 @@
     الدفاع لنحو عقد من الزمن. عُرف بـ«الزعيم الصامت» لدوره الهادئ لكن المحوري.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-bahi-ladgham]
+  sources: [wikipedia-bahi-ladgham, pm-gov-anciens-chefs-ladgham]
 
 - id: mohammed-mzali
   name_en: Mohammed Mzali
@@ -300,7 +300,7 @@
     فرنسا. كان أيضًا أكاديميًا وكاتبًا وعضوًا في اللجنة الأولمبية الدولية.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-mohammed-mzali]
+  sources: [wikipedia-mohammed-mzali, pm-gov-mzali]
 
 - id: rachid-sfar
   name_en: Rachid Sfar
@@ -342,7 +342,7 @@
     الجديد.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-rachid-sfar]
+  sources: [wikipedia-rachid-sfar, pm-gov-sfar]
 
 # ===========================================================================
 # FOREIGN MINISTERS (Bourguiba era, 1957-1987)
@@ -420,7 +420,7 @@
     تونس وزيرًا للخارجية (1962-1964). من عائلة تونسية عريقة.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-mongi-slim]
+  sources: [wikipedia-mongi-slim, un-news-mongi-slim-presidents-africains]
 
 - id: habib-bourguiba-jr
   name_en: Habib Bourguiba Jr.
@@ -457,7 +457,7 @@
     انقلاب سنة 1971.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-habib-bourguiba-jr]
+  sources: [wikipedia-habib-bourguiba-jr, us-state-dept-tunisia-bourguiba-jr-ambassador]
 
 - id: mohamed-masmoudi
   name_en: Mohamed Masmoudi
@@ -1006,7 +1006,7 @@
     قضائيًا جزءًا كبيرًا من النخبة التي سبقته.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [reuters-election-2024, axios-saied-2021, wikipedia-kais-saied, wikipedia-kais-saied-ar, mondafrique-naufrage-pouvoir-2026]
+  sources: [reuters-election-2024, axios-saied-2021, wikipedia-kais-saied, wikipedia-kais-saied-ar, mondafrique-naufrage-pouvoir-2026, carthage-president-kais-saied-biographie]
 
 # ===========================================================================
 # HEADS OF GOVERNMENT
@@ -1050,7 +1050,7 @@
     مثّل تعيينه المرحلة الأولى من عهد بن علي، حين اعتمد الرئيس الجديد على شخصيات حزبية راسخة
     قبل تعزيز سيطرته الشخصية. أُقصي لاحقًا بينما كان بن علي يركز السلطة في الرئاسة.
   summary_ar_by: model-reviewed
-  sources: [habib-bourguiba-net-1987]
+  sources: [habib-bourguiba-net-1987, pm-gov-baccouche]
 
 - id: hamadi-jebali
   name_en: Hamadi Jebali
@@ -1839,7 +1839,7 @@
     أول وزير داخلية لتونس المستقلة، بقي في المنصب من الاستقلال حتى وفاته أثناء توليه. شخصية
     من الحزب الدستوري الجديد أرست الأسس المؤسسية لوزارة الداخلية.
   summary_ar_by: model-reviewed
-  confidence: A
+  confidence: B
   sources: [wikipedia-interior-ministers, wikipedia-ministry-of-interior-ar]
 
 - id: hedi-khefacha
@@ -2824,7 +2824,7 @@
     وزير الداخلية إلى غاية ماي 2024
   tagline_ar_by: model-reviewed
   confidence: A
-  sources: [lemonde-interior-2024, france24-nouri-2024]
+  sources: [lemonde-interior-2024, france24-nouri-2024, pm-gov-feki-interieur-2023]
 
 - id: khaled-nouri
   name_en: Khaled Nouri
@@ -4040,7 +4040,7 @@
     مثال منفرد على انتقال السلطة من المجال النقدي إلى المجال السياسي في تاريخ تونس.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [leaders-bct-governors]
+  sources: [leaders-bct-governors, pm-gov-nouira]
 
 - id: touhami-zouaoui
   name_en: Touhami Ali Zouaoui
@@ -5413,7 +5413,7 @@
     مؤسس حركة النهضة وزعيمها؛ مسجون منذ 2023
   tagline_ar_by: model-reviewed
   confidence: A
-  sources: [reuters-conspiracy-2025, mondafrique-ghannouchi-etat-critique-2026, wikipedia-ghannouchi-ar]
+  sources: [reuters-conspiracy-2025, mondafrique-ghannouchi-etat-critique-2026, wikipedia-ghannouchi-ar, amnesty-ghannouchi-2026]
 
 - id: hafedh-caid-essebsi
   name_en: Hafedh Caid Essebsi
@@ -6043,7 +6043,7 @@
     الاستمرارية.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-ahmed-ounaies]
+  sources: [wikipedia-ahmed-ounaies, pm-gov-2011-ounaies-affaires-etrangeres]
 
 - id: mouldi-kefi
   name_en: Mouldi Kefi
@@ -6616,7 +6616,7 @@
     وحُكم عليه بعشر سنوات، وفرّ من السجن سنة 1973، وعاش في المنفى حتى 2011.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-ahmed-ben-salah]
+  sources: [wikipedia-ahmed-ben-salah, idref-ben-salah-076689964]
 
 - id: abderrazak-rassaa
   name_en: Abderrazak Rassaa
@@ -8117,7 +8117,7 @@
     الاستقلال مع فرنسا. آخر وزير أول في عهد الحماية وأول وزير أول في تونس المستقلة.
   summary_ar_by: model-reviewed
   confidence: A
-  sources: [wikipedia-tahar-ben-ammar]
+  sources: [wikipedia-tahar-ben-ammar, archives-diplomatiques-tunis-ben-ammar-1956]
 
 - id: abdelwahab-ben-ayed
   name_en: Abdelwahab Ben Ayed
