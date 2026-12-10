@@ -32,7 +32,7 @@
   start: "1987-11-07"
   end: "2011-01-14"
   confidence: A
-  sources: [lemonde-1987-coup, wikipedia-benali, wikipedia-ben-ali-ar]
+  sources: [lemonde-1987-coup, wikipedia-benali, wikipedia-ben-ali-ar, jort-1987-1282]
 
 - id: p-pres-mebazaa
   role: president
@@ -109,7 +109,7 @@
       Checked against contemporaneous international reporting of the 2019 and
       2024 elections. NOT verified against a JORT decree or an ISIE
       proclamation; no gazette record is cited for this position.
-  sources: [reuters-election-2024, axios-saied-2021, inkyfada-vacance-2026, nawaat-demo-2026]
+  sources: [reuters-election-2024, axios-saied-2021, inkyfada-vacance-2026, nawaat-demo-2026, carthage-president-kais-saied-biographie]
 
 # ===========================================================================
 # HEAD OF GOVERNMENT
@@ -507,7 +507,7 @@
   holder: rached-ghannouchi
   start: "2019-11-13"
   end: "2021-07-25"
-  confidence: A
+  confidence: B
   basis: reported
   source_relation: single-report
   independence: 1
@@ -7629,7 +7629,7 @@
     - >-
       أول محافظ، في المنصب منذ إحداث البنك المركزي؛ غادر إلى رئاسة الحكومة.
   notes_ar_by: model-reviewed
-  sources: [leaders-bct-governors, frwiki-bct]
+  sources: [leaders-bct-governors, frwiki-bct, bct-liste-presidents-conseil]
 
 - id: p-bct-zouaoui
   role: bct-governor
@@ -10762,7 +10762,7 @@
   falsifiable_by_ar: >-
     مرسوم في الرائد الرسمي يؤكد التعيين والمغادرة.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-cour-cassation-tunisie]
+  sources: [wikipedia-cour-cassation-tunisie, jort-2014-3506]
 
 - id: p-cassation-hedi-guediri
   role: cassation-president
@@ -10814,7 +10814,7 @@
   falsifiable_by_ar: >-
     مرسوم في الرائد الرسمي أو وثائق رسمية تؤكد التعيين والمغادرة.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-cour-cassation-tunisie]
+  sources: [wikipedia-cour-cassation-tunisie, ahjucaf-tunisie-cour-de-cassation]
 
 - id: p-cassation-moncef-kchaou
   role: cassation-president
@@ -10953,7 +10953,7 @@
   falsifiable_by_ar: >-
     مرسوم في الرائد الرسمي أو وثائق رسمية من الدائرة.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-audit-court-tunisie]
+  sources: [wikipedia-audit-court-tunisie, jort-2004-kefi]
 
 - id: p-audit-abdelkader-zgolli
   role: audit-court-president
@@ -11010,7 +11010,7 @@
   falsifiable_by_ar: >-
     مرسوم في الرائد الرسمي أو وثائق رسمية من الدائرة.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-audit-court-tunisie]
+  sources: [wikipedia-audit-court-tunisie, jort-2014-1770]
 
 - id: p-audit-nejib-ktari
   role: audit-court-president
@@ -11067,7 +11067,7 @@
   falsifiable_by_ar: >-
     وثائق من هيئة المحامين أو وثائق تعيين رسمية.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-onat]
+  sources: [wikipedia-onat, onat-anciens-batonniers]
 
 - id: p-onat-mohamed-fadhel-mahfoudh
   role: bar-president
@@ -11095,7 +11095,7 @@
   falsifiable_by_ar: >-
     وثائق من هيئة المحامين أو وثائق تعيين رسمية.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-onat]
+  sources: [wikipedia-onat, onat-anciens-batonniers]
 
 - id: p-onat-abdessattar-ben-moussa
   role: bar-president
@@ -11125,7 +11125,7 @@
   falsifiable_by_ar: >-
     وثائق من هيئة المحامين أو وثائق تعيين رسمية.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-onat]
+  sources: [wikipedia-onat, onat-anciens-batonniers]
   evidence:
     - passage_type: quote
       passage: '2004-2007 : Abdessattar Ben Moussa'
@@ -11277,7 +11277,7 @@
   falsifiable_by_ar: >-
     وثائق رسمية من هيئة الحقيقة والكرامة أو قانون العدالة الانتقالية.
   falsifiable_by_ar_by: model-reviewed
-  sources: [wikipedia-ivd, wikipedia-sihem-bensedrine]
+  sources: [wikipedia-ivd, wikipedia-sihem-bensedrine, ivd-rapport-final-2019]
 
 # ===========================================================================
 # ELECTORAL AUTHORITY AND SECOND CHAMBER

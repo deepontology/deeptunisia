@@ -45,9 +45,9 @@ open it, and the production build is compiled with the matching client
 mode set to `beta`. `npm start` runs both halves of the dev loop as
 `beta` too. The mode contract is `docs/agora-deployment.md`.
 
-The complete graph is <!--stat:graphKB-->16130<!--/stat--> KB as the internal
+The complete graph is <!--stat:graphKB-->16140<!--/stat--> KB as the internal
 bundle, and the public exports (dataset, CSVs, geographic layers, changelog)
-ship at <!--stat:shippedKB-->22890<!--/stat--> KB — both are computed by the
+ship at <!--stat:shippedKB-->22920<!--/stat--> KB — both are computed by the
 build, and `npm run test` fails if the README ever disagrees with them.
 
 ## Reproducibility
@@ -198,7 +198,7 @@ This is not neutrality for its own sake — it is the project's only real protec
 - **UI is translated for chrome only.** Arabic, French and English navigation, controls and labels, with RTL. Entity names are trilingual in the data and all three are searchable. Long-form analytical prose is deliberately *not* machine-translated — a machine-translated epistemology page would undermine the point.
 - **<!--stat:needsPrimarySource-->469<!--/stat--> records await a primary source.** Listed in full on `/evidence`.
 - **Human review is not merely thin, it is not independent.** Independent checks stand at <!--stat:independent-->0<!--/stat--> in every category, and the editorial notes that do exist are unevenly spread: <!--stat:reviewNotes-unsubstantiated-->18<!--/stat--> of <!--stat:reviewable-unsubstantiated-->23<!--/stat--> unsubstantiated claims, <!--stat:reviewNotes-attributed-->61<!--/stat--> of <!--stat:reviewable-attributed-->2793<!--/stat--> that name a source and <!--stat:reviewNotes-inferred-->2<!--/stat--> of <!--stat:reviewable-inferred-->144<!--/stat--> inferences carry one. The breakdown is on `/about`.
-- **<!--stat:sourcesUncited-->164<!--/stat--> of <!--stat:sources-->3287<!--/stat--> sources back no claim.** Staged reading, kept in the file but excluded from the published count of <!--stat:sourcesCited-->3123<!--/stat--> — a bibliography entry that holds nothing up is not evidence.
+- **<!--stat:sourcesUncited-->164<!--/stat--> of <!--stat:sources-->3317<!--/stat--> sources back no claim.** Staged reading, kept in the file but excluded from the published count of <!--stat:sourcesCited-->3153<!--/stat--> — a bibliography entry that holds nothing up is not evidence.
 
 ## Deliberately not built yet
 
