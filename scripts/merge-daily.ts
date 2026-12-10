@@ -289,7 +289,7 @@ console.log('stats+data: clean');
 {
   const r = run('npx', ['tsx', 'scripts/test-budget.ts']);
   const clean = r.out.replace(ANSI, '');
-  const fails = [...clean.matchAll(/FAIL\s+\/(\S+) \(instrument\) is within 5% of its baseline - ([\d,]+) of ([\d,]+) bytes/g)];
+  const fails = [...clean.matchAll(/FAIL\s+\/(\S+) \(instrument\) is within 5% of its baseline [-\u2014] ([\d,]+) of ([\d,]+) bytes/g)];
   const otherFails = (clean.match(/FAIL /g) ?? []).length - fails.length;
   if (fails.length && otherFails === 0) {
     const bp = join(ROOT, 'scripts', 'test-budget.ts');
