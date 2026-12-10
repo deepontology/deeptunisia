@@ -219,7 +219,7 @@ const INSTRUMENT_BASELINE: Record<string, number> = {
 	map: 9_246_817,
 	network: 9_337_382,
 	now: 9_507_717,
-	rankings: 9_339_546,
+	rankings: 9_345_638,
 	world: 9_667_057
 };
 const INSTRUMENT_GROWTH = 1.05;
