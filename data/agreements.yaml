@@ -212,7 +212,28 @@
     فعليًا معظم الاحتكاك التجاري العربي البيني — فلم تُلغَ.
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
+  reasoning: >-
+    The cited source is the agreement text itself, hosted by the WTO
+    Regional Trade Agreements database: Arab League Economic and Social
+    Council Resolution 1317 of 19 February 1997 declaring the Pan-Arab Free
+    Trade Area established from 1 January 1998. The record rests on that
+    instrument text, not on a report about it.
+  basis_override_reason: >-
+    The authored documented basis stands over the grade implied reported
+    basis because the fetched WTO hosted PDF is the founding resolution
+    text, stating the date, the ten year establishment from 1 January 1998
+    and the executive program. A reported basis would describe this as
+    secondhand news, which the source fetched is not.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Downloaded the cited WTO PDF and read the extracted text: Resolution
+      1317 dated February 19, 1997, the declaration of a Pan-Arab Free Trade
+      Area over ten years as of January 1, 1998, and the executive program
+      approval. No other registry or gazette was consulted in this run.
   sources: [wto-pafta-text]
 
 - id: agadir-agreement
@@ -245,6 +266,30 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    The WIPO Lex page fetched in this run is a treaty registry record for
+    this agreement, not a news report or encyclopedia summary. It names the
+    Agadir Agreement, gives adoption on February 25, 2004 at Rabat, and
+    lists treaty texts, so the existence and adoption of the agreement are
+    documented in a registry listing.
+  basis_override_reason: >-
+    The authored documented basis stands over the grade implied reported
+    basis because a fetched WIPO Lex registry record directly states the
+    agreement and its adoption date and place. Grade B alone would describe
+    this as secondhand reporting, which does not match the source actually
+    fetched.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the WIPO Lex treaty record at the cited URL,
+      including its title, adoption and entry into force dates, and links to
+      Arabic and English texts. Attempted the cited WITS PDF, but webfetch
+      returned Unsupported fetched file content type: application/pdf, so
+      that PDF was not read. The fetched page gives March 27, 2007 for entry
+      into force, which differs from the date in the record. No gazette,
+      party notification, or other registry was consulted in this run.
   # The two dates below are both real and both cited as "entry into force"; the
   # record adopts the ratification date and keeps the other rather than choosing
   # silently between them.
@@ -469,6 +514,32 @@
   summary_ar_by: machine
   confidence: B
   basis: documented
+  reasoning: >-
+    The fetched WTI page reproduces the treaty text itself, headed Treaty
+    between the Federal Republic of Germany and the Republic of Tunisia on
+    the Promotion and Reciprocal Protection of Capital Investments. Its
+    conclusion states 'DONE at Tunis, this 20th day of December 1963' and
+    names Oskar Schlitter and Ahmed ben Salah, and the page metadata lists
+    signing on 20 Dec 1963 and entry into force on 6 Feb 1966. The claim
+    therefore rests on the document text rather than a secondhand report.
+  basis_override_reason: >-
+    The authored documented basis stands over the grade implied reported
+    basis because the fetched source is the treaty text with protocol and
+    exchanges of letters. A reported basis would imply the record rests only
+    on a summary or report, while the text fetched here directly states the
+    parties, the signing conclusion, and the ratification and duration
+    clauses in Article 13.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the full WTI treaty text, including preamble,
+      articles, conclusion, protocol, and exchanges of letters, plus its
+      signed and entry into force metadata. Attempted the cited UNCTAD page,
+      but it returned HTTP 403, so that page was not read. No gazette or
+      separate official registry was consulted in this run beyond the cited
+      sources.
   sources:
     - wti-edit-germany-tunisia
     - unctad-germany-tunisia-bit
@@ -544,7 +615,7 @@
     الاطلاع عليه قبل أي ترقية إلى درجة A.
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-uae-tunisia-bit
@@ -577,7 +648,7 @@
     (treaty-files 5279)؛ ولم يتسنّ استرجاعه آليًا في هذه الجولة.
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-kuwait-tunisia-bit
@@ -607,7 +678,7 @@
     استرجاعه آليًا في هذه الجولة.
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-oman-tunisia-bit
@@ -640,7 +711,7 @@
     5286)؛ ولم يتسنّ استرجاعه آليًا في هذه الجولة.
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-qatar-tunisia-bit
@@ -673,7 +744,7 @@
     لدى الأونكتاد (treaty-files 2350/6743).
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-turkey-tunisia-bit
@@ -705,7 +776,7 @@
     لدى الأونكتاد (treaty-files 4912/4913/4919).
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - unctad-tunisia-iia-navigator
     - unctad-switzerland-tunisia-bit
@@ -826,7 +897,7 @@
     2028.
   summary_ar_by: machine
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - elmed-institutional-support
 - id: us-tunisia-icc-surrender-2003

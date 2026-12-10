@@ -695,7 +695,7 @@
     - commercial aircraft
     - aerospace
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - airbus-worldwide-presence
     - wikipedia-airbus
@@ -717,7 +717,7 @@
     - chemicals
     - renewables
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - eni-tunisia-activities
     - wikipedia-eni
@@ -739,7 +739,7 @@
     - signalling
     - rail services
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - alstom-com
     - wikipedia-alstom
@@ -758,7 +758,7 @@
     - signalling
     - buses (Solaris)
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-caf
     - cafmobility-com
@@ -798,7 +798,7 @@
     - technical cooperation
     - grant aid
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - jica-about-history
     - jica-about-organization
@@ -816,7 +816,7 @@
   activities:
     - electricity transmission
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - terna-main-shareholders
     - hitachi-elmed-converters-2026
@@ -862,6 +862,32 @@
     - road maintenance
   confidence: C
   basis: reported
+  falsifiable_by: >-
+    A signed concession contract with different terms, or audited accounts
+    with different debt figures, would supersede this report.
+  reasoning: >-
+    The claim is Kapitalis reporting of the 12 August 2026 restricted
+    ministerial council decision and of the company published debt figures,
+    stated in the article own voice and attributed onward to the presidency
+    of the government. It is a report, not an inference drawn here. Grade C
+    marks the single outlet and the absent concession contracts.
+  basis_override_reason: >-
+    Basis reported stands over the grade-implied inferred because the
+    fetched Kapitalis article of 13 August 2026 directly reports the council
+    decision, the debt above 1.8 billion dinars, cumulative losses of 176.1
+    million dinars and the 200 million dinar budget allocation. The missing
+    primary contracts are what needs-primary-source and grade C already
+    record.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Kapitalis article of 13 August 2026 in
+      full, including the council decision of 12 August 2026 on A1 and A2
+      management and the debt and loss figures. The article reports a
+      decision to sign new concession contracts, and no signed contract text
+      was cited or consulted.
   verification: needs-primary-source
   attributed_to: Kapitalis
   notes:
@@ -883,6 +909,33 @@
     - corporate banking
   confidence: C
   basis: reported
+  falsifiable_by: >-
+    A Bourse de Tunis filing or bank disclosure giving different shareholder
+    percentages or a different directeur general would supersede the profile
+    figures.
+  reasoning: >-
+    The claim is a market profile report of the bank shareholding, not an
+    inference: the IlBoursa company page lists Arab Bank PLC at 64.24%, the
+    public at 30.44% and Groupe Zerzeri at 5.32%, names Riadh Hajjej as
+    directeur general and gives ISIN TN0003600350. Grade C marks the single
+    undated profile page and the missing BVMT filing, not a weaker kind of
+    claim.
+  basis_override_reason: >-
+    Basis reported stands over the grade-implied inferred because the
+    fetched profile page states these figures directly in its own voice.
+    Nothing here was reasoned from structure. The limit is provenance, one
+    undated profile and no BVMT disclosure, which the C grade and the
+    needs-primary-source flag already carry.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited IlBoursa ATB profile page in full: ISIN
+      TN0003600350, shareholder percentages, directeur general Riadh Hajjej,
+      128,000,000 titles and the 2021 to 2025 figures table. The page is a
+      market profile, and no filing by the bank itself was cited or
+      consulted.
   verification: needs-primary-source
   attributed_to: IlBoursa company profile
   notes:
