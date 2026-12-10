@@ -1,5 +1,6 @@
 node_modules
 build/
+release/
 .build-stamp.json
 .svelte-kit/
 src/generated/
