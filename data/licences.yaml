@@ -347,6 +347,34 @@
   status: active
   confidence: B
   basis: documented
+  reasoning: >-
+    The sole cited source is Wifak Bank's own official presentation page. It
+    states directly that El Wifak Leasing became a universal bank offering
+    Islamic finance operations in 2015 with capital of 150 MD, and its
+    timeline records the 2015 evolution into Wifak International Bank and
+    the start of commercial banking on 28 April 2017. The claim as recorded,
+    a banking transformation dated to 2015, is therefore stated by the
+    holder's own official publication and not only by secondhand reporting.
+    Grade B limits overall confidence, but it does not change the kind of
+    source, which is the company's official page about its own status.
+  basis_override_reason: >-
+    Grade B implies reported, but that implication follows the grade rather
+    than the source. Here the publisher is the licence holder itself,
+    publishing on its official site, tier 1 in this slice. Because that page
+    directly states the 2015 transformation that the record dates the grant
+    to, the authored basis documented stands over the grade-implied
+    reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Wifak Bank presentation page, including its
+      history section and its chronological timeline. The page does not name
+      the central bank as issuer, and no central bank decision text was
+      cited, fetched or consulted. The keep rests on the holder official
+      publication stating the 2015 transformation, the 150 MD capital and
+      the 2017 start, and on nothing beyond that page.
   sources: [wifakbank-official]
   notes:
     - >-

@@ -146,7 +146,7 @@
   status: signed
   start: "2024-04-29"
   confidence: B
-  basis: documented
+  basis: reported
   sources: [wmc-gct-bangladesh-2024]
   notes:
     - >-
@@ -200,7 +200,7 @@
   status: signed
   start: "2017-12-21"
   confidence: B
-  basis: documented
+  basis: reported
   attributed_to: >-
     Webmanagercenter (2017-12-21): 480 million dinars / 160 million euros,
     signed by Minister of Development Zied Laâdhari, EBRD transport director
@@ -406,7 +406,7 @@
   status: finished
   start: "2018-05-02"
   confidence: B
-  basis: documented
+  basis: reported
   attributed_to: >-
     Youssef Chahed, then head of government, at the kick-off ceremony on
     2 May 2018 (Webmanagercenter/TAP): "méga-projet réalisé par des compétences
@@ -471,7 +471,7 @@
   status: signed
   start: "2022-04-01"
   confidence: B
-  basis: documented
+  basis: reported
   attributed_to: >-
     L'Economiste Maghrébin (2022-04-01), reporting the kick-off ceremony:
     JICA loan of 36.676 billion yen (~800 million dinars), 25-year maturity,
@@ -630,7 +630,7 @@
   status: signed
   start: "2023-08-07"
   confidence: B
-  basis: documented
+  basis: reported
   attributed_to: >-
     L'Economiste Maghrébin (N. Dejoui, 2024-06-13) reporting the Tunisia
     Investment Forum: Team Europe committed a total of 472.6 million euros to
@@ -753,6 +753,28 @@
       public yet, so signature and terms remain open.
   confidence: C
   basis: reported
+  reasoning: >-
+    The claim is Kapitalis reporting of the restricted ministerial council
+    decision of 12 August 2026 to keep Tunisie Autoroutes for the A1 Hammam
+    Lif-Sousse section and sign a new concession contract ahead of the
+    current concession expiring at end-2028. The article states the decision
+    in its own voice, relaying the presidency of the government. Grade C
+    marks the single outlet and the missing signed contract, not an
+    inference.
+  basis_override_reason: >-
+    Basis reported stands over the grade-implied inferred because the
+    fetched Kapitalis article directly reports the council decision for the
+    141.5 kilometre A1 section. What remains missing is the signed
+    concession contract itself, which verification needs-primary-source and
+    grade C already record.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Kapitalis article of 13 August 2026 in
+      full. It reports a decision to sign a new concession contract, not
+      signed terms. No contract text was cited or consulted.
   verification: needs-primary-source
   attributed_to: Kapitalis
   falsifiable_by: The published concession contract or its JORT notice
@@ -783,6 +805,29 @@
       change.
   confidence: C
   basis: reported
+  reasoning: >-
+    The claim is Kapitalis reporting of the restricted ministerial council
+    decision of 12 August 2026 to entrust management of the new A2
+    Tunis-Jelma motorway, 186 kilometres with delivery planned for 2027, to
+    Tunisie Autoroutes through a new concession so tolling can start on
+    completion. The article states the decision in its own voice, relaying
+    the presidency of the government. Grade C marks the single outlet and
+    the missing signed contract, not an inference.
+  basis_override_reason: >-
+    Basis reported stands over the grade-implied inferred because the
+    fetched Kapitalis article directly reports the council decision to
+    entrust the A2 through a new concession. The 1.7 billion dinar figure in
+    the article is the works cost in eight lots, not a concession value, and
+    the signed contract remains missing, as needs-primary-source and grade C
+    record.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Kapitalis article of 13 August 2026 in
+      full. It reports a decision to entrust management through a new
+      concession, not signed terms. No contract text was cited or consulted.
   verification: needs-primary-source
   attributed_to: Kapitalis
   falsifiable_by: The published concession contract or its JORT notice

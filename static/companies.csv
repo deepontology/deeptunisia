@@ -14,13 +14,13 @@ sonibank,Société Nigérienne de Banque (Sonibank),,,,active,,,,,false,reported
 bhci,Banque de l'Habitat de Côte d'Ivoire (BHCI),,,,active,,,,,false,reported,C
 steg-energies-renouvelables,STEG Énergies Renouvelables (STEG-ER),,,,active,2010,,,,false,reported,C
 steg-international-services,STEG International Services (SIS),,,,active,2006-10,,,,false,reported,C
-airbus,,,"SE (Societas Europaea) — registered in the Netherlands, main offices in Toulouse/Blagnac, France",,active,~1970,,,,false,documented,B
-eni,,,S.p.A. (listed on Euronext Milan),,active,1953-02-10,,,,false,documented,B
-alstom,,,SA (listed on Euronext Paris),,active,1928,,,,false,documented,B
-caf,,,"S.A. (listed on the Madrid stock exchange, BME: CAF)",,active,1917-03-04,,,,false,documented,B
+airbus,,,"SE (Societas Europaea) — registered in the Netherlands, main offices in Toulouse/Blagnac, France",,active,~1970,,,,false,reported,B
+eni,,,S.p.A. (listed on Euronext Milan),,active,1953-02-10,,,,false,reported,B
+alstom,,,SA (listed on Euronext Paris),,active,1928,,,,false,reported,B
+caf,,,"S.A. (listed on the Madrid stock exchange, BME: CAF)",,active,1917-03-04,,,,false,reported,B
 badc,,,autonomous government body under the Ministry of Agriculture (Bangladesh),,active,1961-10-16,,,,true,reported,B
-jica,,,Incorporated Administrative Agency (Japan),,active,1974-08,,,,true,documented,B
-terna,,,S.p.A. (listed on Euronext Milan since June 2004),,active,,,,,false,documented,B
+jica,,,Incorporated Administrative Agency (Japan),,active,1974-08,,,,true,reported,B
+terna,,,S.p.A. (listed on Euronext Milan since June 2004),,active,,,,,false,reported,B
 solar-water-plc,,,Public limited company (United Kingdom),,active,2000-10-23,,,,false,documented,A
 tunisie-autoroutes,Tunisie Autoroutes,,société publique,,active,,,,,true,reported,C
 atb,,,société anonyme cotée,,active,,,,,false,reported,C
