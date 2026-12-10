@@ -212,20 +212,22 @@ const READING_CEILING = 960_000;
  * burn-down batches add provenance and source text to the bundled graph in
  * increments of a few kilobytes each, and re-baselining to the byte on every
  * batch would spend the 5% guard without measuring anything new.
+ * Raised a second time the same day, same measured weight plus 20,000,
+ * after batch 5 added source-check provenance to 36 records.
  */
 const INSTRUMENT_BASELINE: Record<string, number> = {
-	agora: 9_415_260,
-	atlas: 9_529_427,
-	chronicle: 9_326_896,
-	events: 9_331_382,
-	evidence: 9_287_911,
-	feed: 9_937_165,
-	investigate: 9_303_278,
-	map: 9_268_363,
-	network: 9_358_928,
-	now: 9_524_073,
-	rankings: 9_363_375,
-	world: 9_675_845
+	agora: 9_441_630,
+	atlas: 9_555_798,
+	chronicle: 9_353_266,
+	events: 9_357_752,
+	evidence: 9_314_282,
+	feed: 9_963_536,
+	investigate: 9_329_648,
+	map: 9_294_734,
+	network: 9_385_299,
+	now: 9_550_443,
+	rankings: 9_389_745,
+	world: 9_702_216
 };
 const INSTRUMENT_GROWTH = 1.05;
 
