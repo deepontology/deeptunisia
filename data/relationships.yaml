@@ -1361,7 +1361,7 @@
   description_ar: مساهم رئيسي في بنك تونس العربي الدولي ومؤسس مجموعة TTS، قلّده بن علي أعلى وسام تونسي في 2009.
   description_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Wikipedia biography documents the decoration; business press covers the relationship
   reasoning_fr: La biographie Wikipédia documente la distinction ; la presse économique couvre la relation.
@@ -1400,7 +1400,7 @@
   description_ar: عائلة المزابي حُدّدت كمموّلة للحملات الانتخابية لبن علي.
   description_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Press reporting on electoral financing
   reasoning_fr: Reportages de presse sur le financement électoral.
@@ -4884,7 +4884,7 @@
   description_ar: بعد استقالة الجبالي (19 فيفري 2013)، اقترح مجلس شورى النهضة وزير الداخلية علي العريّض رئيسًا للحكومة وأيد المرزوقي هذا الاختيار في 22 فيفري 2013؛ ونالت الحكومة ثقة المجلس التأسيسي في 8 مارس وأدت اليمين في 13 مارس 2013.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - nawaat-marzouki-laarayedh-2013
     - pm-gov-former
@@ -4925,7 +4925,7 @@
   description_ar: "بلاغ رئاسي في 22 أوت 2013: تعيين نوري بن تاوس مديرًا عامًا للأمن العسكري خلفًا للواء البحري كمال العكروت — تعيين في قيادة الأمن العسكري صدر عن الرئيس بصفته القائد الأعلى للقوات المسلحة في خضم عمليات الشعانبي. يطابق المنصب p-milsec-bentaous (بداية 2013-08-22، نهاية مفتوحة)."
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - directinfo-military-nominations-2013
 - id: rel-beatrix-rhein-marzouki-family
@@ -4982,7 +4982,7 @@
   description_ar: الابنة الكبرى؛ طالبة سابقة بالمدرسة العليا للأساتذة (ENS-SHS)، مجازة في الفلسفة (أجريجيه)، مخرجة مسرحية ومديرة فنية لفرقة مسرحية.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-marzouki-fr
 - id: rel-nadia-marzouki-marzouki-family
@@ -4996,7 +4996,7 @@
   description_ar: الابنة الصغرى؛ دكتوراه في العلوم السياسية من معهد الدراسات السياسية بباريس (2008)، باحثة بالمركز الوطني الفرنسي للبحث العلمي (CNRS) تعمل على خبرة الديني.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-marzouki-fr
 - id: rel-lotfi-bel-hadj-marzouki-family
@@ -5010,7 +5010,7 @@
   description_ar: رجل أعمال فرنسي-تونسي ومستشار في التواصل السياسي (UReputation، حملات تأثير في السنغال وساحل العاج). السجل الموسوعي وتحقيق جون أفريك يحددان هويته كابن شقيقة للمرزوقي.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-lotfi-bel-hadj
     - jeuneafrique-bel-hadj-enquete
@@ -5059,7 +5059,7 @@
   description_ar: "الترويكا: الاتفاق الثلاثي بين النهضة والمؤتمر من أجل الجمهورية والتكتل الذي جعل المرزوقي رئيسًا والجبالي (النهضة) رئيسًا للحكومة بعد انتخابات أكتوبر 2011؛ وتسلّم الزعيمان معًا جائزة تشاتام هاوس في نوفمبر 2012. حكم التحالف إلى أن حلت محله حكومة جمعة التكنوقراطية في جانفي 2014. أُبقي التحالف إلى جانب حافات الصراع ليكون التحالف وانهياره مرئيين معًا."
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-marzouki-fr
     - rtbf-marzouki-ennahda-2012
@@ -5110,7 +5110,7 @@
   description_ar: "أول عملية عسكرية كبرى منذ 2011: حملة الجيش ضد الجماعة الجهادية بجبل الشعانبي (القصرين) حيث قُتل 27 جنديًا بحلول جوان 2013. زار المرزوقي القوات في 7 ماي 2013 وأيد العملية علنًا، وبصفته القائد الأعلى للقوات المسلحة أمضى التعيينات العسكرية لأوت 2013 (مدير جديد للأمن العسكري، ورئيس أركان القوات الجوية، ومفتش عام). وضعت العملية الجيش — لا الشرطة — في طليعة الاستجابة الأمنية لأول مرة منذ الثورة."
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - bbc-marzouki-chaambi-2013
     - directinfo-marzouki-chaambi-2013
@@ -5135,7 +5135,7 @@
   description_ar: "أول إجراء في المرحلة الانتقالية: في خطاب متلفز يوم 15 جانفي 2011 على الساعة 14:45، أعلن المبزع أنه عيّن محمد الغنوشي رئيسًا للحكومة وكلفه بتشكيل حكومة وحدة وطنية."
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - businessnews-mebazaa-ghannouchi-2011
     - wikipedia-fouad-mebazaa
@@ -5151,7 +5151,7 @@
   description_ar: بعد أن أجبرت احتجاجات القصبة الغنوشي على الاستقالة في 27 فيفري 2011، عيّن المبزع الباجي قائد السبسي رئيسًا للحكومة؛ وتؤرخ البوابة الرسمية للحكومة ولايته من 27 فيفري إلى 24 ديسمبر 2011.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - pm-gov-former
     - wikipedia-fouad-mebazaa
@@ -5167,7 +5167,7 @@
   description_ar: عاد الناصر إلى الحكومة وزيرًا للشؤون الاجتماعية في حكومة الوحدة الوطنية المشكلة في عهد المبزع المؤقت — وزير من عهد بورقيبة يخدم من جديد بعد الثورة، وأُبقي في حكومة الغنوشي الثانية ثم في حكومة قائد السبسي.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-mohamed-ennaceur
     - wikipedia-ghannouchi-ii
@@ -5191,6 +5191,19 @@
   description_ar_by: model-reviewed
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited page itself states
+    the spouse name, so the authored reported basis is kept on that fetched
+    statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited English Wikipedia page for Fouad Mebazaa.
+      The page lists Lilia Mebazaa as spouse in the personal details
+      infobox. The page also lists his acting president term as 15 January
+      2011 to 13 December 2011.
   attributed_to: the encyclopaedic record of his biography (fr.wiki 'Fouad Mebazaa', infobox and Vie privée); the family background from Ben Achour's academic study as cited there
   verification: needs-primary-source
   reasoning: The spouse's name appears in the fr.wiki infobox only; no independent press or registry source was located in this run (searches for her name in French and Arabic returned nothing). The April 2025 obituaries (Le Monde, La Presse) may name her — listed as the falsifier.
@@ -5217,7 +5230,7 @@
   description_ar: "الصراع الدستوري على مدى 24 ساعة حول الرئاسة المؤقتة: في 14 جانفي 2011 أعلن الغنوشي على التلفزة الرسمية توليه الرئاسة بمقتضى الفصل 56 من دستور 1959؛ وطعن القانونيون علنًا في هذا الادعاء (الفصل 57)، وفي 15 جانفي أعلن المجلس الدستوري شغور المنصب وعيّن المبزع. قبل الغنوشي القرار وبقي رئيسًا للحكومة. وتسلسل «الرؤساء الثلاثة في 24 ساعة» هو أول تصدع في النظام ما بعد بن علي."
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-mohamed-ghannouchi-pm
     - wikipedia-fouad-mebazaa
@@ -5259,7 +5272,7 @@
   description_ar: عيّن بورقيبة الناصر وزيرًا للشؤون الاجتماعية في جانفي 1974 — المنصب الذي يدير علاقة الدولة بالاتحاد العام التونسي للشغل — بعد ولايته القصيرة على ولاية سوسة (7 سبتمبر 1972 – 8 جوان 1973).
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-mohamed-ennaceur
   notes:
@@ -5282,7 +5295,7 @@
   description_ar: أسند بورقيبة حقيبة الشؤون الاجتماعية إلى الناصر للمرة الثانية (7 نوفمبر 1979)، ودامت الولاية إلى 23 أكتوبر 1985، وبعدها ترأس المجلس الاقتصادي والاجتماعي (1985-1991).
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-mohamed-ennaceur
 - id: rel-siren-ennaceur-mohamed-ennaceur-family
@@ -5296,7 +5309,7 @@
   description_ar: زوجة من أصل نرويجي (من بيرغن)، التقى بها في باريس وعمرها ست عشرة سنة وتزوجها وعمرها تسع عشرة سنة؛ أصبحت لاحقًا رئيسة الجمعية التونسية للصحة النفسية، وسيدة أولى خلال الفترة الانتقالية لسنة 2019.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-mohamed-ennaceur
     - tv2-siren-ennaceur-2019
@@ -5365,7 +5378,7 @@
   description_ar: رئيس مجلس نواب الشعب — المنصب الذي جعله رئيسًا مؤقتًا في 2019 عبر المسار الدستوري نفسه الذي سلكه المبزع في 2011. يطابق rel-fouad-mebazaa-legislature-institutional.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-arp-presidents
     - wikipedia-mohamed-ennaceur
@@ -5420,7 +5433,7 @@
   description_ar: "بصفته رئيسًا مؤقتًا، امتلك الناصر الصلاحيات الدستورية لرئيس الدولة، بما فيها قيادة القوات المسلحة، خلال فترة التسعين يومًا بين وفاة السبسي وتنصيب سعيد؛ وشملت أيام عمله الأولى لقاءً مع وزير الدفاع (عبد الكريم الزبيدي) في 6 أوت 2019، وتناولت لقاءاته العملية مع رئيس الحكومة الوضع الأمني مرارًا. هذه أضعف حافات الأمن الرئاسية: لا توثق أي تعيين عسكري أو قرار قيادي اتخذه الرئيس المؤقت."
   description_ar_by: model-reviewed
   confidence: C
-  basis: documented
+  basis: reported
   attributed_to: the 2014 constitution's attribution of command to the head of state, as described in Jeune Afrique's account of the interim (29 July 2019); the defence-minister meeting as reported by Tunisie Actualité (6 August 2019)
   reasoning: The head of state's command of the armed forces is a constitutional provision, not a documented decision; the edge records that an 85-year-old Bourguiba-era minister held the office for ninety days. It is kept so the security category is not silently empty for this president, with the caveat that no military appointment or command decision by the interim is documented.
   reasoning_fr: Le commandement des forces armées par le chef de l'État est une disposition constitutionnelle, non une décision documentée ; l'arête enregistre qu'un ministre de l'ère Bourguiba âgé de 85 ans a détenu la fonction pendant quatre-vingt-dix jours. Elle est conservée pour que la catégorie « sécurité » ne soit pas silencieusement vide pour ce président, avec la réserve qu'aucune nomination militaire ni décision de commandement de l'intérimaire n'est documentée.
@@ -6280,7 +6293,7 @@
   description_ar: اعتُقل عبد العزيز المخلوفي، مؤسس ورئيس مجموعة CHO (تيرا ديليسا، موريش)، في 2 نوفمبر 2024 (وُقف عليه في 30 أكتوبر 2024 وفق أفريكا ريبورت) ثم أودع السجن بقرار من قاضي التحقيق بالقطب القضائي الاقتصادي والمالي بتونس للاشتباه في فساد وسوء تصرف في الضيعة الفلاحية العمومية هنشير شعال (جهة صفاقس). أُفرج عنه بكفالة (50 مليون دينار / نحو 17 مليون دولار) في 5 نوفمبر 2025؛ ولم يُحدد موعد محاكمة إلى غاية نوفمبر 2025.
   description_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   falsifiable_by: "The court record of the Henchir Chaal dossier (Economic and Financial Judicial Pole): exact arrest/interpellation date and the charges as framed by the judge."
   falsifiable_by_fr: "Le dossier judiciaire de Henchir Chaal (pôle judiciaire économique et financier) : date exacte de l'arrestation/interpellation et chefs d'accusation tels que retenus par le juge."
   falsifiable_by_fr_by: model-reviewed
@@ -6345,7 +6358,7 @@
     - "THE DOCUMENTED ANCHOR for rel-naoufel-saied-abou-khater-reported-influence at the project endpoint (V9). Equity percentage not published in any accessible source — equity.pct intentionally omitted per rule 8. Entity bukhatir-group is proposed in this same file; a human must merge the institution before the edge. Falsifier: the RNE / registre-entreprises.tn record of Sport Cities International Tunis — if the shareholder is not a Bukhatir-group vehicle, this edge fails. See also WMC 31/03/2024 (source-wmc-scit-difficulte-2024) on the stalled status and the Raqabah complaint against ex-State Domains minister Hatem El Euchi (documented corruption in the dossier, not involving the Saied family)."
   description_fr_by: model-reviewed
   description_ar_by: model-reviewed
-  basis: documented
+  basis: reported
 - id: own-materi-radio-zaytouna-2007
   from: sakher-el-materi
   to: radio-zaytouna
@@ -6367,7 +6380,7 @@
     - 'Documented founder ownership — tier 2 (MOM Tunisia 2016) + tier 3/4 radio directories corroborate the founding by Sakher El Materi and the 2007 date. MOM page: "The station was founded by Sakher El Materi, the son-in-law of former president Zine el Abidine Ben Ali." tunisie-radio.com: "Radio Zaytouna FM a vu le jour en septembre 2007. La radio a été fondée par Mohamed Sakhr El Materi, gendre de Ben Ali" — same fact. Blog Radioreporter (14/01/2011): "Founded in 2007 by Sakher El Materi ... confiscated after the revolution of 14 January 2011." Equity percentage not published — omitted per rule 8. DATE FLAG: graph institution radio-zaytouna has active.start "2012"; the documented launch is 2007-09-13 — see flag-radio-zaytouna-start below.'
   description_fr_by: model-reviewed
   description_ar_by: model-reviewed
-  basis: documented
+  basis: reported
 - id: own-state-radio-zaytouna-2011
   from: etat-tunisien
   to: radio-zaytouna
@@ -6384,7 +6397,7 @@
     - mom-zitouna-tv
   notes:
     - 'Documented succession: founder → state confiscation. MOM (2016) states the state property explicitly; dcaf-decret-loi-2011-13 is the confiscation mechanism (tier 1, JORT). 100% implied by "property of the State" but no percentage printed — equity pct omitted (probable 100%, not invented).'
-  basis: documented
+  basis: reported
 - id: own-karoui-nessma-50-2008
   from: nabil-karoui
   to: nessma-tv
@@ -6401,7 +6414,7 @@
     - wmc-nessma-capital-2008
   notes:
     - Equity 50% is the commercial structure (2008) — documented by Bloomberg + MOM + Variety/Al Bawaba. Beneficial character not needed here (direct via the Karoui vehicle). The existing business edge rel-nabil-karoui-nessma-tv-business (reported, 2007) is context, not the ownership chain.
-  basis: documented
+  basis: reported
 - id: own-mediaset-nessma-25-2008
   from: mediaset
   to: nessma-tv
@@ -6418,7 +6431,7 @@
     - wmc-nessma-capital-2008
   notes:
     - Institution mediaset is proposed in this same file. Transaction value documented as $30m total injection (Variety), Mediaset "just under $8m" — to be used only if a contract/award edge is modelled, not here.
-  basis: documented
+  basis: reported
 - id: own-quinta-nessma-25-2008
   from: quintacom
   to: nessma-tv
@@ -6435,7 +6448,7 @@
     - wmc-nessma-capital-2008
   notes:
     - Institution quintacom is proposed here. Tarek Ben Ammar ≠ Tahar Ben Ammar (graph has tahar-ben-ammar, the 1960s PM). Do not conflate.
-  basis: documented
+  basis: reported
 # --- merged 2026-08-25 from unmoored-fix-2026-08-20.yaml (optional board anchors)
 - id: board-scit-bukhatir-2026-08-20
   from: salah-bukhatir
