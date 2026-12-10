@@ -240,9 +240,17 @@ console.log('\n  ── timing ──\n');
 console.log('\n  ── a verdict writes exactly one region ──\n');
 
 /** Pick records with no review, no verification and no disputes, so each verdict
- *  appends at the record's end and the expected region is unambiguous. */
+ *  appends at the record's end and the expected region is unambiguous. Grade C
+ *  records already carrying basis "reported" are also excluded: verdict 3 sets
+ *  verification to needs-primary-source, which would turn their basis into an
+ *  override the desk edit does not carry provenance for. */
 const clean = readPositions().filter(
-	(r) => !r.review && !('verification' in r) && !('disputes' in r) && typeof r.start === 'string'
+	(r) =>
+		!r.review &&
+		!('verification' in r) &&
+		!('disputes' in r) &&
+		typeof r.start === 'string' &&
+		!(r.confidence === 'C' && r.basis === 'reported')
 );
 const fixture = (n: number) => clean[n];
 const [one, two, three, four, five, skip, undoRec] = [0, 1, 2, 3, 4, 5, 6].map((n) => fixture(n));
