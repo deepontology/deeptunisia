@@ -47,7 +47,7 @@ mode set to `beta`. `npm start` runs both halves of the dev loop as
 
 The complete graph is <!--stat:graphKB-->16080<!--/stat--> KB as the internal
 bundle, and the public exports (dataset, CSVs, geographic layers, changelog)
-ship at <!--stat:shippedKB-->22820<!--/stat--> KB — both are computed by the
+ship at <!--stat:shippedKB-->22830<!--/stat--> KB — both are computed by the
 build, and `npm run test` fails if the README ever disagrees with them.
 
 ## Reproducibility
