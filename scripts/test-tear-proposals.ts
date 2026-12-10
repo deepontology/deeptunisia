@@ -13,8 +13,8 @@
  * target record, leaves fields the proposal did not name alone, and never
  * touches the neighbouring record. Values are built from a small token set so
  * commas, spaces and boolean words occur often; the historical regression this
- * guards (only the first change applied, the rest silently dropped) needs two
- * changes with different fields to show.
+ * guards (only the first change applied, the rest silently dropped) shows as
+ * soon as a proposal carries two changes.
  *
  * Trial only: run with `npm run test:tear`. Not part of the `npm run test`
  * chain.
