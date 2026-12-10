@@ -38,6 +38,7 @@
     "test:feed": "tsx scripts/test-feed.ts",
     "test:emit": "tsx scripts/test-emit.ts",
     "test:proposals": "tsx scripts/test-proposals.ts",
+    "test:tear": "node --import tsx --test scripts/test-tear-proposals.ts",
     "test:encoding": "tsx scripts/test-encoding.ts",
     "test:community": "tsx scripts/test-community.ts",
     "test:consistency": "tsx scripts/test-consistency.ts",
@@ -71,6 +72,7 @@
     "deploy:dry": "tsx scripts/deploy.ts"
   },
   "devDependencies": {
+    "@anomaly/tear": "^0.3.0",
     "@sveltejs/adapter-static": "3.0.10",
     "@sveltejs/kit": "2.70.1",
     "@sveltejs/vite-plugin-svelte": "7.2.0",

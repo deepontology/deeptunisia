@@ -49,6 +49,7 @@ moderator-pub.pem
 # must not be ignored by accident.
 .claude
 .opencode
+.tear-failures
 .reasonix
 .vscode
 .mimocode
