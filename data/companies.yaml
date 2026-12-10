@@ -311,7 +311,7 @@
   founded: "1962-04-03"
   state_owned: true
   confidence: A
-  sources: [wikipedia-steg, wikipedia-ar-steg]
+  sources: [wikipedia-steg, wikipedia-ar-steg, steg-site-historique]
   notes:
     - >-
       Création par décret-loi n° 62-8 du 3 avril 1962 instaurant un monopole
@@ -357,7 +357,7 @@
   capital: { amount: 106199280, currency: TND, date: "2017-12-31" }
   state_owned: true
   confidence: A
-  sources: [wikipedia-fr-tunisair, wikipedia-tunisair-ar, ilboursa-tunisair-profil, wmc-tunisair-age-2018, encyclopedia-com-tunisair]
+  sources: [wikipedia-fr-tunisair, wikipedia-tunisair-ar, ilboursa-tunisair-profil, wmc-tunisair-age-2018, encyclopedia-com-tunisair, tunisair-site-histoire]
   notes:
     - >-
       Fondation : décret du 21 octobre 1948 créant la Compagnie aérienne

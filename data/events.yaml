@@ -628,7 +628,7 @@
         place, or by a decision that nationwide events remain unattached.
       status: open
   consequences: [july-25-2021]
-  sources: [time-tunisia-2019, axios-karoui-2019, bbc-coup-2021]
+  sources: [time-tunisia-2019, axios-karoui-2019, bbc-coup-2021, isie-decision-2019-29]
 
 - id: july-25-2021
   date: "2021-07-25"
@@ -770,7 +770,7 @@
   basis: reported
   source_relation: single-report
   independence: 1
-  sources: [reuters-eltaief-2023, dw-eltaief-2023]
+  sources: [reuters-eltaief-2023, dw-eltaief-2023, us-state-dept-2023-tunisia-arrests]
   evidence:
     - passage_type: quote
       passage: Police in Tunisia have arrested influential businessman Kamel Eltaief, a former confidant of ousted president Zine El Abidine Ben Ali, and two political activists in a case that, according to local media, was based on suspicion of conspiracy against state security.
@@ -850,7 +850,7 @@
   summary_ar_by: model-reviewed
   actors: [marouane-mabrouk]
   institutions: [judiciary, mabrouk-group]
-  confidence: A
+  confidence: B
   consequences: [mabrouk-chahed-sentenced]
   sources: [africanews-mabrouk-2023]
 
@@ -902,7 +902,7 @@
     - framing: A shift of weight toward the security establishment around the palace
       held_by: Opposition figures, reported by Le Monde
       source: lemonde-factional-2024
-  sources: [lemonde-interior-2024, lemonde-factional-2024, france24-nouri-2024]
+  sources: [lemonde-interior-2024, lemonde-factional-2024, france24-nouri-2024, tunisie-gov-nouri-interieur-2024]
 
 - id: election-locales-2023
   date: "2023-12-24"
@@ -1022,7 +1022,7 @@
         single place, or by a decision that nationwide events remain
         unattached.
       status: open
-  sources: [reuters-election-2024, lemonde-saied-2024-profile, wikipedia-2024-election, nawaat-isie-2022, inkyfada-isie-2022, aa-baffoun-2022]
+  sources: [reuters-election-2024, lemonde-saied-2024-profile, wikipedia-2024-election, nawaat-isie-2022, inkyfada-isie-2022, aa-baffoun-2022, isie-presidentielle-2024-resultats]
 
 - id: conspiracy-trial-2025
   date: "2025-04-18"
@@ -1244,7 +1244,7 @@
   actors: [marouane-mabrouk, youssef-chahed]
   institutions: [judiciary, mabrouk-group]
   location: [gov-tunis]
-  confidence: A
+  confidence: B
   causes: [mabrouk-detained]
   consequences: [mabrouk-appeal-2026]
   contested:
@@ -1315,7 +1315,7 @@
   actors: [marouane-mabrouk]
   institutions: [judiciary]
   location: [gov-tunis]
-  confidence: A
+  confidence: B
   basis: reported
   source_relation: single-report
   independence: 1
@@ -1553,7 +1553,7 @@
         administrative, not constitutional). Recorded as a note so the gap stays
         visible rather than being filled by invention.
       status: open
-  sources: [ap-election-law-2024, wikipedia-2024-election]
+  sources: [ap-election-law-2024, wikipedia-2024-election, dcaf-loi-organique-2024-45]
 
 - id: csm-dissolved
   date: "2022-06-01"
@@ -1640,7 +1640,7 @@
   actors: [sihem-bensedrine]
   institutions: [ivd]
   location: [gov-tunis]
-  confidence: A
+  confidence: B
   disputes:
     - claim: >-
         The event's place is attached as gov-tunis, inferred rather than
@@ -1773,7 +1773,7 @@
   actors: [saadia-mosbah]
   institutions: [judiciary]
   confidence: A
-  sources: [reuters-mosbah-2024]
+  sources: [reuters-mosbah-2024, us-state-dept-2024-tunisia-mosbah]
 
 - id: ayachi-hammami-arrested
   date: "2025-12-02"
@@ -1816,7 +1816,7 @@
         arrest at his home in Tunis. Falsifiable by arrest reports locating
         the December 2025 arrest of Hammami outside Tunis.
       status: open
-  sources: [reuters-hammami-2025]
+  sources: [reuters-hammami-2025, ohchr-hammami-2025]
 
 - id: mosaique-fm-founded
   date: "2003"

@@ -39,6 +39,7 @@
   confidence: A
   sources:
     - africanews-mabrouk-2023
+    - ofpra-tunisie-clan-ben-ali-trabelsi-2022
 - id: rel-nesrine-ben-ali-ben-ali-family
   from: nesrine-ben-ali
   to: ben-ali
@@ -82,6 +83,7 @@
   sources:
     - africanews-mabrouk-2023
     - webdo-orange-mabrouk
+    - eurlex-tunisia-sanctions-mabrouk-cyrine
 - id: rel-sakher-el-materi-nesrine-ben-ali-family
   from: sakher-el-materi
   to: nesrine-ben-ali
@@ -121,6 +123,7 @@
   confidence: A
   sources:
     - businessnews-nidaa-2019
+    - us-state-dept-tunisia-2017-human-rights-report
 - id: rel-faouzi-elloumi-selma-elloumi-family
   from: faouzi-elloumi
   to: selma-elloumi
@@ -135,6 +138,7 @@
   sources:
     - tunisie14-faouzi-elloumi-2019
     - jawharafm-elloumi
+    - gov-tn-elloumi
 - id: rel-marouane-mabrouk-orange-tunisie-business
   from: marouane-mabrouk
   to: orange-tunisie
@@ -150,6 +154,7 @@
   confidence: A
   sources:
     - webdo-orange-mabrouk
+    - orange-amf-2010-tunisie-mabrouk-investec
 - id: rel-marouane-mabrouk-mabrouk-group-business
   from: marouane-mabrouk
   to: mabrouk-group
@@ -352,6 +357,7 @@
   sources:
     - wikipedia-benali
     - wikipedia-ben-ali-ar
+    - us-state-dept-tunisia-2004-human-rights-report
 - id: rel-bourguiba-neo-destour-party
   from: bourguiba
   to: neo-destour
@@ -449,6 +455,7 @@
   confidence: A
   sources:
     - axios-saied-2021
+    - jort-2021-69-mechichi
 - id: rel-kais-saied-rached-ghannouchi-political-conflict
   from: kais-saied
   to: rached-ghannouchi
@@ -468,6 +475,7 @@
     - reuters-conspiracy-2025
     - arabnews-conspiracy-2025
     - dw-clampdown-2025
+    - jort-2021-80-assembly-suspension
   evidence:
     - passage_type: quote
       passage: Tunisian President Kais Saied announced Sunday that he had dismissed the country's prime minister and frozen the parliament amidst mass protests in the country, Reuters reports.
@@ -517,6 +525,7 @@
   sources:
     - time-tunisia-2019
     - axios-karoui-2019
+    - isie-decision-2019-29
 - id: rel-ben-ali-military-security-security
   from: ben-ali
   to: military-security
@@ -844,7 +853,7 @@
   description_fr_by: model-reviewed
   description_ar: حُكم عليه بعشرين عامًا بتهم من بينها غسل الأموال والاختلاس وتلقّي منافع غير مشروعة. قضية غسل أموال منفصلة أسفرت عن حكم بـ14 عامًا أُيّد في الاستئناف في جويلية 2026. إجراءان مختلفان يخلطهما التغطية الثانوية باستمرار.
   description_ar_by: model-reviewed
-  confidence: A
+  confidence: B
   sources:
     - reuters-mabrouk-chahed-2026
     - occrp-mabrouk-2026
@@ -861,7 +870,7 @@
   description_fr_by: model-reviewed
   description_ar: حُكم عليه غيابيًا بست سنوات، مع وزراء سابقين آخرين، بسبب فك تجميد أصول مروان المبروك في أوروبا.
   description_ar_by: model-reviewed
-  confidence: A
+  confidence: B
   sources:
     - reuters-mabrouk-chahed-2026
     - ansa-mabrouk-2026
@@ -879,6 +888,7 @@
   confidence: A
   sources:
     - reuters-sentences-2025
+    - amnesty-tunisia-conspiracy-2-appeal-2026
 - id: rel-judiciary-kamel-eltaief-prosecution
   from: judiciary
   to: kamel-eltaief
@@ -892,6 +902,7 @@
   confidence: A
   sources:
     - reuters-eltaief-2023
+    - amnesty-tunisia-mass-convictions-opposition-activists-2025
 - id: rel-judiciary-rached-ghannouchi-prosecution
   from: judiciary
   to: rached-ghannouchi
@@ -906,6 +917,7 @@
   sources:
     - reuters-conspiracy-2025
     - reuters-sentences-2025
+    - us-state-dept-tunisia-2023-ghannouchi
 - id: rel-judiciary-ali-laarayedh-prosecution
   from: judiciary
   to: ali-laarayedh
@@ -933,6 +945,7 @@
   sources:
     - ap-karoui
     - axios-karoui-2019
+    - us-state-dept-tunisia-2019-human-rights-report
 - id: rel-judiciary-ali-seriati-prosecution
   from: judiciary
   to: ali-seriati
@@ -1040,6 +1053,7 @@
   sources:
     - lemonde-interior-2024
     - france24-nouri-2024
+    - jort-2024-336-nouri
 - id: rel-beji-caid-essebsi-selma-elloumi-appointment
   from: beji-caid-essebsi
   to: selma-elloumi
@@ -1311,6 +1325,7 @@
   confidence: A
   sources:
     - wikipedia-habib-bourguiba-jr
+    - state-dept-frus-1969-1976-d156-bourguiba-jr
 - id: rel-rafik-abdessalem-rached-ghannouchi-family
   from: rafik-abdessalem
   to: rached-ghannouchi
@@ -1321,7 +1336,7 @@
   description_fr_by: model-reviewed
   description_ar: متزوج من سمية الغنوشي، ابنة زعيم حركة النهضة. عُيّن وزيرًا للخارجية في أول حكومة ما بعد الثورة بقيادة النهضة.
   description_ar_by: model-reviewed
-  confidence: A
+  confidence: B
   sources:
     - wikipedia-rafik-abdessalem
 - id: rel-khemaies-jhinaoui-beji-caid-essebsi-institutional
@@ -2357,6 +2372,7 @@
   confidence: A
   sources:
     - wikipedia-csm-tunisie
+    - jort-loi-organique-2016-34-csm
 - id: rel-ahmed-bennour-national-security-appointment
   from: ahmed-bennour
   to: national-security

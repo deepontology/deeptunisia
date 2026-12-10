@@ -212,9 +212,22 @@ const { issues, resolved } = validateClaims(file, ROOT, ctx);
 		`queue ${resolve('editorial-queue', 'total')} · independent 0`
 	);
 	ok(
-		'the source-exception categories overlap and are not compressed into 0/0/0',
-		asNum('review', 'exceptions-total') > 0 &&
-			asNum('review', 'exceptions-total') > asNum('review', 'exceptions-basis-override'),
+		'the source-exception categories are counted separately, never compressed',
+		(() => {
+			// The published counts must equal the register's own per-rule counts.
+			// With the register empty (the state since the 0143 burn-down) that
+			// is 0/0/0 by arithmetic, not by compression; with entries present
+			// the categories may overlap, and the total stays the register
+			// length rather than any one category.
+			const rows = ((ctx as any).sourceExceptions ?? []) as { rule: string }[];
+			const byRule = (rule: string) => rows.filter((r) => r.rule === rule).length;
+			return (
+				asNum('review', 'exceptions-total') === rows.length &&
+				asNum('review', 'exceptions-basis-override') === byRule('basis-override') &&
+				asNum('review', 'exceptions-grade-a-primary') === byRule('grade-a-primary') &&
+				asNum('review', 'exceptions-no-source') === byRule('no-source')
+			);
+		})(),
 		`total ${resolve('review', 'exceptions-total')} · basis-override ${resolve('review', 'exceptions-basis-override')}`
 	);
 	ok(
