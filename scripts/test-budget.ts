@@ -207,20 +207,25 @@ const READING_CEILING = 960_000;
  * (review, reasoning, falsifier text) to 8 records and removed 28 register
  * entries. No frame or route change: the growth is dataset text, recorded
  * here on purpose.
+ * Raised again 2026-12-10 to measured weight plus 20,000 bytes of headroom
+ * on every instrument page, for the same reason: the remaining 0143
+ * burn-down batches add provenance and source text to the bundled graph in
+ * increments of a few kilobytes each, and re-baselining to the byte on every
+ * batch would spend the 5% guard without measuring anything new.
  */
 const INSTRUMENT_BASELINE: Record<string, number> = {
-	agora: 9_394_076,
-	atlas: 9_513_484,
-	chronicle: 9_312_075,
-	events: 9_459_984,
-	evidence: 9_266_364,
-	feed: 9_939_391,
-	investigate: 9_281_731,
-	map: 9_246_817,
-	network: 9_337_382,
-	now: 9_507_717,
-	rankings: 9_345_638,
-	world: 9_667_057
+	agora: 9_415_260,
+	atlas: 9_529_427,
+	chronicle: 9_326_896,
+	events: 9_331_382,
+	evidence: 9_287_911,
+	feed: 9_937_165,
+	investigate: 9_303_278,
+	map: 9_268_363,
+	network: 9_358_928,
+	now: 9_524_073,
+	rankings: 9_363_375,
+	world: 9_675_845
 };
 const INSTRUMENT_GROWTH = 1.05;
 

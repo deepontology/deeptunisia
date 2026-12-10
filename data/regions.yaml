@@ -15,7 +15,7 @@
   name_en: Tunisia
   name_fr: Tunisie
   name_ar: تونس
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-tunisie-discover-tunisia]
 
 # ---- the six regions (Wikipedia "Regions of Tunisia") ----
 
@@ -25,7 +25,7 @@
   name_fr: Nord-Est
   name_ar: الشمال الشرقي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 - id: region-north-west
   kind: region
@@ -33,7 +33,7 @@
   name_fr: Nord-Ouest
   name_ar: الشمال الغربي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 - id: region-central-west
   kind: region
@@ -41,7 +41,7 @@
   name_fr: Centre-Ouest
   name_ar: الوسط الغربي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 - id: region-central-east
   kind: region
@@ -49,7 +49,7 @@
   name_fr: Centre-Est
   name_ar: الوسط الشرقي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 - id: region-south-west
   kind: region
@@ -57,7 +57,7 @@
   name_fr: Sud-Ouest
   name_ar: الجنوب الغربي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 - id: region-south-east
   kind: region
@@ -65,7 +65,7 @@
   name_fr: Sud-Est
   name_ar: الجنوب الشرقي
   parent: region-tunisia
-  sources: [wikipedia-governorates-tunisia]
+  sources: [wikipedia-governorates-tunisia, gov-mehat-regions-economiques]
 
 # ---- the 24 governorates ----
 

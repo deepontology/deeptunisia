@@ -54,6 +54,7 @@
   summary_ar_by: model-reviewed
   sources:
     - wikipedia-government-ar
+    - gov-pm-attributions-chef-du-gouvernement
 - id: national-security-council
   name_en: National Security Council
   name_fr: Conseil de sécurité nationale
@@ -163,6 +164,7 @@
     end: ongoing
   sources:
     - wikipedia-defence-ministers-tunisia
+    - defense-tn-ministere-defense-nationale
 - id: armed-forces
   name_en: Tunisian Armed Forces
   name_fr: Forces armées tunisiennes
@@ -383,6 +385,7 @@
   sources:
     - wikipedia-garde-nationale
     - wikipedia-national-guard-ar
+    - fiep-tunisian-national-guard
 - id: usgn
   name_en: National Guard Special Unit
   name_fr: Unité spéciale de la garde nationale
@@ -576,6 +579,7 @@
   active:
     start: 1981-06-06
     end: ongoing
+  confidence: B
   sources:
     - wikipedia-ennahda
     - wikipedia-ennahda-ar
@@ -593,6 +597,7 @@
   active:
     start: 2012-06-16
     end: ongoing
+  confidence: B
   sources:
     - wikipedia-nidaa-tounes-ar
   summary: "Best understood as a bridge rather than a party: it connected Bourguibist identity, secular anti-Ennahda voters, former state officials and business families. Its fragmentation after 2019 is therefore evidence of competition inside the post-2011 elite, not of a unified elite."
@@ -1528,6 +1533,7 @@
   sources:
     - wikipedia-utica
     - wikipedia-utica-ar
+    - commerce-gov-tn-utica-comesa
   summary_fr_by: model-reviewed
   summary_ar: منظمة الأعراف الرئيسية، وقناة مؤسسية للنفوذ الاقتصادي بحد ذاتها.
   summary_ar_by: model-reviewed
@@ -1553,6 +1559,7 @@
   sources:
     - wikipedia-ugtt
     - wikipedia-ugtt-ar
+    - ugtt-org-tn-about
   summary_fr: La centrale syndicale nationale. Incluse parce qu'un compte rendu honnête du pouvoir en Tunisie doit enregistrer une organisation de masse capable de paralyser l'économie, et pas seulement des élites.
   summary_fr_by: model-reviewed
   summary_ar: المركزية النقابية الوطنية. أُدرجت لأن أي وصف أمين للسلطة في تونس عليه أن يسجّل منظمة جماهيرية قادرة على شلّ الاقتصاد، لا النخب وحدها.
