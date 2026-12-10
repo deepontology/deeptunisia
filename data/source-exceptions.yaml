@@ -772,18 +772,6 @@
   reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
 - rule: grade-a-primary
   kind: institution
-  id: ennahda
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3/4. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: head-of-government
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
   id: la-poste-tunisienne
   owner: RESEARCH
   deadline: 2027-01-31
@@ -794,24 +782,6 @@
   owner: RESEARCH
   deadline: 2027-01-31
   reason: Grade A cites tier 3/5. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: ministry-defence
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: national-guard
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3/5. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: nidaa-tounes
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
 - rule: grade-a-primary
   kind: institution
   id: orange-tunisie
@@ -848,18 +818,6 @@
   owner: RESEARCH
   deadline: 2027-01-31
   reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: ugtt
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3/4. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: institution
-  id: utica
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3/4. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
 - rule: grade-a-primary
   kind: person
   id: ahmed-ben-salah
@@ -1016,48 +974,6 @@
   owner: RESEARCH
   deadline: 2027-01-31
   reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25). kind corrected to reported in the 2026-09-11 kind migration; grade and sourcing deadline unchanged.
-- rule: grade-a-primary
-  kind: region
-  id: region-central-east
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-central-west
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-north-east
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-north-west
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-south-east
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-south-west
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
-- rule: grade-a-primary
-  kind: region
-  id: region-tunisia
-  owner: RESEARCH
-  deadline: 2027-01-31
-  reason: Grade A cites tier 3. A primary or institutional source, or a deliberate grade correction, is owed before the deadline (V25).
 - rule: grade-a-primary
   kind: relationship
   id: rel-ben-ali-rcd-party

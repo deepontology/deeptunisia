@@ -43,7 +43,7 @@ C1–C14 are reproduced as published in V0.1.2. They describe the text of V0.1 t
 - **C13 — Table 2's kind counts were hand-typed and had drifted.** Agreements read 7 against the emitted 23, companies 8 against 25, places 12 against 44, education 21 against 25, and the others by smaller margins; only the seven original scale rows carried tags. All ten kind counts are now emitted stats and tagged, so the table cannot drift again. Three stale spots in this release were found by the claim matrix rather than by the tag gate, and that is the matrix doing its job: the gate can only check the tags that exist.
 - **C14: Appendix A presented six validator rules as enforced, and the V5 row contradicted the code.** V1, V2, V3, V6, V7 and V11 have no enforcing code in this tree; their rows now read `specified, not enforced`, and V5 reads `fail`, matching the contract-award check. `scripts/validator-register.ts` is the register, and `scripts/test-paper.ts` fails if the table, the register or the header in `scripts/schema.ts` claim a rule runs when it does not.
 
-**Reproducibility block.** Built from commit <!--stat:commitSha--><!--/stat--> — <!--stat:sources-->3255<!--/stat--> sources (<!--stat:sourcesCited-->3091<!--/stat--> cited), <!--stat:people-->2516<!--/stat--> people, <!--stat:positions-->3055<!--/stat--> positions, <!--stat:relationships-->2551<!--/stat--> relationships, <!--stat:events-->298<!--/stat--> events. Every dataset figure in this file is a stat tag rewritten by the build; `scripts/test-paper.ts` fails the suite on drift; the frozen artifact is the PDF exported at release.
+**Reproducibility block.** Built from commit <!--stat:commitSha--><!--/stat--> — <!--stat:sources-->3262<!--/stat--> sources (<!--stat:sourcesCited-->3098<!--/stat--> cited), <!--stat:people-->2516<!--/stat--> people, <!--stat:positions-->3055<!--/stat--> positions, <!--stat:relationships-->2551<!--/stat--> relationships, <!--stat:events-->298<!--/stat--> events. Every dataset figure in this file is a stat tag rewritten by the build; `scripts/test-paper.ts` fails the suite on drift; the frozen artifact is the PDF exported at release.
 
 **Keywords:** knowledge graphs · evidence grading · provenance · build-time validation · epistemic basis · fuzzy temporal intervals · computational social science · verifiability
 
@@ -82,7 +82,7 @@ The paper's contributions are four, and each is stated at the level of what the 
 3. **Honest self-measurement as a design property** (§8): published statistics that the build itself rewrites from the graph, risk-bucketed review coverage, per-tier translation coverage, and coverage audits that surface what the map does *not* contain — so the project's prose cannot drift from its data, and its shortfalls are published rather than hidden.
 4. **A portable epistemic infrastructure, not a Tunisia database** (§5.9, §9): the enforcement layer is jurisdiction-agnostic — a new deployment (DeepMorocco, DeepCalifornia, DeepLagos) forks the repository, replaces the canonical dataset and jurisdiction-specific ontology, and retains the evidence envelope, validators, build gate, audit machinery and community layer, independently operated and independently responsible for its evidentiary judgments. The design is portable; the demonstration is planned rather than performed, and the paper says so (§9, §10.2 item 6). The Agora completes the loop: the graph creates the discussion, the discussion proposes changes, and only the compiler changes the graph — with discussion anchored to records, identity designed so a server compromise impersonates nobody, votes that rank but never grade, and petitions whose honesty rules are fixed before the feature exists. The loop is the architecture: the compiler admits, the community warrants, and only recompilation changes the record.
 
-The system is published with its source and is runnable (`npm run data && npm run test`), and the full dataset ships as downloadable JSON and CSV beside the site. Licensing is stated precisely in the availability section: the code is MIT and the data is CC BY 4.0, and the paper names each licence rather than using a general term, because a paper whose thesis is that an unenforced claim must not pass as an enforced one should not make a loose licensing claim itself. At the time of writing, the graph holds <!--stat:sources-->3255<!--/stat--> sources, <!--stat:institutions-->320<!--/stat--> institutions, <!--stat:roles-->198<!--/stat--> roles, <!--stat:people-->2516<!--/stat--> people, <!--stat:positions-->3055<!--/stat--> positions, <!--stat:relationships-->2551<!--/stat--> relationships and <!--stat:events-->298<!--/stat--> events, plus first records in the corporate and documentary layers [4].
+The system is published with its source and is runnable (`npm run data && npm run test`), and the full dataset ships as downloadable JSON and CSV beside the site. Licensing is stated precisely in the availability section: the code is MIT and the data is CC BY 4.0, and the paper names each licence rather than using a general term, because a paper whose thesis is that an unenforced claim must not pass as an enforced one should not make a loose licensing claim itself. At the time of writing, the graph holds <!--stat:sources-->3262<!--/stat--> sources, <!--stat:institutions-->320<!--/stat--> institutions, <!--stat:roles-->198<!--/stat--> roles, <!--stat:people-->2516<!--/stat--> people, <!--stat:positions-->3055<!--/stat--> positions, <!--stat:relationships-->2551<!--/stat--> relationships and <!--stat:events-->298<!--/stat--> events, plus first records in the corporate and documentary layers [4].
 
 ## 2. Background and requirements
 
@@ -122,7 +122,7 @@ The ontology grows additively: new record kinds compose the same claim envelope 
 
 | Record kind | Count | Claim-bearing | Notes |
 |---|---|---|---|
-| sources | <!--stat:sources-->3255<!--/stat--> (<!--stat:sourcesCited-->3091<!--/stat--> cited) | — | tier 1–5, archive URLs |
+| sources | <!--stat:sources-->3262<!--/stat--> (<!--stat:sourcesCited-->3098<!--/stat--> cited) | — | tier 1–5, archive URLs |
 | institutions | <!--stat:institutions-->320<!--/stat--> | yes | incl. corporate-like |
 | roles | <!--stat:roles-->198<!--/stat--> | — | canonical offices with authority weights |
 | people | <!--stat:people-->2516<!--/stat--> | yes | trilingual, aliases |
@@ -631,8 +631,8 @@ DeepTunisia is an attempt to make a specific promise machine-checkable: that a d
 
 This appendix exists to make the `test-paper.ts` gate's requirement visible: every dataset number the corrections release rests on is tagged and build-rewritten. Values are the live graph at build time.
 
-- sources: <!--stat:sources-->3255<!--/stat-->
-- sourcesCited: <!--stat:sourcesCited-->3091<!--/stat-->
+- sources: <!--stat:sources-->3262<!--/stat-->
+- sourcesCited: <!--stat:sourcesCited-->3098<!--/stat-->
 - people: <!--stat:people-->2516<!--/stat-->
 - positions: <!--stat:positions-->3055<!--/stat-->
 - relationships: <!--stat:relationships-->2551<!--/stat-->
