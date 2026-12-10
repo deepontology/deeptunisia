@@ -453,6 +453,21 @@ function verificationEdit(value: string): Step {
 }
 
 /**
+ * Verdict 3 says the source does not say the claim. On a grade C record whose
+ * authored basis is "reported", setting verification to needs-primary-source
+ * would leave that basis stronger than the grade-implied "inferred" with no
+ * provenance (V27). Drop the authored basis in the same edit so the claim
+ * derives "inferred" instead; the schema still refuses the edit when the
+ * record carries no reasoning and falsifier to stand as an inference.
+ */
+function basisDropForNotSaid(): Step {
+	return (record) =>
+		record.confidence === 'C' && record.basis === 'reported'
+			? { op: 'remove-field', target: { id: record.id }, field: 'basis' }
+			: null;
+}
+
+/**
  * Check a field change before any byte is written. Dates go through the same
  * grammar the build uses: an unparseable token becomes an unknown interval, which
  * drops the record off the timeline without failing anything.
@@ -923,7 +938,8 @@ export class DeskSession {
 			const review: Record<string, string> = { by, date, method: 'source-check', actor: 'human', note };
 			const result = applySteps(this.root, input.kind, input.id, [
 				reviewEdit(review),
-				verificationEdit('needs-primary-source')
+				verificationEdit('needs-primary-source'),
+				basisDropForNotSaid()
 			]);
 			file = result.file;
 			inverse = result.inverse;

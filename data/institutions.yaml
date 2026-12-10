@@ -4246,7 +4246,7 @@
   summary_ar: "تحافظ إسبانيا على علاقات دبلوماسية مع تونس منذ 1957، ويربط البلدين معاهدة صداقة وحسن جوار وتعاون صودق عليها سنة 1995 — وهي أول معاهدة من نوعها توقعها تونس مع دولة عضو في الاتحاد الأوروبي (وثيقة حقائق تاب، 27/03/2025). وإسبانيا من أكبر الشركاء التجاريين الأوروبيين لتونس: بلغ متوسط التبادل التجاري السنوي نحو 6 مليارات دينار خلال 2022-2024، وكانت إسبانيا رابع عميل ومورد لتونس سنة 2023، وبلغت الاستثمارات الإسبانية المتراكمة 2,450.09 مليون دينار وفق الوكالة التونسية للاستثمار الخارجي لسنة 2024. وتحصي وزارة الخارجية الإسبانية ثمانية اجتماعات رفيعة المستوى مع تونس وإطار معاهدات صداقة مشترك مع دول المغرب العربي."
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - tap-tunisia-spain-factbox-2025
     - maec-spain-maghreb
@@ -4273,7 +4273,7 @@
   summary_ar: "أقامت اليابان علاقات دبلوماسية مع تونس في جوان 1956، بعد أشهر من الاستقلال، وفتحت سفارة في تونس؛ واحتفل البلدان بالذكرى السبعين للعلاقات سنة 2026 (وزارة الخارجية اليابانية). واليابان شريك تمويل للتنمية في تونس: موّلت القروض الميسّرة للوكالة اليابانية للتعاون الدولي مشاريع منها محطة تحلية مياه البحر بصفاقس (36.676 مليار ين، سجل العقد ctr-sonede-sfax-dessalement-2022)."
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - mofa-jp-tunisia-data
     - mofa-jp-tunisia-70th-2026
@@ -4302,6 +4302,24 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    The embassy brief states each dated element in the record summary in its
+    own text, including the 1958 relations date, the mission history, the
+    phosphoric acid share, the TIFERT partners and equity split, and the
+    2024-25 trade figure.
+  basis_override_reason: >-
+    Grade B implies reported, but the cited source is the Embassy of India
+    Tunis brief itself, the official brief for this bilateral relationship,
+    stating the claims directly. Documented is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Embassy of India Tunis bilateral relations brief
+      dated 10 April 2026. It states the 1958 establishment of diplomatic
+      relations, the TIFERT equity split of 15 percent each for the Indian
+      partners, and 2024-25 bilateral trade of US 521.71 million.
   sources:
     - india-embassy-tunisia-relations
 - id: morocco
@@ -4438,7 +4456,7 @@
   summary_ar: صانع طائرات أوروبي — أحد أكبر صانعي الطائرات التجارية في العالم — مقرّه القانوني في لايدن (هولندا) ومكاتبه الرئيسية في تولوز (فرنسا). وهو الطرف المقابل في طلبية تونساير لطائرات A320neo الموثقة في ctr-tunisair-airbus-a320neo-2016.
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - airbus-worldwide-presence
     - wikipedia-airbus
@@ -4466,6 +4484,24 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    The Eni own Tunisia country profile states the 1961 start date, the
+    Tunisian companies and partners, the named concessions, the pipeline
+    role and the two photovoltaic plants, with the Rome registered office in
+    the page footer. Those are the specific claims in the record summary.
+  basis_override_reason: >-
+    Grade B implies reported, but the cited Eni country profile is the
+    company own record for its Tunisia activities and states the distinctive
+    details directly. Documented is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Eni Tunisia activities page on eni.com. It states
+      the 1961 activity start, the ETAP and SNDP partnerships, the Adam,
+      MLD, El Borma and Sabeh concessions, and the Adam and Tataouine
+      plants.
   sources:
     - eni-tunisia-activities
     - lecm-eni-2025
@@ -4493,7 +4529,7 @@
   summary_ar: صانع فرنسي لعربات السكك الحديدية وحلول التنقل المستدام، مقره سان-وان-سور-سين (منطقة باريس)، وأحد أكبر موردي القطارات والتشوير وخدمات السكك الحديدية في العالم. ذُكر كطرف مقابل في خيط غير متحقق بشأن عربات الشركة الوطنية للسكك الحديدية التونسية لسنة 2017 (ctr-sncft-alstom-caf-2017).
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - alstom-com
     - wikipedia-alstom
@@ -4522,7 +4558,7 @@
   summary_ar: "صانع قطارات إسباني — كونستروكسيونيس إي أوكسليار دي فيروكارّيل — مقره بياساين (غيبوثكوا، إقليم الباسك) ومدرج في بورصة مدريد (BME: CAF)؛ وتنتج المجموعة أيضاً الحافلات عبر فرعها سولاريس. ذُكر كطرف مقابل في خيط غير متحقق بشأن عربات الشركة الوطنية للسكك الحديدية التونسية لسنة 2017 (ctr-sncft-alstom-caf-2017)."
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   sources:
     - wikipedia-caf
     - cafmobility-com
@@ -4577,6 +4613,24 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    The EBRD own Tunisia overview states the 29 December 2011 joining date,
+    and the EBRD history page states the 1991 founding and London
+    headquarters. Those pages are the bank own record for the identity
+    claims, and the two news articles support the SNCFT loan and Elmed
+    financing sentences.
+  basis_override_reason: >-
+    Grade B implies reported, but the cited sources include the EBRD own
+    overview and history pages stating the joining date, founding year and
+    headquarters directly. Documented is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the EBRD Tunisia overview and the EBRD history page
+      on ebrd.com. They state the 29 December 2011 Tunisia joining date and
+      the London headquarters opening in April 1991.
   sources:
     - ebrd-tunisia-overview
     - ebrd-history
@@ -4606,6 +4660,24 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    JICA own history and organization pages state the August 1974
+    establishment, the October 2003 reorganisation and the Tokyo
+    headquarters directly. Those pages carry the identity claims in the
+    record, and the Sfax article supports the loan amount and project.
+  basis_override_reason: >-
+    Grade B implies reported, but the cited sources include JICA own history
+    and organization pages stating the establishment dates and Tokyo
+    headquarters directly. Documented is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the JICA history page and the JICA organization page
+      on jica.go.jp. They state JICA established in August 1974,
+      headquarters in Tokyo, and establishment as an Incorporated
+      Administrative Agency on 1 October 2003.
   sources:
     - jica-about-history
     - jica-about-organization
@@ -4634,6 +4706,26 @@
   summary_ar_by: model-reviewed
   confidence: B
   basis: documented
+  reasoning: >-
+    Terna own shareholders page states the CDP Reti 29.851 percent holding,
+    and the Hitachi Energy press release states Terna manages the Italian
+    national grid and that Terna and STEG awarded the approximately EUR 770
+    million Elmed converter contract in June 2026. Those pages carry the
+    distinctive claims in the record summary.
+  basis_override_reason: >-
+    Grade B implies reported, but the cited Terna page is Terna own investor
+    record for the 29.851 percent holding, and the Hitachi release is a
+    party record of the converter award naming Terna as grid manager and
+    co-awarder. Documented is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Terna main shareholders page and the Hitachi
+      Energy Elmed press release. They state CDP Reti at 29.851 percent and
+      the approximately EUR 770 million converter stations contract awarded
+      by Terna and STEG.
   sources:
     - terna-main-shareholders
     - hitachi-elmed-converters-2026
@@ -4794,6 +4886,25 @@
     name, registration and founding date not yet verified.
   confidence: C
   basis: reported
+  reasoning: >-
+    The Kapitalis article states in its own voice the council date, the A1
+    renewal and A2 concession award, the 567 km managed figure, the debt
+    lenders and amount, the cumulative losses and the 200 million dinar
+    budget allocation. Those elements match the record summary, which
+    attributes the figures to Kapitalis.
+  basis_override_reason: >-
+    Grade C implies inferred, but the cited Kapitalis publication states the
+    concession decision and the financial figures directly. Reported is
+    therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis article on Tunisie Autoroutes and the
+      A1 and A2 concessions. It states the 12 August 2026 council decision,
+      the 567 km managed toll network figure, and consolidated debt above
+      1.8 billion dinars.
   verification: needs-primary-source
   attributed_to: Kapitalis
   falsifiable_by: company registry entry or its published accounts
@@ -4822,6 +4933,24 @@
     own founding statement before treating later "Nafs/Nafas" references as this entity.
   confidence: C
   basis: reported
+  reasoning: >-
+    The AP article states in its own voice that Nafas called the Tunis
+    protest, describes the movement aim beyond the traditional opposition,
+    dates the umbrella initiative launch to May, and lists the utility,
+    medicine and living cost grievances used in the record summary.
+  basis_override_reason: >-
+    Grade C implies inferred, but the cited Associated Press article states
+    the movement description and protest call directly. Reported is
+    therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Associated Press article on the Nafas protest. It
+      states the protest was called by the Nafas movement and describes the
+      initiative launched in May calling for improvements to basic utility
+      services.
   verification: needs-primary-source
   attributed_to: Associated Press
   falsifiable_by: the movement's own founding statement or an Interior Ministry association registration
@@ -4883,6 +5012,23 @@
   summary_fr_by: model-reviewed
   confidence: C
   basis: reported
+  reasoning: >-
+    The Ilboursa profile itself prints the founder, majority stake and
+    shareholder split in its own voice. The record summary already
+    attributes the figures to that profile and marks them as not registry
+    verified.
+  basis_override_reason: >-
+    Grade C implies inferred, but a named publication, the Ilboursa company
+    profile, states the percentages directly. Reported is therefore the
+    honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Ilboursa ATB company profile. It states Arab Bank
+      PLC as founder with 64.24 percent participation and lists the 30.44
+      percent public share and the 5.32 percent Groupe Zerzeri share.
   verification: needs-primary-source
   attributed_to: IlBoursa company profile
   falsifiable_by: BRCT / RNE registry record or the bank's annual report cap table

@@ -128,10 +128,58 @@ const PLAN: { key: string; seconds: number }[] = [
 	{ key: '1', seconds: 300 }
 ];
 
+/**
+ * Records the plan's verdicts can validly write on, picked from the fixture
+ * copy by the same envelope rules the schema enforces. The queue order shifts
+ * whenever the dataset changes (a review added here moves a record out of the
+ * unreviewed head), and a verdict the schema must refuse — a basis override
+ * with no provenance, an inference with no falsifier — would fail the session
+ * for data reasons that have nothing to do with the desk. Picking by validity
+ * keeps the session about the desk.
+ */
+const blank = (v: unknown) => !v || !String(v).trim();
+const STRENGTH: Record<string, number> = { unsubstantiated: 0, inferred: 1, reported: 2, documented: 3 };
+const deriveFor = (conf: string, verif: string) =>
+	conf === 'A' ? 'documented' : conf === 'D' ? 'unsubstantiated' : conf === 'C' && verif === 'needs-primary-source' ? 'inferred' : 'reported';
+function verdictValid(r: any, kind: string, key: string): boolean {
+	if (r.review || !r.id) return false;
+	const conf = r.confidence ?? (kind === 'events' ? 'A' : 'B');
+	if (key === '2' || key === '4' || key === 's') return true;
+	const verif = key === '1' ? 'verified' : key === '5' ? 'disputed' : 'needs-primary-source';
+	// Verdict 3 drops an authored "reported" basis on grade C (see desk.ts).
+	const authored = key === '3' && conf === 'C' && r.basis === 'reported' ? undefined : r.basis;
+	const derived = deriveFor(conf, verif);
+	const effective = authored ?? derived;
+	if (effective === 'inferred' && (blank(r.reasoning) || blank(r.falsifiable_by))) return false;
+	if (authored && STRENGTH[authored] > STRENGTH[derived]) {
+		if (blank(r.basis_override_reason) || String(r.basis_override_reason).trim().length < 10) return false;
+		if (blank(r.reasoning)) return false;
+		if ((authored === 'inferred' || derived === 'inferred') && blank(r.falsifiable_by)) return false;
+	}
+	return true;
+}
+const pool: { kind: string; id: string }[] = [];
+for (const kind of ['positions', 'relationships', 'events'] as const) {
+	const rows = parseYaml(readFileSync(join(root, 'data', `${kind}.yaml`), 'utf8')) as any[];
+	for (const r of rows) pool.push({ kind, id: r.id, raw: r } as any);
+}
+const rawOf = new Map(pool.map((p: any) => [`${p.kind}/${p.id}`, p.raw]));
+const taken = new Set<string>();
+function pickFor(key: string): { kind: string; id: string } | undefined {
+	const hit = pool.find((p: any) => !taken.has(`${p.kind}/${p.id}`) && verdictValid(p.raw, p.kind, key));
+	if (hit) taken.add(`${hit.kind}/${hit.id}`);
+	return hit;
+}
+
 const seen: string[] = [];
 const refused: string[] = [];
 for (const step of PLAN) {
-	const out = await (await fetch(base + '/api/packet')).json();
+	const cand = pickFor(step.key);
+	if (!cand) {
+		seen.push('');
+		continue;
+	}
+	const out = await (await fetch(`${base}/api/packet?kind=${cand.kind}&id=${cand.id}`)).json();
 	if (!out.packet) {
 		seen.push('');
 		continue;

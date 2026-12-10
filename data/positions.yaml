@@ -1842,6 +1842,20 @@
   falsifiable_by_ar_by: model-reviewed
   sources: [kapitalis-dabbabi-2018, directinfo-bettaieb-2018, arwiki-police-list, nawaat-security-chronology-2021]
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but fetched publications state the
+    appointment, replacement and listed tenure dates directly, which
+    supports reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis article of 3 March 2018, the Directinfo
+      article of 3 March 2018, and the Arabic Wikipedia police list. They
+      state that Taoufik Dabbabi was appointed on 25 October 2017, was
+      replaced by Rached Bettaieb, and is listed in the encyclopedia list to
+      2 March 2018.
   attributed_to: Arabic Wikipedia police list (citing Radio Diwan FM)
 
 - id: p-dgsn-rajhi
@@ -1929,6 +1943,20 @@
         been replaced with the dated record above.
   sources: [zoomtunisia-rajhi-2016, arwiki-police-list, kapitalis-dabbabi-2018]
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but fetched publications state the
+    appointment and the listed tenure dates directly, which supports
+    reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Zoom Tunisia article of 16 December 2016, the
+      Arabic Wikipedia police list, and the Kapitalis article of 3 March
+      2018. They state the announcement of Ramzi Rajhi as Director General
+      of National Security, list his tenure from 15 December 2016 to 25
+      October 2017, and state that Dabbabi replaced him on 25 October 2017.
   attributed_to: Arabic Wikipedia police list (citing Kapitalis Anbaa Tounes 16/12/2016)
 
 - id: p-dgsn-bennour-2
@@ -2056,7 +2084,7 @@
     التسليم من الدبابي إلى بطيّب (2 مقابل 3 مارس 2018).
   falsifiable_by_ar_by: model-reviewed
   sources: [directinfo-bettaieb-2018, nawaat-security-chronology-2021, wmc-guizani-2019, interieur-2019-13189]
-  basis: documented
+  basis: reported
 
 - id: p-dgsn-guizani
   role: dg-national-security
@@ -2134,7 +2162,7 @@
     الصدّيق خلفًا له (سبتمبر 2020) — أيٌّ منهما يؤكد هذه التواريخ أو يغيّرها.
   falsifiable_by_ar_by: model-reviewed
   sources: [wmc-guizani-2019, jort-2021-123, interieur-2019-13189, tap-seddik-2020, leconomistemaghrebin-seddik-2020, arwiki-police-list]
-  basis: documented
+  basis: reported
 
 - id: p-dgsn-hichri
   role: dg-national-security
@@ -2602,6 +2630,18 @@
   confidence: C
   verification: needs-primary-source
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but three fetched publications state the
+    appointment directly in their own reporting, which supports reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Leaders article of 20 February 2019, the
+      Directinfo article of 20 February 2019, and the GlobalNet article of
+      21 February 2019. They state that Khelifa Harroum was appointed
+      Director General of Public Security succeeding Adel Chouchane.
   attributed_to: "Leaders (20 Feb 2019) + Interior Ministry communiqué relayed by TAP/Directinfo and Gnet"
   reasoning: "Three independent relays of the same Interior Ministry communiqué (Leaders 20 Feb 2019, Directinfo/TAP 20 Feb 2019, Gnet 21 Feb 2019) date the appointment to 20 Feb 2019 and name Harroum DG Sûreté publique succeeding Adel Chouchane (who moved to Inspecteur général de la Sûreté nationale); Leaders adds Harroum's prior post as DG Police judiciaire. No JORT decree for this DG was located on 9anoun.tn/jort.tn (searched JORT 2019-026 and full-text 'sûreté publique'/'حروم'). Two apex DG decrees that do appear on 9anoun (2021-123 DGSN, 2021-124 Garde nationale, both 25 Sep 2021) show the gazette does publish director-general appointments, so the absence for DGSP is not a general archive gap — tenure stays press-dated and end ? stays open until a JORT successor is located."
   reasoning_fr: "Trois relais indépendants du même communiqué du ministère de l'Intérieur (Leaders 20 fév. 2019, Directinfo/TAP 20 fév. 2019, Gnet 21 fév. 2019) datent la nomination au 20 fév. 2019 et nomment Harroum DG de la sûreté publique succédant à Adel Chouchane (passé inspecteur général de la Sûreté nationale) ; Leaders ajoute son poste antérieur de DG de la police judiciaire. Aucun décret au JORT pour cette direction n'a été trouvé sur 9anoun.tn/jort.tn (recherche JORT 2019-026 et plein-texte 'sûreté publique'/'حروم'). Deux décrets faîtiers qui y figurent (2021-123 DGSN, 2021-124 Garde nationale, 25 sept. 2021) montrent que le journal officiel publie les nominations de directeurs généraux, l'absence pour la DGSP n'est donc pas une lacune générale d'archive — la durée reste datée par la presse et la fin '?' reste ouverte jusqu'à un successeur au JORT."
@@ -4204,6 +4244,19 @@
   falsifiable_by_ar_by: model-reviewed
   sources: [kapitalis-akrout-2019, kapitalis-hamdi-2019, kapitalis-hamdi-profil-2019]
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but fetched Kapitalis reporting dated 30
+    October 2019 states the appointment date, role and predecessor directly,
+    which supports reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis articles of 30 October 2019 on the
+      presidential cabinet appointments and on Hamdi profile. They state
+      that Hamdi was named first adviser for national security on Wednesday
+      30 October 2019, succeeding Kamel Akrout.
   attributed_to: Kapitalis (30 October 2019)
 
 - id: p-cabdir-elloumi
