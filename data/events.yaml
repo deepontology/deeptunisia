@@ -2998,6 +2998,21 @@
   source_relation: single-report
   independence: 1
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Nawaat article
+    itself states the 7 May 2026 one year sentence under Article 86 of the
+    Telecommunications Code, so the authored reported basis is kept on that
+    fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Nawaat article dated 6 August 2026. The
+      article states the end of April 2026 stoppage, the academic forum
+      comments on the Kasmi case, and the Tunis first instance court
+      sentence of one year on 7 May 2026 under Article 86 of the
+      Telecommunications Code.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -3081,6 +3096,22 @@
   location: [gov-sousse]
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Nawaat Karmous
+    lead itself states the 19 July 2026 family notification of the death at
+    Msaadine prison, so the authored reported basis is kept on that fetched
+    statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the three cited pages. The Nawaat Karmous lead states
+      the 19 July 2026 family notification of Salim Karmous death at
+      Msaadine prison and the father demand for the truth, the Nawaat
+      canicule article reports the heatwave prison conditions context, and
+      the Arabic Wikipedia page states that Msaadine follows the Sousse
+      governorate in the Msaken delegation.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -3135,6 +3166,18 @@
   source_relation: single-report
   independence: 1
   basis: reported
+  basis_override_reason: >-
+    Keep reported rather than inferred because cited Nawaat publications
+    directly report the death and the mother interview.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read both cited Nawaat articles. The 31 July 2026 Arabic
+      article reports the family receiving news of the death on 22 July, and
+      the 5 August 2026 French article recounts the mother account and
+      states exact causes remained unknown pending the autopsy report.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -3238,6 +3281,18 @@
         outside Tunis.
       status: open
   basis: reported
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited African Manager
+    publication directly states the identified losses figure.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the African Manager article dated 2 August 2026 at
+      the cited URL. The body states losses for eleven public structures
+      were estimated at about 1 070 million dinars and names Tunisair and
+      the Office de la marine marchande et des ports among them.
   verification: needs-primary-source
   attributed_to: African Manager
   reasoning: >-
@@ -3288,6 +3343,21 @@
         cassation appeals were filed at a court outside Tunis.
       status: open
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited African Manager
+    article itself states that the appeals were introduced by the Moussi
+    defence committee in three separate cases, so the authored reported
+    basis is kept on that fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited African Manager article dated 28 July 2026.
+      The article states the appeals introduced by the defence committee in
+      three separate cases, names the presidential orders office case and
+      the two elections authority cases, and lists the appeal sentences in
+      those cases.
   verification: needs-primary-source
   attributed_to: African Manager
   reasoning: >-
@@ -3337,6 +3407,21 @@
         communication showing the summoning was effected outside Tunis.
       status: open
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited African Manager
+    article itself states that Tunisia summoned the French ambassador in
+    Tunis to address a strong protest, so the authored reported basis is
+    kept on that fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited African Manager article dated 25 July 2026.
+      The article states the summoning of the French ambassador in Tunis,
+      the Foreign Affairs Ministry announcement, and the ministry communique
+      account of the protest over the televised interview with a wanted
+      individual.
   verification: needs-primary-source
   attributed_to: African Manager
   reasoning: >-
@@ -3374,6 +3459,21 @@
   institutions: [judiciary]
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Nawaat page itself
+    states that it received the letter from Ayachi Hammami and publishes it
+    as received, so the authored reported basis is kept on that fetched
+    statement and letter text.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Nawaat page dated 23 July 2026. The
+      introduction states that Nawaat received a letter from political
+      prisoner Ayachi Hammami and publishes it as received without addition
+      or subtraction, and the fetched letter text carries his signature
+      block from Mornaguia prison and his call for resignation.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -3502,6 +3602,19 @@
   institutions: [judiciary]
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited Kapitalis
+    publication directly reports the hearing and release that form the event
+    claim.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis article dated 7 August 2026 at the
+      cited URL. It opens by stating Bensedrine was auditioned by the
+      financial brigade and, after questioning on financial and fiscal
+      files, it was decided to leave her free.
   verification: needs-primary-source
   attributed_to: Kapitalis
   reasoning: >-
@@ -3679,6 +3792,21 @@
   source_relation: single-report
   independence: 1
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Nawaat article
+    itself states that ASGI and Brahim Belguith submitted four petitions to
+    the African Court and presented them at a 30 June press conference, so
+    the authored reported basis is kept on that fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited English Nawaat article dated 8 August 2026.
+      The article states the four petitions submitted by ASGI and Belguith,
+      the 30 June press conference, the petition allegations as presented by
+      counsel, and the Article 34(6) withdrawal becoming effective on 7
+      March 2026.
   verification: needs-primary-source
   attributed_to: "Nawaat; the petitions are brought by ASGI and Brahim Belguith"
   reasoning: >-
@@ -3752,6 +3880,18 @@
   source_relation: single-report
   independence: 1
   basis: reported
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited Nawaat publication
+    directly reports each element of the record summary.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Nawaat article dated 8 August 2026 at the cited
+      URL. The section on Tunisia weakening access to the African Court
+      gives the 7 March 2025 confirmation, the 2017 Article 34(6)
+      declaration and the 7 March 2026 effective date.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -3805,6 +3945,21 @@
   institutions: [ugtt]
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Kapitalis lead
+    itself states that the UGTT announced the death of Chamseddine Khelifi
+    on 8 August 2026, so the authored reported basis is kept on that fetched
+    statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Kapitalis article dated 8 August 2026. The
+      lead states the UGTT announcement of the death of Chamseddine Khelifi,
+      secretary general of the General Transport Federation, and the article
+      reports the union description of his role and the 9 August Gammarth
+      cemetery burial arrangements.
   verification: needs-primary-source
   attributed_to: Kapitalis (UGTT communiqué)
   reasoning: >-
@@ -3865,6 +4020,21 @@
   institutions: [libya, european-union]
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited Kapitalis lead
+    itself states that the Libyan Border Guard launched the first phase
+    covering about 200 kilometres, so the authored reported basis is kept on
+    that fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited Kapitalis article dated 7 August 2026. The
+      lead states the launch of the first electronic surveillance phase over
+      about 200 kilometres, the article reports the Border Guard Facebook
+      communication, the EUBAM collaboration through Ansa, the Al-Assa
+      sector visit, and the 2024 Al-Assa and Ras Jedir priorities.
   verification: needs-primary-source
   attributed_to: "Kapitalis, citing the Libyan Border Guard's Facebook statement and Ansa"
   reasoning: >-
@@ -4074,7 +4244,13 @@
     الفصائل. استضافة تونس لهذه المحادثات هي المعطى الذي يسجله السجل.
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
+  reasoning: >-
+    Reasoned from the France 24 video page title and issue date of 19 August
+    2026 announcing Libyan government crisis talks in Tunisia. The page body
+    naming the delegation members and the stated NOC figure was not
+    retrievable in fetched text, so those specifics rest on inference from
+    the announcement rather than on a read article.
   verification: needs-primary-source
   attributed_to: France 24
   falsifiable_by: Libyan or Tunisian foreign-ministry readouts of the meeting
@@ -4122,6 +4298,23 @@
   summary_ar_by: model-reviewed
   confidence: C
   basis: reported
+  reasoning: >-
+    Confidence C would normally imply an inferred basis. The fetched
+    Kapitalis article states the 12 August 2026 council decision, the chair,
+    the venue, the two concessions and the project details in its own voice.
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited Kapitalis
+    publication directly reports the council award decision.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis article dated 13 August 2026 at the
+      cited URL. Its opening states the restricted council decision of 12
+      August 2026 at the Kasbah under Prime Minister Sarra Zaafrani Zenzeri
+      to entrust A1 and A2 management to Tunisie Autoroutes through new
+      concession contracts.
   verification: needs-primary-source
   attributed_to: Kapitalis
   falsifiable_by: JORT publication of the concession contracts or an official communiqué
@@ -4184,6 +4377,24 @@
   summary: "Fitch Ratings affirmed Tunisia's long-term issuer rating at B- with a stable outlook, as reported 9 September 2026 by African Manager (the agency action itself is dated here ~8 September; confirm against Fitch's rating-action page before import). Figures below are Fitch's projections as relayed by that outlet on that date, not graph facts: 2026 budget deficit 6.4% of GDP, public debt ~85% of GDP through 2028, current account deficit 3.9% in 2026, reserves 3.3 months of external payments, and full repayment of the EUR 700m eurobond maturing July 2026 via central-bank loans. No prior rating-action event exists in the graph. Kapitalis reported on 12 September 2026 that S&P also maintained Tunisia at B- with a stable outlook, and relayed a Fitch-sourced figure that central-bank loans should reach 11 bn TND in 2026 against 7 bn in 2024."
   confidence: C
   basis: reported
+  reasoning: >-
+    Confidence C would normally imply an inferred basis. Both fetched
+    publications state the B- affirmation with stable outlook in their own
+    voice, and the record summary frames the detailed figures as projections
+    relayed by those outlets on those dates.
+  basis_override_reason: >-
+    Keep reported rather than inferred because cited African Manager and
+    Kapitalis publications directly report the rating affirmation.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read both cited articles. The African Manager article
+      dated 9 September 2026 opens by stating Fitch confirmed the long-term
+      issuer rating at B- with a stable outlook, and the Kapitalis article
+      dated 12 September 2026 states S and P and Fitch maintained the rating
+      unchanged at B- with a stable outlook.
   verification: needs-primary-source
   attributed_to: African Manager
   falsifiable_by: Fitch Ratings sovereign rating-action page for Tunisia, September 2026
@@ -4308,6 +4519,28 @@
     Germany exists in the graph.
   confidence: C
   basis: reported
+  reasoning: >-
+    The cited article states the signing and the value above 100 million
+    euros in its own opening sentence, and attributes the sector list and
+    the further green economy accords to statements by Nafti at the joint
+    press point. A single publication reporting the signing in this way
+    carries the event at reported strength with attribution to African
+    Manager.
+  basis_override_reason: >-
+    Confidence C would imply an inferred basis. The cited African Manager
+    article itself states that the accords were signed in Tunis at a value
+    above 100 million euros, so the authored reported basis is kept on that
+    fetched statement.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the cited African Manager article dated 1 September
+      2026. The article states that the accords worth more than 100 million
+      euros were signed on Monday in Tunis, reports the joint press point
+      with Johann Wadephul, and reports Nafti statements on the sectors and
+      on further green economy accords of about 40 million euros.
   verification: needs-primary-source
   attributed_to: African Manager
   falsifiable_by: MFA communiqué or German Federal Foreign Office press release of 31 August–1 September 2026
@@ -4332,6 +4565,25 @@
     graph; the STEG rationing event stands separately.
   confidence: C
   basis: reported
+  reasoning: >-
+    Confidence C would normally imply an inferred basis. The fetched African
+    Manager article states the Carthage meeting, its attendees and the
+    planned sabotage declaration, attributed to the presidency communique,
+    in its own voice.
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited African Manager
+    publication directly reports the declaration as relayed from the
+    presidency communique.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the African Manager article dated 27 August 2026 at
+      the cited URL. It describes the Wednesday Carthage meeting with the
+      prime minister, the named ministers and the STEG and SONEDE chiefs,
+      and quotes the planned sabotage wording attributed to the presidency
+      communique.
   verification: needs-primary-source
   attributed_to: African Manager
   contested:
@@ -4374,6 +4626,22 @@
     session is unknown; no 2026 ARP-session event exists in the graph.
   confidence: C
   basis: reported
+  reasoning: >-
+    Confidence C would normally imply an inferred basis. Both fetched
+    African Manager articles state the call by 56 deputies, the TAP and
+    Mohamed Ali relay and the constitutional threshold in their own voice.
+  basis_override_reason: >-
+    Keep reported rather than inferred because cited African Manager
+    publications directly report the petition call and the 56 figure.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read both cited African Manager articles dated 29 and 31
+      August 2026. Both state 56 deputies called for an extraordinary
+      plenary during the recess and attribute the signatory count and its
+      expected increase to Mohamed Ali statements to TAP.
   verification: needs-primary-source
   attributed_to: African Manager
   falsifiable_by: ARP bureau record or reporting that the session was held or rejected
@@ -4420,6 +4688,23 @@
     communiqué or JORT authorisation list is in hand.
   confidence: C
   basis: reported
+  reasoning: >-
+    Confidence C would normally imply an inferred basis. The fetched
+    Kapitalis article states the 309 authorisations, the 455 MW total and
+    the sale of all production to Steg, attributing the announcement to the
+    ministry, in its own voice.
+  basis_override_reason: >-
+    Keep reported rather than inferred because the cited Kapitalis
+    publication directly reports the authorisation decision and figures.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Kapitalis article dated 8 September 2026 at the
+      cited URL. It states the ministry announced acceptance of about 309
+      authorisation requests representing 455 MW in total under the sixth
+      phase of the authorisation regime.
   verification: needs-primary-source
   attributed_to: Kapitalis
   falsifiable_by: Energy Ministry communiqué or JORT authorisation list, September 2026
@@ -4442,7 +4727,12 @@
     and exact date unconfirmed; lift only with the Mosaïque original or a
     UGTT communiqué.
   confidence: C
-  basis: reported
+  basis: inferred
+  reasoning: >-
+    The fetched piece relays a radios future-tense statement that the UGTT
+    executive committee will examine the strike question. No outcome is
+    stated in fetched text, so the meeting-to-rule claim is recorded as an
+    inference from that relayed announcement, not as a reported outcome.
   verification: needs-primary-source
   attributed_to: "African Manager relaying Mosaïque FM"
   falsifiable_by: UGTT communiqué or Mosaïque FM original, ~10 September 2026

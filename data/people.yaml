@@ -8189,7 +8189,7 @@
     في بنك الأمان (61%) وشركة النقل للسيارات (توزيع فولكسفاغن وأودي وبورش).
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Family business profile from multiple business sources.
   falsifiable_by: Corporate registry filings.
@@ -8228,7 +8228,7 @@
     (TPR) والتأمين (لويد) والتوزيع (المغازة العامة/أوشان) والفلاحة والإعلام.
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Multiple business press profiles
   falsifiable_by: Corporate registry filings.
@@ -8272,7 +8272,7 @@
     الفرنسية أليو ماري أثناء ثورة 2011 مما أثار فضيحة.
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Wikipedia biography provides consistent career details
   falsifiable_by: JORT decree for national honor; Nouvelair corporate registry
@@ -8314,7 +8314,7 @@
     سنة 2015 ضمن رباعي الحوار الوطني.
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Multiple business press profiles
   falsifiable_by: Corporate registry filings
@@ -8356,7 +8356,7 @@
     والسياحة (7 فنادق) والعقارات. وُصفت بأنها من ممولي الحملات الانتخابية لبن علي.
   summary_ar_by: model-reviewed
   confidence: C
-  basis: reported
+  basis: inferred
   verification: needs-primary-source
   reasoning: Multiple business press profiles
   falsifiable_by: Corporate registry filings; electoral finance records
@@ -13190,7 +13190,7 @@
     قاضٍ ترأس الإدارة العامة للديوانة حتى ديسمبر 2021.
   summary_ar_by: model-reviewed
   confidence: B
-  basis: documented
+  basis: reported
   verification: needs-primary-source
   notes:
     - >-
@@ -15563,6 +15563,20 @@
   summary_ar_by: machine
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but multiple fetched publications state
+    the identity, profession and both sentences in their own reporting,
+    which supports reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Nawaat articles of 6 and 16 August 2026 and the
+      African Manager and Kapitalis reports of 28 and 29 October 2026. They
+      state that Zied El Heni is a veteran journalist, was sentenced on 7
+      May 2026 under Article 86, and was sentenced to four years on 27
+      October 2026 in the audio recordings case.
   verification: needs-primary-source
   attributed_to: Nawaat
   reasoning: >-
@@ -16191,6 +16205,24 @@
     committee before import.
   confidence: C
   basis: reported
+  reasoning: >-
+    The fetched Al Jazeera article states Wael Naouar steering committee
+    membership, the 16 August hunger strike start, deteriorating health
+    reporting from his lawyer, and pre-trial detention with three fellow
+    organisers. That carries the record claim at the reported level.
+  basis_override_reason: >-
+    Grade C would imply inferred, but the fetched publication states the
+    membership, hunger strike and pre-trial status in its own reporting,
+    which supports reported.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Al Jazeera article of 10 September 2026. It
+      describes Wael Naouar as a Global Sumud Flotilla steering committee
+      member, states his hunger strike began on 16 August, and states that
+      he and three others remain in pre-trial detention.
   verification: needs-primary-source
   attributed_to: Al Jazeera
   falsifiable_by: TAP or judicial-pole statement; Global Sumud Flotilla committee communiqué
@@ -16207,6 +16239,25 @@
     claim — verify before import.
   confidence: C
   basis: reported
+  reasoning: >-
+    The fetched Al Jazeera article names Nabil Channoufi as one of the four
+    Tunisian Global Sumud Flotilla colleagues, reports their return to
+    Tunisia, and reports the February rearrest and the Mornaguia detention.
+    That reporting carries the claim at the reported level.
+  basis_override_reason: >-
+    Grade C would imply inferred, but a named publication fetched here
+    reports the detention claim directly enough to support reported. The
+    caveat records that the article attributes the detention detail to
+    family members and fellow activists.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Al Jazeera article of 2 September 2026. It names
+      Nabil Channoufi among the four, reports their release and return to
+      Tunisia, and reports that they have been held in Mornaguia Prison for
+      more than five months.
   verification: needs-primary-source
   attributed_to: Al Jazeera
   falsifiable_by: TAP or judicial-pole statement; Global Sumud Flotilla committee communiqué
@@ -16223,6 +16274,25 @@
     claim — verify before import.
   confidence: C
   basis: reported
+  reasoning: >-
+    The Al Jazeera article names Ghassan Henchiri directly among the four
+    Sumud organisers, reports the February rearrest in Tunisia, and reports
+    the Mornaguia prison hold of more than five months from the September
+    2026 article date. That matches the record summary, which attributes the
+    claim to Al Jazeera and flags it as a single outlet claim to verify.
+  basis_override_reason: >-
+    Grade C implies inferred, but the cited Al Jazeera publication names the
+    person and states the rearrest and prison hold in its own reporting.
+    Reported is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Al Jazeera article of 2 September 2026 on the
+      Sumud flotilla organisers. It names Ghassan Henchiri among the four,
+      reports a February rearrest in Tunisia, and reports them held in
+      Mornaguia Prison for more than five months.
   verification: needs-primary-source
   attributed_to: Al Jazeera
   falsifiable_by: TAP or judicial-pole statement; Global Sumud Flotilla committee communiqué
@@ -16240,6 +16310,25 @@
     ministers already in the graph.
   confidence: C
   basis: reported
+  reasoning: >-
+    The Al Jazeera article names Ghassan Boughdiri directly among the four
+    Sumud organisers, reports the February rearrest in Tunisia, and reports
+    the Mornaguia prison hold of more than five months from the September
+    2026 article date. That matches the record summary, which attributes the
+    claim to Al Jazeera and flags it as a single outlet claim to verify.
+  basis_override_reason: >-
+    Grade C implies inferred, but the cited Al Jazeera publication names the
+    person and states the rearrest and prison hold in its own reporting.
+    Reported is therefore the honest basis.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Al Jazeera article of 2 September 2026 on the
+      Sumud flotilla organisers. It names Ghassan Boughdiri among the four,
+      reports a February rearrest in Tunisia, and reports them held in
+      Mornaguia Prison for more than five months.
   verification: needs-primary-source
   attributed_to: Al Jazeera
   falsifiable_by: TAP or judicial-pole statement; Global Sumud Flotilla committee communiqué

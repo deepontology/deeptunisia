@@ -39,7 +39,7 @@
     (Inkyfada, données MF) — candidat séparé si le strip veut un flux et pas
     seulement un stock."
   confidence: B
-  basis: documented
+  basis: reported
   verification: needs-primary-source
   reasoning: "Le chiffre nominal (135 Mds TND) et le ratio (84,9 %) viennent de la
     même source (ministère des Finances) et se recoupent avec le PIB INS 2024 (≈
@@ -118,7 +118,7 @@
     tirages), pas à une baisse de la dette intérieure, qui a doublé en quatre
     ans."
   confidence: B
-  basis: documented
+  basis: reported
   verification: needs-primary-source
   reasoning: Deux compilations indépendantes aboutissent à 141,7 Mds TND ; la
     première bascule structurelle (dette intérieure > extérieure) est confirmée
@@ -172,7 +172,7 @@
     intérieure dépasse l'extérieure depuis 2024 — première fois depuis
     l'indépendance (53,8 % / 46,2 % du total)."
   confidence: B
-  basis: documented
+  basis: reported
   verification: needs-primary-source
   reasoning: Le chiffre vient du rapport publié de la BCT, rapporté le même jour
     par La Presse et Universnews et détaillé par African Manager ; les trois
@@ -227,7 +227,7 @@
     pas seulement les recettes en devises). Ne jamais additionner ni moyenner
     les deux."
   confidence: B
-  basis: documented
+  basis: reported
   verification: needs-primary-source
   reasoning: Deux sources officielles indépendantes rapportent des chiffres
     proches dans la presse (7,5 Mds TND) ; le chiffre BCT est celui de la bande
@@ -313,6 +313,21 @@
     M uniquement avec l'attribution ONTT."
   confidence: C
   basis: reported
+  basis_override_reason: >-
+    Grade C would imply inferred, but fetched publications state the record
+    total and nationality figures in their own reporting, which supports
+    reported with attribution in the record.
+  review:
+    by: Research pass 2026-12-10
+    date: "2026-12-10"
+    method: source-check
+    note: >-
+      Fetched and read the Destination Tunisie article of 6 January 2025,
+      the African Manager article of 9 January 2025, and the Tunisie
+      Numerique article of 21 March 2025. They state a record 10.2 million
+      estimated non resident entries for 2024, a ministerial announcement of
+      more than 10 million visitors, and entries led by Algerians, Libyans
+      and French visitors.
   verification: needs-primary-source
   attributed_to: ONTT / ministère du Tourisme (estimations annoncées par le
     ministre Sofiane Tekaya fin novembre 2024 et reprises par African Manager,
