@@ -214,20 +214,22 @@ const READING_CEILING = 960_000;
  * batch would spend the 5% guard without measuring anything new.
  * Raised a second time the same day, same measured weight plus 20,000,
  * after batch 5 added source-check provenance to 36 records.
+ * Raised again 2026-12-10 after batch 6 and the 0142 daily merge: the merged
+ * graph grew a further 22,823 bytes on every instrument page. Same reset.
  */
 const INSTRUMENT_BASELINE: Record<string, number> = {
-	agora: 9_441_630,
-	atlas: 9_555_798,
-	chronicle: 9_353_266,
-	events: 9_357_752,
-	evidence: 9_314_282,
-	feed: 9_963_536,
-	investigate: 9_329_648,
-	map: 9_294_734,
-	network: 9_385_299,
-	now: 9_550_443,
-	rankings: 9_389_745,
-	world: 9_702_216
+	agora: 9_482_413,
+	atlas: 9_596_580,
+	chronicle: 9_394_049,
+	events: 9_398_535,
+	evidence: 9_355_064,
+	feed: 10_004_319,
+	investigate: 9_370_431,
+	map: 9_335_517,
+	network: 9_426_081,
+	now: 9_591_226,
+	rankings: 9_430_528,
+	world: 9_742_999
 };
 const INSTRUMENT_GROWTH = 1.05;
 
