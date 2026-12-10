@@ -202,19 +202,24 @@ const READING_CEILING = 960_000;
  * connections and events left it (`static/prose-en.json`, fetched on demand).
  * /events joined as an instrument route at its first measured weight, when the
  * events page moved from a built document into the app.
+ * Raised 2026-12-10 for the five pages below by the measured growth of the
+ * bundled graph when ticket 0143 batch 1 added source-check provenance
+ * (review, reasoning, falsifier text) to 8 records and removed 28 register
+ * entries. No frame or route change: the growth is dataset text, recorded
+ * here on purpose.
  */
 const INSTRUMENT_BASELINE: Record<string, number> = {
 	agora: 9_394_076,
 	atlas: 9_513_484,
 	chronicle: 9_312_075,
 	events: 9_459_984,
-	evidence: 9_260_454,
+	evidence: 9_266_364,
 	feed: 9_939_391,
-	investigate: 9_276_296,
-	map: 9_239_964,
-	network: 9_334_250,
+	investigate: 9_281_731,
+	map: 9_246_817,
+	network: 9_337_382,
 	now: 9_507_717,
-	rankings: 9_339_545,
+	rankings: 9_339_546,
 	world: 9_667_057
 };
 const INSTRUMENT_GROWTH = 1.05;
