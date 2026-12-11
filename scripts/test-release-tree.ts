@@ -70,7 +70,7 @@ if (existsSync(datasetPath)) {
 	// Shipped sources are exactly the cited set over the shipped records.
 	const cited = new Set<string>();
 	for (const [key, value] of Object.entries(dataset)) {
-		if (key === 'meta' || key === 'sources' || key === 'questions' || !Array.isArray(value)) continue;
+		if (key === 'meta' || key === 'sources' || key === 'questions' || key === 'verifications' || !Array.isArray(value)) continue;
 		for (const row of value as Record<string, unknown>[]) {
 			for (const sid of (row.sources as string[] | undefined) ?? []) cited.add(sid);
 			for (const d of (row.disputes as Record<string, unknown>[] | undefined) ?? []) {
