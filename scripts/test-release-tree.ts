@@ -119,7 +119,7 @@ function syntheticDataset(events: Record<string, unknown>[]) {
 	};
 }
 
-function build(events: Record<string, unknown>[]) {
+function build(events: Record<string, unknown>[], extra: Record<string, unknown> = {}) {
 	return buildReleaseTree({
 		release: '2026.12',
 		commit: '0'.repeat(40),
@@ -127,8 +127,9 @@ function build(events: Record<string, unknown>[]) {
 		corrections: null,
 		codeLicense: 'MIT\n',
 		dataLicense: 'CC BY 4.0\n',
-		changelog: '# API changelog\n'
-	});
+		changelog: '# API changelog\n',
+		...extra
+	} as Parameters<typeof buildReleaseTree>[0]);
 }
 
 function writeTree(files: Map<string, Buffer>, dir: string): void {
@@ -205,7 +206,7 @@ try {
 	writeTree(good, dir);
 	const result = verifyTree(dir);
 	ok('verifier passes the synthetic tree', result.errors.length === 0, result.errors.join('; '));
-	ok('verifier counts the synthetic records', result.events === 2 && result.sources === 3, `${result.events} events ${result.sources} sources`);
+	ok('verifier counts the synthetic records', result.counts.events === 2 && result.counts.sources === 3, `${result.counts.events} events ${result.counts.sources} sources`);
 
 	const cliOut = execFileSync('npx', ['tsx', join(ROOT, 'scripts', 'release-verify.ts'), dir], {
 		cwd: ROOT,
@@ -239,6 +240,103 @@ try {
 	rmSync(dir, { recursive: true, force: true });
 }
 
+// --- other kinds ---------------------------------------------------------------
+{
+	const multi = buildReleaseTree({
+		release: '2026.12',
+		commit: '0'.repeat(40),
+		corrections: null,
+		dataset: {
+			meta: { datasetHash: 'b'.repeat(64), cutoff: Date.UTC(2026, 10, 30) },
+			sources,
+			people: [
+				{
+					id: 'starter-person',
+					name_en: 'Starter Person',
+					layers: ['political'],
+					summary: 'A starter person record.',
+					summary_fr_by: 'model-reviewed',
+					confidence: 'B',
+					verification: 'unflagged',
+					reasoning: 'Reasoned from the record.',
+					reasoning_fr: 'Raisonne depuis le dossier.',
+					disputes: [],
+					sources: ['src-one'],
+					timeline: [{ year: 2020 }],
+					group: 'Other'
+				}
+			],
+			positions: [
+				{
+					id: 'pos-starter',
+					role: 'role-starter',
+					holder: 'starter-person',
+					start: '2020-01-01',
+					end: '2024-01-01',
+					confidence: 'B',
+					verification: 'unflagged',
+					disputes: [],
+					notes: [],
+					sources: ['src-two'],
+					roleTitle: 'Starter Role',
+					datesInferred: false
+				}
+			],
+			roles: [
+				{
+					id: 'role-starter',
+					title_en: 'Starter Role',
+					institution: 'inst-starter',
+					authority: 5,
+					sources: []
+				}
+			]
+		} as Parameters<typeof buildReleaseTree>[0]['dataset']
+	});
+	const mManifest = parseDoc(multi, 'manifest.json');
+	ok('multi-kind tree ships every kind with records', Array.isArray(mManifest.kinds) && (mManifest.kinds as string[]).includes('people') && (mManifest.kinds as string[]).includes('roles'), JSON.stringify(mManifest.kinds));
+	const person = parseDoc(multi, 'people/starter-person.json').data as Record<string, unknown>;
+	const personEnv = person.envelope as Record<string, unknown>;
+	ok('person without authored basis derives it', personEnv.basis === 'reported');
+	ok('envelope keeps reasoning translation', personEnv.reasoning_fr === 'Raisonne depuis le dossier.');
+	ok('person claim drops derived timeline', !('timeline' in (person.claim as Record<string, unknown>)));
+	const position = parseDoc(multi, 'positions/pos-starter.json').data as Record<string, unknown>;
+	ok('position claim drops derived role title', !('roleTitle' in (position.claim as Record<string, unknown>)));
+	const role = parseDoc(multi, 'roles/role-starter.json').data as Record<string, unknown>;
+	ok('generic kind carries a null envelope', role.envelope === null && role.envelope_hash === null);
+	const multiDir = mkdtempSync(join(tmpdir(), 'dt-release-multi-'));
+	try {
+		writeTree(multi, multiDir);
+		const multiResult = verifyTree(multiDir);
+		ok('verifier passes the multi-kind tree', multiResult.errors.length === 0, multiResult.errors.slice(0, 3).join('; '));
+	} finally {
+		rmSync(multiDir, { recursive: true, force: true });
+	}
+}
+
+// --- changes against the previous release --------------------------------------
+{
+	const before = build([
+		syntheticEvent(),
+		syntheticEvent({ id: 'second-event', disputes: [], contested: [], sources: ['src-two'] })
+	]);
+	const beforeIndex = parseDoc(before, 'events/index.json').data as { id: string; record_hash: string }[];
+	const previousHashes = new Map(beforeIndex.map((r) => [`event/${r.id}`, r.record_hash]));
+	const after = build(
+		[
+			syntheticEvent({ summary: 'Tunisia becomes independent and builds a small army.' }),
+			syntheticEvent({ id: 'third-event', disputes: [], contested: [], sources: ['src-three'] })
+		],
+		{ previousHashes, previous: '2026.11' }
+	);
+	const lines = (after.get('changes.jsonl')?.toString('utf8') ?? '').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l) as { id: string; change: string });
+	const byId = new Map(lines.map((l) => [l.id, l.change]));
+	ok('changes lists the changed event', byId.get('event/independence') === 'changed');
+	ok('changes lists the removed event', byId.get('event/second-event') === 'removed');
+	ok('changes lists the added event', byId.get('event/third-event') === 'added');
+	ok('manifest names the previous release', parseDoc(after, 'manifest.json').previous === '2026.11');
+}
+
 // --- real dataset --------------------------------------------------------------
 const datasetPath = join(ROOT, 'static', 'dataset.json');
 if (existsSync(datasetPath)) {
@@ -246,6 +344,9 @@ if (existsSync(datasetPath)) {
 	const files = buildReleaseTree({ release: '2026.12', commit: '0'.repeat(40), dataset, corrections: null });
 	const eventFiles = [...files.keys()].filter((p) => p.startsWith('events/') && p.endsWith('.json') && p !== 'events/index.json');
 	ok('real dataset builds one file per event', eventFiles.length === (dataset.events?.length ?? 0), `${eventFiles.length} files`);
+	const realManifest = parseDoc(files, 'manifest.json');
+	ok('real dataset ships every populated kind', Array.isArray(realManifest.kinds) && (realManifest.kinds as string[]).length >= 19, JSON.stringify(realManifest.kinds));
+	ok('real tree ships the full source register', [...files.keys()].filter((p) => p.startsWith('sources/')).length === (dataset.sources?.length ?? 0), `${dataset.sources?.length} sources`);
 	const realDir = mkdtempSync(join(tmpdir(), 'dt-release-real-'));
 	try {
 		writeTree(files, realDir);

@@ -23,3 +23,25 @@ unknown support state as `unchecked`.
 
 Not in this release: other record kinds, a DOI, hosted files, and the query
 tier. See `docs/public-data-releases.md`.
+
+## 1.0 additive, next release (every kind)
+
+- Per-record files for every populated kind: institutions, people,
+  positions, relationships, events, agreements, world-claims, companies,
+  contracts, licences, vacancies, declarations, education, regions, places,
+  eras, roles, questions and hypotheses. Claim kinds carry the full
+  envelope; eras, roles, questions and hypotheses publish authored fields
+  with a null envelope.
+- Every source in the register ships under `sources/`, cited or not, with
+  `cited_by` recomputed over all shipped records.
+- `bulk/dataset.json.gz` carries the canonical dataset of the build.
+- `changes.jsonl` lists added, changed and removed record ids against the
+  previous release when a previous tree is supplied (--previous-tree, or
+  the newest sibling tree under `v1/`).
+- `releases.json` and `v1/latest.json` sit beside the release trees as
+  pointers. They are outside the immutable tree and its checksums.
+- Envelope reasoning and falsifier translations ship as optional envelope
+  fields (`reasoning_fr`, `reasoning_ar`, `falsifiable_by_fr`,
+  `falsifiable_by_ar`) when a record carries them.
+
+Still not in any release: a DOI, hosted files, and the query tier.
