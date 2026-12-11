@@ -1,7 +1,7 @@
 /**
  * The one DeepEpisteme engine instance this repository uses.
  *
- * The engine is pinned by commit in package.json and holds no module state:
+ * The engine is pinned exactly in package.json and holds no module state:
  * everything it answers is closed over the deployment below. The deployment is
  * Tunisia's own parameters and vocabulary, loaded the same way the local
  * bindings in scripts/dates.ts and scripts/schema.ts are configured: from

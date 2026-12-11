@@ -189,6 +189,18 @@ export function buildReleaseTreeForDt(
 	});
 }
 
+/** Release-id ordering: YYYY.MM[.N] compared numerically, so 2026.12.10 sorts after 2026.12.2. */
+export function compareReleaseIds(a: string, b: string): number {
+	const parts = (s: string): number[] => s.split('.').map((p) => Number.parseInt(p, 10) || 0);
+	const pa = parts(a);
+	const pb = parts(b);
+	for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+		const diff = (pa[i] ?? 0) - (pb[i] ?? 0);
+		if (diff !== 0) return diff;
+	}
+	return 0;
+}
+
 function argValue(argv: string[], name: string): string | undefined {
 	const i = argv.indexOf(name);
 	return i >= 0 ? argv[i + 1] : undefined;
@@ -261,7 +273,7 @@ function main(argv: string[]): void {
 						existsSync(join(v1Dir, e.name, 'manifest.json'))
 				)
 				.map((e) => e.name)
-				.sort();
+				.sort(compareReleaseIds);
 			const newest = candidates[candidates.length - 1];
 			if (newest) {
 				const prev = previousHashesFromTree(join(v1Dir, newest));

@@ -18,7 +18,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { verifyReleaseTree } from 'deepepisteme/publish';
-import { buildReleaseTreeForDt, convertDataset } from './release-tree.ts';
+import { buildReleaseTreeForDt, compareReleaseIds, convertDataset } from './release-tree.ts';
 import { engine } from './engine.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -53,6 +53,8 @@ function writeTree(files: Map<string, Buffer>, dir: string): void {
 		writeFileSync(target, bytes);
 	}
 }
+
+ok('release ids order patch numbers numerically', compareReleaseIds('2026.12.10', '2026.12.2') > 0 && compareReleaseIds('2026.12', '2026.12.1') < 0 && compareReleaseIds('2027.01', '2026.12.9') > 0);
 
 const datasetPath = join(ROOT, 'static', 'dataset.json');
 if (existsSync(datasetPath)) {
