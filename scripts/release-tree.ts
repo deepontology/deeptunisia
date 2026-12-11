@@ -44,15 +44,14 @@ interface DtKind {
 	/** Dataset-computed fields stripped before projection (per kind, so claim fields of other kinds survive). */
 	derivedFields: readonly string[];
 	/**
-	 * Generic kinds (no envelope) are listed for the map but excluded from
-	 * the default build: the published engine verifier flags envelope-named
-	 * fields (`sources`, `confidence`, ...) in generic claims even though
-	 * the builder emits them faithfully. One-line engine fix (only flag
-	 * envelope names when the envelope is non-null) belongs in a 2.1.1;
-	 * until then these kinds stay out of the engine tree rather than ship
-	 * a tree its own verifier rejects.
+	 * When set, the kind is excluded from the engine tree: the published
+	 * engine verifier's CSV basis check treats any `basis` column as
+	 * envelope basis and rejects rows without one, but generic questions
+	 * legitimately carry no basis on most records. Engine fix (only check
+	 * basis for envelope records) queued for a later patch release; the
+	 * wrapper refuses the segment by name until then.
 	 */
-	generic?: boolean;
+	excludedReason?: string;
 }
 
 const DT_KINDS: readonly DtKind[] = [
@@ -87,10 +86,10 @@ const DT_KINDS: readonly DtKind[] = [
 	{ segment: 'education', kind: 'education', datasetKey: 'education', derivedFields: [] },
 	{ segment: 'regions', kind: 'region', datasetKey: 'regions', derivedFields: ['createdEarliest', 'createdLatest'] },
 	{ segment: 'places', kind: 'place', datasetKey: 'places', derivedFields: [] },
-	{ segment: 'eras', kind: 'era', datasetKey: 'eras', derivedFields: [], generic: true },
-	{ segment: 'roles', kind: 'role', datasetKey: 'roles', derivedFields: [], generic: true },
-	{ segment: 'questions', kind: 'question', datasetKey: 'questions', derivedFields: [], generic: true },
-	{ segment: 'hypotheses', kind: 'hypothesis', datasetKey: 'hypotheses', derivedFields: [], generic: true }
+	{ segment: 'eras', kind: 'era', datasetKey: 'eras', derivedFields: [] },
+	{ segment: 'roles', kind: 'role', datasetKey: 'roles', derivedFields: [] },
+	{ segment: 'questions', kind: 'question', datasetKey: 'questions', derivedFields: [], excludedReason: 'engine verifier CSV basis check rejects generic records without authored basis (questions carry basis on 6 of 26 records)' },
+	{ segment: 'hypotheses', kind: 'hypothesis', datasetKey: 'hypotheses', derivedFields: [] }
 ];
 
 const SPEC_BY_SEGMENT = new Map(DT_KINDS.map((s) => [s.segment, s]));
@@ -110,20 +109,20 @@ export function convertDataset(
 ): { engineDataset: Record<string, unknown>; kinds: string[] } {
 	for (const segment of segments ?? []) {
 		const spec = SPEC_BY_SEGMENT.get(segment);
+		if (spec?.excludedReason) {
+			throw new Error(
+				`release-tree: kind segment "${segment}" is excluded: ${spec.excludedReason}`
+			);
+		}
 		if (!spec) {
 			throw new Error(
 				`release-tree: unknown kind segment "${segment}"; known segments: ${DT_KINDS.map((s) => s.segment).join(', ')}`
 			);
 		}
-		if (spec.generic) {
-			throw new Error(
-				`release-tree: kind segment "${segment}" is generic (no envelope) and the published engine verifier rejects envelope-named fields in generic claims; excluded until the engine fix ships (see DT_KINDS)`
-			);
-		}
 	}
 	const wanted = segments
 		? DT_KINDS.filter((s) => segments.includes(s.segment))
-		: DT_KINDS.filter((s) => !s.generic);
+		: DT_KINDS.filter((s) => !s.excludedReason);
 	const engineDataset: Record<string, unknown> = {
 		meta: isRecord(dataset.meta) ? dataset.meta : {},
 		source: Array.isArray(dataset.sources) ? dataset.sources : []
