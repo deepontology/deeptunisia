@@ -322,6 +322,10 @@ try {
 	]);
 	const beforeIndex = parseDoc(before, 'events/index.json').data as { id: string; record_hash: string }[];
 	const previousHashes = new Map(beforeIndex.map((r) => [`event/${r.id}`, r.record_hash]));
+	for (const sid of ['src-one', 'src-two', 'src-three']) {
+		const sdoc = parseDoc(before, `sources/${sid}.json`).data as { record_hash: string };
+		previousHashes.set(`source/${sid}`, sdoc.record_hash);
+	}
 	const after = build(
 		[
 			syntheticEvent({ summary: 'Tunisia becomes independent and builds a small army.' }),
@@ -334,6 +338,7 @@ try {
 	ok('changes lists the changed event', byId.get('event/independence') === 'changed');
 	ok('changes lists the removed event', byId.get('event/second-event') === 'removed');
 	ok('changes lists the added event', byId.get('event/third-event') === 'added');
+	ok('changes has no source lines when sources are unchanged', !lines.some((l) => l.id.startsWith('source/')));
 	ok('manifest names the previous release', parseDoc(after, 'manifest.json').previous === '2026.11');
 }
 

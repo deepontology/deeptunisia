@@ -1349,6 +1349,16 @@ export function previousHashesFromTree(treeDir: string): { release: string; hash
 		const indexDoc = JSON.parse(readFileSync(indexPath, 'utf8')) as { data?: { id: string; record_hash: string }[] };
 		for (const row of indexDoc.data ?? []) hashes.set(`${spec.kind}/${row.id}`, row.record_hash);
 	}
+	const sourcesDir = join(treeDir, 'sources');
+	if (existsSync(sourcesDir)) {
+		for (const name of readdirSync(sourcesDir)) {
+			if (!name.endsWith('.json')) continue;
+			const doc = JSON.parse(readFileSync(join(sourcesDir, name), 'utf8')) as {
+				data?: { id: string; record_hash: string };
+			};
+			if (doc.data?.id) hashes.set(`source/${doc.data.id}`, doc.data.record_hash);
+		}
+	}
 	return { release: String(manifest.release ?? ''), hashes };
 }
 

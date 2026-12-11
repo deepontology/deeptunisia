@@ -398,6 +398,7 @@ export function verifyTree(dir: string): Parsed {
 		if (rel !== `sources/${id}.json`) fail(`${rel}: source id "${id}" does not match its file name`);
 		const expectHash = `sha256:${sha256Hex(canonicalJson({ kind: 'source', id: data.id, source: data.source }))}`;
 		if (data.record_hash !== expectHash) fail(`${rel}: record_hash does not recompute`);
+		hashByKindId.set(`source/${id}`, String(data.record_hash));
 		recordLines.push(`source/${id} ${data.record_hash}`);
 		const citedBy = isObject(data.cited_by) ? data.cited_by : undefined;
 		const citedIds = Array.isArray(citedBy?.ids) ? (citedBy.ids as string[]) : [];
