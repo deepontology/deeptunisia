@@ -64,14 +64,13 @@ if (existsSync(datasetPath)) {
 		kinds?: string[];
 		counts?: Record<string, number>;
 	};
-	ok('engine path ships every populated claim kind', Array.isArray(manifest.kinds) && manifest.kinds.length === 15, JSON.stringify(manifest.kinds));
+	ok('engine path ships every populated kind', Array.isArray(manifest.kinds) && manifest.kinds.length === 18, JSON.stringify(manifest.kinds));
 	ok('events segment carries every event', [...files.keys()].filter((p) => p.startsWith('events/') && p.endsWith('.json') && p !== 'events/index.json').length === ((dataset.events as unknown[])?.length ?? 0));
 
 	// Shipped sources are exactly the cited set over the shipped records.
 	const cited = new Set<string>();
-	const CLAIM_KEYS = new Set(['institutions', 'people', 'positions', 'relationships', 'events', 'agreements', 'worldClaims', 'companies', 'contracts', 'licences', 'vacancies', 'declarations', 'education', 'regions', 'places']);
 	for (const [key, value] of Object.entries(dataset)) {
-		if (!CLAIM_KEYS.has(key) || !Array.isArray(value)) continue;
+		if (key === 'meta' || key === 'sources' || key === 'questions' || key === 'verifications' || !Array.isArray(value)) continue;
 		for (const row of value as Record<string, unknown>[]) {
 			for (const sid of (row.sources as string[] | undefined) ?? []) cited.add(sid);
 			for (const d of (row.disputes as Record<string, unknown>[] | undefined) ?? []) {
@@ -144,7 +143,7 @@ if (existsSync(datasetPath)) {
 
 	// convertDataset keeps every populated kind and drops zero-record kinds by default.
 	const converted = convertDataset(dataset);
-	ok('conversion covers every populated claim kind', converted.kinds.length === 15, converted.kinds.join(','));
+	ok('conversion covers every populated kind', converted.kinds.length === 18, converted.kinds.join(','));
 } else {
 	ok('real dataset tree (skipped: run npm run data first)', true);
 }

@@ -74,13 +74,12 @@ and covered by the equivalence test:
   position/relationship/person records hash differently with identical
   content.
 - Only cited sources ship (the engine publisher ships the sources the
-  shipped records cite), not the whole register: uncited sources and
-  sources cited only by generic kinds are absent.
-- Generic kinds (eras, roles, questions, hypotheses) are excluded for
-  now: the published engine verifier flags envelope-named fields in
-  generic claims even though the builder emits them faithfully. The
-  wrapper refuses those segments until the one-line engine verifier fix
-  ships in a later release.
+  shipped records cite), not the whole register: uncited sources are
+  absent.
+- Generic kinds (eras, roles, hypotheses) publish with a null envelope
+  and ship since engine 2.1.1 fixed the verifier's generic-claim check.
+  Questions stay excluded until the verifier's CSV basis check learns to
+  scope itself to envelope records (see the kinds paragraph above).
 - The wrapper `deployment.name` is the jurisdiction name the deployment
   object carries; record hashes are unaffected.
 
@@ -113,8 +112,13 @@ reader find the newest one.
 Kinds shipped by default: institutions, people, positions, relationships,
 events, agreements, world-claims, companies, contracts, licences,
 vacancies, declarations, education, regions and places carry the full
-claim envelope. Kinds with zero records are skipped rather than shipped
-empty.
+claim envelope. Eras, roles and hypotheses are generic kinds (null
+envelope) and ship authored fields including envelope-named ones
+(`sources`, `confidence`) in claim. Questions are excluded for now: the
+engine verifier's CSV basis check rejects generic rows without an authored
+basis, and questions carry one on only 6 of 26 records. The wrapper
+refuses the segment by name until the engine fix ships. Kinds with zero
+records are skipped rather than shipped empty.
 
 Every record file carries the same wrapper: `schema`
 (`deepepisteme.api/1.0`), `deployment`, `release` (id, dataset hash, commit,
@@ -240,9 +244,6 @@ arrangement, translations and framing, not the quoted material.
 
 ## What this slice does not do
 
-- Generic kinds in the tree (eras, roles, questions, hypotheses): excluded
-  until the engine verifier fix ships (see above). The wrapper refuses
-  those segments explicitly rather than failing verification.
 - Hosting. No R2 bucket, custom domain or upload is part of this change,
   and no release workflow change: a `data-*` tag workflow belongs with the
   hosting prerequisites (bucket, domain, scoped token), which are owner
