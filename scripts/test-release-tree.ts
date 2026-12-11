@@ -64,13 +64,13 @@ if (existsSync(datasetPath)) {
 		kinds?: string[];
 		counts?: Record<string, number>;
 	};
-	ok('engine path ships every populated kind', Array.isArray(manifest.kinds) && manifest.kinds.length === 18, JSON.stringify(manifest.kinds));
+	ok('engine path ships every populated kind', Array.isArray(manifest.kinds) && manifest.kinds.length === 19, JSON.stringify(manifest.kinds));
 	ok('events segment carries every event', [...files.keys()].filter((p) => p.startsWith('events/') && p.endsWith('.json') && p !== 'events/index.json').length === ((dataset.events as unknown[])?.length ?? 0));
 
 	// Shipped sources are exactly the cited set over the shipped records.
 	const cited = new Set<string>();
 	for (const [key, value] of Object.entries(dataset)) {
-		if (key === 'meta' || key === 'sources' || key === 'questions' || key === 'verifications' || !Array.isArray(value)) continue;
+		if (key === 'meta' || key === 'sources' || key === 'verifications' || !Array.isArray(value)) continue;
 		for (const row of value as Record<string, unknown>[]) {
 			for (const sid of (row.sources as string[] | undefined) ?? []) cited.add(sid);
 			for (const d of (row.disputes as Record<string, unknown>[] | undefined) ?? []) {
@@ -143,9 +143,45 @@ if (existsSync(datasetPath)) {
 
 	// convertDataset keeps every populated kind and drops zero-record kinds by default.
 	const converted = convertDataset(dataset);
-	ok('conversion covers every populated kind', converted.kinds.length === 18, converted.kinds.join(','));
+	ok('conversion covers every populated kind', converted.kinds.length === 19, converted.kinds.join(','));
 } else {
 	ok('real dataset tree (skipped: run npm run data first)', true);
+}
+
+// Previous-tree detection orders patch releases numerically, in the sibling
+// filter as well as the sort: building 2026.12.10 must see 2026.12.9 as
+// previous, and building 2027.01 with both patches present must pick 2026.12.10.
+if (existsSync(datasetPath)) {
+	const siblingRoot = mkdtempSync(join(tmpdir(), 'dt-release-siblings-'));
+	try {
+		const writeSibling = (rel: string): void => {
+			const dir = join(siblingRoot, 'v1', rel);
+			mkdirSync(dir, { recursive: true });
+			writeFileSync(join(dir, 'manifest.json'), JSON.stringify({ release: rel, kinds: [] }) + '\n');
+		};
+		const buildRelease = (rel: string): string => {
+			execFileSync(
+				'npx',
+				[
+					'tsx',
+					join(ROOT, 'scripts', 'release-tree.ts'),
+					'--release', rel,
+					'--kinds', 'events',
+					'--out', join(siblingRoot, 'v1', rel),
+					'--force'
+				],
+				{ cwd: ROOT, encoding: 'utf8', stdio: 'pipe' }
+			);
+			return String(
+				(JSON.parse(readFileSync(join(siblingRoot, 'v1', rel, 'manifest.json'), 'utf8')) as { previous?: unknown }).previous
+			);
+		};
+		writeSibling('2026.12.9');
+		ok('building 2026.12.10 names 2026.12.9 as previous', buildRelease('2026.12.10') === '2026.12.9');
+		ok('building 2027.01 names 2026.12.10 as previous', buildRelease('2027.01') === '2026.12.10');
+	} finally {
+		rmSync(siblingRoot, { recursive: true, force: true });
+	}
 }
 
 console.log(`\n  ${checks - failures}/${checks} release tree checks passed\n`);

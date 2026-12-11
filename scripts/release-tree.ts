@@ -43,15 +43,6 @@ interface DtKind {
 	datasetKey: string;
 	/** Dataset-computed fields stripped before projection (per kind, so claim fields of other kinds survive). */
 	derivedFields: readonly string[];
-	/**
-	 * When set, the kind is excluded from the engine tree: the published
-	 * engine verifier's CSV basis check treats any `basis` column as
-	 * envelope basis and rejects rows without one, but generic questions
-	 * legitimately carry no basis on most records. Engine fix (only check
-	 * basis for envelope records) queued for a later patch release; the
-	 * wrapper refuses the segment by name until then.
-	 */
-	excludedReason?: string;
 }
 
 const DT_KINDS: readonly DtKind[] = [
@@ -88,7 +79,7 @@ const DT_KINDS: readonly DtKind[] = [
 	{ segment: 'places', kind: 'place', datasetKey: 'places', derivedFields: [] },
 	{ segment: 'eras', kind: 'era', datasetKey: 'eras', derivedFields: [] },
 	{ segment: 'roles', kind: 'role', datasetKey: 'roles', derivedFields: [] },
-	{ segment: 'questions', kind: 'question', datasetKey: 'questions', derivedFields: [], excludedReason: 'engine verifier CSV basis check rejects generic records without authored basis (questions carry basis on 6 of 26 records)' },
+	{ segment: 'questions', kind: 'question', datasetKey: 'questions', derivedFields: [] },
 	{ segment: 'hypotheses', kind: 'hypothesis', datasetKey: 'hypotheses', derivedFields: [] }
 ];
 
@@ -109,11 +100,6 @@ export function convertDataset(
 ): { engineDataset: Record<string, unknown>; kinds: string[] } {
 	for (const segment of segments ?? []) {
 		const spec = SPEC_BY_SEGMENT.get(segment);
-		if (spec?.excludedReason) {
-			throw new Error(
-				`release-tree: kind segment "${segment}" is excluded: ${spec.excludedReason}`
-			);
-		}
 		if (!spec) {
 			throw new Error(
 				`release-tree: unknown kind segment "${segment}"; known segments: ${DT_KINDS.map((s) => s.segment).join(', ')}`
@@ -122,7 +108,7 @@ export function convertDataset(
 	}
 	const wanted = segments
 		? DT_KINDS.filter((s) => segments.includes(s.segment))
-		: DT_KINDS.filter((s) => !s.excludedReason);
+		: DT_KINDS;
 	const engineDataset: Record<string, unknown> = {
 		meta: isRecord(dataset.meta) ? dataset.meta : {},
 		source: Array.isArray(dataset.sources) ? dataset.sources : []
@@ -268,7 +254,7 @@ function main(argv: string[]): void {
 					(e) =>
 						e.isDirectory() &&
 						e.name !== self &&
-						e.name < String(self) &&
+						compareReleaseIds(e.name, String(self)) < 0 &&
 						existsSync(join(v1Dir, e.name, 'manifest.json'))
 				)
 				.map((e) => e.name)
