@@ -6,7 +6,7 @@ Runbook for publishing a built release tree to the files tier at
 is the operator sequence around it. Nothing in the repository holds
 credentials, and this runbook never asks you to paste a secret into a file.
 
-## What exists (created 2026-12-11 by Justice)
+## What exists (created 2026-12-11)
 
 - R2 bucket: `deeptunisia-releases` (Cloudflare R2).
 - Custom domain: `data.deeptunisia.org` attached to the bucket and
