@@ -1,10 +1,10 @@
-# research-0101-jort: the Journal officiel de la République tunisienne for
+# research-jort: the Journal officiel de la République tunisienne for
 #   Tuesday 1 December 2026 (issue 115) and the 27 November to 1 December gap
 #
-# Mission: daily sweep 2026-12-01, ticket 0101, gate 1. Find issue 115 of
+# Mission: daily sweep 2026-12-01. Find issue 115 of
 #   Tuesday 1 December 2026, identify any appointment, dismissal, ratification,
 #   decree or law text it carries, and check the gap since issue 114 of Friday
-#   27 November 2026. The earlier run 0081 covered three ratification decrees
+#   27 November 2026. Earlier research covered three ratification decrees
 #   from issue 114 but could not open the gazette itself.
 #
 # Window: publication dates 2026-11-27 to 2026-12-01. Read at 2026-12-01T14:35Z,
@@ -45,7 +45,7 @@
 #   https://www.pist.tn/jort/2026/2026F/Jo1142026.pdf, 959,467 bytes, signed by
 #   the Imprimerie Officielle on 2026.11.27 at 15:37:19 +01, headed "Vendredi 17
 #   joumada II 1448, 27 novembre 2026, 169ème année, N° 114".
-#   That PDF settles three points that run 0081 had to leave open:
+#   That PDF settles three points that earlier research had to leave open:
 #   - decrees 2026-286, 2026-287 and 2026-288 are all dated 25 November 2026,
 #     signed "Le Président de la République, Kaïs Saïed", printed at page 2754;
 #   - decree 287 recites the agreement as "signé à Tunis le 17 septembre 2026",
@@ -53,10 +53,10 @@
 #     act or a separate account, not the date in the instrument;
 #   - the gazette names the German party "l'Institut allemand de crédit pour la
 #     reconstruction (kfw)", where the TAP wire said "La banque allemande pour
-#     le développement et la reconstruction (KfW)". The title_fr of the 0081
+#     le développement et la reconstruction (KfW)". The title_fr of the earlier
 #     record for decree 288 can be corrected to the gazette wording.
 #   The gazette text of 287 states no amount, which leaves the EUR 60.92
-#   million dispute in 0081 open. Those three records are not duplicated here;
+#   million dispute in that research open. Those three records are not duplicated here;
 #   this paragraph is a note for their reviewer.
 #
 # What this run did find, and did not expect: issue 114 carries eight health
