@@ -1,0 +1,201 @@
+events:
+  - id: T001
+    date: "2010"
+    end_date: null
+    description:
+      en: "Pre-revolution productive baseline: CPG produces 8.131 Mt phosphate, domestic crude reaches 3,788 ktep, primary energy independence stands at 80.5%, and the energy trade deficit is just -483.4 MD."
+      ar: "المرجع الإنتاجي لسنة 2010: إنتاج الفوسفات 8.131 مليون طن، النفط الخام 3,788 ألف طن، الاستقلالية الطاقية 80.5%، والعجز التجاري الطاقي -483.4 مليون دينار فقط."
+    source: S23
+    entity: onem-energy
+    type: baseline
+    section: S05
+  - id: T002
+    date: "2012"
+    end_date: null
+    description:
+      en: "Ministry of Finance reclassifies cash and complementary petroleum royalties from non-tax revenue into petroleum corporate income tax, creating a structural break in historical revenue series."
+      ar: "وزارة المالية تعيد تصنيف الأتاوى البترولية النقدية والتكميلية من الموارد غير الجبائية إلى الضريبة على الشركات البترولية."
+    source: S04
+    entity: mof-tunisia
+    type: accounting
+    section: S01
+  - id: T003
+    date: "2014"
+    end_date: null
+    description:
+      en: "Actual tax share of total budget revenue reaches 91.72% (18,673.58 / 20,360.18 MD), later cited in parliament as the 91.7% historical benchmark."
+      ar: "بلوغ حصة الجباية الفعلية 91.72% من موارد الميزانية، وهي النسبة المرجعية التي استُحضرَت لاحقا في البرلمان."
+    source: S04
+    entity: mof-tunisia
+    type: milestone
+    section: S01
+  - id: T004
+    date: "2015"
+    end_date: null
+    description:
+      en: "INS CPI base year (2015 = 100) and average 48-hour SMIG of 331.97 TND/month establish the decade purchasing-power benchmark."
+      ar: "سنة أساس مؤشر الأسعار للمعهد الوطني للإحصاء (2015 = 100) بمتوسط أجر أدنى 331.97 دينار/شهر لنظام 48 ساعة."
+    source: S06
+    entity: ins-tunisia
+    type: baseline
+    section: S02
+  - id: T005
+    date: "2021-02-17"
+    end_date: null
+    description:
+      en: "Last formal IMF Article IV Executive Board conclusion for Tunisia (Country Report No. 21/44), beginning a surveillance gap of 5 years and 9.5 months as of December 2026."
+      ar: "آخر استكمال رسمي لمراجعة المادة الرابعة لمجلس إدارة صندوق النقد الدولي حول تونس، بداية فجوة رقابية بلغت 5 سنوات و9.5 أشهر حتى ديسمبر 2026."
+    source: S13
+    entity: imf-fund
+    type: institutional
+    section: S04
+  - id: T006
+    date: "2022-04"
+    end_date: null
+    description:
+      en: "Tunisia signs its first USD 700M budget-support facility with Afreximbank (5.76% fixed, 7y/2y grace) backed by USD 400M in blocked cash collateral earning 1.65%."
+      ar: "توقيع أول قرض لدعم الميزانية مع أفريكسيمبنك بقيمة 700 مليون دولار بفائدة 5.76% مقابل حجز 400 مليون دولار وديعة ضمان بفائدة 1.65%."
+    source: S14
+    entity: afreximbank
+    type: financing
+    section: S04
+  - id: T007
+    date: "2022-10-15"
+    end_date: null
+    description:
+      en: "IMF and Tunisia announce a 48-month USD 1.9B (SDR 1.472B) Extended Fund Facility Staff-Level Agreement conditioned on subsidy and SOE reforms."
+      ar: "الإعلان عن اتفاق على مستوى الخبراء مع صندوق النقد لتسهيل ممدد بقيمة 1.9 مليار دولار على 48 شهرا."
+    source: S13
+    entity: imf-fund
+    type: agreement
+    section: S04
+  - id: T008
+    date: "2023-04-06"
+    end_date: null
+    description:
+      en: "Speaking in Monastir, President Kais Saied rejects IMF diktats, stresses self-reliance, and explicitly invokes the January 1984 bread riots."
+      ar: "الرئيس قيس سعيد يرفض في المنستير إملاءات صندوق النقد ويؤكد التعويل على الذات مستحضرا أحداث جانفي 1984."
+    source: S13
+    entity: kais-saied
+    type: policy
+    section: S04
+  - id: T009
+    date: "2024-02"
+    end_date: null
+    description:
+      en: "First statutory derogation to Article 25 of BCT Law 2016-35 authorizes 7,000 MD in direct zero-interest Central Bank advances; Tunisia repays EUR 850M Eurobond in cash."
+      ar: "أول استثناء تشريعي للفصل 25 من قانون البنك المركزي يتيح 7,000 مليون دينار تسهيلات دون فائدة مع تسديد يوروبوند بـ 850 مليون يورو نقدا."
+    source: S17
+    entity: bct-central-bank
+    type: financing
+    section: S04
+  - id: T010
+    date: "2024-11"
+    end_date: null
+    description:
+      en: "Afreximbank Amendment 1 (USD 500M, 5.51% fixed, 5y/1y grace) locks USD 350M in 5-year collateral at 1.65%, leaving only USD 150M net usable liquidity."
+      ar: "ملحق قرض أفريكسيمبنك الثاني بقيمة 500 مليون دولار (5.51%) يحجز 350 مليون دولار لخمس سنوات بفائدة 1.65%، تاركا 150 مليون دولار صافية فقط."
+    source: S14
+    entity: afreximbank
+    type: financing
+    section: S04
+  - id: T011
+    date: "2025-10-02"
+    end_date: null
+    description:
+      en: "Decree-Law No. 2025-3 dated 2 October 2025 (JORT No. 121 published 3 October 2025) repeals 2022 community-company minimums, cutting thresholds to 10/15 members and 5k/10k TND with 10-year tax exemption and 25-40y state land leases."
+      ar: "صدور المرسوم عدد 2025-3 المخفض لشروط تأسيس الشركات الأهلية إلى 10/15 عضوا و5/10 آلاف دينار مع إعفاء جبائي لعشر سنوات."
+    source: S27
+    entity: kais-saied
+    type: legislation
+    section: S05
+  - id: T012
+    date: "2025-12-31"
+    end_date: null
+    description:
+      en: "Historic banking crossover: resident banks earn 43.4% of Net Banking Income from sovereign securities (3,652 MD, +33.2%), overtaking net interest margin (37.7%, 3,170 MD, -14.6%)."
+      ar: "تقاطع بنكي تاريخي في 2025: عائدات الأوراق السيادية (43.4%، 3,652 مليون دينار) تتجاوز هامش الإقراض التقليدي (37.7%، 3,170 مليون دينار)."
+    source: S18
+    entity: bct-central-bank
+    type: milestone
+    section: S04
+  - id: T013
+    date: "2026-02-28"
+    end_date: null
+    description:
+      en: "US-Israeli strikes on Iran disrupt Strait of Hormuz transit; Brent crude surges from USD 72.87/bbl toward a USD 115-120/bbl 2026 peak and sidelines 17% of Qatar LNG capacity."
+      ar: "اضطرابات مضيق هرمز تدفع خام برنت من 72.87 دولارا نحو ذروة 115-120 دولارا وتعطل 17% من قدرات الغاز المسال القطري."
+    source: S12
+    entity: onem-energy
+    type: shock
+    section: S03
+  - id: T014
+    date: "2026-04-30"
+    end_date: null
+    description:
+      en: "Decree No. 2026-67 raises 48h SMIG +5.0% retroactively from 1 January 2026 to 554.736 TND/month (2.667 TND/h), yet inflation erases the entire gain by October 2026."
+      ar: "الأمر عدد 2026-67 يرفع الأجر الأدنى لـ 48 ساعة بـ 5.0% رجعيا من جانفي 2026 إلى 554.736 دينار، لكن التضخم يمحو الزيادة بحلول أكتوبر."
+    source: S07
+    entity: mof-tunisia
+    type: legislation
+    section: S02
+  - id: T015
+    date: "2026-07-15"
+    end_date: null
+    description:
+      en: "Tunisia repays EUR 700M Eurobond (2,512.8 MD incl. interest) from reserves (financial account, not the current account); two weeks later ARP ratifies Afreximbank Amendment 2 (USD 500M, 5.86% fixed). Presidential Decree 2026-108 (JORT 8 Jun 2026) was published without the financial annex."
+      ar: "تسديد يوروبوند بـ 700 مليون يورو نقدا، تليه مصادقة البرلمان يوم 29 جويلية على قرض أفريكسيمبنك الثالث (500 مليون دولار بفائدة 5.86%) دون نشر الملحق المالي."
+    source: S16
+    entity: afreximbank
+    type: financing
+    section: S04
+  - id: T016
+    date: "2026-10-14"
+    end_date: null
+    description:
+      en: "Draft PLF 2027 (Bill 2026/063) deposited at ARP projecting 54.28B TND revenue (91.38% tax including grants; 91.97% excluding grants), 68.895B TND expenditure, 28.122B TND treasury resources, and a 9.8B TND BCT facility ceiling. The same headline totals were enacted in Law No. 2026-22."
+      ar: "إيداع مشروع قانون المالية 2027 بالبرلمان بموارد 54.28 مليار دينار (91.4% جباية) ونفقات 68.895 مليار دينار وحاجيات اقتراض 28.122 مليار دينار."
+    source: S01
+    entity: arp-parliament
+    type: legislation
+    section: S01
+  - id: T017
+    date: "2026-12-03"
+    end_date: "2026-12-04"
+    description:
+      en: "BCT net FX reserves drop to 87 days of imports (22,886 MD, down from 106 days in March 2026) while Brent holds near USD 93/bbl. ARP adopts the finance text on 4 December 2026 (JORT footnote records the 4 December deliberation and approval); enactment follows on 10 December."
+      ar: "انخفاض احتياطي العملة الأجنبية إلى 87 يوما (22,886 مليون دينار) مع تداول برنت قرب 93 دولارا ومواصلة البرلمان التصويت على فصول مشروع قانون المالية 2027."
+    source: S19
+    entity: bct-central-bank
+    type: milestone
+    section: S04
+  - id: T018
+    date: "2026-12-10"
+    end_date: null
+    description:
+      en: "Law No. 2026-22 promulgated (Tunis, 10 December 2026): revenue 54,280 MD (tax 49,600 MD; non-tax 4,330 MD; grants 350 MD), expenditure 68,895 MD, treasury resources 28,122 MD, BCT facility ceiling 9,800 MD (Art. 12), community-company lines 35 MD + 5 MD (Arts. 21-22), SOE settlement Arts. 56-62."
+      ar: "صدور القانون عدد 22 لسنة 2026 (تونس، 10 ديسمبر 2026): موارد 54,280 مليون دينار ونفقات 68,895 مليون دينار وموارد خزينة 28,122 مليون دينار."
+    source: S28
+    entity: arp-parliament
+    type: legislation
+    section: S01
+  - id: T019
+    date: "2026-12-11"
+    end_date: null
+    description:
+      en: "JORT No. 118 publishes Law No. 2026-22 (Friday 11 December 2026, p. 2950). Data Gap 01 (final enacted text) is resolved at this point."
+      ar: "نشر الرائد الرسمي عدد 118 للقانون عدد 22 لسنة 2026 (الجمعة 11 ديسمبر 2026، ص 2950)."
+    source: S28
+    entity: mof-tunisia
+    type: legislation
+    section: S01
+  - id: T020
+    date: "2027-01-01"
+    end_date: null
+    description:
+      en: "General entry into force of Law No. 2026-22 under Art. 100 (subject to contrary provisions in the law itself)."
+      ar: "دخول القانون عدد 22 لسنة 2026 حيز التطبيق بداية من 1 جانفي 2027 (الفصل 100)."
+    source: S28
+    entity: mof-tunisia
+    type: legislation
+    section: S01

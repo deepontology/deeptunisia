@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ArticleLayout from '$lib/components/media/ArticleLayout.svelte';
+	import FiscalMachineExperience from '$lib/components/media/FiscalMachineExperience.svelte';
 	import { localized } from '$lib/media/meta';
 	import type { InvestigationBundle } from '$lib/media/types';
 
@@ -34,4 +35,8 @@
 	{@html `<script type="application/ld+json">${articleLdJson}</script>`}
 </svelte:head>
 
-<ArticleLayout {investigation} />
+{#if investigation.slug === 'the-fiscal-machine'}
+	<FiscalMachineExperience {investigation} />
+{:else}
+	<ArticleLayout {investigation} />
+{/if}

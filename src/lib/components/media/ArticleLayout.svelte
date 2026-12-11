@@ -59,7 +59,11 @@
 	const entities = $derived(investigation.entities);
 	const interpretations = $derived(investigation.interpretations?.interpretations ?? []);
 	const narrative = $derived(investigation.narrative);
-	const sections = $derived(narrative.en?.sections ?? []);
+	const sections = $derived(
+		(narrative as Record<string, { sections?: ContentBlock[] }>)[app.locale]?.sections ??
+		narrative.en?.sections ??
+		[]
+	);
 
 	/** The bundle stores ISO dates; the rest of the site shows them in the reader's locale. */
 	const when = (iso: string) => (iso ? formatDate(new Date(iso).getTime()) : '');

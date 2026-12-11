@@ -1,0 +1,26 @@
+line_id,metric,lf_2026_md,expected_2026_md,law2026_22_md,plf_2027_usd_m_at_2_96,share_or_pct_gdp,grade,source_ref
+A01,Total state budget revenue,52560,52560,54280,18338,100.00% rev,A,"Law 2026-22 Art. 1-2, JORT 118 p.2950"
+A02,Tax revenue,47773,47385,49600,16757,91.38% rev (91.97% excl grants),A,"Law 2026-22 Art. 2, JORT 118"
+A03,Non-tax revenue,4437,4825,4330,1463,7.98% rev,A,"Law 2026-22 Art. 2, JORT 118"
+A04,Grants,350,350,350,118,0.64% rev,A,"Law 2026-22 Art. 2, JORT 118"
+A10,Total budget expenditure (excl debt principal),63575,63803,68895,23275,34.5% GDP (global 82402 MD),A,"Law 2026-22 Arts. 1&5, JORT 118"
+A12,Public wage bill (Section 1),25267,,27349,9240,39.7% spend / 13.7% GDP,A,Enacted presentation (ARP General Report) p. 49
+A19,Total subsidies allocation,9772,,11846,4002,+21.2% vs LF 2026,A,Enacted presentation (ARP General Report) p. 50
+A20,Energy subsidies (fuel electricity gas),4993,,7090,2395,+42.0% vs LF 2026,A,Enacted presentation (ARP General Report) p. 50
+A21,Basic food subsidies,4079,,4036,1364,-1.1% vs LF 2026,A,Enacted presentation (ARP General Report) p. 51
+A22,Public transport subsidies,700,,720,243,+2.9% vs LF 2026,A,Enacted presentation (ARP General Report) p. 52
+A13,Direct capital investment (Section 4),6463,,6971,2355,Broader dev = 12530 MD,A,Enacted presentation (ARP General Report) p. 52
+A14_int,Debt interest (Section 6),7208,7436,7968,2692,3.99% GDP,A,Enacted presentation (ARP General Report) p. 57
+A14_prin,Debt principal repayment,15849,15546,13307,4496,6.67% GDP,A,"Law 2026-22 Art. 7, JORT 118"
+A14,Total debt service (interest + principal),23057,22982,21275,7188,10.66% GDP,A,Enacted presentation (ARP General Report) p. 57
+A11,Budget deficit (incl grants),-11015,-11243,-14615,-4938,Excl grants -14965 MD (7.5% GDP),A,"Law 2026-22 Art. 7, JORT 118"
+A15,Total treasury and borrowing needs,27064,26989,28122,9501,26722 borrowing + 1400 treasury,A,"Law 2026-22 Art. 7, JORT 118"
+A15_dom,Domestic borrowing,19056,21595,19845,6704,9800 BCT + 8645 BTA + 1400 BTC,A,"Law 2026-22 Art. 7, JORT 118"
+A17,External borrowing,6808,4269,6877,2323,2589 MD (37.65%) uncontracted,A,"Law 2026-22 Art. 7, JORT 118"
+A16,BCT interest-free facility ceiling (Art. 12),11000,11450,9800,3311,15y / 3y grace 0% interest,A,"Law 2026-22 Art. 12, JORT 118"
+A25,Projected year-end public debt stock,156704,154561,169529,57273,85.0% GDP,A,Enacted presentation (ARP General Report) p. 59
+A11_excl,Budget deficit (excl grants),-11365,-11593,-14965,-5056,7.5% GDP; distinct from incl-grants -14615 MD,A,Law 2026-22 Art. 7 uses (deficit incl grants 14615 + grants 350); ARP Report p.63 (7.5% GDP)
+A15_borrow,Borrowing component of treasury resources,,,26722,9028,19845 domestic + 6877 external; plus 1400 other treasury = 28122,A,"Law 2026-22 Art. 7 resources table, JORT 118 p.2950"
+A15_uses,Net treasury loans (uses side),,,200,68,14615 deficit + 13307 principal + 200 net loans = 28122,A,"Law 2026-22 Art. 7 uses table, JORT 118 p.2950"
+A24,Community companies FNE envelope (Arts. 21-22),35 (LF2026 Art.24 to 2027),,40,14,35 line to 31Dec2028 (Art.21) + 5 founders 2027 only (Art.22),A,"Law 2026-22 Arts. 21-22, JORT 118 p.2952 (formerly Draft Arts. 20-21)"
+A26,Enactment / entry into force,,,,,General entry 1 Jan 2027 (Art. 100),A,"Law No. 2026-22 of 10 Dec 2026, JORT No.118 11 Dec 2026 p.2950; Art. 100"

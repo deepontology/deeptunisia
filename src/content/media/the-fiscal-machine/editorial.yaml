@@ -1,0 +1,20 @@
+author: "DeepTunisia"
+reviewer: null
+status: published
+published_date: 2026-12-11
+revisions:
+  - version: "1.0"
+    date: 2026-12-04
+    notes: "Initial bilingual draft aligned with PLF 2027 (Bill 2026/063) plenary voting stage ahead of the 10 December 2026 constitutional deadline. Includes 66 graded claims, 20 reconciled source contradictions, 14 documented data gaps, 5 interpretive panels with explicit falsifiers, and 5 machine-readable CSV tables."
+    supersedes: null
+    claims_added: 66
+    claims_changed: 0
+    claims_removed: 0
+  - version: "1.1"
+    date: 2026-12-11
+    notes: "Enactment revision to Law No. 2026-22 of 10 December 2026 (JORT No. 118, 11 December 2026, p. 2950; general entry into force 1 January 2027, Art. 100). Headline totals re-verified in Arts. 1, 2, 5 and 7; Art. 12 BCT facility, Arts. 21-22 community-company lines and Arts. 56-62 SOE settlement renumbered from the draft. Data Gap 01 resolved by enactment; 13 gaps remain open. Precision fixes applied to tax-share denominators, SDR 1.472 billion, AfDB approval status, Afreximbank annex status, Claims on the Economy definition, current-account attribution, external maturities total, gasoline ratio survey labels, EBCNV 2021 citation form, UNICEF microsimulation scope, and community-company snapshots."
+    supersedes: "1.0"
+    claims_added: 5
+    claims_changed: 32
+    claims_removed: 0
+license: CC-BY-4.0

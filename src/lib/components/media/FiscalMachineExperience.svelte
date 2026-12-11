@@ -1,0 +1,1444 @@
+<script lang="ts">
+	import { onMount } from 'svelte';
+	import { app } from '$lib/state.svelte';
+	import { formatDate } from '$lib/t.svelte';
+	import { localized } from '$lib/media/meta';
+	import type { InvestigationBundle } from '$lib/media/types';
+	import { FISCAL_PAPER_EN, FISCAL_PAPER_FR, FISCAL_PAPER_AR, type PaperSection } from '$lib/media/fiscal-machine-paper';
+	import ClaimIndicator from './ClaimIndicator.svelte';
+	import ClaimExpansion from './ClaimExpansion.svelte';
+	import EditorialState from './EditorialState.svelte';
+	import InterpretationPanel from './InterpretationPanel.svelte';
+
+	interface Props {
+		investigation: InvestigationBundle;
+	}
+
+	let { investigation }: Props = $props();
+
+	const lang = $derived(app.locale === 'ar' ? 'ar' : app.locale === 'fr' ? 'fr' : 'en');
+	const meta = $derived(investigation.meta);
+	const evidence = $derived(investigation.evidence);
+	const sources = $derived(investigation.sources);
+	const interpretations = $derived(investigation.interpretations?.interpretations ?? []);
+	const paperSections: PaperSection[] = $derived(
+		lang === 'ar' ? FISCAL_PAPER_AR : lang === 'fr' ? FISCAL_PAPER_FR : FISCAL_PAPER_EN
+	);
+
+	let shellEl = $state<HTMLElement | undefined>(undefined);
+	let activeSecId = $state<string>('sec-0');
+	let scrollPct = $state<number>(0);
+	let expandedInlineClaim = $state<string | null>(null);
+
+	function findClaim(id: string) {
+		return evidence.claims.find((c) => c.id === id);
+	}
+	function toggleInlineClaim(key: string) {
+		expandedInlineClaim = expandedInlineClaim === key ? null : key;
+	}
+
+	/** Maps verified empirical anchors in paper paragraphs to their exact claim IDs so readers can open inline primary-source boxes anywhere in the body text. */
+	const claimAnchors: Array<[RegExp, string]> = [
+		[/54[.,]28|54[.,]280/i, 'A01'],
+		[/49[.,]60|91[.,]38%/i, 'A02'],
+		[/68[.,]895/i, 'A10'],
+		[/14[.,]615|14[.,]965/i, 'A11'],
+		[/27[.,]349/i, 'A12'],
+		[/21[.,]275/i, 'A14'],
+		[/28[.,]12|28[.,]122/i, 'A15'],
+		[/9[.,]80|9,800|9 800/i, 'A16'],
+		[/2[.,]589|37[.,]65%/i, 'A17'],
+		[/11[.,]846|11[.,]85/i, 'A19'],
+		[/172 MD|172 مليون/i, 'A23'],
+		[/2026-22|JORT.*118|الرائد الرسمي.*118/i, 'A26'],
+		[/200[.,]4|200[.,]381/i, 'B02'],
+		[/227[.,]1|227[.,]133/i, 'B03'],
+		[/5[.,]238%/i, 'B05'],
+		[/20[.,]978%|9[.,]595%|9[.,]60%/i, 'B06'],
+		[/554[.,]736|2026-67/i, 'B07'],
+		[/-14[.,]5%/i, 'B08'],
+		[/-23[.,]5%|-27[.,]0%/i, 'B09'],
+		[/42[.,]61%|19[.,]09%/i, 'C03'],
+		[/16[.,]47%|3[.,]42%/i, 'C04'],
+		[/202x|212x|202.*212/i, 'C05'],
+		[/851 MD|251 MD|851.*251|\+2[.,]6/i, 'C06'],
+		[/93[.,]00|Hormuz|هرمز|Ormuz/i, 'C09'],
+		[/1[.,]472|1[.,]9 billion|1[.,]9 مليار|1[.,]9 Md/i, 'D01'],
+		[/Afreximbank|أفريكسيمبنك|2026-108/i, 'D02'],
+		[/SONEDE|111[.,]5|71M|71 مليون/i, 'D03'],
+		[/127[.,]692|43[.,]12/i, 'D04'],
+		[/EUR 700|700 million|700 مليون|2[.,]512[.,]8/i, 'D05'],
+		[/23[.,]82|23[.,]818|10[.,]9x/i, 'D06'],
+		[/18[.,]34%|35[.,]94|35[.,]935/i, 'D07'],
+		[/66[.,]1%|-6[.,]23%/i, 'D08'],
+		[/43[.,]4%|37[.,]7%|3[.,]652/i, 'D09'],
+		[/87 days|87 jours|87 يوما|22[.,]886|22[.,]89/i, 'D10'],
+		[/-3[.,]0%|5[.,]704/i, 'D11'],
+		[/15[.,]97|8[.,]277/i, 'D12'],
+		[/8[.,]131|3[.,]03 Mt/i, 'E01'],
+		[/80[.,]5%/i, 'E04'],
+		[/-11[.,]39|-11[.,]392/i, 'E05'],
+		[/17[.,]640|107[.,]9/i, 'E06'],
+		[/373|836[.,]808/i, 'E09'],
+		[/135 MD|135 مليون/i, 'E10']
+	];
+
+	function claimsForParagraph(text: string): string[] {
+		const found: string[] = [];
+		for (const [re, cid] of claimAnchors) {
+			if (re.test(text) && !found.includes(cid)) {
+				found.push(cid);
+				if (found.length >= 3) break;
+			}
+		}
+		return found;
+	}
+
+	// Sec 1: Quiet Oil-Shock & External Financing Stress Test
+	let brentPrice = $state<number>(93);
+	let extScenario = $state<'full' | 'partial' | 'fail'>('partial');
+	const extShortfallMd = $derived(extScenario === 'full' ? 0 : extScenario === 'partial' ? 1295 : 2589);
+	const oilDelta = $derived(brentPrice - 80);
+	const extraPressureMd = $derived(Math.round(oilDelta * 172));
+	const adjSubsidiesMd = $derived(11846 + extraPressureMd);
+	const adjDeficitMd = $derived(14615 + extraPressureMd);
+	const adjDomesticMd = $derived(19845 + extShortfallMd + Math.max(0, extraPressureMd));
+
+	const budgetScale = 30000;
+	const budgetRows = $derived([
+		{ id: 'wages', lbl: lang === 'ar' ? 'كتلة الأجور العمومية' : lang === 'fr' ? 'Masse salariale publique' : 'Public Wage Bill', lf26: 25200, law27: 27349, stress: 27349, locked: true },
+		{ id: 'debt', lbl: lang === 'ar' ? 'خدمة الدين (فوائد + أصل)' : lang === 'fr' ? 'Service de la dette (int. + princ.)' : 'Debt Service (Interest + Principal)', lf26: 19650, law27: 21275, stress: 21275, locked: true },
+		{ id: 'dom', lbl: lang === 'ar' ? 'الاقتراض الداخلي (فصل 7)' : lang === 'fr' ? 'Emprunt intérieur (Art. 7)' : 'Domestic Borrowing (Art. 7)', lf26: 19056, law27: 19845, stress: adjDomesticMd, locked: false },
+		{ id: 'sub', lbl: lang === 'ar' ? 'نفقات الدعم' : lang === 'fr' ? 'Subventions (énergie, alim., transp.)' : 'Subsidies (Energy, Food, Transport)', lf26: 9773, law27: 11846, stress: adjSubsidiesMd, locked: false },
+		{ id: 'bct', lbl: lang === 'ar' ? 'سقف المركزي (فصل 12)' : lang === 'fr' ? 'Plafond avances BCT (Art. 12)' : 'BCT Zero-Interest Ceiling (Art. 12)', lf26: 11000, law27: 9800, stress: 9800, locked: true },
+		{ id: 'inv', lbl: lang === 'ar' ? 'الاستثمار المباشر (القسم 4)' : lang === 'fr' ? 'Investissement direct (Section 4)' : 'Direct Capital Investment (Sec. 4)', lf26: 6500, law27: 6971, stress: 6971, locked: false }
+	]);
+
+	// Sec 2: CPI vs Real SMIG
+	const cpiSeries = [
+		{ yr: '2015', cpi: 100.0, food: 100.0, smigCpi: 100.0, smigFood: 100.0 },
+		{ yr: '2017', cpi: 109.2, food: 111.5, smigCpi: 97.4, smigFood: 95.4 },
+		{ yr: '2019', cpi: 124.8, food: 129.4, smigCpi: 95.1, smigFood: 91.7 },
+		{ yr: '2021', cpi: 139.5, food: 146.2, smigCpi: 92.0, smigFood: 87.8 },
+		{ yr: '2023', cpi: 165.4, food: 184.0, smigCpi: 88.2, smigFood: 79.3 },
+		{ yr: '2024', cpi: 178.1, food: 199.5, smigCpi: 87.6, smigFood: 78.2 },
+		{ yr: '2025', cpi: 189.8, food: 211.2, smigCpi: 86.1, smigFood: 77.4 },
+		{ yr: 'Oct 26', cpi: 200.4, food: 227.1, smigCpi: 85.5, smigFood: 76.5 }
+	];
+	let hoveredCpiIdx = $state<number>(7);
+	const hoveredPt = $derived(cpiSeries[hoveredCpiIdx] ?? cpiSeries[7]);
+
+	function cpiPath(key: 'cpi' | 'food' | 'smigCpi' | 'smigFood'): string {
+		const x0 = 44;
+		const x1 = 556;
+		const y0 = 20;
+		const y1 = 206;
+		return cpiSeries
+			.map((pt, idx) => {
+				const x = x0 + (idx / (cpiSeries.length - 1)) * (x1 - x0);
+				const y = y1 - ((pt[key] - 65) / (240 - 65)) * (y1 - y0);
+				return `${idx === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`;
+			})
+			.join(' ');
+	}
+	function cpiX(idx: number): number {
+		return 44 + (idx / (cpiSeries.length - 1)) * (556 - 44);
+	}
+	function cpiY(val: number): number {
+		return 206 - ((val - 65) / (240 - 65)) * (206 - 20);
+	}
+
+	// Sec 3: Subsidy Denominator Flipper
+	let subMode = $state<'dinars' | 'income'>('dinars');
+	const deciles = [
+		{ d: 'D1', dinars: 5.0, income: 16.47 },
+		{ d: 'D2', dinars: 6.55, income: 11.95 },
+		{ d: 'D3', dinars: 7.54, income: 9.85 },
+		{ d: 'D4', dinars: 8.21, income: 8.4 },
+		{ d: 'D5', dinars: 8.85, income: 7.35 },
+		{ d: 'D6', dinars: 9.48, income: 6.5 },
+		{ d: 'D7', dinars: 11.76, income: 5.85 },
+		{ d: 'D8', dinars: 12.15, income: 5.1 },
+		{ d: 'D9', dinars: 13.59, income: 4.35 },
+		{ d: 'D10', dinars: 16.87, income: 3.42 }
+	];
+
+	// Sec 4: Afreximbank Deal Explorer
+	let afrexIdx = $state<number>(1);
+	const afrexDeals = [
+		{ yr: '2022', headline: '$700M', rate: '5.76%', locked: 400, net: 300, total: 700, redacted: false, eff: 'Locked $400M @ 1.65%' },
+		{ yr: '2024', headline: '$500M', rate: '5.51%', locked: 350, net: 150, total: 500, redacted: false, eff: '70% locked -> $150M net (~10-11.5% eff.)' },
+		{ yr: '2026', headline: '$500M', rate: '5.86% fixed', locked: 0, net: 500, total: 500, redacted: true, eff: 'Decree 2026-108: Financial annex unpublished' }
+	];
+	const selectedDeal = $derived(afrexDeals[afrexIdx] ?? afrexDeals[1]);
+
+	// Forensic Ledger
+	let ledgerFilter = $state<'all' | 'documented' | 'reported' | 'unsubstantiated' | 'disputed'>('all');
+	let ledgerQuery = $state<string>('');
+	let expandedLedgerRow = $state<string | null>(null);
+
+	const filteredClaims = $derived.by(() => {
+		const q = ledgerQuery.trim().toLowerCase();
+		return evidence.claims.filter((c) => {
+			if (ledgerFilter === 'disputed' && !c.disputed) return false;
+			if (ledgerFilter !== 'all' && ledgerFilter !== 'disputed' && c.grade !== ledgerFilter) return false;
+			if (!q) return true;
+			return `${c.id} ${c.text.en ?? ''} ${c.text.ar ?? ''}`.toLowerCase().includes(q);
+		});
+	});
+
+	function findSources(sourceIds: string[]) {
+		const ids = new Set(sourceIds);
+		return sources.sources.filter((s) => ids.has(s.id));
+	}
+	function findInterp(id: string) {
+		return interpretations.find((i) => i.id === id);
+	}
+	function jumpTo(id: string) {
+		const el = document.getElementById(id);
+		if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+	}
+
+	/** Safe inline formatter for bold, italic, and monospace code in paper prose/tables. */
+	interface InlineSeg {
+		t: 'text' | 'strong' | 'em' | 'code';
+		v: string;
+	}
+	function parseInlineText(raw: string): InlineSeg[] {
+		const out: InlineSeg[] = [];
+		const re = /(\*\*([^*]+)\*\*|`([^`]+)`|\*([^*]+)\*)/g;
+		let last = 0;
+		let m: RegExpExecArray | null;
+		while ((m = re.exec(raw)) !== null) {
+			if (m.index > last) out.push({ t: 'text', v: raw.slice(last, m.index) });
+			if (m[2]) out.push({ t: 'strong', v: m[2].replace(/`/g, '') });
+			else if (m[3]) out.push({ t: 'code', v: m[3] });
+			else if (m[4]) out.push({ t: 'em', v: m[4] });
+			last = m.index + m[0].length;
+		}
+		if (last < raw.length) out.push({ t: 'text', v: raw.slice(last) });
+		return out;
+	}
+
+	onMount(() => {
+		const scroller = shellEl;
+		if (!scroller) return;
+		const onScroll = () => {
+			const max = Math.max(1, scroller.scrollHeight - scroller.clientHeight);
+			scrollPct = Math.min(100, Math.max(0, (scroller.scrollTop / max) * 100));
+			const topEdge = scroller.getBoundingClientRect().top + 140;
+			const ids = [...paperSections.map((s) => s.id), 'sec-ledger'];
+			for (const id of ids) {
+				const el = document.getElementById(id);
+				if (el && el.getBoundingClientRect().top <= topEdge) activeSecId = id;
+			}
+		};
+		scroller.addEventListener('scroll', onScroll, { passive: true });
+		return () => scroller.removeEventListener('scroll', onScroll);
+	});
+
+	const when = (iso: string) => (iso ? formatDate(new Date(iso).getTime()) : '');
+
+	const dict = {
+		en: {
+			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118',
+			readNote: 'Full interactive edition (9 sections, 71 graded claims, 28 primary sources, 20 reconciled contradictions, 13 open data gaps).',
+			heroStats: [
+				{ k: 'TAX SHARE (LAW 2026-22)', v: '91.38%', s: '49.60B / 54.28B TND' },
+				{ k: 'GROSS TREASURY NEEDS', v: '28.12B TND', s: '≈ $9.50B · 9.80B BCT Art. 12' },
+				{ k: '2025 BANK CROSSOVER', v: '43.4% vs 37.7%', s: 'Securities overtook lending' },
+				{ k: 'NET FX RESERVES', v: '87 Days', s: '22.89B TND (3 Dec 2026)' }
+			],
+			tocTitle: 'CONTENTS',
+			tocLedger: 'Forensic Claim Ledger (71)',
+			pdfEn: 'PDF (EN)',
+			pdfFr: 'PDF (FR)',
+			pdfAr: 'PDF (AR)',
+			json: 'numbers.json',
+			budget: 'Citizen Budget',
+			inShort: 'IN PLAIN ENGLISH',
+			takeaways: {
+				'sec-1': 'Over 91% of Tunisia’s 2027 budget revenue comes from taxes because state oil, gas, phosphate, and SOE revenues have shrunk for 15 years. Even with taxes at record share, the Treasury still faces a 28.12B TND borrowing and financing requirement.',
+				'sec-2': 'Official 5.6% inflation hides a sharp split: price-controlled food barely moved (+0.25%), but it is only 5.2% of the basket. Free-market food rose 38 times faster (+9.6%), eroding minimum-wage food purchasing power by 23.5% since 2015.',
+				'sec-3': 'Both sides of Tunisia’s subsidy debate are right because they divide by different things: the richest 30% capture 42.6% of subsidy dinars, yet subsidies equal 16.5% of the poorest families’ income. Cutting them without cash transfers first would push poverty up +2.6 points.',
+				'sec-4': 'Tunisia avoided default without the IMF thanks to 15.97B TND in diaspora remittances and tourism, but migrated its financing strain onto local banks and the Central Bank. In 2025, banks earned more from sovereign securities (43.4%) than lending margins (37.7%), while FX reserves fell to 87 days.',
+				'sec-5': 'Phosphate output is less than half its 2010 level and energy independence fell from 80.5% to 32%, turning energy into an -11.39B TND nine-month trade deficit. Community companies remain tiny (0.045% of firms; 5 filed accounts) and cannot fill a 28B TND fiscal gap.',
+				'sec-6': 'Rebuilding physical production takes 3 to 5 years, while FX reserves are already below 90 days. Escaping the loop requires sequencing cash-first protection before gasoline reform, transparent debt reporting, and releasing domestic credit back to productive firms.'
+			} as Record<string, string>,
+			fig1Title: 'Interactive Stress Test: Law No. 2026-22 Oil & External-Financing Sensitivity',
+			fig1Slider: 'Sustained annual Brent crude price:',
+			fig1Ext: '2027 uncontracted external borrowing (2,589 MD):',
+			fig1Full: '100% Realized',
+			fig1Partial: '50% Partial',
+			fig1Fail: '0% Shortfall',
+			fig1Cap: 'Calibrated common scale (0 to 30,000 MD): light bar = LF 2026, vertical mark = Law 2026-22 baseline, accent/red bar = selected stress scenario. Hatched swatch indicates statutory/non-discretionary commitments.',
+			fig2Title: 'Figure 2: Cumulative Prices vs Real 48-Hour SMIG (2015 = 100, Hover Any Year)',
+			fig3Title: 'Figure 3: The Subsidy Denominator Flipper (UN-ESCWA Tables 4.7 & 4.8)',
+			fig3Dinars: 'Share of Total Subsidy Dinars',
+			fig3Income: 'Share of Household Income',
+			fig3CapDinars: 'Measured as share of total subsidy dinars, the top 3 deciles capture 42.61% vs 19.09% for the bottom 3 (gasoline gap: 202x-212x).',
+			fig3CapIncome: 'Measured as share of household disposable income, subsidies equal 16.47% for D1 vs 3.42% for D10 (+2.6 pp poverty if cut uncompensated).',
+			fig4Title: 'Figure 4: 2025 Commercial-Bank Crossover & Afreximbank Collateral Terms',
+			fig4Sec: 'Securities Portfolio Gains: 43.4% (3,652 MD, +33.2%)',
+			fig4Lend: 'Lending Net Interest Margin: 37.7% (3,170 MD, -14.6%)',
+			fig4Redacted: 'Financial annex unpublished (Decree 2026-108)',
+			fig4Causal: 'Causal boundary: observed bank sovereign exposure doubled (9.04% -> 18.34%) alongside 4 years of real credit contraction; 9.05% zero-risk Treasury yields provide a plausible balance-sheet mechanism, though aggregate series alone do not isolate credit supply from demand.',
+			ledgerTitle: 'Forensic Claim & Primary-Source Ledger',
+			ledgerSub: 'Filter or click any of the 71 graded claims to inspect its exact primary sources and audit note.',
+			ledgerPlaceholder: 'Search claims (e.g. Afreximbank, SMIG, 91.38%, JORT 118)...',
+			filters: [
+				{ id: 'all', lbl: 'All (71)' },
+				{ id: 'documented', lbl: 'Grade A' },
+				{ id: 'reported', lbl: 'Grade B' },
+				{ id: 'unsubstantiated', lbl: 'Grade C' },
+				{ id: 'disputed', lbl: 'Disputed' }
+			],
+			subViews: [
+				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'Policy Paper (EN PDF)' },
+				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'Policy Paper (FR PDF)' },
+				{ href: '/media/the-fiscal-machine/PAPER_AR.pdf', lbl: 'Policy Paper (AR PDF)' },
+				{ href: '/media/the-fiscal-machine/numbers.json', lbl: 'Open Dataset (numbers.json)' },
+				{ href: '/research/citizen-budget', lbl: 'Interactive Citizen Budget' }
+			]
+		},
+		fr: {
+			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118',
+			readNote: 'Édition interactive intégrale (9 sections, 71 faits gradués, 28 sources primaires, 20 contradictions réconciliées, 13 lacunes de données).',
+			heroStats: [
+				{ k: 'PART FISCALE (LOI 2026-22)', v: '91,38 %', s: '49,60 / 54,28 Md TND' },
+				{ k: 'BESOINS TRÉSOR 2027', v: '28,12 Md TND', s: '≈ 9,50 Md$ · BCT 9,80 Md' },
+				{ k: 'CROISEMENT BANCAIRE 2025', v: '43,4 % vs 37,7 %', s: 'Titres devant le crédit' },
+				{ k: 'RÉSERVES NETTES BCT', v: '87 Jours', s: '22,89 Md TND (3 déc 2026)' }
+			],
+			tocTitle: 'SOMMAIRE',
+			tocLedger: 'Registre des preuves (71)',
+			pdfEn: 'PDF (EN)',
+			pdfFr: 'PDF (FR)',
+			pdfAr: 'PDF (AR)',
+			json: 'numbers.json',
+			budget: 'Budget Citoyen',
+			inShort: 'EN BREF',
+			takeaways: {
+				'sec-1': 'Plus de 91 % des recettes budgétaires 2027 proviennent de l’impôt car les revenus du pétrole, du gaz, du phosphate et des entreprises publiques reculent depuis 15 ans. Malgré cette pression fiscale record, le Trésor doit encore mobiliser 28,12 Md TND.',
+				'sec-2': 'L’inflation globale de 5,6 % masque un clivage net : l’alimentation administrée bouge à peine (+0,25 %), mais ne pèse que 5,2 % du panier. L’alimentation libre augmente 38 fois plus vite (+9,6 %), amputant de 23,5 % le pouvoir d’achat alimentaire du SMIG depuis 2015.',
+				'sec-3': 'Les deux camps du débat sur les subventions ont raison car ils divisent par deux dénominateurs opposés : les 30 % les plus aisés captent 42,6 % des dinars, mais les subventions représentent 16,5 % du revenu des ménages les plus pauvres. Les couper sans transferts préalables ajoute +2,6 pts de pauvreté.',
+				'sec-4': 'La Tunisie a évité le défaut sans le FMI grâce à 15,97 Md TND de transferts de la diaspora et de tourisme, mais la contrainte s’est déplacée vers les banques locales et la BCT. En 2025, les revenus sur titres (43,4 %) ont dépassé la marge de crédit (37,7 %), tandis que les réserves tombent à 87 jours.',
+				'sec-5': 'Le phosphate reste sous la moitié de son niveau de 2010 et l’indépendance énergétique a chuté de 80,5 % à 32 %, creusant un déficit énergétique de -11,39 Md TND sur 9 mois. Les sociétés communautaires (0,045 % des entreprises ; 5 bilans déposés) ne peuvent combler un besoin de 28 Md TND.',
+				'sec-6': 'Reconstruire la production physique prend 3 à 5 ans alors que les réserves sont déjà sous 90 jours. Sortir de la boucle exige des transferts monétaires avant la réforme de l’essence, la transparence de la dette et le retour du crédit aux entreprises productives.'
+			} as Record<string, string>,
+			fig1Title: 'Test de résistance : sensibilité de la Loi n° 2026-22 au pétrole et au financement extérieur',
+			fig1Slider: 'Prix annuel moyen du Brent :',
+			fig1Ext: 'Emprunt extérieur non contracté (2 589 MD) :',
+			fig1Full: '100 % réalisé',
+			fig1Partial: '50 % partiel',
+			fig1Fail: '0 % échec',
+			fig1Cap: 'Échelle commune calibrée (0 à 30 000 MD) : barre claire = LF 2026, repère vertical = Loi 2026-22, barre accent/rouge = scénario de stress. Le hachuré marque les charges rigides.',
+			fig2Title: 'Figure 2 : Prix cumulés face au SMIG réel 48h (2015 = 100, survolez une année)',
+			fig3Title: 'Figure 3 : Bascule du dénominateur des subventions (CESAO-ONU Tableaux 4.7 et 4.8)',
+			fig3Dinars: 'Part des dinars de subvention',
+			fig3Income: 'Part du revenu des ménages',
+			fig3CapDinars: 'En part des dinars de subvention, les 30 % les plus aisés captent 42,61 % contre 19,09 % pour les 30 % les plus pauvres (écart essence : 202x-212x).',
+			fig3CapIncome: 'En part du revenu disponible, les subventions pèsent 16,47 % pour D1 contre 3,42 % pour D10 (+2,6 pts de pauvreté sans compensation).',
+			fig4Title: 'Figure 4 : Croisement bancaire 2025 et garanties Afreximbank',
+			fig4Sec: 'Gains portefeuille-titres : 43,4 % (3 652 MD, +33,2 %)',
+			fig4Lend: 'Marge nette sur crédits : 37,7 % (3 170 MD, -14,6 %)',
+			fig4Redacted: 'Annexe financière non publiée (Décret 2026-108)',
+			fig4Causal: 'Limite causale : l’exposition souveraine bancaire a doublé (9,04 % -> 18,34 %) pendant 4 ans de recul du crédit réel ; les rendements souverains à 9,05 % offrent un mécanisme plausible sans isoler à eux seuls offre et demande.',
+			ledgerTitle: 'Registre forensique des preuves et sources primaires',
+			ledgerSub: 'Filtrez ou cliquez sur l’un des 71 faits gradués pour inspecter ses sources primaires.',
+			ledgerPlaceholder: 'Rechercher parmi 71 faits (Afreximbank, SMIG, 91,38 %, JORT 118)...',
+			filters: [
+				{ id: 'all', lbl: 'Tous (71)' },
+				{ id: 'documented', lbl: 'Grade A' },
+				{ id: 'reported', lbl: 'Grade B' },
+				{ id: 'unsubstantiated', lbl: 'Grade C' },
+				{ id: 'disputed', lbl: 'Disputé' }
+			],
+			subViews: [
+				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'Rapport complet (PDF FR)' },
+				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'Rapport complet (PDF EN)' },
+				{ href: '/media/the-fiscal-machine/PAPER_AR.pdf', lbl: 'الورقة الكاملة (PDF AR)' },
+				{ href: '/media/the-fiscal-machine/numbers.json', lbl: 'Jeu de données (numbers.json)' },
+				{ href: '/research/citizen-budget', lbl: 'Budget Citoyen interactif' }
+			]
+		},
+		ar: {
+			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118',
+			readNote: 'النسخة التفاعلية الكاملة (9 أقسام، 71 معطى مصنفا، 28 مصدرا أوليا، 20 تناقضا مسوى، و13 فجوة بيانات).',
+			heroStats: [
+				{ k: 'حصة الجباية (قانون 2026-22)', v: '91.38%', s: '49.60 / 54.28 مليار دينار' },
+				{ k: 'حاجيات الخزينة 2027', v: '28.12B TND', s: '≈ $9.50B · سقف المركزي 9.80' },
+				{ k: 'تقاطع البنوك 2025', v: '43.4% vs 37.7%', s: 'السندات تجاوزت الإقراض' },
+				{ k: 'صافي احتياطي العملة', v: '87 يوما', s: '22.89 مليار دينار (3 ديسمبر)' }
+			],
+			tocTitle: 'الفهرس',
+			tocLedger: 'سجل الأدلة الجنائي (71)',
+			pdfEn: 'PDF (EN)',
+			pdfFr: 'PDF (FR)',
+			pdfAr: 'PDF (AR)',
+			json: 'numbers.json',
+			budget: 'ميزانية المواطن',
+			inShort: 'بإيجاز واضح',
+			takeaways: {
+				'sec-1': 'أكثر من 91% من موارد ميزانية 2027 تأتي من الجباية لأن مداخيل النفط والغاز والفوسفات والمؤسسات العمومية تراجعت طوال 15 سنة. ومع ذلك لا تزال الخزينة بحاجة إلى تعبئة 28.12 مليار دينار.',
+				'sec-2': 'يخفي التضخم العام (5.6%) انقساما حادا: الغذاء المؤطر لم يرتفع سوى +0.25% لكنه لا يمثل غير 5.2% من السلة، بينما ارتفع الغذاء الحر أسرع بـ 38 مرة (+9.6%) ما قلص القدرة الشرائية الغذائية للأجر الأدنى بـ 23.5% منذ 2015.',
+				'sec-3': 'كلا طرفي الجدل حول الدعم محقان لأنهما يستعملان مقامين مختلفين: الـ 30% الأغنى تحوز 42.6% من دنانير الدعم، لكنه يمثل 16.5% من دخل الأفقر. رفعه دون تحويلات نقدية مسبقة يرفع الفقر +2.6 نقطة.',
+				'sec-4': 'تجنبت تونس التعثر دون صندوق النقد بفضل 15.97 مليار دينار من التحويلات والسياحة، لكنها رحلت الضغط نحو البنوك والبنك المركزي. في 2025 فاقت عائدات البنوك من السندات (43.4%) هامش الإقراض (37.7%) وهبط الاحتياطي إلى 87 يوما.',
+				'sec-5': 'تراجع الفوسفات لأقل من نصف مستوى 2010 وهبطت الاستقلالية الطاقية من 80.5% إلى 32% بعجز طاقي بلغ -11.39 مليار دينار في 9 أشهر. أما الشركات الأهلية (0.045% من المؤسسات و5 موازنات مودعة) فلا يمكنها سد فجوة بـ 28 مليارا.',
+				'sec-6': 'إعادة بناء الإنتاج المادي تتطلب 3 إلى 5 سنوات بينما هبط الاحتياطي دون 90 يوما. الخروج من الحلقة يتطلب تحويلات نقدية مسبقة قبل إصلاح البنزين، وشفافية الديون، وإعادة توجيه الائتمان نحو المؤسسات المنتجة.'
+			} as Record<string, string>,
+			fig1Title: 'اختبار ضغط تفاعلي: حساسية القانون 2026-22 للنفط والتمويل الخارجي',
+			fig1Slider: 'متوسط سعر برنت السنوي:',
+			fig1Ext: 'الاقتراض الخارجي غير المتعاقد عليه (2,589 م.د):',
+			fig1Full: 'تحقق 100%',
+			fig1Partial: 'تحقق 50%',
+			fig1Fail: 'تعذر كلي',
+			fig1Cap: 'سلم قياس موحد (0 إلى 30,000 م.د): الشريط الفاتح = قانون 2026، العلامة العمودية = القانون 2026-22، الشريط البارز = سيناريو الضغط.',
+			fig2Title: 'الشكل 2: تضاعف الأسعار مقابل تآكل الأجر الأدنى الحقيقي (2015 = 100)',
+			fig3Title: 'الشكل 3: قلب مقام الدعم (جداول الإسكوا 4.7 و4.8)',
+			fig3Dinars: 'الحصة من دنانير الدعم',
+			fig3Income: 'الحصة من دخل الأسرة',
+			fig3CapDinars: 'بمقياس الحصة من دنانير الدعم، تحوز الـ 30% الأغنى 42.61% مقابل 19.09% للأفقر (وفجوة البنزين 202-212 ضعفا).',
+			fig3CapIncome: 'بمقياس الحصة من الدخل المتاح، يمثل الدعم 16.47% للعشر الأفقر مقابل 3.42% للأغنى (+2.6 نقطة فقر عند الرفع دون تعويض).',
+			fig4Title: 'الشكل 4: تقاطع البنوك التجارية 2025 وشروط ضمانات أفريكسيمبنك',
+			fig4Sec: 'عائدات محفظة الأوراق المالية: 43.4% (3,652 م.د، +33.2%)',
+			fig4Lend: 'هامش الفائدة على الإقراض: 37.7% (3,170 م.د، -14.6%)',
+			fig4Redacted: 'الملحق المالي غير منشور (الأمر 2026-108)',
+			fig4Causal: 'حدود السببية: تضاعف انكشاف البنوك السيادي (9.04% -> 18.34%) بالتوازي مع 4 سنوات انكماش ائتماني حقيقي؛ ويوفر عائد 9.05% آلية مرجحة دون أن تفصل السلاسل الكلية وحدها بين العرض والطلب.',
+			ledgerTitle: 'السجل الجنائي للأدلة والمصادر الأولية',
+			ledgerSub: 'ابحث أو اضغط على أي من المعطيات الـ 71 لعرض مصادره الأولية وملاحظات التدقيق.',
+			ledgerPlaceholder: 'ابحث في المعطيات (أفريكسيمبنك، الأجر، 91.38%، الرائد)...',
+			filters: [
+				{ id: 'all', lbl: 'الكل (71)' },
+				{ id: 'documented', lbl: 'درجة A' },
+				{ id: 'reported', lbl: 'درجة B' },
+				{ id: 'unsubstantiated', lbl: 'درجة C' },
+				{ id: 'disputed', lbl: 'متنازع عليه' }
+			],
+			subViews: [
+				{ href: '/media/the-fiscal-machine/PAPER_AR.pdf', lbl: 'الورقة الكاملة (PDF AR)' },
+				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'الورقة الكاملة (PDF EN)' },
+				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'الورقة الكاملة (PDF FR)' },
+				{ href: '/media/the-fiscal-machine/numbers.json', lbl: 'البيانات الخام (numbers.json)' },
+				{ href: '/research/citizen-budget', lbl: 'ميزانية المواطن التفاعلية' }
+			]
+		}
+	} as const;
+
+	const c = $derived(lang === 'ar' ? dict.ar : lang === 'fr' ? dict.fr : dict.en);
+	const interpBySection: Record<string, string> = {
+		'sec-1': 'I1',
+		'sec-2': 'I2',
+		'sec-3': 'I3',
+		'sec-4': 'I4',
+		'sec-5': 'I5'
+	};
+</script>
+
+<svelte:head>
+	<link rel="stylesheet" href="/media/the-fiscal-machine/fonts/openmono.css" />
+</svelte:head>
+
+<div class="paper-shell" bind:this={shellEl}>
+	<div class="top-progress" style="width: {scrollPct}%"></div>
+
+	<!-- REFINED FULL-WIDTH EDITORIAL COVER HERO -->
+	<header class="cover-hero">
+		<div class="cover-inner">
+			<div class="cover-kicker-row">
+				<span class="paper-kicker">{c.kicker}</span>
+				<span class="cover-date">{when(meta.published)}</span>
+			</div>
+			<h1 class="cover-title">{localized(meta.title)}</h1>
+			<p class="cover-dek">{localized(meta.subtitle)}</p>
+
+			<div class="cover-meta-row">
+				<EditorialState
+					status={investigation.status}
+					state={investigation.editorial_state}
+					reviewer={investigation.reviewer}
+				/>
+				<div class="cover-actions">
+					<a class="c-btn solid" href="/media/the-fiscal-machine/PAPER_EN.pdf" target="_blank" rel="noopener">{c.pdfEn}</a>
+					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_FR.pdf" target="_blank" rel="noopener">{c.pdfFr}</a>
+					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_AR.pdf" target="_blank" rel="noopener">{c.pdfAr}</a>
+					<a class="c-btn mono" href="/media/the-fiscal-machine/numbers.json" target="_blank" rel="noopener">{c.json}</a>
+					<a class="c-btn accent" href="/research/citizen-budget">{c.budget}</a>
+				</div>
+			</div>
+
+			<div class="cover-stats">
+				{#each c.heroStats as st}
+					<div class="cs-cell">
+						<span class="cs-k">{st.k}</span>
+						<strong class="cs-v" dir="ltr">{st.v}</strong>
+						<span class="cs-s">{st.s}</span>
+					</div>
+				{/each}
+			</div>
+		</div>
+	</header>
+
+	<div class="paper-layout">
+		<!-- QUIET STICKY TABLE OF CONTENTS -->
+		<aside class="toc-rail" aria-label={c.tocTitle}>
+			<div class="toc-inner">
+				<div class="toc-kicker">{c.tocTitle}</div>
+				<nav class="toc-nav">
+					{#each paperSections as sec}
+						<button
+							type="button"
+							class="toc-item"
+							class:active={activeSecId === sec.id}
+							onclick={() => jumpTo(sec.id)}
+						>
+							{sec.title}
+						</button>
+					{/each}
+					<button
+						type="button"
+						class="toc-item"
+						class:active={activeSecId === 'sec-ledger'}
+						onclick={() => jumpTo('sec-ledger')}
+					>
+						{c.tocLedger}
+					</button>
+				</nav>
+
+				<div class="toc-files">
+					<a href="/media/the-fiscal-machine/PAPER_EN.pdf" target="_blank" rel="noopener">{c.pdfEn}</a>
+					<a href="/media/the-fiscal-machine/PAPER_FR.pdf" target="_blank" rel="noopener">{c.pdfFr}</a>
+					<a href="/media/the-fiscal-machine/PAPER_AR.pdf" target="_blank" rel="noopener">{c.pdfAr}</a>
+					<a href="/media/the-fiscal-machine/numbers.json" target="_blank" rel="noopener">{c.json}</a>
+					<a class="accent" href="/research/citizen-budget">{c.budget}</a>
+				</div>
+			</div>
+		</aside>
+
+		<!-- CALM READING-FIRST PAPER COLUMN -->
+		<article class="paper-main">
+			<p class="edition-note">{c.readNote}</p>
+
+			{#each paperSections as sec (sec.id)}
+				<section class="paper-sec" id={sec.id}>
+					<h2 class="sec-h2">{sec.title}</h2>
+
+					{#if c.takeaways[sec.id]}
+						<div class="takeaway-box">
+							<span class="tk-lbl">{c.inShort}</span>
+							<p>{c.takeaways[sec.id]}</p>
+						</div>
+					{/if}
+
+					<!-- PURPOSEFUL QUIET INTERACTIVE FIGURES ONLY WHERE THEY CLARIFY THE PAPER -->
+					{#if sec.id === 'sec-1'}
+						<figure class="ed-fig">
+							<figcaption class="fig-cap-top">{c.fig1Title}</figcaption>
+							<div class="stress-controls">
+								<div class="sc-row">
+									<label for="ed-brent">{c.fig1Slider} <strong dir="ltr">{`$${brentPrice}/bbl`}</strong></label>
+									<div class="pill-row">
+										<button type="button" class:on={brentPrice === 80} onclick={() => (brentPrice = 80)}>{'$80'}</button>
+										<button type="button" class:on={brentPrice === 93} onclick={() => (brentPrice = 93)}>{'$93'}</button>
+										<button type="button" class:on={brentPrice === 110} onclick={() => (brentPrice = 110)}>{'$110'}</button>
+									</div>
+								</div>
+								<input id="ed-brent" type="range" min="65" max="120" step="1" bind:value={brentPrice} />
+								<div class="sc-row">
+									<span class="sc-sub">{c.fig1Ext}</span>
+									<div class="pill-row">
+										<button type="button" class:on={extScenario === 'full'} onclick={() => (extScenario = 'full')}>{c.fig1Full}</button>
+										<button type="button" class:on={extScenario === 'partial'} onclick={() => (extScenario = 'partial')}>{c.fig1Partial}</button>
+										<button type="button" class:on={extScenario === 'fail'} onclick={() => (extScenario = 'fail')}>{c.fig1Fail}</button>
+									</div>
+								</div>
+							</div>
+
+							<div class="cb-board">
+								<div class="cb-ruler" dir="ltr">
+									<span>{'0'}</span>
+									<span>{'10,000 MD'}</span>
+									<span>{'20,000 MD'}</span>
+									<span>{'30,000 MD'}</span>
+								</div>
+								<div class="cb-list">
+									{#each budgetRows as r (r.id)}
+										{@const p26 = Math.min(100, (r.lf26 / budgetScale) * 100)}
+										{@const p27 = Math.min(100, (r.law27 / budgetScale) * 100)}
+										{@const pSt = Math.min(100, (r.stress / budgetScale) * 100)}
+										<div class="cb-row">
+											<div class="cb-top">
+												<span class="cb-lbl">{#if r.locked}<i class="hatch"></i>{/if}{r.lbl}</span>
+												<strong class="cb-num" dir="ltr">{`${r.stress.toLocaleString()} MD`}</strong>
+											</div>
+											<div class="cb-bars" dir="ltr">
+												<span class="b-past" style="width: {p26}%"></span>
+												<span class="b-stress" class:hot={r.stress > r.law27} style="width: {pSt}%"></span>
+												<span class="b-mark" style="left: {p27}%"></span>
+											</div>
+										</div>
+									{/each}
+								</div>
+							</div>
+							<div class="fig-note">
+								{`${c.fig1Cap} (${extraPressureMd >= 0 ? '+' : ''}${extraPressureMd.toLocaleString()} MD oil delta · Deficit -${(adjDeficitMd / 1000).toFixed(2)}B TND)`}
+							</div>
+						</figure>
+
+					{:else if sec.id === 'sec-2'}
+						<figure class="ed-fig">
+							<figcaption class="fig-cap-top">{c.fig2Title}</figcaption>
+							<div class="readout-strip" dir="ltr">
+								<strong>{hoveredPt.yr}</strong>
+								<span class="c-red">{`Food CPI: ${hoveredPt.food}`}</span>
+								<span class="c-acc">{`Headline CPI: ${hoveredPt.cpi}`}</span>
+								<span class="c-grn">{`Real SMIG (CPI): ${hoveredPt.smigCpi}`}</span>
+								<span class="c-mut">{`Real SMIG (Food): ${hoveredPt.smigFood}`}</span>
+							</div>
+							<svg viewBox="0 0 580 236" class="chart-svg" role="img" aria-label={c.fig2Title}>
+								{#each [100, 150, 200] as tick}
+									<line x1="44" x2="556" y1={cpiY(tick)} y2={cpiY(tick)} stroke="var(--border-subtle)" stroke-dasharray={tick === 100 ? '4 4' : ''} />
+									<text x="6" y={cpiY(tick) + 4} class="ax">{tick}</text>
+								{/each}
+								<path d={cpiPath('food')} fill="none" stroke="var(--basis-unsubstantiated)" stroke-width="2.5" />
+								<path d={cpiPath('cpi')} fill="none" stroke="var(--accent)" stroke-width="2" />
+								<path d={cpiPath('smigCpi')} fill="none" stroke="var(--basis-documented)" stroke-width="2" stroke-dasharray="5 3" />
+								<path d={cpiPath('smigFood')} fill="none" stroke="var(--text-muted)" stroke-width="2" />
+								{#each cpiSeries as pt, idx}
+									<g
+										class="hit"
+										role="button"
+										tabindex="0"
+										onmouseenter={() => (hoveredCpiIdx = idx)}
+										onclick={() => (hoveredCpiIdx = idx)}
+										onkeydown={(e) => e.key === 'Enter' && (hoveredCpiIdx = idx)}
+									>
+										<rect x={cpiX(idx) - 24} y="14" width="48" height="200" fill="transparent" />
+										{#if hoveredCpiIdx === idx}
+											<line x1={cpiX(idx)} x2={cpiX(idx)} y1="18" y2="206" stroke="var(--border-subtle)" stroke-width="1.5" />
+										{/if}
+										<circle cx={cpiX(idx)} cy={cpiY(pt.food)} r={hoveredCpiIdx === idx ? 5 : 3} fill="var(--basis-unsubstantiated)" />
+										<circle cx={cpiX(idx)} cy={cpiY(pt.cpi)} r={hoveredCpiIdx === idx ? 4.5 : 2.8} fill="var(--accent)" />
+										<circle cx={cpiX(idx)} cy={cpiY(pt.smigFood)} r={hoveredCpiIdx === idx ? 4.5 : 2.8} fill="var(--text-muted)" />
+										<text x={cpiX(idx)} y="226" text-anchor="middle" class="ax">{pt.yr}</text>
+									</g>
+								{/each}
+							</svg>
+						</figure>
+
+					{:else if sec.id === 'sec-3'}
+						<figure class="ed-fig">
+							<figcaption class="fig-cap-top">{c.fig3Title}</figcaption>
+							<div class="fig-head-row">
+								<div class="pill-row">
+									<button type="button" class:on={subMode === 'dinars'} onclick={() => (subMode = 'dinars')}>{c.fig3Dinars}</button>
+									<button type="button" class:on={subMode === 'income'} onclick={() => (subMode = 'income')}>{c.fig3Income}</button>
+								</div>
+							</div>
+							<div class="dec-stage" dir="ltr">
+								{#each deciles as row}
+									{@const val = subMode === 'dinars' ? row.dinars : row.income}
+									{@const hPct = Math.min(100, (val / 18) * 100)}
+									<div class="dec-col">
+										<span class="dec-n">{`${val.toFixed(1)}%`}</span>
+										<div class="dec-well">
+											<div class="dec-bar" class:rich={subMode === 'dinars'} class:poor={subMode === 'income'} style="height: {hPct}%"></div>
+										</div>
+										<span class="dec-l">{row.d}</span>
+									</div>
+								{/each}
+							</div>
+							<div class="fig-note">{subMode === 'dinars' ? c.fig3CapDinars : c.fig3CapIncome}</div>
+						</figure>
+
+					{:else if sec.id === 'sec-4'}
+						<figure class="ed-fig">
+							<figcaption class="fig-cap-top">{c.fig4Title}</figcaption>
+							<div class="s4-grid">
+								<div class="s4-pane">
+									<svg viewBox="0 0 320 140" class="chart-svg" role="img" aria-label={c.fig4Title}>
+										<line x1="20" x2="300" y1="26" y2="26" stroke="var(--border-subtle)" />
+										<line x1="20" x2="300" y1="74" y2="74" stroke="var(--border-subtle)" />
+										<line x1="20" x2="300" y1="120" y2="120" stroke="var(--border-subtle)" />
+										<path d="M 32 36 L 160 58 L 288 82" fill="none" stroke="var(--text-muted)" stroke-width="2.2" stroke-dasharray="5 3" />
+										<path d="M 32 106 L 160 68 L 288 32" fill="none" stroke="var(--basis-unsubstantiated)" stroke-width="2.8" />
+										<circle cx="176" cy="62" r="5" fill="var(--accent)" />
+										<text x="32" y="135" class="ax">{'2023'}</text>
+										<text x="150" y="135" class="ax">{'2024'}</text>
+										<text x="270" y="135" class="ax">{'2025'}</text>
+									</svg>
+									<div class="s4-leg">
+										<span class="c-red">{c.fig4Sec}</span>
+										<span>{c.fig4Lend}</span>
+									</div>
+								</div>
+
+								<div class="s4-pane">
+									<div class="pill-row">
+										{#each afrexDeals as d, idx}
+											<button type="button" class:on={afrexIdx === idx} onclick={() => (afrexIdx = idx)}>{`${d.yr} (${d.headline})`}</button>
+										{/each}
+									</div>
+									{#if selectedDeal.redacted}
+										<div class="redact-note">{`${c.fig4Redacted} · ${selectedDeal.headline} (${selectedDeal.rate})`}</div>
+									{:else}
+										<div class="vault-track" dir="ltr">
+											<div class="v-lock" style="width: {(selectedDeal.locked / selectedDeal.total) * 100}%">{`$${selectedDeal.locked}M`}</div>
+											<div class="v-net" style="width: {(selectedDeal.net / selectedDeal.total) * 100}%">{`$${selectedDeal.net}M`}</div>
+										</div>
+										<div class="fig-note" dir="ltr">{`${selectedDeal.rate} · ${selectedDeal.eff}`}</div>
+									{/if}
+								</div>
+							</div>
+							<div class="fig-note causal-note">{c.fig4Causal}</div>
+						</figure>
+					{/if}
+
+					<!-- FULL PAPER CONTENT (EVERY SUBSECTION, PARAGRAPH, LIST, AND TABLE) -->
+					<div class="sec-body">
+						{#each sec.blocks as blk, bi (bi)}
+							{#if blk.t === 'h3'}
+								<h3 class="sec-h3">{@render inlineText(blk.text)}</h3>
+							{:else if blk.t === 'p'}
+								{@const pClaims = claimsForParagraph(blk.text)}
+								<p class="sec-p">
+									{@render inlineText(blk.text)}
+									{#each pClaims as cid}
+										{@const cl = findClaim(cid)}
+										{@const cKey = `${sec.id}-${bi}-${cid}`}
+										{#if cl}
+											{' '}<ClaimIndicator
+												claim={cl}
+												expanded={expandedInlineClaim === cKey}
+												onclick={() => toggleInlineClaim(cKey)}
+											/>
+										{/if}
+									{/each}
+								</p>
+								{#each pClaims as cid}
+									{@const cl = findClaim(cid)}
+									{@const cKey = `${sec.id}-${bi}-${cid}`}
+									{#if cl && expandedInlineClaim === cKey}
+										<div class="inline-claim-box">
+											<ClaimExpansion
+												claim={cl}
+												sources={findSources(cl.sources as string[])}
+												onclose={() => (expandedInlineClaim = null)}
+											/>
+										</div>
+									{/if}
+								{/each}
+							{:else if blk.t === 'quote'}
+								<blockquote class="sec-quote">{@render inlineText(blk.text)}</blockquote>
+							{:else if blk.t === 'ul'}
+								<ul class="sec-list">
+									{#each blk.items as item}<li>{@render inlineText(item)}</li>{/each}
+								</ul>
+							{:else if blk.t === 'ol'}
+								<ol class="sec-list">
+									{#each blk.items as item}<li>{@render inlineText(item)}</li>{/each}
+								</ol>
+							{:else if blk.t === 'table'}
+								<div class="tbl-wrap">
+									<table class="paper-tbl">
+										<thead>
+											<tr>{#each blk.headers as h}<th>{@render inlineText(h)}</th>{/each}</tr>
+										</thead>
+										<tbody>
+											{#each blk.rows as row}
+												<tr>{#each row as cell}<td>{@render inlineText(cell)}</td>{/each}</tr>
+											{/each}
+										</tbody>
+									</table>
+								</div>
+							{/if}
+						{/each}
+					</div>
+
+					{#if interpBySection[sec.id]}
+						{@const interp = findInterp(interpBySection[sec.id])}
+						{#if interp}
+							<div class="interp-slot">
+								<InterpretationPanel {interp} />
+							</div>
+						{/if}
+					{/if}
+				</section>
+			{/each}
+
+			<!-- INTERACTIVE FORENSIC EVIDENCE LEDGER -->
+			<section class="paper-sec" id="sec-ledger">
+				<h2 class="sec-h2">{c.ledgerTitle}</h2>
+				<p class="sec-p muted">{c.ledgerSub}</p>
+
+				<div class="ledger-bar">
+					<input type="search" class="ledger-q" bind:value={ledgerQuery} placeholder={c.ledgerPlaceholder} />
+					<div class="pill-row">
+						{#each c.filters as f}
+							<button type="button" class:on={ledgerFilter === f.id} onclick={() => (ledgerFilter = f.id)}>{f.lbl}</button>
+						{/each}
+					</div>
+				</div>
+
+				<div class="ledger-box">
+					{#each filteredClaims as claim (claim.id)}
+						<div class="l-item">
+							<button
+								type="button"
+								class="l-btn"
+								onclick={() => (expandedLedgerRow = expandedLedgerRow === claim.id ? null : claim.id)}
+							>
+								<span class="l-id" dir="ltr">{claim.id}</span>
+								<span class="l-g" data-g={claim.grade}>{claim.grade}</span>
+								<span class="l-t">{lang === 'ar' && claim.text.ar ? claim.text.ar : claim.text.en}</span>
+							</button>
+							{#if expandedLedgerRow === claim.id}
+								<div class="l-exp">
+									<ClaimExpansion
+										{claim}
+										sources={findSources(claim.sources as string[])}
+										onclose={() => (expandedLedgerRow = null)}
+									/>
+								</div>
+							{/if}
+						</div>
+					{/each}
+				</div>
+
+				<div class="subview-row">
+					{#each c.subViews as sv}
+						<a href={sv.href}>{sv.lbl}</a>
+					{/each}
+				</div>
+			</section>
+		</article>
+	</div>
+</div>
+
+{#snippet inlineText(raw: string)}
+	{#each parseInlineText(raw) as seg}
+		{#if seg.t === 'strong'}<strong>{seg.v}</strong>
+		{:else if seg.t === 'em'}<em>{seg.v}</em>
+		{:else if seg.t === 'code'}<code dir="ltr">{seg.v}</code>
+		{:else}{seg.v}{/if}
+	{/each}
+{/snippet}
+
+<style>
+	.paper-shell {
+		--font-openmono: 'OpenMono', var(--font-mono), monospace;
+		width: 100%;
+		height: 100%;
+		overflow-y: auto;
+		overflow-x: hidden;
+		-webkit-overflow-scrolling: touch;
+		background: var(--surface-canvas);
+		color: var(--text);
+		font-family: var(--font-openmono);
+	}
+	:global([dir='rtl']) .paper-shell {
+		font-family: 'IBM Plex Sans Arabic', var(--font-openmono), sans-serif;
+	}
+	.top-progress {
+		position: sticky;
+		top: 0;
+		z-index: 30;
+		height: 2px;
+		background: var(--accent);
+		transition: width 0.1s linear;
+	}
+	.paper-layout {
+		max-width: 1180px;
+		margin: 0 auto;
+		padding: 2.5rem 1.5rem 6rem;
+		display: grid;
+		grid-template-columns: 230px minmax(0, 1fr);
+		gap: 3.5rem;
+		align-items: start;
+	}
+	@media (max-width: 980px) {
+		.paper-layout {
+			grid-template-columns: 1fr;
+			gap: 1.5rem;
+			padding: 1.5rem 1.15rem 5rem;
+		}
+		.toc-rail { display: none; }
+	}
+
+	/* Quiet Sticky TOC */
+	.toc-rail {
+		position: sticky;
+		top: 2rem;
+	}
+	.toc-inner {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+		border-inline-end: 1px solid var(--border-subtle);
+		padding-inline-end: 1.25rem;
+	}
+	.toc-kicker {
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.1em;
+		color: var(--text-faint);
+	}
+	.toc-nav {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+	}
+	.toc-item {
+		border: none;
+		background: transparent;
+		text-align: start;
+		font-size: 0.78rem;
+		line-height: 1.4;
+		color: var(--text-muted);
+		padding: 0.35rem 0.5rem;
+		border-inline-start: 2px solid transparent;
+		cursor: pointer;
+	}
+	.toc-item:hover { color: var(--text); }
+	.toc-item.active {
+		color: var(--text);
+		font-weight: 600;
+		border-inline-start-color: var(--accent);
+	}
+	.toc-files {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+		padding-top: 0.9rem;
+		border-top: 1px solid var(--border-subtle);
+	}
+	.toc-files a,
+	.mobile-files a {
+		font-family: var(--font-mono);
+		font-size: 0.69rem;
+		padding: 0.25rem 0.5rem;
+		border: 1px solid var(--border-subtle);
+		border-radius: 4px;
+		color: var(--text-muted);
+		text-decoration: none;
+	}
+	.toc-files a:hover,
+	.mobile-files a:hover {
+		border-color: var(--accent);
+		color: var(--text);
+	}
+	.toc-files a.accent,
+	.mobile-files a.accent {
+		border-color: var(--accent);
+		color: var(--accent);
+	}
+
+	/* Refined Full-Width Editorial Cover Hero */
+	.cover-hero {
+		border-bottom: 1px solid var(--border-subtle);
+		background-color: var(--surface-panel);
+		background-image:
+			linear-gradient(to right, color-mix(in oklch, var(--border-subtle) 45%, transparent) 1px, transparent 1px),
+			linear-gradient(to bottom, color-mix(in oklch, var(--border-subtle) 45%, transparent) 1px, transparent 1px);
+		background-size: 32px 32px;
+	}
+	.cover-inner {
+		max-width: 1180px;
+		margin: 0 auto;
+		padding: 3.5rem 1.5rem 0;
+	}
+	.cover-kicker-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.75rem;
+		margin-bottom: 1rem;
+	}
+	.cover-date {
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		color: var(--text-faint);
+	}
+	.cover-title {
+		font-family: var(--font-openmono);
+		font-size: clamp(2.5rem, 5vw, 4.1rem);
+		line-height: 1.04;
+		letter-spacing: -0.04em;
+		font-weight: 700;
+		margin: 0 0 1rem;
+		max-width: 22ch;
+	}
+	:global([dir='rtl']) .cover-title {
+		font-family: 'Noto Kufi Arabic', 'IBM Plex Sans Arabic', sans-serif;
+		letter-spacing: 0;
+	}
+	.cover-dek {
+		font-family: var(--font-openmono);
+		font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+		line-height: 1.6;
+		color: var(--text-muted);
+		max-width: 68ch;
+		margin: 0 0 1.6rem;
+	}
+	:global([dir='rtl']) .cover-dek {
+		font-family: 'IBM Plex Sans Arabic', sans-serif;
+	}
+	.cover-meta-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 2.25rem;
+	}
+	.cover-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+	}
+	.c-btn {
+		font-family: var(--font-openmono);
+		font-size: 0.74rem;
+		font-weight: 500;
+		padding: 0.42rem 0.8rem;
+		border-radius: 0;
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-canvas);
+		color: var(--text);
+		text-decoration: none;
+	}
+	.c-btn:hover { border-color: var(--accent); }
+	.c-btn.solid {
+		background: var(--text);
+		color: var(--surface-canvas);
+		border-color: var(--text);
+	}
+	.c-btn.mono { font-family: var(--font-mono); font-size: 0.73rem; }
+	.c-btn.accent { border-color: var(--accent); color: var(--accent); }
+
+	.cover-stats {
+		display: grid;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		gap: 1px;
+		background: var(--border-subtle);
+		border-top: 1px solid var(--border-subtle);
+		border-inline: 1px solid var(--border-subtle);
+	}
+	@media (max-width: 780px) {
+		.cover-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	}
+	.cs-cell {
+		background: var(--surface-canvas);
+		padding: 1.05rem 1.15rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+	.cs-k {
+		font-family: var(--font-mono);
+		font-size: 0.65rem;
+		letter-spacing: 0.08em;
+		color: var(--text-faint);
+	}
+	.cs-v {
+		font-family: var(--font-mono);
+		font-size: 1.35rem;
+		font-weight: 600;
+		color: var(--text);
+	}
+	.cs-s {
+		font-size: 0.74rem;
+		color: var(--text-muted);
+	}
+	.edition-note {
+		font-size: 0.84rem;
+		color: var(--text-faint);
+		margin: 0 0 2rem;
+		padding-bottom: 1rem;
+		border-bottom: 1px solid var(--border-subtle);
+	}
+
+	/* Main Reading Column */
+	.paper-main {
+		max-width: 780px;
+		min-width: 0;
+	}
+	.paper-kicker {
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		letter-spacing: 0.09em;
+		color: var(--accent);
+	}
+
+	/* Paper Sections */
+	.paper-sec {
+		padding-bottom: 3rem;
+		margin-bottom: 3rem;
+		border-bottom: 1px solid var(--border-subtle);
+	}
+	.paper-sec:last-child { border-bottom: none; }
+	.sec-h2 {
+		font-family: var(--font-openmono);
+		font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+		line-height: 1.22;
+		letter-spacing: -0.025em;
+		font-weight: 700;
+		margin: 0 0 1.25rem;
+	}
+	.sec-h3 {
+		font-family: var(--font-openmono);
+		font-size: 1.05rem;
+		line-height: 1.35;
+		font-weight: 600;
+		margin: 2rem 0 0.75rem;
+		color: var(--text);
+	}
+	.sec-p {
+		font-family: var(--font-openmono);
+		font-size: 0.94rem;
+		line-height: 1.85;
+		margin: 0 0 1.2rem;
+		color: var(--text);
+	}
+	:global([dir='rtl']) .sec-h2,
+	:global([dir='rtl']) .sec-h3,
+	:global([dir='rtl']) .sec-p,
+	:global([dir='rtl']) .sec-list {
+		font-family: 'IBM Plex Sans Arabic', sans-serif;
+		letter-spacing: 0;
+	}
+	.sec-p.muted { color: var(--text-muted); font-size: 0.88rem; }
+	.sec-p :global(code),
+	.sec-list :global(code),
+	.paper-tbl :global(code) {
+		font-family: var(--font-openmono);
+		font-size: 0.9em;
+		padding: 0.08em 0.3em;
+		border-radius: 0;
+		background: var(--surface-raised);
+		unicode-bidi: isolate;
+	}
+	.sec-list {
+		font-family: var(--font-openmono);
+		font-size: 0.92rem;
+		line-height: 1.8;
+		padding-inline-start: 1.4rem;
+		margin: 0 0 1.35rem;
+	}
+	.sec-list li { margin-bottom: 0.55rem; }
+	.sec-quote {
+		margin: 1.5rem 0;
+		padding: 0.85rem 1.25rem;
+		border-inline-start: 2px solid var(--accent);
+		background: var(--surface-panel);
+		font-style: italic;
+	}
+
+	/* Plain-English Takeaway Callout */
+	.takeaway-box {
+		margin: 0 0 1.75rem;
+		padding: 1rem 1.2rem;
+		border-inline-start: 3px solid var(--accent);
+		background: var(--surface-panel);
+	}
+	.tk-lbl {
+		display: block;
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.1em;
+		color: var(--accent);
+		margin-bottom: 0.35rem;
+	}
+	.takeaway-box p {
+		margin: 0;
+		font-size: 0.96rem;
+		line-height: 1.6;
+		color: var(--text);
+	}
+
+	/* Print-Journal Tables */
+	.tbl-wrap {
+		width: 100%;
+		overflow-x: auto;
+		margin: 1.5rem 0 2rem;
+		border-top: 1.5px solid var(--text);
+		border-bottom: 1.5px solid var(--text);
+	}
+	.paper-tbl {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.84rem;
+		line-height: 1.45;
+	}
+	.paper-tbl th {
+		text-align: start;
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		font-weight: 600;
+		color: var(--text-muted);
+		padding: 0.6rem 0.65rem;
+		border-bottom: 1px solid var(--border-subtle);
+		background: var(--surface-panel);
+	}
+	.paper-tbl td {
+		padding: 0.55rem 0.65rem;
+		border-bottom: 1px solid var(--border-subtle);
+		vertical-align: top;
+	}
+	.paper-tbl tr:last-child td { border-bottom: none; }
+
+	/* Whisper-Quiet Interactive Figures */
+	.ed-fig {
+		margin: 1.75rem 0 2.25rem;
+		padding: 1.25rem 1.35rem;
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-panel);
+	}
+	.fig-head-row {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.65rem;
+		margin-bottom: 0.85rem;
+	}
+	.fig-cap-top {
+		font-family: var(--font-mono);
+		font-size: 0.74rem;
+		font-weight: 600;
+		letter-spacing: 0.03em;
+		color: var(--text);
+		margin-bottom: 0.75rem;
+	}
+	.fig-head-row .fig-cap-top { margin-bottom: 0; }
+	.fig-note {
+		margin-top: 0.85rem;
+		font-size: 0.78rem;
+		line-height: 1.5;
+		color: var(--text-muted);
+	}
+	.causal-note {
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--border-subtle);
+	}
+	.pill-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.3rem;
+	}
+	.pill-row button {
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		padding: 0.28rem 0.6rem;
+		border: 1px solid var(--border-subtle);
+		border-radius: 4px;
+		background: var(--surface-raised);
+		color: var(--text-muted);
+		cursor: pointer;
+	}
+	.pill-row button.on {
+		background: var(--accent);
+		color: var(--surface-canvas);
+		border-color: var(--accent);
+		font-weight: 600;
+	}
+
+	/* Sec 1 Calibrated Board */
+	.stress-controls {
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+		margin-bottom: 1rem;
+	}
+	.sc-row {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: 0.84rem;
+	}
+	.sc-sub { color: var(--text-muted); font-size: 0.8rem; }
+	input[type='range'] { width: 100%; accent-color: var(--accent); }
+	.cb-board {
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-canvas);
+	}
+	.cb-ruler {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		padding: 0.35rem 0.75rem;
+		border-bottom: 1px solid var(--border-subtle);
+		font-family: var(--font-mono);
+		font-size: 0.66rem;
+		color: var(--text-faint);
+	}
+	.cb-ruler span:nth-child(2),
+	.cb-ruler span:nth-child(3) { text-align: center; }
+	.cb-ruler span:nth-child(4) { text-align: right; }
+	.cb-list {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1px;
+		background: var(--border-subtle);
+	}
+	@media (max-width: 680px) { .cb-list { grid-template-columns: 1fr; } }
+	.cb-row {
+		background: var(--surface-canvas);
+		padding: 0.6rem 0.75rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+	.cb-top {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 0.5rem;
+		font-size: 0.78rem;
+	}
+	.cb-lbl { display: inline-flex; align-items: center; gap: 0.35rem; }
+	.hatch {
+		width: 10px;
+		height: 10px;
+		display: inline-block;
+		background: repeating-linear-gradient(135deg, var(--text-faint) 0 2px, transparent 2px 4px);
+		box-shadow: inset 0 0 0 1px var(--border-subtle);
+	}
+	.cb-num { font-family: var(--font-mono); font-size: 0.78rem; }
+	.cb-bars {
+		position: relative;
+		height: 14px;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		gap: 2px;
+		background-image: linear-gradient(to right, color-mix(in oklch, var(--border-subtle) 65%, transparent) 1px, transparent 1px);
+		background-size: 33.33% 100%;
+	}
+	.b-past { height: 3px; background: var(--text-faint); opacity: 0.45; }
+	.b-stress { height: 5px; background: var(--accent); transition: width 0.25s ease; }
+	.b-stress.hot { background: var(--basis-unsubstantiated); }
+	.b-mark { position: absolute; top: 0; bottom: 0; width: 1.5px; background: var(--text); opacity: 0.5; }
+
+	/* Sec 2 Line Chart */
+	.readout-strip {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		font-family: var(--font-mono);
+		font-size: 0.73rem;
+		margin-bottom: 0.5rem;
+	}
+	.c-red { color: var(--basis-unsubstantiated); }
+	.c-acc { color: var(--accent); }
+	.c-grn { color: var(--basis-documented); }
+	.c-mut { color: var(--text-muted); }
+	.chart-svg { width: 100%; height: auto; display: block; }
+	.ax { font-family: var(--font-mono); font-size: 10px; fill: var(--text-faint); }
+	.hit { cursor: pointer; }
+
+	/* Sec 3 Flipper */
+	.dec-stage {
+		display: grid;
+		grid-template-columns: repeat(10, minmax(0, 1fr));
+		gap: 0.45rem;
+		height: 185px;
+		align-items: end;
+		padding: 0.75rem 0.25rem 0.35rem;
+		border-bottom: 1px solid var(--border-subtle);
+	}
+	.dec-col { height: 100%; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; }
+	.dec-well { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+	.dec-bar { width: 72%; transition: height 0.4s ease, background 0.25s ease; }
+	.dec-bar.rich { background: var(--basis-unsubstantiated); }
+	.dec-bar.poor { background: var(--basis-documented); }
+	.dec-n, .dec-l { font-family: var(--font-mono); font-size: 0.66rem; color: var(--text-muted); }
+
+	/* Sec 4 Grid */
+	.s4-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1.25rem;
+		align-items: center;
+	}
+	@media (max-width: 680px) { .s4-grid { grid-template-columns: 1fr; } }
+	.s4-pane { display: flex; flex-direction: column; gap: 0.6rem; }
+	.s4-leg { display: flex; flex-direction: column; gap: 0.15rem; font-family: var(--font-mono); font-size: 0.71rem; color: var(--text-muted); }
+	.vault-track { height: 30px; display: flex; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; }
+	.v-lock { background: var(--basis-unsubstantiated); color: #fff; display: flex; align-items: center; justify-content: center; }
+	.v-net { background: var(--basis-documented); color: #fff; display: flex; align-items: center; justify-content: center; }
+	.redact-note {
+		padding: 0.75rem;
+		border: 1px dashed var(--basis-unsubstantiated);
+		font-family: var(--font-mono);
+		font-size: 0.74rem;
+		color: var(--basis-unsubstantiated);
+	}
+
+	.interp-slot { margin-top: 1.75rem; }
+	.inline-claim-box {
+		margin: 0.5rem 0 1.4rem;
+	}
+
+	/* Forensic Ledger */
+	.ledger-bar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.65rem;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 0.85rem;
+	}
+	.ledger-q {
+		flex: 1;
+		min-width: 220px;
+		padding: 0.5rem 0.75rem;
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-panel);
+		color: var(--text);
+		font-size: 0.85rem;
+	}
+	.ledger-box {
+		border-top: 1.5px solid var(--text);
+		border-bottom: 1.5px solid var(--text);
+	}
+	.l-item { border-bottom: 1px solid var(--border-subtle); }
+	.l-item:last-child { border-bottom: none; }
+	.l-btn {
+		width: 100%;
+		border: none;
+		background: transparent;
+		text-align: start;
+		padding: 0.65rem 0.5rem;
+		display: grid;
+		grid-template-columns: 48px 104px 1fr;
+		gap: 0.65rem;
+		cursor: pointer;
+		color: var(--text);
+	}
+	.l-btn:hover { background: var(--surface-panel); }
+	.l-id { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; color: var(--accent); }
+	.l-g { font-family: var(--font-mono); font-size: 0.69rem; color: var(--text-muted); }
+	.l-g[data-g='documented'] { color: var(--basis-documented); }
+	.l-g[data-g='reported'] { color: var(--basis-reported); }
+	.l-g[data-g='unsubstantiated'] { color: var(--basis-unsubstantiated); }
+	.l-t { font-size: 0.85rem; line-height: 1.45; }
+	.l-exp { padding: 0 0.5rem 0.9rem; }
+
+	.subview-row {
+		margin-top: 1.5rem;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.65rem;
+	}
+	.subview-row a {
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		color: var(--accent);
+		text-decoration: none;
+		padding: 0.35rem 0.7rem;
+		border: 1px solid var(--border-subtle);
+	}
+	.subview-row a:hover { border-color: var(--accent); }
+</style>
