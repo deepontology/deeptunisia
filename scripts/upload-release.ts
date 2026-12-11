@@ -111,7 +111,10 @@ function readManifest(treeDir: string): { release: string; files: { path: string
 export function planUpload(treeDir: string, bucket: string, prefixOverride?: string): { plan: UploadPlan; manifest: { release: string; files: { path: string; bytes: number }[] } } {
 	const root = resolve(treeDir);
 	const manifest = readManifest(root);
-	const prefix = (prefixOverride ?? `v1/${manifest.release}`).replace(/\/$/, '');
+	const prefix = (prefixOverride ?? `v1/${manifest.release}`).replace(/^\/+|\/+$/g, '');
+	if (!prefix) {
+		throw new Error('upload: --prefix must not be empty after trimming slashes');
+	}
 	const relPaths: string[] = [];
 	walkFiles(root, root, relPaths);
 	relPaths.sort();
@@ -310,7 +313,7 @@ async function main(argv: string[]): Promise<number> {
 	} catch (e) {
 		const message = e instanceof Error ? e.message : String(e);
 		console.error(message);
-		return message.includes('missing required environment') ? 2 : 1;
+		return message.includes('missing required environment') || message.includes('must not be empty') ? 2 : 1;
 	}
 }
 

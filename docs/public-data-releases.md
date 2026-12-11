@@ -76,10 +76,9 @@ and covered by the equivalence test:
 - Only cited sources ship (the engine publisher ships the sources the
   shipped records cite), not the whole register: uncited sources are
   absent.
-- Generic kinds (eras, roles, hypotheses) publish with a null envelope
-  and ship since engine 2.1.1 fixed the verifier's generic-claim check.
-  Questions stay excluded until the verifier's CSV basis check learns to
-  scope itself to envelope records (see the kinds paragraph above).
+- Generic kinds (eras, roles, questions, hypotheses) publish with a null
+  envelope; questions ship again since engine 2.1.2 scoped the CSV basis
+  check to envelope records.
 - The wrapper `deployment.name` is the jurisdiction name the deployment
   object carries; record hashes are unaffected.
 
@@ -112,13 +111,10 @@ reader find the newest one.
 Kinds shipped by default: institutions, people, positions, relationships,
 events, agreements, world-claims, companies, contracts, licences,
 vacancies, declarations, education, regions and places carry the full
-claim envelope. Eras, roles and hypotheses are generic kinds (null
-envelope) and ship authored fields including envelope-named ones
-(`sources`, `confidence`) in claim. Questions are excluded for now: the
-engine verifier's CSV basis check rejects generic rows without an authored
-basis, and questions carry one on only 6 of 26 records. The wrapper
-refuses the segment by name until the engine fix ships. Kinds with zero
-records are skipped rather than shipped empty.
+claim envelope. Eras, roles, questions and hypotheses are generic kinds
+(null envelope) and ship authored fields including envelope-named ones
+(`sources`, `confidence`, authored `basis` where present) in claim. Kinds
+with zero records are skipped rather than shipped empty.
 
 Every record file carries the same wrapper: `schema`
 (`deepepisteme.api/1.0`), `deployment`, `release` (id, dataset hash, commit,
@@ -244,10 +240,11 @@ arrangement, translations and framing, not the quoted material.
 
 ## What this slice does not do
 
-- Hosting. No R2 bucket, custom domain or upload is part of this change,
-  and no release workflow change: a `data-*` tag workflow belongs with the
-  hosting prerequisites (bucket, domain, scoped token), which are owner
-  steps. The tree is built and verified locally until they exist.
+- Hosting. The bucket (`deeptunisia-releases`) and custom domain
+  (`data.deeptunisia.org`) exist and the uploader is built
+  (`npm run release:upload`, see `docs/hosting-r2.md`), but the first
+  production upload is a separate operator step that has not been executed
+  yet. The tree is built and verified locally until an operator runs it.
 - DOI. No Zenodo deposit in this slice; the manifest DOI fields are null and
   `CITATION.cff` carries no DOI identifier.
 - Query tier. No `/api/v1/` endpoint, no Worker change, no live exposure,

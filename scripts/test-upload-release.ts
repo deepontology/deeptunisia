@@ -5,9 +5,13 @@
  * post-upload comparison catching a missing object) plus content-type
  * mapping and fail-closed credential handling.
  */
+import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 import {
 	contentTypeFor,
 	uploadReleaseTree,
@@ -188,6 +192,37 @@ try {
 		const fake = new FakeS3();
 		const result = await uploadReleaseTree({ treeDir, bucket: 'test-bucket', prefix: 'v1/custom' }, { client: fake });
 		ok('prefix override keys the upload', result.plan.prefix === 'v1/custom' && [...fake.store.keys()].every((k) => k.startsWith('v1/custom/')));
+	}
+
+	// Prefix normalization: slashes trimmed both ends, empty rejected.
+	{
+		const fake = new FakeS3();
+		const result = await uploadReleaseTree({ treeDir, bucket: 'test-bucket', prefix: 'v1/x/' }, { client: fake });
+		ok(
+			'trailing slash prefix normalizes',
+			result.plan.prefix === 'v1/x' &&
+				[...fake.store.keys()].every((k) => k.startsWith('v1/x/') && !k.includes('//') && !k.startsWith('/'))
+		);
+		for (const bad of ['', '/']) {
+			let message = '';
+			try {
+				await uploadReleaseTree({ treeDir, bucket: 'test-bucket', prefix: bad }, { client: new FakeS3() });
+			} catch (e) {
+				message = (e as Error).message;
+			}
+			ok(`empty prefix ${JSON.stringify(bad)} is rejected`, /must not be empty/.test(message), message);
+		}
+		let cliStatus: number | undefined;
+		try {
+			execFileSync('npx', ['tsx', join(ROOT, 'scripts', 'upload-release.ts'), '--tree', treeDir, '--prefix', '', '--dry-run'], {
+				cwd: ROOT,
+				encoding: 'utf8',
+				stdio: 'pipe'
+			});
+		} catch (e) {
+			cliStatus = (e as { status?: number }).status;
+		}
+		ok('cli rejects an empty prefix with exit 2', cliStatus === 2, String(cliStatus));
 	}
 } finally {
 	rmSync(work, { recursive: true, force: true });
