@@ -23,3 +23,20 @@ unknown support state as `unchecked`.
 
 Not in this release: other record kinds, a DOI, hosted files, and the query
 tier. See `docs/public-data-releases.md`.
+
+## 1.0 additive, engine publisher (every claim kind)
+
+- Per-record files for every populated claim kind (institutions, people,
+  positions, relationships, events, agreements, world-claims, companies,
+  contracts, licences, vacancies, declarations, education, regions,
+  places), each with the full envelope. The tree is built by the engine
+  publisher; this deployment supplies conversion and pinned values.
+- Events publish flat authored fields (`title_en`, `summary_fr`); the
+  earlier local builder nested them. Content is unchanged; event record
+  hashes differ from that builder's by representation only.
+- Only cited sources ship. Bulk dataset, changes file against the previous
+  release, evidence graph, and release pointers beside the trees.
+- Generic kinds (eras, roles, questions, hypotheses) are excluded until an
+  engine verifier fix ships; see `docs/public-data-releases.md`.
+
+Still not in any release: a DOI, hosted files, and the query tier.

@@ -1,18 +1,25 @@
 /**
- * The release tree builder and verifier, exercised on a synthetic dataset and
- * on the real generated one. The synthetic half proves the projection rules
- * bite: a sourceless claim, an unknown source and an unlisted dataset field
- * each fail the build. The verifier half recomputes the synthetic tree from
- * disk and must pass it, then fail it after a one-byte tamper.
+ * The DeepTunisia release wrapper over the engine publisher, checked for
+ * equivalence with the pre-dedupe local builder on the real dataset:
+ * - the full tree builds through `engine.publish` and verifies clean,
+ * - source and person spot hashes match the values the local builder
+ *   produced for the same data commit,
+ * - the independence event matches after re-nesting the engine's flat
+ *   title/summary fields into the local builder's nested shape (the one
+ *   deliberate shape change of the dedupe; content identical, hash input
+ *   representation different),
+ * - shipped sources are exactly the cited set, and the CLI wrapper smoke
+ *   test passes end to end.
  */
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { gunzipSync, gzipSync } from 'node:zlib';
-import { buildReleaseTree, type SourceRow } from './release-tree.ts';
-import { verifyTree } from './release-verify.ts';
+import { verifyReleaseTree } from 'deepepisteme/publish';
+import { buildReleaseTreeForDt, compareReleaseIds, convertDataset } from './release-tree.ts';
+import { engine } from './engine.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -27,108 +34,16 @@ function ok(name: string, condition: boolean, detail = '') {
 	}
 }
 
-const sources: SourceRow[] = [
-	{
-		id: 'src-one',
-		title: 'A primary record',
-		publisher: 'Journal Officiel',
-		date: '1956-03-20',
-		url: 'https://example.org/one',
-		tier: 1,
-		lang: 'fr'
-	},
-	{
-		id: 'src-two',
-		title: 'A secondary account',
-		publisher: 'Example Institute',
-		url: 'https://example.org/two',
-		archive_url: 'https://web.archive.org/web/20200101000000/https://example.org/two',
-		tier: 2,
-		lang: 'en',
-		excerpt: 'What the secondary account says.'
-	},
-	{
-		id: 'src-three',
-		title: 'An encyclopedia entry',
-		publisher: 'Example Encyclopedia',
-		date: '2020-01-01',
-		url: 'https://example.org/three',
-		tier: 4,
-		lang: 'en'
-	}
-];
+/** Spot hashes the local builder produced for this dataset (record_hash values). */
+const SPOT = {
+	event: 'sha256:59113b5478647c7d91d6b1cd5d4a466b41da8f79718f6cb4c3d6fbe15f5fc17e',
+	person: 'sha256:8ab876eed1b53dce4e3e1e5b41434d32647f363289dc0c8f022b62b5dbb42567',
+	source: 'sha256:e3c56a961965d440c138de001756d4b5b30d67969cc93d6bf8b0a0cadb5a8644'
+} as const;
 
-const interval = {
-	startEarliest: Date.UTC(1956, 2, 20),
-	startLatest: Date.UTC(1956, 2, 20),
-	endEarliest: Date.UTC(1956, 2, 20),
-	endLatest: Date.UTC(1956, 2, 20),
-	startPrecision: 'day',
-	endPrecision: 'day',
-	status: 'ended',
-	lastObserved: Date.UTC(1956, 2, 20),
-	raw: { start: '1956-03-20', end: '1956-03-20' }
-};
-
-function syntheticEvent(overrides: Record<string, unknown> = {}): Record<string, unknown> {
-	return {
-		id: 'independence',
-		date: '1956-03-20',
-		title_en: 'Independence from France',
-		title_fr: 'Independance',
-		title_ar: 'الاستقلال',
-		category: 'political',
-		location: ['gov-tunis'],
-		documents: ['Decree, with a comma', 'Note "quoted"'],
-		materials: [],
-		causes: [],
-		consequences: ['army-founded'],
-		rupture: true,
-		summary: 'Tunisia becomes independent.',
-		summary_fr: 'La Tunisie accede a independance.',
-		summary_fr_by: 'model-reviewed',
-		actors: ['bourguiba'],
-		institutions: ['neo-destour'],
-		confidence: 'A',
-		verification: 'unflagged',
-		basis: 'documented',
-		interval,
-		restsOnOrigins: 2,
-		encyclopediaOnly: false,
-		contested: [{ framing: 'Signed abroad', held_by: 'A commentator', source: 'src-three' }],
-		disputes: [
-			{
-				claim: 'The signing happened in Paris.',
-				held_by: 'An encyclopedia',
-				source: 'src-three',
-				assessment: 'Inferred.',
-				status: 'open'
-			}
-		],
-		sources: ['src-one', 'src-two'],
-		...overrides
-	};
-}
-
-function syntheticDataset(events: Record<string, unknown>[]) {
-	return {
-		meta: { datasetHash: 'a'.repeat(64), cutoff: Date.UTC(2026, 10, 30) },
-		events,
-		sources,
-		verifications: []
-	};
-}
-
-function build(events: Record<string, unknown>[]) {
-	return buildReleaseTree({
-		release: '2026.12',
-		commit: '0'.repeat(40),
-		dataset: syntheticDataset(events),
-		corrections: null,
-		codeLicense: 'MIT\n',
-		dataLicense: 'CC BY 4.0\n',
-		changelog: '# API changelog\n'
-	});
+function canonicalHash(value: unknown): string {
+	const bytes = JSON.stringify(engine.canonical.project(value), null, 2) + '\n';
+	return `sha256:${createHash('sha256').update(bytes).digest('hex')}`;
 }
 
 function writeTree(files: Map<string, Buffer>, dir: string): void {
@@ -139,121 +54,97 @@ function writeTree(files: Map<string, Buffer>, dir: string): void {
 	}
 }
 
-function parseDoc(files: Map<string, Buffer>, path: string): Record<string, unknown> {
-	return JSON.parse(files.get(path)?.toString('utf8') ?? '{}') as Record<string, unknown>;
-}
+ok('release ids order patch numbers numerically', compareReleaseIds('2026.12.10', '2026.12.2') > 0 && compareReleaseIds('2026.12', '2026.12.1') < 0 && compareReleaseIds('2027.01', '2026.12.9') > 0);
 
-// --- projection rules bite ---------------------------------------------------
-const good = build([syntheticEvent(), syntheticEvent({ id: 'second-event', disputes: [], contested: [], sources: ['src-two'] })]);
-const record = parseDoc(good, 'events/independence.json');
-const data = record.data as Record<string, unknown>;
-const envelope = data.envelope as Record<string, unknown>;
-ok('wrapper names the api schema', record.schema === 'deepepisteme.api/1.0');
-ok('record carries its basis', envelope.basis === 'documented');
-ok('support is one unchecked entry per cited source', Array.isArray(envelope.support) && envelope.support.length === 2 && (envelope.support as { state: string }[]).every((s) => s.state === 'unchecked'));
-ok('derived contested sees the open dispute', (data.derived as Record<string, unknown>).contested === true);
-ok('derived interval keeps the authored day', ((data.derived as Record<string, unknown>).interval as Record<string, unknown>).start_earliest === '1956-03-20');
-ok('translations name the summary tier', (data.translations as Record<string, string>)['summary.fr'] === 'model-reviewed');
-ok('manifest corrections is null without a register', (parseDoc(good, 'manifest.json').corrections as unknown) === null);
-ok('tree carries both licence files', good.has('LICENSE') && good.has('data/LICENSE'));
-ok('checksums file is present', good.has('SHA256SUMS'));
-
-const jsonl = gunzipSync(good.get('bulk/events.jsonl.gz') as Buffer).toString('utf8');
-ok('bulk jsonl has one line per event', jsonl.trim().split('\n').length === 2);
-const csv = gunzipSync(good.get('bulk/events.csv.gz') as Buffer).toString('utf8');
-ok('bulk csv header carries basis', csv.split('\n')[0].includes(',basis,'));
-ok('bulk csv has one row per event', csv.trim().split('\n').length === 3);
-ok('bulk csv quotes array cells with commas and quotes', csv.includes('"Decree, with a comma|Note ""quoted"""'));
-
-let threw = false;
-try {
-	build([syntheticEvent({ sources: [] })]);
-} catch {
-	threw = true;
-}
-ok('a sourceless event fails the build', threw);
-
-threw = false;
-try {
-	build([syntheticEvent({ sources: ['no-such-source'] })]);
-} catch {
-	threw = true;
-}
-ok('an unresolved source fails the build', threw);
-
-threw = false;
-try {
-	build([syntheticEvent({ unpublished_note: 'must not ship' })]);
-} catch {
-	threw = true;
-}
-ok('a field outside the allowlist fails the build', threw);
-
-// --- determinism -------------------------------------------------------------
-const again = build([syntheticEvent(), syntheticEvent({ id: 'second-event', disputes: [], contested: [], sources: ['src-two'] })]);
-let identical = good.size === again.size;
-if (identical) {
-	for (const [path, bytes] of good) {
-		if (!again.get(path)?.equals(bytes)) identical = false;
-	}
-}
-ok('two builds from the same dataset are byte-identical', identical);
-
-// --- verifier on disk ----------------------------------------------------------
-const dir = mkdtempSync(join(tmpdir(), 'dt-release-tree-'));
-try {
-	writeTree(good, dir);
-	const result = verifyTree(dir);
-	ok('verifier passes the synthetic tree', result.errors.length === 0, result.errors.join('; '));
-	ok('verifier counts the synthetic records', result.events === 2 && result.sources === 3, `${result.events} events ${result.sources} sources`);
-
-	const cliOut = execFileSync('npx', ['tsx', join(ROOT, 'scripts', 'release-verify.ts'), dir], {
-		cwd: ROOT,
-		encoding: 'utf8'
-	});
-	ok('verifier CLI passes the synthetic tree', cliOut.includes('PASS'));
-
-	const victim = join(dir, 'events', 'independence.json');
-	const original = readFileSync(victim, 'utf8');
-	writeFileSync(victim, original.replace('documented', 'reporteX'));
-	const tampered = verifyTree(dir);
-	ok('verifier catches a tampered record', tampered.errors.length > 0, tampered.errors[0] ?? '');
-	writeFileSync(victim, original);
-
-	const indexPath = join(dir, 'events', 'index.json');
-	const indexOriginal = readFileSync(indexPath, 'utf8');
-	const indexDoc = JSON.parse(indexOriginal) as { data: { id: string }[] };
-	indexDoc.data[0].id = 'no-such-event';
-	writeFileSync(indexPath, JSON.stringify(indexDoc));
-	ok('verifier catches a malformed index row', verifyTree(dir).errors.some((e) => e.includes('index.json row')));
-	writeFileSync(indexPath, indexOriginal);
-
-	const bulkPath = join(dir, 'bulk', 'events.jsonl.gz');
-	const bulkOriginal = readFileSync(bulkPath);
-	const bulkLines = gunzipSync(bulkOriginal).toString('utf8').split('\n');
-	bulkLines[0] = '{not json';
-	writeFileSync(bulkPath, gzipSync(Buffer.from(bulkLines.join('\n'), 'utf8')));
-	ok('verifier fails cleanly on a malformed bulk line', verifyTree(dir).errors.some((e) => e.includes('does not parse')));
-	writeFileSync(bulkPath, bulkOriginal);
-} finally {
-	rmSync(dir, { recursive: true, force: true });
-}
-
-// --- real dataset --------------------------------------------------------------
 const datasetPath = join(ROOT, 'static', 'dataset.json');
 if (existsSync(datasetPath)) {
-	const dataset = JSON.parse(readFileSync(datasetPath, 'utf8')) as Parameters<typeof buildReleaseTree>[0]['dataset'];
-	const files = buildReleaseTree({ release: '2026.12', commit: '0'.repeat(40), dataset, corrections: null });
-	const eventFiles = [...files.keys()].filter((p) => p.startsWith('events/') && p.endsWith('.json') && p !== 'events/index.json');
-	ok('real dataset builds one file per event', eventFiles.length === (dataset.events?.length ?? 0), `${eventFiles.length} files`);
-	const realDir = mkdtempSync(join(tmpdir(), 'dt-release-real-'));
-	try {
-		writeTree(files, realDir);
-		const result = verifyTree(realDir);
-		ok('verifier passes the real dataset tree', result.errors.length === 0, result.errors.slice(0, 3).join('; '));
-	} finally {
-		rmSync(realDir, { recursive: true, force: true });
+	const dataset = JSON.parse(readFileSync(datasetPath, 'utf8')) as Record<string, unknown>;
+	const files = buildReleaseTreeForDt(dataset, { release: '2026.12', commit: '0'.repeat(40) });
+	const manifest = JSON.parse(files.get('manifest.json')?.toString('utf8') ?? '{}') as {
+		kinds?: string[];
+		counts?: Record<string, number>;
+	};
+	ok('engine path ships every populated claim kind', Array.isArray(manifest.kinds) && manifest.kinds.length === 15, JSON.stringify(manifest.kinds));
+	ok('events segment carries every event', [...files.keys()].filter((p) => p.startsWith('events/') && p.endsWith('.json') && p !== 'events/index.json').length === ((dataset.events as unknown[])?.length ?? 0));
+
+	// Shipped sources are exactly the cited set over the shipped records.
+	const cited = new Set<string>();
+	const CLAIM_KEYS = new Set(['institutions', 'people', 'positions', 'relationships', 'events', 'agreements', 'worldClaims', 'companies', 'contracts', 'licences', 'vacancies', 'declarations', 'education', 'regions', 'places']);
+	for (const [key, value] of Object.entries(dataset)) {
+		if (!CLAIM_KEYS.has(key) || !Array.isArray(value)) continue;
+		for (const row of value as Record<string, unknown>[]) {
+			for (const sid of (row.sources as string[] | undefined) ?? []) cited.add(sid);
+			for (const d of (row.disputes as Record<string, unknown>[] | undefined) ?? []) {
+				if (typeof d.source === 'string') cited.add(d.source);
+			}
+			for (const c of (row.contested as Record<string, unknown>[] | undefined) ?? []) {
+				if (typeof c.source === 'string') cited.add(c.source);
+			}
+		}
 	}
+	const shippedSources = [...files.keys()].filter((p) => p.startsWith('sources/')).length;
+	ok('shipped sources are exactly the cited set', shippedSources === cited.size, `${shippedSources} shipped, ${cited.size} cited`);
+
+	const dir = mkdtempSync(join(tmpdir(), 'dt-release-engine-'));
+	try {
+		writeTree(files, dir);
+		const result = verifyReleaseTree(dir);
+		ok('engine-built real tree verifies clean', result.errors.length === 0, result.errors.slice(0, 3).join('; '));
+
+		const readData = (rel: string): Record<string, unknown> =>
+			(JSON.parse(readFileSync(join(dir, rel), 'utf8')) as { data: Record<string, unknown> }).data;
+
+		const source = readData('sources/carnegie-quiet-revolution.json');
+		ok('source spot hash matches the local builder', source.record_hash === SPOT.source, String(source.record_hash));
+
+		const person = readData('people/abada-kefi.json');
+		ok('person spot hash matches the local builder', person.record_hash === SPOT.person, String(person.record_hash));
+
+		const event = readData('events/independence.json');
+		const claim = event.claim as Record<string, unknown>;
+		const renested: Record<string, unknown> = {};
+		for (const [k, v] of Object.entries(claim)) {
+			if (k === 'title_en' || k === 'title_fr' || k === 'title_ar') {
+				const title = (renested.title ??= {}) as Record<string, unknown>;
+				title[k.slice(-2)] = v;
+			} else if (k === 'summary') {
+				renested.summary = { en: v };
+			} else if (k === 'summary_fr' || k === 'summary_ar') {
+				const summary = (renested.summary ??= {}) as Record<string, unknown>;
+				summary[k.slice(-2)] = v;
+			} else {
+				renested[k] = v;
+			}
+		}
+		const rehash = canonicalHash({ kind: 'event', id: 'independence', claim: renested, envelope: event.envelope });
+		ok('event content matches the local builder after re-nesting', rehash === SPOT.event, rehash);
+		ok('event ships flat authored fields through the engine', typeof claim.title_en === 'string' && claim.title === undefined);
+	} finally {
+		rmSync(dir, { recursive: true, force: true });
+	}
+
+	// CLI smoke: wrapper build + wrapper verify on a scratch tree.
+	const cliDir = mkdtempSync(join(tmpdir(), 'dt-release-cli-'));
+	try {
+		const out = join(cliDir, 'release', 'v1', '2026.12');
+		execFileSync('npx', ['tsx', join(ROOT, 'scripts', 'release-tree.ts'), '--release', '2026.12', '--kinds', 'events', '--out', out, '--force'], {
+			cwd: ROOT,
+			encoding: 'utf8',
+			stdio: 'pipe'
+		});
+		ok('cli wrapper wrote the events tree', existsSync(join(out, 'manifest.json')));
+		const verifyOut = execFileSync('npx', ['tsx', join(ROOT, 'scripts', 'release-verify.ts'), out], {
+			cwd: ROOT,
+			encoding: 'utf8'
+		});
+		ok('cli verify wrapper passes', verifyOut.includes('PASS'), verifyOut.trim());
+	} finally {
+		rmSync(cliDir, { recursive: true, force: true });
+	}
+
+	// convertDataset keeps every populated kind and drops zero-record kinds by default.
+	const converted = convertDataset(dataset);
+	ok('conversion covers every populated claim kind', converted.kinds.length === 15, converted.kinds.join(','));
 } else {
 	ok('real dataset tree (skipped: run npm run data first)', true);
 }

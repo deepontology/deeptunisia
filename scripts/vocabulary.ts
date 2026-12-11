@@ -5,6 +5,7 @@
  * takes its record schemas from the engine, with no import cycle.
  */
 import { z } from 'zod';
+import { Confidence, Verification as VerificationStatus, dateToken, slug, translatable } from 'deepepisteme/kernel';
 
 /**
  * A reviewer is recorded as a role or a named pass, never as a person: the record
@@ -180,6 +181,41 @@ export const PlaceKind = z.enum([
 /** The languages a source may be written in. The engine's source kind validates against this list. */
 /** The locales a prose field may carry beyond the English original. */
 export const TRANSLATED_LOCALES = ['fr', 'ar'] as const;
+
+/**
+ * The region record schema, declared here so the one engine instance can
+ * register region as a deployment kind (the publisher's allowlist reads the
+ * same shape) while scripts/schema.ts re-exports it for the data build.
+ * One definition, three consumers, no import cycle.
+ */
+export const RegionSchema = z.strictObject({
+	id: slug,
+	kind: RegionKind,
+	name_en: z.string().min(2),
+	name_fr: z.string().optional(),
+	name_ar: z.string().optional(),
+	/** Parent region/governorate; the chain must terminate at a region (V10). */
+	parent: slug.optional(),
+	/** Official code where one exists (governorates: ISO 3166-2:TN, e.g. "TN-11"). */
+	code: z.string().optional(),
+	/**
+	 * When the unit came into existence. Governorates were created over decades
+	 * (14 in 1956, 24 by 2000), so an office over one cannot predate this date
+	 * and the map shows the territory as not yet a governorate before it.
+	 */
+	created: dateToken.optional(),
+	confidence: Confidence.default('A'),
+	verification: VerificationStatus.default('unflagged'),
+	sources: z.array(slug).min(1, 'every region needs at least one source'),
+	/**
+	 * Source-backed notes (English base; `_fr`/`_ar` siblings via the
+	 * translatable spread below). The base key must exist or a non-strict
+	 * z.object strips it on parse and the notes vanish from the graph.
+	 */
+	notes: z.array(z.string()).default([]),
+	...translatable('notes', TRANSLATED_LOCALES, 'list')
+});
+
 
 export const SOURCE_LANGUAGES = ['ar', 'fr', 'en', 'it', 'de'] as const;
 export type SourceLanguage = (typeof SOURCE_LANGUAGES)[number];
