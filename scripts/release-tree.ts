@@ -787,13 +787,19 @@ export function buildReleaseTree(opts: ReleaseOptions): Map<string, Buffer> {
 	return files;
 }
 
-/** Read the corrections register when it exists; absent is a normal state today. */
+/**
+ * Read the corrections register when it exists; absent is a normal state today.
+ * The head is the sha256 of the last line's bytes (without its line ending),
+ * per the API spec. Verifying the register hash chain needs the register's
+ * own format, which does not exist yet; when it lands, the chain recheck
+ * belongs here, before anything is mirrored.
+ */
 export function readCorrectionsRegister(root: string, baseUrl: string, release: string): CorrectionsInfo | null {
 	const path = join(root, 'ledger', 'corrections.jsonl');
 	if (!existsSync(path)) return null;
 	const bytes = readFileSync(path);
 	const text = bytes.toString('utf8');
-	const rawLines = text.split('\n').filter((l) => l.trim() !== '');
+	const rawLines = text.split(/\r?\n/).filter((l) => l.trim() !== '');
 	const byRecord = new Map<string, CorrectionLineRef[]>();
 	const outcomes: Record<string, number> = {};
 	let head = `sha256:${sha256Hex('')}`;

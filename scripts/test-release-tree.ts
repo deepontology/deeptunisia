@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { gunzipSync } from 'node:zlib';
+import { gunzipSync, gzipSync } from 'node:zlib';
 import { buildReleaseTree, type SourceRow } from './release-tree.ts';
 import { verifyTree } from './release-verify.ts';
 
@@ -219,6 +219,22 @@ try {
 	const tampered = verifyTree(dir);
 	ok('verifier catches a tampered record', tampered.errors.length > 0, tampered.errors[0] ?? '');
 	writeFileSync(victim, original);
+
+	const indexPath = join(dir, 'events', 'index.json');
+	const indexOriginal = readFileSync(indexPath, 'utf8');
+	const indexDoc = JSON.parse(indexOriginal) as { data: { id: string }[] };
+	indexDoc.data[0].id = 'no-such-event';
+	writeFileSync(indexPath, JSON.stringify(indexDoc));
+	ok('verifier catches a malformed index row', verifyTree(dir).errors.some((e) => e.includes('index.json row')));
+	writeFileSync(indexPath, indexOriginal);
+
+	const bulkPath = join(dir, 'bulk', 'events.jsonl.gz');
+	const bulkOriginal = readFileSync(bulkPath);
+	const bulkLines = gunzipSync(bulkOriginal).toString('utf8').split('\n');
+	bulkLines[0] = '{not json';
+	writeFileSync(bulkPath, gzipSync(Buffer.from(bulkLines.join('\n'), 'utf8')));
+	ok('verifier fails cleanly on a malformed bulk line', verifyTree(dir).errors.some((e) => e.includes('does not parse')));
+	writeFileSync(bulkPath, bulkOriginal);
 } finally {
 	rmSync(dir, { recursive: true, force: true });
 }

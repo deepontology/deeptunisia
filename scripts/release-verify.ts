@@ -138,7 +138,21 @@ export function verifyTree(dir: string): Parsed {
 		if (!allFiles.includes(rel)) fail(`SHA256SUMS lists ${rel}, which is not in the tree`);
 	}
 
-	const manifestFileList = Array.isArray(manifest.files) ? (manifest.files as { path: string; bytes: number; sha256: string }[]) : [];
+	const manifestEntries = Array.isArray(manifest.files) ? manifest.files : [];
+	if (!Array.isArray(manifest.files)) fail('manifest files list is missing or not an array');
+	const manifestFileList: { path: string; bytes: number; sha256: string }[] = [];
+	manifestEntries.forEach((entry, i) => {
+		if (
+			!isObject(entry) ||
+			typeof entry.path !== 'string' ||
+			typeof entry.bytes !== 'number' ||
+			typeof entry.sha256 !== 'string'
+		) {
+			fail(`manifest files[${i}] is malformed`);
+		} else {
+			manifestFileList.push(entry as { path: string; bytes: number; sha256: string });
+		}
+	});
 	const listedInManifest = new Set(manifestFileList.map((f) => f.path));
 	for (const rel of allFiles) {
 		if (rel === 'manifest.json' || rel === 'SHA256SUMS') continue;
@@ -275,12 +289,22 @@ export function verifyTree(dir: string): Parsed {
 
 	// Index rows pin the same hashes.
 	if (exists('events/index.json')) {
-		const indexDoc = readJson('events/index.json');
-		checkWrapper('events/index.json', indexDoc);
-		const rows = Array.isArray(indexDoc.data) ? (indexDoc.data as Record<string, unknown>[]) : [];
-		if (rows.length !== eventFiles.length) fail(`events/index.json has ${rows.length} rows for ${eventFiles.length} events`);
-		for (const row of rows) {
-			if (eventHashById.get(String(row.id)) !== row.record_hash) fail(`events/index.json row "${row.id}" hash disagrees with its record file`);
+		let indexDoc: Record<string, unknown> | undefined;
+		try {
+			indexDoc = readJson('events/index.json');
+		} catch (e) {
+			fail(`events/index.json does not parse: ${(e as Error).message}`);
+		}
+		if (indexDoc) {
+			checkWrapper('events/index.json', indexDoc);
+			const rows = Array.isArray(indexDoc.data) ? (indexDoc.data as Record<string, unknown>[]) : [];
+			if (rows.length !== eventFiles.length) fail(`events/index.json has ${rows.length} rows for ${eventFiles.length} events`);
+			for (const row of rows) {
+				const id = typeof row.id === 'string' ? row.id : '';
+				if (!id || !eventHashById.has(id) || eventHashById.get(id) !== row.record_hash) {
+					fail(`events/index.json row "${row.id}" hash disagrees with its record file`);
+				}
+			}
 		}
 	} else {
 		fail('events/index.json is missing');
@@ -293,11 +317,21 @@ export function verifyTree(dir: string): Parsed {
 		if (lines.length !== eventFiles.length) fail(`bulk/events.jsonl.gz has ${lines.length} lines for ${eventFiles.length} events`);
 		let prev = '';
 		for (const line of lines) {
-			const doc = JSON.parse(line) as Record<string, unknown>;
-			const data = doc.data as Record<string, unknown>;
-			if (String(data?.id) < prev) fail('bulk/events.jsonl.gz is not sorted by id');
-			prev = String(data?.id);
-			if (eventHashById.get(String(data?.id)) !== data?.record_hash) fail(`bulk/events.jsonl.gz record "${data?.id}" hash disagrees with its file`);
+			let doc: Record<string, unknown>;
+			try {
+				doc = JSON.parse(line) as Record<string, unknown>;
+			} catch {
+				fail('bulk/events.jsonl.gz has a line that does not parse as JSON');
+				continue;
+			}
+			const data = doc.data as Record<string, unknown> | undefined;
+			const id = typeof data?.id === 'string' ? data.id : '';
+			if (!id) fail('bulk/events.jsonl.gz has a record with no id');
+			if (id < prev) fail('bulk/events.jsonl.gz is not sorted by id');
+			prev = id;
+			if (!id || !eventHashById.has(id) || eventHashById.get(id) !== data?.record_hash) {
+				fail(`bulk/events.jsonl.gz record "${data?.id}" hash disagrees with its file`);
+			}
 		}
 	} else fail('bulk/events.jsonl.gz is missing');
 
@@ -307,14 +341,20 @@ export function verifyTree(dir: string): Parsed {
 		if (rows.length === 0 || rows[0].join(',') !== EVENT_CSV_COLUMNS.join(',')) fail('bulk/events.csv.gz header does not match the declared columns');
 		if (rows.length - 1 !== eventFiles.length) fail(`bulk/events.csv.gz has ${rows.length - 1} data rows for ${eventFiles.length} events`);
 		for (const row of rows.slice(1)) {
-			const id = row[1];
-			if (row[2] !== eventHashById.get(id)) fail(`bulk/events.csv.gz row "${id}" record_hash disagrees with its file`);
+			const id = row[1] ?? '';
+			if (row.length !== EVENT_CSV_COLUMNS.length) {
+				fail(`bulk/events.csv.gz row "${id}" has ${row.length} cells, expected ${EVENT_CSV_COLUMNS.length}`);
+				continue;
+			}
+			if (!id || !eventHashById.has(id) || row[2] !== eventHashById.get(id)) fail(`bulk/events.csv.gz row "${id}" record_hash disagrees with its file`);
 			if (!BASES.has(row[EVENT_CSV_COLUMNS.indexOf('basis')])) fail(`bulk/events.csv.gz row "${id}" carries no valid basis`);
 		}
 	} else fail('bulk/events.csv.gz is missing');
 
 	if (manifest.corrections === null) {
 		if (exists('corrections.jsonl')) fail('corrections.jsonl is in the tree but the manifest corrections block is null');
+	} else if (!isObject(manifest.corrections)) {
+		fail(`manifest corrections block is ${JSON.stringify(manifest.corrections)}, expected null or an object`);
 	} else if (isObject(manifest.corrections)) {
 		if (!exists('corrections.jsonl')) fail('manifest corrections block present but corrections.jsonl is missing');
 		else {
@@ -332,8 +372,17 @@ export function verifyTree(dir: string): Parsed {
 	const homePath = /(^|[\s'"`=(\[,;])\/(home|Users)\/[A-Za-z][\w.-]*\//m;
 	const home = process.env.HOME;
 	for (const rel of allFiles) {
-		if (rel.endsWith('.gz')) continue;
-		const text = read(rel).toString('utf8');
+		let text: string;
+		if (rel.endsWith('.gz')) {
+			try {
+				text = gunzipSync(read(rel)).toString('utf8');
+			} catch {
+				fail(`${rel}: does not gunzip`);
+				continue;
+			}
+		} else {
+			text = read(rel).toString('utf8');
+		}
 		if (homePath.test(text)) fail(`${rel}: contains a home-directory path`);
 		if (home && text.includes(home)) fail(`${rel}: contains the local home path`);
 	}
