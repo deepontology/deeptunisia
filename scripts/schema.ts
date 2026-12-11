@@ -61,6 +61,7 @@ import {
 	PlaceKind,
 	REVIEWER_LABELS,
 	RegionKind,
+	RegionSchema as RegionObjectSchema,
 	RelationshipType,
 	TRANSLATED_LOCALES,
 	type SourceLanguage
@@ -597,33 +598,14 @@ export type Review = z.infer<typeof ReviewSchema>;
 // Regions  — the administrative gazetteer (spec §8.1)
 // ---------------------------------------------------------------------------
 
-export const RegionSchema = z.strictObject({
-	id: slug,
-	kind: RegionKind,
-	name_en: z.string().min(2),
-	name_fr: z.string().optional(),
-	name_ar: z.string().optional(),
-	/** Parent region/governorate; the chain must terminate at a region (V10). */
-	parent: slug.optional(),
-	/** Official code where one exists (governorates: ISO 3166-2:TN, e.g. "TN-11"). */
-	code: z.string().optional(),
-	/**
-	 * When the unit came into existence. Governorates were created over decades
-	 * (14 in 1956, 24 by 2000), so an office over one cannot predate this date
-	 * and the map shows the territory as not yet a governorate before it.
-	 */
-	created: dateToken.optional(),
-	confidence: Confidence.default('A'),
-	verification: VerificationStatus.default('unflagged'),
-	sources: z.array(slug).min(1, 'every region needs at least one source'),
-	/**
-	 * Source-backed notes (English base; `_fr`/`_ar` siblings via the
-	 * translatable spread below). The base key must exist or a non-strict
-	 * z.object strips it on parse and the notes vanish from the graph.
-	 */
-	notes: z.array(z.string()).default([]),
-	...translatable('notes', TRANSLATED_LOCALES, 'list')
-});
+/**
+ * Region is a deployment kind: the plain object shape lives in
+ * scripts/vocabulary.ts (registered on the one engine instance in
+ * scripts/engine.ts, where the publisher reads its allowlist), and the
+ * consumer schema below is built through the engine like every other kind.
+ */
+export type Region = z.infer<typeof RegionObjectSchema>;
+export const RegionSchema = atlasSchema<Region>('region');
 
 // ---------------------------------------------------------------------------
 // Places  — point features with coordinates (spec §8.2)

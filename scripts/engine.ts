@@ -26,6 +26,7 @@ import {
 	PlaceKind,
 	REVIEWER_LABELS,
 	RegionKind,
+	RegionSchema,
 	RelationshipType,
 	SOURCE_LANGUAGES,
 	TRANSLATED_LOCALES
@@ -66,7 +67,23 @@ export const deployment: Deployment = {
 		regionKinds: [...RegionKind.options]
 	},
 	/** The same word lists the browser matcher in src/lib/match.ts is built from. */
-	matcher: MATCHER_WORDS
+	matcher: MATCHER_WORDS,
+	/**
+	 * Region is a Tunisia-local kind (the engine atlas has place but no
+	 * region): registered here, in the one deployment, so the engine
+	 * publisher can project region records with the same allowlist the data
+	 * build validates with. One schema definition lives in vocabulary.ts.
+	 */
+	extraKinds: [
+		{
+			kind: 'region',
+			file: 'regions.yaml',
+			schema: RegionSchema,
+			bearsClaims: true,
+			requiresSources: true,
+			layer: 'deployment'
+		}
+	]
 };
 
 /** The one engine. Nothing else in this tree may call createEngine. */

@@ -56,8 +56,8 @@ const installed = JSON.parse(
 );
 const spec: string = pkg.dependencies?.deepepisteme ?? '';
 ok(
-	'the engine dependency is pinned to an exact tag or commit',
-	/#v\d+\.\d+\.\d+$/.test(spec) || /#[0-9a-f]{40}$/.test(spec),
+	'the engine dependency is pinned exactly (tag, commit, or registry version)',
+	/#v\d+\.\d+\.\d+$/.test(spec) || /#[0-9a-f]{40}$/.test(spec) || /^\d+\.\d+\.\d+$/.test(spec),
 	`${spec} installed ${installed.version}`
 );
 
@@ -375,7 +375,7 @@ ok('engine: the floor follows the configured parameters', engine.time.floor === 
 		.sort();
 	ok(
 		'no consumer schema is constructed for an engine kind',
-		isEqualList(constructed, ['CountriesFileSchema', 'RegionSchema']),
+		isEqualList(constructed, ['CountriesFileSchema']),
 		constructed.join(', ')
 	);
 	const mod = schemaModule as Record<string, z.ZodType>;

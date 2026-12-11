@@ -10,25 +10,81 @@ the end.
 
 ```sh
 npm run data
-npm run release:tree -- --release 2026.12 --kinds events
+npm run release:tree -- --release 2026.12 --force
 npm run release:verify -- release/v1/2026.12
 npm run test   # includes scripts/test-release-tree.ts
 ```
 
-`release:tree` reads `static/dataset.json` (the published copy of the
+`release:tree` is a thin DeepTunisia wrapper (`scripts/release-tree.ts`)
+over the engine publisher (`engine.publish`): it converts the generated
+dataset to the engine shape and passes DeepTunisia values (licence pin,
+host, page host, changelog and licence files) as options. The tree itself
+is engine-built and engine-verified (`release:verify` calls
+`verifyReleaseTree` from `deepepisteme/publish`).
+
+The wrapper reads `static/dataset.json` (the published copy of the
 generated dataset), writes the tree under `release/v1/<release>/`, and
 refuses to overwrite an existing tree unless `--force` is passed: a
 published release is immutable and a correction ships in the next release.
-Use `--out <dir>` for a scratch tree and `--previous <release>` to name the
-prior release in the manifest.
+Use `--out <dir>` for a scratch tree, `--previous-tree <dir>` to diff
+record hashes against a built tree, and `--kinds a,b` to ship a subset of
+kinds (default: every populated claim kind). When no previous tree is
+named, the newest sibling tree under `v1/` is the diff base automatically
+(pass `--no-previous` to skip). After writing, the engine refreshes
+`release/releases.json` and `release/v1/latest.json` when the tree sits
+under a `v1/` directory; those pointers live outside the immutable tree.
 
 `release:verify` recomputes everything from the tree alone, with no network
 and no dataset: record and envelope hashes, `records_root`, `SHA256SUMS`,
 the manifest file list, source resolution, the index rows, both bulk files,
-every record's basis, and the absence of local paths. It exits 0 only when
-the tree verifies clean.
+the evidence graph, every claim record's basis, and the absence of local
+paths. It exits 0 only when the tree verifies clean.
 
-## Tree layout (release 2026.12, events slice)
+## What stays DeepTunisia-side, and why
+
+The publisher, verifier, schemas and CLI commands are engine code
+(`deepepisteme/publish`, tests in the engine repo). What remains in this
+repository is configuration and conversion, in `scripts/release-tree.ts`:
+
+- The collection map: generated dataset keys (`people`, `worldClaims`,
+  and so on) to engine kinds, with the dataset-computed fields stripped
+  per kind before projection (timelines, role titles, succession
+  derivations, and the like). Stripping is per kind because the same field
+  name is derived on one kind and authored on another (`authority` on
+  positions versus roles).
+- The region kind: `region` is a DeepTunisia-local kind, declared as an
+  extra kind on the one engine deployment (`scripts/engine.ts`) with its
+  single schema definition in `scripts/vocabulary.ts`, so the publisher's
+  allowlist and the data build validate against the same shape.
+- Pinned values passed as options: base URL (the planned
+  `https://data.deeptunisia.org`), page host, deployment id
+  `deeptunisia`, jurisdiction `Tunisia`, and the CC BY 4.0 licence block
+  with the DeepTunisia attribution line.
+- File locations: `docs/api-changelog.md`, `LICENSE`, `data/LICENSE`, and
+  the optional `ledger/corrections.jsonl` mirror source.
+
+Known shape differences from the pre-dedupe local builder, all deliberate
+and covered by the equivalence test:
+
+- Events publish flat authored fields (`title_en`, `summary_fr`) instead
+  of nested `title {en, fr, ar}` objects: content identical, event record
+  hashes change. The test proves content equality by re-nesting.
+- Envelope prose translations (`reasoning_fr` and siblings) travel in
+  claim fields instead of optional envelope fields, so roughly 250
+  position/relationship/person records hash differently with identical
+  content.
+- Only cited sources ship (the engine publisher ships the sources the
+  shipped records cite), not the whole register: uncited sources and
+  sources cited only by generic kinds are absent.
+- Generic kinds (eras, roles, questions, hypotheses) are excluded for
+  now: the published engine verifier flags envelope-named fields in
+  generic claims even though the builder emits them faithfully. The
+  wrapper refuses those segments until the one-line engine verifier fix
+  ships in a later release.
+- The wrapper `deployment.name` is the jurisdiction name the deployment
+  object carries; record hashes are unaffected.
+
+## Tree layout
 
 ```
 manifest.json            release to commit to hash join (below)
@@ -37,14 +93,28 @@ CITATION.cff             dataset citation for this release
 api-changelog.md         the schema changelog at build time
 LICENSE                  code licence (MIT)
 data/LICENSE             data licence (CC BY 4.0)
-events/index.json        id, record_hash, basis, confidence, label, url
-events/{id}.json         one event, full envelope
+changes.jsonl            added/changed/removed ids vs the previous release
+{kind}/index.json        id, record_hash, basis, confidence, label, url
+{kind}/{id}.json         one record, full envelope
 sources/{id}.json        one cited source, with cited_by
-bulk/events.jsonl.gz     same wrapper objects, one per line, sorted by id
-bulk/events.csv.gz       flattened events (below)
-bulk/events.csv-metadata.json   CSVW column types
+bulk/{kind}.jsonl.gz     same wrapper objects, one per line, sorted by id
+bulk/{kind}.csv.gz       flattened records (below)
+bulk/{kind}.csv-metadata.json   CSVW column types
+bulk/dataset.json.gz     the canonical dataset.json of the build
+bulk/evidence-graph.jsonl.gz    nodes and edges (engine graph export)
 corrections.jsonl        only when the corrections register exists
 ```
+
+Beside the trees (outside the checksums): `releases.json` (every release,
+newest first) and `v1/latest.json` (`{"release": "..."}` pointer). A
+citable URL always names a concrete release; the pointers only help a
+reader find the newest one.
+
+Kinds shipped by default: institutions, people, positions, relationships,
+events, agreements, world-claims, companies, contracts, licences,
+vacancies, declarations, education, regions and places carry the full
+claim envelope. Kinds with zero records are skipped rather than shipped
+empty.
 
 Every record file carries the same wrapper: `schema`
 (`deepepisteme.api/1.0`), `deployment`, `release` (id, dataset hash, commit,
@@ -55,19 +125,19 @@ line, and `data`. List-shaped files (the index) add a `page` block.
 
 A claim record splits into three blocks that never mix:
 
-- `claim`: what the record asserts, field for field from the dataset event
-  with `title_en/fr/ar` and `summary` plus its translations nested as
-  `title {en, fr, ar}` and `summary {en, fr, ar}`. Dates keep their authored
-  grammar (`~2018`, `<=2018-06`, `?`); nothing is rounded into a precise date.
-- `envelope`: what the claim stands on. Basis (always present, closed enum),
+- `claim`: what the record asserts, field for field from the authored
+  record with authored field names (`title_en`, `summary_fr`, and so on).
+  Dates keep their authored grammar (`~2018`, `<=2018-06`, `?`); nothing
+  is rounded into a precise date.
+- `envelope`: what the claim stands on. Basis (always present, closed enum;
+  derived from confidence and verification when the record authors none),
   derived basis, confidence, verification, source relation, independence,
   attribution, reasoning, falsifier, review, disputes as authored, cited
-  source ids, `source_exception: null`, evidence passages, and `support`:
-  one entry per cited source, each `{source, state, method, actor,
-  checked_at, evidence}`. In this slice every entry is `unchecked` with null
-  method, actor and date, because nobody has compared the claim with the
-  source yet. A support state never changes basis, confidence or
-  verification.
+  source ids, `source_exception`, evidence passages, and `support`: one
+  entry per cited source, each `{source, state, method, actor, checked_at,
+  evidence}`. Every entry is `unchecked` with null method, actor and date,
+  because nobody has compared the claim with the source yet. A support
+  state never changes basis, confidence or verification.
 - `derived`: what the build computed and a reader may drop: the resolved
   interval as ISO dates with precision and status, `contested` (true when a
   dispute is open or carries no status, i.e. unresolved), the count of
@@ -81,23 +151,20 @@ when a register exists, otherwise an empty list and a null register).
 
 A source record carries its registry fields (title, publisher, date, tier,
 lang, url, archive url, excerpt nested by language when present) and
-`cited_by`: the events whose envelope cites it. Sources cited only by a
-dispute or a contested framing are included too, so every source id named in
-a record resolves to a file in the same release.
+`cited_by`: every shipped record that cites it. Only cited sources ship,
+so every source id named in a record resolves to a file in the same
+release.
 
-Rules the builder enforces by failing, each one also covered by
-`scripts/test-release-tree.ts`:
+Rules the engine publisher enforces by failing:
 
-1. No claim row without a source. The builder calls the kernel's
-   `missingSourceCitation`, the same predicate as validator V12.
+1. No claim row without a source (the kernel `missingSourceCitation`
+   predicate, validator V12), unless a live exception names it.
 2. Every cited source id resolves to a source file in the same release.
-3. The basis is present and in the closed enum on every record, CSV included.
-4. Per-kind allowlist, deny by default. A dataset field the event allowlist
-   does not name fails the build instead of reaching readers. The projection
-   currently lives in `scripts/release-tree.ts`; when the engine gains a
-   publish module, the builder should import it rather than restate it.
-5. Hashes recompute from the files (the verifier is a second, independent
-   canonical-JSON implementation).
+3. The basis is present and in the closed enum on every claim record, CSV
+   included.
+4. Per-kind allowlist from the kind's schema shape, deny by default.
+5. Hashes recompute from the files (the verifier carries its own canonical
+   implementation).
 
 ## Hashes
 
@@ -118,15 +185,22 @@ Rules the builder enforces by failing, each one also covered by
 
 ## Bulk CSV
 
-One row per event, sorted by id. Columns: `kind`, `id`, `record_hash`, the
-claim columns (trilingual text in `_en`, `_fr`, `_ar` columns, id lists
-joined with `|`), then `basis` and the other envelope columns readers filter
-on, `sources` (ids joined with `|`), `source_count`, `evidence_count`,
-`dispute_count`, `support_summary` (for example `unchecked:3`), `contested`,
+One row per record per kind, sorted by id. Columns: `kind`, `id`,
+`record_hash`, the kind's claim columns (trilingual text in `_en`, `_fr`,
+`_ar` columns, id lists joined with `|`, nested objects as JSON), then
+`basis` and the other envelope columns readers filter on, `sources` (ids
+joined with `|`), `source_count`, `evidence_count`, `dispute_count`,
+`support_summary` (for example `unchecked:3`), `contested`,
 `correction_count` and `url`. Long prose (reasoning, falsifier, dispute
 text, evidence passages) stays in the JSONL only; the CSV row points at the
 record through `url` rather than truncating a falsifier. The CSVW metadata
 names the column types, the licence and the release.
+
+`changes.jsonl` records, against the previous release, one line per added,
+changed or removed record: `{id: "<kind>/<id>", change, old_record_hash?,
+new_record_hash?}`, sorted by id. Only record hashes move it: a register
+line alone never changes a hash, so a pure correction decision with no data
+change produces no change line.
 
 ## Manifest
 
@@ -137,9 +211,9 @@ engine name and version, `kinds` shipped, counts, basis counts over the
 shipped records, review counts (human and agent reviews counted apart over
 the shipped records, plus the dataset's independent count), support counts,
 dispute counts by status (a dispute with no status counts as open, since it
-is unresolved), the corrections block or `null`, the file list, DOI fields
-(null until a deposit), an empty `hash_ledger_rows` list (nothing consumes
-the ledger in this slice), and an empty `withdrawn` list.
+is unresolved), the corrections block or `null`, the graph file name or
+`null`, the file list, DOI fields (null until a deposit), an empty
+`hash_ledger_rows` list, and an empty `withdrawn` list.
 
 ## Corrections
 
@@ -166,23 +240,23 @@ arrangement, translations and framing, not the quoted material.
 
 ## What this slice does not do
 
-- Engine publish module. The projection, hashes and schema constants live in
-  `scripts/release-tree.ts` for now. The engine (`deepepisteme`) has no
-  publish module yet, so there is nothing to import; building it there, with
-  a second-corpus conformance test, is separate engine work. Until then the
-  DeepTunisia allowlist is the only copy, and the verifier pins its shape.
-- Other kinds. Only events and their cited sources ship. Positions,
-  relationships, people, institutions and the remaining kinds are a later
-  phase; the builder rejects `--kinds` values other than `events`.
-- Hosting. No R2 bucket, custom domain or upload is part of this change.
-  That is an owner-run prerequisite, and the tree is built and verified
-  locally until it exists.
+- Generic kinds in the tree (eras, roles, questions, hypotheses): excluded
+  until the engine verifier fix ships (see above). The wrapper refuses
+  those segments explicitly rather than failing verification.
+- Hosting. No R2 bucket, custom domain or upload is part of this change,
+  and no release workflow change: a `data-*` tag workflow belongs with the
+  hosting prerequisites (bucket, domain, scoped token), which are owner
+  steps. The tree is built and verified locally until they exist.
 - DOI. No Zenodo deposit in this slice; the manifest DOI fields are null and
   `CITATION.cff` carries no DOI identifier.
-- Query tier. No `/api/v1/` endpoint, no Worker change, no live exposure. The
-  generated `dataset.json` and the existing static exports stay the live
-  shapes.
+- Query tier. No `/api/v1/` endpoint, no Worker change, no live exposure,
+  not even behind an off flag: the Worker entry is live code, and an inert
+  branch now would only rot until the real query phase lands with its
+  storage binding. The generated `dataset.json` and the existing static
+  exports stay the live shapes.
 - Record page citation link. Record pages already carry a cite block linking
   the site's own JSON. The release-pinned link belongs with hosting: adding
   it before the files resolve would put dead links on live pages.
-- `changes.jsonl`, per-decision files and the evidence graph. Later phases.
+- Per-decision correction files. Later phases. The register mirror
+  (`corrections.jsonl`) already ships when a register exists; today there
+  is none, so the manifest block stays `null`.
