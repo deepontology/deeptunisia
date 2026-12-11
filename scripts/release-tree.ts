@@ -334,6 +334,27 @@ export const KIND_SPECS: readonly KindSpec[] = [
 	}
 ];
 
+/** Claim keys as emitted for events (nested title/summary), for verifier allowlist checks. */
+export const EVENT_CLAIM_OUTPUT_FIELDS = [
+	'date',
+	'date_end',
+	'title',
+	'category',
+	'subcategory',
+	'location',
+	'impact',
+	'documents',
+	'materials',
+	'causes',
+	'consequences',
+	'rupture',
+	'summary',
+	'actors',
+	'institutions',
+	'contested',
+	'merged_into'
+] as const;
+
 export const SPEC_BY_SEGMENT = new Map(KIND_SPECS.map((s) => [s.segment, s]));
 export const SEGMENT_BY_KIND = new Map(KIND_SPECS.map((s) => [s.kind, s.segment]));
 
@@ -377,7 +398,7 @@ export const EVENT_CSV_COLUMNS = [
 	'url'
 ] as const;
 
-const STANDARD_ENVELOPE_CSV_COLUMNS = [
+export const STANDARD_ENVELOPE_CSV_COLUMNS = [
 	'basis',
 	'confidence',
 	'verification',
@@ -613,25 +634,27 @@ function resolveDisputeSources(
 }
 
 function assertAllowedKeys(spec: KindSpec, raw: Record<string, unknown>, id: string): void {
+	// Generic kinds have no envelope, so envelope-only field names are not
+	// allowlisted for them: an authored disputes/review on a role would be
+	// dropped silently if it passed here. Their curated claimFields list
+	// already names the envelope-shaped fields they legitimately carry.
+	const envelopeBases = spec.mode === 'claim' ? [...ENVELOPE_SOURCE_FIELDS] : [];
 	const allowed = new Set<string>([
 		'id',
 		...spec.claimFields,
-		...ENVELOPE_SOURCE_FIELDS,
+		...envelopeBases,
 		...GLOBAL_DERIVED_FIELDS,
 		...(spec.derivedFields ?? [])
 	]);
-	// Translated siblings of any claim or envelope prose field, the same
-	// pattern the schemas' translatable spreads declare.
-	for (const base of [...spec.claimFields, ...ENVELOPE_SOURCE_FIELDS]) {
+	// Translated siblings of claim (and, for claim kinds, envelope) prose
+	// fields, the same pattern the schemas' translatable spreads declare.
+	// No blanket suffix rule: a tier marker for a field nobody recognizes
+	// fails here instead of reaching the translations map.
+	for (const base of [...spec.claimFields, ...envelopeBases]) {
 		allowed.add(`${base}_fr`);
 		allowed.add(`${base}_ar`);
 		allowed.add(`${base}_fr_by`);
 		allowed.add(`${base}_ar_by`);
-	}
-	for (const suf of TRANSLATION_SUFFIXES) {
-		for (const key of Object.keys(raw)) {
-			if (key.endsWith(suf)) allowed.add(key);
-		}
 	}
 	for (const key of Object.keys(raw)) {
 		if (!allowed.has(key)) {

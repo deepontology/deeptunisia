@@ -16,8 +16,11 @@ import {
 	API_SCHEMA,
 	ENVELOPE_FIELDS,
 	ENVELOPE_OPTIONAL_FIELDS,
+	EVENT_CLAIM_OUTPUT_FIELDS,
+	EVENT_CSV_COLUMNS,
 	SEGMENT_BY_KIND,
 	SPEC_BY_SEGMENT,
+	STANDARD_ENVELOPE_CSV_COLUMNS,
 	SUPPORT_STATES
 } from './release-tree.ts';
 
@@ -171,7 +174,7 @@ export function verifyTree(dir: string): Parsed {
 	const checkWrapper = (rel: string, doc: Record<string, unknown>) => {
 		if (doc.schema !== API_SCHEMA) fail(`${rel}: schema is ${JSON.stringify(doc.schema)}, expected ${API_SCHEMA}`);
 		const lic = isObject(doc.license) ? doc.license : undefined;
-		if (!lic || typeof lic.id !== 'string' || lic.id === '') fail(`${rel}: licence block missing`);
+		if (!lic || lic.id !== 'CC-BY-4.0') fail(`${rel}: licence block missing or not CC-BY-4.0`);
 		const relBlock = isObject(doc.release) ? doc.release : undefined;
 		if (relBlock?.id !== manifest.release) fail(`${rel}: release id disagrees with the manifest`);
 	};
@@ -204,6 +207,7 @@ export function verifyTree(dir: string): Parsed {
 		);
 		counts[segment] = recordFiles.length;
 		const hashById = new Map<string, string>();
+		const presentClaimKeys = new Set<string>();
 
 		for (const rel of recordFiles) {
 			let doc: Record<string, unknown>;
@@ -234,10 +238,18 @@ export function verifyTree(dir: string): Parsed {
 			hashByKindId.set(`${spec.kind}/${id}`, String(data.record_hash));
 			recordLines.push(`${spec.kind}/${id} ${data.record_hash}`);
 
+			const allowedClaimKeys = new Set<string>(
+				spec.kind === 'event' ? EVENT_CLAIM_OUTPUT_FIELDS : spec.claimFields
+			);
 			for (const key of Object.keys(claim)) {
-				const isEnvelopeName = envelopeRaw !== null && envelopeRaw !== undefined && ENVELOPE_FIELD_SET.has(key);
-				if (key === 'id' || isEnvelopeName || DERIVED_KEYS.has(key) || /_(?:fr|ar)_by$/.test(key)) {
+				presentClaimKeys.add(key);
+				const isEnvelopeName =
+					ENVELOPE_FIELD_SET.has(key) || (ENVELOPE_OPTIONAL_FIELDS as readonly string[]).includes(key);
+				const envelopeMismatch = envelopeRaw !== null && envelopeRaw !== undefined && isEnvelopeName;
+				if (key === 'id' || envelopeMismatch || DERIVED_KEYS.has(key) || /_(?:fr|ar)_by$/.test(key)) {
 					fail(`${rel}: claim carries non-claim field "${key}"`);
+				} else if (!allowedClaimKeys.has(key)) {
+					fail(`${rel}: claim carries field "${key}" outside the ${spec.segment} allowlist`);
 				}
 			}
 
@@ -271,6 +283,9 @@ export function verifyTree(dir: string): Parsed {
 				support.forEach((s, i) => {
 					if (s.source !== cited[i]) fail(`${rel}: support[${i}] names ${JSON.stringify(s.source)}, expected "${cited[i]}"`);
 					if (!(SUPPORT_STATES as readonly string[]).includes(String(s.state))) fail(`${rel}: support[${i}] state ${JSON.stringify(s.state)} is not a known state`);
+					if (s.state === 'unchecked' && (s.method !== null || s.actor !== null || s.checked_at !== null)) {
+						fail(`${rel}: support[${i}] unchecked entry must carry null method, actor and checked_at`);
+					}
 				});
 				const disputes = Array.isArray(env.disputes) ? (env.disputes as Record<string, unknown>[]) : [];
 				let contested = false;
@@ -362,13 +377,28 @@ export function verifyTree(dir: string): Parsed {
 			if (text !== undefined) {
 				const rows = parseCsv(text);
 				const header = rows[0] ?? [];
-				if (header[0] !== 'kind' || header[1] !== 'id' || header[2] !== 'record_hash' || header[header.length - 1] !== 'url') {
-					fail(`${csvRel} header does not start kind,id,record_hash and end url`);
+				const expectedColumns =
+					spec.kind === 'event'
+						? [...EVENT_CSV_COLUMNS]
+						: [
+								'kind',
+								'id',
+								'record_hash',
+								...spec.claimFields.filter((f) => presentClaimKeys.has(f)),
+								...(spec.mode === 'claim' ? STANDARD_ENVELOPE_CSV_COLUMNS : []),
+								'url'
+							];
+				if (header.join(',') !== expectedColumns.join(',')) {
+					fail(`${csvRel} header does not match the declared columns for ${segment}`);
 				}
 				if (rows.length - 1 !== recordFiles.length) fail(`${csvRel} has ${rows.length - 1} data rows for ${recordFiles.length} records`);
 				const basisCol = header.indexOf('basis');
 				for (const row of rows.slice(1)) {
 					const rowId = row[1] ?? '';
+					if (row.length !== header.length) {
+						fail(`${csvRel} row "${rowId}" has ${row.length} cells, expected ${header.length}`);
+						continue;
+					}
 					if (!rowId || !hashById.has(rowId) || row[2] !== hashById.get(rowId)) {
 						fail(`${csvRel} row "${rowId}" record_hash disagrees with its file`);
 					}
