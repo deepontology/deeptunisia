@@ -1,0 +1,142 @@
+# research-0158-plf-jort — 2027 finance law: promulgated, returned, or pending
+#   on 10-11 December 2026
+#
+# Mission: daily sweep 2026-12-11, ticket 0158. Determine whether the 2027
+#   finance law adopted by the ARP on 4 December 2026 and transmitted to the
+#   President of the Republic on 10 December 2026 was promulgated, returned to
+#   the Assembly, or still pending on 10-11 December 2026, and find the JORT
+#   issue, law number, signature date and promulgation decree if it was
+#   published.
+#
+# Sources used: iort.tn (Imprimerie Officielle), index.jort.tn and
+#   lake.jort.tn (the JORT mirror), jort.tn (archive, Cloudflare), pist.tn
+#   (CNUDST), carthage.tn (Presidency), tap.info.tn French and Arabic,
+#   businessnews.com.tn, lapresse.tn, africanmanager.com, mosaiquefm.net,
+#   tunisienumerique.com, webmanagercenter.com and arp.tn.
+#
+# Result: ZERO RECORDS. No source read documents a promulgation or a return on
+#   10 or 11 December 2026. At the close of research, 2026-12-11 15:20 Tunis
+#   (14:20Z), the text is still pending. JORT issue 118 of Friday 11 December
+#   2026 had not appeared; the latest issue of the laws series is 117 of
+#   Tuesday 8 December 2026. An absence of evidence is not an event, so no
+#   candidate event is written; the note below records what was checked, the
+#   JORT status and the open questions.
+#
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+notes:
+  - >-
+    JORT, official publisher. The Imprimerie Officielle site answers at
+    https://www.iort.tn/siteiort/ (200; the WebDev front needs the cookie
+    wbNavigateurLargeur to render). Its homepage, read at 15:10 Tunis, lists
+    under "الرائد الرسمي للقوانين و الأوامر و القرارات" the line
+    "رائد عدد : 117 بتاريخ 2026/12/08": the latest issue of the laws series
+    is 117 of Tuesday 8 December 2026. Issue 117 predates the 10 December
+    transmission, so it cannot carry the 2027 finance law. The old host
+    https://www.iort.gov.tn/ refuses the TLS connection (curl code 000);
+    http://www.iort.gov.tn/ answers 200 with a meta-refresh to the same WebDev
+    application. No issue 118 and no 2026 finance-law text are listed.
+
+  - >-
+    JORT mirror. https://index.jort.tn/, generated at 2026-12-11T14:12:30Z,
+    reports for journal-officiel 2026: 117 Arabic PDFs and 117 French PDFs.
+    The mirror states it re-fetches iort.tn every 20 minutes. The 2026 series
+    ends at 117 in both languages. The lake path
+    https://lake.jort.tn/journal-officiel/fr/2026/118.pdf redirects to
+    https://jort.tn/view/journal-officiel/fr/2026/118/ and has no issue
+    record, while the same path for 117 resolves; a later direct GET of both
+    was stopped by a Cloudflare challenge (403). The mirror is a third-party
+    copy, not the publisher, so it is used only together with the iort.tn
+    homepage line, which says the same thing.
+
+  - >-
+    Other JORT paths. https://jort.tn/ and
+    https://jort.tn/view/journal-officiel/fr/2026/118/ answer 403 with a
+    Cloudflare "Just a moment..." challenge from this host, so the archive
+    could not be read directly.
+    https://www.pist.tn/jort/2026/2026F/Jo1182026.pdf answers 404; the guessed
+    path is not a PIST file path. The PIST JORT collection
+    (https://www.pist.tn/collection/JORT, 80,055 records) searched for "loi de
+    finances 2027" returns the 2026 finance law (law 17 of 2025, JORT 148/2025)
+    and older texts, with no 2027 law record. https://9anoun.tn/kb/jorts
+    answered 502.
+
+  - >-
+    Presidency. presidence.tn and www.presidence.tn have no DNS record from
+    this host ("No address associated with hostname"). The Presidency's site
+    is https://www.carthage.tn/ (200; title "رئاسة الجمهورية التونسية"). Its
+    communiqués page (https://www.carthage.tn/ar/بلاغات, percent-encoded)
+    lists as newest items the 10 December 2026 farewell to King Frederik X and
+    the same day's reception of the Chinese ambassador; nothing on the finance
+    law. The legal-news page (https://www.carthage.tn/ar/الرائد_الرسمي) lists
+    as newest text Decree 274 of 10 November 2026. No presidential communiqué
+    of signature, promulgation or return was found on 10 or 11 December.
+
+  - >-
+    TAP. https://www.tap.info.tn/fr/ and https://www.tap.info.tn/ar/ answer
+    200 (the TLS chain is incomplete, so curl needs -k). At 15:05-15:20 Tunis
+    the French and Arabic front pages carry the 10 December transmission item
+    ("قانون المالية 2027: إحالة النسخة المصادق عليها من قبل مجلس نواب الشعب
+    إلى رئيس الجمهورية") and 11 December politics, economy, society, culture
+    and regions items dated 13:21-15:04, with no finance-law item. No TAP
+    dispatch of a signature, promulgation or return was found.
+
+  - >-
+    Press. Business News' homepage and its search for "loi de finances 2027"
+    (https://businessnews.com.tn/?s=loi+de+finances+2027), read at 15:10 and
+    15:19 Tunis, show no 11 December promulgation item; the newest related
+    pieces are 10 December ("PLF 2027 : deux chambres, pas d'accord… Kaïs
+    Saïed appelé à trancher"; "Loi de finances 2027 : faute de compromis entre
+    les deux chambres, quelle suite pour le texte ?"). La Presse's 11 December
+    14:33 piece
+    (https://www.lapresse.tn/2026/12/11/budget-2027-cloture-des-debats-sans-adoption-dune-loi-de-finances-consensuelle/)
+    says the ARP text "a été remise au Président de la République pour
+    promulgation" and reports the 10 December closing sitting, with no
+    signature. African Manager's newest item is the 10 December transmission
+    (11:40). Mosaique's is the 10 December 13:28 "Adoption finale par les deux
+    chambres à l'ARP". Tunisie Numérique's 10-11 December pieces on the
+    constitutional margin are analysis, not an act. Webmanagercenter's
+    10 December piece states that promulgation and JORT publication
+    "n'ont pas été authentifiées lors de cette vérification".
+
+  - >-
+    ARP. https://www.arp.tn/loi/project/4328 still classes bill 2026/063 at
+    the stage "مشاريع ومقترحات قوانين معروضة على الجلسة العامة" (before the
+    plenary), and its legislative path ends with the joint plenary of
+    2026-12-10 10:00 "لإختتام مسارالنظر في مشروع قانون المالية لسنة 2027".
+    No entry under the laws published in the JORT, and no law number.
+
+  - >-
+    Why zero records. The only documented act in the window is the 10 December
+    transmission, already recorded as
+    ev-arp-plf-2027-transmitted-to-president-2026-12-10. No source read shows a
+    signature (promulgation), a return to the Assembly, or a JORT publication
+    of the 2027 law. Recording "not promulgated" as an event would turn an
+    absence of evidence into a claim, so no candidate is written. If a later
+    check finds the law in the JORT, the candidate is one event
+    ev-plf-2027-promulgation-<date>, category political, subcategory
+    budget-process, actor kais-saied, institutions presidency and legislature,
+    cause ev-arp-plf-2027-transmitted-to-president-2026-12-10, with the law
+    number, signature date, promulgation decree and JORT issue and page in the
+    summary, confidence A on the JORT or a Presidency communiqué, B on several
+    outlets.
+
+  - >-
+    Open questions. (1) Did the President sign or return the text after this
+    check? Article 78 gives him two days to return it, dated by outlets from
+    adoption or transmission; the transmission was 10 December and the
+    reported promulgation deadline is 31 December 2026. (2) Which issue of the
+    JORT carries the law, 118 of Friday 11 December 2026 or a later issue, and
+    what law number, signature date, promulgation decree and page does it
+    carry? (3) Does the Presidency publish a communiqué, and does the ARP move
+    bill 2026/063 to "قوانين صادرة بالرائد الرسمي"? Re-check iort.tn's
+    "آخر عدد" line and index.jort.tn after 16:00 Tunis on 11 December and again
+    on 12-13 December.
+
+  - >-
+    Year discipline. This file concerns the 2027 finance law adopted in
+    December 2026 (bill 2026/063). It does not concern the 2026 finance law,
+    law 2025-17 of 12 December 2025, JORT 148/2025, p. 3343, which followed
+    the same 10 December transmission in 2025 and was signed two days later.
+    Any 2027 law number will be a 2026 law number (loi n° 2026-XX); none is
+    assigned or reported yet, and none is invented here.
