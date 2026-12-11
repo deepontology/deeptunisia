@@ -184,9 +184,12 @@ time:
   # Advanced to 2026-12-10 when the 10 December sweep (0142) merged: the finance
   # bill's transmission to the President and the Tunisia-Denmark action plan are
   # dated 10 December, the UGTT march call and Italy agreements inside it.
+  # Advanced to 2026-12-11 when the 11 December sweep merged: the 2027 finance
+  # law (law 2026-22 of 10 December) was promulgated and published in JORT 118
+  # of 11 December, so the publication date is the coverage date.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-12-10"
+  cutoff: "2026-12-11"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
