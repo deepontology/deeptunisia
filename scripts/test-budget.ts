@@ -26,7 +26,7 @@ const MB = 1024 * 1024;
 const CAPS = {
 	'dataset (published)': 17,
 	'timelines (published)': 3.5,
-	'source excerpts (fetched)': 0.75,
+	'source excerpts (fetched)': 0.8,
 	'record text (fetched)': 2.25,
 	'dataset (generated)': 12,
 	'search index': 1,
@@ -216,20 +216,25 @@ const READING_CEILING = 960_000;
  * after batch 5 added source-check provenance to 36 records.
  * Raised again 2026-12-10 after batch 6 and the 0142 daily merge: the merged
  * graph grew a further 22,823 bytes on every instrument page. Same reset.
+ * Raised again 2026-12-11 for the daily merge: 33 sources, 4 events and one
+ * contract added measured growth on every instrument page, and the source
+ * excerpts file crossed 0.75 MB. The baselines are reset to measured plus
+ * 20,000 bytes of headroom, and the excerpt cap is raised to 0.8 MB, on
+ * purpose, in the same change that adds the weight.
  */
 const INSTRUMENT_BASELINE: Record<string, number> = {
-	agora: 9_482_413,
-	atlas: 9_596_580,
-	chronicle: 9_394_049,
-	events: 9_398_535,
-	evidence: 9_355_064,
-	feed: 10_004_319,
-	investigate: 9_370_431,
-	map: 9_335_517,
-	network: 9_426_081,
-	now: 9_591_226,
-	rankings: 9_430_528,
-	world: 9_742_999
+	agora: 9_982_039,
+	atlas: 10_101_915,
+	chronicle: 9_889_257,
+	events: 9_893_967,
+	evidence: 9_848_323,
+	feed: 10_530_536,
+	investigate: 9_864_458,
+	map: 9_827_798,
+	network: 9_922_891,
+	now: 10_096_293,
+	rankings: 9_927_560,
+	world: 10_255_654
 };
 const INSTRUMENT_GROWTH = 1.05;
 
