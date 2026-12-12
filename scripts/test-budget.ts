@@ -30,7 +30,7 @@ const CAPS = {
 	'record text (fetched)': 2.25,
 	'dataset (generated)': 12,
 	'search index': 1,
-	'static tree': 37
+	'static tree': 42
 };
 
 const PATHS = {

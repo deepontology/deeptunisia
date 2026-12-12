@@ -1,0 +1,24 @@
+slug: the-fiscal-machine
+version: "1.1"
+title:
+  en: "The Fiscal Machine"
+  fr: "La Machine Fiscale"
+  ar: "الآلة المالية"
+subtitle:
+  en: "Tunisia's post-IMF budget, universal subsidies, real purchasing power, and the domestic credit crunch, 2023 to 2027"
+  fr: "Le budget post-FMI de la Tunisie, les subventions universelles, le pouvoir d'achat réel et l'éviction du crédit, 2023 à 2027"
+  ar: "الميزانية التونسية بعد صندوق النقد، الدعم الشامل، القدرة الشرائية الحقيقية، ومزاحمة الائتمان المحلي من 2023 إلى 2027"
+series:
+  id: public-finance-ledger
+  title:
+    en: "The Public Finance Ledger"
+    fr: "Le Registre des Finances Publiques"
+    ar: "سجل المالية العمومية"
+  position: 1
+published: 2026-12-11
+status: published
+reading_time_minutes: 22
+overall_confidence: A
+overall_confidence_reasoning: "71 verified figures across five lanes anchored in enacted Law No. 2026-22 (JORT No. 118, 11 December 2026, p. 2950), ARP, MoF, INS, BCT, ONEM, IMF, World Bank, UN-ESCWA, UNICEF, and AfDB documents; 20 source contradictions reconciled. Data Gap 01 is resolved by enactment; 13 data gaps remain open and are documented explicitly."
+tags: [budget, law-2026-22, plf-2027, subsidies, imf, central-bank, inflation, smig, soes, community-companies, debt]
+cover_image: null

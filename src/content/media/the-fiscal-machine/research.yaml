@@ -1,0 +1,21 @@
+researcher: "DeepTunisia research team"
+research_period: "2026-11-15 to 2026-12-11"
+datasets_consulted:
+  - data/plf2027_budget.csv
+  - data/cpi_smig_2015_2026.csv
+  - data/subsidy_incidence.csv
+  - data/debt_external_bct.csv
+  - data/productive_assets_soes.csv
+records_created:
+  - plf2027_budget.csv
+  - cpi_smig_2015_2026.csv
+  - subsidy_incidence.csv
+  - debt_external_bct.csv
+  - productive_assets_soes.csv
+sources_consulted_count: 43
+primary_sources_count: 29
+entities_identified: 22
+claims_extracted: 71
+disputed_claims: 12
+unresolved_claims: 2
+documented_negatives: 14

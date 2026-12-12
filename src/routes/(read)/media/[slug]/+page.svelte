@@ -4,6 +4,7 @@
 	import { format } from '$lib/i18n';
 	import { localized } from '$lib/media/meta';
 	import EditorialState from '$lib/components/media/EditorialState.svelte';
+	import FiscalMachineExperience from '$lib/components/media/FiscalMachineExperience.svelte';
 	import type { InvestigationBundle } from '$lib/media/types';
 
 	/**
@@ -42,6 +43,9 @@
 	<meta name="description" content={localized(meta.subtitle)} />
 </svelte:head>
 
+{#if meta.slug === 'the-fiscal-machine'}
+	<FiscalMachineExperience {investigation} />
+{:else}
 <div class="page">
 	<header class="page-head">
 		{#if meta.series}
@@ -135,6 +139,7 @@
 		{/if}
 	</div>
 </div>
+{/if}
 
 <style>
 	.page {
