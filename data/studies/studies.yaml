@@ -106,10 +106,18 @@
   preregistration: >-
     This study's own preregistration document, fixed before the first answer
     with the instrument hash and the fielding window, including the dated
-    amendments of 22 November 2026 that open fielding on the 2027 draft and of
-    25 November 2026 that split the residual mission group (amendment A8).
+    amendments of 22 November 2026 that open fielding on the 2027 draft, of
+    25 November 2026 that split the residual mission group (amendment A8), of
+    2 December 2026 that set the five-minute estimate and the 60-second speed
+    exclusion (amendment A9), and of 12 December 2026 that take the enacted
+    Finance Law 2027 subsidy split (amendment A10).
     Commit 87a104cf03644e1cef242db5eff706c393378779, 22 November 2026.
   instrument_versions:
+    - id: dt003-citizen-budget
+      version: 1.3.0
+      hash: "ef07dd3f0879ba71f24db27ef508d1a35b5e63891450425d58dffa426a9bf195"
+      source: data/studies/dt-research-003/dt003-citizen-budget-v1.3.0.yaml
+      frozen: true
     - id: dt003-citizen-budget
       version: 1.2.0
       hash: "889fae0ede127da24032627ef9a149be917c2ec5c9b0d0a1e3807804bb1fda75"
@@ -134,4 +142,4 @@
   pi: null
   outputs: []
   created: 2026-11-09
-  updated: 2026-11-25
+  updated: 2026-12-12

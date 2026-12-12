@@ -88,16 +88,17 @@ if (typeof doc.total_md === 'number') {
 	else console.log(`  ok    rows sum to ${sum.toFixed(3)} MD, total ${doc.total_md} MD (gap ${gap.toFixed(3)})`);
 }
 
-/* The subsidy memo is one sourced total with two derived rows that must sum to it. */
+/* The subsidy memo is one enacted total with three enacted rows that must sum to it. */
 const memo = memoRows.get('subsidies_total_memo');
 const energy = memoRows.get('subsidies_energy_2027');
 const food = memoRows.get('subsidies_food_2027');
-if (memo === undefined || energy === undefined || food === undefined) {
-	failures.push('the subsidy memo and its two derived rows are required');
-} else if (Math.abs(energy + food - memo) > 1e-6) {
-	failures.push(`subsidy split ${energy} + ${food} does not equal the memo ${memo}`);
+const transportSubsidy = memoRows.get('subsidies_transport_2027');
+if (memo === undefined || energy === undefined || food === undefined || transportSubsidy === undefined) {
+	failures.push('the subsidy memo and its three enacted rows are required');
+} else if (Math.abs(energy + food + transportSubsidy - memo) > 1e-6) {
+	failures.push(`subsidy split ${energy} + ${food} + ${transportSubsidy} does not equal the memo ${memo}`);
 } else {
-	console.log(`  ok    subsidy memo ${memo} MD split into ${energy} + ${food} MD`);
+	console.log(`  ok    subsidy memo ${memo} MD split into ${energy} + ${food} + ${transportSubsidy} MD`);
 }
 
 /*

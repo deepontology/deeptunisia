@@ -100,7 +100,7 @@ export interface BoardCopy {
 	historyAria: (year: string, amount: string, unit: string) => string;
 	/** Lines whose past years are built differently from 2027, and why. */
 	historyCaveat: Partial<Record<'subsidies_energy' | 'subsidies_food' | 'energy_trade' | 'parliament' | 'higher_education' | 'government_offices' | 'police' | 'environment', string>>;
-	/** Visible text under the legend: past years are nominal dinars and the 2027 subsidy split is derived. */
+	/** Visible text under the legend: past years are nominal dinars and the 2027 subsidy split is enacted. */
 	nominalNote: string;
 	derivedShort: string;
 	basketShort: string;
@@ -248,8 +248,8 @@ const en: BoardCopy = {
 	historyNote: 'Past years are the budgets as voted in each finance law (Journal Officiel, tableau C). Dinars of each year, not adjusted for inflation.',
 	historyAria: (year, amount, unit) => `${year} adopted law: ${amount} ${unit}.`,
 	historyCaveat: {
-		subsidies_energy: 'Past years count the energy programme of Industry, Mines and Energy, which holds most fuel and electricity subsidies. The 2027 split between fuel and food is derived, not reported.',
-		subsidies_food: 'Past years count the domestic trade programme of Commerce, which holds most basic food subsidies. The 2027 split between fuel and food is derived, not reported.',
+		subsidies_energy: 'Past years count the energy programme of Industry, Mines and Energy, which holds most fuel and electricity subsidies. The 2027 split is enacted (Law No. 2026-22): 7,090 MD for fuel and electricity.',
+		subsidies_food: 'Past years count the domestic trade programme of Commerce, which holds most basic food subsidies. The 2027 split is enacted (Law No. 2026-22): 4,036 MD for basic food.',
 		energy_trade: 'Past years: the Industry and Commerce missions less their energy and domestic trade programmes.',
 		parliament: 'Past years add the National Council of Regions and Districts from 2023, when its line first appears.',
 		higher_education: 'Past years add the Higher Council of Education from 2026, when its line first appears.',
@@ -258,9 +258,9 @@ const en: BoardCopy = {
 		environment: '2020 keeps only the environment programme. The 2020 law put local affairs in the same mission; it is counted under police here to match 2022 to 2026.'
 	},
 	nominalNote: 'Dinars of each year, not adjusted for inflation.',
-	derivedShort: '2027 subsidy split is derived.',
-	basketShort: 'The 2027 memo is a press total; past years are two programme lines.',
-	historyDefinitions: 'Past years are the adopted laws. The 2027 memo is a press total; past years are two programme lines. If the 2027 memo sits wholly inside Industry and Trade, as assumed here, energy can only fall between 7,617.4 and 7,890.2 MD. The split between fuel and food is derived, not reported; the apportionment is within 177.6 MD of any split that keeps both lines non-negative.',
+	derivedShort: 'The 2027 subsidy split is enacted (Law No. 2026-22); the Industry and trade remainder is derived.',
+	basketShort: 'The 2027 subsidy split is enacted; past years are two programme lines.',
+	historyDefinitions: 'Past years are the adopted laws. The 2027 subsidy split is enacted (Law No. 2026-22, JORT No. 118): 7,090 MD for fuel and electricity, 4,036 MD for basic food and 720 MD for public transport, inside the Transport line. Past years count the energy and domestic trade programmes. The Industry and trade remainder is derived: the two ministry lines less the fuel and food subsidy lines.',
 	keepTick: 'I would keep the draft exactly as it is',
 	keepTickNote: 'This is a real answer, not a skip. Ticking it puts every line back on the draft; Finish then opens.',
 	keepTickHint: 'Puts every line back.',
@@ -402,8 +402,8 @@ const fr: BoardCopy = {
 	historyNote: "Les années passées sont les budgets votés dans chaque loi de finances (Journal officiel, tableau C). Dinars de chaque année, sans correction de l'inflation.",
 	historyAria: (year, amount, unit) => `Loi adoptée de ${year} : ${amount} ${unit}.`,
 	historyCaveat: {
-		subsidies_energy: "Pour les années passées : le programme énergie de l'Industrie, des Mines et de l'Énergie, qui porte l'essentiel du soutien au carburant et à l'électricité. La répartition 2027 entre carburant et alimentation est dérivée, non publiée.",
-		subsidies_food: "Pour les années passées : le programme commerce intérieur du Commerce, qui porte l'essentiel du soutien alimentaire. La répartition 2027 entre carburant et alimentation est dérivée, non publiée.",
+		subsidies_energy: "Pour les années passées : le programme énergie de l'Industrie, des Mines et de l'Énergie, qui porte l'essentiel du soutien au carburant et à l'électricité. La répartition 2027 est adoptée (loi n° 2026-22) : 7 090 MD pour le carburant et l'électricité.",
+		subsidies_food: "Pour les années passées : le programme commerce intérieur du Commerce, qui porte l'essentiel du soutien alimentaire. La répartition 2027 est adoptée (loi n° 2026-22) : 4 036 MD pour les produits de base.",
 		energy_trade: 'Pour les années passées : les missions Industrie et Commerce moins leurs programmes énergie et commerce intérieur.',
 		parliament: 'Pour les années passées : le Conseil national des régions et des districts s’ajoute à partir de 2023, quand sa ligne apparaît.',
 		higher_education: 'Pour les années passées : le Conseil supérieur de l’éducation s’ajoute à partir de 2026, quand sa ligne apparaît.',
@@ -412,9 +412,9 @@ const fr: BoardCopy = {
 		environment: '2020 ne garde que le programme environnement. La loi de 2020 mettait les affaires locales dans la même mission ; elles sont comptées sous police ici pour correspondre à 2022-2026.'
 	},
 	nominalNote: 'Dinars de chaque année, sans correction de l’inflation.',
-	derivedShort: 'La répartition 2027 des subventions est dérivée.',
-	basketShort: "La note 2027 est un total de presse ; les années passées sont deux lignes de programme.",
-	historyDefinitions: "Les années passées sont les lois adoptées. La note 2027 est un total de presse ; les années passées sont deux lignes de programme. Si la note 2027 se situe entièrement dans l'Industrie et le Commerce, comme on le suppose ici, l'énergie ne peut tomber qu'entre 7 617,4 et 7 890,2 MD. La répartition entre carburant et alimentation est dérivée, non publiée ; elle est à 177,6 MD près de toute répartition qui garde les deux lignes non négatives.",
+	derivedShort: 'La répartition 2027 des subventions est adoptée (loi n° 2026-22) ; le reste Industrie et commerce est dérivé.',
+	basketShort: 'La répartition 2027 des subventions est adoptée ; les années passées sont deux lignes de programme.',
+	historyDefinitions: "Les années passées sont les lois adoptées. La répartition 2027 des subventions est adoptée (loi n° 2026-22, JO n° 118) : 7 090 MD pour le carburant et l'électricité, 4 036 MD pour les produits de base et 720 MD pour les transports publics, dans la ligne Transport. Les années passées comptent les programmes énergie et commerce intérieur. Le reste Industrie et commerce est dérivé : les deux lignes ministérielles moins les lignes carburant et alimentation.",
 	keepTick: 'Je garderais le projet exactement tel quel',
 	keepTickNote: "C'est une vraie réponse, pas un saut. La cocher remet chaque poste au projet ; Terminer s'ouvre alors.",
 	keepTickHint: 'Remet chaque poste au projet.',
@@ -556,8 +556,8 @@ const ar: BoardCopy = {
 	historyNote: 'السنوات الماضية هي الميزانيات كما صودق عليها في كل قانون مالية (الرائد الرسمي، جدول نفقات ميزانية الدولة). بدنانير كل سنة، دون احتساب التضخّم.',
 	historyAria: (year, amount, unit) => `قانون ${year} المصادق عليه: ${amount} ${unit}.`,
 	historyCaveat: {
-		subsidies_energy: 'للسنوات الماضية: برنامج الطاقة في وزارة الصناعة والمناجم والطاقة، وفيه معظم دعم المحروقات والكهرباء. تقسيم 2027 بين المحروقات والغذاء مشتقّ وغير منشور.',
-		subsidies_food: 'للسنوات الماضية: برنامج التجارة الداخلية في وزارة التجارة، وفيه معظم الدعم الغذائي. تقسيم 2027 بين المحروقات والغذاء مشتقّ وغير منشور.',
+		subsidies_energy: 'للسنوات الماضية: برنامج الطاقة في وزارة الصناعة والمناجم والطاقة، وفيه معظم دعم المحروقات والكهرباء. تقسيم 2027 مُصادق عليه (القانون عدد 2026-22): 7,090 م.د للمحروقات والكهرباء.',
+		subsidies_food: 'للسنوات الماضية: برنامج التجارة الداخلية في وزارة التجارة، وفيه معظم الدعم الغذائي. تقسيم 2027 مُصادق عليه (القانون عدد 2026-22): 4,036 م.د للمواد الغذائية الأساسية.',
 		energy_trade: 'للسنوات الماضية: مهمّتا الصناعة والتجارة ناقص برنامجي الطاقة والتجارة الداخلية.',
 		parliament: 'للسنوات الماضية: يُضاف المجلس الوطني للجهات والأقاليم من 2023، عندما ظهر بنده.',
 		higher_education: 'للسنوات الماضية: يُضاف المجلس الأعلى للتربية من 2026، عندما ظهر بنده.',
@@ -566,9 +566,9 @@ const ar: BoardCopy = {
 		environment: 'تحتفظ 2020 ببرنامج البيئة فقط. قانون 2020 وضع الشؤون المحلية في المهمة نفسها؛ وتُحسب هنا تحت الشرطة لتطابق 2022 إلى 2026.'
 	},
 	nominalNote: 'بدنانير كل سنة، دون احتساب التضخّم.',
-	derivedShort: 'تقسيم 2027 للدعم مشتقّ.',
-	basketShort: 'مذكرة 2027 رقم صحفي إجمالي؛ والسنوات الماضية بندان برنامجيان.',
-	historyDefinitions: 'السنوات الماضية هي القوانين المصادق عليها. مذكرة 2027 رقم صحفي إجمالي؛ والسنوات الماضية بندان برنامجيان. إذا كانت مذكرة 2027 تقع بالكامل داخل الصناعة والتجارة، كما يُفترض هنا، فلا يمكن أن تقلّ الطاقة عن 7,617.4 ولا تتجاوز 7,890.2 م.د. والتقسيم بين المحروقات والغذاء مشتقّ وغير منشور؛ وأي تقسيم يُبقي البندين غير سالبين لا يبعد عن هذا التوزيع أكثر من 177.6 م.د.',
+	derivedShort: 'تقسيم 2027 للدعم مُصادق عليه (القانون عدد 2026-22)؛ وبند الصناعة والتجارة المتبقّي مشتقّ.',
+	basketShort: 'تقسيم 2027 للدعم مُصادق عليه؛ والسنوات الماضية بندان برنامجيان.',
+	historyDefinitions: 'السنوات الماضية هي القوانين المصادق عليها. تقسيم 2027 للدعم مُصادق عليه (القانون عدد 2026-22، الرائد الرسمي عدد 118): 7,090 م.د للمحروقات والكهرباء و4,036 م.د للمواد الغذائية الأساسية و720 م.د للنقل العمومي داخل بند النقل. والسنوات الماضية تحسب برنامجي الطاقة والتجارة الداخلية. وبند الصناعة والتجارة المتبقّي مشتقّ: بندا الوزارتين ناقص بندي دعم المحروقات والغذاء.',
 	keepTick: 'أبقي على المشروع كما هو تمامًا',
 	keepTickNote: 'هذه إجابة حقيقية، ليست تخطّيًا. تأشيرها يعيد كل بند إلى المشروع، ثم يُتاح الإنهاء.',
 	keepTickHint: 'يعيد كل بند إلى المشروع.',

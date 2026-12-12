@@ -83,15 +83,14 @@ validates it.
 
 ## Figures
 Every line is a sum of rows from data/studies/dt-research-003/figures-2027.yaml. The 2027
-subsidy memo (11,846 MD) is split into two derived rows, fuel and electricity versus basic
-food, so the largest line can be cut in the way people argue about it. The split is not
-reported for 2027: it is apportioned between the two ministry lines that contain the memo, in
-proportion to their 2027 draft totals (Industry 7,890.2, Trade 4,228.6). The two rows sum to
-the memo. They carry status `draft-derived` and are labelled as derived on screen. The energy
-and trade line is what remains of the Industry and Trade rows after both subsidy rows are taken
-out, on the stated assumption that the memo sits inside those two rows. It is a derived line,
-not a ministry budget, and its label and note say so on the board. Every figure is labelled
-draft, not verified.
+subsidy memo (11,846 MD) is split into the enacted rows of Finance Law 2027 (Law No. 2026-22,
+JORT No. 118): fuel and electricity 7,090 MD and basic food 4,036 MD as board lines, and
+public transport 720 MD as a memo row inside the Transport line, so the largest line can be
+cut in the way people argue about it. The three rows sum to the memo. They carry status
+`adopted-lf`. The energy and trade line is what remains of the Industry and Trade rows after
+the fuel and food rows are taken out (992.8 MD). It is a derived line, not a ministry budget,
+and its label and note say so on the board. Every other 2027 figure is labelled draft, not
+verified.
 
 The board has 30 movable lines. There is no catch-all "everything else" line. Social affairs and
 family are separate; government offices, foreign affairs, parliament and elections are separate.
@@ -116,11 +115,10 @@ page, every year adding up to the law's total to the dinar. They are the budgets
 as spent, in dinars of each year (not adjusted for inflation). Every mission lands on exactly
 one board line. Subsidies are not a mission in those laws, so the board reads them as the energy
 programme of Industry, Mines and Energy plus the domestic trade programme of Commerce. The 2027
-memo covers all subsidy types; the past years count the two programmes that hold most of them.
-If the memo sits wholly inside the Industry and Trade lines, as assumed here, energy can only
-fall between 7,617.4 and 7,890.2 MD, and the apportionment is within 177.6 MD of any split that
-keeps both lines non-negative. The 2027 memo is a press total; past years are two programme lines. The board says
-so in visible text under the legend, not in a tooltip alone. 2018 is not shown: its tableau C is
+memo covers all subsidy types with its enacted split (7,090 / 4,036 / 720 MD); the past years
+count the two programmes that hold most of them, and the transport subsidy sits inside the
+Transport line in 2027 because no past law carries a separate transport subsidy programme.
+The board says so in visible text under the legend, not in a tooltip alone. 2018 is not shown: its tableau C is
 organised by ministry chapter, it includes debt principal, and it has no programme split, so it
 cannot sit on the same bars honestly. 2015 was not sourced.
 
@@ -130,6 +128,6 @@ years were shown at submission.
 
 ## Open
 - Owner plays both start modes and both move rules, and confirms rule A.
-- Owner confirms the derived 2027 subsidy split, or asks for the estimand to be "subsidies in
-  total". The split method is one constant in figures-2027.yaml.
+- The enacted 2027 subsidy split is in figures-2027.yaml (amendment A10); the estimand for
+  the two subsidy lines is no longer conditional on an apportionment.
 - The plate image (decision D5) is a placeholder until the owner supplies or approves one.

@@ -1,22 +1,27 @@
 # Draft 2027 state budget figures for the citizen budget study (dt-research-003).
 #
-# STATUS: draft-press. Every amount here is press-reported from ministers'
-# hearings and budget coverage between 21 October and 9 November 2026. None has
-# been read from the official document: the finance ministry site (checked
-# 9 November 2026) holds 2024 to 2026 files only. Nothing here may be frozen
-# into an instrument. The study freezes only on rows whose status is
-# adopted-lf, with a page reference to the Journal Officiel text.
+# STATUS: draft-press, except the three subsidy split rows and their memo,
+# which are adopted-lf under Law No. 2026-22 (JORT No. 118). Every other amount
+# here is press-reported from ministers' hearings and budget coverage between
+# 21 October and 9 November 2026. None of those has been read from the official
+# document: the finance ministry site (checked 9 November 2026) holds 2024 to
+# 2026 files only. Rows still at draft-press may not be frozen into an
+# instrument as verified figures. The study freezes only on rows whose status
+# is adopted-lf, with a page reference.
 #
 # Units: millions of dinars (MD), payment credits.
 # Rows marked memo: true are inside another row and are NOT added to the total.
 #
-# The subsidy memo row (11,846 MD) is split into two derived rows so the board
-# can ask about fuel and electricity separately from basic food. The 2027 split
-# by type has not been reported. It is apportioned between the two lines that
-# contain the memo (Industry, Mines and Energy; Trade and Export Development),
-# in proportion to their 2027 draft totals. The two derived rows sum to the memo
-# to the dinar. This is an inference, not a reported 2027 figure: the rows carry
-# status draft-derived and the board says so on screen.
+# The subsidy memo row (11,846 MD) is split into three enacted rows so the board
+# can ask about fuel and electricity separately from basic food. The split by
+# type comes from the enacted presentation of Finance Law 2027 (Law No. 2026-22,
+# published in JORT No. 118 on 11 December 2026; ARP General Report, pp. 50-52):
+# 7,090 MD fuel, electricity and gas, 4,036 MD basic food and 720 MD public
+# transport. The three rows sum to the memo to the dinar and carry status
+# adopted-lf. The transport row sits inside the Transport mission row; it is a
+# memo row, not a separate board line, because the board's transport line is the
+# whole mission and no past adopted law in the history file carries a separate
+# transport subsidy programme.
 #
 # The small missions whose 2027 drafts are reported only as one group are split
 # the same way. Religious Affairs, Communication Technologies, State Domains,
@@ -272,26 +277,34 @@ rows:
     url: null
     page: null
   - id: subsidies_total_memo
-    label_en: "Subsidies, all types (memo: sits inside the Industry and Trade lines; the derived split is in the two rows below)"
+    label_en: "Subsidies, all types (memo: sits inside the Industry, Trade and Transport lines; the enacted split is in the three rows below)"
     amount_md: 11846
-    status: draft-press
+    status: adopted-lf
     memo: true
-    source: "Espace Manager 9 Nov 2026"
-    url: null
-    page: null
+    source: "Finance Law 2027 enacted total, Law No. 2026-22 (JORT No. 118, 11 Dec 2026), ARP General Report p. 50. The same 11,846 MD total was press-reported on 9 Nov 2026 (Espace Manager); the enacted presentation splits it by type in the three rows below."
+    url: "https://www.arp.tn/document/download/122289"
+    page: "50"
   - id: subsidies_energy_2027
-    label_en: "Subsidies: fuel and electricity (derived 2027 split, not reported)"
-    amount_md: 7712.588
-    status: draft-derived
+    label_en: "Subsidies: fuel, electricity and gas (enacted split)"
+    amount_md: 7090
+    status: adopted-lf
     memo: true
-    source: "Derived in this file. 11,846 MD memo (Espace Manager 9 Nov 2026) apportioned between the two lines that contain it, Industry 7,890.2 and Trade 4,228.6 (both press, 21 Oct 2026), in proportion to those totals: 11,846 x 7,890.2 / 12,118.8 = 7,712.588. The 2027 split by type has not been reported. If the memo sits wholly inside Industry and Trade, as assumed here, energy can only fall between 7,617.4 and 7,890.2 MD; the apportionment is within 177.6 MD of any split that keeps both lines non-negative. The 2027 memo is a press total; past years are two programme lines."
-    url: null
-    page: null
+    source: "Enacted Finance Law 2027 split by type, Law No. 2026-22 (JORT No. 118, 11 Dec 2026), ARP General Report p. 50: 7,090 MD for fuel, electricity and gas. This replaces the earlier draft-derived apportionment of the memo between the Industry and Trade lines. Past years are the energy programme line."
+    url: "https://www.arp.tn/document/download/122289"
+    page: "50"
   - id: subsidies_food_2027
-    label_en: "Subsidies: basic food (derived 2027 split, not reported)"
-    amount_md: 4133.412
-    status: draft-derived
+    label_en: "Subsidies: basic food (enacted split)"
+    amount_md: 4036
+    status: adopted-lf
     memo: true
-    source: "Derived in this file as the 11,846 MD memo less the fuel and electricity row. 11,846 x 4,228.6 / 12,118.8 = 4,133.412. The 2027 split by type has not been reported."
-    url: null
-    page: null
+    source: "Enacted Finance Law 2027 split by type, Law No. 2026-22 (JORT No. 118, 11 Dec 2026), ARP General Report p. 51: 4,036 MD for basic food. This replaces the earlier draft-derived apportionment of the memo between the Industry and Trade lines. Past years are the domestic trade programme line."
+    url: "https://www.arp.tn/document/download/122289"
+    page: "51"
+  - id: subsidies_transport_2027
+    label_en: "Subsidies: public transport (enacted split)"
+    amount_md: 720
+    status: adopted-lf
+    memo: true
+    source: "Enacted Finance Law 2027 split by type, Law No. 2026-22 (JORT No. 118, 11 Dec 2026), ARP General Report p. 52: 720 MD for public transport. Memo row only: the amount sits inside the Transport mission row above and inside the board's transport line, which is the whole mission. No past adopted law in the history file carries a separate transport subsidy programme, so there is no separate board line for it."
+    url: "https://www.arp.tn/document/download/122289"
+    page: "52"
