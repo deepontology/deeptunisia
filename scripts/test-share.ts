@@ -12,6 +12,7 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ownsPreviewTags } from '../src/lib/shell/preview.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -104,6 +105,28 @@ const sourceOfShare = readFileSync(join(ROOT, 'src', 'lib', 'share.ts'), 'utf8')
 ok('an entity share link is the record page', /kind === 'entity'\) return `\$\{origin\}\/e\//.test(sourceOfShare));
 const noRecordPage = [...dataset.people, ...dataset.institutions].filter((r) => !existsSync(join(ROOT, 'build', 'e', `${r.id}.html`)));
 ok('every person and institution the old entity address named has a record page', noRecordPage.length === 0, noRecordPage.length ? sample(noRecordPage.map((r) => r.id)) : '');
+
+/* Pages that set their own preview tags suppress the frame default card.
+   The Fiscal Machine pages set the fiscal card in their own markup, so the
+   frame must not also emit the generic default ahead of it. */
+ok(
+	'fiscal machine pages own their preview tags',
+	ownsPreviewTags('/media/the-fiscal-machine') &&
+		ownsPreviewTags('/media/the-fiscal-machine/') &&
+		ownsPreviewTags('/media/the-fiscal-machine/article') &&
+		ownsPreviewTags('/media/the-fiscal-machine/article/')
+);
+ok(
+	'other media pages keep the frame default preview',
+	!ownsPreviewTags('/media/the-fiscal-machine/extra') &&
+		!ownsPreviewTags('/media/some-other-investigation') &&
+		!ownsPreviewTags('/media/some-other-investigation/article') &&
+		!ownsPreviewTags('/')
+);
+ok(
+	'existing preview owners are unchanged',
+	ownsPreviewTags('/share/relationship/abc') && ownsPreviewTags('/research/police') && ownsPreviewTags('/introduction/')
+);
 
 console.log(`
   ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}

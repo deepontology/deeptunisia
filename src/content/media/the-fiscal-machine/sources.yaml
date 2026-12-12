@@ -1,0 +1,290 @@
+# =============================================================================
+# "The Fiscal Machine" - Source Registry
+# All accessed November to 11 December 2026.
+# Tiers: 1 = primary official/multilateral document (PLF, ARP, JORT, MoF, INS, BCT, ONEM, IMF, WB, UN-ESCWA, UNICEF, AfDB)
+#        2 = official portal / institutional compilation
+#        3 = established press / parliamentary wire quoting official documents
+#        4 = single secondary source / working-paper draft
+# =============================================================================
+
+sources:
+
+  - id: S01
+    citation:
+      en: "ARP, Draft Finance Law 2027 (PLF 2027), Bill No. 2026/063, stamped PDF 122075.pdf, Arts. 1, 2, 5, 7, 11, 12, 20, 21 (draft numbering; enacted text is S28)"
+      ar: "مجلس نواب الشعب، مشروع قانون المالية لسنة 2027 (عدد 2026/063)، الفصول 1، 2، 5، 7، 11، 12، 20، 21"
+    url: "https://www.arp.tn/document/download/122075"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S02
+    citation:
+      en: "ARP General Report on the Economic Budget and State Budget 2027, 122289.pdf, pp. 11, 46-63"
+      ar: "التقرير العام لمجلس نواب الشعب حول الميزان الاقتصادي وميزانية الدولة لسنة 2027 (122289.pdf)، ص 46-63"
+    url: "https://www.arp.tn/document/download/122289"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S03
+    citation:
+      en: "ARP & CNRD Joint Finance Committees Final Report on PLF 2027, 123130.pdf, pp. 66-67"
+      ar: "التقرير النهائي للجنتي المالية المشتركتين حول مشروع قانون المالية 2027 (123130.pdf)، ص 66-67"
+    url: "https://www.arp.tn/document/download/123130"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S04
+    citation:
+      en: "Ministry of Finance Tunisia, Historical Revenue Series (recettes_fiscales.xlsx, recettes_non_fiscales.xlsx) & JORT LF 2010 (Law 2009-71) and LF 2026 (Law 2025-17, JORT 148)"
+      ar: "وزارة المالية، السلسلة التاريخية للموارد الجبائية وغير الجبائية، والرائد الرسمي لقانوني المالية 2010 و2026"
+    url: "https://www.finances.gov.tn/fr/les-indicateurs/ressources"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S05
+    citation:
+      en: "INS Tunisia, Note IPC base 2015, Octobre 2026 (published 5 Nov 2026), pp. 1-3"
+      ar: "المعهد الوطني للإحصاء، نشرة مؤشر أسعار الاستهلاك (أساس 2015)، أكتوبر 2026، ص 1-3"
+    url: "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Note_IPC_base_2015_Octobre_2026.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S06
+    citation:
+      en: "INS Tunisia, Resultats definitifs IPC Base 2015 Octobre 2026 Excel workbook (sheets 'regime', 'Series Raccorde', 'COICOP')"
+      ar: "المعهد الوطني للإحصاء، جدول البيانات النهائية لمؤشر الأسعار أكتوبر 2026 (صفحات النظام السعري والسلاسل الموصولة)"
+    url: "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/R%C3%A9sultats_d%C3%A9finitifs_IPC_Base_2015_Octobre_2026.xlsx"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S07
+    citation:
+      en: "JORT No. 44, Decree No. 2026-67 of 30 April 2026 fixing non-agricultural SMIG effective 1 Jan 2026, Art. 1, pp. 838-839"
+      ar: "الرائد الرسمي عدد 44، الأمر عدد 2026-67 المؤرخ في 30 أفريل 2026 المتعلق بضبط الأجر الأدنى المضمون بداية من 1 جانفي 2026"
+    url: "https://jornata.co/documents/jort/jort-2026-044-fr-p838-839-decret-2026-67.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S08
+    citation:
+      en: "IMF Policy Paper, Energy Subsidy Reform: Lessons and Implications (28 Jan 2013), p. 19 Fig. 7; and IMF WP/15/250 Annex Table 1.6 (Nov 2015)"
+      ar: "صندوق النقد الدولي، ورقة سياسات إصلاح دعم الطاقة (جانفي 2013) وتحديث 2015 (WP/15/250)"
+    url: "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/np/pp/eng/2013/_012813.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S09
+    citation:
+      en: "UNICEF Tunisia, Social Protection Budget Brief 2022 (Note 26, Fig. 11) and Note d'orientation 2019 (Encadre 1, citing Hodges & El Lahga 2019)"
+      ar: "يونيسف تونس، موجز ميزانية الحماية الاجتماعية 2022 ومذكرة التوجيه 2019"
+    url: "https://www.unicef.org/tunisia/media/6136/file/Social%20Protection%20Budget%20Brief-2022.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S10
+    citation:
+      en: "UN-ESCWA (Ahmed Moummi), Fiscal Policy Incidence with Focus on Energy Subsidy in Tunisia, E/ESCWA/CL3.SEP/2021/3/TP.8 (Jan 2022), Tables 4.4, 4.7, 4.8"
+      ar: "الإسكوا (أحمد مومني)، أثر السياسة المالية مع التركيز على دعم الطاقة في تونس (جانفي 2022)، الجداول 4.4 و4.7 و4.8"
+    url: "https://publications.unescwa.org/2022/sem/sdgs/pdf/en/background-papers/fiscal%20policy%20inidence%20with%20focus%20on%20energy%20subsidy%20in%20tunisia.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S11
+    citation:
+      en: "World Bank, Tunisia Poverty Assessment 2015 (March 2016), Ch. 6, Tables 15, 16, 17, pp. 81-88"
+      ar: "البنك الدولي، تقييم الفقر في تونس 2015 (مارس 2016)، الفصل 6، الجداول 15-17، ص 81-88"
+    url: "https://documents1.worldbank.org/curated/en/871051468103158275/pdf/TUNISIA-PovertyAssessment2015-POST-REVIEW-MEETING-March2016-CLEAN.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S12
+    citation:
+      en: "CNBC / Reuters / TAP energy market & H1 2026 MoF execution reports (Brent 26 Nov to 4 Dec 2026, Qatar LNG, VLCC freight, H1 fuel subsidies 2,427 MD)"
+      ar: "تقارير رويترز وسي إن بي سي ووكالة تونس إفريقيا للأنباء حول سوق النفط والغاز في 2026 وتنفيذ ميزانية السداسي الأول 2026"
+    url: "https://www.cnbc.com/2026/12/04/oil-inches-up-after-more-than-2percent-drop-investors-eye-middle-east-disruptions.html"
+    tier: 3
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S13
+    citation:
+      en: "IMF Press Release PR 22/353 (15 Oct 2022 EFF SLA), Country Report No. 21/44 (17 Feb 2021 Art. IV), EFF Charges FAQ; TAP/Inkyfada Apr 2023 Monastir remarks"
+      ar: "بلاغ صندوق النقد PR 22/353 وتقرير المادة الرابعة 21/44؛ وتغطية تصريحات أفريل 2023 بالمنستير"
+    url: "https://www.imf.org/en/news/articles/2022/10/15/pr22353-tunisia-imf-staff-reaches-staff-level-agreement-on-an-extended-fund-facility-with-tunisia"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S14
+    citation:
+      en: "Managers.tn / African Manager / ilBoursa / BCT External Debt Report 2024 on Afreximbank facilities (Apr 2022, Nov 2024, Jun-Jul 2026); Presidential Decree 2026-108 (JORT 8 Jun 2026) published without the financial annex, so no internal annex article numbers are cited"
+      ar: "تقارير الصحافة البرلمانية وتقرير الدين الخارجي للبنك المركزي 2024 حول قروض أفريكسيمبنك الثلاثة (2022، 2024، 2026)"
+    url: "https://managers.tn/2026/07/30/la-tunisie-obtient-un-nouveau-pret-de-500-millions-de-dollars-dafreximbank/"
+    tier: 3
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S15
+    citation:
+      en: "AfDB Press Releases 97015/97016 (22 Sep 2026 SONEDE/GCT package headlined near USD 240 million; about USD 237 million at EUR/USD 1.135) and Project P-TN-EBA-002 (EUR 71M ONAS Monastir, Board-approved 25 Nov 2026, pending signing and ratification, not disbursed)"
+      ar: "بلاغات البنك الإفريقي للتنمية (سبتمبر ونوفمبر 2026) حول قروض الصوناد والمجمع الكيميائي وديوان التطهير"
+    url: "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-provides-240-million-modernize-sonedes-drinking-water-network-and-upgrade-tunisian-chemical-group-97015"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S16
+    citation:
+      en: "TeraFinances / Fitch / Tunisie Numerique on July 15, 2026 EUR 700M Eurobond cash redemption (2,512.8 MD incl. interest)"
+      ar: "تقارير تيرافينانس وفيتش وتونس الرقمية حول تسديد يوروبوند 700 مليون يورو يوم 15 جويلية 2026"
+    url: "https://terafinances.com/la-tunisie-rembourse-demain-son-dernier-grand-eurobond-de-700-millions-deuros-123"
+    tier: 3
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S17
+    citation:
+      en: "Central Bank of Tunisia (BCT), Financial Statistics Bulletin No. 236 (Oct 2026), Tables I-1-A, I-1-B, II-1-A, II-2-A, III-2-B-d, IX-1, XIII-2, XIX-1 to XIX-4"
+      ar: "البنك المركزي التونسي، النشرة الإحصائية المالية عدد 236 (أكتوبر 2026)، جداول الميزانية والائتمان والدين الخارجي وميزان المدفوعات"
+    url: "https://www.bct.gov.tn/bct/siteprod/documents/BSF_ang.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S18
+    citation:
+      en: "BCT 15th Annual Banking Supervision Report (FY 2025, published 4 Nov 2026, via ilBoursa 4 Dec 2026) and Macroprudential Committee NPL data"
+      ar: "التقرير السنوي الـ 15 للرقابة البنكية للبنك المركزي التونسي (سنة 2025) وبيانات القروض المصنفة"
+    url: "https://www.bct.gov.tn"
+    tier: 3
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S19
+    citation:
+      en: "BCT Homepage Main Indicators (3 December 2026 provisional): Net FX Reserves 22,886 MD (87 days of imports)"
+      ar: "المؤشرات الرئيسية للبنك المركزي التونسي (3 ديسمبر 2026): صافي احتياطي العملة 22,886 مليون دينار (87 يوم توريد)"
+    url: "https://www.bct.gov.tn/bct/siteprod/index.jsp?la=AN"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S20
+    citation:
+      en: "Baraa Lafi, Who Benefits from Consumer Subsidies? Unpublished 2026 working paper using EBCNV 2021 (August 2026 draft), Sec. 4.2-4.3, pp. 11-12 (cite survey and draft status, not as an official EBCNV 2021 release)"
+      ar: "براء اللافي، مسودة ورقة عمل حول المستفيدين من دعم الاستهلاك وفق مسح 2021 (أوت 2026)"
+    url: "https://baraalafi.com/assets/publications/subsidy-reform-tunisia-2026.pdf"
+    tier: 4
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S21
+    citation:
+      en: "USGS Minerals Yearbook 2024: Tunisia (p. 1) and Ministry of Mines phosphate output series via Webmanagercenter (12 Nov 2026); INS Comex 2011 Table II"
+      ar: "الكتاب السنوي للمعادن للمسح الجيولوجي الأمريكي 2024 (تونس) وسلسلة وزارة المناجم لإنتاج الفوسفات"
+    url: "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-tunisia.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S22
+    citation:
+      en: "ONEM, Conjoncture energetique Decembre 2025 (pp. 7-8, 17-20) and Septembre 2026 (pp. 7-8, 19)"
+      ar: "المرصد الوطني للطاقة والمناجم، نشرتا الظرف الطاقي ديسمبر 2025 وسبتمبر 2026"
+    url: "https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__septembre_2026.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S23
+    citation:
+      en: "ONEM, Evolution du secteur energetique 2010-2019 (Tables 7 & 18) and INS Comex 2011 Table II (2010 energy trade balance -483.4 MD)"
+      ar: "المرصد الوطني للطاقة، تطور القطاع الطاقي 2010-2019، ونشرة التجارة الخارجية 2011 للمعهد الوطني للإحصاء"
+    url: "https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__d%C3%A9cembre_2025.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S24
+    citation:
+      en: "AfDB Tunisia Country Report 2026 (SOE debt ~40% GDP, 15% state-guaranteed) and PLF 2027 Annex 8 SOE transfers via African Manager / TeraFinances"
+      ar: "تقرير البنك الإفريقي للتنمية حول تونس 2026 وملحق المؤسسات العمومية في مشروع 2027"
+    url: "https://www.afdb.org"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S25
+    citation:
+      en: "Decree-Law No. 2025-3 dated 2 October 2025, published in JORT No. 121 on 3 October 2025 (pp. 2508-2510), reforming community companies (repealing Decree-Law 2022-15 thresholds)"
+      ar: "المرسوم عدد 2025-3 المؤرخ في 2 أكتوبر 2025 (الرائد الرسمي عدد 121) المتعلق بتنقيح تنظيم الشركات الأهلية"
+    url: "https://lake.lois.tn/68e3cd5f8d275367256230.pdf"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S26
+    citation:
+      en: "Minister of Employment Riadh Chaoued parliamentary & press briefings (29 Oct & 23 Nov 2026, WMC/La Presse/Realites): 325 constituted (Aug 2026 snapshot) and 97 active (Oct 2026 snapshot); 373 created / 105 notified / 77 disbursed (23 Nov 2026); INS Enterprise Register 2024 (836,808 firms); MoF Jul 2025 written answer (5 filings)"
+      ar: "تصريحات وزير التشغيل رياض شواد (أكتوبر ونوفمبر 2026)، سجل المؤسسات للمعهد الوطني للإحصاء 2024، وجواب وزارة المالية البرلماني جويلية 2025"
+    url: "https://www.webmanagercenter.com"
+    tier: 3
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S27
+    citation:
+      en: "Finance Laws 2023 Art. 29, 2024 Art. 32, 2025 Art. 56, 2026 Art. 24, and enacted Law No. 2026-22 Arts. 21-22 (draft Arts. 20-21; cumulative 135 MD FNE community-company credit lines)"
+      ar: "قوانين المالية 2023-2026 ومشروع قانون المالية 2027 (الفصلان 20 و21) حول خطوط الصندوق الوطني للتشغيل للشركات الأهلية"
+    url: "https://www.arp.tn/document/download/122075"
+    tier: 1
+    date_consulted: 2026-12-04
+    access: live
+    archive_url: null
+
+  - id: S28
+    citation:
+      en: "JORT No. 118 (Friday 11 December 2026), Law No. 2026-22 of 10 December 2026 on the Finance Law for 2027, p. 2950 ff. (Arts. 1, 2, 5, 7, 12, 21, 22, 54, 56-62, 66, 100)"
+      ar: "الرائد الرسمي عدد 118 (الجمعة 11 ديسمبر 2026)، القانون عدد 22 لسنة 2026 مؤرخ في 10 ديسمبر 2026 يتعلق بقانون المالية لسنة 2027، ص 2950 وما بعدها"
+    url: "https://www.iort.gov.tn"
+    tier: 1
+    date_consulted: 2026-12-11
+    access: live
+    archive_url: null

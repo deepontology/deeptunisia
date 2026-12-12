@@ -18,6 +18,7 @@ import { esc, tri, triRaw, triEach, one, loc } from './labels.ts';
 import { standingLines, isShown, restsOnEncyclopediaOnly, type Omitted } from './standing.ts';
 import { describeInterval } from '../../src/lib/model.ts';
 import { deriveBasis } from '../schema.ts';
+import { DATA_HOST, FROZEN_RELEASE_ID, releaseSegmentForKind } from '../release-tree.ts';
 import type { CorrectionRegisterLine } from 'deepepisteme/agora';
 
 /* The dataset is a plain graph; these are the parts this file reads. */
@@ -631,7 +632,7 @@ ${section('disputes', 'rec.section.disputes', disputes)}${(() => { const c = cor
 <h2>${tri('rec.section.cite')}</h2>
 <p class=cite>${esc(line)}</p>
 <p><a href="${esc(href(rec.id))}.json">${tri('rec.cite.json')}</a></p>
-</section>
+${(() => { const segment = releaseSegmentForKind(kind); return segment ? `<p><a href="${esc(`${DATA_HOST}/v1/${FROZEN_RELEASE_ID}/${segment}/${encodeURIComponent(rec.id)}.json`)}">${tri('rec.cite.release', { release: FROZEN_RELEASE_ID })}</a></p>\n` : ''; })()}</section>
 <section id=wrong>
 <h2>${tri('rec.section.wrong')}</h2>
 <p>${tri('rec.wrong.line')}</p>

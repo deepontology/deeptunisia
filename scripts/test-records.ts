@@ -25,6 +25,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KINDS, INDEXING } from './records/config.ts';
+import { DATA_HOST, FROZEN_RELEASE_ID, releaseSegmentForKind } from './release-tree.ts';
 import { translate } from '../src/lib/i18n.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -238,6 +239,44 @@ for (const kind of ['person', 'institution'] as const) {
 ok('every event page names its category in three languages', categoryLeaks.length === 0, categoryLeaks.length ? sample(categoryLeaks) : '');
 ok('every event page leads back to the Chronicle', chronicleMissing.length === 0, chronicleMissing.length ? sample(chronicleMissing) : '');
 ok('no person or institution page sends the reader to the Chronicle', chronicleStray.length === 0, chronicleStray.length ? sample(chronicleStray) : '');
+
+/* ---------------------------------------------------------------------------
+   The frozen release link
+   --------------------------------------------------------------------------- */
+
+{
+	const missingReleaseLink: string[] = [];
+	for (const kind of KINDS) {
+		const segment = releaseSegmentForKind(kind);
+		if (!segment) {
+			missingReleaseLink.push(`${kind}: no release segment`);
+			continue;
+		}
+		for (const row of rows[kind]) {
+			const url = `${DATA_HOST}/v1/${FROZEN_RELEASE_ID}/${segment}/${row.id}.json`;
+			if (!pages.get(row.id)?.includes(`href="${url}"`)) missingReleaseLink.push(`${kind}/${row.id}`);
+		}
+	}
+	ok(
+		`every page links its frozen release copy (${FROZEN_RELEASE_ID})`,
+		missingReleaseLink.length === 0,
+		missingReleaseLink.length ? sample(missingReleaseLink) : ''
+	);
+	const independence = pages.get('independence') ?? '';
+	ok(
+		'the independence page links the frozen events file',
+		independence.includes(`href="${DATA_HOST}/v1/${FROZEN_RELEASE_ID}/events/independence.json"`),
+		'events/independence.json link missing'
+	);
+	for (const locale of ['en', 'fr', 'ar'] as const) {
+		const text = translate(locale, 'rec.cite.release');
+		ok(
+			`rec.cite.release exists in ${locale} with the release placeholder`,
+			text !== 'rec.cite.release' && text.includes('{release}'),
+			text
+		);
+	}
+}
 
 /* ---------------------------------------------------------------------------
    The honesty rules

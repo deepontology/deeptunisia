@@ -35,6 +35,19 @@ import { previousHashesFromTree } from 'deepepisteme/publish';
 import { readExceptionRegister } from 'deepepisteme/ops';
 
 export const DATA_HOST = 'https://data.deeptunisia.org';
+
+/**
+ * The frozen release the record pages cite-link to. One constant, read by
+ * the builder (directory naming) and the page template (link target), so
+ * the two can never drift apart. Bump only when a new release is cut and
+ * hosted; published trees never move.
+ */
+export const FROZEN_RELEASE_ID = '2026.12';
+
+/** The release-tree segment for one engine kind, from the builder's own kind map. */
+export function releaseSegmentForKind(kind: string): string | undefined {
+	return DT_KINDS.find((s) => s.kind === kind)?.segment;
+}
 const SITE_HOST = 'https://deeptunisia.org';
 
 interface DtKind {

@@ -563,7 +563,7 @@
 												return check ? ` · ${checkPhrase(check, t)}` : '';
 											})()}`
 										: ''}
-									planDerived={r.id === 'subsidies_energy' || r.id === 'subsidies_food' || r.id === 'religious_affairs' || r.id === 'communication_technologies' || r.id === 'state_domains' || r.id === 'courts_oversight'}
+									planDerived={r.id === 'religious_affairs' || r.id === 'communication_technologies' || r.id === 'state_domains' || r.id === 'courts_oversight'}
 								/>
 							</div>
 						{/each}

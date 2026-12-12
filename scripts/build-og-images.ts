@@ -190,6 +190,48 @@ function buildBudgetSvg(): string {
   <text x="72" y="566" font-family="'JetBrains Mono', 'JetBrainsMono NF', 'Liberation Mono', monospace" font-size="17" fill="#ddb049">deeptunisia.org/research/citizen-budget</text>
 </svg>`;
 }
+/**
+ * The Fiscal Machine's card, in the citizen budget's manner: a field of
+ * squares in the cover's manner. The squares are decoration here and carry
+ * no count: the page prints the live figures, and a number in an image
+ * outlives the record it describes.
+ */
+function buildFiscalSvg(): string {
+	const cols = 16;
+	const rows = 19;
+	const cell = 25;
+	const sq = 16;
+	const x0 = 782;
+	const y0 = 62;
+	let squares = '';
+	for (let r = 0; r < rows; r++) {
+		const op = r % 3 === 0 ? 0.78 : r % 3 === 1 ? 0.46 : 0.18;
+		let band = '';
+		for (let c = 0; c < cols; c++) {
+			if ((c * 7 + r * 3) % 5 === 0) continue;
+			band += `<rect x="${x0 + c * cell}" y="${y0 + r * cell}" width="${sq}" height="${sq}"/>`;
+		}
+		squares += `<g fill="#f4f4f6" fill-opacity="${op}">${band}</g>`;
+	}
+	return `<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Fiscal Machine, a DeepTunisia investigation">
+  <rect width="1200" height="630" fill="#0d0b09"/>
+  ${squares}
+  <rect x="0" y="0" width="1200" height="5" fill="#c9a227" opacity="0.9"/>
+  <text x="72" y="104" font-family="'JetBrains Mono', 'JetBrainsMono NF', 'Liberation Mono', monospace" font-size="15" letter-spacing="2.4" fill="#c9a227">DEEPTUNISIA RESEARCH · PUBLIC FINANCE LEDGER</text>
+  <text font-family="'Liberation Serif', 'Noto Serif', serif" font-weight="700" font-size="92" fill="#f2f0eb" letter-spacing="1">
+    <tspan x="68" y="240">THE FISCAL</tspan>
+    <tspan x="68" y="342">MACHINE</tspan>
+  </text>
+  <text font-family="'Liberation Serif', 'Noto Serif', serif" font-size="26" fill="#a8a49c">
+    <tspan x="72" y="420">Tunisia's post-IMF budget, universal subsidies,</tspan>
+    <tspan x="72" y="458">and the domestic credit crunch, 2023-2027</tspan>
+  </text>
+  <rect x="72" y="520" width="56" height="2" fill="#c9a227"/>
+  <text x="72" y="566" font-family="'JetBrains Mono', 'JetBrainsMono NF', 'Liberation Mono', monospace" font-size="17" fill="#c9a227">deeptunisia.org/media/the-fiscal-machine</text>
+</svg>`;
+}
+
 async function renderIntroCard(outPath: string) {
 	await render(buildIntroSvg(), outPath);
 }
@@ -228,6 +270,8 @@ async function main() {
 	await renderIntroCard(join(OUT_DIR, 'introduction.png'));
 	// The citizen budget, a design-stage study with its own card.
 	await render(buildBudgetSvg(), join(OUT_DIR, 'citizen-budget.png'));
+	// The Fiscal Machine investigation, published on /media.
+	await render(buildFiscalSvg(), join(OUT_DIR, 'fiscal-machine.png'));
 }
 
 main().catch((e) => {

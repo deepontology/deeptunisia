@@ -1,0 +1,12 @@
+study,survey_vintage,denominator_type,metric,poorest_group,richest_group,ratio_or_summary,grade,notes
+IMF Policy Paper 2013,Studies to 2009,share_of_subsidy_pot,LMIC fuel subsidy capture (Q1 vs Q5),7.0%,43.0%,6.14x (2015 update 45% vs 7%),A,Cross-country benchmark
+UNICEF 2022 / Hodges 2019,EBCNV 2016,share_of_subsidy_pot,Tunisia energy subsidy share (D1 vs D10),6.1%,16.4%,2.69x,A,Primary source for >16% vs 6.1%
+UN-ESCWA 2022 Table 4.8,EBCNV 2015,share_of_subsidy_pot,Indirect subsidy share (D1 vs D10),5.00%,16.87%,3.37x (D1-3 19.09% vs D8-10 42.61%),A,Corrected from Sec 4.5 prose error 54%/13%
+World Bank 2016 Table 15,EBCNV 2010/2014,share_of_subsidy_pot,Residential energy subsidy share (Q1 vs Q5),14.9%,25.0%,1.68x (LPG+elec 93.7% of total),A,B40 captures 29% energy / 34% food
+World Bank 2016 Table 16,EBCNV 2010/2014,per_capita_tnd,Gasoline subsidy per capita (Q1 vs Q5),0.09 TND,18.18 TND,202x (diesel 38x; LPG 1.4x; elec 1.3x),A,202x on World Bank subsidy-benefit measure (EBCNV 2010/2014); distinct from UN-ESCWA 212x spending measure
+Unpublished 2026 working paper using EBCNV 2021 (Lafi draft),EBCNV 2021,share_of_subsidy_pot,Gasoline spending share (D1 vs D10),<2%,>32%,Poor (16.6%) get 2.6% gasoline & 21.0% semolina,C,"Grade C draft; cite as unpublished 2026 working paper using EBCNV 2021, not official release"
+UN-ESCWA 2022 Table 4.7,EBCNV 2015,share_of_household_income,Indirect subsidies as % of disposable income (D1 vs D10),16.47%,3.42%,4.82x larger share for D1 (avg 6.50%),A,Pro-poor welfare lifeline
+World Bank 2016 Table 17,EBCNV 2010/2014,share_of_household_income,Residential energy subsidies as % of spending (Q1 vs Q5),8.8%,2.4%,3.67x larger share for Q1 (avg 3.9%),A,LPG 4.8% + elec 4.0% in Q1
+CEQ WP 38 Jouini 2017,EBCNV 2010,share_of_household_income,Indirect subsidies as % of market income (D1 vs D10),23.6%,5.1%,4.63x larger share for D1,B,Direct transfers send 32.5% to Q1
+UNICEF 2019 & 2022,EBCNV 2016,poverty_impact_cost,Uncompensated energy cut poverty shock & cost per 1pp child poverty,+2.6 pp (-5.5% D1),-4.2% D9-D10,851 MD energy vs 670 MD food vs 519 MD PNAFN vs 251 MD child allowance,A,"Leaky bucket quantified; +2.6pp is a single static microsimulation (modelled, not observed)"
+UN-ESCWA 2022 Table 4.4,EBCNV 2015,per_capita_tnd_spending,Gasoline spending per capita (Q1 vs Q5),0.77 TND,163.22 TND,212x (diesel 38x),A,212x on UN-ESCWA gasoline-spending measure; distinct from World Bank 202x benefit measure
