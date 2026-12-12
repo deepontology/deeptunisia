@@ -959,3 +959,65 @@
   - mosaiquefm-zouari-2026-08-05
   - leconomiste-roi-salman-2025-12-10
   - aa-roi-salman-2025-12-11
+
+# Daily sweep 2026-12-11: approved contract
+- id: ctr-sncft-crrc-emu-2026
+  title_en: SNCFT orders five CRRC electric multiple-units for the Moknine-Mahdia line
+  title_fr: La SNCFT commande cinq rames électriques CRRC pour la ligne Moknine-Mahdia
+  title_ar: الشركة الوطنية للسكك الحديدية التونسية تقتني خمسة قطارات كهربائية من CRRC لخط موكنين-المهدية
+  institution: sncft
+  kind: procurement
+  procurement:
+    mechanism: international-open-tender
+    advertised: 2025-06-24
+  award:
+    value: "38200000"
+    currency: EUR
+    year: 2026
+  financing:
+    type: multilateral-loan
+    lender: ebrd
+  status: signed
+  start: 2026-06-30
+  location:
+    - gov-sousse
+    - gov-monastir
+    - gov-mahdia
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Business News and Gnet News (30 June 2026), reporting the signing ceremony, for the parties, signatories, EUR 38.2 million value and two-year first delivery; Railway Gazette International (29 July 2026) for the EUR 38.2 million order value, the five-EMU scope, metre gauge and 25 kV 50 Hz; the SNCFT communiqué of 9 December 2026 as relayed by Business News, Nessma TV and L'Economiste Maghrébin for the delivery batches from July 2028.
+  reasoning: Graded B because the signing, parties, unit count and value are carried by several credible outlets and an independent trade journal, and the SNCFT communiqué of 9 December restates the order and the delivery window. It does not reach A because no contract text, JORT notice or EBRD contract-award notice was read; the EUR 38.2 million is the figure the outlets report, not a value read from a contract.
+  falsifiable_by: The signed contract, the EBRD PP2 goods contract-award notice, or a JORT/SNCFT publication giving the contract value and terms would confirm or correct the record; a different supplier, unit count, value or delivery schedule would refute the corresponding claim.
+  disputes:
+    - claim: The counterparty is China State Railway Group.
+      held_by: Webdo (30 June 2026)
+      source: webdo-sncft-crrc-contract-2026-06-30
+      assessment: Business News, Gnet News, L'Economiste Maghrébin, the 9 December SNCFT communiqué relay and Railway Gazette all name CRRC Nanjing Puzhen; Webdo's name is not adopted. China State Railway Group is a different state group from CRRC.
+      status: rejected
+    - claim: The electrified section is Moknine-Mahdia, M'saken-Mahdia, or Sousse Bab Jedid-Moknine depending on the account.
+      held_by: Business News, Gnet News, Railway Gazette and Hassen Miadi
+      source: gnet-sncft-crrc-contract-2026-06-30
+      assessment: The order is consistently tied to the Moknine-Mahdia electrification in the signing-day accounts and Railway Gazette; Gnet writes M'saken-Mahdia, and Miadi puts the doubling on Sousse Bab Jedid-Moknine with new signalling to Mahdia. The contract alignment will settle it; the record does not pick one.
+      status: open
+  notes:
+    - 'Counterparty: CRRC Nanjing Puzhen Co. Ltd, the Nanjing subsidiary of China Railway Rolling Stock Corporation (CRRC). It has no institution or company record in the graph, so `winner` is left unset rather than pointing at a missing id; no legal-form, capital or registry data was sourced, so no company candidate is proposed. Webdo names the counterparty "China State Railway Group"; that variant is recorded in `disputes` and not adopted.'
+    - Signed on 30 June 2026 at a ceremony by SNCFT PDG Chakib Rekik and CRRC Nanjing Puzhen international affairs director-general Hu Tuanjie, in the presence of the Ministry of Economy and Planning and EBRD representatives (Business News, Gnet News). Neither man has a person record. The canonical SNCFT PDG position (p-soe-sncft-taoufik-boufaied, from 10 January 2022) names Taoufik Boufaied and does not cover Rekik; this pass does not change the position layer. L'Economiste Maghrébin spells the PDG "Chakib Rguig" and Webdo "Hu Tuanji".
+    - Five electric multiple-units for EUR 38.2 million, for the metre-gauge Sahel suburban line between Moknine and Mahdia, electrified at 25 kV 50 Hz (Railway Gazette). First batch due within two years of signature, i.e. by 30 June 2028; SNCFT's 9 December communiqué and Miadi's 11 December interview give deliveries in batches from July 2028, and African Manager/Tuniscope put the last batch in November 2028. The order is rolling stock only; the track, signalling and electrification works are separate.
+    - 'Financed by the EBRD under the SNCFT Network Upgrade project (EBRD project 49086): a EUR 160 million loan plus EUR 25 million client contribution, total EUR 180 million, per the EBRD general procurement notice of 27 May 2021 and the 2017 EBRD release. The EMUs were procured as PP2 Goods ("Purchase of EMUs for Line 22 (Sousse-Mahdia)"), open tender single stage, published 24 June 2025 and closing 17 October 2025 (ECEPP 38316050). The 2017 release and the 2021 notice said six EMUs; the 2026 order is five. No contract-award notice or signed contract was retrieved.'
+    - "The 11 December Radio Nationale interview adds operating claims that are not contract terms: daily Sahel services rising from 34 to 60; the track doubled over 25 km between Sousse Bab Jedid and Moknine; new signalling over the whole Sousse Bab Jedid-Mahdia route; works estimated at 24 months. These are attributed to Hassen Miadi, SNCFT communications director, who has no person record."
+    - No contract text, JORT notice, SNCFT page for the signing or EBRD award notice was found. The 9 December SNCFT communiqué is known through press relays (Business News, Nessma TV, L'Economiste Maghrébin), not read at source; the record is left at `needs-primary-source`.
+  sources:
+    - bn-sncft-crrc-contract-2026-06-30
+    - gnet-sncft-crrc-contract-2026-06-30
+    - lecm-sncft-crrc-contract-2026-06-30
+    - webdo-sncft-crrc-contract-2026-06-30
+    - railwaygazette-crrc-tunis-2026-07-29
+    - bn-sncft-communique-2026-12-09
+    - nessma-sncft-programme-2026-12-09
+    - lecm-sncft-arrival-2026-12-11
+    - am-sncft-five-trains-2026-12-11
+    - tuniscope-sncft-five-trains-2026-12-11
+    - sncft-ecepp-pp2-goods-2025-06-24
+    - sncft-ecepp-network-upgrade-gpn-2021-05-27
+    - ebrd-sncft-modernisation-2017-12-21
