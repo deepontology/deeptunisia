@@ -922,8 +922,7 @@
 		padding-top: 0.9rem;
 		border-top: 1px solid var(--border-subtle);
 	}
-	.toc-files a,
-	.mobile-files a {
+	.toc-files a {
 		font-family: var(--font-mono);
 		font-size: 0.69rem;
 		padding: 0.25rem 0.5rem;
@@ -932,13 +931,11 @@
 		color: var(--text-muted);
 		text-decoration: none;
 	}
-	.toc-files a:hover,
-	.mobile-files a:hover {
+	.toc-files a:hover {
 		border-color: var(--accent);
 		color: var(--text);
 	}
-	.toc-files a.accent,
-	.mobile-files a.accent {
+	.toc-files a.accent {
 		border-color: var(--accent);
 		color: var(--accent);
 	}
@@ -1220,7 +1217,6 @@
 		color: var(--text);
 		margin-bottom: 0.75rem;
 	}
-	.fig-head-row .fig-cap-top { margin-bottom: 0; }
 	.fig-note {
 		margin-top: 0.85rem;
 		font-size: 0.78rem;
