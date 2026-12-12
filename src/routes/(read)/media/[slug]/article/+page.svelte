@@ -23,7 +23,10 @@
 		author: { '@type': 'Organization', name: 'DeepTunisia' },
 		publisher: { '@type': 'Organization', name: 'DeepTunisia' },
 		mainEntityOfPage: `https://deeptunisia.org/media/${investigation.slug}/article`,
-		image: 'https://deeptunisia.org/og/default.png',
+		image:
+			investigation.slug === 'the-fiscal-machine'
+				? 'https://deeptunisia.org/og/fiscal-machine.png'
+				: 'https://deeptunisia.org/og/default.png',
 		keywords: (investigation.meta.tags ?? []).join(', ')
 	});
 	const articleLdJson = $derived(JSON.stringify(articleLd).replace(/</g, '\\u003c'));
