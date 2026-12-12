@@ -1,0 +1,530 @@
+# daily-2026-12-11: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-10T14:01:08Z (the newest feed item of the 2026-12-10
+#   run) to 2026-12-11T11:31:17Z (the newest item after this run's `npm run
+#   feed` in full mode). 37 items were screened: African Manager 21, Kapitalis
+#   14, Nawaat 2. The 2026-12-10 batch was merged (#192, de9751f) and deployed,
+#   so canonical was 303 events, 3,378 sources and cutoff 2026-12-10; its five
+#   events are not repeated here. The approved batch adds four events and one
+#   contract and moves the cutoff to 2026-12-11 for the JORT 118 publication.
+# Sources used: `npm run feed` in full mode at 2026-12-11 15:0x local, exit 0,
+#   1,200 items at the cap, +15 new (Nawaat 1, Kapitalis 7, Inkyfada 7), 15 aged
+#   out, 435 KB, languages fr 1,179, ar 16, en 5. African Manager and Al Jazeera
+#   were skipped because robots.txt was unreachable. The African Manager feed
+#   therefore stops at 05:45Z; its homepage was read manually for later items.
+# Research fanned out to three children with the dt-research brief, one narrow
+#   topic each: senegal, plf-jort, sncft. At most 4 live. Their findings are
+#   folded below. The PLF event was added after the owner's gate 1 approval,
+#   from the JORT 118 text and the Tunisie Numérique FR/AR/EN reports.
+# Cutoff: time.cutoff moves to 2026-12-11. The Senegal action plan, the
+#   Abdallah death and the SNCFT contract are dated on or before 10 December;
+#   the 2027 finance law was promulgated on 10 December and published in JORT
+#   118 on 11 December.
+# Gate note: `npm run data` exits 0 after the 0143 source-exception burn-down.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: tap-tunisie-senegal-plan-action-2026-12-10
+    title: "Tunisie/ Sénégal : Signature d'un plan d'action pour 2027 afin de dynamiser les échanges commerciaux"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-10"
+    url: https://www.tap.info.tn/fr/Portail-Economie/20899807-tunisie-s%C3%A9n%C3%A9gal
+    tier: 2
+    lang: fr
+    excerpt: La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action conjoint pour l'année 2027 visant à renforcer la coopération économique et commerciale et à faciliter l'accès des produits et services tunisiens au marché sénégalais.
+    note: State news agency. The page returned a transport error to every automated request in this run. Its headline and lede were confirmed from the search index, and its full text was read through WebManagerCenter's "WMC avec TAP" syndication and Nessma's TAP-bylined English translation. It dates the signature to Thursday and places it in Tunis; it says the ceremony took place "sous la présidence de" the two ministers, not that they signed. It gives no instrument number, text or JORT reference.
+  - id: wmc-tunisie-senegal-plan-action-2026-12-11
+    title: "Tunisie-Sénégal : un plan d'action 2027 pour renforcer les échanges commerciaux"
+    publisher: WebManagerCenter
+    date: "2026-12-11"
+    url: https://www.webmanagercenter.com/2026/12/11/579069/tunisie-senegal-un-plan-daction-2027-pour-renforcer-les-echanges-commerciaux
+    tier: 3
+    lang: fr
+    excerpt: La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action conjoint pour l'année 2027 visant à renforcer la coopération économique et commerciale et à faciliter l'accès des produits et services tunisiens au marché sénégalais.
+    note: "Byline \"WMC avec TAP\", read in full. Reproduces the TAP text and adds details from the ceremony: the digital platform launched in 2026 with the Senegalese agency under the AfCFTA, its operation in 2027 with electronic invoicing and shipping procedures, the study of extending the Misrata-Sfax maritime line to the Gulf of Guinea, Abid's four priorities and his trade figures. The added detail is not separately attributed, so it is treated as WMC's account built on TAP."
+  - id: africanmanager-tunisie-senegal-plan-action-2026-12-10
+    title: "Tunisie-Sénégal : Plan d'action pour dynamiser le commerce"
+    publisher: African Manager
+    date: "2026-12-10"
+    url: https://africanmanager.com/tunisie-senegal-signature-dun-plan-daction-pour-2027-afin-de-dynamiser-les-echanges-commerciaux/
+    tier: 3
+    lang: fr
+    excerpt: La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action conjoint pour l'année 2027 visant à renforcer la coopération économique et commerciale et à faciliter l'accès des produits et services tunisiens au marché sénégalais, et ce, à travers le développement des échanges commerciaux, la connectivité maritime, la numérisation ainsi que le soutien aux partenariats industriels et d'investissement.
+    note: Read in full, published at 16:32. It places the ceremony in the "Matinales de l'Export" on the second day of the fourth Rencontres d'Affaires Tuniso-Africaines (9-10 December), names the two ministers as presiding and Niger's agriculture minister Bilali Elhadj Gambobo as present, and reports Mourad Ben Hassine on the October 2026 CEPEX convention. It describes the signing as chaired, not as signed by the two ministers, and publishes no text.
+  - id: apa-tunis-senegal-plan-action-2026-12-10
+    title: Tunis et Dakar concluent un plan d'action commercial pour 2027
+    publisher: Agence de Presse Africaine (APA)
+    date: "2026-12-10"
+    url: https://fr.apanews.net/politique/tunis-et-dakar-concluent-un-plan-daction-commercial-pour-2027
+    tier: 3
+    lang: fr
+    excerpt: La Tunisie et le Sénégal ont signé jeudi à Tunis un plan d'action pour 2027 destiné à renforcer leurs échanges commerciaux et à développer les partenariats économiques entre les deux pays, notamment dans les secteurs industriel, maritime et numérique.
+    note: Byline "APA-Tunis", published at 22:02, read in full. It is the clearest agency account that the two ministers signed the plan ("L'accord a été signé par le ministre tunisien ... et son homologue sénégalais"), not merely that they chaired the ceremony. It adds the Niger minister and the October CEPEX convention. Its wording otherwise follows the TAP account closely, so it corroborates the signing rather than adding an independent witness to every detail.
+  - id: diwanfm-tunisie-senegal-plan-action-2026-12-10
+    title: "وزير التجارة: السوق السنغالية لا تزال توفر فرصا تصديرية تونسية غير مستغلة بالشكل الكافي"
+    publisher: Diwan FM
+    date: "2026-12-10"
+    url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%3A-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D8%AA%D9%88%D9%81%D8%B1-%D9%81%D8%B1%D8%B5%D8%A7-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%BA%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D9%83%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: أكد وزير التجارة وتنمية الصادرات، سمير عبيد، خلال التوقيع على خطة عمل ثلاثية لسنة 2027 بين تونس والسنغال على هامش الدورة الرابعة للقاءات الأعمال التونسية الإفريقية، التي ينظمها مركز النهوض بالصادرات يومي 9 و10 ديسمبر الجاري، أن العلاقات الاقتصادية بين تونس والسنغال تزخر بفرص لا تزال في حاجة إلى التجسيد.
+    note: Read in full, published at 16:37 and ending "(وات)", i.e. TAP. A syndication, not an independent witness. Its Arabic wording is the source of the "ثلاثية" description of the plan; Nessma's English TAP translation renders that as "three-year". It repeats Abid's figures on the Senegalese market.
+  - id: assabah-tabm-2026-12-10
+    title: "الدورة الرابعة للقاءات الأعمال التونسية الإفريقية.. وزير التجارة: التكامل والإنتاج ركيزتان لمستقبل الاقتصاد الإفريقي"
+    publisher: Assabah News
+    date: "2026-12-10"
+    url: https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1127674-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D9%86
+    tier: 3
+    lang: ar
+    excerpt: ويتضمن برنامج اليوم الثاني من التظاهرة تخصيص فعاليات للاحتفاء بالسنغال بوصفها ضيف شرف، من خلال تنظيم «صباحية التصدير» الموجهة إلى السوق السنغالية، بحضور وزيري التجارة التونسي والسنغالي، على أن يتم خلالها توقيع خطة العمل المشتركة.
+    note: Read in full, published at 16:12 on 10 December. Independent Tunisian daily. Its report on the first day of TABM announces the signing as the programme of the second day; it therefore corroborates that the ceremony was scheduled with both ministers, not that the signature had already happened when the piece was published. It gives the venue as the Regency hotel in Gammarth and quotes Ben Hassine on a future South Africa agreement and executive action plans with Guinea and Senegal.
+  - id: nessma-en-tunisie-senegal-plan-action-2026-12-10
+    title: Tunisia and Senegal sign action plan at business forum
+    publisher: Nessma TV (English), byline TAP
+    date: "2026-12-10"
+    url: https://www.nessma.tv/en/tunisia/actu/tunisia-and-senegal-sign-action-plan-at-business-forum/609000
+    tier: 3
+    lang: en
+    excerpt: Tunisia and Senegal signed a three-year action plan for 2027 on Thursday, December 10, 2026, aimed at boosting economic and trade cooperation and facilitating access for Tunisian goods and services to the Senegalese market.
+    note: TAP-bylined English translation, timestamped 15:08, read in full. It renders the Arabic "ثلاثية" as "three-year"; its account otherwise follows the French TAP. It transliterates the Niger minister as "Balla Haji Gambooupo", where the French TAP and African Manager give "Bilali Elhadj Gambobo". Not an independent witness.
+  - id: africanmanager-cepex-asepex-protocole-2026-10-30
+    title: "Tunisie- Sénégal : Protocole d'accord pour l'accès aux marchés"
+    publisher: African Manager
+    date: "2026-10-30"
+    url: https://africanmanager.com/tunisie-senegal-signature-dun-nouveau-protocole-daccord-entre-le-cepex-et-lasepex
+    tier: 3
+    lang: fr
+    excerpt: Le Centre de Promotion des Exportations (CEPEX) et l'Agence Sénégalaise de Promotion des Exportations (ASEPEX) ont signé, jeudi, à Tunis, un nouveau protocole d'accord visant à consolider leur coopération et à dynamiser les échanges commerciaux entre la Tunisie et le Sénégal, a annoncé le CEPEX, dans un communiqué, publié vendredi.
+    note: 'Read in full. Establishes the October instrument as a CEPEX-ASEPEX protocol, not the 2027 plan: a first protocol of 18 December 2018, an annex of 2 July 2024, the new protocol for six years with tacit renewal, a triennial action plan with annual programming, focal points and a technical committee. It says the signature took place in the margins of a Tunisia-Senegal partnership meeting held during an official visit by a Senegalese delegation led by the secretary-general of the Senegalese industry and commerce ministry. The 10 December article refers to this instrument as "la convention signée en octobre 2026" and adds that it was signed in the presence of agriculture minister Cheikh Oumar Ba during SIAT; the 30 October account and Africa Supply Chain do not name Ba.'
+  - id: africasupplychain-cepex-asepex-2026-10-30
+    title: "Sénégal : l'ASEPEX signe un accord avec le CEPEX tunisien pour développer les échanges commerciaux"
+    publisher: Africa Supply Chain
+    date: "2026-10-30"
+    url: https://africasupplychain.net/senegal-lasepex-signe-un-accord-avec-le-cepex-tunisien-pour-developper-les-echanges-commerciaux
+    tier: 4
+    lang: fr
+    excerpt: La signature est intervenue le jeudi 29 octobre 2026 à la Maison de l'Exportateur, à Tunis, en marge d'une rencontre de partenariat tuniso-sénégalais organisée lors de la visite officielle d'une délégation sénégalaise.
+    note: "Read in full, published at 11:08. Gives the exact date and venue of the October protocol and names its signatories: Mourad Ben Hassine for CEPEX and Amadou Diallo, director-general of ASEPEX. A single trade-press outlet, used only for the date, venue and signatories that the African Manager reference does not give."
+  - id: africasupplychain-tunisie-senegal-plan-action-2026-12-11
+    title: La Tunisie et Sénégal signent un plan d'action commercial pour 2027
+    publisher: Africa Supply Chain
+    date: "2026-12-11"
+    url: https://africasupplychain.net/la-tunisie-et-senegal-signent-un-plan-daction-commercial-pour-2027/
+    tier: 4
+    lang: fr
+    excerpt: La Tunisie et le Sénégal ont signé, le 10 décembre 2026 à Tunis, un plan d'action commercial pour 2027 visant à développer leurs échanges et leurs partenariats économiques. [...] Signé par les ministres tunisien du Commerce et du Développement des exportations, Samir Abid, et sénégalais de l'Industrie et du Commerce, Serigne Guèye Diop.
+    note: Read in full, published at 10:59 on 11 December. A trade-press account, likely built on TAP and the ministry's figures. It explicitly states that the two ministers signed the plan and lists the markets the proposed maritime extension could serve as Senegal, Côte d'Ivoire, Guinea, Benin and Cameroon. It adds that more than 50 Tunisian firms "seraient" already established in Senegal, an unsourced conditional claim; that count is not used in the event record.
+  - id: am-sncft-five-trains-2026-12-11
+    title: La SNCFT commande 5 nouveaux trains chinois
+    publisher: African Manager
+    date: "2026-12-11"
+    url: https://africanmanager.com/la-sncft-commande-5-nouveaux-trains-chinois/
+    tier: 3
+    lang: fr
+    excerpt: Dans une déclaration à la Radio nationale, Miadi a précisé qu'un contrat a été signé le 30 juin 2026 avec une entreprise chinoise spécialisée dans la construction ferroviaire, portant sur l'acquisition de 5 trains pour la ligne du Sahel, qui relie les gouvernorats de Sousse, Monastir et Mahdia.
+    note: The seed, read in full. It attributes the account to Hassen Miadi, SNCFT communications director, in a Radio Nationale interview, and gives the 34-to-60 daily service increase, the 25 km Sousse Bab Jedid-Moknine doubling, new signalling over the whole Sousse Bab Jedid-Mahdia route, 24-month works, and the 7 December line 6 tender (~235 km, 18 months). It names no Chinese company and no contract value.
+  - id: tuniscope-sncft-five-trains-2026-12-11
+    title: "Métro du Sahel : nouvelles rames, doublement de la voie et modernisation du réseau"
+    publisher: Tuniscope
+    date: "2026-12-11"
+    url: https://www.tuniscope.com/article/446610/actualites/societe/train-160511
+    tier: 4
+    lang: fr
+    excerpt: Lors de son intervention téléphonique, vendredi 11 décembre 2026, dans l'émission « Yaoum Saïd » sur les ondes de la Radio nationale, il a précisé que ce projet vise à augmenter le nombre de dessertes quotidiennes sur la ligne du Sahel, qui passera de 34 à 60 trajets par jour.
+    note: "The same interview, fuller than African Manager: it names Hassen Miaadi (spelled Miadi elsewhere), gives the programme and date, the 34-to-60 service target, the 25 km Sousse Bab Jdid-Moknine doubling, signalling over the whole Sousse Bab Jdid-Mahdia route, 24-month works, and the line 6 tender (~235 km, 18 months). It names no Chinese company and no value."
+  - id: bn-sncft-crrc-contract-2026-06-30
+    title: La SNCFT investit 38,2 millions d'euros dans cinq trains électriques pour la ligne Moknine-Mahdia
+    publisher: Business News
+    date: "2026-06-30"
+    url: https://businessnews.com.tn/2026/06/30/la-sncft-investit-382-millions-deuros-dans-cinq-trains-electriques-pour-la-ligne-moknine-mahdia/1408328/
+    tier: 3
+    lang: fr
+    excerpt: Elle a signé, mardi 30 juin 2026, un contrat avec le constructeur chinois CRRC Nanjing Puzhen Co. Ltd. portant sur l'acquisition de cinq trains électriques à unités multiples (Electrical Multiple Units – EMU), destinés à la ligne reliant Moknine à Mahdia.
+    note: Signing-day report, read in full. It names the signatories (SNCFT PDG Chakib Rekik and CRRC Nanjing Puzhen international affairs director-general Hu Tuanjie), the EUR 38.2 million value, the EBRD financing, the presence of the Ministry of Economy and of EBRD representatives, and first delivery within two years of signature.
+  - id: gnet-sncft-crrc-contract-2026-06-30
+    title: "SNCFT : signature d'un contrat avec un groupe chinois pour l'acquisition de cinq rames électriques"
+    publisher: Gnet News
+    date: "2026-06-30"
+    url: https://news.gnet.tn/sncft-signature-dun-contrat-avec-un-groupe-chinois-pour-lacquisition-de-cinq-rames-electriques/
+    tier: 4
+    lang: fr
+    excerpt: L'accord a été paraphé par Chakib Rekik, président-directeur général de la SNCFT, et Hu Tuanjie, directeur général des affaires internationales au sein de la société chinoise China Railway Rolling Stock Corporation (CRRC) Nanjing Puzhen Co. Ltd. D'une valeur globale de 38,2 millions d'euros, cet investissement prévoit la livraison d'un premier lot dans un délai de deux ans à compter de la signature du contrat.
+    note: Signing-day report. It names the project as the doubling and electrification of the line "reliant M'saken à Mahdia", the M'saken variant of the section name, and says the project is financed by the EBRD. It gives the same value and first-lot schedule as Business News.
+  - id: lecm-sncft-crrc-contract-2026-06-30
+    title: La Tunisie commande cinq trains électriques auprès de la Chine
+    publisher: L'Economiste Maghrébin
+    date: "2026-06-30"
+    url: https://www.leconomistemaghrebin.com/2026/06/30/la-tunisie-commande-cinq-trains-electriques/
+    tier: 3
+    lang: fr
+    excerpt: D'un montant global de 38,2 millions d'euros, cet investissement s'inscrit dans le cadre du projet de doublement et d'électrification de la ligne ferroviaire reliant Moknine à Mahdia. Le projet est financé par la Banque européenne pour la reconstruction et le développement (BERD).
+    note: Signing-day report. It spells the SNCFT PDG "Chakib Rguig" (a variant of Rekik/Rqiq), does not name CRRC, and says the first delivery is expected within two years of signature.
+  - id: webdo-sncft-crrc-contract-2026-06-30
+    title: La SNCFT investit 38,2 millions d'euros dans cinq nouveaux trains électriques
+    publisher: Webdo
+    date: "2026-06-30"
+    url: https://www.webdo.tn/fr/actualite/national/la-sncft-investit-382-millions-deuros-dans-cinq-nouveaux-trains-electriques/400445/
+    tier: 4
+    lang: fr
+    excerpt: Le contrat a été paraphé par le président-directeur général de la SNCFT, Chakib Rekik, et le directeur général des affaires internationales du groupe public chinois China State Railway Group, Hu Tuanji, en présence de représentants du ministère de l'Économie et de la Planification ainsi que de la Banque européenne pour la reconstruction et le développement (BERD), qui finance le projet.
+    note: Signing-day report. It names the counterparty "China State Railway Group", not CRRC Nanjing Puzhen; it is cited to record that variant, not as authority for the counterparty. It gives the EUR 38.2 million value and the Moknine-Mahdia line.
+  - id: railwaygazette-crrc-tunis-2026-07-29
+    title: "Take the train to Carthage: CRRC awarded two Tunis EMU contracts"
+    publisher: Railway Gazette International
+    date: "2026-07-29"
+    url: https://www.railwaygazette.com/tunisia/2026/07/29/take-the-train-to-carthage-crrc-awarded-two-tunis-emu-contracts/
+    tier: 4
+    lang: en
+    excerpt: A separate €38.2m order placed by SNCFT June 30 covers five EMUs for the Moknine – Mahdia section of the metre gauge Sahel suburban railway, which is electrified at 25 kV 50 Hz.
+    note: Independent trade-press confirmation of the value, unit count, gauge and traction voltage, published a month after the signing. It also reports that the first trainset is due within two years of contract signing and that the infrastructure modernisation is financed by the EBRD.
+  - id: bn-sncft-communique-2026-12-09
+    title: La SNCFT annonce deux chantiers de modernisation du réseau ferroviaire, à réaliser à partir de 2027
+    publisher: Business News
+    date: "2026-12-09"
+    url: https://businessnews.com.tn/2026/12/09/la-sncft-annonce-deux-chantiers-de-modernisation-du-reseau-ferroviaire-a-realiser-a-partir-de-2027/1433110/
+    tier: 3
+    lang: fr
+    excerpt: Le contrat d'achat de ces rames a été signé le 30 juin 2026 entre la SNCFT et le constructeur chinois CRRC Nanjing Puzhen. Leur livraison est prévue progressivement à partir de juillet 2028.
+    note: "Read in full. It relays the SNCFT communiqué published on Wednesday 9 December 2026: the 7 December international tender is for supervision and control of the line 6 works, the works dossier is due late December 2026 or early January 2027, the Moknine-Mahdia doubling and electrification works tender is due in 2027, and five EMUs are to be delivered from July 2028. This is the source that names CRRC in the December communiqué."
+  - id: nessma-sncft-programme-2026-12-09
+    title: SNCFT unveils line development program
+    publisher: Nessma TV
+    date: "2026-12-09"
+    url: https://www.nessma.tv/en/tunisia/actu/sncft-unveils-line-development-program/608756
+    tier: 4
+    lang: en
+    excerpt: The company stated that the contract to purchase these trains was signed on June 30, 2026, between the Tunisian National Railways Company and the Chinese railway construction company.
+    note: English relay of the same SNCFT communiqué. It gives the line 6 section as "Jebel Jelloud to El Krib", a variant of Kalaat Khasba, and the EMU delivery as batches starting in July 2028. It does not name CRRC or a value.
+  - id: lecm-sncft-arrival-2026-12-11
+    title: La SNCFT prépare l'arrivée de cinq nouveaux trains électriques
+    publisher: L'Economiste Maghrébin
+    date: "2026-12-11"
+    url: https://www.leconomistemaghrebin.com/2026/12/11/la-sncft-prepare-larrivee-de-cinq-nouveaux-trains-electriques/
+    tier: 3
+    lang: fr
+    excerpt: La SNCFT avait signé, le 30 juin 2026, un contrat d'acquisition de ces trains avec un constructeur chinois spécialisé dans la fabrication de matériel ferroviaire.
+    note: Read in full. It relays the 9 December communiqué, puts delivery from July 2028, and describes the 7 December line 6 notice as supervision and control services, with the works tender due late December 2026 or early January 2027. It does not name CRRC or a value.
+  - id: sncft-ecepp-pp2-goods-2025-06-24
+    title: "Tunisia: PP2 Goods, Purchase of EMUs for Line 22 (Sousse-Mahdia)"
+    publisher: EBRD Client E-Procurement Portal (ECEPP), client SNCFT
+    date: "2025-06-24"
+    url: https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=38316171
+    tier: 2
+    lang: en
+    excerpt: "Procurement Exercise Description: Purchase of EMUs for Line 22 (Sousse-Madhia). Type of Procurement: Goods. Procurement Method: Open Tender Single Stage. Publication Date: 24/06/2025 16:47. Closing Date: 17/10/2025 16:00."
+    note: The procurement notice for the EMU purchase, ECEPP ID 38316050 under EBRD project 49086 "SNCFT NETWORK UPGRADE". It establishes the open-tender mechanism and the 2025 advertising and closing dates; it gives no contract value and no supplier. Read on 11 December 2026.
+  - id: sncft-ecepp-line6-supervision-2026-12-07
+    title: "Tunisia: PP3A Construction supervision Line 6"
+    publisher: EBRD Client E-Procurement Portal (ECEPP), client SNCFT
+    date: "2026-12-07"
+    url: https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=44778208
+    tier: 2
+    lang: en
+    excerpt: "Procurement Exercise Name: PP3A Construction supervision Line 6. Procurement Exercise Description: Construction supervision Line 6. Type of Procurement: Consultancy. Procurement Method: Open Tender Single - Two Envelope. Notice Type: Invitation For Tenders Single. Publication Date: 07/12/2026 06:22. Closing Date: 05/02/2027 15:00."
+    note: The tender notice itself, ECEPP ID 44778084 under EBRD project 49086, read in full. It is financed from the EBRD loan, is open to firms from any country, and its dossier and submissions are French-only. The client contact is Hatem Hannachi at SNCFT. It is for supervision and control, not for the works.
+  - id: sncft-ecepp-network-upgrade-gpn-2021-05-27
+    title: "Tunisia: SNCFT NETWORK UPGRADE, General Procurement Notice"
+    publisher: EBRD Client E-Procurement Portal (ECEPP), client SNCFT
+    date: "2021-05-27"
+    url: https://ecepp.ebrd.com/delta/viewNotice.html?locale=fr&displayNoticeId=8528671
+    tier: 2
+    lang: en
+    excerpt: "EBRD Loan EUR 160 million and Client fund EUR 25 million. The loan proceeds will be directed towards: (i) track renewal and realignment of the existing Tunis-Kasserine railway line; and (ii) doubling and electrifying the Moknine-Mahdia section of the electrified Sahel Suburb railway line and the purchase of 6 Electric Multiple Units (EMUs). Estimated Total Project Value 180,000,000.00 EUR."
+    note: The general procurement notice for EBRD project 49086, read in full. It fixes the loan and project envelope and records the original six-EMU scope, against the five actually ordered in 2026. The notice is in French on the locale=fr URL but its project data is the English record.
+  - id: ebrd-sncft-modernisation-2017-12-21
+    title: EBRD supports Tunisian railway modernisation
+    publisher: European Bank for Reconstruction and Development
+    date: "2017-12-21"
+    url: https://www.ebrd.com/home/news-and-events/news/2017/ebrd-supports-tunisian-railway-modernisation.html
+    tier: 2
+    lang: en
+    excerpt: The Suburban Southern coastal (Sahel) rail line between the towns of Moknine and Mahdia will be doubled and electrified, and the purchase of six modern electric trains will contribute to energy savings and reduction of carbon emissions by 14,000 tonnes each year.
+    note: The bank's own release on the EUR 160 million loan, read in full. It is the primary record for the financing line into which the 2026 EMU order falls and for the original six-train plan; it gives no 2026 contract terms.
+  - id: kapitalis-abdelwahab-abdallah-death-2026-12-10
+    title: Tunisie | Décès de l'ancien ministre Abdelwaheb Abdallah
+    publisher: Kapitalis
+    date: "2026-12-10"
+    url: https://kapitalis.com/tunisie/2026/12/10/tunisie-deces-de-lancien-ministre-abdelwaheb-abdallah/
+    tier: 3
+    lang: fr
+    excerpt: L'ancien ministre Abdelwaheb Abdallah s'est éteint ce jeudi 10 décembre 2026 à 86 ans. Proche collaborateur de Zine El Abidine Ben Ali, il a occupé plusieurs postes clés dans l'appareil d'État tunisien durant des décennies.
+    note: Published 10 December 2026. It records the embassy in London (1988-1990), the presidency as minister-counsellor and spokesman until 2003, the foreign ministry until 2005, then the return to Carthage as political adviser until Ben Ali's departure, and about 18 months in prison after 14 January 2011 over the management of the national television establishment.
+  - id: africanmanager-abdelwahab-abdallah-death-2026-12-10
+    title: Abdelwaheb Abdallah ancien MAE tunisien est décédé
+    publisher: African Manager
+    date: "2026-12-10"
+    url: https://africanmanager.com/deces-dabdelwaheb-abdallah-ancien-ministre-des-affaires-etrangeres/
+    tier: 3
+    lang: fr
+    excerpt: L'ancien ministre des Affaires étrangères, Abdelwaheb Abdallah, est décédé, jeudi, à l'âge de 86 ans. Le ministre des Affaires étrangères, de la Migration et des Tunisiens à l'étranger, Mohamed Ali Nafti, a présenté, dans un communiqué de condoléances, ses condoléances et sa compassion à la famille du défunt.
+    note: Published 10 December 2026 at 21:35Z. It dates the foreign ministry from 17 August 2005 to 14 January 2010, the London embassy to 1988-1990, and carries Nafti's condolence communique on the ministry's Facebook page.
+  - id: kapitalis-zenzri-journees-entreprise-2026-12-11
+    title: Journées de l'Entreprise | Le gouvernement promet d'accélérer l'investissement
+    publisher: Kapitalis
+    date: "2026-12-11"
+    url: https://kapitalis.com/tunisie/2026/12/11/journees-de-lentreprise-le-gouvernement-promet-daccelerer-linvestissement/
+    tier: 3
+    lang: fr
+    excerpt: "À l'ouverture de la 40e édition des Journées de l'Entreprise, vendredi 11 décembre à Sousse, la cheffe du gouvernement a fixé les ambitions économiques pour 2027 : une croissance de 3,1% et un taux d'investissement de 16,4% du PIB."
+    note: Published 11 December 2026. The speech announces growth of 3.1 per cent in 2027 against 2.2 per cent over the first nine months of 2026, investment at 16.4 per cent of GDP against 15.5 per cent, the completion of RNE digitisation, a revision of the investment code and incentives, a deep-water port at Enfidha in the 2026-2030 plan, a 35 per cent renewable electricity share by 2030, and a unified project-monitoring platform. No instrument was signed.
+  - id: africanmanager-port-enfidha-zenzri-2026-12-11
+    title: "Port d'Enfidha : le gouvernement accélère pour 2026-2030"
+    publisher: African Manager
+    date: "2026-12-11"
+    url: https://africanmanager.com/port-denfidha-le-gouvernement-accelere-pour-2026-2030/
+    tier: 3
+    lang: fr
+    excerpt: La cheffe du gouvernement, Sarah Zaafrani Zanzri, a affirmé que, dans le cadre de la modernisation de l'environnement juridique des entreprises tunisiennes, la numérisation des services du Registre National des Entreprises (RNE) a été finalisée.
+    note: "Published 11 December 2026. It reports the same opening speech at the 40th Journées de l'Entreprise: RNE procedures fully remote, interoperability with the national investor platform, a revision of the investment code and incentives, and the deep-water port at Enfidha as a programmed project. The headline is broader than the body."
+  - id: africanmanager-utap-agricultural-fund-2026-12-10
+    title: "Fonds d'indemnisation agricole : l'UTAP dénonce 3 ans d'inaction!"
+    publisher: African Manager
+    date: "2026-12-10"
+    url: https://africanmanager.com/fonds-dindemnisation-agricole-lutap-denonce-3-ans-dinaction/
+    tier: 3
+    lang: fr
+    excerpt: Fathi Ben Khalifa, conseiller économique auprès de l'Union tunisienne de l'agriculture et de la pêche (UTAP), a souligné l'importance du fonds d'indemnisation des dommages agricoles causés par les catastrophes naturelles. Le conseiller économique de l'UTAP a toutefois déploré que le fonds n'ait pas rempli sa mission depuis 2023, ce qui a dissuadé les agriculteurs principalement les céréaliers d'y adhérer.
+    note: Published 10 December 2026. It puts the fund's launch at 2018, its financing at an annual state contribution plus a 1 per cent levy on farm income and a 2 per cent subscription on the estimated cost of production, and take-up at 160 farmers out of about 250,000 in the past year. It also repeats the 76 per cent soft-wheat import figure. A union statement, not an instrument.
+  - id: jort-118-2026-finance-law
+    title: "Journal officiel de la République tunisienne, n° 118 du 11 décembre 2026: loi n° 2026-22 du 10 décembre 2026 portant loi de finances pour 2027"
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-12-11"
+    url: https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf
+    tier: 1
+    lang: ar
+    excerpt: قانون عدد 22 لسنة 2026 مؤرخ في 10 ديسمبر 2026 يتعلق بقانون المالية لسنة 2027
+    note: Arabic JORT issue 118, year 169, Friday 2 Rajab 1448 / 11 December 2026, page 2950. The PDF is the official gazette text, hosted as a copy on Tunisie Numérique; its digital signature is dated 2026.12.11 15:52:29 +01. The law is law 2026-22 of 10 December 2026, and the issue also carries the finance minister's order of 11 December distributing the state budget. The Arabic text gives the 2027 budget at TND 54.280bn in revenue and TND 68.895bn in expenditure.
+  - id: tunisienumerique-plf-2027-promulgation-ar-2026-12-11
+    title: "عاجل : صدور قانون المالية لسنة 2027 بالرائد الرسمي"
+    publisher: Tunisie Numérique
+    date: "2026-12-11"
+    url: https://ar.tunisienumerique.com/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b5%d8%af%d9%88%d8%b1-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d9%84%d8%b3%d9%86%d8%a9-2027-%d8%a8%d8%a7%d9%84%d8%b1%d8%a7%d8%a6%d8%af/
+    tier: 3
+    lang: ar
+    excerpt: صدر قانون المالية لسنة 2027، اليوم الجمعة 11 ديسمبر 2026، بالرائد الرسمي للجمهورية التونسية بعد ختمه من قبل رئيس الجمهورية قيس سعيد.
+    note: Published 11 December 2026 at 15:12Z. It links the JORT 118 PDF and says publication followed the President's signature.
+  - id: tunisienumerique-plf-2027-promulgation-fr-2026-12-11
+    title: "Tunisie : la loi de finances 2027 promulguée et publiée au JORT"
+    publisher: Tunisie Numérique
+    date: "2026-12-11"
+    url: https://www.tunisienumerique.com/tunisie-la-loi-de-finances-2027-promulguee-et-publiee-au-jort/
+    tier: 3
+    lang: fr
+    excerpt: La loi de finances pour l'année 2027 a été publiée au Journal officiel de la République tunisienne (JORT), vendredi 11 décembre 2026, après sa promulgation par le président de la République, Kaïs Saïed.
+    note: Published 11 December 2026 at 15:14Z. It links the JORT 118 PDF and says the publication makes the text final and executable, with general entry into force on 1 January 2027.
+  - id: tunisienumerique-plf-2027-promulgation-en-2026-12-11
+    title: Tunisia publishes its 2027 Finance Law in the Official Gazette
+    publisher: News Tunisia (Tunisie Numérique English)
+    date: "2026-12-11"
+    url: https://news-tunisia.tunisienumerique.com/tunisia-publishes-its-2027-finance-law-in-the-official-gazette/
+    tier: 3
+    lang: en
+    excerpt: Tunisia's Finance Law for 2027 was published in the Official Gazette of the Republic of Tunisia on Friday, December 11, 2026, after being promulgated by President Kais Saied.
+    note: Published 11 December 2026 at 15:25Z. It links the JORT 118 PDF.
+events:
+  - id: ev-sncft-line6-supervision-tender-2026-12-07
+    date: "2026-12-07"
+    title_en: SNCFT publishes an EBRD-financed international tender for construction supervision on line 6
+    title_fr: La SNCFT publie un appel d'offres international financé par la BERD pour la supervision des travaux de la ligne 6
+    title_ar: الشركة الوطنية للسكك الحديدية التونسية تنشر مناقصة دولية ممولة من البنك الأوروبي للإعمار والتنمية للإشراف على أشغال الخط 6
+    category: economic
+    subcategory: transport-procurement
+    location:
+      - gov-tunis
+      - gov-kef
+    institutions:
+      - sncft
+      - ebrd
+    actors: []
+    causes: []
+    consequences: []
+    documents:
+      - https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=44778208
+    summary: On 7 December 2026 SNCFT published, on the EBRD Client E-Procurement Portal, an invitation for tenders for consultancy services to supervise the rehabilitation of line 6 between Jebel Jelloud and Kalaat Khasba (ECEPP 44778084; EBRD project 49086; exercise "PP3A Construction supervision Line 6"). The notice is an open tender, single stage, two-envelope; it was published at 06:22 and issued at 07:00 on 7 December 2026, closes on 5 February 2027 at 15:00 UK time, and is financed from the EBRD loan. The tender dossier and submissions are French-only. The notice is for supervision and control, not for the works themselves. SNCFT's communiqué of 9 December, relayed by Business News, Nessma TV and L'Economiste Maghrébin, says the works tender dossier is at an advanced stage and will be published in late December 2026 or early January 2027 at the latest. On Radio Nationale on 11 December, SNCFT communications director Hassen Miadi put the project at about 235 km, mainly infrastructure, 18 months from contract signature. African Manager and Tuniscope describe the 7 December notice loosely as a tender for the rehabilitation; the ECEPP notice and the SNCFT communiqué identify it as supervision. The 2017 EBRD loan and the 2021 general procurement notice cover both the Tunis-Kasserine track renewal and the Moknine-Mahdia doubling/electrification; this supervision contract is part of the first component, and the works themselves are not yet under tender.
+    confidence: A
+    basis: documented
+    attributed_to: EBRD Client E-Procurement Portal notice ECEPP 44778084 for the tender; the SNCFT communiqué of 9 December 2026 as relayed by Business News, Nessma TV and L'Economiste Maghrébin for the works-tender timetable; Hassen Miadi, SNCFT communications director, on Radio Nationale (11 December 2026) for the 235 km and 18 months.
+    falsifiable_by: A different ECEPP notice, a cancellation, or a notice showing the exercise covers works rather than supervision would correct the record; the works tender dossier or the signed supervision contract would fix the scope, duration and dates.
+    disputes:
+      - claim: The line 6 section runs from Jebel Jelloud to El Krib.
+        held_by: Nessma TV (9 December 2026)
+        source: nessma-sncft-programme-2026-12-09
+        assessment: The ECEPP notice, the SNCFT communiqué relays and Hassen Miadi name Kalaat Khasba; El Krib is a different locality on the same axis and is not adopted.
+        status: rejected
+    sources:
+      - sncft-ecepp-line6-supervision-2026-12-07
+      - bn-sncft-communique-2026-12-09
+      - nessma-sncft-programme-2026-12-09
+      - lecm-sncft-arrival-2026-12-11
+      - am-sncft-five-trains-2026-12-11
+      - tuniscope-sncft-five-trains-2026-12-11
+  - id: ev-abdelwahab-abdallah-death-2026-12-10
+    date: "2026-12-10"
+    title_en: Former foreign minister Abdelwahab Abdallah dies at 86
+    title_fr: Décès de l'ancien ministre des Affaires étrangères Abdelwaheb Abdallah à 86 ans
+    title_ar: وفاة وزير الخارجية الأسبق عبد الوهاب عبد الله عن 86 عاما
+    category: political
+    subcategory: obituary
+    actors:
+      - abdelwahab-abdallah
+    institutions: []
+    summary: On Thursday 10 December 2026 Abdelwahab Abdallah, foreign minister from 17 August 2005 to 14 January 2010, died at 86. He was born on 14 February 1940 in Monastir. He was Bourguiba's information minister and ambassador to the United Kingdom and Ireland from 1988 to 1990, then Ben Ali's minister-counsellor at the presidency and government spokesman until 2003, foreign minister from 2005 to 2010, and a political adviser at Carthage until Ben Ali's departure on 14 January 2011. He was imprisoned for about a year and a half after the revolution, notably over the management of the national television establishment. Foreign minister Mohamed Ali Nafti published a condolence communique. The person record abdelwahab-abdallah has birth 1940-02-14 and no death date; a flag below proposes adding 2026-12-10.
+    confidence: B
+    basis: reported
+    falsifiable_by: A family statement, an official biography or a foreign ministry record giving a different death date, age or career span would correct the record. A correction by either outlet would also reopen the grade.
+    sources:
+      - kapitalis-abdelwahab-abdallah-death-2026-12-10
+      - africanmanager-abdelwahab-abdallah-death-2026-12-10
+  - id: ev-tunisia-senegal-trade-action-plan-2026-12-10
+    date: "2026-12-10"
+    title_en: Tunisia and Senegal sign a joint action plan for 2027 at the Tunisian-African business meetings
+    title_fr: La Tunisie et le Sénégal signent un plan d'action conjoint pour 2027 aux Rencontres d'affaires tuniso-africaines
+    title_ar: تونس والسنغال توقعان خطة عمل مشتركة لسنة 2027 على هامش لقاءات الأعمال التونسية الإفريقية
+    category: economic
+    subcategory: trade-cooperation
+    location:
+      - gov-tunis
+    actors:
+      - samir-abid
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: |-
+      On Thursday 10 December 2026, at the Hôtel Regency in Gammarth in the Tunis governorate, Tunisia and Senegal signed a joint action plan for 2027. The ceremony was held on the second day of the fourth Rencontres d'affaires tuniso-africaines (Tunisia Africa Business Meetings, TABM 2026, 9-10 December), during the "Matinales de l'Export" session organised by the Centre de promotion des exportations (CEPEX) and devoted to Senegal as guest of honour. TAP, the state news agency, says the plan aims to strengthen economic and commercial cooperation and to facilitate access for Tunisian goods and services to the Senegalese market through trade development, maritime connectivity, digitisation and support for industrial and investment partnerships. The signature was reported by TAP, African Manager, the Agence de Presse Africaine (APA), Diwan FM (a TAP syndication) and Africa Supply Chain; Assabah News had announced it as the second day's programme, and Nessma carried it in English from a TAP copy.
+      TAP and African Manager describe the ceremony as chaired by Samir Abid, Tunisia's minister of commerce and export development, and Serigne Guèye Diop, Senegal's minister of industry and commerce, with Niger's minister of agriculture Bilali Elhadj Gambobo present. APA and Africa Supply Chain go further and say the two ministers signed the plan; no source read names any other signatory. The Niger minister's name appears in variant transliterations (Nessma's English TAP translation gives "Balla Haji Gambooupo"), and he has no person record in the graph.
+      The scope reported after the ceremony is broader than a single trade target. The plan provides for operating in 2027 the digital platform launched in 2026 with the Senegalese agency under the African Continental Free Trade Area, with work on electronic invoicing and shipping procedures, and for studying an extension of the Misrata-Sfax maritime line to the Gulf of Guinea, serving Senegal, Côte d'Ivoire, Guinea, Benin and Cameroon. Abid set out four priorities: an institutional roadmap before the next Tunisian-Senegalese joint commission, pilot projects in industry and agri-food, more B2B meetings, and a joint monitoring and evaluation mechanism. He put Senegal at about 11 per cent of Tunisian exports to sub-Saharan Africa in 2025, TND 144 million, with nearly 200 Tunisian products entering the Senegalese market and Tunisian olive oil at about 50 per cent and dates at about 47 per cent of that market. CEPEX director-general Mourad Ben Hassine said Senegal is Tunisia's second trading partner in sub-Saharan Africa and that trade remains concentrated in raw materials; he named chemicals, energy and agri-food as sectors where Tunisian firms are already present, with information and communication technologies as the next opening.
+      The instrument has no published text. TAP's French copy calls it a "plan d'action conjoint pour l'année 2027"; the Arabic TAP copy carried by Diwan FM calls it a "خطة عمل ثلاثية لسنة 2027", a phrase Nessma's English TAP translation renders as a "three-year action plan for 2027". The Arabic adjective can also be read as "tripartite", although the French copy, the Arabic headline and every source read name only Tunisia and Senegal as parties. No source settles whether the document covers one year or three, and no formal name in Arabic or English is otherwise given. No instrument number, JORT publication, signed text or ministry communiqué was found, so the record rests on TAP and the outlets that followed it and carries needs-primary-source.
+      African Manager's 10 December piece also cites, as context, "la convention signée en octobre 2026 entre le CEPEX et son homologue sénégalais". That is a different instrument: a new CEPEX-ASEPEX protocol signed on 29 October 2026 at the Maison de l'Exportateur in Tunis by Mourad Ben Hassine and ASEPEX director-general Amadou Diallo, updating a first protocol of 18 December 2018 and an annex of 2 July 2024, concluded for six years with a triennial action plan and annual programming. It is not the 2027 bilateral plan. No source read reports another instrument signed at the 10 December ceremony, and none reports the five CEPEX memorandums announced on 1 December for TABM as signed.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: TAP (10 December 2026) for the signature, its stated scope and the two ministers' chairmanship; African Manager (10 December 2026) for the Matinales setting, the Niger minister's presence and the October CEPEX context; African Manager (30 October 2026) and Africa Supply Chain (30 October 2026) for the separate CEPEX-ASEPEX protocol, its date, venue and signatories; APA (10 December 2026) and Africa Supply Chain (11 December 2026) for the statement that the two ministers signed; WebManagerCenter's TAP syndication (11 December 2026) for the digital-platform, maritime-line and four-priority details; Diwan FM (10 December 2026) and Nessma's TAP translation (10 December 2026) for the Arabic "ثلاثية" wording and its English rendering.
+    reasoning: "A bilateral instrument was signed at a dated, public ceremony and the signing is reported by the state news agency and by several credible outlets, two of which explicitly name the two ministers as signatories. That supports grade B. It is not grade A: no instrument text, instrument number, JORT publication or ministry communiqué was found, and most of the outlets reproduce TAP rather than witness the act independently. It is written as an event, not an agreement record, because this run may propose one event candidate and because a joint action plan is a political and administrative framework whose text is unavailable; an agreement record would have to assert a legal form, parties and terms that no source read establishes. The trade figures are the ministers' and CEPEX's claims, not independently verified statistics."
+    falsifiable_by: An instrument text, ministry communiqué or JORT publication giving a different date, venue, title or signatory; evidence that the document was an annual action plan under the CEPEX-ASEPEX protocol rather than a bilateral plan between the two states; or evidence that it covers three years rather than 2027.
+    disputes: []
+    sources:
+      - tap-tunisie-senegal-plan-action-2026-12-10
+      - wmc-tunisie-senegal-plan-action-2026-12-11
+      - africanmanager-tunisie-senegal-plan-action-2026-12-10
+      - apa-tunis-senegal-plan-action-2026-12-10
+      - diwanfm-tunisie-senegal-plan-action-2026-12-10
+      - assabah-tabm-2026-12-10
+      - nessma-en-tunisie-senegal-plan-action-2026-12-10
+      - africanmanager-cepex-asepex-protocole-2026-10-30
+      - africasupplychain-cepex-asepex-2026-10-30
+      - africasupplychain-tunisie-senegal-plan-action-2026-12-11
+  - id: ev-plf-2027-promulgation-2026-12-11
+    date: "2026-12-11"
+    title_en: President Saied promulgates the 2027 finance law as law 2026-22 and JORT 118 publishes it
+    title_fr: Le président Saïed promulgue la loi de finances 2027, loi n° 2026-22, publiée au JORT 118
+    title_ar: رئيس الجمهورية قيس سعيد يصدر قانون المالية لسنة 2027، القانون عدد 22 لسنة 2026، بالرائد الرسمي عدد 118
+    category: political
+    subcategory: budget-process
+    location:
+      - gov-tunis
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+      - legislature
+      - cnrd
+    causes:
+      - ev-arp-plf-2027-transmitted-to-president-2026-12-10
+    summary: On Friday 11 December 2026 the Journal officiel de la République tunisienne published issue 118, which carries law n° 2026-22 of 10 December 2026 portant loi de finances pour 2027. The law is the version the Assembly of the Representatives of the People adopted on 4 December 2026 by 83 votes to 27 with 5 abstentions and transmitted to the President of the Republic on 10 December after the joint committee of the two chambers failed to agree a unified text. The text is promulgated by President Kaïs Saïed and published over pages 2950 onward of the issue, whose masthead is Friday 2 Rajab 1448 / 11 December 2026 and whose digital signature is dated 11 December 2026 at 15:52 +01. The CNRD's rejected articles 54 and 66 are not part of the law. Article 100 sets general application from 1 January 2027, with specific dates for some provisions. The same issue carries the finance minister's order of 11 December distributing the state budget. No separate Presidency communique of signature was read; the gazette text is the record.
+    confidence: A
+    basis: documented
+    falsifiable_by: A different JORT issue or law number, a Presidency record showing a return to the Assembly rather than a promulgation, or a later correction of the law's date or article 100 would correct the record.
+    sources:
+      - jort-118-2026-finance-law
+      - tunisienumerique-plf-2027-promulgation-ar-2026-12-11
+      - tunisienumerique-plf-2027-promulgation-fr-2026-12-11
+      - tunisienumerique-plf-2027-promulgation-en-2026-12-11
+contracts:
+  - id: ctr-sncft-crrc-emu-2026
+    title_en: SNCFT orders five CRRC electric multiple-units for the Moknine-Mahdia line
+    title_fr: La SNCFT commande cinq rames électriques CRRC pour la ligne Moknine-Mahdia
+    title_ar: الشركة الوطنية للسكك الحديدية التونسية تقتني خمسة قطارات كهربائية من CRRC لخط موكنين-المهدية
+    institution: sncft
+    kind: procurement
+    procurement:
+      mechanism: international-open-tender
+      advertised: "2025-06-24"
+    award:
+      value: "38200000"
+      currency: EUR
+      year: 2026
+    financing:
+      type: multilateral-loan
+      lender: ebrd
+    status: signed
+    start: "2026-06-30"
+    location:
+      - gov-sousse
+      - gov-monastir
+      - gov-mahdia
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: Business News and Gnet News (30 June 2026), reporting the signing ceremony, for the parties, signatories, EUR 38.2 million value and two-year first delivery; Railway Gazette International (29 July 2026) for the EUR 38.2 million order value, the five-EMU scope, metre gauge and 25 kV 50 Hz; the SNCFT communiqué of 9 December 2026 as relayed by Business News, Nessma TV and L'Economiste Maghrébin for the delivery batches from July 2028.
+    reasoning: Graded B because the signing, parties, unit count and value are carried by several credible outlets and an independent trade journal, and the SNCFT communiqué of 9 December restates the order and the delivery window. It does not reach A because no contract text, JORT notice or EBRD contract-award notice was read; the EUR 38.2 million is the figure the outlets report, not a value read from a contract.
+    falsifiable_by: The signed contract, the EBRD PP2 goods contract-award notice, or a JORT/SNCFT publication giving the contract value and terms would confirm or correct the record; a different supplier, unit count, value or delivery schedule would refute the corresponding claim.
+    disputes:
+      - claim: The counterparty is China State Railway Group.
+        held_by: Webdo (30 June 2026)
+        source: webdo-sncft-crrc-contract-2026-06-30
+        assessment: Business News, Gnet News, L'Economiste Maghrébin, the 9 December SNCFT communiqué relay and Railway Gazette all name CRRC Nanjing Puzhen; Webdo's name is not adopted. China State Railway Group is a different state group from CRRC.
+        status: rejected
+      - claim: The electrified section is Moknine-Mahdia, M'saken-Mahdia, or Sousse Bab Jedid-Moknine depending on the account.
+        held_by: Business News, Gnet News, Railway Gazette and Hassen Miadi
+        source: gnet-sncft-crrc-contract-2026-06-30
+        assessment: The order is consistently tied to the Moknine-Mahdia electrification in the signing-day accounts and Railway Gazette; Gnet writes M'saken-Mahdia, and Miadi puts the doubling on Sousse Bab Jedid-Moknine with new signalling to Mahdia. The contract alignment will settle it; the record does not pick one.
+        status: open
+    notes:
+      - 'Counterparty: CRRC Nanjing Puzhen Co. Ltd, the Nanjing subsidiary of China Railway Rolling Stock Corporation (CRRC). It has no institution or company record in the graph, so `winner` is left unset rather than pointing at a missing id; no legal-form, capital or registry data was sourced, so no company candidate is proposed. Webdo names the counterparty "China State Railway Group"; that variant is recorded in `disputes` and not adopted.'
+      - Signed on 30 June 2026 at a ceremony by SNCFT PDG Chakib Rekik and CRRC Nanjing Puzhen international affairs director-general Hu Tuanjie, in the presence of the Ministry of Economy and Planning and EBRD representatives (Business News, Gnet News). Neither man has a person record. The canonical SNCFT PDG position (p-soe-sncft-taoufik-boufaied, from 10 January 2022) names Taoufik Boufaied and does not cover Rekik; this pass does not change the position layer. L'Economiste Maghrébin spells the PDG "Chakib Rguig" and Webdo "Hu Tuanji".
+      - Five electric multiple-units for EUR 38.2 million, for the metre-gauge Sahel suburban line between Moknine and Mahdia, electrified at 25 kV 50 Hz (Railway Gazette). First batch due within two years of signature, i.e. by 30 June 2028; SNCFT's 9 December communiqué and Miadi's 11 December interview give deliveries in batches from July 2028, and African Manager/Tuniscope put the last batch in November 2028. The order is rolling stock only; the track, signalling and electrification works are separate.
+      - 'Financed by the EBRD under the SNCFT Network Upgrade project (EBRD project 49086): a EUR 160 million loan plus EUR 25 million client contribution, total EUR 180 million, per the EBRD general procurement notice of 27 May 2021 and the 2017 EBRD release. The EMUs were procured as PP2 Goods ("Purchase of EMUs for Line 22 (Sousse-Mahdia)"), open tender single stage, published 24 June 2025 and closing 17 October 2025 (ECEPP 38316050). The 2017 release and the 2021 notice said six EMUs; the 2026 order is five. No contract-award notice or signed contract was retrieved.'
+      - "The 11 December Radio Nationale interview adds operating claims that are not contract terms: daily Sahel services rising from 34 to 60; the track doubled over 25 km between Sousse Bab Jedid and Moknine; new signalling over the whole Sousse Bab Jedid-Mahdia route; works estimated at 24 months. These are attributed to Hassen Miadi, SNCFT communications director, who has no person record."
+      - No contract text, JORT notice, SNCFT page for the signing or EBRD award notice was found. The 9 December SNCFT communiqué is known through press relays (Business News, Nessma TV, L'Economiste Maghrébin), not read at source; the record is left at `needs-primary-source`.
+    sources:
+      - bn-sncft-crrc-contract-2026-06-30
+      - gnet-sncft-crrc-contract-2026-06-30
+      - lecm-sncft-crrc-contract-2026-06-30
+      - webdo-sncft-crrc-contract-2026-06-30
+      - railwaygazette-crrc-tunis-2026-07-29
+      - bn-sncft-communique-2026-12-09
+      - nessma-sncft-programme-2026-12-09
+      - lecm-sncft-arrival-2026-12-11
+      - am-sncft-five-trains-2026-12-11
+      - tuniscope-sncft-five-trains-2026-12-11
+      - sncft-ecepp-pp2-goods-2025-06-24
+      - sncft-ecepp-network-upgrade-gpn-2021-05-27
+      - ebrd-sncft-modernisation-2017-12-21
+flags:
+  - kind: flag
+    id: abdelwahab-abdallah
+    note: "DEATH DATE. Add `death: \"2026-12-10\"` to the person record abdelwahab-abdallah. The record currently has birth 1940-02-14 and no death. Kapitalis and African Manager both report that he died on Thursday 10 December 2026 at 86, and African Manager carries foreign minister Mohamed Ali Nafti's condolence communique. No other field changes; the trajectory, summary and sources stand. The event ev-abdelwahab-abdallah-death-2026-12-10 carries the event record."
+    sources:
+      - kapitalis-abdelwahab-abdallah-death-2026-12-10
+      - africanmanager-abdelwahab-abdallah-death-2026-12-10
+  - kind: flag
+    id: p-soe-sncft-taoufik-boufaied
+    note: POSSIBLE STALE HOLDER. The record has Taoufik Boufaied as SNCFT PDG from 7 January 2022 with end ongoing, sourced to Wikipedia. The 30 June 2026 SNCFT-CRRC contract for five EMUs was signed by SNCFT PDG Chakib Rekik, according to Business News and Gnet News. Verify whether Boufaied left and Rekik was appointed; add the successor position with a source or correct the end date. Rekik has no person record; do not invent one in this batch.
+    sources:
+      - bn-sncft-crrc-contract-2026-06-30
+      - gnet-sncft-crrc-contract-2026-06-30
+notes:
+  - "Window and state file. 37 feed items dated after 2026-12-10T14:01:08Z through 2026-12-11T11:31:17Z: African Manager 21, Kapitalis 14, Nawaat 2. The window was frozen to tickets/0158/window.tsv and window.json before the first data run, because `npm run data` reloads feed/feed.json from origin/feed and dropped the eight fresh Kapitalis and Nawaat items."
+  - "Feed gap. African Manager was skipped because robots.txt was unreachable (UND_ERR_CONNECT_TIMEOUT), so its feed stops at 05:45Z. Its homepage was read manually and carried later items through 11:31Z: the Walid Ben Salah statement on the 87 fiscal articles in the adopted 2027 text, the IACE count of 186 reform projects at a standstill, the Abdelhafidh-World Bank MENAAP infrastructure meeting, the Tunisia-Nigeria joint health work programme agreed in Tokyo, the CCITF 2026-2027 barometer, the public projects regulatory clean-up, the Zenzri speech, the cereals and corn refusal, the Jemni award, the Enfidha port item, the SNCFT trains, the CMF charters, and local tourism items. None of them changes the graph."
+  - "Previous run. Ticket 0142 is done. Its batch was merged (#192, de9751f) and deployed: 303 events, 3,378 sources, cutoff 2026-12-10. Its five events are canonical and were not repeated: the PLF transmission, the UGTT rejection and 17 December march call, the Italy agreements, the Denmark embassy inauguration and the Denmark action plan."
+  - "PLF 2027. The 2027 finance law was promulgated and published after the first check. JORT 118 of 11 December 2026 carries law n° 2026-22 of 10 December 2026, pages 2950 onward. The law is the ARP-adopted version of 4 December (83-27-5), transmitted on 10 December after the joint committee failed to agree; the CNRD's rejected articles 54 and 66 are not law. Article 100 sets general application from 1 January 2027. The gazette PDF is the primary source, and Tunisie Numérique reported it in FR, AR and EN at 15:12-15:25Z. The earlier research check recorded the text as pending at 15:20 Tunis; the gazette supersedes that note."
+  - 'Senegal. The event is grade B on TAP, African Manager, APA, Diwan FM (a TAP syndication), Assabah, Nessma (a TAP translation) and Africa Supply Chain. No instrument text, number, JORT publication or ministry communique was found, so it carries verification: needs-primary-source. The French TAP copy calls it a plan for 2027, the Arabic TAP copy says "ثلاثية" and the English TAP translation says three-year; the duration is unresolved. The October 2026 CEPEX-ASEPEX protocol is a different instrument (six years, triennial action plan). A separate foreign-ministry Tunisia-Senegal 2026-2027 plan was handed over in Dakar in April 2026, a conflation risk. The five CEPEX memorandums announced for TABM are not confirmed signed. Full detail in research-0158-senegal.yaml.'
+  - "SNCFT contract. ctr-sncft-crrc-emu-2026: five CRRC Nanjing Puzhen electric multiple-units for EUR 38.2m, signed on 30 June 2026, financed by the EBRD SNCFT Network Upgrade project (EUR 160m loan plus EUR 25m contribution), open tender advertised 24 June 2025 and closed 17 October 2025, deliveries in batches from July 2028. Grade B, verification: needs-primary-source, because no contract text, JORT notice or EBRD award notice was read. CRRC Nanjing Puzhen has no graph record and winner is unset. The 2017 and 2021 programme documents said six EMUs; the 2026 order is five, and the change is open. The signing names SNCFT PDG Chakib Rekik, while the canonical position still has Taoufik Boufaied ongoing, hence the flag. Full detail in research-0158-sncft.yaml."
+  - SNCFT line 6. The 7 December 2026 ECEPP notice 44778084 is an open two-envelope tender for construction supervision on line 6, Jebel Jelloud to Kalaat Khasba, closing 5 February 2027; it is not the works tender. The SNCFT communique of 9 December says the works dossier will be published in late December 2026 or early January 2027. The event is grade A on the ECEPP notice.
+  - "The Zenzri speech at the 40th Journees de l'Entreprise (11 December, Sousse): growth target 3.1 per cent for 2027, investment 16.4 per cent of GDP, RNE digitisation completed, a revision of the investment code and incentives, a deep-water port at Enfidha in the 2026-2030 plan, a 35 per cent renewable electricity share by 2030, and a unified project-monitoring platform. It is a policy speech, not an instrument; a note."
+  - The IACE's Majdi Hassan put the number of stalled reform projects at 186. The economy minister Samir Abdelhafidh met the World Bank's regional infrastructure director for MENAAP on 10 December. The health minister Mustapha Ferjani and his Nigerian counterpart agreed in Tokyo to prepare a joint work programme on pharmaceuticals, biotechnology and digital health. The CCITF launched its 2026-2027 business barometer. The CMF published its investigation and inspection charters. The government announced a regulatory clean-up of public projects. These are notes, not records.
+  - UTAP. Fathi Ben Khalifa said the agricultural compensation fund, created in 2018, has not fulfilled its mission since 2023; only 160 of about 250,000 farmers subscribed in the past year. The fund's financing and the 76 per cent soft-wheat import figure are context for the agriculture file, not a new record.
+  - 'Abdallah. The death event is grade B on Kapitalis and African Manager; the person flag proposes death: "2026-12-10" on abdelwahab-abdallah. The subcategory obituary is new; if an editor prefers a biographical subcategory, adjust at merge.'
+  - The rest of the window. The Denmark king's medina walk is part of the 9-10 December visit already recorded in ev-denmark-embassy-tunis-inauguration-2026-12-09. The other obituary is the comedian Arbi Mezni. The Nafti meeting with a senior UN representative, the US restitution of eight Roman oil lamps, the Lina Ben Mhenni prize, the Rima Hassan appeal, the Canada mobility forum, the Nawaat PLF opinion and the Nawaat femicide interview are notes or out of scope. Sport, weather, Israeli, Iranian, Lebanese, Syrian, Saudi, Moroccan, Algerian, French, Canadian-recruitment, cultural, crime and accident items and advertising were dropped.
+  - Outbox gate. The daily file has 40 candidates (sources, events, contracts and flags), 0 would be rejected at the gate. The verification worklist is a worklist of 149 flags, not candidates; the gate reports it as rejected by design. The contradiction worklist has 1,657 overlapping-tenure candidates for human judgement.

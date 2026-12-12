@@ -1,0 +1,394 @@
+# research-0158-senegal: the Tunisia-Senegal joint action plan for 2027
+#
+# Mission: verify the 10 December 2026 signature first reported by African
+#   Manager, look for official or primary confirmation, fix the instrument's
+#   name, date, place, signatories and scope, establish whether the October
+#   2026 CEPEX-Senegal convention is the same instrument, and check every
+#   cited canonical id.
+# Sources used, read at source unless noted: TAP (French; the tap.info.tn page
+#   returned a transport error to every automated request, so its headline and
+#   lede were confirmed from the search index and its full text was read
+#   through WebManagerCenter's "WMC avec TAP" syndication and Nessma's
+#   TAP-bylined English translation), WebManagerCenter, African Manager
+#   (10 December and 30 October), Agence de Presse Africaine (APA), Diwan FM
+#   (TAP syndication), Assabah News, Nessma TV English (TAP translation) and
+#   Africa Supply Chain (11 December and 30 October). La Presse's 10 December
+#   TABM piece, the CEPEX programme page and the two ministries' sites were
+#   checked and did not yield a communique on the signature.
+# Finding: the signature is reported by the state news agency TAP and by
+#   several credible outlets, but no instrument text, instrument number, JORT
+#   publication or ministry communique was found. There is no official
+#   confirmation beyond TAP's report, so the event is grade B, not A. The
+#   October 2026 CEPEX-ASEPEX protocol is a different instrument and is
+#   context, not the same plan.
+# Shape: one event candidate and ten source candidates; no agreement record.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: tap-tunisie-senegal-plan-action-2026-12-10
+    title: "Tunisie/ Sénégal : Signature d'un plan d'action pour 2027 afin de dynamiser les échanges commerciaux"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-10"
+    url: https://www.tap.info.tn/fr/Portail-Economie/20899807-tunisie-s%C3%A9n%C3%A9gal
+    tier: 2
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action
+      conjoint pour l'année 2027 visant à renforcer la coopération économique et
+      commerciale et à faciliter l'accès des produits et services tunisiens au
+      marché sénégalais.
+    note: >-
+      State news agency. The page returned a transport error to every automated
+      request in this run. Its headline and lede were confirmed from the search
+      index, and its full text was read through WebManagerCenter's "WMC avec
+      TAP" syndication and Nessma's TAP-bylined English translation. It dates
+      the signature to Thursday and places it in Tunis; it says the ceremony
+      took place "sous la présidence de" the two ministers, not that they
+      signed. It gives no instrument number, text or JORT reference.
+
+  - id: wmc-tunisie-senegal-plan-action-2026-12-11
+    title: "Tunisie-Sénégal : un plan d'action 2027 pour renforcer les échanges commerciaux"
+    publisher: WebManagerCenter
+    date: "2026-12-11"
+    url: https://www.webmanagercenter.com/2026/12/11/579069/tunisie-senegal-un-plan-daction-2027-pour-renforcer-les-echanges-commerciaux
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action
+      conjoint pour l'année 2027 visant à renforcer la coopération économique et
+      commerciale et à faciliter l'accès des produits et services tunisiens au
+      marché sénégalais.
+    note: >-
+      Byline "WMC avec TAP", read in full. Reproduces the TAP text and adds
+      details from the ceremony: the digital platform launched in 2026 with the
+      Senegalese agency under the AfCFTA, its operation in 2027 with electronic
+      invoicing and shipping procedures, the study of extending the
+      Misrata-Sfax maritime line to the Gulf of Guinea, Abid's four priorities
+      and his trade figures. The added detail is not separately attributed, so
+      it is treated as WMC's account built on TAP.
+
+  - id: africanmanager-tunisie-senegal-plan-action-2026-12-10
+    title: "Tunisie-Sénégal : Plan d'action pour dynamiser le commerce"
+    publisher: African Manager
+    date: "2026-12-10"
+    url: https://africanmanager.com/tunisie-senegal-signature-dun-plan-daction-pour-2027-afin-de-dynamiser-les-echanges-commerciaux/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Sénégal ont signé, jeudi à Tunis, un plan d'action
+      conjoint pour l'année 2027 visant à renforcer la coopération économique et
+      commerciale et à faciliter l'accès des produits et services tunisiens au
+      marché sénégalais, et ce, à travers le développement des échanges
+      commerciaux, la connectivité maritime, la numérisation ainsi que le
+      soutien aux partenariats industriels et d'investissement.
+    note: >-
+      Read in full, published at 16:32. It places the ceremony in the
+      "Matinales de l'Export" on the second day of the fourth Rencontres
+      d'Affaires Tuniso-Africaines (9-10 December), names the two ministers as
+      presiding and Niger's agriculture minister Bilali Elhadj Gambobo as
+      present, and reports Mourad Ben Hassine on the October 2026 CEPEX
+      convention. It describes the signing as chaired, not as signed by the two
+      ministers, and publishes no text.
+
+  - id: apa-tunis-senegal-plan-action-2026-12-10
+    title: "Tunis et Dakar concluent un plan d'action commercial pour 2027"
+    publisher: Agence de Presse Africaine (APA)
+    date: "2026-12-10"
+    url: https://fr.apanews.net/politique/tunis-et-dakar-concluent-un-plan-daction-commercial-pour-2027
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Sénégal ont signé jeudi à Tunis un plan d'action pour
+      2027 destiné à renforcer leurs échanges commerciaux et à développer les
+      partenariats économiques entre les deux pays, notamment dans les secteurs
+      industriel, maritime et numérique.
+    note: >-
+      Byline "APA-Tunis", published at 22:02, read in full. It is the clearest
+      agency account that the two ministers signed the plan ("L'accord a été
+      signé par le ministre tunisien ... et son homologue sénégalais"), not
+      merely that they chaired the ceremony. It adds the Niger minister and the
+      October CEPEX convention. Its wording otherwise follows the TAP account
+      closely, so it corroborates the signing rather than adding an independent
+      witness to every detail.
+
+  - id: diwanfm-tunisie-senegal-plan-action-2026-12-10
+    title: "وزير التجارة: السوق السنغالية لا تزال توفر فرصا تصديرية تونسية غير مستغلة بالشكل الكافي"
+    publisher: Diwan FM
+    date: "2026-12-10"
+    url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%3A-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D8%AA%D9%88%D9%81%D8%B1-%D9%81%D8%B1%D8%B5%D8%A7-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%BA%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D9%83%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أكد وزير التجارة وتنمية الصادرات، سمير عبيد، خلال التوقيع على خطة عمل
+      ثلاثية لسنة 2027 بين تونس والسنغال على هامش الدورة الرابعة للقاءات الأعمال
+      التونسية الإفريقية، التي ينظمها مركز النهوض بالصادرات يومي 9 و10 ديسمبر
+      الجاري، أن العلاقات الاقتصادية بين تونس والسنغال تزخر بفرص لا تزال في حاجة
+      إلى التجسيد.
+    note: >-
+      Read in full, published at 16:37 and ending "(وات)", i.e. TAP. A
+      syndication, not an independent witness. Its Arabic wording is the source
+      of the "ثلاثية" description of the plan; Nessma's English TAP translation
+      renders that as "three-year". It repeats Abid's figures on the Senegalese
+      market.
+
+  - id: assabah-tabm-2026-12-10
+    title: "الدورة الرابعة للقاءات الأعمال التونسية الإفريقية.. وزير التجارة: التكامل والإنتاج ركيزتان لمستقبل الاقتصاد الإفريقي"
+    publisher: Assabah News
+    date: "2026-12-10"
+    url: https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1127674-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D9%82%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D9%86
+    tier: 3
+    lang: ar
+    excerpt: >-
+      ويتضمن برنامج اليوم الثاني من التظاهرة تخصيص فعاليات للاحتفاء بالسنغال
+      بوصفها ضيف شرف، من خلال تنظيم «صباحية التصدير» الموجهة إلى السوق السنغالية،
+      بحضور وزيري التجارة التونسي والسنغالي، على أن يتم خلالها توقيع خطة العمل
+      المشتركة.
+    note: >-
+      Read in full, published at 16:12 on 10 December. Independent Tunisian
+      daily. Its report on the first day of TABM announces the signing as the
+      programme of the second day; it therefore corroborates that the ceremony
+      was scheduled with both ministers, not that the signature had already
+      happened when the piece was published. It gives the venue as the Regency
+      hotel in Gammarth and quotes Ben Hassine on a future South Africa
+      agreement and executive action plans with Guinea and Senegal.
+
+  - id: nessma-en-tunisie-senegal-plan-action-2026-12-10
+    title: "Tunisia and Senegal sign action plan at business forum"
+    publisher: Nessma TV (English), byline TAP
+    date: "2026-12-10"
+    url: https://www.nessma.tv/en/tunisia/actu/tunisia-and-senegal-sign-action-plan-at-business-forum/609000
+    tier: 3
+    lang: en
+    excerpt: >-
+      Tunisia and Senegal signed a three-year action plan for 2027 on Thursday,
+      December 10, 2026, aimed at boosting economic and trade cooperation and
+      facilitating access for Tunisian goods and services to the Senegalese
+      market.
+    note: >-
+      TAP-bylined English translation, timestamped 15:08, read in full. It
+      renders the Arabic "ثلاثية" as "three-year"; its account otherwise follows
+      the French TAP. It transliterates the Niger minister as "Balla Haji
+      Gambooupo", where the French TAP and African Manager give "Bilali Elhadj
+      Gambobo". Not an independent witness.
+
+  - id: africanmanager-cepex-asepex-protocole-2026-10-30
+    title: "Tunisie- Sénégal : Protocole d'accord pour l'accès aux marchés"
+    publisher: African Manager
+    date: "2026-10-30"
+    url: https://africanmanager.com/tunisie-senegal-signature-dun-nouveau-protocole-daccord-entre-le-cepex-et-lasepex
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Centre de Promotion des Exportations (CEPEX) et l'Agence Sénégalaise de
+      Promotion des Exportations (ASEPEX) ont signé, jeudi, à Tunis, un nouveau
+      protocole d'accord visant à consolider leur coopération et à dynamiser les
+      échanges commerciaux entre la Tunisie et le Sénégal, a annoncé le CEPEX,
+      dans un communiqué, publié vendredi.
+    note: >-
+      Read in full. Establishes the October instrument as a CEPEX-ASEPEX
+      protocol, not the 2027 plan: a first protocol of 18 December 2018, an
+      annex of 2 July 2024, the new protocol for six years with tacit renewal,
+      a triennial action plan with annual programming, focal points and a
+      technical committee. It says the signature took place in the margins of a
+      Tunisia-Senegal partnership meeting held during an official visit by a
+      Senegalese delegation led by the secretary-general of the Senegalese
+      industry and commerce ministry. The 10 December article refers to this
+      instrument as "la convention signée en octobre 2026" and adds that it was
+      signed in the presence of agriculture minister Cheikh Oumar Ba during
+      SIAT; the 30 October account and Africa Supply Chain do not name Ba.
+
+  - id: africasupplychain-cepex-asepex-2026-10-30
+    title: "Sénégal : l'ASEPEX signe un accord avec le CEPEX tunisien pour développer les échanges commerciaux"
+    publisher: Africa Supply Chain
+    date: "2026-10-30"
+    url: https://africasupplychain.net/senegal-lasepex-signe-un-accord-avec-le-cepex-tunisien-pour-developper-les-echanges-commerciaux
+    tier: 4
+    lang: fr
+    excerpt: >-
+      La signature est intervenue le jeudi 29 octobre 2026 à la Maison de
+      l'Exportateur, à Tunis, en marge d'une rencontre de partenariat
+      tuniso-sénégalais organisée lors de la visite officielle d'une délégation
+      sénégalaise.
+    note: >-
+      Read in full, published at 11:08. Gives the exact date and venue of the
+      October protocol and names its signatories: Mourad Ben Hassine for CEPEX
+      and Amadou Diallo, director-general of ASEPEX. A single trade-press
+      outlet, used only for the date, venue and signatories that the African
+      Manager reference does not give.
+
+  - id: africasupplychain-tunisie-senegal-plan-action-2026-12-11
+    title: "La Tunisie et Sénégal signent un plan d'action commercial pour 2027"
+    publisher: Africa Supply Chain
+    date: "2026-12-11"
+    url: https://africasupplychain.net/la-tunisie-et-senegal-signent-un-plan-daction-commercial-pour-2027/
+    tier: 4
+    lang: fr
+    excerpt: >-
+      La Tunisie et le Sénégal ont signé, le 10 décembre 2026 à Tunis, un plan
+      d'action commercial pour 2027 visant à développer leurs échanges et leurs
+      partenariats économiques. [...] Signé par les ministres tunisien du
+      Commerce et du Développement des exportations, Samir Abid, et sénégalais
+      de l'Industrie et du Commerce, Serigne Guèye Diop.
+    note: >-
+      Read in full, published at 10:59 on 11 December. A trade-press account,
+      likely built on TAP and the ministry's figures. It explicitly states that
+      the two ministers signed the plan and lists the markets the proposed
+      maritime extension could serve as Senegal, Côte d'Ivoire, Guinea, Benin
+      and Cameroon. It adds that more than 50 Tunisian firms "seraient" already
+      established in Senegal, an unsourced conditional claim; that count is not
+      used in the event record.
+
+events:
+  - id: ev-tunisia-senegal-trade-action-plan-2026-12-10
+    date: "2026-12-10"
+    title_en: "Tunisia and Senegal sign a joint action plan for 2027 at the Tunisian-African business meetings"
+    title_fr: "La Tunisie et le Sénégal signent un plan d'action conjoint pour 2027 aux Rencontres d'affaires tuniso-africaines"
+    title_ar: "تونس والسنغال توقعان خطة عمل مشتركة لسنة 2027 على هامش لقاءات الأعمال التونسية الإفريقية"
+    category: economic
+    subcategory: trade-cooperation
+    location: [gov-tunis]
+    actors: [samir-abid]
+    institutions: [etat-tunisien]
+    causes: []
+    consequences: []
+    summary: >-
+      On Thursday 10 December 2026, at the Hôtel Regency in Gammarth in the
+      Tunis governorate, Tunisia and Senegal signed a joint action plan for
+      2027. The ceremony was held on the second day of the fourth Rencontres
+      d'affaires tuniso-africaines (Tunisia Africa Business Meetings, TABM 2026,
+      9-10 December), during the "Matinales de l'Export" session organised by
+      the Centre de promotion des exportations (CEPEX) and devoted to Senegal as
+      guest of honour. TAP, the state news agency, says the plan aims to
+      strengthen economic and commercial cooperation and to facilitate access
+      for Tunisian goods and services to the Senegalese market through trade
+      development, maritime connectivity, digitisation and support for
+      industrial and investment partnerships. The signature was reported by
+      TAP, African Manager, the Agence de Presse Africaine (APA), Diwan FM (a
+      TAP syndication) and Africa Supply Chain; Assabah News had announced it as
+      the second day's programme, and Nessma carried it in English from a TAP
+      copy.
+
+      TAP and African Manager describe the ceremony as chaired by Samir Abid,
+      Tunisia's minister of commerce and export development, and Serigne Guèye
+      Diop, Senegal's minister of industry and commerce, with Niger's minister
+      of agriculture Bilali Elhadj Gambobo present. APA and Africa Supply Chain
+      go further and say the two ministers signed the plan; no source read names
+      any other signatory. The Niger minister's name appears in variant
+      transliterations (Nessma's English TAP translation gives "Balla Haji
+      Gambooupo"), and he has no person record in the graph.
+
+      The scope reported after the ceremony is broader than a single trade
+      target. The plan provides for operating in 2027 the digital platform
+      launched in 2026 with the Senegalese agency under the African Continental
+      Free Trade Area, with work on electronic invoicing and shipping
+      procedures, and for studying an extension of the Misrata-Sfax maritime
+      line to the Gulf of Guinea, serving Senegal, Côte d'Ivoire, Guinea, Benin
+      and Cameroon. Abid set out four priorities: an institutional roadmap
+      before the next Tunisian-Senegalese joint commission, pilot projects in
+      industry and agri-food, more B2B meetings, and a joint monitoring and
+      evaluation mechanism. He put Senegal at about 11 per cent of Tunisian
+      exports to sub-Saharan Africa in 2025, TND 144 million, with nearly 200
+      Tunisian products entering the Senegalese market and Tunisian olive oil at
+      about 50 per cent and dates at about 47 per cent of that market. CEPEX
+      director-general Mourad Ben Hassine said Senegal is Tunisia's second
+      trading partner in sub-Saharan Africa and that trade remains concentrated
+      in raw materials; he named chemicals, energy and agri-food as sectors
+      where Tunisian firms are already present, with information and
+      communication technologies as the next opening.
+
+      The instrument has no published text. TAP's French copy calls it a "plan
+      d'action conjoint pour l'année 2027"; the Arabic TAP copy carried by Diwan
+      FM calls it a "خطة عمل ثلاثية لسنة 2027", a phrase Nessma's English TAP
+      translation renders as a "three-year action plan for 2027". The Arabic
+      adjective can also be read as "tripartite", although the French copy, the
+      Arabic headline and every source read name only Tunisia and Senegal as
+      parties. No source settles whether the document covers one year or three,
+      and no formal name in Arabic or English is otherwise given. No instrument
+      number, JORT publication, signed text or ministry communiqué was found, so
+      the record rests on TAP and the outlets that followed it and carries
+      needs-primary-source.
+
+      African Manager's 10 December piece also cites, as context, "la convention
+      signée en octobre 2026 entre le CEPEX et son homologue sénégalais". That
+      is a different instrument: a new CEPEX-ASEPEX protocol signed on
+      29 October 2026 at the Maison de l'Exportateur in Tunis by Mourad Ben
+      Hassine and ASEPEX director-general Amadou Diallo, updating a first
+      protocol of 18 December 2018 and an annex of 2 July 2024, concluded for
+      six years with a triennial action plan and annual programming. It is not
+      the 2027 bilateral plan. No source read reports another instrument signed
+      at the 10 December ceremony, and none reports the five CEPEX memorandums
+      announced on 1 December for TABM as signed.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      TAP (10 December 2026) for the signature, its stated scope and the two
+      ministers' chairmanship; African Manager (10 December 2026) for the
+      Matinales setting, the Niger minister's presence and the October CEPEX
+      context; African Manager (30 October 2026) and Africa Supply Chain
+      (30 October 2026) for the separate CEPEX-ASEPEX protocol, its date,
+      venue and signatories; APA (10 December 2026) and Africa Supply Chain
+      (11 December 2026) for the statement that the two ministers signed;
+      WebManagerCenter's TAP syndication (11 December 2026) for the
+      digital-platform, maritime-line and four-priority details; Diwan FM
+      (10 December 2026) and Nessma's TAP translation (10 December 2026) for the
+      Arabic "ثلاثية" wording and its English rendering.
+    reasoning: >-
+      A bilateral instrument was signed at a dated, public ceremony and the
+      signing is reported by the state news agency and by several credible
+      outlets, two of which explicitly name the two ministers as signatories.
+      That supports grade B. It is not grade A: no instrument text, instrument
+      number, JORT publication or ministry communiqué was found, and most of the
+      outlets reproduce TAP rather than witness the act independently. It is
+      written as an event, not an agreement record, because this run may propose
+      one event candidate and because a joint action plan is a political and
+      administrative framework whose text is unavailable; an agreement record
+      would have to assert a legal form, parties and terms that no source read
+      establishes. The trade figures are the ministers' and CEPEX's claims, not
+      independently verified statistics.
+    falsifiable_by: >-
+      An instrument text, ministry communiqué or JORT publication giving a
+      different date, venue, title or signatory; evidence that the document was
+      an annual action plan under the CEPEX-ASEPEX protocol rather than a
+      bilateral plan between the two states; or evidence that it covers three
+      years rather than 2027.
+    disputes: []
+    sources:
+      - tap-tunisie-senegal-plan-action-2026-12-10
+      - wmc-tunisie-senegal-plan-action-2026-12-11
+      - africanmanager-tunisie-senegal-plan-action-2026-12-10
+      - apa-tunis-senegal-plan-action-2026-12-10
+      - diwanfm-tunisie-senegal-plan-action-2026-12-10
+      - assabah-tabm-2026-12-10
+      - nessma-en-tunisie-senegal-plan-action-2026-12-10
+      - africanmanager-cepex-asepex-protocole-2026-10-30
+      - africasupplychain-cepex-asepex-2026-10-30
+      - africasupplychain-tunisie-senegal-plan-action-2026-12-11
+
+notes:
+  - >-
+    Note, not a record: a separate Tunisia-Senegal foreign ministry "plan
+    d'action commun de coopération" for 2026-2027 was handed by Mohamed Ali
+    Nafti to his Senegalese counterpart Cheikh Niang in Dakar in April 2026, in
+    the margins of the Dakar international forum on peace and stability in
+    Africa, per TAP via WebManagerCenter and African Manager on 21 April 2026.
+    It is a different ministry's instrument, covers 2026-2027 and is not the
+    10 December trade plan. No canonical record of it was found.
+  - >-
+    Note, not a record: CEPEX announced on 1 December 2026 that five memorandums
+    of understanding or action plans would be signed with African counterpart
+    agencies at TABM, and Assabah on 10 December quoted Mourad Ben Hassine on a
+    future new agreement with South Africa and executive action plans with
+    Guinea and Senegal. No source read reports which, if any, of the five were
+    signed on 9-10 December. This remains a lead for the next sweep.
+  - >-
+    Entities named in this file without canonical records: Serigne Guèye Diop
+    (Senegalese minister of industry and commerce), Bilali Elhadj Gambobo
+    (Niger's minister of agriculture), Mourad Ben Hassine (CEPEX
+    director-general), Amadou Diallo (ASEPEX director-general), Cheikh Oumar Ba
+    (Senegal's agriculture minister), CEPEX, ASEPEX, the Tunisian ministry of
+    commerce and export development, and Senegal. They are named in prose only;
+    no ids were invented. Samir Abid resolves to samir-abid, with position
+    p-commerce-samir-abid (minister of commerce, from 25 August 2024, ongoing).
+    The location gov-tunis is the Tunis governorate in data/regions.yaml; the
+    institution etat-tunisien is the contracting Tunisian state.

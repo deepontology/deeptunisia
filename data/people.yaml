@@ -5971,6 +5971,7 @@
   name_ar: عبد الوهاب عبد الله
   aliases: [الله]
   birth: "1940-02-14"
+  death: "2026-12-10"
   layers: [political, foreign, economic]
   tagline: "Presidential insider who ran foreign policy"
   tagline_fr: >-
@@ -6002,7 +6003,10 @@
     بورقيبة وسفارة لندن. من مهندسي المشهد الإعلامي في عهد بن علي.
   summary_ar_by: model-reviewed
   confidence: B
-  sources: [wikipedia-abdelwahab-abdallah]
+  sources:
+    - wikipedia-abdelwahab-abdallah
+    - kapitalis-abdelwahab-abdallah-death-2026-12-10
+    - africanmanager-abdelwahab-abdallah-death-2026-12-10
 
 - id: ahmed-ounaies
   name_en: Ahmed Ounaies

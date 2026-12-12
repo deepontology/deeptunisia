@@ -14035,3 +14035,123 @@
   - africanmanager-plan-action-2026-12-10
   - tap-copenhague-nafti-2025-06-04
   - nessma-sante-mou-2026-12-01
+
+# Daily sweep 2026-12-11: approved events
+- id: ev-sncft-line6-supervision-tender-2026-12-07
+  date: 2026-12-07
+  title_en: SNCFT publishes an EBRD-financed international tender for construction supervision on line 6
+  title_fr: La SNCFT publie un appel d'offres international financé par la BERD pour la supervision des travaux de la ligne 6
+  title_ar: الشركة الوطنية للسكك الحديدية التونسية تنشر مناقصة دولية ممولة من البنك الأوروبي للإعمار والتنمية للإشراف على أشغال الخط 6
+  category: economic
+  subcategory: transport-procurement
+  location:
+    - gov-tunis
+    - gov-kef
+  institutions:
+    - sncft
+    - ebrd
+  actors: []
+  causes: []
+  consequences: []
+  documents:
+    - https://ecepp.ebrd.com/delta/viewNotice.html?displayNoticeId=44778208
+  summary: On 7 December 2026 SNCFT published, on the EBRD Client E-Procurement Portal, an invitation for tenders for consultancy services to supervise the rehabilitation of line 6 between Jebel Jelloud and Kalaat Khasba (ECEPP 44778084; EBRD project 49086; exercise "PP3A Construction supervision Line 6"). The notice is an open tender, single stage, two-envelope; it was published at 06:22 and issued at 07:00 on 7 December 2026, closes on 5 February 2027 at 15:00 UK time, and is financed from the EBRD loan. The tender dossier and submissions are French-only. The notice is for supervision and control, not for the works themselves. SNCFT's communiqué of 9 December, relayed by Business News, Nessma TV and L'Economiste Maghrébin, says the works tender dossier is at an advanced stage and will be published in late December 2026 or early January 2027 at the latest. On Radio Nationale on 11 December, SNCFT communications director Hassen Miadi put the project at about 235 km, mainly infrastructure, 18 months from contract signature. African Manager and Tuniscope describe the 7 December notice loosely as a tender for the rehabilitation; the ECEPP notice and the SNCFT communiqué identify it as supervision. The 2017 EBRD loan and the 2021 general procurement notice cover both the Tunis-Kasserine track renewal and the Moknine-Mahdia doubling/electrification; this supervision contract is part of the first component, and the works themselves are not yet under tender.
+  confidence: A
+  basis: documented
+  attributed_to: EBRD Client E-Procurement Portal notice ECEPP 44778084 for the tender; the SNCFT communiqué of 9 December 2026 as relayed by Business News, Nessma TV and L'Economiste Maghrébin for the works-tender timetable; Hassen Miadi, SNCFT communications director, on Radio Nationale (11 December 2026) for the 235 km and 18 months.
+  falsifiable_by: A different ECEPP notice, a cancellation, or a notice showing the exercise covers works rather than supervision would correct the record; the works tender dossier or the signed supervision contract would fix the scope, duration and dates.
+  disputes:
+    - claim: The line 6 section runs from Jebel Jelloud to El Krib.
+      held_by: Nessma TV (9 December 2026)
+      source: nessma-sncft-programme-2026-12-09
+      assessment: The ECEPP notice, the SNCFT communiqué relays and Hassen Miadi name Kalaat Khasba; El Krib is a different locality on the same axis and is not adopted.
+      status: rejected
+  sources:
+    - sncft-ecepp-line6-supervision-2026-12-07
+    - bn-sncft-communique-2026-12-09
+    - nessma-sncft-programme-2026-12-09
+    - lecm-sncft-arrival-2026-12-11
+    - am-sncft-five-trains-2026-12-11
+    - tuniscope-sncft-five-trains-2026-12-11
+- id: ev-abdelwahab-abdallah-death-2026-12-10
+  date: 2026-12-10
+  title_en: Former foreign minister Abdelwahab Abdallah dies at 86
+  title_fr: Décès de l'ancien ministre des Affaires étrangères Abdelwaheb Abdallah à 86 ans
+  title_ar: وفاة وزير الخارجية الأسبق عبد الوهاب عبد الله عن 86 عاما
+  category: political
+  subcategory: obituary
+  actors:
+    - abdelwahab-abdallah
+  institutions: []
+  summary: On Thursday 10 December 2026 Abdelwahab Abdallah, foreign minister from 17 August 2005 to 14 January 2010, died at 86. He was born on 14 February 1940 in Monastir. He was Bourguiba's information minister and ambassador to the United Kingdom and Ireland from 1988 to 1990, then Ben Ali's minister-counsellor at the presidency and government spokesman until 2003, foreign minister from 2005 to 2010, and a political adviser at Carthage until Ben Ali's departure on 14 January 2011. He was imprisoned for about a year and a half after the revolution, notably over the management of the national television establishment. Foreign minister Mohamed Ali Nafti published a condolence communique. The person record abdelwahab-abdallah has birth 1940-02-14 and no death date; a flag below proposes adding 2026-12-10.
+  confidence: B
+  basis: reported
+  falsifiable_by: A family statement, an official biography or a foreign ministry record giving a different death date, age or career span would correct the record. A correction by either outlet would also reopen the grade.
+  sources:
+    - kapitalis-abdelwahab-abdallah-death-2026-12-10
+    - africanmanager-abdelwahab-abdallah-death-2026-12-10
+- id: ev-tunisia-senegal-trade-action-plan-2026-12-10
+  date: 2026-12-10
+  title_en: Tunisia and Senegal sign a joint action plan for 2027 at the Tunisian-African business meetings
+  title_fr: La Tunisie et le Sénégal signent un plan d'action conjoint pour 2027 aux Rencontres d'affaires tuniso-africaines
+  title_ar: تونس والسنغال توقعان خطة عمل مشتركة لسنة 2027 على هامش لقاءات الأعمال التونسية الإفريقية
+  category: economic
+  subcategory: trade-cooperation
+  location:
+    - gov-tunis
+  actors:
+    - samir-abid
+  institutions:
+    - etat-tunisien
+  causes: []
+  consequences: []
+  summary: |-
+    On Thursday 10 December 2026, at the Hôtel Regency in Gammarth in the Tunis governorate, Tunisia and Senegal signed a joint action plan for 2027. The ceremony was held on the second day of the fourth Rencontres d'affaires tuniso-africaines (Tunisia Africa Business Meetings, TABM 2026, 9-10 December), during the "Matinales de l'Export" session organised by the Centre de promotion des exportations (CEPEX) and devoted to Senegal as guest of honour. TAP, the state news agency, says the plan aims to strengthen economic and commercial cooperation and to facilitate access for Tunisian goods and services to the Senegalese market through trade development, maritime connectivity, digitisation and support for industrial and investment partnerships. The signature was reported by TAP, African Manager, the Agence de Presse Africaine (APA), Diwan FM (a TAP syndication) and Africa Supply Chain; Assabah News had announced it as the second day's programme, and Nessma carried it in English from a TAP copy.
+    TAP and African Manager describe the ceremony as chaired by Samir Abid, Tunisia's minister of commerce and export development, and Serigne Guèye Diop, Senegal's minister of industry and commerce, with Niger's minister of agriculture Bilali Elhadj Gambobo present. APA and Africa Supply Chain go further and say the two ministers signed the plan; no source read names any other signatory. The Niger minister's name appears in variant transliterations (Nessma's English TAP translation gives "Balla Haji Gambooupo"), and he has no person record in the graph.
+    The scope reported after the ceremony is broader than a single trade target. The plan provides for operating in 2027 the digital platform launched in 2026 with the Senegalese agency under the African Continental Free Trade Area, with work on electronic invoicing and shipping procedures, and for studying an extension of the Misrata-Sfax maritime line to the Gulf of Guinea, serving Senegal, Côte d'Ivoire, Guinea, Benin and Cameroon. Abid set out four priorities: an institutional roadmap before the next Tunisian-Senegalese joint commission, pilot projects in industry and agri-food, more B2B meetings, and a joint monitoring and evaluation mechanism. He put Senegal at about 11 per cent of Tunisian exports to sub-Saharan Africa in 2025, TND 144 million, with nearly 200 Tunisian products entering the Senegalese market and Tunisian olive oil at about 50 per cent and dates at about 47 per cent of that market. CEPEX director-general Mourad Ben Hassine said Senegal is Tunisia's second trading partner in sub-Saharan Africa and that trade remains concentrated in raw materials; he named chemicals, energy and agri-food as sectors where Tunisian firms are already present, with information and communication technologies as the next opening.
+    The instrument has no published text. TAP's French copy calls it a "plan d'action conjoint pour l'année 2027"; the Arabic TAP copy carried by Diwan FM calls it a "خطة عمل ثلاثية لسنة 2027", a phrase Nessma's English TAP translation renders as a "three-year action plan for 2027". The Arabic adjective can also be read as "tripartite", although the French copy, the Arabic headline and every source read name only Tunisia and Senegal as parties. No source settles whether the document covers one year or three, and no formal name in Arabic or English is otherwise given. No instrument number, JORT publication, signed text or ministry communiqué was found, so the record rests on TAP and the outlets that followed it and carries needs-primary-source.
+    African Manager's 10 December piece also cites, as context, "la convention signée en octobre 2026 entre le CEPEX et son homologue sénégalais". That is a different instrument: a new CEPEX-ASEPEX protocol signed on 29 October 2026 at the Maison de l'Exportateur in Tunis by Mourad Ben Hassine and ASEPEX director-general Amadou Diallo, updating a first protocol of 18 December 2018 and an annex of 2 July 2024, concluded for six years with a triennial action plan and annual programming. It is not the 2027 bilateral plan. No source read reports another instrument signed at the 10 December ceremony, and none reports the five CEPEX memorandums announced on 1 December for TABM as signed.
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: TAP (10 December 2026) for the signature, its stated scope and the two ministers' chairmanship; African Manager (10 December 2026) for the Matinales setting, the Niger minister's presence and the October CEPEX context; African Manager (30 October 2026) and Africa Supply Chain (30 October 2026) for the separate CEPEX-ASEPEX protocol, its date, venue and signatories; APA (10 December 2026) and Africa Supply Chain (11 December 2026) for the statement that the two ministers signed; WebManagerCenter's TAP syndication (11 December 2026) for the digital-platform, maritime-line and four-priority details; Diwan FM (10 December 2026) and Nessma's TAP translation (10 December 2026) for the Arabic "ثلاثية" wording and its English rendering.
+  reasoning: "A bilateral instrument was signed at a dated, public ceremony and the signing is reported by the state news agency and by several credible outlets, two of which explicitly name the two ministers as signatories. That supports grade B. It is not grade A: no instrument text, instrument number, JORT publication or ministry communiqué was found, and most of the outlets reproduce TAP rather than witness the act independently. It is written as an event, not an agreement record, because this run may propose one event candidate and because a joint action plan is a political and administrative framework whose text is unavailable; an agreement record would have to assert a legal form, parties and terms that no source read establishes. The trade figures are the ministers' and CEPEX's claims, not independently verified statistics."
+  falsifiable_by: An instrument text, ministry communiqué or JORT publication giving a different date, venue, title or signatory; evidence that the document was an annual action plan under the CEPEX-ASEPEX protocol rather than a bilateral plan between the two states; or evidence that it covers three years rather than 2027.
+  disputes: []
+  sources:
+    - tap-tunisie-senegal-plan-action-2026-12-10
+    - wmc-tunisie-senegal-plan-action-2026-12-11
+    - africanmanager-tunisie-senegal-plan-action-2026-12-10
+    - apa-tunis-senegal-plan-action-2026-12-10
+    - diwanfm-tunisie-senegal-plan-action-2026-12-10
+    - assabah-tabm-2026-12-10
+    - nessma-en-tunisie-senegal-plan-action-2026-12-10
+    - africanmanager-cepex-asepex-protocole-2026-10-30
+    - africasupplychain-cepex-asepex-2026-10-30
+    - africasupplychain-tunisie-senegal-plan-action-2026-12-11
+- id: ev-plf-2027-promulgation-2026-12-11
+  date: 2026-12-11
+  title_en: President Saied promulgates the 2027 finance law as law 2026-22 and JORT 118 publishes it
+  title_fr: Le président Saïed promulgue la loi de finances 2027, loi n° 2026-22, publiée au JORT 118
+  title_ar: رئيس الجمهورية قيس سعيد يصدر قانون المالية لسنة 2027، القانون عدد 22 لسنة 2026، بالرائد الرسمي عدد 118
+  category: political
+  subcategory: budget-process
+  location:
+    - gov-tunis
+  actors:
+    - kais-saied
+  institutions:
+    - presidency
+    - legislature
+    - cnrd
+  causes:
+    - ev-arp-plf-2027-transmitted-to-president-2026-12-10
+  summary: On Friday 11 December 2026 the Journal officiel de la République tunisienne published issue 118, which carries law n° 2026-22 of 10 December 2026 portant loi de finances pour 2027. The law is the version the Assembly of the Representatives of the People adopted on 4 December 2026 by 83 votes to 27 with 5 abstentions and transmitted to the President of the Republic on 10 December after the joint committee of the two chambers failed to agree a unified text. The text is promulgated by President Kaïs Saïed and published over pages 2950 onward of the issue, whose masthead is Friday 2 Rajab 1448 / 11 December 2026 and whose digital signature is dated 11 December 2026 at 15:52 +01. The CNRD's rejected articles 54 and 66 are not part of the law. Article 100 sets general application from 1 January 2027, with specific dates for some provisions. The same issue carries the finance minister's order of 11 December distributing the state budget. No separate Presidency communique of signature was read; the gazette text is the record.
+  confidence: A
+  basis: documented
+  falsifiable_by: A different JORT issue or law number, a Presidency record showing a return to the Assembly rather than a promulgation, or a later correction of the law's date or article 100 would correct the record.
+  sources:
+    - jort-118-2026-finance-law
+    - tunisienumerique-plf-2027-promulgation-ar-2026-12-11
+    - tunisienumerique-plf-2027-promulgation-fr-2026-12-11
+    - tunisienumerique-plf-2027-promulgation-en-2026-12-11
