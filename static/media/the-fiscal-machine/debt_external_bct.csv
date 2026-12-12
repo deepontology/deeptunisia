@@ -1,0 +1,17 @@
+id,category,metric,period,value_tnd_md,value_fx_or_pct,collateral_or_benchmark,grade,notes
+D01,imf_benchmark,IMF EFF Staff-Level Agreement,Oct 2022,5624,USD 1.9B (SDR 1.472B),4.5-10y; SDR+60bps (~3.4%-3.9%); 0 collateral,A,Last Art IV Feb 2021 (5y 9.5m gap)
+D02_2022,external_loan,Afreximbank Deal 1 (Initial),Apr 2022,2072,USD 700M at 5.76% fixed,USD 400M (57.1%) blocked at 1.65% ($300M net),B,7y/2y grace; drawn 2022-2023
+D02_2024,external_loan,Afreximbank Deal 2 (Amendment 1),Nov 2024,1589,USD 500M at 5.51% fixed,USD 350M (70.0%) blocked 5y at 1.65% ($150M net),A/B,Est 10%-11.5% eff net cost (Grade C)
+D02_2026,external_loan,Afreximbank Deal 3 (Amendment 2),Jun-Jul 2026,1460,USD 500M at 5.86% fixed + 0.25% fee,DATA GAP 4: Decree 2026-108 (JORT 8 Jun 2026) published no financial annex,B,Negotiated from ~9%/9.45% var; 7y/2y grace
+D03,external_loan,AfDB SONEDE + GCT + ONAS project loans,Sep-Nov 2026,954,EUR 111.5M + USD 110M + EUR 71M,SONEDE: 20y/5y 6M EURIBOR+0.80% project-ringfenced,A/B,"Cannot fund budget deficits; ONAS Board-approved 25 Nov 2026 pending signing/ratification, not disbursed; package near USD 240M headline (about USD 237M at 1.135)"
+D04,external_debt,Gross External Debt (all sectors incl ST),30 Jun 2026,127692.4,USD 43.12B at 2.9612 TND/USD,Narrower LT external debt = 68512 MD (39.9% GDP),A,BCT Table IX-1
+D05,eurobond,July 15 2026 Eurobond cash repayment,15 Jul 2026,2512.8,EUR 700M principal (6.375% coupon),2362.2 MD principal + 150.6 MD interest,B,Corrects EUR 750M error
+D06,monetary_financing,BCT claims on Central Government,Sep 2026,23818.7,10.9x vs 2181.9 MD (2019),19850.0 MD direct advances; 34.8B ceilings 2024-27,A,BCT Bulletin 236 Table I-1-A
+D07,crowding_out,Commercial bank claims on Central Gov,Aug 2026,35935.2,18.34% of bank assets (25.18% w/ BCT),Doubled from 9.04% (2019); BTA/BTC 38230 MD at 9.052%,A,BCT Bulletin 236 Table II-1-A
+D08,crowding_out,Real banking-system credit growth (BCT Claims on the Economy aggregate),2022-2025,,-0.33% / -6.23% / -3.24% / -2.45%,8M26: 66.1% loan growth impaired; NPL 15.1% / priv 20.8%,derived,"4 consecutive years of real contraction; BCT-bulletin aggregate, not BCT lending to businesses"
+D09,crowding_out,Bank NBI: Securities vs Lending Margin,FY 2025,3652,43.4% securities (+33.2%) vs 37.7% NIM (-14.6%),Securities overtook lending for first time (NIM 3170 MD),B,BCT 15th Banking Supervision Report
+D10,stabilizer,BCT Net Foreign Exchange Reserves,3 Dec 2026,22886,87 days of imports (≈ $7.73B),Down from 106 days (25184 MD Mar 2026) & 104d (Dec 25),A,Below 90-day prudential mark
+D11,stabilizer,Current Account Deficit,9M 2026,-5704.7,-3.0% GDP (vs -1.6% 2024 / -2.3% 2025),Nearly doubled vs -2980.4 MD in 9M 2025,A,Nearly doubled vs -2980.4 MD in 9M25; widening attributed to 2026 oil prices (energy trade)
+D12,stabilizer,Remittances + Tourism FX inflows,11M 2026,15972.9,8277.9 MD remit + 7695.0 MD tourism (≈ $5.40B),9M BPM6: 9266.7 MD remit (+9.8%) + 6369.6 MD tourism,A/B,Primary non-default stabilizer
+D13,opacity,Non-resident LT FX deposits at BCT,Sep 2026,2965.5,≈ $1.0B (down from 3578.2 MD Dec 24),DATA GAP 5: depositors rates maturities unpublished,A,BCT Table I-1-B
+D14,external_maturities,Four international bonds repaid Feb2024-Jul2026 (3 Eurobonds + 1 Samurai),Feb 2024-Jul 2026,9970 (approx),Eurobonds about 8910 MD (EUR850M + USD1.0B + EUR700M incl interest as reported) + JPY50B Samurai about 1060 MD,Jul 2026 EUR700M paid from reserves (financial account),B,Repayment-date conversions as reported

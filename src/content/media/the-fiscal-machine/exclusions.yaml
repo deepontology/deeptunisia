@@ -1,0 +1,219 @@
+# =============================================================================
+# "The Fiscal Machine" - Exclusions, 13 Open Data Gaps + 1 Resolved Gap & 20 Contradictions
+#
+# DeepTunisia transparency rule: missing official records, refuted popular
+# claims, and reconciled source contradictions are documented explicitly, never
+# silently interpolated or dropped.
+#
+# Categories: data-gap | contradiction-refuted | contradiction-resolved
+# =============================================================================
+
+exclusions:
+
+  # --- DATA GAPS (as of 11 December 2026; Gap 01 resolved by enactment) ---
+
+  - claim: "DATA GAP 01 (RESOLVED 11 Dec 2026): Final enacted finance law and JORT text"
+    reason: "Resolved by enactment: Law No. 2026-22 of 10 December 2026, published in JORT No. 118 on Friday 11 December 2026 (p. 2950), general entry into force 1 January 2027 (Art. 100). Headline totals in Arts. 1, 2, 5 and 7 match the draft figures re-verified here. This entry is kept as a resolved-gap record; Gaps 02-14 remain open below."
+    grade: documented
+    sources: [S28]
+    category: data-gap
+
+  - claim: "DATA GAP 02: Standalone Ministry of Finance PLF 2027 Budget Report PDF and H1 2026 Execution PDF"
+    reason: "Not published on finances.gov.tn as of 11 December 2026; lender-level 2027 external splits, STIR/STEG splits, and H1 2026 food vs transport splits are absent from official PDFs. Enactment in JORT No. 118 does not supply these annex splits."
+    grade: documented
+    sources: [S04, S12]
+    category: data-gap
+
+  - claim: "DATA GAP 03: Numeric USD/TND exchange-rate assumption in LF 2026 and PLF 2027"
+    reason: "Official budget documents state only qualitative 'dinar stability' without publishing a numeric USD/TND budget rate despite publishing exact FX elasticities (+59 MD fuel, +11.1 MD debt per +0.01)."
+    grade: documented
+    sources: [S02]
+    category: data-gap
+
+  - claim: "DATA GAP 04: Afreximbank June 2026 USD 500M contract financial annexes"
+    reason: "Presidential Decree 2026-108 (JORT 8 June 2026) was published without the financial annex. No internal annex article numbers are cited anywhere in this bundle. Whether a blocked low-yield cash deposit applies like 2022 ($400M) and 2024 ($350M) is publicly unverifiable."
+    grade: documented
+    sources: [S14]
+    category: data-gap
+
+  - claim: "DATA GAP 05: Bilateral loan terms and non-resident BCT FX deposit conditions"
+    reason: "Exact rates, grace periods, maturities, and depositor identities are unpublished for 2,965.5 MD (≈ $1.0B) non-resident BCT FX deposits, 2025 Algeria 1,477.7 MD drawings, 2023 Saudi $400M loan, Dec 2026 EUR 72.5M AFD loans, and Sep 2026 USD 110M AfDB GCT loan."
+    grade: documented
+    sources: [S15, S17]
+    category: data-gap
+
+  - claim: "DATA GAP 06: Contracted status of PLF 2027's 2,589 MD international market/private placement"
+    reason: "No underwriters, signed agreements, yields, or maturities have been published for the 37.65% market-dependent slice of planned 2027 external borrowing."
+    grade: documented
+    sources: [S01, S02]
+    category: data-gap
+
+  - claim: "DATA GAP 07: Post-2021 formal IMF Article IV report and Debt Sustainability Analysis"
+    reason: "5 years and 9.5 months surveillance gap since Country Report No. 21/44 (17 February 2021), interrupted only by informal Board briefings."
+    grade: documented
+    sources: [S13]
+    category: data-gap
+
+  - claim: "DATA GAP 08: BCT-Treasury Article 25 advance conventions and repayment schedules"
+    reason: "Statutory ceilings (7B + 7B + 11B + 9.8B enacted in Art. 12 of Law No. 2026-22 as an exception to Art. 25 of Law 2016-35) and BCT balance-sheet stock (19,850 MD direct advances, Sept 2026) are public, but exact tranche drawdowns and amortization schedules under the Art. 12 convention are unpublished."
+    grade: documented
+    sources: [S01, S17]
+    category: data-gap
+
+  - claim: "DATA GAP 09: November 2026 INS CPI, 2021-rebased CPI weights, net SMIG, and decile inflation"
+    reason: "Latest CPI is October 2026 on 2015 weights; INS publishes neither income-decile CPI nor a budget-subsidized-only basket weight; net SMIG after CNSS/IRPP is not officially tabulated."
+    grade: documented
+    sources: [S05, S06, S07]
+    category: data-gap
+
+  - claim: "DATA GAP 10: Full EBCNV 2021 decile-by-product incidence tables and full Hodges/El Lahga 2019 PDF"
+    reason: "Lafi 2026 draft archive failed to download and Hodges 2019 full PDF was unreachable (verified via Grade A UNICEF briefs); STEG 2026 LNG pass-through and fuel smuggling shares are also unpublished."
+    grade: documented
+    sources: [S09, S20]
+    category: data-gap
+
+  - claim: "DATA GAP 11: Audited SOE accounts after 2022 and enacted Arts. 56-61 settlement amounts"
+    reason: "Last published MoF SOE report stops at 2020-2022 accounts. Enacted Arts. 56-61 of Law No. 2026-22 (draft Arts. 52-57) print no dinar amounts for the CNRPS assumptions, the STS-to-SNDP/AGIL setoff, or the OACA waiver, and audited 2023-2026 accounts for CPG/GCT/STEG/STIR remain unpublished. Existence of each settlement is documented in S28; amounts are the open gap."
+    grade: documented
+    sources: [S01, S24]
+    category: data-gap
+
+  - claim: "DATA GAP 12: Community companies financial performance and salaried employment outcomes"
+    reason: "Only 5 community companies submitted 2024 financial statements to BTS; aggregate turnover, profit/loss, salaried jobs created (distinct from ~16,000 participants), and dissolutions are unpublished."
+    grade: documented
+    sources: [S26]
+    category: data-gap
+
+  - claim: "DATA GAP 13: Historical phosphate fiscal revenue series and tourism tax contribution"
+    reason: "No official MoF series isolates total phosphate royalties/taxes/dividends (2010 vs 2025) or total taxes generated by private tourism; calendar scope of the Minister's '2.8 Mt' 2026 phosphate quote is unclear."
+    grade: documented
+    sources: [S04, S21]
+    category: data-gap
+
+  - claim: "DATA GAP 14: Roll-call tallies for the community-company articles and aggregate ARP urgent-procedure counts"
+    reason: "Exact 1 December 2026 vote tallies for the community-company articles (draft Arts. 20-21, enacted Arts. 21-22) and total 2025-2026 examen en urgence loan ratios are unpublished in the JORT text; the JORT footnote records ARP deliberation and approval on 4 December 2026 without a tally."
+    grade: documented
+    sources: [S01, S03]
+    category: data-gap
+
+  # --- 20 RECONCILED SOURCE CONTRADICTIONS ---
+
+  - claim: "CONTRADICTION 01: PLF 2027 tax share 91.4% vs 91.7% (and 92.0%)"
+    reason: "Resolved: 91.38% (91.4%) is PLF 2027 tax/total revenue (91.97% excl. grants); 91.72% (91.7%) is 2014 actual outturn cited in parliament."
+    grade: documented
+    sources: [S01, S04]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 02: Viral claim 'top 10% consume 12x more fuel than other 90%'"
+    reason: "Refuted: implies 92.3% national share. Real figures are IMF 43% vs 7% (LMIC quintiles), Tunisia 16.4% vs 6.1% (all energy deciles), and 202x-212x Q5/Q1 gasoline."
+    grade: unsubstantiated
+    sources: [S08, S09, S10, S11]
+    category: contradiction-refuted
+
+  - claim: "CONTRADICTION 03: Subsidy incidence direction (pro-rich 16.4% vs 6.1% vs pro-poor 16.47% vs 3.42%)"
+    reason: "Resolved: opposite denominators on the same surveys (share of total subsidy dinars vs share of household disposable income). Both are simultaneously true."
+    grade: documented
+    sources: [S09, S10]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 04: Administered inflation 0.2% vs 1.2% vs 0.25%"
+    reason: "Resolved: total administered CPI rose +1.191% in Oct 2026; administered food alone rose +0.250% (+0.2% in Sept) vs +9.595% free food."
+    grade: documented
+    sources: [S05, S06]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 05: INS online hourly SMIG webpage (2.713 for 48h / 2.667 for 40h) vs JORT Decree 2026-67"
+    reason: "Resolved: primary law wins. 554.736 / 208h = 2.667 TND/h (48h) and 470.251 / 173.33h = 2.713 TND/h (40h); INS webpage inverted the two row labels."
+    grade: documented
+    sources: [S07]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 06: Non-tax revenue '~18% in 2010 to <8% in 2026'"
+    reason: "Resolved: LF 2010 law was 18.10% but 2010 actual outturn was 14.33% (plus 2012 oil-royalty reclassification); LF 2026 is 8.44% (2026 exp. 9.18%); only PLF 2027 drops below 8% (7.98%)."
+    grade: documented
+    sources: [S01, S04]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 07: PLF 2027 subsidy split 7,713/4,133 vs 7,090/4,036/720 MD"
+    reason: "Resolved: ARP General Report 122289.pdf pp. 50-52, 62 supersedes earlier pre-report derivations."
+    grade: documented
+    sources: [S02]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 08: H1 2026 fuel subsidies vs capital investment (+762 MD vs -106 MD)"
+    reason: "Resolved: fuel subsidies (2,427 MD) exceeded Section 4 direct investment (1,664.7 MD) by 762.3 MD, while broader development spending was 2,533 MD."
+    grade: reported
+    sources: [S12]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 09: Oil price fiscal sensitivity 160 MD vs 172 MD per +USD 1/bbl"
+    reason: "Resolved: ARP General Report 122289.pdf p. 51 Grade A figure is +172 MD per +USD 1/bbl above USD 80/bbl."
+    grade: documented
+    sources: [S02]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 10: July 15, 2026 Eurobond size EUR 750M vs EUR 700M"
+    reason: "Refuted EUR 750M: primary redemption records confirm EUR 700M (2,362.2 MD principal + 150.6 MD interest = 2,512.8 MD)."
+    grade: reported
+    sources: [S16]
+    category: contradiction-refuted
+
+  - claim: "CONTRADICTION 11: FX reserves 106 days vs 87 days"
+    reason: "Resolved vintage update: 106 days (25,184 MD) was 6 March 2026; BCT live portal on 3 Dec 2026 stands at 87 days (22,886 MD)."
+    grade: documented
+    sources: [S19]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 12: Afreximbank sequence ('2023 $500M') and rates (9% vs 9.45% vs 5.86% vs 10-11.5%)"
+    reason: "Resolved: three distinct deals (Apr 2022 $700M at 5.76%/$400M collateral; Nov 2024 $500M at 5.51%/$350M collateral with 10-11.5% Grade C effective net cost; Jun-Jul 2026 $500M at 5.86% fixed negotiated from ~9%/9.45% variable, collateral undisclosed)."
+    grade: reported
+    sources: [S14]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 13: LF 2026 external borrowing identified (2.98B vs full breakdown)"
+    reason: "Resolved: 2,983 MD was budget support (incl. 929 MD unnamed), plus 2,250 MD project + 200 MD retroceded + 1,375 MD market-dependent; actual expected fell 2,539 MD short to 4,269 MD."
+    grade: documented
+    sources: [S02, S04]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 14: 2010 primary energy independence 80.5% vs 93%-95% press quotes"
+    reason: "Resolved: ONEM primary balance sheet proves 80.5% (8,293 / 10,306 ktep); 93%-95% press figures are unreconciled and excluded."
+    grade: documented
+    sources: [S23]
+    category: contradiction-refuted
+
+  - claim: "CONTRADICTION 15: Community companies count (~270) and thresholds (50 members / 20k TND) vs current law & figures"
+    reason: "Resolved: Decree-Law 2025-3 dated 2 Oct 2025 (JORT No. 121 published 3 Oct 2025) lowered thresholds to 10/15 members and 5k/10k TND; snapshots are 325 constituted (Aug 2026 snapshot) with 97 active (Oct 2026 snapshot), and 373 created / 105 notified / 77 disbursed (23 Nov 2026). Do not merge the Aug and Oct snapshots into one date."
+    grade: documented
+    sources: [S25, S26]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 16: Energy subsidies as % of GDP in 2012 (12% ISS vs 2.8% IMF)"
+    reason: "Excluded ISS 12% figure as likely scope conflation; use IMF 2.8% (2012) and World Bank 4.1% energy / 6.7% total subsidies (2025)."
+    grade: documented
+    sources: [S08]
+    category: contradiction-refuted
+
+  - claim: "CONTRADICTION 17: Current account deficit 2025-2026 (WB summary 1.6%/2.4% vs BCT BPM6 -2.3%/-3.0%)"
+    reason: "Resolved: BCT primary BPM6 series gives -1.6% (2024), -2.3% (2025), and -3.0% GDP (-5,704.7 MD) in 9M 2026, the widening attributed to 2026 oil prices (energy trade channel). The July 2026 EUR 700M Eurobond repayment is a financial-account/reserve operation and is not part of the current-account deficit."
+    grade: documented
+    sources: [S17]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 18: Household survey vintages for subsidy incidence (2010 vs 2015 vs 2016 vs 2021)"
+    reason: "Resolved: always state survey year explicitly; institutional Grade A tables rest on EBCNV 2010-2016 while EBCNV 2021 is currently a Grade C draft."
+    grade: documented
+    sources: [S09, S10, S11, S20]
+    category: contradiction-resolved
+
+  - claim: "CONTRADICTION 19: PLF 2027 press typo (49,006 MD tax) and year swap (11,593 MD 2027 deficit)"
+    reason: "Refuted press errors from primary PDFs: PLF 2027 tax is 49,600 MD (122075.pdf p. 3); 11,593 MD deficit and 4,269 MD external borrowing are 2026 expected outturns."
+    grade: documented
+    sources: [S01, S02]
+    category: contradiction-refuted
+
+  - claim: "CONTRADICTION 20: UN-ESCWA 2022 Section 4.5 prose (54%/13%) vs Table 4.8 arithmetic (42.61%/19.09%)"
+    reason: "Resolved original audit catch: UN-ESCWA prose accidentally cited the adjacent Disposable Income column (54.31%/12.99%). Table 4.8 Indirect Subsidies column sums to 42.61% (D8-D10) and 19.09% (D1-D3)."
+    grade: documented
+    sources: [S10]
+    category: contradiction-resolved

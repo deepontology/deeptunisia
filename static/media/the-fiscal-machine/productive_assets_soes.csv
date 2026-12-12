@@ -1,0 +1,13 @@
+id,category,metric,baseline_2010,val_2024,val_2025,val_2026_latest,structural_change,grade
+E01,phosphate,CPG commercial phosphate output (Mt),8.131,3.03,3.6,1.7 H1 (2.8 period unclear),35%-44% of 2010 output; 9M26 exports -16.5%,A/B/C
+E02,energy,Domestic crude oil production,3788 ktep (~78 kbbl/d),1342 kt (28.5 kbbl/d),1184 kt (25.2 kbbl/d),797 kt Aug (26.03 kbbl/d Sep),-69% volume decline since 2010,A
+E03,energy,Domestic natural gas production (ktep-pci),3075,1233,1129,763 to Aug,-63% decline; Algerian gas purchases 2824 ktep,A
+E04,energy,Primary energy independence rate,80.5%,41% (31% excl royalty),35% (27% excl royalty),32% (26% excl royalty) Sep,-48.5 percentage points since 2010,A
+E05,energy,Energy trade balance (MD),-483.4,-10745,-11023,-11392 (9M 2026),>23x full-year 2010 gap in 9 months (+37% YoY),A
+E06,soes,SOE debt & fiscal transfers,,2022 losses ~4270 MD,Non-fin dividends 107.9 MD,Debt ~40% GDP (15% guar); 17640 MD transfers,35.7% of non-debt spending; dividends collapsed from 605.3 MD (2023),A/B
+E07,tourism,Tourism BoP receipts (MD),,,,6369.6 (9M +4.46%) / 7695.0 (11M +2.5%),Private BoP services export; not non-tax budget revenue,A/B
+E08,community_cos,Legal minimum members & capital,,,Decree-Law 2025-3 (Oct 2025),Decree-Law 2025-3 dated 2 Oct 2025; JORT 121 published 3 Oct 2025,Cut from 50 members & 10k/20k TND; 10y tax exemption,A
+E09,community_cos,Companies created / active / disbursed,,,,325 constituted (Aug snapshot) / 97 active (Oct snapshot); 373 created / 105 notified / 77 disbursed (23 Nov),0.04% of 836808 private firms; only 5 filed 2024 accounts,A/B
+E10,community_cos,Cumulative FNE public credit lines & land,,,,135 MD FNE (2023-27) + 10 MD SOTUGAR; 28 MD BTS actual; 24/38 farms (11216/17014 ha),Low disbursement vs commitment; 40 MD in enacted Arts. 21-22,A/B
+E11,soes,SOE cross-debt settlement Arts. 56-61 (no dinar amounts printed),,,,CNRPS Arts.56-58; STS to SNDP/AGIL Arts.59-60; OACA waiver Art.61,Existence documented (JORT 118); amounts remain Gap 11,A
+E12,phosphate,CPG 2022 dividend share to equity Art. 62 (no amount in JORT; 134.9 MD Grade B external),,,,Conversion authorised in Art. 62,"Label 134.9 MD as external Grade B, not JORT",A/B

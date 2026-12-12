@@ -1,0 +1,77 @@
+components:
+  - type: article
+    required: true
+
+  - type: evidence-ledger
+    required: true
+    config:
+      show_orphaned: true
+
+  - type: timeline
+    required: true
+    config:
+      range: [2010, 2027]
+      style: sidebar
+      events_source: timeline.yaml
+
+  - type: source-registry
+    required: true
+
+  - type: data-tables
+    required: true
+    config:
+      tables:
+        - file: data/plf2027_budget.csv
+          title:
+            en: "Enacted Law 2026-22 fiscal balance sheet and LF 2026 comparison"
+            fr: "Projet de Loi de Finances 2027 et comparaison LF 2026"
+            ar: "الميزانية العمومية لمشروع قانون المالية 2027 مقارنة بقانون 2026"
+          description:
+            en: "Revenue, expenditure, deficit, subsidies, debt service, and treasury borrowing needs in million TND and indicative USD at 2.96 TND/USD"
+        - file: data/cpi_smig.csv
+          title:
+            en: "CPI inflation, food prices, and real SMIG erosion, 2015 to October 2026"
+            fr: "Inflation IPC, prix alimentaires et SMIG réel, 2015 à octobre 2026"
+            ar: "التضخم وأسعار الغذاء والأجر الأدنى الحقيقي من 2015 إلى أكتوبر 2026"
+          description:
+            en: "INS base 2015=100 overall and food indices alongside nominal and real 48-hour SMIG"
+        - file: data/subsidy_incidence.csv
+          title:
+            en: "Universal subsidy incidence across both denominators"
+            fr: "Incidence des subventions universelles selon les deux dénominateurs"
+            ar: "توزيع الدعم الشامل وفق المقامين الحسابيين"
+          description:
+            en: "UN-ESCWA Table 4.8 corrected shares, Table 4.7 income ratios, Hodges/UNICEF energy deciles, and World Bank quintile ratios"
+        - file: data/afreximbank_afdb.csv
+          title:
+            en: "Afreximbank budget-support deals, AfDB project loans, and IMF EFF benchmark"
+            fr: "Prêts Afreximbank, projets BAD et référence FMI"
+            ar: "قروض أفريكسيمبنك ومشاريع البنك الإفريقي للتنمية ومرجع صندوق النقد"
+          description:
+            en: "Terms, cash collateral blocks, redaction gaps, and July 2026 EUR 700M Eurobond repayment"
+        - file: data/bct_crowding_out.csv
+          title:
+            en: "BCT monetary financing, bank sovereign crossover, credit crunch, and FX reserves"
+            fr: "Avances BCT, éviction bancaire, contraction du crédit et réserves"
+            ar: "تمويل البنك المركزي وتقاطع سندات البنوك وانكماش الائتمان والاحتياطي"
+          description:
+            en: "BCT claims (10.9x), 2025 NBI securities crossover (43.4% vs 37.7%), 4-year real credit contraction, and 87-day reserves"
+        - file: data/community_companies.csv
+          title:
+            en: "Community companies audit: Decree-Law 2025-3 rules, counts, FNE funding, and state land"
+            fr: "Audit des sociétés communautaires : décret-loi 2025-3, effectifs, FNE et terres"
+            ar: "تدقيق الشركات الأهلية: قواعد 2025، الأعداد، تمويلات الصندوق الوطني للتشغيل، والأراضي"
+          description:
+            en: "325 constituted (Aug snapshot) / 97 active (Oct snapshot) / 373 created / 105 notified / 77 disbursed / 5 filings, 135 MD FNE committed vs 28 MD BTS disbursed"
+        - file: data/productive_assets_soes.csv
+          title:
+            en: "State productive assets, energy balance, and SOE fiscal drag, 2010 to 2026"
+            fr: "Actifs productifs de l'Etat, bilan énergétique et entreprises publiques, 2010 à 2026"
+            ar: "الأصول الإنتاجية للدولة والميزان الطاقي وعبء المؤسسات العمومية من 2010 إلى 2026"
+          description:
+            en: "Phosphate, crude oil, natural gas, energy independence (80.5% to 32%), SOE debt (~40% GDP), and transfers"
+
+  - type: exclusions
+    required: true
+    description:
+      en: "13 open official data gaps (Gap 01 resolved by enactment in JORT No. 118) and 20 reconciled source contradictions kept transparent alongside the narrative"

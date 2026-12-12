@@ -1,0 +1,199 @@
+entities:
+  - id: arp-parliament
+    name:
+      en: "Assembly of the Representatives of the People (ARP)"
+      ar: "مجلس نواب الشعب"
+    role: institutional
+    mention_count: 5
+    graph_link: /network?entity=arp-parliament
+    description:
+      en: "Tunisian legislative chamber that adopted the 2027 finance text on 4 December 2026, enacted as Law No. 2026-22 (JORT No. 118, 11 December 2026)"
+  - id: cnrd-council
+    name:
+      en: "National Council of Regions and Districts (CNRD)"
+      ar: "المجلس الوطني للجهات والأقاليم"
+    role: institutional
+    mention_count: 2
+    graph_link: /network?entity=cnrd-council
+    description:
+      en: "Second parliamentary chamber named in the promulgation preamble of Law No. 2026-22; its joint-committee positions on individual articles are recorded in the research ledger"
+  - id: mof-tunisia
+    name:
+      en: "Ministry of Finance"
+      ar: "وزارة المالية"
+    role: primary_subject
+    mention_count: 6
+    graph_link: /network?entity=mof-tunisia
+    description:
+      en: "Treasury and state budget authority publishing fiscal outturns, finance-law drafts and enacted texts, and state-owned enterprise reports"
+  - id: bct-central-bank
+    name:
+      en: "Central Bank of Tunisia (BCT)"
+      ar: "البنك المركزي التونسي"
+    role: primary_subject
+    mention_count: 8
+    graph_link: /network?entity=bct-central-bank
+    description:
+      en: "Monetary authority managing FX reserves, banking supervision, balance-of-payments statistics, and Article 25 Treasury advances"
+  - id: ins-tunisia
+    name:
+      en: "National Institute of Statistics (INS)"
+      ar: "المعهد الوطني للإحصاء"
+    role: institutional
+    mention_count: 5
+    graph_link: /network?entity=ins-tunisia
+    description:
+      en: "Official statistical agency publishing monthly CPI bulletins, regime weights, and the national enterprise register"
+  - id: imf-fund
+    name:
+      en: "International Monetary Fund (IMF)"
+      ar: "صندوق النقد الدولي"
+    role: multilateral
+    mention_count: 5
+    graph_link: /network?entity=imf-fund
+    description:
+      en: "Multilateral lender with which Tunisia reached a USD 1.9B EFF staff-level agreement in October 2022; last formal Article IV review concluded February 2021"
+  - id: afreximbank
+    name:
+      en: "Afreximbank"
+      ar: "البنك الإفريقي للتصدير والاستيراد"
+    role: lender
+    mention_count: 5
+    graph_link: /network?entity=afreximbank
+    description:
+      en: "African Export-Import Bank providing three direct budget-support facilities to Tunisia in 2022, 2024, and 2026 totaling USD 1.7B"
+  - id: afdb-bank
+    name:
+      en: "African Development Bank (AfDB)"
+      ar: "البنك الإفريقي للتنمية"
+    role: multilateral
+    mention_count: 3
+    graph_link: /network?entity=afdb-bank
+    description:
+      en: "Multilateral development bank financing ringfenced sovereign water, wastewater, and chemical environmental projects in Tunisia"
+  - id: world-bank
+    name:
+      en: "World Bank"
+      ar: "البنك الدولي"
+    role: multilateral
+    mention_count: 3
+    graph_link: /network?entity=world-bank
+    description:
+      en: "Multilateral institution publishing Tunisia's Poverty Assessment and subsidy incidence quintile benchmarks"
+  - id: un-escwa
+    name:
+      en: "UN-ESCWA"
+      ar: "الإسكوا"
+    role: multilateral
+    mention_count: 3
+    graph_link: /network?entity=un-escwa
+    description:
+      en: "United Nations Economic and Social Commission for Western Asia, publisher of the 2022 Commitment to Equity Tunisia fiscal incidence study"
+  - id: unicef-tunisia
+    name:
+      en: "UNICEF Tunisia"
+      ar: "يونيسف تونس"
+    role: multilateral
+    mention_count: 3
+    graph_link: /network?entity=unicef-tunisia
+    description:
+      en: "UN agency publishing Tunisia Social Protection Budget Briefs and poverty-reduction cost-effectiveness models"
+  - id: steg-utility
+    name:
+      en: "STEG"
+      ar: "الشركة التونسية للكهرباء والغاز"
+    role: soe
+    mention_count: 3
+    graph_link: /network?entity=steg-utility
+    description:
+      en: "State electricity and gas utility absorbing an estimated 3,676 MD in PLF 2027 energy subsidies"
+  - id: stir-refinery
+    name:
+      en: "STIR"
+      ar: "الشركة التونسية لصناعات التكرير"
+    role: soe
+    mention_count: 2
+    graph_link: /network?entity=stir-refinery
+    description:
+      en: "State petroleum refining company absorbing an estimated 3,414 MD in PLF 2027 fuel subsidies"
+  - id: cpg-phosphate
+    name:
+      en: "Compagnie des Phosphates de Gafsa (CPG)"
+      ar: "شركة فسفاط قفصة"
+    role: soe
+    mention_count: 3
+    graph_link: /network?entity=cpg-phosphate
+    description:
+      en: "State phosphate producer whose commercial output dropped from 8.131 Mt in 2010 to 3.03-3.6 Mt in 2024-2025"
+  - id: onem-energy
+    name:
+      en: "National Observatory of Energy and Mines (ONEM)"
+      ar: "المرصد الوطني للطاقة والمناجم"
+    role: institutional
+    mention_count: 3
+    graph_link: /network?entity=onem-energy
+    description:
+      en: "Official energy observatory tracking domestic oil, gas, primary energy independence, and the energy trade balance"
+  - id: bts-bank
+    name:
+      en: "Tunisian Solidarity Bank (BTS)"
+      ar: "البنك التونسي للتضامن"
+    role: soe
+    mention_count: 2
+    graph_link: /network?entity=bts-bank
+    description:
+      en: "Public micro-finance bank administering FNE credit lines for community companies"
+  - id: kais-saied
+    name:
+      en: "President Kais Saied"
+      ar: "الرئيس قيس سعيد"
+    role: political
+    mention_count: 2
+    graph_link: /network?entity=kais-saied
+    description:
+      en: "President of Tunisia who rejected IMF conditionality in April 2023 citing the January 1984 bread riots and championed community companies"
+  - id: cnrps-fund
+    name:
+      en: "National Retirement and Social Welfare Fund (CNRPS)"
+      ar: "الصندوق الوطني للتقاعد والحيطة الاجتماعية"
+    role: institutional
+    mention_count: 1
+    graph_link: /network?entity=cnrps-fund
+    description:
+      en: "Social-security fund whose claims on four public enterprises are assumed by the state under Art. 57 of Law No. 2026-22, with setoff and capital subscription under Art. 58"
+  - id: sndp-agil
+    name:
+      en: "National Company for Petroleum Product Distribution (SNDP / AGIL)"
+      ar: "الشركة الوطنية لتوزيع البترول"
+    role: soe
+    mention_count: 1
+    graph_link: /network?entity=sndp-agil
+    description:
+      en: "State fuel distributor and creditor of the Sugar Company (STS) under Arts. 59-60 of Law No. 2026-22; settlement is by setoff against deferred profits due to the state, not a CNRPS claim"
+  - id: sts-sugar
+    name:
+      en: "Sugar Company (STS)"
+      ar: "الشركة التونسية للسكر"
+    role: soe
+    mention_count: 1
+    graph_link: /network?entity=sts-sugar
+    description:
+      en: "State sugar company whose debt to SNDP/AGIL is assumed by the state under Art. 59 of Law No. 2026-22, with capital subscription authorised under Art. 60"
+  - id: oaca-airports
+    name:
+      en: "Civil Aviation and Airports Authority (OACA)"
+      ar: "ديوان الطيران المدني والمطارات"
+    role: soe
+    mention_count: 1
+    graph_link: /network?entity=oaca-airports
+    description:
+      en: "Airport authority whose recorded tax debts and penalties are waived under Art. 61 of Law No. 2026-22; no dinar amount is printed in the article"
+  - id: sonede-water
+    name:
+      en: "SONEDE"
+      ar: "الشركة الوطنية لاستغلال وتوزيع المياه"
+    role: soe
+    mention_count: 1
+    graph_link: /network?entity=sonede-water
+    description:
+      en: "National water utility in the AfDB package approved in September 2026 (EUR 111.5M SONEDE component; package headlined near USD 240 million, about USD 237 million at EUR/USD 1.135 including the USD 110M GCT component)"
