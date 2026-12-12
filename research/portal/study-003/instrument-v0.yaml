@@ -121,7 +121,7 @@ items:
     text_ar: "استعمل لوحة الخزينة: انقل المال بين بنود ميزانية الدولة لسنة 2027، كمواطن. ابدأ من المشروع. كل نقلة تحمل قطعة واحدة من 100 مليون دينار. أنهِ عندما تكون المحفظة فارغة وتكون قد قمت بنقلة واحدة على الأقل أو أشرت إلى أنك تُبقي على المشروع كما هو تمامًا. الإبقاء على المشروع إجابة صحيحة، وليس تخطّيًا."
     response: allocation
     required: true
-    notes: "Amounts are the draft figures from figures-2027.yaml, labelled draft, not verified. Freeze only on adopted-law rows with page references. The subsidy memo is split into fuel and electricity versus basic food; the 2027 split by type is derived from the two containing lines and is labelled as such on screen. The small missions reported only as one group are split by their 2026 adopted shares into Religious Affairs, Communication Technologies, State Domains and Land Affairs, and Courts and Oversight; the National Council of Regions and Districts is counted with Parliament and the Higher Council of Education with Higher Education. The six derived rows sum to the group total and are labelled derived."
+    notes: "Amounts are the draft figures from figures-2027.yaml, labelled draft, not verified. Freeze only on adopted-law rows with page references. The subsidy memo is split into fuel and electricity (7,090 MD) versus basic food (4,036 MD) under the enacted Finance Law 2027 (Law No. 2026-22, JORT No. 118); the remaining 720 MD of public transport subsidies sits inside the transport line. The small missions reported only as one group are split by their 2026 adopted shares into Religious Affairs, Communication Technologies, State Domains and Land Affairs, and Courts and Oversight; the National Council of Regions and Districts is counted with Parliament and the Higher Council of Education with Higher Education. The six derived rows sum to the group total and are labelled derived."
     allocation:
       envelope_md: 59932.000
       tolerance: 0.005
@@ -141,9 +141,9 @@ items:
       - { id: finance, draft_md: 1626.6, locked: false }
       - { id: economy, draft_md: 794.1, locked: false }
       - { id: farming, draft_md: 2530, locked: false }
-      - { id: subsidies_energy, draft_md: 7712.588, locked: false }
-      - { id: subsidies_food, draft_md: 4133.412, locked: false }
-      - { id: energy_trade, draft_md: 272.8, locked: false }
+      - { id: subsidies_energy, draft_md: 7090, locked: false }
+      - { id: subsidies_food, draft_md: 4036, locked: false }
+      - { id: energy_trade, draft_md: 992.8, locked: false }
       - { id: tourism, draft_md: 182.14, locked: false }
       - { id: roads_housing, draft_md: 2249, locked: false }
       - { id: environment, draft_md: 524, locked: false }

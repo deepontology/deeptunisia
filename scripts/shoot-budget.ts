@@ -178,20 +178,17 @@ async function checkBoard(
 			}
 			const deskLegend = (await page.locator('.board .legend-notes').innerText()).replace(/\s+/g, ' ');
 			if (/change of basket|changement de panier|تغيّر السلة/i.test(deskLegend)) fail(`${name} basket claim`, 'the legend still claims a change of basket');
-			/* French copy writes its own decimal comma and thin space grouping. */
-			const bound = locale === 'fr' ? /7\s?617,4/ : /7,617\.4/;
-			const worst = locale === 'fr' ? /177,6/ : /177\.6/;
-			if (!bound.test(deskLegend)) fail(`${name} containment`, 'the desk legend does not state the containment bound');
-			if (!worst.test(deskLegend)) fail(`${name} containment`, 'the desk legend does not state the 177.6 MD worst case');
-			const conditional =
-				locale === 'ar' ? /إذا كانت مذكرة/.test(deskLegend) : locale === 'fr' ? /si la note 2027 se situe/i.test(deskLegend) : /if the 2027 memo sits/i.test(deskLegend);
-			if (!conditional) fail(`${name} containment`, 'the desk legend states containment as a fact, not an assumption');
+			/* French copy writes its figures with a thin-space grouping. */
+			const enactedFigure = locale === 'fr' ? /7\s?090/ : /7,090/;
+			if (!enactedFigure.test(deskLegend)) fail(`${name} enacted split`, 'the desk legend does not state the enacted 7,090 MD fuel subsidy');
+			if (!/2026-22/.test(deskLegend)) fail(`${name} enacted split`, 'the desk legend does not name Law 2026-22');
+			if (/7,617|7\s?617,4|177[.,]6/.test(deskLegend)) fail(`${name} enacted split`, 'the desk legend still states the draft containment bound');
 		}
 
 		const legendText = (await page.locator('.board .legend-notes').innerText()).replace(/\s+/g, ' ');
 		const derivedWord = locale === 'ar' ? /مشتق/g : locale === 'fr' ? /dériv/gi : /derived/gi;
 		const derivedCount = (legendText.match(derivedWord) ?? []).length;
-		if (derivedCount !== 1) fail(`${name} derived note`, `the legend states the derived split ${derivedCount} times, not once`);
+		if (derivedCount !== 1) fail(`${name} derived note`, `the legend states the derived remainder ${derivedCount} times, not once`);
 
 		// The explicit keep-draft control: Finish is disabled until a move or the tick.
 		const finish = page.locator('.board .finish');

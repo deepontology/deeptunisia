@@ -99,12 +99,19 @@ for (const [year, y] of years) {
 	ok(`${year}: every board line has a value, none negative`, [...MOVABLE_ORDER, ...LOCKED_ORDER].every((id) => typeof byLine[id] === 'number' && byLine[id] >= 0));
 }
 
-// The subsidy split is derived, sums to the memo, and the containing lines stay positive.
+// The enacted subsidy split (Law No. 2026-22) sums to the memo, and the containing lines stay positive.
 const subsidyEnergy = lines.movable.find((l) => l.id === 'subsidies_energy')!;
 const subsidyFood = lines.movable.find((l) => l.id === 'subsidies_food')!;
 const memo = figures.rows.find((r) => r.id === 'subsidies_total_memo')!;
-ok('the two subsidy lines sum to the memo', Math.abs(subsidyEnergy.draft + subsidyFood.draft - memo.amount_md) < 1e-6, `${subsidyEnergy.draft} + ${subsidyFood.draft} vs ${memo.amount_md}`);
-ok('the energy and trade remainder is the two missions less the memo', Math.abs(lines.movable.find((l) => l.id === 'energy_trade')!.draft - 272.8) < 1e-6);
+const transportSubsidy = figures.rows.find((r) => r.id === 'subsidies_transport_2027')!;
+ok('the enacted fuel and food lines are 7,090 and 4,036 MD', Math.abs(subsidyEnergy.draft - 7090) < 1e-6 && Math.abs(subsidyFood.draft - 4036) < 1e-6, `${subsidyEnergy.draft}, ${subsidyFood.draft}`);
+ok('the enacted transport subsidy memo row is 720 MD', Math.abs(transportSubsidy.amount_md - 720) < 1e-6, `${transportSubsidy.amount_md}`);
+ok(
+	'the three enacted subsidy rows sum to the memo',
+	Math.abs(subsidyEnergy.draft + subsidyFood.draft + transportSubsidy.amount_md - memo.amount_md) < 1e-6,
+	`${subsidyEnergy.draft} + ${subsidyFood.draft} + ${transportSubsidy.amount_md} vs ${memo.amount_md}`
+);
+ok('the energy and trade remainder is the two missions less fuel and food subsidies', Math.abs(lines.movable.find((l) => l.id === 'energy_trade')!.draft - 992.8) < 1e-6);
 for (const l of lines.movable) ok(`line ${l.id} is not negative`, l.draft >= 0, `${l.draft}`);
 
 // Set a line to an exact amount: one undo, the difference goes to the purse, the cap and purse refuse.
@@ -314,8 +321,8 @@ const landingSource = readFileSync(join(ROOT, 'src/lib/budget-study/landing-copy
 ok('the landing no longer says the floor is pending', !/proposed amendment|amendement proposé|تعديل مقترح/.test(landingSource));
 ok('the Arabic floor is a minimum, not a ceiling', /إلّا فوق 300 إجابة/.test(landingSource) && !/سقف 300/.test(landingSource));
 ok('the board no longer claims a change of basket', !/change of basket|changement de panier|تغيّر السلة/i.test(boardCopySource));
-ok('the board states the containment bound', /7,617\.4/.test(boardCopySource) && /7,890\.2/.test(boardCopySource) && /177\.6 MD|177,6 MD|177\.6 م\.د/.test(boardCopySource));
-ok('the containment is worded as an assumption', /as assumed here/.test(boardCopySource) && /comme on le suppose ici/.test(boardCopySource) && /كما يُفترض هنا/.test(boardCopySource));
+ok('the board states the enacted split in en, fr and ar', /7,090 MD for fuel and electricity/.test(boardCopySource) && /loi n° 2026-22/.test(boardCopySource) && /القانون عدد 2026-22/.test(boardCopySource) && /720 MD for public transport/.test(boardCopySource));
+ok('the board no longer states the draft containment bound', !/7,617/.test(boardCopySource) && !/7 617/.test(boardCopySource) && !/177\.6/.test(boardCopySource) && !/177,6/.test(boardCopySource));
 ok('the 2024 set is labelled a prototype aid', /Prototype aid/.test(boardCopySource) && /Aide au prototype/.test(boardCopySource) && /أداة نموذج أولي/.test(boardCopySource));
 ok('the protocol does not promise the 2024 set as a study action', !/set to its 2024 level/.test(protocolText));
 ok('the game design calls the 2024 set a prototype aid', /prototype\s+aid outside the study task/.test(designText));

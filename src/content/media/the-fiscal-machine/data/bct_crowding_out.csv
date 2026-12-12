@@ -1,0 +1,17 @@
+id,series,period,value_tnd_md,value_pct_or_days,comparison_baseline,grade,source_ref
+D06_2019,BCT claims on Central Government,Dec 2019,2181.9,,Pre-monetization baseline,A,BCT Bulletin 236 Table I-1-A
+D06_2026,BCT claims on Central Government,Sep 2026,23818.7,10.9x vs 2019,Of which 19850.0 MD direct advances (≈ $8.05B total),A,BCT Bulletin 236 Table I-1-A
+A16_CUM,Cumulative BCT derogation ceilings (2024-2027),2024-2027,34800.0,≈ $11.76B,7B (2024) + 7B (2025) + 11B (2026) + 9.8B (PLF 2027 Art 12),A,LF 2024-2026 & PLF 2027 Art 12
+D07_2019,Commercial bank claims on Central Gov (% assets),Dec 2019,11436.6,9.04%,Pre-crowding-out baseline,A,BCT Bulletin 236 Tables II-1-A & II-2-A
+D07_2025,Commercial bank claims on Central Gov (% assets),Dec 2025,35050.2,18.81%,Peak sovereign asset share,A,BCT Bulletin 236 Tables II-1-A & II-2-A
+D07_2026,Commercial bank claims on Central Gov (% assets),Aug 2026,35935.2,18.34% (25.18% w/ BCT),BTA/BTC outstanding 38230 MD at 9.052% avg yield,A,BCT Bulletin 236 Tables II-1-A & II-2-A
+D09_SEC,Resident banks NBI from securities portfolio,FY 2025,3652.0,43.4% of NBI (+33.2% YoY),Overtook traditional lending margin for first time,B,BCT 15th Banking Supervision Report
+D09_NIM,Resident banks NBI from net interest margin,FY 2025,3170.0,37.7% of NBI (-14.6% YoY),Private MLT investment loans -0.5% vs SOE loans +7.5%,B,BCT 15th Banking Supervision Report
+D08_2022,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2022,,-0.33%,Deflated by INS CPI (year 1 of contraction),derived,BCT Bulletin 236 pp. 15 & 64
+D08_2023,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2023,,-6.23%,Deflated by INS CPI (year 2 of contraction),derived,BCT Bulletin 236 pp. 15 & 64
+D08_2024,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2024,,-3.24%,Deflated by INS CPI (year 3 of contraction),derived,BCT Bulletin 236 pp. 15 & 64
+D08_2025,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2025,,-2.45%,Deflated by INS CPI (year 4 of contraction),derived,BCT Bulletin 236 pp. 15 & 64
+D08_2026,ODC 8M 2026 impaired claims share of loan growth,8M 2026,2404.7,66.1% of 3639.5 MD growth,Impaired +12.49% YTD; discount credit -1.53%; NPL 15.1% (priv 20.8%),A/B,BCT Bulletin 236 Table II-1-A
+D10_MAR26,BCT Net Foreign Exchange Reserves,6 Mar 2026,25184.0,106 days (≈ $8.51B),Prior 2026 reading (Dec 2025 = 104 days),A,BCT Main Indicators
+D10_DEC26,BCT Net Foreign Exchange Reserves,3 Dec 2026,22886.0,87 days (≈ $7.73B),Below 90-day prudential mark; 9M26 CAD -3.0% GDP (-5704.7 MD) on 2026 oil prices,A,BCT Homepage Main Indicators
+D12_11M26,Remittances + Tourism combined FX inflows,11M 2026,15972.9,≈ $5.40B,8277.9 MD remittances (+3.5%) + 7695.0 MD tourism (+2.5%),B,BCT 10-day monetary indicator

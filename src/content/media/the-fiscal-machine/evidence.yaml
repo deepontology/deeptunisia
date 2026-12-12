@@ -1,0 +1,1028 @@
+# The Fiscal Machine - Evidence Ledger (71 verified figures A01-E12; grades: documented / reported / unsubstantiated)
+claims:
+- id: A01
+  text:
+    en: 'Finance Law 2027 total state budget revenue: 54280.0 MD (Law No. 2026-22, Art. 1, JORT No. 118 p. 2950). Unchanged from the draft bill through ARP adoption on 4 Dec 2026; enacted 10 Dec 2026.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  - S28
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A02
+  text:
+    en: 'Finance Law 2027 tax revenue: 49600.0 MD (Law No. 2026-22, Art. 2, JORT No. 118). Split into 37,368 MD internal regime and 12,232 MD customs regime. Refutes WMC/TAP typo ''49,006 MD''.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A03
+  text:
+    en: 'Finance Law 2027 non-tax revenue: 4330.0 MD (Law No. 2026-22, Art. 2, JORT No. 118). 7.98% of total budget revenue including grants; 8.03% of own-raised revenue excluding grants.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A04
+  text:
+    en: 'Finance Law 2027 grants: 350.0 MD (Law No. 2026-22, Art. 2, JORT No. 118). 0.64% of total budget revenue; unchanged from LF 2024, LF 2025, LF 2026.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A05
+  text:
+    en: 'Finance Law 2027 tax share of total budget revenue (including grants): 91.38 percent (91.4%). Tax share excluding grants: 91.97 percent (92.0%). Formula incl. grants: 49,600 / 54,280 * 100. Excl. grants: 49,600 / 53,930 * 100. Keep the two denominators distinct.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A06
+  text:
+    en: '2014 actual outturn tax share of total budget revenue: 91.72 percent (FY 2014 actual). Resolves the 91.7% claim in circulating secondary reports: cited by Finance Minister Khaldi in parliament as the 2014 historical comparison.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S04
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A07
+  text:
+    en: 'LF 2010 initial law non-tax share of non-borrowing receipts (incl. FST and principal recovery): 18.1 percent (LF 2010). Excl. FST = 17.19%; Titre I ordinary only = 15.04%. Compare with 2010 actual outturn (14.33%) in A08.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S04
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A08
+  text:
+    en: '2010 actual outturn non-tax + grants share of total revenue: 14.33 percent (FY 2010 actual). 14.02% excluding 54.1 MD grants. Footnote (**) notes petroleum royalties were reclassified from non-tax to tax starting in 2012.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S04
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A09
+  text:
+    en: 'LF 2026 non-tax share of total budget revenue: 8.44 percent (LF 2026). Refutes ''<8% in 2026'' claim. 2026 expected full-year outturn is 9.18% (4,825 / 52,560 MD), though 9M 2026 actual lagged at 5.73%.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S04
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: true
+  dispute:
+    description: Primary reconciliation on LF 2026 non-tax share of total budget revenue
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S04
+      holder: Press / secondary compilation
+    - claim: 8.44 percent
+      source: S04
+      holder: Loi no. 2025-17 (LF 2026), JORT no. 148
+    adopted: 8.44 percent verified in Loi no. 2025-17 (LF 2026), JORT no. 148 (Art. 2, p. 3343 (4,437 / 52,560 MD))
+- id: A10
+  text:
+    en: 'Finance Law 2027 total budget expenditure (payment credits, excl. debt principal): 68895.0 MD (Law No. 2026-22, Arts. 1 and 5, JORT No. 118). Up 8.37% vs LF 2026 (63,575 MD) and +7.98% vs 2026 expected (63,803 MD). Global budget incl. debt principal = 82,402 MD.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A11
+  text:
+    en: 'Finance Law 2027 budget deficit including grants: 14615.0 MD (Law No. 2026-22, Art. 7 financing table, JORT No. 118). Deficit excluding grants: 14,965 MD (7.5% of GDP). The 14,615 MD and 14,965 MD figures are distinct rows and must not be interchanged. Primary deficit = 6,997 MD (3.5% GDP).'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A12
+  text:
+    en: 'Finance Law 2027 public wage bill (Section 1): 27349.0 MD (enacted budget presentation). 39.7% of budget spending, 13.7% of GDP; up from 25,267 MD in LF 2026.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A13
+  text:
+    en: 'Finance Law 2027 direct capital investment (Section 4): 6971.0 MD (enacted budget presentation). Broader development spending (Sec. 4 + Sec. 5 + 5,500 MD dev. interventions) = 12,530 MD.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A14
+  text:
+    en: 'Finance Law 2027 total debt service (interest + principal): 21275.0 MD (enacted presentation; principal split in Art. 7 table, JORT No. 118). 10.66% of GDP. Interest = 7,968 MD (6,535 dom + 1,433 ext); principal = 13,307 MD (6,823 dom + 6,484 ext).'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A15
+  text:
+    en: 'Finance Law 2027 total treasury resources (Art. 7, JORT No. 118): 28122.0 MD. Resources side: borrowing 26,722 MD (domestic 19,845 MD + external 6,877 MD) plus other treasury resources 1,400 MD. Uses side: deficit incl. grants 14,615 MD + domestic principal 6,823 MD + external principal 6,484 MD (= 13,307 MD principal) + net treasury loans 200 MD. Treasury resources (28,122 MD) and borrowing (26,722 MD) are distinct totals.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A16
+  text:
+    en: 'Finance Law 2027 BCT interest-free treasury facility ceiling: 9800.0 MD (Law No. 2026-22, Art. 12, JORT No. 118). Exception to Art. 25 of Law 2016-35; 0% interest, repayable over 15 years including 3 years grace, under a Finance Minister / BCT Governor convention. Cumulative 2024-2027 ceilings = 34,800 MD.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  - bct-central-bank
+  sections:
+  - S01
+  disputed: false
+- id: A17
+  text:
+    en: 'Finance Law 2027 external borrowing authorised: 6877.0 MD (Law No. 2026-22, Art. 7 table, JORT No. 118). Reported split (Grade B, not printed in Art. 7): 2,000 project + 200 retroceded + 2,088 budget support (incl. 1,500 Afreximbank) + 2,589 uncontracted international market/private placement.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A18
+  text:
+    en: '2026 expected external borrowing shortfall vs LF 2026 target: 2539.0 MD (FY 2026 expected). Shifted dinar-for-dinar onto domestic borrowing, which rose from 19,056 MD to 21,595 MD (+2,539 MD).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A19
+  text:
+    en: 'Finance Law 2027 total subsidies allocation: 11846.0 MD (enacted budget presentation). Up 21.2% vs LF 2026 (9,772 MD). Official split: 7,090 MD fuel/electricity/gas + 4,036 MD basic food + 720 MD public transport.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A20
+  text:
+    en: 'Finance Law 2027 fuel, electricity, and gas subsidy allocation: 7090.0 MD (enacted budget presentation). Up 42.0% vs LF 2026 (4,993 MD). Built on 6,870 MD 2027 need + 820 MD arrears - 600 MD STEG savings. STIR 3,414 MD + STEG 3,676 MD (Grade B).'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  - steg-utility
+  - stir-refinery
+  sections:
+  - S01
+  disputed: false
+- id: A21
+  text:
+    en: 'Finance Law 2027 basic food subsidy allocation: 4036.0 MD (enacted budget presentation). Cereals 2,890; milk 490; vegetable oil 395; pasta/couscous 187; sugar 41; school paper 33 MD.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A22
+  text:
+    en: 'Finance Law 2027 public transport subsidy allocation: 720.0 MD (enacted budget presentation). Up from 700 MD in LF 2026.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A23
+  text:
+    en: 'Finance Law 2027 Brent crude assumption and official fiscal sensitivity: 80.0 USD/bbl (enacted budget assumptions). Up from 63.3 USD/bbl in LF 2026 (2026 expected avg: 89.3 USD/bbl). Official sensitivity: +172 MD fuel subsidy per +1 USD/bbl; +59 MD fuel + 11.1 MD debt service per +0.01 TND/USD.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A24
+  text:
+    en: 'Finance Law 2027 community companies FNE funding envelope: 40.0 MD (Law No. 2026-22, Arts. 21-22, JORT No. 118; draft Arts. 20-21). Art. 21 extends the LF 2023 Art. 29 line to 31 Dec 2028 and adds 35 MD. Art. 22 creates a 5 MD zero-interest, no-collateral founders line for 1 Jan to 31 Dec 2027 only, managed by banks under convention.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S01
+  - S03
+  - S27
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  - cnrd-council
+  - bts-bank
+  sections:
+  - S01
+  disputed: false
+- id: A25
+  text:
+    en: 'Finance Law 2027 projected year-end public debt stock: 169529.0 MD (End-2027 projected, enacted budget presentation). 85.0% of GDP (up from 154,561 MD / 83.7% GDP expected end-2026).'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S02
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: B01
+  text:
+    en: 'Headline YoY CPI inflation (October 2026): 5.6 percent (October 2026). Unchanged from September 2026 (5.6%). Core inflation excl. food and energy = 4.8%. 10M 2026 average YoY = 5.3%.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B02
+  text:
+    en: 'Overall CPI index level (base 2015 = 100): 200.381 index (2015=100) (October 2026). Published rounded as 200.4 (+100.4% vs 2015 annual average; +96.95% vs Dec 2015; +90.1% vs Oct 2016).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  - S06
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B03
+  text:
+    en: 'Food and non-alcoholic beverages CPI index (base 2015 = 100): 227.133 index (2015=100) (October 2026). Published rounded as 227.1 (+127.1% vs 2015). Narrower ''Produits alimentaires'' index = 230.825 (+130.8%).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  - S06
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B04
+  text:
+    en: 'Food and beverage YoY inflation (October 2026): 8.5 percent (October 2026). Key items: fresh fruit +20.0%, lamb +14.7%, poultry +14.5%, beef +13.0%, fresh vegetables +12.9%, fresh fish +8.9%, edible oils -4.8%.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B05
+  text:
+    en: 'Administered products (produits encadrés) total YoY inflation & CPI basket weight: 1.191 percent (October 2026). Corrects ''~0.2%'' claim. Total administered weight = 26.483% (+1.191% YoY). Administered food weight = 5.238% (+0.250% Oct; +0.2% Sept). Administered non-food weight = 21.245% (+1.368%).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  - S06
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Administered products (produits encadrés) total YoY inflation & CPI basket weight
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S05
+      holder: Press / secondary compilation
+    - claim: 1.191 percent
+      source: S05
+      holder: INS Résultats définitifs IPC Octobre 2026 Excel
+    adopted: 1.191 percent verified in INS Résultats définitifs IPC Octobre 2026 Excel (Sheet 'regime' rows 15-25, cols C & H)
+- id: B06
+  text:
+    en: 'Free products (produits libres) total & free food YoY inflation: 6.832 percent (October 2026). Free products weight = 73.517% (+6.832% YoY). Free food weight = 20.978% (+9.595% YoY, ~38x administered food). Free goods contributed 5.4 of the 5.6 pts headline inflation.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S05
+  - S06
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B07
+  text:
+    en: 'SMIG 48-hour week monthly gross base (effective 1 Jan 2026): 554.736 TND/month (2026 (from 1 Jan 2026)). Up +26.416 TND (+5.000%) from 528.320 TND in 2025. Hourly = 2.667 TND. 40h week = 470.251 TND/mo (2.713/h). Decreed 30 Apr 2026 retroactively. Pre-fixes 582.400 (2027) and 611.520 (2028).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S06
+  - S07
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B08
+  text:
+    en: 'Real SMIG change vs headline CPI (2015 annual avg to 10M 2026 avg): -14.5 percent (2015 to 10M 2026). Formula: mean(Nominal SMIG(m) / (CPI(m)/100)). 2015-2025 nominal SMIG inputs are Grade B; 2026 nominal and all CPI inputs are Grade A.'
+  grade: documented
+  scope: inference
+  sources:
+  - S06
+  - S07
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: B09
+  text:
+    en: 'Real SMIG change vs food CPI (2015 annual avg to 10M 2026 avg): -23.5 percent (2015 to 10M 2026). Oct 2025 to Oct 2026 real SMIG change was -0.61% vs headline CPI and -3.24% vs food CPI despite the +5.0% nominal increase.'
+  grade: documented
+  scope: inference
+  sources:
+  - S06
+  - S07
+  entities:
+  - ins-tunisia
+  sections:
+  - S02
+  disputed: false
+- id: C01
+  text:
+    en: 'IMF LMIC cross-country fuel subsidy capture (top 20% vs bottom 20%): 43.0 percent (top quintile vs 7.0% bottom quintile, 6.14x) (Studies through 2009 (pub. 2012-2013)). 2015 update (IMF WP/15/250 Annex Table 1.6 p. 24) reports 45.0% vs 7.0% (6.4x) all regions, 53.0% vs 4.3% (12.3x) MENA gasoline.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S08
+  entities:
+  - imf-fund
+  sections:
+  - S03
+  disputed: false
+- id: C02
+  text:
+    en: 'Tunisia energy subsidy share captured by richest 10% vs poorest 10%: 16.4 percent (decile 10 vs 6.1% decile 1) (EBCNV 2016 (pub. 2019/2022)). Primary source behind ISS African Futures ''>16% vs 6.1%''. Grade A for UNICEF brief, Grade B for direct Hodges report.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S09
+  entities:
+  - unicef-tunisia
+  sections:
+  - S03
+  disputed: false
+- id: C03
+  text:
+    en: 'Tunisia indirect subsidy share by decile (D10 vs D1, UN-ESCWA CEQ): 16.87 percent (decile 10 vs 5.00% decile 1, 3.37x) (EBCNV 2015 (pub. Jan 2022)). Absolute dinar concentration share across all indirect subsidies. Table 4.8 Indirect Subsidies column sums to 42.61% (D8-D10: 11.91+13.83+16.87) and 19.09% (D1-D3: 5.00+6.64+7.45); UN-ESCWA Sec. 4.5 prose erroneously quoted the adjacent Disposable Income column (54.31% / 12.99%).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S10
+  entities:
+  - un-escwa
+  sections:
+  - S03
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Tunisia indirect subsidy share by decile (D10 vs D1, UN-ESCWA CEQ)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S10
+      holder: Press / secondary compilation
+    - claim: 16.87 percent (decile 10 vs 5.00% decile 1, 3.37x)
+      source: S10
+      holder: UN-ESCWA (Ahmed Moummi), E/ESCWA/CL3.SEP/2021/3/TP.8
+    adopted: 16.87 percent (decile 10 vs 5.00% decile 1, 3.37x) verified in UN-ESCWA (Ahmed Moummi), E/ESCWA/CL3.SEP/2021/3/TP.8 (Table 4.8 (D8-10 = 42.61%; D1-3 = 19.09%))
+- id: C04
+  text:
+    en: 'Tunisia indirect subsidies as share of household disposable income (D1 vs D10): 16.47 percent of disposable income (decile 1 vs 3.42% decile 10; avg 6.50%) (EBCNV 2015 (pub. Jan 2022)). Opposite denominator from C02/C03: demonstrates why uncompensated removal hits low-income households hardest.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S10
+  entities:
+  - un-escwa
+  sections:
+  - S03
+  disputed: false
+- id: C05
+  text:
+    en: 'Tunisia gasoline gap, richest vs poorest quintile, two distinct measures: (1) 202x World Bank subsidy benefit per capita, 18.18 vs 0.09 TND (EBCNV 2010 updated to May 2014, pub. Mar 2016, Table 16); (2) 212x UN-ESCWA gasoline spending per capita, 163.22 vs 0.77 TND (EBCNV 2015, Table 4.4; diesel 38x). Always label which measure and survey is meant. Q5 vs Q1 residential energy total = 25.0% vs 14.9% (Table 15); 8.8% vs 2.4% of household expenditure (Table 17).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S11
+  - S10
+  entities:
+  - world-bank
+  - un-escwa
+  sections:
+  - S03
+  disputed: false
+- id: C06
+  text:
+    en: 'Poverty headcount increase if energy subsidies removed without compensation: +2.6 percentage points in a single static microsimulation (EBCNV 2016 inputs, UNICEF material pub. 2019, cited in IMF subsidy-reform material). This is a modelled static estimate, not an observed outcome. Consumption falls -5.5% in D1 and -5.1% in D2 vs -4.2% in D9-D10. Cost per 1 pp child poverty reduction: 851 MD energy, 670 MD food, 519 MD PNAFN, 251 MD universal child allowance (UNICEF 2022 Fig. 11).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S09
+  entities:
+  - unicef-tunisia
+  sections:
+  - S03
+  disputed: false
+- id: C07
+  text:
+    en: 'Household gasoline spending share (D10 vs D1) and semolina poor share from an unpublished 2026 working paper using EBCNV 2021 (Aug 2026 draft): >32% D10 vs <2% D1 gasoline. Cite in exactly that form; do not cite as an official EBCNV 2021 release. Poor households (16.6% of pop) capture 21.0% of semolina, 18.1% gros pain, 2.6% gasoline, 3.4% diesel; milk and coffee each >30% in D10.'
+  grade: unsubstantiated
+  scope: measurement
+  sources:
+  - S20
+  entities:
+  - mof-tunisia
+  sections:
+  - S03
+  disputed: false
+- id: C08
+  text:
+    en: 'H1 2026 fuel subsidy execution vs Section 4 direct investment: 2427.0 MD (H1 2026 (Jan-Jun 2026)). 48.6% of annual fuel allocation. Exceeded Sec. 4 direct investment (1,664.7 MD) by 762.3 MD, but below broader development spending (2,533 MD). Total H1 subsidies = 3,486 MD.'
+  grade: reported
+  scope: measurement
+  sources:
+  - S12
+  entities:
+  - mof-tunisia
+  sections:
+  - S03
+  disputed: false
+- id: C09
+  text:
+    en: 'Brent crude price on 4 December 2026 (and late-Nov / 2026 peak context): 93.0 USD/bbl (4 December 2026). Earlier 2026 peak ≈ $115 (Reuters) / ≈ $120 Apr (ARP Economic Budget). Asian spot LNG hit $32.50/mmBtu (3 Dec); VLCC TD3 hit $423,736/day (2 Mar); 17% Qatar LNG capacity sidelined.'
+  grade: reported
+  scope: measurement
+  sources:
+  - S12
+  entities:
+  - mof-tunisia
+  sections:
+  - S03
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Brent crude price on 4 December 2026 (and late-Nov / 2026 peak context)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S12
+      holder: Press / secondary compilation
+    - claim: 93.0 USD/bbl
+      source: S12
+      holder: CNBC / Reuters market reports
+    adopted: 93.0 USD/bbl verified in CNBC / Reuters market reports (26 Nov settle 96.57; 2 Dec settle 95.43 (intraday 96.20); 3 Dec close 92.94; 4 Dec ~93.00)
+- id: D01
+  text:
+    en: 'IMF October 2022 Staff-Level Agreement EFF amount: 1.9 billion USD (SDR 1.472B, 48 months) (15 October 2022). Standard EFF: 4.5-10y repayment, SDR rate + 60 bps margin from Nov 2024 (~3.4%-3.9% late 2026 SDR est.). Last formal Art. IV Board: 17 Feb 2021 (CR 21/44; 5 yrs 9.5 mos gap as of Dec 2026). President Kais Saied cited Jan 1984 bread riots rejecting IMF diktats in Apr 2023 Monastir remarks (TAP/Inkyfada, Grade B). ''$4-5B unlocked'' is secondary estimate, not in PR 22/353.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S13
+  entities:
+  - imf-fund
+  - kais-saied
+  sections:
+  - S04
+  disputed: false
+- id: D02
+  text:
+    en: 'Afreximbank June-July 2026 budget-support loan (Amendment 2): 500.0 million USD (~1,460 MD) (signed 16 Jun 2026; ARP voted 29 Jul 2026). 5.86% fixed (negotiated down from ~9%/9.45% variable) + 0.25% fee, 7y/2y grace. Third deal after Apr 2022 ($700M, 5.76%, $400M collateral at 1.65%) and Nov 2024 ($500M, 5.51%, $350M collateral at 1.65%). Presidential Decree 2026-108 (JORT 8 Jun 2026) published no financial annex: collateral terms for 2026 are unpublished and no internal annex article numbers are cited.'
+  grade: reported
+  scope: measurement
+  sources:
+  - S14
+  entities:
+  - afreximbank
+  - arp-parliament
+  sections:
+  - S04
+  disputed: false
+- id: D03
+  text:
+    en: 'AfDB September-November 2026 sovereign project loans: Sep 22 package headlined near USD 240 million for EUR 111.5M SONEDE + USD 110M GCT (about USD 237 million at EUR/USD 1.135: EUR 111.5M converts to about USD 126.6M). ONAS Monastir EUR 71M was Board-approved on 25 Nov 2026, pending signing and ratification, not disbursed. SONEDE EUR 111.5M terms (Grade B): 20y maturity, 5y grace, 6M EURIBOR + 0.80%, 0.25% front-end + 0.25% commitment fees.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S15
+  entities:
+  - afdb-bank
+  - sonede-water
+  sections:
+  - S04
+  disputed: false
+- id: D04
+  text:
+    en: 'Gross External Debt Position (all sectors, incl. short-term): 127692.4 MD (USD 43.12B at 2.9612 TND/USD) (30 June 2026). General Gov 54,390.1; BCT 4,760.3; Banks 18,934.0; Other Sectors 49,608.0 MD. Narrower LT external debt stock = 68,512 MD (39.9% GDP, end-2025, Table XIX-4 p. 85).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D05
+  text:
+    en: 'July 15, 2026 Eurobond maturity repaid from reserves: 700.0 million EUR (2,362.2 MD principal + 150.6 MD interest = 2,512.8 MD). Corrects ''EUR 750M'' in circulating secondary reports. This is a financial-account / reserves operation, not a current-account debit, and must not be added to the CAD. Preceding international maturities: Feb 2024 EUR 850M, Oct 2024 JPY 50B Samurai, Jan 2025 USD 1.0B (see D14 for the four-bond total).'
+  grade: reported
+  scope: measurement
+  sources:
+  - S16
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: true
+  dispute:
+    description: Primary reconciliation on July 15, 2026 Eurobond maturity repaid in cash
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S16
+      holder: Press / secondary compilation
+    - claim: 700.0 million EUR (2,362.2 MD principal + 150.6 MD interest = 2,512.8 MD)
+      source: S16
+      holder: TeraFinances / Tunisie Numérique / Fitch / CRLDHT
+    adopted: 700.0 million EUR (2,362.2 MD principal + 150.6 MD interest = 2,512.8 MD) verified in TeraFinances / Tunisie Numérique / Fitch / CRLDHT (2019 Eurobond (6.375% coupon))
+- id: D06
+  text:
+    en: 'BCT total balance-sheet claims on Central Government: 23818.7 MD (of which 19,850.0 MD direct advances) (September 2026). Up >10x from 2,181.9 MD in 2019. Statutory derogation ceilings: 7,000 MD (2024) + 7,000 MD (2025) + 11,000 MD (2026) + 9,800 MD proposed (PLF 2027).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D07
+  text:
+    en: 'Commercial bank (ODC) direct claims on Central Government as share of total bank assets: 18.34 percent (35,935.2 / 195,937.9 MD) (August 2026). Doubled from 9.04% (Dec 2019); peaked at 18.81% (Dec 2025). Including BCT deposits = 25.18% (Aug 2026). Weighted avg Treasury auction yield = 9.052% (Sep 2026).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D08
+  text:
+    en: 'Real growth of banking-system credit (BCT Claims on the Economy aggregate, 2022-2025): -2.45 percent in 2025 (prior years: -0.33% 2022, -6.23% 2023, -3.24% 2024). Definition: the BCT-bulletin aggregate for credit to the economy by the banking system, deflated by CPI; it is not Central Bank lending to businesses. Formula: ((1 + nominal_growth) / (1 + CPI inflation)) - 1. In 8M 2026, 66.1% of nominal ODC loan expansion was rising frozen/impaired claims (+12.49% YTD); performing discount portfolio shrank -1.53%. NPLs = 15.1% (Jun 2026); private-company NPLs = 20.8% (2025).'
+  grade: documented
+  scope: inference
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D09
+  text:
+    en: 'Securities portfolio share of resident banks'' Net Banking Income (2025): 43.4 percent (3,652 MD, +33.2% YoY vs net interest margin 37.7%, -14.6%) (FY 2025). Sovereign securities income overtook traditional lending margin for the first time.'
+  grade: reported
+  scope: measurement
+  sources:
+  - S18
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D10
+  text:
+    en: 'BCT Net Foreign Exchange Reserves (import cover days and dinar stock): 87 days of imports (22,886 MD) (3 December 2026). Corrects ''106 days'' in circulating secondary reports, which was the 6 March 2026 reading (25,184 MD). Down from 104 days on 2 Dec 2025.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S19
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: true
+  dispute:
+    description: Primary reconciliation on BCT Net Foreign Exchange Reserves (import cover days and dinar stock)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S19
+      holder: Press / secondary compilation
+    - claim: 87 days of imports (22,886 MD)
+      source: S19
+      holder: BCT Homepage Main Indicators (provisional)
+    adopted: 87 days of imports (22,886 MD) verified in BCT Homepage Main Indicators (provisional) (Main Indicators, 3 Dec 2026)
+- id: D11
+  text:
+    en: 'Current account deficit (9M 2026 provisional, and 2022-2025 annual): -3.0 percent of GDP (-5,704.7 MD in 9M 2026). Annual path: -8.8% (2022), -2.3% (2023), -1.6% (2024), -2.3% (2025), widening to -3.0% in 9M 2026 (vs -2,980.4 MD in 9M 2025). The 2026 widening is attributed to 2026 oil prices via the energy trade balance (E05). The July 2026 Eurobond repayment sits in the financial account, not here.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D12
+  text:
+    en: 'Diaspora remittances (BPM6 9M 2026 and 11M 2026 monetary indicator): 9266.7 MD (9M 2026 BPM6 credits, +9.8% YoY; 11M 2026 10-day indicator = 8,277.9 MD, +3.5%) (9M / 11M 2026). Combined 11M 2026 tourism (7,695.0 MD) + remittances (8,277.9 MD) = 15,972.9 MD (~16B TND).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: D13
+  text:
+    en: 'Non-resident long-term FX deposits held at BCT (undisclosed terms): 2,965.5 MD (≈ $1.0B) (September 2026). Down from 3,578.2 MD (Dec 2024). Depositor identities, interest rates, and maturities are unpublished.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: E01
+  text:
+    en: 'CPG commercial phosphate output (2010 vs 2023-2025): 8.131 million tonnes (2010; 2023 = 2.911 Mt; 2024 = 3.03 Mt; 2025 ~3.6 Mt) (2010 vs 2023-2025). Output at 35%-44% of 2010 level. 2010 exports = 2,158.3 MD (9.2% of exports, INS Comex 2011 Table II) vs 2,265 MD nominal in 2025 (-16.5% YoY in 9M 2026). Enacted Art. 62 of Law No. 2026-22 (formerly Draft Art. 76) converts CPG''s unpaid 2022 state dividend share into state equity; see E12 (no dinar amount is printed in Art. 62; 134.9 MD is Grade B external reporting).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S21
+  entities:
+  - cpg-phosphate
+  sections:
+  - S05
+  disputed: false
+- id: E02
+  text:
+    en: 'Domestic crude oil production (2010 vs 2025 and Sep 2026): 25.2 thousand barrels/day (2025: 1,184 kt; vs 2010: 3,788 ktep ~76-80 kbbl/d; Sep 2026: 26.03 kbbl/d) (2010 vs 2025-2026). Crude oil output dropped ~69% by volume from 2010 to 2025.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S22
+  - S23
+  entities:
+  - onem-energy
+  sections:
+  - S05
+  disputed: false
+- id: E03
+  text:
+    en: 'Domestic natural gas production (2010 vs 2025): 1129.0 ktep-pci (2025, -63% vs 3,075 ktep in 2010; 763 ktep-pci to Aug 2026) (2010 vs 2025-2026). Algerian transit royalty fell from 909 to 793 ktep-pci (2024-2025) while state gas purchases rose from 2,290 to 2,824 ktep-pci.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S22
+  - S23
+  entities:
+  - onem-energy
+  sections:
+  - S05
+  disputed: false
+- id: E04
+  text:
+    en: 'Primary energy independence rate (2010 vs 2025 and 9M 2026): 32.0 percent (9M 2026 incl. Algerian royalty; 26% excl. royalty; vs 35% in 2025 and 80.5% in 2010) (9M 2026 vs 2010). Refutes ''near energy-balanced in 2010'' and unverified ''93%-95%'' press claims; 2010 had a 2,011 ktep physical deficit (80.5% independence).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S22
+  - S23
+  entities:
+  - onem-energy
+  sections:
+  - S05
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Primary energy independence rate (2010 vs 2025 and 9M 2026)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S22
+      holder: Press / secondary compilation
+    - claim: 32.0 percent (9M 2026 incl. Algerian royalty; 26% excl. royalty; vs 35% in 2025 and 80.5% in 2010)
+      source: S22
+      holder: ONEM Conjoncture énergétique Sep 2026 & Evolution 2010-2019
+    adopted: 32.0 percent (9M 2026 incl. Algerian royalty; 26% excl. royalty; vs 35% in 2025 and 80.5% in 2010) verified in ONEM Conjoncture énergétique Sep 2026 & Evolution 2010-2019 (Sep 2026 p. 7; Dec 2025 p. 7; 2010-2019 Tables 7 & 18 (8,293 / 10,306 ktep))
+- id: E05
+  text:
+    en: 'Energy trade deficit (2010 vs 2025 and 9M 2026): -11392.0 MD (9M 2026, +37% YoY; vs -11,023 MD FY 2025 and -483.4 MD FY 2010) (9M 2026 vs 2010). 9M 2026 energy trade gap is >23x the entire 2010 full-year gap; energy accounted for ~50% of Tunisia''s total goods trade deficit in 2025 vs 5.8% in 2010.'
+  grade: documented
+  scope: measurement
+  sources:
+  - S22
+  - S23
+  entities:
+  - onem-energy
+  sections:
+  - S05
+  disputed: false
+- id: E06
+  text:
+    en: 'State-owned enterprise (SOE) debt stock as share of GDP: 40.0 percent of GDP (of which 15% of GDP state-guaranteed) (2026). 114 SOEs total (88 in last MoF report); 2022 aggregate net losses ~4.27B TND; 2026 budget transfers to SOEs = 17,640 MD (35.7% of non-debt spending, Grade B); direct non-financial SOE dividends fell from 605.3 MD (2023) to 107.9 MD partial (2025, Grade B).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S24
+  entities:
+  - afdb-bank
+  - mof-tunisia
+  sections:
+  - S05
+  disputed: false
+- id: E07
+  text:
+    en: 'Tourism receipts (9M 2026 BoP): 6369.6 MD (+4.46% YoY vs 6,097.8 MD in 9M 2025) (9M 2026 (provisional)). Arrivals fell -4.5% (6.9M) and nights -4.2% (22.1M), so yield per visitor rose. Private FX inflow, not non-tax budget revenue. 11M 2026 BCT indicator = 7,695.0 MD (+2.5%).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S17
+  entities:
+  - bct-central-bank
+  sections:
+  - S05
+  disputed: false
+- id: E08
+  text:
+    en: 'Community companies legal minimums (post-Oct 2025 reform): 10 minimum members local (15 regional); capital 5,000 TND local / 10,000 TND regional. Decree-Law 2025-3 is dated 2 October 2025 and was published in JORT No. 121 on 3 October 2025. Repealed Decree-Law 2022-15 thresholds (50 residents, 10k/20k TND) cited in circulating secondary reports. Codifies 10-year tax exemption, VAT suspension, and 25-40y state agricultural land leases (5y rent-free).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S25
+  entities:
+  - bts-bank
+  - kais-saied
+  sections:
+  - S05
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Community companies legal minimums (post-Oct 2025 reform)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S25
+      holder: Press / secondary compilation
+    - claim: 10 minimum members local (15 regional); capital 5,000 TND local / 10,000 TND regional
+      source: S25
+      holder: Decree-Law no. 2025-3 of 2 October 2025, JORT no. 121
+    adopted: 10 minimum members local (15 regional); capital 5,000 TND local / 10,000 TND regional verified in Decree-Law no. 2025-3 of 2 October 2025, JORT no. 121 (Arts. 13, 14, 17, 21, 70-70 quinquies, pp. 2508-2510)
+- id: E09
+  text:
+    en: 'Community companies counts by snapshot date (do not merge): 325 constituted (Aug 2026 snapshot, reported 29 Oct 2026); 97 active (Oct 2026 snapshot, 29.8% of 325); 373 created with 105 notified and 77 disbursed (23 Nov 2026). Corrects ''~270'' in circulating secondary reports (which matched Dec 2025 JORT announcements). Represents 0.04% of Tunisia''s 836,808 private enterprises (INS/RNE 2024, Grade A). Only 5 companies filed 2024 financial statements to BTS (MoF answer Jul 2025, Grade B).'
+  grade: reported
+  scope: measurement
+  sources:
+  - S26
+  entities:
+  - bts-bank
+  - kais-saied
+  sections:
+  - S05
+  disputed: true
+  dispute:
+    description: Primary reconciliation on Community companies constituted, active, notified, and disbursed (Oct-Nov 2026)
+    positions:
+    - claim: Prior circulating or secondary figure
+      source: S26
+      holder: Press / secondary compilation
+    - claim: '373 companies created (23 Nov 2026; 105 notified, 77 disbursed; 29 Oct snapshot: 325 constituted, 97 active = 29.8%)'
+      source: S26
+      holder: Employment Minister Riadh Chaoued parliamentary & press statements (WMC, La Presse, Realites)
+    adopted: '373 companies created (23 Nov 2026; 105 notified, 77 disbursed; 29 Oct snapshot: 325 constituted, 97 active = 29.8%) verified in Employment Minister Riadh Chaoued parliamentary & press statements (WMC, La Presse, Realites) (29 Oct 2026 parliamentary committee; 23 Nov 2026 briefing)'
+- id: E10
+  text:
+    en: 'Cumulative FNE public credit lines committed to community companies (2023-2027): 135.0 MD (95 MD LF 2023-2026 + 40 MD Finance Law 2027 Arts. 21-22; plus 10 MD SOTUGAR guarantee) (2023-2027). Actual BTS financing reported by MoF in Nov 2026 committee (123130.pdf p. 66, Grade A): 28 MD across ''over 100'' companies. State land: 38 farms / 17,014 ha announced; 24 farms / 11,216 ha allocated (Grade B).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S27
+  - S03
+  entities:
+  - bts-bank
+  - kais-saied
+  sections:
+  - S05
+  disputed: false
+
+- id: A26
+  text:
+    en: 'Enacted finance law identity and entry into force: Law No. 2026-22 of 10 December 2026 on the Finance Law for 2027, published in JORT No. 118 on Friday 11 December 2026 (p. 2950). Art. 100 provides general application from 1 January 2027 (subject to contrary provisions in the law). The JORT footnote records ARP deliberation and approval on 4 December 2026. Closing Data Gap 01: the final enacted text now exists and supersedes draft citations for Arts. 1, 2, 5, 7, 12, 21, 22, 54, 56-62, 66 and 100.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S28
+  entities:
+  - arp-parliament
+  - mof-tunisia
+  sections:
+  - S01
+  disputed: false
+- id: A27
+  text:
+    en: 'Articles published in the enacted text that require care against draft-stage reporting: Art. 54 (personal income-tax deduction for residential solar self-consumption and home electricity storage, capped at 10,000 TND of base per installation and 1,000 TND of tax per installation, for investments from 1 Jan 2027) and Art. 66 (7% VAT rate instead of the general rate for access-to-justice professional services: lawyers, notaries, enforcement agents and judicial experts) both appear in JORT No. 118 as enacted. Any draft-stage claim that either numbered article was excluded must be checked against this published numbering before use.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S28
+  entities:
+  - mof-tunisia
+  - steg-utility
+  sections:
+  - S01
+  disputed: false
+- id: D14
+  text:
+    en: 'International bond maturities repaid Feb 2024 to Jul 2026 (four bonds): three Eurobonds totalling about 8.91B TND (EUR 850M Feb 2024; USD 1.0B Jan 2025; EUR 700M Jul 2026 incl. interest as reported) plus one JPY 50B Samurai bond in Oct 2024 (about 1.06B TND), for a combined total of about 9.97B TND. Dinar equivalents are repayment-date conversions as reported; the July 2026 payment was made from reserves through the financial account.'
+  grade: reported
+  scope: measurement
+  sources:
+  - S16
+  - S17
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  sections:
+  - S04
+  disputed: false
+- id: E11
+  text:
+    en: 'SOE cross-debt settlement enacted in Arts. 56-61 of Law No. 2026-22 (formerly Draft Arts. 52-57): Art. 56 waives CNRPS tax-control and late-payment penalties to 31 Dec 2026; Arts. 57-58 substitute the state for OTD, SNCFT, Transtu and SNCPA in their CNRPS debts to 31 Dec 2026, settle by setoff order and subscribe capital up to those amounts; Arts. 59-60 substitute the state for the Sugar Company (STS) in its debt to the fuel distributor SNDP/AGIL to 31 Dec 2025 (a supplier debt, not a CNRPS claim), settle by setoff against the state deferred-profit share and subscribe STS capital; Art. 61 waives OACA recorded tax debts and penalties remaining at 31 Dec 2026. No dinar amounts are printed in Arts. 56-61.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S28
+  entities:
+  - cnrps-fund
+  - sndp-agil
+  - sts-sugar
+  - oaca-airports
+  - mof-tunisia
+  sections:
+  - S05
+  disputed: false
+- id: E12
+  text:
+    en: 'CPG dividend-to-equity conversion enacted in Art. 62 of Law No. 2026-22 (formerly Draft Art. 76): the Finance Minister, acting for the state, is authorised to subscribe the conversion of CPG debt to the state represented by the unpaid instalment of the state share of profits whose distribution was decided for 2022 into state capital participation, with no corporate-tax consequence under the article. Art. 62 prints no dinar amount. The 134.9 MD figure circulating for this share is Grade B external reporting, not a JORT figure, and must be labelled as such.'
+  grade: documented
+  scope: institutional-statement
+  sources:
+  - S28
+  entities:
+  - cpg-phosphate
+  - mof-tunisia
+  sections:
+  - S05
+  disputed: false

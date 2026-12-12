@@ -1,0 +1,81 @@
+interpretations:
+
+  - id: I1
+    section: S01
+    statement:
+      en: "The 91.4% tax share in the enacted 2027 finance law (Law No. 2026-22; 91.38% including grants, 91.97% excluding grants) is primarily a symptom of a shrinking non-tax productive base rather than a sudden tax-rate shock. Because domestic oil, gas, phosphate, and commercial SOE dividends contracted across fifteen years, almost every incremental dinar of state spending falls automatically onto taxpayers or domestic borrowing."
+      fr: "La part fiscale de 91,4 % dans la loi de finances 2027 promulguée (Loi n° 2026-22 ; 91,38 % dons compris, 91,97 % hors dons) traduit avant tout le rétrécissement de la base productive non fiscale plutôt qu'un choc brutal de taux d'imposition. Comme le pétrole, le gaz, le phosphate et les dividendes des entreprises publiques reculent depuis quinze ans, chaque dinar supplémentaire de dépense publique retombe sur les contribuables ou l'emprunt intérieur."
+      ar: "نسبة الجباية البالغة 91.4% في قانون المالية 2027 النافذ (القانون عدد 22 لسنة 2026؛ 91.38% بالهبات و91.97% دون هبات) هي بالأساس عرض لتآكل القاعدة الإنتاجية غير الجبائية أكثر منها صدمة ضريبية مفاجئة. فمع تراجع النفط والغاز والفوسفات ومرابيح المؤسسات العمومية على مدى خمس عشرة سنة، يتحمل دافع الضرائب أو الاقتراض الداخلي تلقائيا كل دينار إضافي من الإنفاق."
+    attributed_to: "DeepTunisia editors"
+    reasoning:
+      en: "Documented tax reliance rose steadily under the harmonized LOB 2019-15 series from 87.32% in LF 2023 to 91.38% in Law No. 2026-22 (A05), while physical crude oil fell 69% (E02), gas fell 63% (E03), phosphate remained at 35%-44% of 2010 output (E01), and direct non-financial SOE dividends fell to 107.9 MD in partial 2025 (E06)."
+      fr: "La dépendance fiscale documentée a progressé de manière continue sous la nomenclature LOB 2019-15, de 87,32 % en LF 2023 à 91,38 % dans la Loi n° 2026-22 (A05), tandis que le pétrole brut reculait de 69 % (E02), le gaz de 63 % (E03), le phosphate restait entre 35 % et 44 % de son niveau de 2010 (E01) et les dividendes directs des entreprises publiques non financières tombaient à 107,9 MD en 2025 partiel (E06)."
+      ar: "ارتفعت حصة الجباية الموثقة تدريجيا من 87.32% في قانون 2023 إلى 91.38% في القانون 2026-22 (A05)، بينما تراجع إنتاج النفط 69% (E02) والغاز 63% (E03) وبقي الفوسفات عند 35%-44% من 2010 (E01) وهبطت مرابيح المؤسسات العمومية غير المالية إلى 107.9 مليون دينار (E06)."
+    falsifier:
+      en: "A primary Ministry of Finance breakdown showing that post-2023 tax-share increases came predominantly from discretionary new statutory tax hikes while real SOE operating dividends remained stable or rising."
+      fr: "Une ventilation primaire du ministère des Finances démontrant que la hausse de la part fiscale après 2023 provient principalement de nouveaux relèvements fiscaux discrétionnaires alors que les dividendes réels d'exploitation des entreprises publiques restaient stables ou en hausse."
+      ar: "نشر تفصيل رسمي من وزارة المالية يثبت أن ارتفاع حصة الجباية بعد 2023 نجم أساسا عن ترفيعات ضريبية جديدة مع استقرار أو نمو الأرباح الحقيقية للمؤسسات العمومية."
+
+  - id: I2
+    section: S02
+    statement:
+      en: "Pinning administered food prices near zero inflation (+0.25% YoY) offers visible political calm on 5.238% of the CPI basket, but cannot protect low-wage households when free food (20.978% of the basket) inflates nearly 38 times faster and wipes out nominal SMIG raises within ten months."
+      fr: "Maintenir l'inflation alimentaire administrée près de zéro (+0,25 % sur un an) offre un calme politique visible sur 5,238 % du panier IPC, mais ne protège pas les ménages à bas salaire lorsque l'alimentation libre (20,978 % du panier) augmente près de 38 fois plus vite et efface les revalorisations nominales du SMIG en dix mois."
+      ar: "تجميد أسعار الغذاء المؤطر قرب الصفر (+0.25%) يوفر هدوءا ظاهريا على 5.238% فقط من سلة الاستهلاك، لكنه يعجز عن حماية ذوي الدخل المحدود حين ترتفع أسعار الغذاء الحر (20.978% من السلة) أسرع بـ 38 مرة وتمحو زيادة الأجر الأدنى خلال عشرة أشهر."
+    attributed_to: "DeepTunisia editors"
+    reasoning:
+      en: "INS October 2026 regime tables verify administered food at 5.238% weight (+0.250%) vs free food at 20.978% (+9.595%) (B05, B06), while real SMIG fell -0.61% vs headline CPI and -3.24% vs food CPI between October 2025 and October 2026 despite January's +5.0% nominal raise (B07, B08, B09)."
+      fr: "Les tableaux de régimes de prix de l'INS d'octobre 2026 confirment le poids de l'alimentation administrée à 5,238 % (+0,250 %) contre 20,978 % (+9,595 %) pour l'alimentation libre (B05, B06), tandis que le SMIG réel reculait de -0,61 % face à l'IPC global et de -3,24 % face à l'alimentation entre octobre 2025 et octobre 2026 malgré la hausse nominale de +5,0 % en janvier (B07, B08, B09)."
+      ar: "تؤكد جداول المعهد الوطني للإحصاء لأكتوبر 2026 وزن الغذاء المؤطر عند 5.238% (+0.250%) مقابل الغذاء الحر 20.978% (+9.595%) (B05, B06)، وتآكل الأجر الأدنى الحقيقي بـ -0.61% مقابل التضخم و-3.24% مقابل الغذاء خلال 12 شهرا رغم زيادة جانفي 2026 الاسمية (B07, B08, B09)."
+    falsifier:
+      en: "An official INS income-decile CPI showing that bottom-decile households spend a sufficiently high share of their food budget on administered staples that their effective decile inflation fell below the +5.0% nominal SMIG raise in 2026."
+      fr: "Un indice des prix officiel de l'INS par décile de revenu montrant que le décile le plus pauvre consacre une part si élevée de son budget alimentaire aux produits administrés que son inflation effective est restée inférieure à la hausse nominale de +5,0 % du SMIG en 2026."
+      ar: "نشر مؤشر تضخم رسمي حسب عشرات الدخل يثبت أن إنفاق العشر الأفقر يتركز على المواد المؤطرة بدرجة جعلت تضخمه الفعلي أقل من زيادة الأجر الأدنى البالغة 5.0% في 2026."
+
+  - id: I3
+    section: S03
+    statement:
+      en: "Both halves of Tunisia's subsidy argument are simultaneously true because they divide by opposite denominators. Reform fails politically when treated as a budget-cutting exercise without cash-first compensation, and fails fiscally when motor gasoline (202x-212x pro-rich) is shielded under the same umbrella as semolina and LPG."
+      fr: "Les deux moitiés du débat tunisien sur la compensation sont simultanément vraies car elles divisent par des dénominateurs opposés. La réforme échoue politiquement lorsqu'elle est menée comme une coupe budgétaire sans transfert monétaire préalable, et échoue budgétairement lorsque l'essence automobile (202x à 212x pro-aisés) reste abritée sous le même parapluie que la semoule et le GPL."
+      ar: "كلا طرفي الجدل التونسي حول الدعم محقان رياضيا لأنهما يستعملان مقامين متقابلين. ويفشل الإصلاح اجتماعيا حين يُختزل في خفض الميزانية دون تعويض نقدي مسبق، ويفشل ماليا حين يُحمى البنزين (المنحاز للأغنياء بـ 202 إلى 212 ضعفا) تحت المظلة نفسها مع السميد وقوارير الغاز."
+    attributed_to: "DeepTunisia editors"
+    reasoning:
+      en: "UN-ESCWA Table 4.8 (corrected) proves top 3 deciles capture 42.61% of indirect subsidies vs 19.09% for bottom 3 (C03). The gasoline gap is 202x on the World Bank subsidy-benefit measure (EBCNV 2010 updated to 2014) and 212x on the UN-ESCWA gasoline-spending measure (EBCNV 2015) (C05), while UN-ESCWA Table 4.7 proves subsidies equal 16.47% of D1 disposable income (C04) and a single static UNICEF microsimulation, cited in IMF material, puts the uncompensated-removal poverty increase at +2.6 pp (C06)."
+      fr: "Le tableau 4.8 corrigé de la CESAO-ONU établit que les 3 déciles supérieurs captent 42,61 % des subventions indirectes contre 19,09 % pour les 3 déciles inférieurs (C03). L'écart sur l'essence atteint 202x en bénéfice de subvention (Banque mondiale, EBCNV 2010 actualisé 2014) et 212x en dépenses d'essence (CESAO-ONU, EBCNV 2015) (C05), tandis que le tableau 4.7 montre que les subventions représentent 16,47 % du revenu disponible du décile 1 (C04) et qu'une microsimulation statique de l'UNICEF citée par le FMI estime à +2,6 points la hausse de pauvreté en cas de suppression non compensée (C06)."
+      ar: "يثبت جدول 4.8 المصحح للإسكوا استحواذ الـ 30% الأغنى على 42.61% مقابل 19.09% للأفقر (C03) وتفاوت البنزين بـ 202 ضعف في منفعة الدعم (البنك الدولي 2010/2014) و212 ضعفا في الإنفاق (الإسكوا 2015) (C05)، فيما يثبت جدول 4.7 أن الدعم يمثل 16.47% من دخل الأفقر (C04) وتشير محاكاة ساكنة لليونيسف استشهد بها صندوق النقد إلى ارتفاع الفقر بـ +2.6 نقطة عند الرفع دون تعويض (C06)."
+    falsifier:
+      en: "Updated primary EBCNV 2021 official incidence tables showing that bottom-quintile motor fuel consumption surged enough to close the gasoline capture gap, or evidence that uncompensated removal does not raise bottom-decile poverty."
+      fr: "Des tableaux officiels d'incidence actualisés issus d'EBCNV 2021 montrant que la consommation de carburants du quintile inférieur a suffisamment bondi pour résorber l'écart sur l'essence, ou la preuve qu'une suppression non compensée n'accroît pas la pauvreté du premier décile."
+      ar: "جداول رسمية محينة لمسح 2021 تظهر تقلص فجوة استهلاك البنزين بين الخمسين أو عدم تأثر فقر العشر الأفقر عند الرفع غير المعوض."
+
+  - id: I4
+    section: S04
+    statement:
+      en: "Walking away from the IMF did not remove Tunisia's financing constraint; it migrated the cost onto domestic credit markets, turning Tunisian commercial banks into sovereign bond houses while real banking-system credit to the economy contracted for four consecutive years."
+      fr: "L'abandon du programme FMI n'a pas levé la contrainte de financement de la Tunisie ; il en a transféré le coût vers le marché intérieur du crédit, transformant les banques commerciales en portefeuilles de titres souverains tandis que le crédit réel du système bancaire à l'économie se contractait quatre années de suite."
+      ar: "الانسحاب من مسار صندوق النقد لم يلغ قيد التمويل، بل رحل كلفته إلى سوق الائتمان المحلي، فحول البنوك التجارية التونسية إلى محافظ للسندات السيادية مع انكماش الائتمان الحقيقي للجهاز البنكي للاقتصاد لأربع سنوات متتالية."
+    attributed_to: "DeepTunisia editors"
+    reasoning:
+      en: "BCT claims on government rose 10.9x to 23,818.7 MD (D06), commercial bank direct sovereign share doubled to 18.34% (D07), securities income (43.4%) overtook net interest margin (37.7%) in 2025 (D09), real credit to the economy shrank four straight years (D08), and 66.1% of 8M 2026 loan growth was impaired claims (D08)."
+      fr: "Les créances de la BCT sur l'État ont été multipliées par 10,9 à 23 818,7 MD (D06), la part directe des titres souverains dans les actifs bancaires a doublé à 18,34 % (D07), les revenus sur portefeuille-titres (43,4 %) ont dépassé la marge nette d'intérêts (37,7 %) en 2025 (D09), le crédit réel à l'économie a reculé quatre années de suite (D08) et 66,1 % de la croissance nominale des prêts sur 8 mois 2026 provenaient de créances classées (D08)."
+      ar: "تضاعفت مطالب البنك المركزي على الدولة 10.9 مرة إلى 23,818.7 مليون دينار (D06)، وتضاعفت حصة السندات السيادية في أصول البنوك إلى 18.34% (D07)، وتجاوزت عائدات الأوراق المالية (43.4%) هامش الإقراض (37.7%) في 2025 (D09) مع أربع سنوات انكماش ائتماني حقيقي (D08)."
+    falsifier:
+      en: "Evidence that private-sector credit demand fell independently of Treasury absorption and bank sovereign-yield preference (9.052%), or a reversal showing performing private MLT investment loans growing positively in real terms alongside high Treasury issuance."
+      fr: "La preuve que la demande privée de crédit a reculé indépendamment de l'absorption par le Trésor et du rendement souverain (9,052 %), ou un retournement montrant des crédits d'investissement privés sains en croissance réelle positive parallèlement à des émissions souveraines élevées."
+      ar: "دليل تجريبي على أن تراجع قروض القطاع الخاص نجم عن ضعف الطلب المستقل عن امتصاص الخزينة وعائد 9.052%، أو عودة النمو الحقيقي لقروض الاستثمار الخاصة السليمة رغم كثافة الإصدارات السيادية."
+
+  - id: I5
+    section: S05
+    statement:
+      en: "Tunisia faces a 3-to-5-year timing gap: rehabilitating phosphate, energy, and SOE productivity takes years, whereas FX reserves have already crossed below 90 days (87 days on 3 December 2026) and community companies (0.045% of enterprises, 5 filed accounts) cannot bridge a 28.12B TND Treasury financing hole."
+      fr: "La Tunisie fait face à un décalage temporel de 3 à 5 ans : redresser le phosphate, l'énergie et la productivité des entreprises publiques exige des années, alors que les réserves de change sont déjà passées sous les 90 jours (87 jours le 3 décembre 2026) et que les sociétés communautaires (0,045 % des entreprises, 5 bilans déposés) ne peuvent combler un besoin de trésorerie de 28,12 Md TND."
+      ar: "تواجه تونس فجوة توقيت تمتد من 3 إلى 5 سنوات: إذ يتطلب إنعاش الفوسفات والطاقة والمؤسسات العمومية سنوات، في حين هبط احتياطي العملة دون 90 يوما (87 يوما في 3 ديسمبر 2026) وتعجز الشركات الأهلية (0.045% من النسيج الاقتصادي و5 موازنات مودعة) عن سد فجوة خزينة بـ 28.12 مليار دينار."
+    attributed_to: "DeepTunisia editors"
+    reasoning:
+      en: "FX reserves declined from 106 days (March 2026) to 87 days (3 Dec 2026) (D10) as the 9M 2026 energy trade deficit hit -11,392 MD (E05) and the current account deficit widened to -3.0% of GDP on 2026 oil prices (D11), while community companies represent 373 created / 77 disbursed against 836,808 private enterprises with only 5 financial statements filed (E09, E10)."
+      fr: "Les réserves de change ont reculé de 106 jours (mars 2026) à 87 jours (3 décembre 2026) (D10) alors que le déficit énergétique sur 9 mois 2026 atteignait -11 392 MD (E05) et que le déficit courant se creusait à -3,0 % du PIB sous l'effet des prix pétroliers 2026 (D11), tandis que les sociétés communautaires comptent 373 créations et 77 financements sur 836 808 entreprises privées avec seulement 5 états financiers déposés (E09, E10)."
+      ar: "هبط احتياطي العملة من 106 أيام (مارس 2026) إلى 87 يوما (3 ديسمبر 2026) (D10) مع بلوغ العجز الطاقي -11,392 مليون دينار في 9 أشهر (E05) وعجز الحساب الجاري -3.0% (D11)، بينما لا تتجاوز الشركات الأهلية 373 مكونة و77 مصروفة مقابل 836,808 مؤسسة خاصة مع 5 موازنات فقط (E09, E10)."
+    falsifier:
+      en: "Rapid recovery of FX reserves above 105 days without external borrowing or demand compression, combined with audited financial disclosures demonstrating multi-billion-dinar value-added growth from SOEs or community companies within 12 to 18 months."
+      fr: "Un redressement rapide des réserves de change au-dessus de 105 jours sans emprunt extérieur ni compression de la demande, conjugué à des états financiers audités démontrant une création de valeur ajoutée de plusieurs milliards de dinars par les entreprises publiques ou les sociétés communautaires sous 12 à 18 mois."
+      ar: "استعادة سريعة لاحتياطي العملة فوق 105 أيام دون اقتراض خارجي أو ضغط على الطلب، مقترنة بقوائم مالية مدققة تثبت قيمة مضافة بمليارات الدنانير من المؤسسات العمومية أو الشركات الأهلية خلال 12 إلى 18 شهرا."

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ArticleLayout from '$lib/components/media/ArticleLayout.svelte';
+	import FiscalMachineExperience from '$lib/components/media/FiscalMachineExperience.svelte';
 	import { localized } from '$lib/media/meta';
 	import type { InvestigationBundle } from '$lib/media/types';
 
@@ -22,7 +23,10 @@
 		author: { '@type': 'Organization', name: 'DeepTunisia' },
 		publisher: { '@type': 'Organization', name: 'DeepTunisia' },
 		mainEntityOfPage: `https://deeptunisia.org/media/${investigation.slug}/article`,
-		image: 'https://deeptunisia.org/og/default.png',
+		image:
+			investigation.slug === 'the-fiscal-machine'
+				? 'https://deeptunisia.org/og/fiscal-machine.png'
+				: 'https://deeptunisia.org/og/default.png',
 		keywords: (investigation.meta.tags ?? []).join(', ')
 	});
 	const articleLdJson = $derived(JSON.stringify(articleLd).replace(/</g, '\\u003c'));
@@ -34,4 +38,8 @@
 	{@html `<script type="application/ld+json">${articleLdJson}</script>`}
 </svelte:head>
 
-<ArticleLayout {investigation} />
+{#if investigation.slug === 'the-fiscal-machine'}
+	<FiscalMachineExperience {investigation} />
+{:else}
+	<ArticleLayout {investigation} />
+{/if}

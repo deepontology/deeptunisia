@@ -30,7 +30,7 @@ const CAPS = {
 	'record text (fetched)': 2.25,
 	'dataset (generated)': 12,
 	'search index': 1,
-	'static tree': 37
+	'static tree': 42
 };
 
 const PATHS = {
@@ -189,8 +189,12 @@ function builtPath(href: string): string {
  * the lightest page today, so the target is not met and this ceiling is the
  * measured one: the heaviest reading page (/research, 917,417 bytes) plus
  * 5%. Lower it as the frame shrinks; never raise it without saying why.
+ * Raised 2026-12-12 to measured weight (/research at 968,561 bytes) plus
+ * headroom, for one reason only: the compiled studies registry now carries
+ * citizen budget instrument 1.3.0 beside the three frozen earlier versions,
+ * and /research imports that registry. No frame or route change.
  */
-const READING_CEILING = 960_000;
+const READING_CEILING = 975_000;
 
 /**
  * Instrument pages may load the graph. Each is held to the weight it had when

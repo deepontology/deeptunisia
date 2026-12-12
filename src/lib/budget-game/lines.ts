@@ -4,12 +4,14 @@
  * Nothing here is typed in by hand: each line is a sum of rows from
  * data/studies/dt-research-003/figures-2027.yaml, so the landing page and the
  * game read the same numbers (decision D3: draft figures, labelled "draft, not
- * verified"). The subsidies memo is split into two derived rows, fuel and
- * electricity versus basic food, so the largest line on the board can be cut in
- * the way people argue about it. The two rows sum to the memo. The energy and
- * trade line is what is left of the Industry and Trade rows once the two
- * subsidy rows are taken out, on the stated assumption that the memo sits
- * inside those two rows.
+ * verified"). The subsidies memo is split into three enacted rows (Law 2026-22:
+ * fuel and electricity 7,090 MD, basic food 4,036 MD, public transport 720 MD),
+ * so the largest line on the board can be cut in the way people argue about it.
+ * The three rows sum to the memo. The energy and trade line is what is left of
+ * the Industry and Trade rows once the fuel and food rows are taken out. The
+ * transport subsidy row is memo-only: it sits inside the Transport mission row,
+ * and the board's transport line is that whole mission, because no past adopted
+ * law in the history file carries a separate transport subsidy programme.
  *
  * Debt interest and the unforeseen reserve are locked: spent before the start.
  */
@@ -126,9 +128,11 @@ export interface Lines {
 
 /**
  * What each board line is made of: rows of the figures file added together,
- * minus rows taken out. The two subsidy rows are derived from the memo and sum
- * to it; the energy and trade line is the two containing ministry rows less
- * both subsidy rows, so it is a remainder, not a ministry budget.
+ * minus rows taken out. The three enacted subsidy rows sum to the memo; the
+ * energy and trade line is the two containing ministry rows less the fuel and
+ * food subsidy rows, so it is a remainder, not a ministry budget. The transport
+ * subsidy row is not taken out of the transport line: that line is the whole
+ * Transport mission, which contains the transport subsidy.
  */
 export const LINE_ROWS: Record<LineId, { plus: string[]; minus?: string[] }> = {
 	parliament: { plus: ['assembly_of_representatives', 'anrd_2027'] },
@@ -189,7 +193,7 @@ export function linesFrom(rows: FigureRowLike[]): Lines {
  * the law's total. Subsidies are not a mission there: the board reads them as the
  * energy programme of Industry, Mines and Energy and the domestic trade programme
  * of Commerce. The energy and trade line is those two missions less the two
- * programmes. That is close to, not the same as, the 2027 memo and its derived split.
+ * programmes. That is close to, not the same as, the 2027 memo and its enacted split.
  */
 export const HISTORY_ROWS: Record<LineId, { missions?: string[]; programmes?: string[]; minusProgrammes?: string[] }> = {
 	parliament: { missions: ['arp', 'anrd'] },
