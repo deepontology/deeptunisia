@@ -189,7 +189,10 @@ time:
   # of 11 December, so the publication date is the coverage date.
   # V31 now fails the build on any record interval dated past the cutoff.
   floor: "1956-03-20"
-  cutoff: "2026-12-11"
+  # Advanced to 2026-12-12 when the 12 December sweep merged: the four-governorate
+  # marches are dated 12 December and the CPG meal-ticket verdict 11 December,
+  # both inside the new coverage.
+  cutoff: "2026-12-12"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
