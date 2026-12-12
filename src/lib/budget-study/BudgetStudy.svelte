@@ -118,7 +118,13 @@
 	const FACT_VALUE: Record<FactKey, { value: string; unit: string }> = {
 		locked: { value: fmt(lockedTotal), unit: 'MD' },
 		subsidies: {
-			value: fmt(lines.movable.filter((l) => l.id === 'subsidies_energy' || l.id === 'subsidies_food').reduce((s, l) => s + l.draft, 0)),
+			// The enacted memo total: fuel and food board lines plus the transport
+			// subsidy memo row, which sits inside the transport board line.
+			value: fmt(
+				FIGURES.rows
+					.filter((r) => r.id === 'subsidies_energy_2027' || r.id === 'subsidies_food_2027' || r.id === 'subsidies_transport_2027')
+					.reduce((s, r) => s + r.amount_md, 0)
+			),
 			unit: 'MD'
 		},
 		largest: { value: top4Share.toFixed(0), unit: '%' },

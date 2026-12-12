@@ -201,7 +201,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			heading: 'Why it is harder than it looks',
 			items: [
 				{ key: 'locked', title: 'Owed before any choice', body: 'Interest on past debt and a reserve for the unforeseen are paid first. Nobody can move them this year, so they sit apart on the board.' },
-				{ key: 'subsidies', title: 'Subsidies sit inside ministries', body: 'Fuel and electricity subsidies, and basic food subsidies, are paid through the Industry and Trade budgets. The board cuts them into two lines, so a citizen can protect food and cut fuel, or the other way round. The 2027 split between the two is derived and labelled.' },
+				{ key: 'subsidies', title: 'Subsidies sit inside ministries', body: 'Fuel and electricity subsidies, and basic food subsidies, are paid through the Industry and Trade budgets; public transport subsidies are paid through Transport. The board cuts the first two into two lines, so a citizen can protect food and cut fuel, or the other way round. The 2027 split is enacted (Law No. 2026-22): 7,090 MD, 4,036 MD and 720 MD.' },
 				{ key: 'largest', title: 'A few systems hold most of the money', body: 'The four largest systems hold this share of everything that can be moved. On one scale, the smallest are slivers.' },
 				{ key: 'zero', title: 'Every dinar comes from somewhere', body: 'The total does not move. Give 100 MD to one system and you have taken 100 MD from another, or from the purse.' }
 			]
@@ -237,7 +237,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			adopted: (y) => y,
 			pastHeading: 'Past years, adopted',
 			historySources: 'The adopted laws, with their Journal Officiel pages and kept page images',
-			historyNote: 'The past-year columns are the budgets as voted in each finance law (tableau C of the Journal Officiel), in dinars of each year, not adjusted for inflation. The two subsidy lines are read from the energy and domestic trade programmes in those years. The 2027 split between fuel and food is derived from the two ministry lines that contain the memo, because the 2027 split by type has not been reported.'
+			historyNote: 'The past-year columns are the budgets as voted in each finance law (tableau C of the Journal Officiel), in dinars of each year, not adjusted for inflation. The two subsidy lines are read from the energy and domestic trade programmes in those years. The 2027 split between fuel and food is enacted (Law No. 2026-22, JORT No. 118), with 720 MD of transport subsidies inside the Transport line.'
 		},
 		revenue: {
 			heading: 'Where the money came from',
@@ -443,7 +443,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			heading: 'Pourquoi c’est plus difficile qu’il n’y paraît',
 			items: [
 				{ key: 'locked', title: 'Dû avant tout choix', body: 'Les intérêts de la dette passée et une réserve pour imprévus sont payés d’abord. Personne ne peut les déplacer cette année, ils restent à part sur le plateau.' },
-				{ key: 'subsidies', title: 'Les subventions sont dans les ministères', body: 'Les subventions aux carburants et à l’électricité, et celles aux produits de base, passent par les budgets de l’Industrie et du Commerce. Le plateau les sépare en deux lignes, pour qu’on puisse protéger l’alimentation et réduire le carburant, ou l’inverse. La répartition 2027 entre les deux est dérivée et signalée.' },
+				{ key: 'subsidies', title: 'Les subventions sont dans les ministères', body: 'Les subventions aux carburants et à l’électricité, et celles aux produits de base, passent par les budgets de l’Industrie et du Commerce ; celles aux transports publics passent par les Transports. Le plateau sépare les deux premières en deux lignes, pour qu’on puisse protéger l’alimentation et réduire le carburant, ou l’inverse. La répartition 2027 est adoptée (loi n° 2026-22) : 7 090 MD, 4 036 MD et 720 MD.' },
 				{ key: 'largest', title: 'Quelques postes tiennent l’essentiel', body: 'Les quatre plus grands postes tiennent cette part de tout ce qui peut bouger. Sur une même échelle, les plus petits sont des filets.' },
 				{ key: 'zero', title: 'Chaque dinar vient de quelque part', body: 'Le total ne bouge pas. Donnez 100 MD à un poste et vous les avez pris à un autre, ou à la bourse.' }
 			]
@@ -479,7 +479,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			adopted: (y) => y,
 			pastHeading: 'Années passées, adoptées',
 			historySources: 'Les lois adoptées, avec leurs pages au Journal officiel et les images de page conservées',
-			historyNote: "Les colonnes des années passées sont les budgets votés dans chaque loi de finances (tableau C du Journal officiel), en dinars de chaque année, sans correction de l'inflation. Les deux lignes de subventions sont lues sur les programmes énergie et commerce intérieur. La répartition 2027 entre carburant et alimentation est dérivée des deux lignes ministérielles qui contiennent la note, car la répartition par type n'est pas publiée."
+			historyNote: "Les colonnes des années passées sont les budgets votés dans chaque loi de finances (tableau C du Journal officiel), en dinars de chaque année, sans correction de l'inflation. Les deux lignes de subventions sont lues sur les programmes énergie et commerce intérieur. La répartition 2027 entre carburant et alimentation est adoptée (loi n° 2026-22, JO n° 118), avec 720 MD de subventions aux transports dans la ligne Transport."
 		},
 		revenue: {
 			heading: "D'où venait l'argent",
@@ -694,7 +694,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			heading: 'لماذا هو أصعب ممّا يبدو',
 			items: [
 				{ key: 'locked', title: 'واجب الدفع قبل أيّ اختيار', body: 'تُدفع فوائد الديون السابقة واحتياطي النفقات الطارئة أوّلًا. لا يستطيع أحد تحريكها هذه السنة، لذلك تبقى منفصلة على اللوحة.' },
-				{ key: 'subsidies', title: 'الدعم مخفيّ داخل الوزارات', body: 'يُصرف دعم المحروقات والكهرباء ودعم المواد الغذائية الأساسية عبر ميزانيتي الصناعة والتجارة. تفصلهما اللوحة في بندين مستقلّين، ليتمكّن المواطن من حماية الغذاء وتقليص المحروقات، أو العكس. وتقسيم 2027 بينهما مشتقّ وموسوم بذلك.' },
+				{ key: 'subsidies', title: 'الدعم مخفيّ داخل الوزارات', body: 'يُصرف دعم المحروقات والكهرباء ودعم المواد الغذائية الأساسية عبر ميزانيتي الصناعة والتجارة، ودعم النقل العمومي عبر النقل. تفصل اللوحة الأوّلين في بندين مستقلّين، ليتمكّن المواطن من حماية الغذاء وتقليص المحروقات، أو العكس. وتقسيم 2027 مُصادق عليه (القانون عدد 2026-22): 7,090 م.د و4,036 م.د و720 م.د.' },
 				{ key: 'largest', title: 'قطاعات قليلة تحمل معظم المال', body: 'تحمل أكبر أربعة قطاعات هذه النسبة من كلّ ما يمكن تحريكه. وعلى سلّم واحد، تبدو أصغر القطاعات خيوطًا رفيعة.' },
 				{ key: 'zero', title: 'كلّ دينار يأتي من مكان ما', body: 'المجموع لا يتغيّر. أعطِ قطاعًا 100 م.د وتكون قد أخذتها من قطاع آخر، أو من المحفظة.' }
 			]
@@ -730,7 +730,7 @@ export const landingCopy: Record<Locale, LandingCopy> = {
 			adopted: (y) => y,
 			pastHeading: 'السنوات الماضية، مصادق عليها',
 			historySources: 'قوانين المالية المصادق عليها، مع صفحاتها في الرائد الرسمي وصور الصفحات المحفوظة',
-			historyNote: 'أعمدة السنوات الماضية هي الميزانيات كما صودق عليها في كل قانون مالية (جدول نفقات ميزانية الدولة في الرائد الرسمي)، بدنانير كل سنة، دون احتساب التضخّم. ويُقرأ بندا الدعم من برنامجي الطاقة والتجارة الداخلية. أمّا تقسيم 2027 بين المحروقات والغذاء فمشتقّ من بندي الوزارتين اللذين يحتويان المذكرة، لأن التقسيم حسب النوع لم يُنشر.'
+			historyNote: 'أعمدة السنوات الماضية هي الميزانيات كما صودق عليها في كل قانون مالية (جدول نفقات ميزانية الدولة في الرائد الرسمي)، بدنانير كل سنة، دون احتساب التضخّم. ويُقرأ بندا الدعم من برنامجي الطاقة والتجارة الداخلية. أمّا تقسيم 2027 بين المحروقات والغذاء فمُصادق عليه (القانون عدد 2026-22، الرائد الرسمي عدد 118)، ومعه 720 م.د من دعم النقل داخل بند النقل.'
 		},
 		revenue: {
 			heading: 'من أين جاء المال',
