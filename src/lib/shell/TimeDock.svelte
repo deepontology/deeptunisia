@@ -501,6 +501,8 @@
 			<div
 				class="playhead"
 				class:dragging
+				class:at-start={head.current < 4}
+				class:at-end={head.current > 96}
 				style:left="{head.current}%"
 				role="slider"
 				tabindex="0"
@@ -565,7 +567,7 @@
 					<span class="meta">
 						{#if currentEra}
 							<i class="era-dot" style:background={currentEra.accent}></i>
-							<span class="era">{currentEra.label_en}</span>
+							<span class="era">{nameOf(currentEra)}</span>
 						{/if}
 						<span class="sep">·</span>
 						<!--
@@ -1098,6 +1100,16 @@
 		padding: 0 4px;
 		border-radius: var(--r-xs);
 		pointer-events: none;
+		white-space: nowrap;
+	}
+	.playhead.at-end .head-year {
+		left: auto;
+		right: 0;
+		transform: none;
+	}
+	.playhead.at-start .head-year {
+		left: 0;
+		transform: none;
 	}
 
 	/* --- the collapsed filter control, phones only --- */

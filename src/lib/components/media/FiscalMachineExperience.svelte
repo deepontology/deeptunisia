@@ -927,7 +927,7 @@
 		font-size: 0.69rem;
 		padding: 0.25rem 0.5rem;
 		border: 1px solid var(--border-subtle);
-		border-radius: 4px;
+		border-radius: 0;
 		color: var(--text-muted);
 		text-decoration: none;
 	}
@@ -1145,8 +1145,9 @@
 	.takeaway-box {
 		margin: 0 0 1.75rem;
 		padding: 1rem 1.2rem;
+		border: 1px solid var(--border-subtle);
 		border-inline-start: 3px solid var(--accent);
-		background: var(--surface-panel);
+		background: transparent;
 	}
 	.tk-lbl {
 		display: block;
@@ -1284,11 +1285,10 @@
 	.cb-ruler span:nth-child(4) { text-align: right; }
 	.cb-list {
 		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
+		grid-template-columns: 1fr;
 		gap: 1px;
 		background: var(--border-subtle);
 	}
-	@media (max-width: 680px) { .cb-list { grid-template-columns: 1fr; } }
 	.cb-row {
 		background: var(--surface-base);
 		padding: 0.6rem 0.75rem;

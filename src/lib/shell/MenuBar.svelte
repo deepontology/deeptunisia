@@ -463,6 +463,11 @@
 		background: var(--accent);
 		box-shadow: 0 0 0 1.5px var(--surface-panel);
 	}
+	:global(:root:not([data-custom-accent])[data-palette='eclipse']) .swatch,
+	:global(:root:not([data-custom-accent])[data-palette='paper']) .swatch,
+	:global(:root:not([data-custom-accent])[data-palette='daylight']) .swatch {
+		display: none;
+	}
 	:global([dir='rtl']) .swatch {
 		right: auto;
 		left: 2px;

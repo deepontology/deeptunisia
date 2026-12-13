@@ -286,7 +286,7 @@
 			cam.world = { w, h };
 			cam.fitFloor = phone
 				? Math.min(1.2, Math.max(0.4, (vw - 24) / (GEO.LANE * 1.5 + GEO.GUT * 2)))
-				: Math.min(1.1, Math.max(0.2, (vw - PADDING * 2) / w));
+				: Math.min(1.1, Math.max(0.2, (vw - PADDING * 2 - 44) / w));
 		});
 	});
 
@@ -1865,9 +1865,9 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-3);
-		height: 28px;
+		height: 26px;
 		padding: 0 var(--s-4);
-		border-radius: var(--r-full);
+		border-radius: var(--r-sm);
 		border: 1px solid var(--border-default);
 		background: transparent;
 		color: var(--text-muted);
@@ -2934,9 +2934,8 @@
 		cursor: pointer;
 		color: var(--text-muted);
 		font-size: var(--t-xs);
+		line-height: 28px;
 		min-height: 28px;
-		display: flex;
-		align-items: center;
 	}
 	.a11y table {
 		width: 100%;

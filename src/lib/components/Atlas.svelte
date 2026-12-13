@@ -59,7 +59,7 @@
 
 	const PANEL_W = 360;
 	const PANEL_H = 210;
-	const PAD_L = 56;
+	const PAD_L = 82;
 	const PAD_R = 14;
 	const PAD_T = 16;
 	const PAD_B = 14;
@@ -101,13 +101,13 @@
 		return activeLanes.map((layer, li) => ({
 			layer,
 			y: PAD_T + bandH * li + bandH / 2,
-			label: layerLabel(layer).slice(0, 6).toUpperCase()
+			label: layerLabel(layer).toUpperCase()
 		}));
 	});
 
 	interface Panel {
 		era: (typeof ds.eras)[number];
-		nodes: { id: string; x: number; y: number; layer: Layer; r: number; holders: number; label: string; showLabel: boolean }[];
+		nodes: { id: string; x: number; y: number; layer: Layer; r: number; holders: number; label: string; labelY: number; showLabel: boolean }[];
 		links: { a: string; b: string; weight: number }[];
 	}
 
@@ -145,14 +145,29 @@
 				});
 			}
 
-			// Label the top 3 hub institutions in each era so every panel reads at a glance.
-			const topIds = new Set(
-				[...rawNodes]
-					.sort((a, b) => b.holders - a.holders)
-					.slice(0, 3)
-					.map((n) => n.id)
-			);
-			const nodes = rawNodes.map((n) => ({ ...n, showLabel: topIds.has(n.id) }));
+			// Label up to 3 top hub institutions per era with collision avoidance so tags never overlap.
+			const placed: { x0: number; x1: number; y0: number; y1: number }[] = [];
+			const sortedHubs = [...rawNodes].sort((a, b) => b.holders - a.holders);
+			const chosen = new Map<string, number>();
+			for (const h of sortedHubs) {
+				if (chosen.size >= 3) break;
+				const estW = Math.max(36, h.label.length * 4.8) + 8;
+				const tries = [h.y - h.r - 4, h.y + h.r + 10];
+				for (const ly of tries) {
+					const bx = { x0: h.x - estW / 2, x1: h.x + estW / 2, y0: ly - 9, y1: ly + 2 };
+					if (bx.x0 < PAD_L || bx.x1 > PANEL_W - 4 || bx.y0 < 2 || bx.y1 > PANEL_H - 2) continue;
+					if (!placed.some((p) => bx.x0 < p.x1 && bx.x1 > p.x0 && bx.y0 < p.y1 && bx.y1 > p.y0)) {
+						placed.push(bx);
+						chosen.set(h.id, ly);
+						break;
+					}
+				}
+			}
+			const nodes = rawNodes.map((n) => ({
+				...n,
+				labelY: chosen.get(n.id) ?? n.y - n.r - 4,
+				showLabel: chosen.has(n.id)
+			}));
 
 			const linkCount = new Map<string, number>();
 			for (const insts of instsByPerson.values()) {
@@ -403,7 +418,7 @@
 										<title>{format(app.locale, 'atlas.holders', { name: nameOf(institutionById.get(n.id)), n: n.holders })}</title>
 									</circle>
 									{#if n.showLabel}
-										<text x={n.x} y={n.y - n.r - 4} class="hub-tag" text-anchor="middle">{n.label}</text>
+										<text x={n.x} y={n.labelY} class="hub-tag" text-anchor="middle">{n.label}</text>
 									{/if}
 								{/each}
 							</svg>
@@ -596,7 +611,7 @@
 				{:else}
 					<div class="turn-wrap">
 						<div class="turn-axis">
-							<span class="ta-lbl">{t('rankings.role')}</span>
+							<span class="ta-lbl">{t('tbl.office')}</span>
 							<span class="ta-num">#</span>
 							<span class="ta-num">{t('atlas.mTenure')}</span>
 							<div class="ta-scale">
@@ -842,9 +857,13 @@
 	}
 	.hub-tag {
 		font-family: var(--font-mono);
-		font-size: 8px;
+		font-size: 7.5px;
 		fill: var(--text-secondary);
 		pointer-events: none;
+		paint-order: stroke;
+		stroke: var(--surface-sunken);
+		stroke-width: 2.5px;
+		stroke-linejoin: round;
 	}
 	.pnode {
 		cursor: pointer;
@@ -1139,8 +1158,8 @@
 		background: var(--surface-raised);
 	}
 	.cross th.vert {
-		height: 112px;
-		width: 24px;
+		height: 148px;
+		width: 26px;
 		padding: 0;
 		vertical-align: bottom;
 		position: sticky;
@@ -1154,12 +1173,13 @@
 		transform: rotate(180deg);
 		font-family: var(--font-mono);
 		font-weight: 400;
-		font-size: 9px;
+		font-size: 9.5px;
 		color: var(--text-secondary);
-		padding: 4px 0;
+		padding: 5px 0;
 		white-space: nowrap;
-		max-height: 106px;
+		max-height: 140px;
 		overflow: hidden;
+		text-overflow: ellipsis;
 	}
 	.cross th.rowhead {
 		display: flex;
@@ -1212,11 +1232,11 @@
 
 	/* --- Plate 04: Office Turnover --- */
 	.turn-wrap {
-		max-width: 1040px;
+		max-width: 1360px;
 	}
 	.turn-axis {
 		display: grid;
-		grid-template-columns: minmax(180px, 34ch) 4ch 6.5ch 1fr;
+		grid-template-columns: minmax(180px, 34ch) 4ch 8.5ch 1fr;
 		align-items: end;
 		gap: var(--s-4);
 		padding-bottom: var(--s-3);
@@ -1252,7 +1272,7 @@
 	}
 	.turn li {
 		display: grid;
-		grid-template-columns: minmax(180px, 34ch) 4ch 6.5ch 1fr;
+		grid-template-columns: minmax(180px, 34ch) 4ch 8.5ch 1fr;
 		align-items: center;
 		gap: var(--s-4);
 		padding-block: 6px;

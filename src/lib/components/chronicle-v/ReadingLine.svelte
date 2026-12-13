@@ -77,7 +77,8 @@
 	});
 
 	/** The reading line rides this far into the scroller's height. */
-	const LINE_AT = 0.4;
+	const LINE_AT = 0.72;
+	let hasPositioned = false;
 	/** Offsets within this many pixels are the same position, for the no-op check
 	 *  and for matching our own echo. */
 	const EPS = 1;
@@ -115,7 +116,8 @@
 		}
 		const before = scroller.scrollTop;
 		scroller.scrollTop = want;
-		if (scroller.scrollTop !== before) poke();
+		if (hasPositioned && scroller.scrollTop !== before) poke();
+		hasPositioned = true;
 		// A write that changed nothing fires no scroll event, so there is no echo
 		// to guard. A changed write's echo must match the clamped value the browser
 		// kept, so record what was accepted rather than what was asked for.
@@ -170,7 +172,7 @@
 		position: absolute;
 		inset-inline-end: calc(var(--s-3) + var(--safe-r));
 		top: 50%;
-		max-width: min(78vw, 320px);
+		max-width: min(calc(100vw - 68px), 300px);
 		display: flex;
 		flex-direction: column;
 		gap: 2px;
@@ -196,11 +198,12 @@
 		line-height: 1.1;
 	}
 	.cv-rl-event {
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
 		overflow: hidden;
-		text-overflow: ellipsis;
-		white-space: nowrap;
 		font-size: var(--t-xs);
-		line-height: 1.25;
+		line-height: 1.3;
 		color: var(--text-secondary);
 	}
 	.cv-rl-event.rupture::before {

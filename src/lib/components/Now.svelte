@@ -344,7 +344,7 @@
 
 	section {
 		margin-block-end: var(--s-8);
-		max-width: 1180px;
+		max-width: none;
 	}
 	/* The intro paragraph now comes from the content files (Content.svelte) —
 	   its typography lives there; this keeps the section's own rhythm. */

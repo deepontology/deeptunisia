@@ -495,7 +495,15 @@
 	th.num,
 	td.num {
 		text-align: end;
-		width: 92px;
+		width: 96px;
+	}
+	th.num :global(.tt-anchor) {
+		display: flex;
+		justify-content: flex-end;
+	}
+	th.num :global(button) {
+		padding-inline: 0;
+		justify-content: flex-end;
 	}
 	th.rank,
 	td.rank {
@@ -547,17 +555,17 @@
 	.bar {
 		position: absolute;
 		left: 10px;
-		right: 34px;
+		right: 10px;
 		bottom: 3px;
 		height: 2.5px;
-		border-radius: 2px;
+		border-radius: 1px;
 		background: linear-gradient(
-			to right,
+			to left,
 			var(--c) 0,
 			var(--c) var(--v),
 			color-mix(in srgb, var(--text-primary) 8%, transparent) var(--v)
 		);
-		opacity: 0.75;
+		opacity: 0.78;
 	}
 	.bar.strong {
 		height: 3.5px;
@@ -602,11 +610,12 @@
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: var(--s-2) var(--s-3);
-		border: 1px solid color-mix(in oklch, var(--basis-inferred) 35%, transparent);
-		background: color-mix(in oklch, var(--basis-inferred) 7%, transparent);
-		border-radius: var(--r-md);
-		padding: var(--s-3) var(--s-4);
-		margin: var(--s-3) 0;
+		border: 1px solid var(--border-default);
+		border-inline-start: 2px solid var(--basis-inferred);
+		background: transparent;
+		border-radius: var(--r-sm);
+		padding: var(--s-3) var(--s-5);
+		margin: var(--s-3) var(--s-6);
 		font-size: var(--t-xs);
 		line-height: 1.5;
 	}

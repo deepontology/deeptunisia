@@ -138,6 +138,7 @@
 		align-items: center;
 		gap: var(--s-2);
 		min-width: 0;
+		padding-inline-end: 24px;
 		/*
 		   A strip that scrolls sideways rather than wrapping: wrapping changes the
 		   height of the standing head, which moves the canvas under the reader
@@ -146,6 +147,12 @@
 		overflow-x: auto;
 		overscroll-behavior-x: contain;
 		scrollbar-width: none;
+		mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
+		-webkit-mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
+	}
+	:global([dir='rtl']) .cv-tabs {
+		mask-image: linear-gradient(to left, black calc(100% - 28px), transparent 100%);
+		-webkit-mask-image: linear-gradient(to left, black calc(100% - 28px), transparent 100%);
 	}
 
 	.cv-tab {
@@ -157,7 +164,7 @@
 		min-height: var(--tap);
 		padding-inline: var(--s-4);
 		border: var(--rule);
-		border-radius: var(--r-full);
+		border-radius: var(--r-sm);
 		background: var(--surface-sunken);
 		color: var(--text-muted);
 		transition:

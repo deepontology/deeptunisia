@@ -6,7 +6,7 @@ translated_by: human
 
 The state's formal attempt at collective memory was sealed. A public archive only lasts if it is built to survive the people who started it.
 
-## Built to survive its authors {#survival}
+## Independence by architecture {#survival}
 
 DeepTunisia belongs to no political party, no ministry, no commercial media group, and no donor editorial line. The dataset lives in plain-text YAML under version control, the full graph exports cleanly as JSON and CSV on [/data](/data), and every change leaves an attributable diff on [/corrections](/corrections).
 

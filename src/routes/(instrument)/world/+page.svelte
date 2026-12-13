@@ -510,9 +510,9 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
-		min-height: 38px;
+		min-height: 36px;
 		padding: var(--s-2) var(--s-4);
-		border-radius: 999px;
+		border-radius: var(--r-sm);
 		background: var(--accent);
 		color: var(--accent-text);
 		font-size: var(--t-sm);
@@ -538,9 +538,9 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
-		min-height: 34px;
+		min-height: 32px;
 		padding: var(--s-1) var(--s-3);
-		border-radius: 999px;
+		border-radius: var(--r-sm);
 		background: var(--surface-panel);
 		color: var(--text-secondary);
 		border: 1px solid var(--border-default);

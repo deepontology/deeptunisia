@@ -101,6 +101,13 @@
 		uppercase: true
 	};
 
+	/** Must match `.bar-label` (10px Inter 500) so in-bar names never overflow onto hatches. */
+	const BAR_LABEL_TYPE = {
+		size: 10,
+		family: 'Inter, system-ui, -apple-system, sans-serif',
+		weight: 500
+	};
+
 	/** Must match `.row-label` (11px Inter) so the truncation decision is honest. */
 	const ROW_LABEL_TYPE = {
 		size: 11,
@@ -185,7 +192,7 @@
 	 * gates the measurement so very long titles are shortened early.
 	 */
 	function gutterLabel(title: string): string {
-		const avail = GUTTER - 30;
+		const avail = GUTTER - 36;
 		if (avail <= 24) return title;
 		// Fast path for narrow gutters: long titles are guaranteed to clip.
 		if (GUTTER < 200 && title.length > 32) {
@@ -890,9 +897,10 @@
 						-->
 					{#if fits(nameOf(era), ew, ERA_LABEL_TYPE)}
 							<text
-								x={ex + 6}
+								x={rtl ? ex + ew - 6 : ex + 6}
 								y="13"
 								class="era-label"
+								direction={rtl ? 'rtl' : 'ltr'}
 								fill={`color-mix(in srgb, ${era.accent} 42%, var(--text-primary))`}
 							>
 								{nameOf(era)}
@@ -1031,6 +1039,7 @@
 					{:else if it.kind === 'cluster'}
 						{@const membersSel = it.members.some((m) => m.id === eventSelected?.id)}
 						{@const w = Math.max(18, Math.min(36, 14 + String(it.members.length).length * 7))}
+						{@const cx = Math.max(w / 2 + 2, Math.min(plotW - w / 2 - 2, it.x))}
 						<g
 							class="ev-mark"
 							data-cluster
@@ -1047,7 +1056,7 @@
 						>
 							<title>{tf('chronicle.vertical.spine.cluster', { n: it.members.length, range: clusterRange(it.members) })}</title>
 							<rect
-								x={it.x - w / 2}
+								x={cx - w / 2}
 								y={POINT_MID - 8}
 								width={w}
 								height="16"
@@ -1055,7 +1064,7 @@
 								class="ev-cluster"
 								class:sel={membersSel}
 							/>
-							<text x={it.x} y={POINT_MID + 3.5} class="ev-cluster-count">{it.members.length}</text>
+							<text x={cx} y={POINT_MID + 3.5} class="ev-cluster-count">{it.members.length}</text>
 						</g>
 					{:else}
 						{@const e = it.event}
@@ -1211,10 +1220,17 @@
 													class="fuzz"
 												/>
 											{/if}
-											<!-- Name label, only when the bar is wide enough to hold it -->
-											{#if b.coreW > 54}
-												<text x={b.coreX + 6} y={ROW_H / 2 + 3.5} class="bar-label">
-													{nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
+											<!-- Name label, measured against the bar core so it never spills onto hatches -->
+											{@const shortName = nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
+											{#if b.coreW > 54 && fits(shortName, b.coreW - 14, BAR_LABEL_TYPE)}
+												{@const isAr = /[\u0600-\u06FF]/.test(shortName)}
+												<text
+													x={isAr ? b.coreX + b.coreW - 6 : b.coreX + 6}
+													y={ROW_H / 2 + 3.5}
+													direction={isAr ? 'rtl' : 'ltr'}
+													class="bar-label"
+												>
+													{shortName}
 												</text>
 											{/if}
 										</g>
@@ -1918,6 +1934,15 @@
 	:global([data-palette='daylight']) .bar.focus .bar-core {
 		fill: color-mix(in oklch, currentColor 18%, var(--surface-overlay));
 		stroke-opacity: 1;
+	}
+	:global([data-palette='paper']) .bar-core.c-A {
+		fill: color-mix(in oklch, currentColor 24%, var(--surface-panel));
+	}
+	:global([data-palette='paper']) .bar-core.c-B {
+		fill: color-mix(in oklch, currentColor 17%, var(--surface-panel));
+	}
+	:global([data-palette='paper']) .bar-core.c-C {
+		fill: color-mix(in oklch, currentColor 11%, var(--surface-panel));
 	}
 	.bar-label {
 		font-size: 10px;

@@ -93,7 +93,7 @@
 	import TenureList from '$lib/components/chronicle-v/TenureList.svelte';
 
 	/** The reading line rides this far into the scroller's height. */
-	const LINE_AT = 0.4;
+	const LINE_AT = 0.72;
 
 	/**
 	 * The domain: the first era to the dataset's own horizon. Both ends come from
@@ -516,7 +516,7 @@
 	.cv-line {
 		position: absolute;
 		inset-inline: 0;
-		top: 40%;
+		top: 72%;
 		z-index: var(--z-view);
 		pointer-events: none;
 	}

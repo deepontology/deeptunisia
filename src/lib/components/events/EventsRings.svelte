@@ -243,12 +243,13 @@
 	const today = $derived.by(() => {
 		const p0 = point(geo.inner[activeYear - FIRST_YEAR], nowAngle);
 		const p1 = point(R + 30, nowAngle);
-		const at = point(R + 38, nowAngle);
+		const at = point(R + 40, nowAngle);
 		const left = Math.cos(nowAngle) < 0;
+		const topHalf = Math.sin(nowAngle) < 0;
 		return {
 			line: { x1: f1(p0[0]), y1: f1(p0[1]), x2: f1(p1[0]), y2: f1(p1[1]) },
 			x: f1(at[0]),
-			y: f1(at[1] - 10 * k),
+			y: f1(topHalf ? at[1] - 32 * k : at[1] - 8 * k),
 			anchor: left !== rtl ? 'end' : 'start'
 		};
 	});
@@ -280,7 +281,7 @@
 			const room = rB - rA;
 			if (rA < rc || room < 2.5 || (rc && mid < rc + 16 * k)) continue;
 			const want = y === activeYear || y % 10 === 0 || eraStarts.has(y) || room > 20;
-			if (!want || lastR - mid < 15 * k) continue;
+			if (!want || lastR - mid < 20 * k) continue;
 			lastR = mid;
 			out.push({ y, ty: f1(C - mid), big: y === activeYear || room > 40 });
 		}
@@ -1372,7 +1373,9 @@
 		overflow-y: auto;
 		list-style: none;
 		margin: 0;
-		padding: 0 var(--s-2) var(--s-6);
+		padding: 0 var(--s-2) var(--s-7);
+		mask-image: linear-gradient(to bottom, black calc(100% - 22px), transparent 100%);
+		-webkit-mask-image: linear-gradient(to bottom, black calc(100% - 22px), transparent 100%);
 	}
 	.row {
 		display: grid;

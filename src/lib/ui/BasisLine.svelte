@@ -56,7 +56,7 @@
 				record.basis as Basis
 			)}</Chip
 		>
-		{#if note}<span class="note">, {note}</span>{/if}
+		{#if note}<span class="note">{note}</span>{/if}
 	</span>
 {/if}
 
@@ -64,7 +64,7 @@
 	.basis-line {
 		display: inline-flex;
 		align-items: center;
-		gap: var(--s-1);
+		gap: var(--s-2);
 		flex-wrap: wrap;
 	}
 	.note {
