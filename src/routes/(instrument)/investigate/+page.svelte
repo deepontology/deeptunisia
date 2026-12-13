@@ -7,6 +7,7 @@
 	import Chip from '$lib/ui/Chip.svelte';
 	import BasisLine from '$lib/ui/BasisLine.svelte';
 	import {
+		CUTOFF,
 		ds,
 		institutionById,
 		meetsBasis,
@@ -36,8 +37,8 @@
 	let mode = $state<Mode>('officeholders');
 	let instFilter = $state<string[]>(['ministry-interior']);
 	let layerFilter = $state<Layer | 'all'>('all');
-	let fromYear = $state(1987);
-	let toYear = $state(2011);
+	let fromYear = $state(1956);
+	let toYear = $state(new Date(CUTOFF).getUTCFullYear());
 	let setA = $state<string[]>(['armed-forces', 'military-security']);
 	let setB = $state<string[]>(['presidential-security', 'presidency']);
 	let subject = $state('ben-ali');

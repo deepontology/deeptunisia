@@ -73,9 +73,12 @@
 			}
 			try {
 				var a = localStorage.getItem('deeptunisia:accent');
-				if (a) document.documentElement.style.setProperty('--accent-hue', a);
+				if (a) {
+					document.documentElement.style.setProperty('--accent-hue', a);
+					document.documentElement.dataset.customAccent = '1';
+				}
 			} catch (e) {
-				/* accent stays ochre */
+				/* accent stays monochrome editorial default */
 			}
 			try {
 				var loc = localStorage.getItem('deeptunisia:locale');

@@ -255,14 +255,20 @@ html[data-palette='daylight'] .topbar {
   gap: 2rem;
   min-width: 0;
 }
-.edition-stamp {
+.top-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
   font-weight: 700;
+  font-size: 11.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--mark);
+  color: var(--ink);
   white-space: nowrap;
 }
-html[data-palette='daylight'] .edition-stamp { color: #ffffff; }
+html[data-palette='daylight'] .top-brand { color: #ffffff; }
+.top-brand svg { flex-shrink: 0; }
 
 .nav-links {
   display: flex;
@@ -349,33 +355,31 @@ html[data-palette='daylight'] .topbar .enter {
   .nav-links { display: none; }
 }
 @media (max-width: 520px) {
-  .edition-stamp { display: none; }
+  .top-brand span { display: none; }
 }
 
 /* ==========================================================================
    4 · CENTERED EDITORIAL MASTHEAD
    ========================================================================== */
 .masthead {
-  padding-block: clamp(1.75rem, 4vw, 3.2rem) clamp(1.5rem, 3.2vw, 2.5rem);
+  padding-block: clamp(1.9rem, 4.2vw, 3.3rem) clamp(1.6rem, 3.2vw, 2.6rem);
   border-bottom: 2px solid var(--rule-strong);
 }
-.dateline {
+.masthead-lockup {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding-bottom: 0.85rem;
-  margin-bottom: clamp(1.4rem, 3vw, 2.2rem);
-  border-bottom: 1px solid var(--rule);
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.9rem, 2.2vw, 1.6rem);
+}
+.masthead-mark {
+  width: clamp(34px, 4.6vw, 54px);
+  height: clamp(34px, 4.6vw, 54px);
+  flex-shrink: 0;
+  color: var(--ink);
 }
 .masthead-title {
   text-align: center;
-  font-size: clamp(2.6rem, 7.2vw, 5.6rem);
+  font-size: clamp(2.5rem, 6.8vw, 5.2rem);
   font-weight: 900;
   line-height: 0.96;
   letter-spacing: -0.045em;
@@ -388,7 +392,7 @@ html[data-palette='daylight'] .topbar .enter {
 }
 .masthead-motto {
   text-align: center;
-  margin-top: clamp(0.75rem, 1.8vw, 1.15rem);
+  margin-top: clamp(0.75rem, 1.6vw, 1.1rem);
   font-size: clamp(10.5px, 1.1vw, 12px);
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -481,7 +485,7 @@ html[data-palette='daylight'] .topbar .enter {
 }
 
 /* ==========================================================================
-   6 · HERO SHOWCASE SLIDESHOW (SPACIOUS TWO-COLUMN EDITORIAL SPREAD)
+   6 · HERO SHOWCASE SLIDESHOW (LOCKED-HEIGHT STACK, ZERO LAYOUT SHIFT)
    ========================================================================== */
 .hero-deck {
   position: relative;
@@ -490,46 +494,48 @@ html[data-palette='daylight'] .topbar .enter {
 .deck-stage {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(2.5rem, 5.5vw, 4.75rem);
+  padding-block: clamp(2.25rem, 4.8vw, 4rem);
 }
 
-/* Crisp mechanical ink shutter on slide change */
-.shutter {
-  position: absolute;
-  inset: 0;
-  z-index: 20;
-  background: var(--ink);
-  transform: scaleX(0);
-  transform-origin: left center;
-  pointer-events: none;
-}
-.shutter.sweep {
-  animation: shutter-wipe 520ms cubic-bezier(0.76, 0, 0.24, 1) forwards;
-}
-@keyframes shutter-wipe {
-  0%   { transform: scaleX(0); transform-origin: left center; }
-  45%  { transform: scaleX(1); transform-origin: left center; }
-  55%  { transform: scaleX(1); transform-origin: right center; }
-  100% { transform: scaleX(0); transform-origin: right center; }
-}
-
-.slide {
-  display: none;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
+/* All slides occupy the same single grid cell so the showcase height is
+   permanently locked to the tallest slide: zero vertical jump on change. */
+.deck-slides {
+  display: grid;
   align-items: center;
 }
-.slide.active { display: grid; }
-
-.slide.active .rv-line {
-  animation: slide-rise 460ms var(--ease-out) both;
+.slide {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition:
+    opacity 380ms var(--ease-out),
+    transform 440ms var(--ease-out),
+    visibility 0s linear 380ms;
+  z-index: 1;
 }
-.slide.active .rv-2 { animation-delay: 55ms; }
-.slide.active .rv-3 { animation-delay: 110ms; }
-.slide.active .rv-4 { animation-delay: 165ms; }
-@keyframes slide-rise {
-  from { opacity: 0; transform: translateY(10px); }
-  to   { opacity: 1; transform: translateY(0); }
+.slide.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition:
+    opacity 420ms var(--ease-out) 40ms,
+    transform 480ms var(--ease-out) 40ms,
+    visibility 0s linear 0s;
+  z-index: 2;
+}
+.slide .hero-plate {
+  clip-path: inset(0 0 0 6%);
+  transition: clip-path 480ms var(--ease-out), opacity 380ms var(--ease-out);
+}
+.slide.active .hero-plate {
+  clip-path: inset(0 0 0 0);
 }
 
 .slide-copy {
@@ -664,6 +670,24 @@ html[data-palette='daylight'] .topbar .enter {
   filter: contrast(1.04);
 }
 
+/* Full-width unmistakable loading track across the base of the hero */
+.deck-progress-bar {
+  height: 3px;
+  width: 100%;
+  background: var(--rule);
+  overflow: hidden;
+}
+.deck-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--ink);
+  transform-origin: left center;
+  will-change: width;
+}
+[dir='rtl'] .deck-progress-fill {
+  transform-origin: right center;
+}
+
 /* Slideshow Index Rail */
 .deck-rail {
   border-top: 1px solid var(--rule-mid);
@@ -676,7 +700,7 @@ html[data-palette='daylight'] .topbar .enter {
 .rail-tab {
   position: relative;
   text-align: start;
-  padding: 1rem 1.15rem;
+  padding: 0.95rem 1.15rem 1rem;
   border-inline-end: 1px solid var(--rule);
   color: var(--ink-muted);
   transition: background 140ms ease, color 140ms ease;
@@ -699,42 +723,54 @@ html[data-palette='daylight'] .topbar .enter {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.rail-prog {
+.rail-track {
   position: absolute;
-  inset-inline-start: 0;
-  bottom: 0;
-  height: 2px;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  background: transparent;
+}
+.rail-tab[aria-selected='true'] .rail-track {
+  background: var(--rule);
+}
+.rail-prog {
+  display: block;
+  height: 100%;
   width: 0%;
-  background: var(--mark);
-}
-.rail-tab[aria-selected='true'] .rail-prog {
-  animation: deck-timer 7.5s linear forwards;
-}
-.hero-deck.paused .rail-tab[aria-selected='true'] .rail-prog {
-  animation-play-state: paused;
-}
-@keyframes deck-timer {
-  from { width: 0%; }
-  to   { width: 100%; }
+  background: var(--ink);
+  will-change: width;
 }
 .rail-nav {
   display: flex;
+  align-items: stretch;
+}
+.rail-counter {
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 0.95rem;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .rail-nav button {
-  padding-inline: 1.15rem;
-  font-size: 14px;
+  padding-inline: 0.95rem;
+  font-size: 13px;
   font-weight: 700;
   color: var(--ink-soft);
   border-inline-start: 1px solid var(--rule);
   transition: background 140ms ease, color 140ms ease;
 }
-.rail-nav button:hover { background: var(--ink); color: var(--bg); }
+.rail-nav button:hover,
+.rail-nav button[aria-pressed='true'] { background: var(--ink); color: var(--bg); }
 
 @media (max-width: 960px) {
-  .slide.active { grid-template-columns: 1fr; }
+  .slide { grid-template-columns: 1fr; }
   .deck-rail-grid { grid-template-columns: repeat(2, 1fr); }
   .rail-nav { grid-column: 1 / -1; border-top: 1px solid var(--rule); justify-content: flex-end; }
-  .rail-nav button { padding: 0.7rem 1.25rem; }
+  .rail-nav button { padding: 0.7rem 1.15rem; }
 }
 @media (max-width: 540px) {
   .slide-facts { grid-template-columns: 1fr 1fr; }
@@ -1220,8 +1256,10 @@ html[data-palette='daylight'] .topbar .enter {
 #stratumsvg .scrub { stroke: var(--bridge); stroke-width: 1.25; }
 
 @media (prefers-reduced-motion: reduce) {
-  .shutter.sweep, .slide.active .rv-line, .rail-tab[aria-selected='true'] .rail-prog {
-    animation: none !important;
+  .slide, .slide .hero-plate {
+    transition: none !important;
+    transform: none !important;
+    clip-path: none !important;
   }
 }
 </style>
@@ -1233,7 +1271,13 @@ html[data-palette='daylight'] .topbar .enter {
 <div class="topbar">
   <div class="wrap topbar-in">
     <div class="topbar-left">
-      <span class="edition-stamp" data-i18n="top.stamp">OPEN RECORD · V1.0.0</span>
+      <a class="top-brand" href="#top" aria-label="Deep Tunisia">
+        <svg viewBox="0 0 64 64" width="18" height="18" aria-hidden="true">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-opacity="0.82" stroke-width="5"/>
+          <circle cx="32" cy="32" r="9.5" fill="currentColor"/>
+        </svg>
+        <span data-i18n="mast.title">DEEP TUNISIA</span>
+      </a>
       <nav class="nav-links" aria-label="Primary" data-i18n-label="ui.sections">
         <a href="/chronicle" data-i18n="top.atlas">Atlas</a>
         <a href="/media" data-i18n="top.media">Investigations</a>
@@ -1257,13 +1301,14 @@ html[data-palette='daylight'] .topbar .enter {
 <!-- ==================== CENTERED EDITORIAL MASTHEAD ==================== -->
 <header class="masthead">
   <div class="wrap">
-    <div class="dateline">
-      <span data-i18n="mast.vol">VOL. LXX · TUNISIA 1956–2026</span>
-      <span data-i18n="mast.pledge">DEEPTUNISIA.ORG · NO ACCOUNTS · NO TRACKERS</span>
-      <span id="ed-dateline" data-i18n="mast.ed.dark">B&amp;W DARK EDITION</span>
+    <div class="masthead-lockup">
+      <svg class="masthead-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-opacity="0.82" stroke-width="4.5"/>
+        <circle cx="32" cy="32" r="9.5" fill="currentColor"/>
+      </svg>
+      <h1 class="masthead-title" data-i18n="mast.title">DEEP TUNISIA</h1>
     </div>
-    <h1 class="masthead-title" data-i18n="mast.title">DEEP TUNISIA</h1>
-    <p class="masthead-motto" data-i18n="mast.motto">WHERE MEMORY FADES, POWER ESCAPES · AN OPEN, SOURCE-BACKED PUBLIC RECORD</p>
+    <p class="masthead-motto" data-i18n="mast.motto">WHERE MEMORY FADES, POWER ESCAPES</p>
   </div>
 </header>
 
@@ -1297,8 +1342,7 @@ html[data-palette='daylight'] .topbar .enter {
   <!-- ==================== HERO SHOWCASE SLIDESHOW ==================== -->
   <section class="hero-deck" id="hero-deck" aria-label="Featured work">
     <div class="deck-stage">
-      <div class="shutter" id="shutter" aria-hidden="true"></div>
-      <div class="wrap">
+      <div class="wrap deck-slides">
 
         <!-- SLIDE 01: THE FISCAL MACHINE -->
         <article class="slide active" data-slide="0">
@@ -1469,30 +1513,37 @@ html[data-palette='daylight'] .topbar .enter {
       </div>
     </div>
 
+    <!-- Full-width live progress bar -->
+    <div class="deck-progress-bar" aria-hidden="true">
+      <div class="deck-progress-fill" id="deck-prog-global"></div>
+    </div>
+
     <!-- Deck Index Rail -->
     <div class="deck-rail">
       <div class="wrap deck-rail-grid" role="tablist" aria-label="Featured dispatches">
         <button type="button" class="rail-tab" role="tab" aria-selected="true" data-goto="0">
+          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.1.n">01 · Investigation</span>
           <span class="rail-t" data-i18n="rail.1.t">The Fiscal Machine</span>
-          <span class="rail-prog"></span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="1">
+          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.2.n">02 · Live study</span>
           <span class="rail-t" data-i18n="rail.2.t">Citizen Budget 2027</span>
-          <span class="rail-prog"></span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="2">
+          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.3.n">03 · Monthly index</span>
           <span class="rail-t" data-i18n="rail.3.t">Police Satisfaction</span>
-          <span class="rail-prog"></span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="3">
+          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.4.n">04 · The Atlas</span>
           <span class="rail-t" data-i18n="rail.4.t">70-Year Power Graph</span>
-          <span class="rail-prog"></span>
         </button>
         <div class="rail-nav">
+          <span class="rail-counter" id="deck-counter" aria-live="polite">01 &mdash; 04</span>
+          <button type="button" id="deck-pause" aria-label="Pause slideshow" aria-pressed="false">&#9208;</button>
           <button type="button" id="deck-prev" aria-label="Previous slide">&larr;</button>
           <button type="button" id="deck-next" aria-label="Next slide">&rarr;</button>
         </div>
@@ -2224,61 +2275,76 @@ html[data-palette='daylight'] .topbar .enter {
   }
 
   /* =======================================================================
-     HERO SHOWCASE SLIDESHOW (BROADSHEET SHUTTER WIPE)
+     HERO SHOWCASE SLIDESHOW (FRAME-SYNCED PROGRESS, ZERO HEIGHT SHIFT)
      ======================================================================= */
   var deck = document.getElementById('hero-deck');
-  var shutter = document.getElementById('shutter');
   var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
   var railTabs = Array.prototype.slice.call(document.querySelectorAll('.rail-tab'));
+  var globalProg = document.getElementById('deck-prog-global');
+  var counterEl = document.getElementById('deck-counter');
+  var pauseBtn = document.getElementById('deck-pause');
+  var SLIDE_MS = 7500;
   var curSlide = 0;
-  var slideTimer = null;
+  var elapsed = 0;
+  var lastTick = 0;
+  var manualPaused = false;
+  var hoverPaused = false;
 
-  function goSlide(idx, animate) {
-    idx = (idx + slides.length) % slides.length;
-    if (idx === curSlide && animate) return;
-    clearInterval(slideTimer);
-
-    function commit() {
-      slides[curSlide].classList.remove('active');
-      railTabs[curSlide].setAttribute('aria-selected', 'false');
-      curSlide = idx;
-      slides[curSlide].classList.add('active');
-      var prog = railTabs[curSlide].querySelector('.rail-prog');
-      if (prog) { prog.style.animation = 'none'; void prog.offsetWidth; prog.style.animation = ''; }
-      railTabs[curSlide].setAttribute('aria-selected', 'true');
-    }
-
-    if (animate && !REDUCED && shutter) {
-      shutter.classList.remove('sweep');
-      void shutter.offsetWidth;
-      shutter.classList.add('sweep');
-      setTimeout(commit, 225);
-    } else {
-      commit();
-    }
-    startDeck();
+  function renderProgress(pct) {
+    var w = Math.max(0, Math.min(100, pct)).toFixed(2) + '%';
+    if (globalProg) globalProg.style.width = w;
+    railTabs.forEach(function (t, i) {
+      var bar = t.querySelector('.rail-prog');
+      if (bar) bar.style.width = (i === curSlide) ? w : '0%';
+    });
   }
 
-  function startDeck() {
-    clearInterval(slideTimer);
-    if (REDUCED) return;
-    slideTimer = setInterval(function () {
-      if (deck && !deck.classList.contains('paused')) goSlide(curSlide + 1, true);
-    }, 7500);
+  function goSlide(idx) {
+    idx = (idx + slides.length) % slides.length;
+    slides[curSlide].classList.remove('active');
+    railTabs[curSlide].setAttribute('aria-selected', 'false');
+    curSlide = idx;
+    slides[curSlide].classList.add('active');
+    railTabs[curSlide].setAttribute('aria-selected', 'true');
+    if (counterEl) counterEl.textContent = '0' + (curSlide + 1) + ' \u2014 0' + slides.length;
+    elapsed = 0;
+    renderProgress(0);
+  }
+
+  function tickDeck(now) {
+    if (!lastTick) lastTick = now;
+    var dt = Math.min(now - lastTick, 250);
+    lastTick = now;
+    if (!REDUCED && !manualPaused && !hoverPaused && !document.hidden) {
+      elapsed += dt;
+      if (elapsed >= SLIDE_MS) {
+        goSlide(curSlide + 1);
+      } else {
+        renderProgress((elapsed / SLIDE_MS) * 100);
+      }
+    }
+    requestAnimationFrame(tickDeck);
   }
 
   railTabs.forEach(function (t) {
-    t.addEventListener('click', function () { goSlide(+t.getAttribute('data-goto'), true); });
+    t.addEventListener('click', function () { goSlide(+t.getAttribute('data-goto')); });
   });
   var prevBtn = document.getElementById('deck-prev');
   var nextBtn = document.getElementById('deck-next');
-  if (prevBtn) prevBtn.addEventListener('click', function () { goSlide(curSlide - 1, true); });
-  if (nextBtn) nextBtn.addEventListener('click', function () { goSlide(curSlide + 1, true); });
-  if (deck) {
-    deck.addEventListener('mouseenter', function () { deck.classList.add('paused'); });
-    deck.addEventListener('mouseleave', function () { deck.classList.remove('paused'); });
+  if (prevBtn) prevBtn.addEventListener('click', function () { goSlide(curSlide - 1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { goSlide(curSlide + 1); });
+  if (pauseBtn) {
+    pauseBtn.addEventListener('click', function () {
+      manualPaused = !manualPaused;
+      pauseBtn.setAttribute('aria-pressed', String(manualPaused));
+      pauseBtn.innerHTML = manualPaused ? '&#9654;' : '&#9208;';
+    });
   }
-  startDeck();
+  if (deck) {
+    deck.addEventListener('mouseenter', function () { hoverPaused = true; });
+    deck.addEventListener('mouseleave', function () { hoverPaused = false; });
+  }
+  if (!REDUCED) requestAnimationFrame(tickDeck);
 
   /* Keyboard shortcut: '/' focuses the landing search input */
   window.addEventListener('keydown', function (e) {
@@ -2332,11 +2398,12 @@ html[data-palette='daylight'] .topbar .enter {
       g.appendChild(t);
     });
 
-    var scrub = el('line', { x1: xAt(2011 - Y0), y1: 16, x2: xAt(2011 - Y0), y2: VH - 24, class: 'scrub' });
+    var latestIdx = n - 1;
+    var scrub = el('line', { x1: xAt(latestIdx), y1: 16, x2: xAt(latestIdx), y2: VH - 24, class: 'scrub' });
     g.appendChild(scrub);
 
     var out = document.getElementById('readout');
-    if (out) out.textContent = '2011 · ' + DENSITY[2011 - Y0] + ' ' + T('viz.offices').toLowerCase();
+    if (out) out.textContent = (Y0 + latestIdx) + ' · ' + DENSITY[latestIdx] + ' ' + T('viz.offices').toLowerCase();
 
     var fig = document.getElementById('stratum');
     var svg = document.getElementById('stratumsvg');

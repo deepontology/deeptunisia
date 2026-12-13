@@ -1,8 +1,7 @@
 <script lang="ts">
-	import { onMount, untrack } from 'svelte';
+	import { untrack } from 'svelte';
 	import { page } from '$app/state';
 	import { t } from '$lib/t.svelte';
-	import { compact } from '$lib/design/media.svelte';
 	import { answerKeyFor } from '$lib/views';
 
 	/**
@@ -39,49 +38,65 @@
 	const answer = $derived(answerKey ? t(answerKey) : '');
 
 	/*
-	 * Prerendered markup has no viewport, so it ships open (the wide default).
-	 * Until the component mounts, a phone hides the text with CSS, so the closed
-	 * state does not arrive as a flash of an open one.
+	 * Collapsed by default on every screen size so the instrument canvas gets the
+	 * viewport immediately. Readers who want the view's explanation open it on
+	 * demand; menus built specifically to be read pass `expanded`.
 	 */
-	let open = $state(untrack(() => expanded) || !compact.current);
-	let mounted = $state(false);
-	onMount(() => {
-		open = expanded || !compact.current;
-		mounted = true;
-	});
+	let open = $state(untrack(() => expanded));
+	let wrapEl = $state<HTMLDivElement | null>(null);
+
+	function onDocDown(e: PointerEvent) {
+		if (!open || expanded || standalone) return;
+		if (wrapEl && !wrapEl.contains(e.target as Node)) open = false;
+	}
+	function onDocKey(e: KeyboardEvent) {
+		if (open && !expanded && e.key === 'Escape') open = false;
+	}
 
 	/* Stable across prerender and hydration. */
 	const id = $props.id();
 </script>
 
+<svelte:window onpointerdown={onDocDown} onkeydown={onDocKey} />
+
 {#if answer || hint}
-	<div class="about" class:standalone class:open class:mounted>
+	<div class="about" class:standalone class:open class:expanded bind:this={wrapEl}>
 		<button type="button" class="about-toggle" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
-			<svg viewBox="0 0 10 10" width="8" height="8" aria-hidden="true">
-				<path d="M3.5 2 L6.5 5 L3.5 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+			<svg viewBox="0 0 14 14" width="11" height="11" aria-hidden="true">
+				<circle cx="7" cy="7" r="5.6" fill="none" stroke="currentColor" stroke-width="1.2" />
+				<circle cx="7" cy="4.6" r="0.85" fill="currentColor" />
+				<path d="M7 6.6 V10" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
 			</svg>
-			{t('view.about')}
+			<span>{t('view.about')}</span>
 		</button>
-		<p class="about-text" {id} hidden={!open}>
-			{#if answer}<span class="answer">{answer}</span>{/if}
-			{#if hint}<span class="hint">{hint}</span>{/if}
-		</p>
+		<div class="about-panel" {id} hidden={!open}>
+			<p class="about-text">
+				{#if answer}<span class="answer">{answer}</span>{/if}
+				{#if hint}<span class="hint">{hint}</span>{/if}
+			</p>
+		</div>
 	</div>
 {/if}
 
 <style>
-	/*
-	   A run-in: the toggle opens the paragraph like a lead-in label and the text
-	   flows on after it, so being open costs the text's lines and nothing more.
-	*/
 	.about {
+		position: relative;
+		display: inline-flex;
+		align-items: center;
+		flex: 0 0 auto;
 		min-width: 0;
-		max-width: 84ch;
-		flex: 1 1 44ch;
 		font-size: var(--t-sm);
 		line-height: var(--lh-snug);
 	}
+	.about.expanded {
+		display: block;
+		flex: 1 1 auto;
+		max-width: 84ch;
+	}
 	.standalone {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
 		flex: 0 0 auto;
 		padding: var(--s-2) calc(var(--s-5) + var(--safe-r)) var(--s-2) calc(var(--s-5) + var(--safe-l));
 		border-bottom: 1px solid var(--border-subtle);
@@ -91,64 +106,69 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
-		margin-inline-end: var(--s-3);
-		vertical-align: baseline;
+		height: 22px;
+		padding: 0 var(--s-3);
+		border: 1px solid var(--border-default);
+		border-radius: var(--r-xs);
+		background: transparent;
 		font-family: var(--font-mono);
 		font-size: var(--t-2xs);
-		letter-spacing: var(--track-wide);
+		letter-spacing: 0.06em;
 		text-transform: uppercase;
 		white-space: nowrap;
-		color: var(--text-faint);
+		color: var(--text-muted);
+		transition:
+			color var(--dur-fast) var(--ease-out),
+			border-color var(--dur-fast) var(--ease-out),
+			background var(--dur-fast) var(--ease-out);
 	}
-	.about-toggle:hover {
+	.about-toggle:hover,
+	.open .about-toggle {
 		color: var(--text-primary);
+		border-color: var(--border-strong);
+		background: var(--surface-hover);
 	}
-	.about-toggle svg {
-		transition: transform var(--dur-fast) var(--ease-out);
+
+	/* Floating editorial note card when opened from a toolbar, so opening it
+	   never shoves the canvas below it down. */
+	.about:not(.standalone):not(.expanded) .about-panel {
+		position: absolute;
+		top: calc(100% + 6px);
+		inset-inline-start: 0;
+		z-index: var(--z-chrome);
+		width: min(56ch, calc(100vw - 32px));
+		padding: var(--s-5) var(--s-6);
+		background: var(--surface-overlay);
+		border: 1px solid var(--border-strong);
+		border-radius: var(--r-sm);
+		box-shadow: var(--elev-3);
 	}
-	.open .about-toggle svg {
-		transform: rotate(90deg);
+	.about.standalone .about-panel,
+	.about.expanded .about-panel {
+		margin-top: var(--s-3);
+		max-width: 78ch;
 	}
-	:global([dir='rtl']) .about-toggle svg {
-		transform: scaleX(-1);
-	}
-	:global([dir='rtl']) .open .about-toggle svg {
-		transform: rotate(90deg);
+	.about-panel[hidden] {
+		display: none;
 	}
 
 	.about-text {
-		display: inline;
 		margin: 0;
 		color: var(--text-secondary);
-	}
-	.about-text[hidden] {
-		display: none;
+		font-size: var(--t-sm);
+		line-height: var(--lh-normal);
 	}
 	.answer {
 		color: var(--text-primary);
+		font-weight: 500;
 	}
 	.answer + .hint::before {
 		content: ' ';
 	}
 
 	@media (max-width: 900px) {
-		.about {
-			flex-basis: auto;
-		}
-		/* On a phone the text takes its own block under the toggle when opened. */
-		.about-text {
-			display: block;
-			padding-block-end: var(--s-3);
-		}
-		.about:not(.mounted) .about-text {
-			display: none;
-		}
 		.about-toggle {
-			min-height: var(--touch);
-		}
-		/* The toggle's own target is the row; no padding on top of it. */
-		.standalone {
-			padding-block: 0;
+			min-height: 28px;
 		}
 	}
 </style>

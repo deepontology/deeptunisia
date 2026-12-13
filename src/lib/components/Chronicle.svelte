@@ -91,6 +91,7 @@
 	});
 
 	const domain = $derived<[number, number]>([axis.d0, axis.d1]);
+	const rtl = $derived(app.locale === 'ar');
 
 	/** Must match the `.era-label` rule below, or the fit test lies about the render. */
 	const ERA_LABEL_TYPE = {
@@ -1232,15 +1233,15 @@
 				     the slim lane only: no second events view lives here. -->
 				<a class="lane-head" href="/events" data-no-pan aria-label={t('chronicle.allEvents')}>
 					<title>{t('chronicle.allEvents')}</title>
-					<rect x="4" y={LANE_TOP + 4} width={GUTTER - 10} height="30" rx="6" class="lane-head-bg" />
-					<text x="13" y={LANE_TOP + 23} class="lane-head-label">{t('timeline.lane.event')}</text>
-					<text x={GUTTER - 18} y={LANE_TOP + 23} class="lane-head-count" text-anchor="end">{laneEvents.length}</text>
+					<rect x="4" y={LANE_TOP + 4} width={GUTTER - 10} height="30" rx="2" class="lane-head-bg" />
+					<text x={rtl ? GUTTER - 14 : 13} y={LANE_TOP + 23} class="lane-head-label" direction={rtl ? 'rtl' : 'ltr'}>{t('timeline.lane.event')}</text>
+					<text x={rtl ? 16 : GUTTER - 18} y={LANE_TOP + 23} class="lane-head-count" text-anchor="end" direction={rtl ? 'rtl' : 'ltr'}>{laneEvents.length}</text>
 				</a>
 				{#each rowsInView as item (item.kind === 'group' ? 'lg-' + item.id : 'lr-' + item.roleId)}
 						{#if item.kind === 'group'}
 							<g transform="translate(0,{item.y})">
-								<rect x="0" y="0" width="3" height={GROUP_H} fill={LAYER_COLOR[item.layer]} opacity="0.8" />
-								<text x="14" y={GROUP_H / 2 + 4} class="group-label">{item.label}</text>
+								<rect x={rtl ? GUTTER - 3 : 0} y="0" width="3" height={GROUP_H} fill={LAYER_COLOR[item.layer]} opacity="0.8" />
+								<text x={rtl ? GUTTER - 14 : 14} y={GROUP_H / 2 + 4} class="group-label" direction={rtl ? 'rtl' : 'ltr'}>{item.label}</text>
 							</g>
 						{:else}
 							{@const focusedRow = item.positions.some(isFocused)}
@@ -1252,8 +1253,9 @@
 							     Truncated with `gutterLabel()` so SVG text never clips mid-word;
 							     full title reachable via native <title> tooltip. -->
 							<text
-								x="24"
+								x={rtl ? GUTTER - 22 : 24}
 								y={item.y + ROW_H / 2 + 4}
+								direction={rtl ? 'rtl' : 'ltr'}
 								class="row-label"
 								class:enter={!enterDone}
 								class:row-label-focus={focusedRow}
@@ -1484,6 +1486,10 @@
 		font-weight: 500;
 		fill: var(--text-primary);
 		letter-spacing: 0.02em;
+	}
+	:global([dir='rtl']) .group-label,
+	:global([dir='rtl']) .lane-head-label {
+		letter-spacing: 0;
 	}
 	.row-bg {
 		fill: transparent;

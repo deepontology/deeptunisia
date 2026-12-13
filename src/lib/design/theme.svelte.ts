@@ -180,7 +180,7 @@ class ThemeState {
 	setAccent(hue: number) {
 		const h = ((Math.round(hue) % 360) + 360) % 360;
 		this.accent = h;
-		applyAccent(h);
+		applyAccent(h, h !== DEFAULT_ACCENT);
 		if (typeof localStorage !== 'undefined') {
 			if (h === DEFAULT_ACCENT) localStorage.removeItem(ACCENT_KEY);
 			else localStorage.setItem(ACCENT_KEY, String(h));
@@ -190,9 +190,11 @@ class ThemeState {
 
 export const theme = new ThemeState();
 
-function applyAccent(hue: number) {
+function applyAccent(hue: number, custom = false) {
 	if (typeof document === 'undefined') return;
 	document.documentElement.style.setProperty('--accent-hue', String(hue));
+	if (custom) document.documentElement.dataset.customAccent = '1';
+	else delete document.documentElement.dataset.customAccent;
 }
 
 /** The page background of each theme, for the browser bar. Mirror of `bars` in app.html. */
@@ -283,9 +285,11 @@ export function initTheme(): () => void {
 	};
 	mq.addEventListener('change', onChange);
 
-	const accent = Number(localStorage.getItem(ACCENT_KEY));
-	if (Number.isFinite(accent) && accent > 0) theme.accent = accent;
-	applyAccent(theme.accent);
+	const rawAccent = localStorage.getItem(ACCENT_KEY);
+	const accent = Number(rawAccent);
+	const hasCustom = rawAccent !== null && Number.isFinite(accent) && accent > 0;
+	if (hasCustom) theme.accent = accent;
+	applyAccent(theme.accent, hasCustom);
 
 	restoreLocale();
 

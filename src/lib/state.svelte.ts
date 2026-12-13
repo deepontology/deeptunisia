@@ -8,7 +8,7 @@ import { type Locale } from './i18n';
  * the state lives in one place rather than being threaded through props.
  */
 
-const DEFAULT_DATE = Date.UTC(2011, 0, 14); // 14 January 2011
+const DEFAULT_DATE = CUTOFF; // Most current date in the published record
 
 /**
  * The stored language, resolved synchronously on the client. The inline script in

@@ -151,7 +151,8 @@
 	.strip {
 		display: flex;
 		align-items: stretch;
-		gap: var(--s-2);
+		gap: var(--s-1);
+		flex: 1 1 auto;
 		min-width: 0;
 		overflow-x: auto;
 		overflow-y: hidden;
@@ -166,9 +167,10 @@
 	a {
 		display: inline-flex;
 		align-items: center;
-		padding: 0 var(--s-5);
+		padding: 0 var(--s-4);
 		font-family: var(--font-mono);
-		font-size: var(--t-sm);
+		font-size: var(--t-xs);
+		letter-spacing: 0.02em;
 		white-space: nowrap;
 		color: var(--text-muted);
 		border: none;
@@ -184,12 +186,12 @@
 	}
 	a.on {
 		color: var(--text-primary);
-		font-weight: 600;
+		font-weight: 700;
 		border-bottom-color: var(--text-primary);
 	}
-	/* Documents are reference, not instruments: same strip, lower voice. */
+	/* Documents are reference, not instruments: pushed cleanly to the trailing edge. */
 	a.doc {
-		font-size: var(--t-sm);
+		font-size: var(--t-xs);
 		color: var(--text-faint);
 	}
 
@@ -212,8 +214,9 @@
 		flex-shrink: 0;
 		align-self: center;
 		width: 1px;
-		height: 16px;
-		margin-inline: var(--s-4);
+		height: 14px;
+		margin-inline-start: auto;
+		margin-inline-end: var(--s-3);
 		background: var(--border-default);
 	}
 

@@ -53,13 +53,7 @@
 		*/
 		min-width: 0;
 		display: flex;
-		background:
-			radial-gradient(
-				120% 90% at 50% -20%,
-				color-mix(in oklch, var(--accent) 5%, transparent),
-				transparent 60%
-			),
-			var(--surface-base);
+		background: var(--surface-base);
 	}
 	.view {
 		flex: 1;

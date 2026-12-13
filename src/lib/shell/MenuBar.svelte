@@ -51,9 +51,9 @@
 <header class="menubar" data-tour="chrome">
 	<a class="brand" href="/" data-sveltekit-reload aria-label={t('brand.home')}>
 		<span class="mark" aria-hidden="true">
-			<svg viewBox="0 0 64 64" width="20" height="20">
-				<circle cx="32" cy="32" r="28" fill="none" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="4.5" />
-				<circle cx="32" cy="32" r="10" fill="var(--accent)" />
+			<svg viewBox="0 0 64 64" width="18" height="18">
+				<circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-opacity="0.82" stroke-width="5" />
+				<circle cx="32" cy="32" r="9.5" fill="currentColor" />
 			</svg>
 		</span>
 		<span class="word">Deep<b>Tunisia</b></span>
@@ -211,8 +211,8 @@
 		*/
 		height: calc(var(--menubar-h) + var(--safe-t));
 		padding: var(--safe-t) calc(var(--s-5) + var(--safe-r)) 0 calc(var(--s-5) + var(--safe-l));
-		background: var(--surface-panel);
-		border-bottom: 1px solid var(--border-strong);
+		background: var(--surface-sunken);
+		border-bottom: 1px solid var(--border-default);
 	}
 
 	.brand {
@@ -231,6 +231,7 @@
 	.mark {
 		display: grid;
 		place-items: center;
+		color: var(--text-primary);
 		transition: transform var(--dur-slow) var(--ease-spring);
 	}
 	.brand:hover .mark {
@@ -257,11 +258,11 @@
 		display: grid;
 		grid-auto-flow: column;
 		grid-auto-columns: 1fr;
-		gap: 2px;
-		padding: 2px;
-		background: var(--surface-sunken);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-sm);
+		gap: 0;
+		padding: 0;
+		background: transparent;
+		border: 0;
+		align-self: stretch;
 		isolation: isolate;
 	}
 	.bubbles a {
@@ -271,15 +272,15 @@
 		align-items: center;
 		justify-content: center;
 		gap: var(--s-3);
-		height: 28px;
+		height: 100%;
 		padding: 0 var(--s-5);
 		font-family: var(--font-mono);
-		font-size: var(--t-sm);
-		letter-spacing: 0.02em;
+		font-size: var(--t-xs);
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
 		white-space: nowrap;
 		color: var(--text-muted);
 		border: none;
-		border-radius: var(--r-xs);
 		transition: color var(--dur-fast) var(--ease-out);
 	}
 	.bubbles a:hover {
@@ -287,7 +288,7 @@
 	}
 	.bubbles a.on {
 		color: var(--text-primary);
-		font-weight: 600;
+		font-weight: 700;
 	}
 
 	/*
@@ -313,15 +314,13 @@
 	.pill {
 		position: absolute;
 		z-index: 0;
-		top: 2px;
-		bottom: 2px;
-		inset-inline-start: 2px;
+		bottom: 0;
+		height: 2px;
+		inset-inline-start: 0;
 		/* One slot per section, however many BUBBLES holds. */
-		width: calc((100% - 4px) / var(--n));
+		width: calc(100% / var(--n));
 		transform: translateX(calc(var(--i) * 100%));
-		background: var(--surface-overlay);
-		border: 1px solid var(--border-strong);
-		border-radius: var(--r-xs);
+		background: var(--text-primary);
 		transition: transform var(--dur-normal) var(--ease-out);
 	}
 	:global([dir='rtl']) .pill {

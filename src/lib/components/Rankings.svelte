@@ -6,7 +6,6 @@
 	import { nameOf } from '$lib/names.svelte';
 	import { format } from '$lib/i18n';
 	import Tooltip from '$lib/ui/Tooltip.svelte';
-	import { compact } from '$lib/design/media.svelte';
 	import { INDEX_KEYS, composite, computeIndices, type IndexKey } from '$lib/indices';
 	import { LAYER_COLOR, personById, roleById, type Layer } from '$lib/model';
 	import { indexMeta } from '$lib/t.svelte';
@@ -158,14 +157,10 @@
 	{/if}
 
 	<!--
-		What the six columns measure.
-
-		Open on a wide screen, where the cards sit in one row and are the explanation
-		you read before the table. Folded on a phone, where the same grid collapses to a
-		single column and pushes the ranking itself — the thing the page is for — some
-		450px below the fold.
+		What the six columns measure: collapsed by default so the ranking table sits
+		immediately at the top of the viewport on every screen size.
 	-->
-	<details class="legend-wrap" open={!compact.current}>
+	<details class="legend-wrap">
 		<summary>{t('rankings.what')}</summary>
 		<div class="legend">
 			{#each INDEX_KEYS as key (key)}
@@ -403,7 +398,7 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		padding: var(--s-4) var(--s-6);
+		padding: var(--s-2) var(--s-6);
 		font-family: var(--font-mono);
 		font-size: var(--t-2xs);
 		letter-spacing: var(--track-caps);
