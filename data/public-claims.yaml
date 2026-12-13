@@ -171,6 +171,8 @@ claims:
         locator: 'og:description" content="(\d+) people\.'
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.1"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.1"'
     resolver: { source: stats, key: people }
     format: plain
     population: person records in the published graph
@@ -188,6 +190,8 @@ claims:
         locator: 'people\. (\d+) offices held\.'
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.2"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.2"'
       - path: landing/index.html
         locator: 'Drawn from (\d+) tenures'
       - path: landing/_strings.en.json
@@ -211,6 +215,8 @@ claims:
     surfaces:
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.3"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.3"'
     resolver: { source: stats, key: institutions }
     format: plain
     population: institution records in the published graph
@@ -228,6 +234,8 @@ claims:
         locator: '(\d+) relationships, each graded\.'
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.4"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.4"'
     resolver: { source: stats, key: relationships }
     format: plain
     population: relationship records in the published graph
@@ -245,6 +253,8 @@ claims:
         locator: '(\d+) sources\.'
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.5"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.5"'
     resolver: { source: stats, key: sources }
     format: plain
     population: sources defined in data/sources.yaml
@@ -286,6 +296,8 @@ claims:
     surfaces:
       - path: landing/index.html
         locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.6"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.6"'
     resolver: { source: stats, key: events }
     format: plain
     population: event records in the published graph
