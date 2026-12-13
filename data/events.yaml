@@ -14267,3 +14267,44 @@
     final judgment, and none describes the CPG as a civil party or a damages award to the company. The charge as reported is harm to the administration under article 96, and the contract was the company's own. The 2022 Webdo item is used only for the origin of the dossier; it names Marzouk and an unnamed CPG executive and does not connect that executive to the December 2026 verdict. The separate CPG judgments of 14 November 2025 and 19 June 2026 are cited only to keep this event apart from them; Mosaique's 2025 report says three accused were set aside for an independent file, but no source read places the December 2026 defendant among them."
   falsifiable_by: The judgment text, the case number, a court communique or a hearing minute from the Tunis Court of First Instance would settle the ruling day, the sentence, the charge, the name of the defendant and the status of the judgment. A court record dating the ruling to 10 December or earlier would move the event date. A record of an appeal, or a final judgment, would change the statement that no appeal status is known. A court or company document showing the CPG as a civil party, or a damages award to the company, would add what no source read reports. A court document naming a different person, or a correction by one of the outlets on the name or the sentence, would change the record. A document connecting this file to the Feriani case or to the 19 June 2026 judgment would require the screening note to be revised but would not by itself merge the events.
   subcategory: corruption-verdict
+- id: ev-tunisia-indonesia-health-mou-2026-12-12
+  date: 2026-12-12
+  title_en: Tunisia and Indonesia sign a health cooperation memorandum of understanding in Tokyo
+  title_fr: La Tunisie et l'Indonésie signent un mémorandum d'entente de coopération sanitaire à Tokyo
+  title_ar: تونس وإندونيسيا توقعان مذكرة تفاهم للتعاون الصحي في طوكيو
+  category: economic
+  summary: >-
+    On Saturday 12 December 2026, in Tokyo, Tunisia's health minister Mustapha Ferjani and Indonesia's health minister Budi Gunadi Sadikin signed a memorandum of understanding on health cooperation, according to a communique of the Tunisian Ministry of Health relayed by the state news agency TAP in French at 16:33 and in English at 16:51 and reproduced by La Presse de Tunisie, Le Temps, Tunisie Numerique, African Manager and Assabah, the last a TAP syndication. The communique states the scope in four fields: the pharmaceutical industry, vaccine manufacturing, digital health and technology transfer. It places the signature on the sidelines of the second high-level forum on universal health coverage in Tokyo, which the WHO event page dates 12 December 2026 and styles the UHC High-level Forum 2026, convened by the Government of Japan with WHO and the World Bank Group. The Indonesian broadcaster Metro TV calls it the second UHC high-level forum and lists Tunisia among ten countries
+    announcing national health compacts, without reporting the bilateral memorandum.
+  
+    No instrument text, number, official title in Arabic or English, duration, entry-into-force provision, ratification step or JORT publication was found, and no source read describes the memorandum as binding. The word used throughout is "memorandum of understanding" (Arabic "مذكرة تفاهم"), the ordinary bilateral form whose legal effect nothing read addresses. No venue inside Tokyo is named, and the signatories' titles are only those the communique gives: Tunisia's minister of health and Indonesia's health minister.
+  
+    The preparation is documented. At the 18th World Health Summit in Berlin on 12 October 2026 the two ministers agreed to prepare a memorandum covering medicine control and food safety, telemedicine, vaccine and medicine manufacturing and exchanges of experts, per the ministry communique as reported by Webdo. On 20 November 2026 in Tunis Ferjani followed up with Indonesia's ambassador Zuhairi Misrawi on digital hospital and telemedicine, electronic medical records, artificial intelligence, pharmaceutical industries, vaccines, medical devices, medicine control and food safety, and the two sides called the pending text a "protocole d'accord", per the ministry communique as reported by Nessma. No source read says whether the signed text covers the wider scope discussed in Berlin and Tunis or whether the scope narrowed, and the naming drifts between "protocole d'accord" and "memorandum of understanding" without explanation. No Indonesian government statement was read: the Indonesian
+    embassy's news page is client-side and served no text, and no Indonesian health ministry release on the memorandum was found.
+  actors:
+    - mustapha-ferjani
+  institutions:
+    - etat-tunisien
+  location: []
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - tap-fr-tunisie-indonesie-mou-2026-12-12
+    - tap-en-tunisia-indonesia-mou-2026-12-12
+    - lapresse-tunisie-indonesie-mou-2026-12-12
+    - letemps-tunisie-indonesie-mou-2026-12-12
+    - africanmanager-tunis-jakarta-mou-2026-12-13
+    - tunisienumerique-tunisie-indonesie-mou-2026-12-12
+    - assabah-tunisie-indonesie-mou-2026-12-12
+    - who-uhc-high-level-forum-2026
+    - metrotvnews-uhc-forum-tunisia-2026-12-13
+    - webdo-tunisie-indonesie-memorandum-2026-10-13
+    - nessma-tunisie-indonesie-telemedecine-2026-11-20
+  verification: needs-primary-source
+  attributed_to: The Tunisian Ministry of Health, in a communique of 12 December 2026 relayed by TAP in French (16:33) and English (16:51) and reproduced verbatim by La Presse de Tunisie and Le Temps on 12 December, by African Manager on 13 December, by Tunisie Numerique on 12 December and by Assabah News in TAP's Arabic on 12 December; the same ministry, via Webdo (13 October 2026) for the Berlin preparatory meeting of 12 October 2026 and via Nessma TV (20 November 2026) for the Tunis working session with ambassador Zuhairi Misrawi. The forum's date, venue and official name are the WHO event page's. No Indonesian government statement on the memorandum was read.
+  reasoning: "The signature is dated, placed and attributed, and the state news agency carried it in two languages, which is enough to know that the Tunisian health ministry put it into circulation. It is not enough for B: every outlet read prints the same communique and four of the five French or Arabic texts say so outright, Le Temps and Assabah are one group, and TAP is the state agency. Adding mastheads to one communique does not add a witness, so the record stays at C. It is not A: no instrument text, number, signature page, joint statement, JORT publication or official bilateral record was found, and the Indonesian side published nothing readable. The grade is C because the claim rests on one government's communique; it is not asserted as reporting by independent observers. The four fields are reported as the communique states them and are not treated as the instrument's terms; the wider Berlin and Tunis scope is context, not merged into the four announced fields. The date is the Saturday
+    the communique and TAP give; TAP files from Tunis, so its dateline is not evidence that the signature happened in Tunis."
+  falsifiable_by: The instrument text, a signature page, a joint communique or an official bilateral record giving a different date, venue, signatory, title or scope; an Indonesian health ministry or Indonesian embassy statement describing the instrument differently, or denying that it was signed on 12 December; a JORT or other official publication showing ratification or entry into force; evidence that the November "protocole d'accord" is a different instrument; or evidence that the signed text covers telemedicine, medicine control or food safety, which the December communique's four fields omit.
+  subcategory: development-cooperation
