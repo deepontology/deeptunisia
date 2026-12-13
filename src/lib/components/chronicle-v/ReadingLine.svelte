@@ -116,7 +116,6 @@
 		}
 		const before = scroller.scrollTop;
 		scroller.scrollTop = want;
-		if (hasPositioned && scroller.scrollTop !== before) poke();
 		hasPositioned = true;
 		// A write that changed nothing fires no scroll event, so there is no echo
 		// to guard. A changed write's echo must match the clamped value the browser
