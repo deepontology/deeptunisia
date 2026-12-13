@@ -800,9 +800,10 @@ html[data-palette='daylight'] .topbar .enter {
 }
 @media (max-width: 540px) {
   .slide-facts { grid-template-columns: 1fr 1fr; }
-  .search-form { flex-wrap: wrap; gap: 0.4rem 0.65rem; }
-  .search-input { flex: 1 1 180px; min-width: 0; font-size: 12.5px; }
-  .search-go { margin-inline-start: auto; font-size: 10.5px; }
+  .search-form { flex-wrap: wrap; gap: 0.35rem 0.65rem; }
+  .search-label { order: 1; }
+  .search-go { order: 2; margin-inline-start: auto; font-size: 10.5px; }
+  .search-input { order: 3; flex: 1 1 100%; min-width: 0; font-size: 12px; }
 }
 
 /* ==========================================================================
@@ -1004,6 +1005,9 @@ html[data-palette='daylight'] .topbar .enter {
   border: 1px solid var(--rule);
   margin-bottom: 0.35rem;
   transition: opacity 180ms ease;
+}
+html[data-theme="light"] .card-link .plate {
+  background: var(--bg-subtle);
 }
 .card-link:hover .plate { opacity: 0.9; }
 .card-badge {
@@ -1694,7 +1698,7 @@ html[data-palette='daylight'] .topbar .enter {
 	<ul class="cards index-cards">
 		<li class="card index-card" data-status="fielding">
 			<a class="card-link" href="/research/citizen-budget">
-			<img class="plate" src="/research/media/citizen-budget-still.webp" alt="" loading="lazy" decoding="async">
+			<img class="plate" src="/research/media/citizen-budget-still.webp" alt="" decoding="sync">
 				<span class="card-badge card-badge--open"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="index.badge.open">Open now</span></span>
 				<span class="card-title" data-l10n-en="Citizen Budget 2027" data-l10n-fr="Budget citoyen 2027" data-l10n-ar="الميزانية المواطنة 2027">Citizen Budget 2027</span>
 				<span class="card-status"><span data-i18n="index.desc.citizen-budget">Divide the state budget yourself, on one board.</span></span>
@@ -1703,7 +1707,7 @@ html[data-palette='daylight'] .topbar .enter {
 		</li>
 		<li class="card index-card" data-status="fielding">
 			<a class="card-link" href="/research/police">
-			<img class="plate" src="/research/media/psi-9-still.webp" alt="" loading="lazy" decoding="async">
+			<img class="plate" src="/research/media/psi-9-still.webp" alt="" decoding="sync">
 				<span class="card-badge card-badge--open"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="index.badge.open">Open now</span></span>
 				<span class="card-title" data-l10n-en="Police Satisfaction Index" data-l10n-fr="Indice de satisfaction envers la police" data-l10n-ar="مؤشّر الرضا عن الشرطة">Police Satisfaction Index</span>
 				<span class="card-status"><span data-i18n="index.desc.police">Trust, service, fear and harm, measured every month in the open.</span></span>

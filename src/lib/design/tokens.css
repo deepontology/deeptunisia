@@ -635,7 +635,7 @@
 	   the whole phone chrome budget at rest. */
 	--pill-h: 44px;
 	/* Vertical Chronicle (phone): width of the year spine. */
-	--cv-spine-w: 48px;
+	--cv-spine-w: 58px;
 	/* Vertical Chronicle: narrowest a post column may be. */
 	--cv-col-min: 96px;
 	/* Vertical Chronicle: height of the sticky column header. */

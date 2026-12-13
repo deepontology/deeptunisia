@@ -386,7 +386,7 @@
 	.toolbar {
 		display: flex;
 		align-items: center;
-		gap: var(--s-6);
+		gap: var(--s-4);
 		padding: var(--s-4) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
 		flex-wrap: wrap;
@@ -405,7 +405,7 @@
 	.trail button,
 	.trail .here {
 		padding: var(--s-1) var(--s-2);
-		border-radius: var(--r-full);
+		border-radius: var(--r-sm);
 		color: inherit;
 		min-height: 28px;
 		display: inline-flex;

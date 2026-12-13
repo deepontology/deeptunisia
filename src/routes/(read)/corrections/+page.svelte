@@ -160,7 +160,6 @@
 		color: var(--text-secondary);
 	}
 	.empty {
-		max-width: 76ch;
 		padding: var(--s-5) var(--s-6);
 		border-inline-start: 2px solid var(--basis-inferred);
 		background: color-mix(in oklch, var(--basis-inferred) 6%, transparent);
@@ -172,7 +171,6 @@
 	.legend {
 		display: grid;
 		gap: var(--s-3);
-		max-width: 76ch;
 		margin-block-end: var(--s-6);
 	}
 	.leg {

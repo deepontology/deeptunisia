@@ -57,9 +57,9 @@
 	// 1. ERA SNAPSHOTS — institutions per era, fixed layer lanes + hub labels
 	// =========================================================================
 
-	const PANEL_W = 360;
+	const PANEL_W = 416;
 	const PANEL_H = 210;
-	const PAD_L = 82;
+	const PAD_L = 138;
 	const PAD_R = 14;
 	const PAD_T = 16;
 	const PAD_B = 14;
@@ -89,7 +89,7 @@
 					y: PAD_T + bandH * li + bandH / 2,
 					layer,
 					name: full,
-					abbr: inst.abbr || (full.length > 14 ? full.slice(0, 13) + '…' : full)
+					abbr: inst.abbr || (full.length > 20 ? full.slice(0, 19) + '…' : full)
 				});
 			});
 		});
@@ -1069,8 +1069,11 @@
 	}
 	.pipe-names .pn {
 		overflow: hidden;
-		text-overflow: ellipsis;
-		white-space: nowrap;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		line-clamp: 2;
+		-webkit-box-orient: vertical;
+		line-height: 1.3;
 	}
 	.pipe-names .arrow {
 		color: var(--text-faint);
@@ -1236,7 +1239,7 @@
 	}
 	.turn-axis {
 		display: grid;
-		grid-template-columns: minmax(180px, 34ch) 4ch 8.5ch 1fr;
+		grid-template-columns: minmax(180px, 268px) 40px 76px 1fr;
 		align-items: end;
 		gap: var(--s-4);
 		padding-bottom: var(--s-3);
@@ -1272,7 +1275,7 @@
 	}
 	.turn li {
 		display: grid;
-		grid-template-columns: minmax(180px, 34ch) 4ch 8.5ch 1fr;
+		grid-template-columns: minmax(180px, 268px) 40px 76px 1fr;
 		align-items: center;
 		gap: var(--s-4);
 		padding-block: 6px;

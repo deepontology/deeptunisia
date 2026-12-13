@@ -93,7 +93,7 @@
 	}
 
 	function onScroll() {
-		if (frame) return;
+		if (!hasPositioned || frame) return;
 		frame = requestAnimationFrame(() => {
 			frame = 0;
 			// Our own write coming back: consume it and write nothing.

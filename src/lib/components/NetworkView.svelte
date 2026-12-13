@@ -286,7 +286,7 @@
 			cam.world = { w, h };
 			cam.fitFloor = phone
 				? Math.min(1.2, Math.max(0.4, (vw - 24) / (GEO.LANE * 1.5 + GEO.GUT * 2)))
-				: Math.min(1.1, Math.max(0.2, (vw - PADDING * 2 - 44) / w));
+				: Math.min(1.1, Math.max(0.2, (vw - PADDING * 2 - 64) / w));
 		});
 	});
 
@@ -843,11 +843,16 @@
 				return { layer, l, r, count: scene.stats.perLane.get(layer) ?? 0 };
 			})
 			.filter((h) => h.r > 44 && h.l < cam.vw - 8)
-			.map((h) => ({
-				...h,
-				left: Math.max(8, Math.min(h.l + 6, cam.vw - 120)),
-				maxWidth: Math.max(88, Math.min(h.r - h.l - 12, cam.vw - Math.max(8, h.l + 6) - 12))
-			}))
+			.map((h) => {
+				const left = Math.max(8, Math.min(h.l + 4, cam.vw - 110));
+				const laneAvail = Math.max(72, h.r - left - 6);
+				const viewAvail = Math.max(72, cam.vw - left - 12);
+				return {
+					...h,
+					left,
+					maxWidth: Math.min(laneAvail, viewAvail)
+				};
+			})
 	);
 	const soloed = $derived(app.activeLayers.size === 1);
 
@@ -1021,6 +1026,72 @@
 		<div class="tb-row">
 			<span class="eyebrow">{t('nav.network')}</span>
 			<AboutView hint={t('network.hint')} />
+			{#if canvasView}
+				<details class="legend" data-no-pan open={legendOpen} ontoggle={onLegendToggle}>
+					<summary aria-label={t('network.legend')}>
+						<svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"
+							><path d="M2 4h10M2 7h10M2 10h6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" /></svg
+						>
+						<span>{t('network.legend')}</span>
+					</summary>
+					<div class="legend-pop">
+						<div class="lsec">{t('network.legend.reading')}</div>
+						{#if dots}
+							<div class="lgrid">
+								<span class="lrow"><i class="lg-sq"></i>{t('network.legend.box')}</span>
+								<span class="lrow"><i class="lg-dot"></i>{t('network.legend.dots.person')}</span>
+								<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
+								<span class="lrow"><i class="lg-ring"></i>{t('network.legend.dots.ring')}</span>
+								<span class="lrow">
+									<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--layer-political)" stroke-opacity="0.6" stroke-width="1" /></svg>
+									{t('network.legend.dots.spoke')}
+								</span>
+								<span class="lrow">
+									<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--layer-political)" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="3 3" /></svg>
+									{t('network.legend.dots.spoke2')}
+								</span>
+							</div>
+						{:else}
+							<div class="lgrid">
+								<span class="lrow"><i class="lg-box"></i>{t('network.legend.box')}</span>
+								<span class="lrow"><i class="lg-dot"></i>{t('network.legend.seat')}</span>
+								<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
+								<span class="lrow"><i class="lg-bar"></i>{t('network.legend.chamber')}</span>
+								<span class="lrow"><i class="lg-chip"></i>{t('network.legend.chip')}</span>
+							</div>
+						{/if}
+
+						<div class="lsec">{t('network.legend.basis')}</div>
+						<div class="lgrid">
+							{#each BASIS_ORDER as b (b)}
+								<span class="lrow">
+									<svg width="22" height="6" aria-hidden="true"
+										><line x1="0" y1="3" x2="22" y2="3" stroke={BASIS_COLOR[b]} stroke-opacity={BASIS_OPACITY[b]} stroke-width="1.4" stroke-dasharray={DASH[b]} /></svg
+									>
+									{t('basis.' + b)}
+								</span>
+							{/each}
+							<span class="lrow">
+								<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--bridge)" stroke-width="2" /></svg>
+								{t('network.legend.crosses')}
+							</span>
+						</div>
+
+						<div class="lsec">{t('network.legend.focused')}</div>
+						<span class="lrow">
+							<svg width="22" height="6" aria-hidden="true"
+								><line x1="1" y1="3" x2="21" y2="3" stroke="var(--text-secondary)" stroke-width="1.4" marker-end="url(#dt-arrow)" /></svg
+							>
+							{t('network.legend.direction')}
+						</span>
+						<div class="lgrid types">
+							{#each LEGEND_REL_TYPES as rt (rt)}
+								<span class="lrow"><i class="rdot" style:--c={REL_TYPE_COLOR[rt]}></i>{relLabel(rt)}</span>
+							{/each}
+						</div>
+					</div>
+				</details>
+			{/if}
 		</div>
 		<div class="tb-row controls">
 			<Segmented
@@ -1507,7 +1578,7 @@
 							title="{layerLabel(h.layer)} — {soloed ? t('network.lane.all') : t('network.lane.solo')}"
 							onclick={() => (soloed ? app.allLayers() : app.soloLayer(h.layer))}
 						>
-							{layerLabel(h.layer)}
+							<span class="vlane-lbl">{layerLabel(h.layer)}</span>
 							{#if h.count}<b>{h.count}</b>{/if}
 						</button>
 					{/each}
@@ -1571,72 +1642,14 @@
 					{/if}
 				</div>
 
-				<details class="legend" data-no-pan open={legendOpen} ontoggle={onLegendToggle}>
-					<summary aria-label={t('network.legend')}>
-						<svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"
-							><path d="M2 4h10M2 7h10M2 10h6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" /></svg
-						>
-						<span>{t('network.legend')}</span>
-					</summary>
-
-					<div class="lsec">{t('network.legend.reading')}</div>
-					{#if dots}
-						<div class="lgrid">
-							<span class="lrow"><i class="lg-sq"></i>{t('network.legend.box')}</span>
-							<span class="lrow"><i class="lg-dot"></i>{t('network.legend.dots.person')}</span>
-							<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
-							<span class="lrow"><i class="lg-ring"></i>{t('network.legend.dots.ring')}</span>
-							<span class="lrow">
-								<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--layer-political)" stroke-opacity="0.6" stroke-width="1" /></svg>
-								{t('network.legend.dots.spoke')}
-							</span>
-							<span class="lrow">
-								<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--layer-political)" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="3 3" /></svg>
-								{t('network.legend.dots.spoke2')}
-							</span>
-						</div>
-					{:else}
-						<div class="lgrid">
-							<span class="lrow"><i class="lg-box"></i>{t('network.legend.box')}</span>
-							<span class="lrow"><i class="lg-dot"></i>{t('network.legend.seat')}</span>
-							<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
-							<span class="lrow"><i class="lg-bar"></i>{t('network.legend.chamber')}</span>
-							<span class="lrow"><i class="lg-chip"></i>{t('network.legend.chip')}</span>
-						</div>
-					{/if}
-
-					<div class="lsec">{t('network.legend.basis')}</div>
-					<div class="lgrid">
-						{#each BASIS_ORDER as b (b)}
-							<span class="lrow">
-								<svg width="22" height="6" aria-hidden="true"
-									><line x1="0" y1="3" x2="22" y2="3" stroke={BASIS_COLOR[b]} stroke-opacity={BASIS_OPACITY[b]} stroke-width="1.4" stroke-dasharray={DASH[b]} /></svg
-								>
-								{t('basis.' + b)}
-							</span>
-						{/each}
-						<span class="lrow">
-							<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--bridge)" stroke-width="2" /></svg>
-							{t('network.legend.crosses')}
-						</span>
-					</div>
-
-					<div class="lsec">{t('network.legend.focused')}</div>
-					<span class="lrow">
-						<svg width="22" height="6" aria-hidden="true"
-							><line x1="1" y1="3" x2="21" y2="3" stroke="var(--text-secondary)" stroke-width="1.4" marker-end="url(#dt-arrow)" /></svg
-						>
-						{t('network.legend.direction')}
-					</span>
-					<div class="lgrid types">
-						{#each LEGEND_REL_TYPES as rt (rt)}
-							<span class="lrow"><i class="rdot" style:--c={REL_TYPE_COLOR[rt]}></i>{relLabel(rt)}</span>
-						{/each}
-					</div>
-				</details>
-
 				{#if !compact.current}
-					<div class="minimap" data-no-pan role="group" aria-label={t('network.minimap')}>
+					<div
+						class="minimap"
+						class:idle={cam.k <= cam.fitScale * 1.04 && Math.abs(cam.y) < 12}
+						data-no-pan
+						role="group"
+						aria-label={t('network.minimap')}
+					>
 						<svg
 							viewBox="0 0 {MINI_W} {miniH}"
 							width={MINI_W}
@@ -2588,10 +2601,10 @@
 		top: var(--s-4);
 		display: inline-flex;
 		align-items: center;
-		gap: var(--s-3);
+		gap: var(--s-2);
 		height: 24px;
-		padding: 0 var(--s-4);
-		border-radius: var(--r-full);
+		padding: 0 var(--s-3);
+		border-radius: var(--r-sm);
 		border: 1px solid color-mix(in oklch, var(--c) 45%, transparent);
 		background: color-mix(in oklch, var(--surface-base) 88%, var(--c));
 		color: var(--text-primary);
@@ -2601,9 +2614,14 @@
 		text-transform: uppercase;
 		white-space: nowrap;
 		overflow: hidden;
-		text-overflow: ellipsis;
 		cursor: pointer;
 		box-shadow: 0 1px 6px oklch(0% 0 0 / 0.25);
+	}
+	.vlane-lbl {
+		min-width: 0;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 	.vlane::before {
 		content: '';
@@ -2614,6 +2632,7 @@
 		flex: none;
 	}
 	.vlane b {
+		flex: none;
 		font-weight: 500;
 		color: var(--text-muted);
 	}
@@ -2725,28 +2744,13 @@
 	}
 
 	.legend {
-		position: absolute;
-		inset-inline-start: var(--s-5);
-		bottom: var(--s-5);
-		z-index: 4;
-		max-width: 230px;
-		max-height: calc(100% - 140px);
-		overflow: auto;
-		padding: var(--s-3) var(--s-5);
-		border-radius: var(--r-md);
-		background: color-mix(in oklch, var(--surface-overlay) 94%, transparent);
-		border: 1px solid var(--border-default);
-		font-size: var(--t-xs);
-		color: var(--text-secondary);
-		backdrop-filter: blur(6px);
-	}
-	.phone .legend {
-		bottom: var(--s-5);
+		position: relative;
+		z-index: 12;
 	}
 	.legend summary {
-		display: flex;
+		display: inline-flex;
 		align-items: center;
-		gap: var(--s-3);
+		gap: var(--s-2);
 		cursor: pointer;
 		list-style: none;
 		font-family: var(--font-mono);
@@ -2754,7 +2758,32 @@
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-muted);
-		min-height: 28px;
+		padding: 3px var(--s-3);
+		border: 1px solid var(--border-subtle);
+		border-radius: var(--r-sm);
+		background: transparent;
+		transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+	}
+	.legend summary:hover,
+	.legend[open] summary {
+		color: var(--text-primary);
+		border-color: var(--border-strong);
+	}
+	.legend-pop {
+		position: absolute;
+		top: calc(100% + 6px);
+		inset-inline-start: 0;
+		width: 244px;
+		max-height: min(68vh, 460px);
+		overflow: auto;
+		padding: var(--s-3) var(--s-5) var(--s-5);
+		border-radius: var(--r-sm);
+		background: color-mix(in oklch, var(--surface-overlay) 96%, transparent);
+		border: 1px solid var(--border-default);
+		font-size: var(--t-xs);
+		color: var(--text-secondary);
+		backdrop-filter: blur(8px);
+		box-shadow: 0 8px 24px oklch(0% 0 0 / 0.28);
 	}
 	.legend summary::-webkit-details-marker {
 		display: none;
@@ -2856,6 +2885,11 @@
 		border: 1px solid var(--border-default);
 		line-height: 0;
 		direction: ltr;
+		transition: opacity var(--dur-fast) var(--ease-out);
+	}
+	.minimap.idle {
+		opacity: 0;
+		pointer-events: none;
 	}
 	.minimap svg {
 		cursor: crosshair;

@@ -723,6 +723,40 @@
 		};
 	}
 
+	/**
+	 * Pick a bar's in-bar name strictly within its unobstructed visible width so
+	 * labels never clip against an overlapping subsequent tenure or chop Arabic
+	 * compound names (e.g. "عبد الرزاق كافي").
+	 */
+	function barLabelInfo(pos: Position, rowPos: Position[], b: Bar): { text: string; x: number; isAr: boolean } | null {
+		let rightBound = Math.min(plotW, b.coreX + b.coreW);
+		for (const other of rowPos) {
+			if (other.id === pos.id) continue;
+			const ox = x(other.interval.startLatest);
+			if (ox > b.coreX + 1 && ox < rightBound) rightBound = ox - 2;
+		}
+		const leftBound = Math.max(0, b.coreX);
+		const freeW = rightBound - leftBound;
+		if (freeW <= 54) return null;
+		const full = nameOf(personById.get(pos.holder));
+		if (!full) return null;
+		const isAr = /[\u0600-\u06FF]/.test(full);
+		let text: string | null = null;
+		if (fits(full, freeW - 14, BAR_LABEL_TYPE)) {
+			text = full;
+		} else if (!isAr) {
+			const parts = full.split(' ');
+			const short = parts.length > 2 ? parts.slice(-2).join(' ') : full;
+			if (short !== full && fits(short, freeW - 14, BAR_LABEL_TYPE)) text = short;
+		}
+		if (!text) return null;
+		return {
+			text,
+			x: isAr ? rightBound - 6 : leftBound + 6,
+			isAr
+		};
+	}
+
 	function isFocused(pos: Position) {
 		return app.selected === pos.holder || app.hovered === pos.holder;
 	}
@@ -840,6 +874,84 @@
 			class:moving={axis.moving}
 			class:focusing={anyFocus && focusRoles === null}
 		>
+			<!-- Sticky timeline header: stays pinned while scrolling vertically through office rows. -->
+			<svg
+				class="axis-sticky"
+				{width}
+				height={PAD_T}
+				style:margin-bottom="{-PAD_T}px"
+				role="presentation"
+			>
+				<defs>
+					<clipPath id="axis-clip-local">
+						<rect x="0" y="0" width={plotW} height={PAD_T} />
+					</clipPath>
+				</defs>
+				<rect x="0" y="0" width={width} height={PAD_T} class="axis-sticky-bg" />
+				<g clip-path="url(#axis-clip-local)" transform="translate({GUTTER},0)">
+					{#each ds.eras as era (era.id)}
+						{@const ex = x(era.interval.startEarliest)}
+						{@const ew = x(era.interval.endLatest ?? CUTOFF) - ex}
+						<rect
+							{...{ x: ex, width: Math.max(0, ew) }}
+							y="0"
+							height={PAD_T}
+							class="era-band-bg"
+							fill={era.accent}
+							opacity="0.022"
+						/>
+						{#if fits(nameOf(era), ew, ERA_LABEL_TYPE)}
+							<text
+								x={ex + 6}
+								y="13"
+								class="era-label"
+								text-anchor={rtl ? 'end' : 'start'}
+								direction={rtl ? 'rtl' : 'ltr'}
+								fill={`color-mix(in srgb, ${era.accent} 42%, var(--text-primary))`}
+							>
+								{nameOf(era)}
+							</text>
+						{/if}
+					{/each}
+					{#each axisTicks as tk (tk.t)}
+						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T - 8} y2={PAD_T} class="grid" />
+						<text x={x(tk.t) + 4} y={PAD_T - 4} class="tick-label" class:major={tk.major}>
+							{tk.label}
+						</text>
+					{/each}
+					{#each ruptures as ev (ev.id)}
+						{@const rx = x(ev.interval.startEarliest)}
+						<line x1={rx} x2={rx} y1={PAD_T - 10} y2={PAD_T} class="rupture-line" />
+					{/each}
+					{#if headInDomain}
+						<g class="axis-head" transform="translate({headX},0)">
+							<rect class="axis-tag-bg" x="-31" y="1" width="62" height="13" rx="3" />
+							<text class="axis-tag" x="0" y="10.5" text-anchor="middle">{axisDateLabel}</text>
+							<path class="axis-grip" d="M -5 {PAD_T - 12} h 10 l -5 10 z" />
+						</g>
+					{/if}
+					<!-- svelte-ignore a11y_no_static_element_interactions -->
+					<rect
+						class="axis-scrub"
+						data-no-pan
+						data-cursor="scrub"
+						data-cursor-hint="drag to scrub"
+						x="0"
+						y="0"
+						width={plotW}
+						height={PAD_T}
+						onpointerdown={onAxisDown}
+						onpointermove={onAxisMove}
+						onpointerup={onAxisUp}
+						onpointercancel={onAxisUp}
+						onlostpointercapture={onAxisUp}
+					/>
+				</g>
+				<rect x="0" y="0" width={GUTTER} height={PAD_T} class="gutter-mask" />
+				<line x1={GUTTER} x2={GUTTER} y1="0" y2={PAD_T} class="gutter-edge" />
+				<line x1="0" x2={width} y1={PAD_T - 0.5} y2={PAD_T - 0.5} class="axis-sticky-rule" />
+			</svg>
+
 			<svg {width} height={layout.height} role="presentation">
 				<defs>
 					<!-- Uncertainty hatch: used for every fuzzy date edge in the chart, so
@@ -876,71 +988,27 @@
 						{@const ew = x(era.interval.endLatest ?? CUTOFF) - ex}
 						<rect
 							{...{ x: ex, width: Math.max(0, ew) }}
-							y="0"
-							height={layout.height}
+							y={PAD_T}
+							height={Math.max(0, layout.height - PAD_T)}
 							class="era-band-bg"
 							fill={era.accent}
 							opacity="0.018"
 						/>
-						<!--
-							Named only when the band is wide enough to hold the name.
-
-							SVG text cannot ellipsise, so at the default zoom seven era labels
-							were drawn overlapping one another into an unreadable smear across
-							the top of the chart. Suppressing the ones that do not fit is the
-							only honest option here: the era stays identifiable from the band's
-							tint and from the era chips in the toolbar, and zooming in brings
-							the name back the moment there is room for it.
-
-							Measured rather than estimated — the metrics below must match the
-							.era-label rule. See src/lib/viz/measure.ts.
-						-->
-					{#if fits(nameOf(era), ew, ERA_LABEL_TYPE)}
-							<text
-								x={rtl ? ex + ew - 6 : ex + 6}
-								y="13"
-								class="era-label"
-								direction={rtl ? 'rtl' : 'ltr'}
-								fill={`color-mix(in srgb, ${era.accent} 42%, var(--text-primary))`}
-							>
-								{nameOf(era)}
-							</text>
-						{/if}
 					{/each}
 				</g>
 
-				<!-- Time axis. The ticks adapt to the zoom (decade → month → week),
-				     and the strip is a scrub surface: drag it to move the playhead. -->
+				<!-- Vertical time grid lines -->
 				<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
 					{#each axisTicks as tk (tk.t)}
-						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T - 8} y2={layout.height} class="grid" />
-						<text x={x(tk.t) + 4} y={PAD_T - 4} class="tick-label" class:major={tk.major}>
-							{tk.label}
-						</text>
+						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T} y2={layout.height} class="grid" />
 					{/each}
-					<!-- svelte-ignore a11y_no_static_element_interactions -->
-					<rect
-						class="axis-scrub"
-						data-no-pan
-						data-cursor="scrub"
-						data-cursor-hint="drag to scrub"
-						x="0"
-						y="0"
-						width={plotW}
-						height={PAD_T - 2}
-						onpointerdown={onAxisDown}
-						onpointermove={onAxisMove}
-						onpointerup={onAxisUp}
-						onpointercancel={onAxisUp}
-						onlostpointercapture={onAxisUp}
-					/>
 				</g>
 
 				<!-- Ruptures: vertical lines across every row -->
 				<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
 					{#each ruptures as ev (ev.id)}
 						{@const rx = x(ev.interval.startEarliest)}
-						<line x1={rx} x2={rx} y1={PAD_T - 10} y2={layout.height} class="rupture-line" />
+						<line x1={rx} x2={rx} y1={PAD_T} y2={layout.height} class="rupture-line" />
 					{/each}
 				</g>
 
@@ -1039,7 +1107,7 @@
 					{:else if it.kind === 'cluster'}
 						{@const membersSel = it.members.some((m) => m.id === eventSelected?.id)}
 						{@const w = Math.max(18, Math.min(36, 14 + String(it.members.length).length * 7))}
-						{@const cx = Math.max(w / 2 + 2, Math.min(plotW - w / 2 - 2, it.x))}
+						{@const cx = Math.max(w / 2 + 6, Math.min(plotW - w / 2 - 8, it.x))}
 						<g
 							class="ev-mark"
 							data-cluster
@@ -1106,6 +1174,7 @@
 							<rect x="0" y="0" width={width} height={GROUP_H} class="group-bg" />
 						</g>
 					{:else}
+						{@const rowPositions = visiblePositions(item, app.basisFloor)}
 						{@const focusedRow = item.positions.some(isFocused)}
 						{@const tiedRow = !focusedRow && (item.positions.some(isConnected) || (focusRoles?.has(item.roleId) ?? false))}
 						<!-- Stagger keyed to vertical position so the chart assembles top-down.
@@ -1124,8 +1193,9 @@
 
 							<g clip-path="url(#plot-clip)">
 								<g transform="translate({GUTTER},0)">
-									{#each visiblePositions(item, app.basisFloor) as pos (pos.id)}
+									{#each rowPositions as pos (pos.id)}
 										{@const b = barGeometry(pos)}
+										{@const lbl = barLabelInfo(pos, rowPositions, b)}
 										{@const act = activity(pos.interval, app.t)}
 										{@const focus = isFocused(pos)}
 										{@const tied = !focus && isConnected(pos)}
@@ -1220,20 +1290,16 @@
 													class="fuzz"
 												/>
 											{/if}
-											<!-- Name label, measured against the bar core so it never spills onto hatches -->
-											{#if b.coreW > 54}
-												{@const shortName = nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
-												{#if fits(shortName, b.coreW - 14, BAR_LABEL_TYPE)}
-													{@const isAr = /[\u0600-\u06FF]/.test(shortName)}
-													<text
-														x={isAr ? b.coreX + b.coreW - 6 : b.coreX + 6}
-														y={ROW_H / 2 + 3.5}
-														direction={isAr ? 'rtl' : 'ltr'}
-														class="bar-label"
-													>
-														{shortName}
-													</text>
-												{/if}
+											<!-- Name label, measured against unobstructed bar width so it never clips or chops compound names -->
+											{#if lbl}
+												<text
+													x={lbl.x}
+													y={ROW_H / 2 + 3.5}
+													direction={lbl.isAr ? 'rtl' : 'ltr'}
+													class="bar-label"
+												>
+													{lbl.text}
+												</text>
 											{/if}
 										</g>
 									{/each}
@@ -1287,13 +1353,7 @@
 
 				{#if headInDomain}
 					<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
-						<line x1={x(app.t)} x2={x(app.t)} y1={PAD_T - 2} y2={layout.height} class="playhead" />
-						<!-- The cursor: a date chip and grip on the axis, draggable there. -->
-						<g class="axis-head" transform="translate({headX},0)">
-							<rect class="axis-tag-bg" x="-31" y="1" width="62" height="13" rx="3" />
-							<text class="axis-tag" x="0" y="10.5" text-anchor="middle">{axisDateLabel}</text>
-							<path class="axis-grip" d="M -5 {PAD_T - 12} h 10 l -5 10 z" />
-						</g>
+						<line x1={x(app.t)} x2={x(app.t)} y1={PAD_T} y2={layout.height} class="playhead" />
 					</g>
 				{/if}
 
@@ -1494,6 +1554,19 @@
 	}
 	svg {
 		display: block;
+	}
+	.axis-sticky {
+		position: sticky;
+		top: 0;
+		z-index: 6;
+		background: var(--surface-base);
+	}
+	.axis-sticky-bg {
+		fill: var(--surface-base);
+	}
+	.axis-sticky-rule {
+		stroke: var(--border-subtle);
+		stroke-width: 1;
 	}
 
 	.group-bg {
@@ -1947,6 +2020,7 @@
 		fill: color-mix(in oklch, currentColor 11%, var(--surface-panel));
 	}
 	.bar-label {
+		font-family: var(--font-sans);
 		font-size: 10px;
 		fill: var(--text-primary);
 		font-weight: 500;

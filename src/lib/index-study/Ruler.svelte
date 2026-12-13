@@ -140,7 +140,7 @@
 	/* Inset from both ends so the 0 and 100 marks are not cut by the edge. */
 	.track {
 		position: absolute;
-		inset: 1rem 0;
+		inset: 1.5rem 0.25rem 1.25rem 0;
 	}
 	.tick,
 	.mark,
@@ -213,8 +213,8 @@
 	}
 	.reading {
 		position: absolute;
-		inset-inline-end: 0.15rem;
-		bottom: 0.2rem;
+		inset-inline-end: 0.35rem;
+		bottom: 0.25rem;
 		font-size: 0.5625rem;
 		color: var(--accent);
 		direction: ltr;

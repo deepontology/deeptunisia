@@ -6,6 +6,9 @@
 	import { eventTitle, nameOf } from '$lib/names.svelte';
 	import { compact } from '$lib/design/media.svelte';
 	import { CUTOFF, ds, meetsBasis, personById, institutionById, type Basis, type EventRec } from '$lib/model';
+	import { Camera } from '$lib/viz/camera.svelte';
+	import { navigable } from '$lib/viz/gestures';
+	import NavControls from '$lib/viz/NavControls.svelte';
 	import { C, DAY, R, angle, arc, chord, dayOf, f1, fracOfDay, geometry, growthClock, layout, point, smooth, startOfYear, yearOfDay } from './rings';
 	import { ew, FIRST_YEAR, LAST_YEAR, type EventsView, type Thread } from './view.svelte';
 
@@ -86,9 +89,37 @@
 	let hot = $state<string | null>(null);
 	/** The mark the arrow keys walked to. */
 	let cursor = $state<string | null>(null);
-	/** Mark radius and type scale in figure units, so a mark stays a thumb's size on any screen. */
-	let rho = $state(4);
-	let k = $state(1);
+	/** Mark radius for the static photograph layout (only changes on resize, never during zoom/pan). */
+	const WORLD_OX = 110;
+	const WORLD_OY = 45;
+	const WORLD_W = 1220;
+	const WORLD_H = 1100;
+
+	const cam = new Camera({
+		world: { w: WORLD_W, h: WORLD_H },
+		minScale: 0.35,
+		maxScale: 9,
+		padding: 12,
+		overscroll: 0.45
+	});
+
+	let framed = false;
+	$effect(() => {
+		if (cam.vw < 2 || cam.vh < 2) return;
+		untrack(() => {
+			if (!framed) {
+				framed = true;
+				cam.fit();
+			}
+		});
+	});
+
+	/** Fixed layout radius tied to overview fitScale so geometry() & layout() never recompute on zoom/pan. */
+	const rho = $derived(Math.max(3.2, Math.min(6.4, 3.4 / Math.max(0.35, cam.fitScale))));
+	/** Screen-proportional type scale (tracks camera zoom so labels stay crisp without ballooning). */
+	const k = $derived(Math.max(0.22, Math.min(2.6, 0.95 / Math.max(0.35, cam.k))));
+	/** Gentle mark scale reduction at deep zoom so dense outer clusters separate cleanly. */
+	const markScale = $derived(Math.min(1, Math.max(0.32, Math.pow(Math.max(0.35, cam.fitScale) / Math.max(0.35, cam.k), 0.55))));
 	let svg = $state<SVGSVGElement | null>(null);
 
 	const reduced = new MediaQuery('(prefers-reduced-motion: reduce)', false);
@@ -266,11 +297,13 @@
 		});
 	});
 
-	/* Year labels up the January line, where a ring has room for one. */
+	/* Year labels up the January line, unlocking finer intermediate years as the camera zooms in. */
 	const yearLabels = $derived.by(() => {
 		const out: { y: number; ty: number; big: boolean }[] = [];
 		if (growing) return out;
 		const rc = geo.rc;
+		const scale = Math.max(0.35, cam.k);
+		const zoomed = cam.k > cam.fitScale * 1.35;
 		let lastR = Infinity;
 		for (let i = years.length - 1; i >= 0; i--) {
 			const y = years[i];
@@ -279,9 +312,10 @@
 			const rB = geo.outer[i];
 			const mid = (rA + rB) / 2;
 			const room = rB - rA;
-			if (rA < rc || room < 2.5 || (rc && mid < rc + 16 * k)) continue;
-			const want = y === activeYear || y % 10 === 0 || eraStarts.has(y) || room > 20;
-			if (!want || lastR - mid < 20 * k) continue;
+			const screenRoom = room * scale;
+			if (rA < rc || screenRoom < 2.2 || (rc && mid < rc + 16 * k)) continue;
+			const want = y === activeYear || y % 10 === 0 || eraStarts.has(y) || screenRoom > 18 || (zoomed && screenRoom > 11);
+			if (!want || (lastR - mid) * scale < 17) continue;
 			lastR = mid;
 			out.push({ y, ty: f1(C - mid), big: y === activeYear || room > 40 });
 		}
@@ -309,7 +343,7 @@
 		return {
 			x: f1(at[0]),
 			y: f1(at[1]),
-			tx: f1(at[0] + (right ? 1 : -1) * rho * 3.4),
+			tx: f1(at[0] + (right ? 1 : -1) * rho * markScale * 3.2),
 			ty: f1(at[1] - 6 * k),
 			anchor: right !== rtl ? 'start' : 'end',
 			title,
@@ -458,6 +492,7 @@
 		cursor = null;
 		focus = FIRST_YEAR;
 		settled = FIRST_YEAR;
+		cam.fit();
 		growing = true;
 		if (reduced.current) {
 			const steps = [...eraSteps.map((y) => startOfYear(y) - 1), cutoffDay];
@@ -493,11 +528,27 @@
 
 	/* --------------------------------------------------- pointer and keyboard */
 
+	function flyToMark(r: Ring, minScale = 2.4) {
+		const p = pos[r.i];
+		if (!p || p.cored) return;
+		const [fx, fy] = point(p.r, p.a);
+		const targetK = Math.max(cam.k, cam.fitScale * minScale);
+		cam.flyTo(WORLD_OX + fx, WORLD_OY + fy, targetK);
+	}
+
+	function flyToYear(year: number) {
+		const idx = year - FIRST_YEAR;
+		if (idx < 0 || idx >= years.length) return;
+		const mid = (geo.inner[idx] + geo.outer[idx]) / 2;
+		const targetK = Math.min(cam.maxScale, Math.max(cam.fitScale * 2.2, cam.k * 1.4));
+		cam.flyTo(WORLD_OX + C, WORLD_OY + (C - mid), targetK);
+	}
+
 	function toFigure(ev: MouseEvent): [number, number, number] {
-		const m = svg?.getScreenCTM();
-		if (!m) return [0, 0, 1];
-		const p = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(m.inverse());
-		return [p.x, p.y, 1 / m.a];
+		if (!svg) return [0, 0, 1];
+		const rect = svg.getBoundingClientRect();
+		const w = cam.screenToWorld(ev.clientX - rect.left, ev.clientY - rect.top);
+		return [w.x - WORLD_OX, w.y - WORLD_OY, 1 / Math.max(0.35, cam.k)];
 	}
 
 	function nearest(ev: MouseEvent): Ring | null {
@@ -517,21 +568,24 @@
 	}
 
 	function onMove(ev: PointerEvent) {
-		if (ev.pointerType !== 'mouse' || growing) return;
+		if (ev.pointerType !== 'mouse' || growing || cam.moving) return;
 		const r = nearest(ev);
 		hot = r ? r.id : null;
 	}
 
 	function onClick(ev: MouseEvent) {
+		if (cam.moving) return;
 		stopGrow();
 		const target = ev.target as Element;
+		if (target.closest?.('[data-no-pan]')) return;
 		const yearEl = target.closest?.('[data-year]');
 		if (yearEl) {
-			setFocus(Number(yearEl.getAttribute('data-year')));
+			flyToYear(Number(yearEl.getAttribute('data-year')));
 			return;
 		}
 		if (target.closest?.('.core')) {
 			setFocus(FIRST_YEAR);
+			cam.fit();
 			return;
 		}
 		const r = nearest(ev);
@@ -539,13 +593,6 @@
 		if (r) {
 			if (app.selected !== r.id) app.select(r.id);
 		} else if (app.selected) app.select(null);
-	}
-
-	function onWheel(ev: WheelEvent) {
-		if (compact.current && !(ev.ctrlKey || ev.metaKey)) return;
-		ev.preventDefault();
-		stopGrow();
-		setFocus(effFocus - ev.deltaY * 0.025, false);
 	}
 
 	/** The events the arrow keys walk: in the lens, passing the filters, oldest first. */
@@ -577,11 +624,15 @@
 			ev.preventDefault();
 			stopGrow();
 			setFocus(lensYear - 1);
+		} else if (key === '0') {
+			ev.preventDefault();
+			cam.fit();
 		} else if (key === 'Escape') {
 			if (growing) stopGrow();
 			else if (cursor) cursor = null;
 			else if (app.selected) app.select(null);
 			else if (view.thread) onunfollow();
+			else if (cam.k > cam.fitScale * 1.05) cam.fit();
 			else return;
 			ev.preventDefault();
 		}
@@ -591,29 +642,6 @@
 	const announce = $derived.by(() => {
 		const r = cursor ? byId.get(cursor) : undefined;
 		return r ? `${eventTitle(r.e)}, ${formatDate(r.e.interval.startEarliest, 'day')}` : '';
-	});
-
-	/* The plate scales with its box; marks and type are sized against the screen. */
-	$effect(() => {
-		const el = svg;
-		if (!el) return;
-		let frame = 0;
-		const measure = () => {
-			const m = el.getScreenCTM();
-			const s = (m && m.a) || 1;
-			rho = Math.max(3.2, Math.min(9, 3.4 / s));
-			k = Math.max(1, Math.min(2.6, 0.95 / s));
-		};
-		measure();
-		const ro = new ResizeObserver(() => {
-			cancelAnimationFrame(frame);
-			frame = requestAnimationFrame(measure);
-		});
-		ro.observe(el);
-		return () => {
-			cancelAnimationFrame(frame);
-			ro.disconnect();
-		};
 	});
 
 	/* --------------------------------------------------------- the side list */
@@ -709,11 +737,12 @@
 		</div>
 
 		<!-- The figure is one tab stop with its own keyboard model (arrows, Enter, plus, minus, Escape); see the header. -->
+		<div class="figure-stage" class:moving={cam.moving} use:navigable={{ cam }}>
 		<!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
 		<svg
 			bind:this={svg}
 			class="figure"
-			viewBox="-110 -45 1220 1100"
+			viewBox="0 0 {cam.vw} {cam.vh}"
 			role="application"
 			tabindex="0"
 			aria-label={ew('events.rings.label', { n: ds.events.length, years: years.length })}
@@ -722,9 +751,10 @@
 			onpointerleave={() => (hot = null)}
 			onclick={onClick}
 			onkeydown={onKey}
-			onwheel={onWheel}
 			class:pointing={hot !== null}
+			class:moving={cam.moving}
 		>
+			<g class="scene" transform="{cam.transform} translate({WORLD_OX} {WORLD_OY})">
 			<g class="tints">
 				{#each tints as b (b.n)}
 					<circle cx={C} cy={C} r={b.r} stroke-width={b.w} />
@@ -766,7 +796,7 @@
 			<g class="marks" bind:this={marksEl}>
 				{#each placed as r (r.id)}
 					{#if atFloor[r.i] && !(frontDay != null && r.day > frontDay)}
-						{@const mr = markRadius(r)}
+						{@const mr = markRadius(r) * markScale}
 						<g
 							class="mark b-{r.e.basis}"
 							data-i={r.i}
@@ -776,7 +806,7 @@
 							class:hot={r.id === focusId || r.id === app.selected}
 						>
 							{#if r.e.rupture}
-								<circle class="rr" r={f1(mr + 2.6)} />
+								<circle class="rr" r={f1(mr + 2.6 * markScale)} />
 							{/if}
 							<circle class="m" r={f1(mr)} />
 						</g>
@@ -828,13 +858,18 @@
 			{/if}
 			{#if tag}
 				<g class="hot-tag">
-					<circle class="halo" cx={tag.x} cy={tag.y} r={f1(rho * 2.8)} />
+					<circle class="halo" cx={tag.x} cy={tag.y} r={f1(rho * markScale * 2.8)} />
 					<text class="tag" x={tag.tx} y={tag.ty} text-anchor={tag.anchor} direction={rtl ? 'rtl' : 'ltr'}>
 						{tag.title}<tspan class="sub" x={tag.tx} dy="1.35em">{tag.sub}</tspan>
 					</text>
 				</g>
 			{/if}
+			</g>
 		</svg>
+		<div class="ring-nav" data-no-pan>
+			<NavControls {cam} label={ew('events.rings.label', { n: ds.events.length, years: years.length })} />
+		</div>
+		</div>
 		<p class="sr-only" aria-live="polite">{announce}</p>
 	</div>
 
@@ -872,6 +907,7 @@
 							onpointerleave={() => (hot = null)}
 							onclick={() => {
 								if (app.selected !== r.id) app.select(r.id);
+								if (cam.k > cam.fitScale * 1.15) flyToMark(r);
 							}}
 						>
 							<span class="date mono">{formatDate(r.e.interval.startEarliest, 'day')}</span>
@@ -1079,21 +1115,42 @@
 		outline-offset: 1px;
 	}
 
-	/* The figure, drawn in the theme's ink on the theme's surface. */
-	.figure {
-		contain: layout paint;
+	/* The camera stage and figure, drawn in the theme's ink on the theme's surface. */
+	.figure-stage {
+		position: relative;
 		flex: 1;
 		min-height: 0;
 		width: 100%;
-		max-height: 100%;
 		margin-top: var(--s-2);
-		direction: ltr;
-		--k: 1;
+		overflow: hidden;
+		touch-action: none;
+		cursor: grab;
 	}
-	.compact .figure {
+	.figure-stage.moving {
+		cursor: grabbing;
+	}
+	.compact .figure-stage {
 		flex: none;
 		height: auto;
 		aspect-ratio: 1220 / 1100;
+	}
+	.figure {
+		contain: layout paint;
+		display: block;
+		width: 100%;
+		height: 100%;
+		direction: ltr;
+		--k: 1;
+	}
+	.figure.moving .marks,
+	.figure.moving .years {
+		pointer-events: none;
+	}
+	.ring-nav {
+		position: absolute;
+		inset-inline-end: var(--s-3);
+		bottom: var(--s-3);
+		z-index: 4;
 	}
 	.figure:focus {
 		outline: none;
