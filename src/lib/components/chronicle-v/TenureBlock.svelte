@@ -42,7 +42,7 @@
 	/* A column block is far taller than a horizontal bar, so a full-strength fill
 	   reads as a slab. The border carries BASIS_OPACITY with the dash; the fill is
 	   a tint on the same ramp, so the order of the four bases is unchanged. */
-	const TINT = 0.3;
+	const TINT = 0.18;
 
 	const iv = $derived(pos.interval);
 	const top = $derived(scale.y(iv.startEarliest));

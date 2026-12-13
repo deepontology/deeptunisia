@@ -531,7 +531,7 @@
 	}
 	.chambers button.on {
 		background: var(--accent);
-		color: var(--accent-contrast, var(--surface-base));
+		color: var(--accent-text);
 	}
 	.terms {
 		display: grid;
@@ -551,7 +551,7 @@
 	}
 	.terms button.on {
 		background: var(--accent);
-		color: var(--accent-contrast, var(--surface-base));
+		color: var(--accent-text);
 	}
 	.what h2 {
 		font-size: var(--t-md, var(--t-sm));

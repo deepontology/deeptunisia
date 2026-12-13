@@ -872,7 +872,7 @@
 							y="0"
 							height={layout.height}
 							fill={era.accent}
-							opacity="0.045"
+							opacity="0.018"
 						/>
 						<!--
 							Named only when the band is wide enough to hold the name.
@@ -1175,20 +1175,32 @@
 													class="fuzz"
 												/>
 											{/if}
-											<!-- Documented core -->
+											<!-- Documented core: crisp architectural slab with hairline layer frame & leading accent edge -->
 											<rect
 												x={b.coreX}
 												y="5"
 												width={b.coreW}
 												height={ROW_H - 10}
-												rx="2"
-												fill="currentColor"
-												fill-opacity={pos.confidence === 'A' ? 0.92 : pos.confidence === 'B' ? 0.7 : 0.45}
+												rx="1.5"
+												class="bar-core"
+												style:--bar-mix={pos.confidence === 'A' ? '16%' : pos.confidence === 'B' ? '11%' : '6%'}
 												stroke="currentColor"
-												stroke-opacity={act === 2 ? 1 : 0.35}
-												stroke-width={act === 2 ? 1.4 : 0.8}
+												stroke-opacity={act === 2 ? 0.85 : 0.45}
+												stroke-width={act === 2 ? 1.2 : 0.8}
 												stroke-dasharray={DASH[pos.basis as Basis]}
 											/>
+											{#if b.coreW >= 3}
+												<rect
+													x={b.coreX}
+													y="5"
+													width={Math.min(2.5, b.coreW)}
+													height={ROW_H - 10}
+													rx="1"
+													fill="currentColor"
+													fill-opacity={pos.confidence === 'A' ? 0.92 : pos.confidence === 'B' ? 0.68 : 0.45}
+													class="bar-edge"
+												/>
+											{/if}
 											{#if pos.acting}
 												<rect
 													x={b.coreX}
@@ -1876,14 +1888,26 @@
 		opacity: 0.5;
 		pointer-events: none;
 	}
+	.bar-core {
+		fill: color-mix(in oklch, currentColor var(--bar-mix, 14%), var(--surface-panel));
+		transition: fill var(--dur-fast) var(--ease-out), stroke-opacity var(--dur-fast) var(--ease-out);
+	}
+	.bar:hover .bar-core,
+	.bar.focus .bar-core {
+		fill: color-mix(in oklch, currentColor 28%, var(--surface-overlay));
+		stroke-opacity: 1;
+	}
+	.bar-edge {
+		pointer-events: none;
+	}
 	.bar-label {
 		font-size: 10px;
-		fill: var(--accent-text);
+		fill: var(--text-primary);
 		font-weight: 500;
 		pointer-events: none;
 	}
 	.focusing .bar:not(.focus):not(.tied) .bar-label {
-		fill: var(--text-primary);
+		fill: var(--text-muted);
 	}
 
 	.gutter-mask {

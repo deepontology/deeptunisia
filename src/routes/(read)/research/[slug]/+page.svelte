@@ -141,7 +141,7 @@
 	.cta {
 		display: inline-block;
 		background: var(--accent);
-		color: var(--surface-sunken);
+		color: var(--accent-text);
 		font-weight: 600;
 		border-radius: var(--r-md);
 		padding: 0.5rem 1.1rem;
