@@ -56,7 +56,7 @@
 				<circle cx="32" cy="32" r="9.5" fill="var(--bridge)" />
 			</svg>
 		</span>
-		<span class="word">Deep<b>Tunisia</b></span>
+		<span class="word">DEEP <b>TUNISIA</b></span>
 	</a>
 
 	<!-- Compact only: one button carries the view's name and opens every view.
@@ -218,7 +218,7 @@
 	.brand {
 		display: flex;
 		align-items: center;
-		gap: var(--s-4);
+		gap: var(--s-3);
 		border: none;
 		flex-shrink: 0;
 		/* Full-rail hit area: the wordmark is 20px of content in a 44-52px bar,
@@ -239,15 +239,16 @@
 	}
 	.word {
 		font-family: var(--font-display);
-		font-size: var(--t-base);
+		font-size: 13px;
 		font-weight: 500;
-		letter-spacing: 0.04em;
+		letter-spacing: 0.14em;
+		line-height: 1;
 		text-transform: uppercase;
 		color: var(--text-secondary);
 		white-space: nowrap;
 	}
 	.word b {
-		font-weight: 700;
+		font-weight: 800;
 		color: var(--text-primary);
 	}
 
