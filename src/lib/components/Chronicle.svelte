@@ -915,7 +915,7 @@
 					{/each}
 					{#each axisTicks as tk (tk.t)}
 						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T - 8} y2={PAD_T} class="grid" />
-						<text x={x(tk.t) + 4} y={PAD_T - 4} class="tick-label" class:major={tk.major}>
+						<text x={x(tk.t) + 4} y={PAD_T - 4} direction="ltr" text-anchor="start" class="tick-label" class:major={tk.major}>
 							{tk.label}
 						</text>
 					{/each}
@@ -1046,6 +1046,7 @@
 					{#if it.kind === 'mark'}
 						{@const e = it.event}
 						{@const isSel = eventSelected?.id === e.id}
+						{@const mx = Math.max(6, Math.min(plotW - 6, it.x))}
 						{@const w = Math.max(0, x(e.interval.endLatest ?? e.interval.endEarliest ?? e.interval.startEarliest) - it.x)}
 						<g
 							class="ev-mark"
@@ -1063,11 +1064,11 @@
 							<title>{formatDate(e.interval.startEarliest, 'day')} — {eventTitle(e)}</title>
 							{#if e.rupture}
 								<rect
-									x={it.x - 4.5}
+									x={mx - 4.5}
 									y={POINT_MID - 4.5}
 									width="9"
 									height="9"
-									transform="rotate(45 {it.x} {POINT_MID})"
+									transform="rotate(45 {mx} {POINT_MID})"
 									class="ev-diamond"
 									class:sel={isSel}
 								/>
@@ -1084,7 +1085,7 @@
 								/>
 							{:else}
 								<circle
-									cx={it.x}
+									cx={mx}
 									cy={POINT_MID}
 									r={isSel ? 5 : 3.5}
 									class="ev-dot"

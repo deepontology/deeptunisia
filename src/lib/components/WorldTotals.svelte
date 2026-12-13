@@ -322,19 +322,19 @@ const figures = $derived.by<Figure[]>(() => {
 		align-items: baseline;
 		gap: var(--s-4);
 		min-width: 0;
-		padding-inline-end: 20px;
+		padding-inline-end: 40px;
 		overflow-x: auto;
 		scrollbar-width: none;
-		/* The trailing fade says the line goes on when constrained. */
-		mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
-		-webkit-mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
+		/* Smooth trailing fade only when constrained on narrower widths. */
+		mask-image: linear-gradient(to right, black calc(100% - 72px), transparent 100%);
+		-webkit-mask-image: linear-gradient(to right, black calc(100% - 72px), transparent 100%);
 	}
 	.line::-webkit-scrollbar {
 		display: none;
 	}
 	:global([dir='rtl']) .line {
-		mask-image: linear-gradient(to left, black calc(100% - 28px), transparent 100%);
-		-webkit-mask-image: linear-gradient(to left, black calc(100% - 28px), transparent 100%);
+		mask-image: linear-gradient(to left, black calc(100% - 72px), transparent 100%);
+		-webkit-mask-image: linear-gradient(to left, black calc(100% - 72px), transparent 100%);
 	}
 	.fig {
 		display: flex;

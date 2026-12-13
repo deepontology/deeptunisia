@@ -304,9 +304,6 @@
 
 		{#if !world.inside}
 			<AboutView />
-			<div class="figures">
-				<WorldTotals family={world.family} />
-			</div>
 			<div class="modes">
 				{#if world.view === 'globe'}
 					<Segmented
@@ -334,6 +331,12 @@
 			</div>
 		{/if}
 	</div>
+
+	{#if !world.inside}
+		<div class="totals-bar">
+			<WorldTotals family={world.family} />
+		</div>
+	{/if}
 
 	<div class="stage" class:swapping>
 		{#if world.view === 'globe'}
@@ -449,16 +452,17 @@
 	.context .muted {
 		color: var(--text-faint);
 	}
-	.figures {
-		flex: 1;
-		min-width: 0;
-		display: flex;
-		justify-content: flex-end;
-	}
 	.modes {
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
+		margin-inline-start: auto;
+	}
+	.totals-bar {
+		padding: var(--s-2) var(--s-6);
+		border-bottom: 1px solid var(--border-subtle);
+		background: var(--surface-base);
+		min-width: 0;
 	}
 
 	@media (max-width: 900px) {
@@ -478,13 +482,11 @@
 		.modes {
 			order: 2;
 			width: 100%;
+			margin-inline-start: 0;
 			justify-content: space-between;
 		}
-		.figures {
-			order: 3;
-			width: 100%;
-			flex-basis: 100%;
-			justify-content: flex-start;
+		.totals-bar {
+			padding: var(--s-2) var(--s-4);
 		}
 	}
 

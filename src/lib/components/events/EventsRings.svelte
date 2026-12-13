@@ -1124,6 +1124,8 @@
 		margin-top: var(--s-2);
 		overflow: hidden;
 		touch-action: none;
+		user-select: none;
+		-webkit-user-select: none;
 		cursor: grab;
 	}
 	.figure-stage.moving {

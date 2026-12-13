@@ -41,6 +41,7 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 	const pointers = new Map<number, { x: number; y: number }>();
 
 	let dragging = false;
+	let pinched = false;
 	let moved = 0;
 	let lastX = 0;
 	let lastY = 0;
@@ -89,6 +90,7 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 
 	function onPointerDown(e: PointerEvent) {
 		if (!enabled()) return;
+		if (e.pointerType === 'mouse' && e.button !== 0) return;
 		// Let a real control inside the canvas keep its own click.
 		if ((e.target as Element)?.closest?.('[data-no-pan]')) return;
 
@@ -99,6 +101,7 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 		if (pointers.size === 1) {
 			const p = local(e);
 			dragging = true;
+			pinched = false;
 			moved = 0;
 			lastX = p.x;
 			lastY = p.y;
@@ -108,6 +111,7 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 		} else if (pointers.size === 2) {
 			pinchDist = spread();
 			dragging = false;
+			pinched = true;
 			// Two fingers is unambiguously a gesture, never a tap, so capture is safe.
 			node.setPointerCapture?.(e.pointerId);
 			captured = true;
@@ -145,7 +149,10 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 		lastY = p.y;
 		lastT = e.timeStamp;
 
-		if (moved > 3) cam.moving = true;
+		if (moved > 3) {
+			cam.moving = true;
+			window.getSelection?.()?.removeAllRanges?.();
+		}
 		if (!captured && moved > 4) {
 			node.setPointerCapture?.(e.pointerId);
 			captured = true;
@@ -163,28 +170,27 @@ export function navigable(node: HTMLElement | SVGElement, params: { cam: Navigab
 		if (pointers.size < 2) pinchDist = 0;
 		if (pointers.size > 0) return;
 
-		if (dragging && moved > 6) {
+		if ((dragging && moved > 3) || pinched) {
 			/*
-			 * A drag that ends over a node still fires a click on it, so panning the
-			 * map would select whatever happened to be under the finger when you let
-			 * go. Swallowed here, in the capture phase, rather than by asking every
-			 * view to check a flag — a view that forgets produces a bug that only
-			 * shows up on touch, where it is most annoying and least reported.
+			 * A drag or pinch that ends over a node still fires a click on it, so panning
+			 * the map would select whatever happened to be under the pointer on release.
+			 * Swallowed on window in the capture phase so neither children nor siblings
+			 * ever see a synthetic post-drag click.
 			 */
 			const swallow = (ev: Event) => {
 				ev.stopPropagation();
 				ev.preventDefault();
 			};
-			node.addEventListener('click', swallow, { capture: true, once: true });
-			// If no click follows (the pointer left the element, or it was a touch
-			// that generated none), the listener must not survive to eat a real one.
-			setTimeout(() => node.removeEventListener('click', swallow, { capture: true }), 350);
+			window.addEventListener('click', swallow, { capture: true, once: true });
+			setTimeout(() => window.removeEventListener('click', swallow, { capture: true }), 350);
 
-			cam.startGlide(vx, vy);
+			if (dragging && moved > 3) cam.startGlide(vx, vy);
+			else cam.moving = false;
 		} else {
 			cam.moving = false;
 		}
 		dragging = false;
+		pinched = false;
 	}
 
 	function onWheel(e: WheelEvent) {

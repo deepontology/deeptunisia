@@ -81,6 +81,9 @@
 		const b = formatDate(iv.endLatest ?? CUTOFF, 'year');
 		return a === b ? a : `${a}\u2013${b}`;
 	});
+	let tapX = 0;
+	let tapY = 0;
+	let sawPointer = false;
 </script>
 
 <button
@@ -89,7 +92,19 @@
 	style:top="{top}px"
 	style:height="{hit}px"
 	aria-label={aria}
-	onclick={() => onselect(pos.holder)}
+	onpointerdown={(e) => {
+		tapX = e.clientX;
+		tapY = e.clientY;
+		sawPointer = true;
+	}}
+	onclick={(e) => {
+		if (sawPointer && Math.hypot(e.clientX - tapX, e.clientY - tapY) > 8) {
+			sawPointer = false;
+			return;
+		}
+		sawPointer = false;
+		onselect(pos.holder);
+	}}
 >
 	<svg class="tb-svg" style:height="{height}px" aria-hidden="true">
 		<!-- Whole envelope: basis fill and the basis dash border, one pixel per -->
