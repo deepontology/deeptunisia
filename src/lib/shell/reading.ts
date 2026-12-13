@@ -12,6 +12,7 @@ const READING_PAGES = [
 	'/guide',
 	'/methodology',
 	'/colophon',
+	'/support',
 	'/data',
 	'/corrections',
 	'/introduction',

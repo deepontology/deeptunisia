@@ -2035,6 +2035,8 @@ const en: Dict = {
 	'intro.og.alt': 'DeepTunisia, an introduction: power, on the record.',
 	'colophon.eyebrow': 'Colophon',
 	'colophon.title': 'How this was made',
+	'support.eyebrow': 'Support & Architecture',
+	'support.title': 'Built to survive its authors',
 
 	'world.geoLoading': 'Loading the world geometry…',
 	'world.geoError': 'World geometry failed to load — the ledger still has every number.',
@@ -4179,6 +4181,8 @@ const fr: Dict = {
 	'intro.og.alt': 'DeepTunisia, une introduction : le pouvoir, consigné.',
 	'colophon.eyebrow': 'Colophon',
 	'colophon.title': 'Comment c\'est fait',
+	'support.eyebrow': 'Soutien et architecture',
+	'support.title': 'Conçu pour survivre à ses auteurs',
 
 	'world.geoLoading': 'Chargement de la géographie mondiale…',
 	'world.geoError': 'La géographie mondiale n\'a pas pu être chargée — le tableau contient toujours tous les chiffres.',
@@ -6310,6 +6314,8 @@ const ar: Dict = {
 	'intro.og.alt': 'DeepTunisia، تقديم: السلطة، في السجل.',
 	'colophon.eyebrow': 'Colophon',
 	'colophon.title': 'كيف صُنع',
+	'support.eyebrow': 'الدعم والبنية',
+	'support.title': 'بُني ليبقى بعد مؤلفيه',
 
 	'world.geoLoading': 'جارٍ تحميل جغرافية العالم…',
 	'world.geoError': 'تعذّر تحميل جغرافية العالم — السجل ما زال يحمل كل الأرقام.',

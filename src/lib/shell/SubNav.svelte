@@ -144,9 +144,8 @@
 		align-items: stretch;
 		height: var(--subnav-h);
 		padding-inline: calc(var(--s-5) + var(--safe-l)) calc(var(--s-5) + var(--safe-r));
-		background: color-mix(in oklch, var(--surface-raised) 82%, transparent);
-		backdrop-filter: blur(14px);
-		border-bottom: 1px solid var(--border-subtle);
+		background: var(--surface-base);
+		border-bottom: 1px solid var(--border-default);
 	}
 
 	.strip {
@@ -168,7 +167,8 @@
 		display: inline-flex;
 		align-items: center;
 		padding: 0 var(--s-5);
-		font-size: var(--t-base);
+		font-family: var(--font-mono);
+		font-size: var(--t-sm);
 		white-space: nowrap;
 		color: var(--text-muted);
 		border: none;
@@ -184,8 +184,8 @@
 	}
 	a.on {
 		color: var(--text-primary);
-		font-weight: 540;
-		border-bottom-color: var(--accent);
+		font-weight: 600;
+		border-bottom-color: var(--text-primary);
 	}
 	/* Documents are reference, not instruments: same strip, lower voice. */
 	a.doc {

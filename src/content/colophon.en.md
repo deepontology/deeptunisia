@@ -4,67 +4,58 @@ translated_by: human
 
 {#intro}
 
-DeepTunisia was built by one person, with a swarm of AI assistants.
+DeepTunisia is built by one maintainer working alongside a coordinated swarm of AI assistants. That fact belongs in the open, stated plainly, because how an archive is built determines how a reader should audit it.
 
-That sentence needs a paragraph, because it is easy to read wrong.
+## One maintainer, parallel models {#what}
 
-## One person, many models {#what}
+The application, build pipeline, validation compiler, temporal renderers, and research infrastructure were written by one human directing parallel frontier language models through OpenCode. Across any active week, multiple assistants draft, cross-check, test, and revise the same codebase in parallel.
 
-The codebase, the build pipeline, the validators, the map and network views, the research scaffolding — all of it was written in collaboration between one human and many models, working in parallel through OpenCode. At any given week that meant tens of concurrent assistants, across several frontier model families, drafting, checking, and revising the same files.
+That leverage explains the scope: one person cannot otherwise maintain a source-backed historical graph, a trilingual temporal interface, live pre-registered studies, and a strict validation compiler. Editorial control stays singular. No model watches the news autonomously, merges a claim on its own, or publishes a build.
 
-That is why this project exists at this scale. A single person does not ship a knowledge graph, a temporal renderer, a trilingual instrument and an evidence-graded build without that leverage. It would have been impossible otherwise.
+## Typography, design, and privacy {#type}
 
-And it is still one person who decides. The swarm does not run on its own, it does not watch the news, and it does not publish.
+The interface is set in **OpenMono**—Anomaly's open-source monospaced typeface built on Iosevka—paired with **IBM Plex Sans Arabic** for Arabic script and **Inter** inside dense graph canvases where tight proportional packing prevents label collisions.
 
-## The paper: the epistemology is the compiler {#paper}
+Every typeface, map topology, icon, and dataset file is **self-hosted**. The site makes zero cross-origin requests: no remote font hosts, no CDNs, no analytics beacons, and no third-party scripts. A reader's IP address and reading path are never disclosed to an outside provider.
 
-The idea is written down in the [systems paper](/deeptunisia-release-paper-v1.0.pdf) and the [release paper, V1.0.0](/deeptunisia-release-paper-v1.0.0.pdf) linked from the landing page — *The Epistemology Is the Compiler*.
+The visual system runs in three broadsheet editions—Full B&W Dark (`Eclipse`), Warm Newsprint (`Paper`), and Pure B&W Light (`Daylight`)—following the reader's operating system by default. Across every edition, institutional layer hues and the four epistemic stroke styles (solid, dashed, dotted, long-broken) stay fixed so presentation never recolours evidence.
 
-Its thesis is simple: asking editors to remember an evidence policy is not enforcement. So this project compiles the policy instead.
+## The compiler is the epistemology {#paper}
 
-Every claim in the dataset carries its evidence with it — source, provenance, what kind of claim it is (`documented` | `reported` | `inferred` | `unsubstantiated`), and where needed who is making it and what would falsify it. The build refuses anything that arrives without that envelope:
+The underlying contract is set out in the [systems paper](/deeptunisia-release-paper-v1.0.pdf) and the [release paper, V1.0.0](/deeptunisia-release-paper-v1.0.0.pdf): *The Epistemology Is the Compiler*.
 
-- an inference without the reasoning and the falsifier
-- a low-confidence claim without naming who makes it
+Asking editors to remember an evidence standard fails under pressure. DeepTunisia compiles the standard into the build gate instead. Every claim carries its source, provenance, and basis (`documented`, `reported`, `inferred`, or `unsubstantiated`). The build fails immediately on any violation:
+
 - a claim without a source
-- an impossible date
-- an influence claim that does not anchor to anything documented
+- an inference without explicit reasoning and a stated falsifier
+- a low-confidence claim without naming who makes it
+- an impossible or inverted date interval
+- an influence claim that fails to anchor to anything documented
 
-That is not a guideline. The build fails. A candidate that lacks these is rejected at the gate and never merges. The paper calls this property *"the dataset cannot be quietly wrong"* — not that it cannot be factually wrong, but that it cannot silently violate its own declared contract.
+The dataset can still be factually incomplete or wrong where its sources are wrong, but it cannot silently break its own declared evidentiary rules. For how claims are filed, see [/methodology](/methodology); for live review coverage, see [/about](/about).
 
-The paper is the frozen, citable form. The live form is the graph itself and the pages that describe it — [/methodology](/methodology) for how a claim is filed, [/about](/about) for how much a person has actually opened against a source.
+## What models do not do {#not}
 
-## What the swarm did not do {#not}
+No claim enters the published graph because a model generated it. [/investigate](/investigate) traverses the graph and cites records directly without generating prose. The external news feed links headlines to entities through deterministic string matching, never a language model.
 
-No claim enters the graph because a model wrote it.
+Models touch three bounded surfaces, and every one is labelled:
 
-[Investigate](/investigate) answers by traversing the graph and citing records. It does not generate prose. The news-feed matcher links a headline to a person by deterministic string matching, never a language model.
+- **Translation drafts.** Text marked `translated_by: machine` or `model-reviewed` was drafted by a model without human review. Only `human` means a fluent person read and approved it. Counts by tier are reported separately on [/about](/about) and never summed.
+- **Research proposals.** Candidate records staged in `data/contrib/` may be drafted with model assistance. They stay outside the canonical graph until a human checks the cited source and merges them through the full compiler gate.
+- **Code and scaffolding.** The web application and build tools are co-authored under the MIT license; cited primary and secondary sources remain under their own terms.
 
-Three places models *do* touch the artefact, and each is labelled where it happens:
+## AI-assisted human review {#review}
 
-- **Translation drafts.** Content marked `translated_by: machine` or `model-reviewed` was produced by a model, with a second model pass for `model-reviewed`. No person who reads the language has seen it. Only `human` means a person did. The counts per tier are published on [/about](/about) and never summed.
-- **Research candidates.** Files in `data/contrib/` may be drafted with LLM assistance. They are proposals, not data, until a human checks the cited source and the claim, and merges them through the same gate every other edit passes.
-- **Scaffolding and code.** The surrounding application was co-authored the same way. The code is MIT; the cited sources the graph points to remain under their own terms.
+A human reviewer may use models to locate gazette numbers, spot date contradictions, or compare an assertion against a decree. Responsibility never transfers to the tool. A record earns `verified` status only when a human actor opens the cited source under `source-check`. Public records store role labels rather than personal names; full audit history lives in version control.
 
-## Human review can be AI-assisted — still human {#review}
+## Why the numbers stay unflattering {#why}
 
-A human who reviews a record may use AI assistance to do it — to compare a decree against the claim, to surface a date contradiction, to summarize a source, to draft a falsifier.
+Machines propose; humans verify. The second half is the work that matters, and almost none of the archive has passed an independent second pair of eyes yet. The default record state is `unflagged`, independent checks stand at zero, and long-form analytical prose is deliberately held back from silent machine translation so fluency never masquerades as verification. See [/support](/support) for the five verification priorities that close that gap.
 
-The assistance does not change the rule: the human remains responsible for the judgement. When a review names a human actor, the graph records when and how (`method`, `date`), without publishing a personal name on the public record. Fuller attribution lives in version control, so the check remains auditable without exposing contributors. The model's output never enters the graph on its own; it re-enters only as a candidate through the same gate every other edit passes, where the build checks it again.
+## How to inspect everything {#how}
 
-## Why we do not overclaim {#why}
+- Every content page declares its `translated_by` provenance tier in frontmatter.
+- Every graph record displays its `basis`, citations, and—for `inferred` claims—its falsifier.
+- Every factual edit appears automatically on [/corrections](/corrections) from version control.
 
-Two numbers explain the restraint:
-
-- Only a small fraction of records carry an editorial review note; a note is a label, not a check that a person opened its source. Independent checks stand at zero. The exact figures are on [/about](/about); they are deliberately unflattering, and broken out by risk — `unsubstantiated` and `inferred` claims sit near zero.
-- Most dataset prose is not yet human-translated. Long-form analytical text is deliberately not machine-translated, because fluency must never read as verification.
-
-The project's stated architecture is *machines propose, humans verify*. The second half is the load-bearing one. Almost nothing has been through a second pair of eyes yet: the default state is `unflagged`, and a record is `verified` only when a person has opened its source under the method `source-check`. Publishing the count of each is the only way the first half means anything.
-
-## How to tell {#how}
-
-- Any content page tells you its `translated_by` tier in its frontmatter.
-- Any record tells you its `basis`, its sources, and — for `inferred` — the falsifier.
-- Any change tells you its diff. [/corrections](/corrections) is generated from version control, not curated.
-
-If you re-use the graph, keep the `basis` attached to the claim. Presenting an inferred span as a date, or an `unsubstantiated` claim as a finding, misrepresents the source — no matter what tool helped draft the paragraph around it.
+If you reuse the graph, keep the `basis` attached to every claim. Stripping an inference's falsifier or rendering an unsubstantiated rumour with the weight of a decree misrepresents the archive.

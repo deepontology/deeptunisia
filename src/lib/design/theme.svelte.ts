@@ -53,7 +53,7 @@ export const THEMES: ThemeDef[] = [
 /** What `system` means while the OS prefers light. */
 export const DEFAULT_LIGHT_THEME: ThemeId = 'paper';
 /** What `system` means while the OS prefers dark. */
-export const DEFAULT_DARK_THEME: ThemeId = 'midnight';
+export const DEFAULT_DARK_THEME: ThemeId = 'eclipse';
 
 function isThemeId(v: string | null | undefined): v is ThemeId {
 	return (
@@ -197,12 +197,12 @@ function applyAccent(hue: number) {
 
 /** The page background of each theme, for the browser bar. Mirror of `bars` in app.html. */
 const THEME_COLOR: Record<ThemeId, string> = {
-	paper: '#fcfaf7',
+	paper: '#f5f2eb',
 	porcelain: '#fafcfe',
 	daylight: '#ffffff',
 	midnight: '#05080c',
 	ember: '#0b0503',
-	eclipse: '#000000'
+	eclipse: '#080808'
 };
 
 /**

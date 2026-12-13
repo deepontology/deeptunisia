@@ -211,9 +211,8 @@
 		*/
 		height: calc(var(--menubar-h) + var(--safe-t));
 		padding: var(--safe-t) calc(var(--s-5) + var(--safe-r)) 0 calc(var(--s-5) + var(--safe-l));
-		background: color-mix(in oklch, var(--surface-panel) 90%, transparent);
-		backdrop-filter: blur(18px) saturate(1.3);
-		border-bottom: 1px solid var(--border-default);
+		background: var(--surface-panel);
+		border-bottom: 1px solid var(--border-strong);
 	}
 
 	.brand {
@@ -238,14 +237,16 @@
 		transform: scale(1.08);
 	}
 	.word {
-		font-size: var(--t-md);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		font-family: var(--font-display);
+		font-size: var(--t-base);
+		font-weight: 500;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
 		color: var(--text-secondary);
 		white-space: nowrap;
 	}
 	.word b {
-		font-weight: 620;
+		font-weight: 700;
 		color: var(--text-primary);
 	}
 
@@ -257,10 +258,10 @@
 		grid-auto-flow: column;
 		grid-auto-columns: 1fr;
 		gap: 2px;
-		padding: 3px;
+		padding: 2px;
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-full);
+		border-radius: var(--r-sm);
 		isolation: isolate;
 	}
 	.bubbles a {
@@ -271,12 +272,14 @@
 		justify-content: center;
 		gap: var(--s-3);
 		height: 28px;
-		padding: 0 var(--s-6);
-		font-size: var(--t-base);
+		padding: 0 var(--s-5);
+		font-family: var(--font-mono);
+		font-size: var(--t-sm);
+		letter-spacing: 0.02em;
 		white-space: nowrap;
 		color: var(--text-muted);
 		border: none;
-		border-radius: var(--r-full);
+		border-radius: var(--r-xs);
 		transition: color var(--dur-fast) var(--ease-out);
 	}
 	.bubbles a:hover {
@@ -284,7 +287,7 @@
 	}
 	.bubbles a.on {
 		color: var(--text-primary);
-		font-weight: 560;
+		font-weight: 600;
 	}
 
 	/*
@@ -299,7 +302,7 @@
 		text-transform: uppercase;
 		line-height: 1;
 		padding: 2px 4px;
-		border-radius: var(--r-full);
+		border-radius: var(--r-xs);
 		border: 1px solid var(--border-default);
 		color: var(--text-faint);
 		background: var(--surface-sunken);
@@ -310,17 +313,16 @@
 	.pill {
 		position: absolute;
 		z-index: 0;
-		top: 3px;
-		bottom: 3px;
-		inset-inline-start: 3px;
+		top: 2px;
+		bottom: 2px;
+		inset-inline-start: 2px;
 		/* One slot per section, however many BUBBLES holds. */
-		width: calc((100% - 6px) / var(--n));
+		width: calc((100% - 4px) / var(--n));
 		transform: translateX(calc(var(--i) * 100%));
 		background: var(--surface-overlay);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-full);
-		box-shadow: var(--elev-1);
-		transition: transform var(--dur-normal) var(--ease-spring);
+		border: 1px solid var(--border-strong);
+		border-radius: var(--r-xs);
+		transition: transform var(--dur-normal) var(--ease-out);
 	}
 	:global([dir='rtl']) .pill {
 		transform: translateX(calc(var(--i) * -100%));
@@ -363,11 +365,12 @@
 		gap: var(--s-4);
 		height: 28px;
 		padding: 0 var(--s-4) 0 var(--s-5);
-		font-size: var(--t-sm);
+		font-family: var(--font-mono);
+		font-size: var(--t-xs);
 		color: var(--text-muted);
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-md);
+		border-radius: var(--r-sm);
 		transition:
 			border-color var(--dur-fast) var(--ease-out),
 			color var(--dur-fast) var(--ease-out);

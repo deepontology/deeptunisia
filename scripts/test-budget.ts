@@ -193,8 +193,11 @@ function builtPath(href: string): string {
  * headroom, for one reason only: the compiled studies registry now carries
  * citizen budget instrument 1.3.0 beside the three frozen earlier versions,
  * and /research imports that registry. No frame or route change.
+ * Raised 2026-12-13 to measured weight (/research at 980,953 bytes) plus
+ * headroom for the dedicated /support content files (en/fr/ar) and updated
+ * /colophon bundled into the shared content module.
  */
-const READING_CEILING = 975_000;
+const READING_CEILING = 990_000;
 
 /**
  * Instrument pages may load the graph. Each is held to the weight it had when

@@ -80,6 +80,8 @@ class AppState {
 	playSpeed = $state(1);
 
 	searchOpen = $state(false);
+	/** Initial query carried into the search palette from a deep link (`?q=`). */
+	searchQuery = $state('');
 
 	toggleLayer(layer: Layer) {
 		const next = new Set(this.activeLayers);

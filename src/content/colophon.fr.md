@@ -1,70 +1,61 @@
 ---
-translated_by: model-reviewed
+translated_by: machine
 ---
 
 {#intro}
 
-DeepTunisia a été construit par une seule personne, avec un essaim d'assistants IA.
+DeepTunisia est construit par un seul mainteneur travaillant avec un essaim coordonné d'assistants IA. Ce fait est énoncé clairement, car la manière dont une archive est fabriquée détermine comment un lecteur doit l'auditer.
 
-Cette phrase mérite un paragraphe, parce qu'elle est facile à mal lire.
+## Un mainteneur, des modèles en parallèle {#what}
 
-## Une personne, de nombreux modèles {#what}
+L'application, la chaîne de compilation, les validateurs, les vues temporelles et l'infrastructure de recherche ont été écrits par un humain dirigeant plusieurs modèles de langage en parallèle via OpenCode. Chaque semaine active, plusieurs assistants rédigent, vérifient, testent et révisent le même dépôt en parallèle.
 
-Le code, le pipeline de compilation, les validateurs, les vues carte et réseau, l'échafaudage de recherche — tout a été écrit en collaboration entre un humain et de nombreux modèles, travaillant en parallèle via OpenCode. À une semaine donnée, cela représentait des dizaines d'assistants simultanés, à travers plusieurs familles de modèles frontières, rédigeant, vérifiant et révisant les mêmes fichiers.
+Cet effet de levier explique l'ampleur du projet : une personne seule ne peut autrement maintenir un graphe historique sourcé, une interface trilingue temporelle, des études préenregistrées et un compilateur d'exigences probatoires. Le contrôle éditorial reste unique. Aucun modèle ne surveille l'actualité seul, n'intègre une fiche sans validation ou ne publie de version.
 
-C'est pour cela que ce projet existe à cette échelle. Une seule personne ne livre pas un graphe de connaissances, un moteur de rendu temporel, un instrument trilingue et une compilation à exigences de preuve sans ce levier. Cela aurait été impossible autrement.
+## Typographie, design et confidentialité {#type}
 
-Et c'est toujours une seule personne qui décide. L'essaim ne tourne pas seul, il ne surveille pas l'actualité et il ne publie pas.
+L'interface est composée en **OpenMono** — la police monospace open source d'Anomaly basée sur Iosevka — associée à **IBM Plex Sans Arabic** pour l'arabe et à **Inter** à l'intérieur des canevas graphiques denses afin d'éviter la troncature des étiquettes.
 
-## Le papier : l'épistémologie est le compilateur {#paper}
+Chaque police, fond de carte, icône et fichier de données est **auto-hébergé**. Le site n'effectue aucune requête vers un domaine tiers : aucune police distante, aucun CDN, aucun traceur analytique. L'adresse IP et le parcours de lecture d'un visiteur ne sont jamais communiqués à un tiers.
 
-L'idée est posée dans [l'article sur les systèmes](/deeptunisia-release-paper-v1.0.pdf) et [l'article de version, V1.0.0](/deeptunisia-release-paper-v1.0.0.pdf) liés depuis la page d'accueil — *The Epistemology Is the Compiler*.
+Le système visuel propose trois éditions de presse — Sombre N&B (`Eclipse`), Papier chaud (`Paper`) et Blanc N&B pur (`Daylight`) — en suivant par défaut le thème du système d'exploitation. Dans chaque édition, les teintes des couches institutionnelles et les quatre styles de trait probatoire restent fixes afin que l'habillage ne repeigne jamais la preuve.
 
-Sa thèse est simple : demander à des éditeurs de se souvenir d'une politique de preuve n'est pas l'appliquer. Alors ce projet compile la politique à la place.
+## Le compilateur est l'épistémologie {#paper}
 
-Chaque affirmation dans le jeu de données porte sa preuve avec elle — source, provenance, quel type d'affirmation c'est (`documented` | `reported` | `inferred` | `unsubstantiated`), et là où c'est nécessaire qui la formule et ce qui la falsifierait. La compilation refuse tout ce qui arrive sans cette enveloppe :
+Le contrat est détaillé dans l'[article système](/deeptunisia-release-paper-v1.0.pdf) et la [note de version V1.0.0](/deeptunisia-release-paper-v1.0.0.pdf) : *The Epistemology Is the Compiler*.
 
-- une inférence sans le raisonnement et le falsificateur
-- une affirmation de faible confiance sans nommer qui la porte
+Demander aux éditeurs de se souvenir d'une règle de preuve échoue sous la pression. DeepTunisia compile donc la règle dans la porte de compilation. Chaque affirmation porte sa source, sa provenance et sa base (`documented`, `reported`, `inferred` ou `unsubstantiated`). La compilation échoue immédiatement en cas de manquement :
+
 - une affirmation sans source
-- une date impossible
-- une affirmation d'influence qui ne s'ancre à rien de documenté
+- une déduction sans raisonnement ni critère de réfutation
+- une affirmation faible sans nommer qui la porte
+- un intervalle de dates impossible ou inversé
+- un lien d'influence qui ne s'ancre sur rien de documenté
 
-Ce n'est pas une recommandation. La compilation échoue. Un candidat qui manque à ces exigences est rejeté à l'entrée et ne fusionne jamais. Le papier appelle cette propriété *« le jeu de données ne peut pas être silencieusement faux »* — non pas qu'il ne puisse pas être factuellement faux, mais qu'il ne peut pas violer silencieusement son propre contrat déclaré.
+Le jeu de données peut encore être incomplet lorsque ses sources le sont, mais il ne peut pas enfreindre silencieusement son contrat de preuve. Voir [/methodology](/methodology) pour la saisie et [/about](/about) pour la couverture réelle de relecture.
 
-Le papier est la forme figée et citable. La forme vivante est le graphe lui-même et les pages qui le décrivent — [/methodology](/methodology) pour comment une affirmation est déposée, [/about](/about) pour combien une personne en a réellement ouvert la source.
+## Ce que les modèles ne font pas {#not}
 
-## Ce que l'essaim n'a pas fait {#not}
+Aucune affirmation n'entre dans le graphe publié parce qu'un modèle l'a écrite. [/investigate](/investigate) parcourt le graphe et cite directement les fiches sans générer de prose. Le fil de presse associe un titre à une entité par correspondance déterministe, jamais par modèle de langage.
 
-Aucune affirmation n'entre dans le graphe parce qu'un modèle l'a écrite.
+Les modèles interviennent sur trois périmètres délimités et signalés :
 
-[Investigate](/investigate) répond en traversant le graphe et en citant des enregistrements. Il ne génère pas de prose. Le rapprocheur du fil d'actualités relie un titre à une personne par correspondance de chaînes déterministe, jamais par un modèle de langage.
+- **Brouillons de traduction.** Les textes marqués `translated_by: machine` ou `model-reviewed` ont été produits par modèle sans relecture humaine. Seul `human` garantit une relecture humaine. Les comptes par niveau sont publiés séparément sur [/about](/about) sans jamais être additionnés.
+- **Propositions de recherche.** Les fiches candidates dans `data/contrib/` peuvent être ébauchées avec assistance. Elles restent hors du graphe canonique tant qu'un humain ne vérifie pas la source citée.
+- **Code et outillage.** L'application et les scripts sont coécrits sous licence MIT ; les sources citées restent soumises à leurs propres conditions.
 
-Trois endroits où les modèles touchent l'artefact, et chacun est étiqueté là où cela arrive :
+## Relecture humaine assistée par IA {#review}
 
-- **Brouillons de traduction.** Le contenu marqué `translated_by: machine` ou `model-reviewed` a été produit par un modèle, avec un second passage modèle pour `model-reviewed`. Aucune personne lisant la langue ne l'a vu. Seul `human` signifie qu'une personne l'a fait. Les comptes par palier sont publiés sur [/about](/about) et jamais additionnés.
-- **Candidats de recherche.** Les fichiers dans `data/contrib/` peuvent être rédigés avec l'assistance d'un LLM. Ce sont des propositions, pas des données, jusqu'à ce qu'un humain vérifie la source citée et l'affirmation, et les fusionne à travers la même porte que chaque autre édition emprunte.
-- **Échafaudage et code.** L'application qui entoure a été co-écrite de la même façon. Le code est MIT ; les sources citées vers lesquelles pointe le graphe restent sous leurs propres conditions.
+Un relecteur humain peut s'aider de modèles pour repérer un numéro de JORT, détecter une contradiction de date ou comparer une notice à un décret. La responsabilité reste entièrement humaine. Une fiche ne devient `verified` que lorsqu'une personne ouvre la source citée dans le cadre de `source-check`. Les fiches publiques portent des étiquettes de rôle plutôt que des noms personnels ; l'historique complet vit dans le contrôle de version.
 
-## La revue humaine peut être assistée par IA — reste humaine {#review}
+## Pourquoi les chiffres restent sans complaisance {#why}
 
-Un humain qui relit un enregistrement peut utiliser une assistance IA pour le faire — pour comparer un décret à l'affirmation, pour faire apparaître une contradiction de dates, pour résumer une source, pour rédiger un falsificateur.
+Les machines proposent ; les humains vérifient. La seconde moitié est celle qui compte, et presque rien n'a encore reçu de second regard indépendant. L'état par défaut reste `unflagged`, les vérifications indépendantes sont à zéro, et la prose analytique longue n'est pas traduite automatiquement en silence afin que la fluidité ne passe jamais pour une validation. Voir [/support](/support) pour les cinq priorités de vérification.
 
-L'assistance ne change pas la règle : l'humain reste responsable du jugement. Quand une relecture nomme un acteur humain, le graphe enregistre quand et comment (`method`, `date`), sans publier de nom personnel sur l'enregistrement public. Une attribution plus complète vit dans le contrôle de version, de sorte que la vérification reste auditable sans exposer les contributeurs. La sortie du modèle n'entre jamais seule dans le graphe ; elle n'y rentre que comme candidate à travers la même porte que chaque autre édition emprunte, où la compilation la vérifie à nouveau.
+## Comment tout vérifier {#how}
 
-## Pourquoi nous ne sur-affirmons pas {#why}
+- Chaque page de contenu indique son niveau `translated_by` en en-tête.
+- Chaque fiche du graphe affiche sa `basis`, ses citations et — pour `inferred` — son critère de réfutation.
+- Chaque correction factuelle apparaît automatiquement sur [/corrections](/corrections) depuis le contrôle de version.
 
-Deux chiffres expliquent la retenue :
-
-- Seule une petite fraction des enregistrements porte une note de relecture éditoriale ; une note est une étiquette, pas la preuve qu'une personne a ouvert sa source. Les vérifications indépendantes sont à zéro. Les chiffres exacts sont sur [/about](/about) ; ils sont délibérément peu flatteurs, et ventilés par risque — les affirmations `unsubstantiated` et `inferred` restent proches de zéro.
-- La plupart de la prose du jeu de données n'est pas encore traduite par un humain. Le texte analytique long n'est délibérément pas traduit à la machine, parce que la fluidité ne doit jamais se lire comme une vérification.
-
-L'architecture affichée du projet est *les machines proposent, les humains vérifient*. La seconde moitié est celle qui porte. Presque rien n'est encore passé par une seconde paire d'yeux : l'état par défaut est `unflagged`, et une fiche n'est `verified` que lorsqu'une personne a ouvert sa source selon la méthode `source-check`. Publier le décompte de chacun est la seule façon pour que la première moitié veuille dire quelque chose.
-
-## Comment le dire {#how}
-
-- Chaque page de contenu vous dit son palier `translated_by` dans son en-tête.
-- Chaque enregistrement vous dit sa `basis`, ses sources, et — pour `inferred` — le falsificateur.
-- Chaque changement vous dit son diff. [/corrections](/corrections) est généré depuis le contrôle de version, non trié.
-
-Si vous réutilisez le graphe, gardez la `basis` attachée à l'affirmation. Présenter un intervalle inféré comme une date, ou une affirmation `unsubstantiated` comme un résultat, dénature la source — quel que soit l'outil qui a aidé à rédiger le paragraphe autour.
+Si vous réutilisez le graphe, conservez la `basis` attachée à chaque affirmation. Retirer le critère de réfutation d'une déduction ou présenter une rumeur non étayée comme un décret trahit la source.

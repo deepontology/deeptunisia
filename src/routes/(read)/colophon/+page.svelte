@@ -4,10 +4,10 @@
 </script>
 
 <svelte:head>
-	<title>How this was made · DeepTunisia</title>
+	<title>{t('colophon.title')} · DeepTunisia</title>
 	<meta
 		name="description"
-		content="How DeepTunisia was built: one person with a swarm of AI assistants, what the models did and did not do, the paper behind the compiler, and why the project does not overclaim."
+		content="How DeepTunisia was built: one maintainer directing parallel AI assistants, self-hosted OpenMono typography, zero cross-origin requests, and the compiler-enforced evidence gate."
 	/>
 </svelte:head>
 
@@ -20,6 +20,7 @@
 
 	<div class="prose">
 		<Content view="colophon" section="what" />
+		<Content view="colophon" section="type" />
 		<Content view="colophon" section="paper" />
 		<Content view="colophon" section="not" />
 		<Content view="colophon" section="review" />
@@ -35,34 +36,36 @@
 		overflow-y: auto;
 	}
 	.page-head {
-		max-width: 76ch;
+		max-width: 68ch;
 		margin-inline: auto;
-		padding: var(--s-8) var(--s-6) var(--s-3);
+		padding: var(--s-10) var(--s-6) var(--s-6);
+		border-bottom: 2px solid var(--border-strong);
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
 		font-size: var(--t-2xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--accent);
 	}
 	.page-head h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-serif);
-		font-size: var(--t-4xl);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		margin: var(--s-4) 0 var(--s-5);
+		font-family: var(--font-display);
+		font-size: var(--step-4);
+		font-weight: 700;
+		letter-spacing: -0.03em;
 		color: var(--text-primary);
 	}
 	.page-head :global(.lede p) {
 		margin: 0;
+		font-family: var(--font-read);
 		font-size: var(--t-lg);
-		line-height: 1.6;
+		line-height: 1.65;
 		color: var(--text-secondary);
 	}
 	.prose {
-		max-width: 76ch;
+		max-width: 68ch;
 		margin-inline: auto;
-		padding: var(--s-3) var(--s-6) var(--s-12);
+		padding: var(--s-7) var(--s-6) var(--s-12);
 	}
 </style>

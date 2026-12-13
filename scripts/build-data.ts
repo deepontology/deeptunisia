@@ -4274,6 +4274,7 @@ if (!FIXTURE_MODE) {
 		'/about',
 		'/guide',
 		'/colophon',
+		'/support',
 		'/events',
 		'/chronicle',
 		'/introduction',
