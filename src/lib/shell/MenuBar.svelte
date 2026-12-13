@@ -49,11 +49,11 @@
 </script>
 
 <header class="menubar" data-tour="chrome">
-	<a class="brand" href="/" data-sveltekit-reload aria-label={t('brand.home')}>
+	<a class="brand" href="/" dir="ltr" data-sveltekit-reload aria-label={t('brand.home')}>
 		<span class="mark" aria-hidden="true">
 			<svg viewBox="0 0 64 64" width="18" height="18">
-				<circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-opacity="0.82" stroke-width="5" />
-				<circle cx="32" cy="32" r="9.5" fill="currentColor" />
+				<circle cx="32" cy="32" r="24" fill="none" stroke="var(--bridge)" stroke-opacity="0.86" stroke-width="5" />
+				<circle cx="32" cy="32" r="9.5" fill="var(--bridge)" />
 			</svg>
 		</span>
 		<span class="word">Deep<b>Tunisia</b></span>

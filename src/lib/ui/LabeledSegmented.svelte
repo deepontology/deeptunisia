@@ -66,6 +66,7 @@
 	<span
 		class="indicator"
 		class:placed={box !== null}
+		class:tinted={Boolean(activeTint)}
 		style:--x="{box?.x ?? 0}px"
 		style:--w="{box?.w ?? 0}px"
 		style:--tint={activeTint}
@@ -117,13 +118,18 @@
 		width: var(--w);
 		transform: translateX(var(--x));
 		opacity: 0;
-		background: var(--tint, var(--accent));
+		background: var(--accent);
 		border-radius: calc(var(--r-md) - 2px);
 		box-shadow: var(--elev-1);
 		transition:
 			transform var(--dur-normal) var(--ease-spring),
 			width var(--dur-normal) var(--ease-spring),
 			background var(--dur-fast) var(--ease-out);
+	}
+	.indicator.tinted {
+		background: var(--surface-overlay);
+		border: 1px solid var(--border-strong);
+		box-shadow: inset 0 -2px 0 var(--tint);
 	}
 	.indicator.placed {
 		opacity: 1;
@@ -174,7 +180,12 @@
 	   honest to anything inspecting computed styles. */
 	button.selected {
 		color: var(--accent-text);
-		background: var(--tint, var(--accent));
+		background: var(--accent);
+	}
+	.seg:has(.indicator.tinted) button.selected {
+		color: var(--text-primary);
+		background: transparent;
+		font-weight: 600;
 	}
 	/* Below the selection in a cumulative control: included, not selected. */
 	button.under {

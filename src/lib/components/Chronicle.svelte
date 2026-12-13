@@ -871,6 +871,7 @@
 							{...{ x: ex, width: Math.max(0, ew) }}
 							y="0"
 							height={layout.height}
+							class="era-band-bg"
 							fill={era.accent}
 							opacity="0.018"
 						/>
@@ -1891,6 +1892,31 @@
 	.bar:hover .bar-core,
 	.bar.focus .bar-core {
 		fill: color-mix(in oklch, currentColor 28%, var(--surface-overlay));
+		stroke-opacity: 1;
+	}
+	/* Eclipse & Daylight: pure hardcore monochrome ground — zero yellow/brown tint
+	   mud inside bars or era washes; layer hues stay strictly on crisp hairline strokes. */
+	:global([data-palette='eclipse']) .era-band-bg,
+	:global([data-palette='daylight']) .era-band-bg {
+		opacity: 0;
+	}
+	:global([data-palette='eclipse']) .bar-core.c-A,
+	:global([data-palette='daylight']) .bar-core.c-A {
+		fill: var(--surface-overlay);
+	}
+	:global([data-palette='eclipse']) .bar-core.c-B,
+	:global([data-palette='daylight']) .bar-core.c-B {
+		fill: var(--surface-panel);
+	}
+	:global([data-palette='eclipse']) .bar-core.c-C,
+	:global([data-palette='daylight']) .bar-core.c-C {
+		fill: var(--surface-raised);
+	}
+	:global([data-palette='eclipse']) .bar:hover .bar-core,
+	:global([data-palette='eclipse']) .bar.focus .bar-core,
+	:global([data-palette='daylight']) .bar:hover .bar-core,
+	:global([data-palette='daylight']) .bar.focus .bar-core {
+		fill: color-mix(in oklch, currentColor 18%, var(--surface-overlay));
 		stroke-opacity: 1;
 	}
 	.bar-label {
