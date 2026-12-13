@@ -192,7 +192,10 @@ time:
   # Advanced to 2026-12-12 when the 12 December sweep merged: the four-governorate
   # marches are dated 12 December and the CPG meal-ticket verdict 11 December,
   # both inside the new coverage.
-  cutoff: "2026-12-12"
+  # Advanced again 2026-12-13 when the 13 December sweep merged: the
+  # Tunisia-Indonesia health memorandum is dated 12 December and the sweep read
+  # the feed through 13 December, so the cutoff takes the coverage date.
+  cutoff: "2026-12-13"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
