@@ -2599,7 +2599,7 @@
   sources: [businessnews-hmaidi-2026, cfjustice-hmaidi, usm-tunisie-hmaidi]
 
 - id: tabib-convicted-2026
-  date: "2026-05-22"
+  date: "2026-05-21"
   title_en: The former anti-corruption chief is sentenced to ten years
   title_fr: >-
     L'ancien chef de la lutte anticorruption condamné à dix ans
@@ -2611,24 +2611,33 @@
     headed the national anti-corruption authority from 2016 to 2020, to ten years
     in prison over documents he transmitted to parliament alleging a conflict of
     interest by the then head of government. He had been dismissed by that same
-    head of government in 2020 and placed under house arrest in 2021.
+    head of government in 2020 and placed under house arrest in 2021. He was
+    detained from 14 April 2026. His case is on appeal: on 10 December 2026 the
+    Tunis Court of Appeal adjourned the hearing to 24 December without ruling on
+    the merits, after the defence said it had not been able to consult the file.
   summary_fr: >-
     La chambre spécialisée dans la corruption financière condamne Chawki Tabib, qui a dirigé
     l'instance nationale anticorruption de 2016 à 2020, à dix ans de prison au sujet de
     documents qu'il avait transmis au Parlement dénonçant un conflit d'intérêts de l'alors
     chef du gouvernement. Il avait été révoqué par ce même chef du gouvernement en 2020 et
-    assigné à résidence en 2021.
+    assigné à résidence en 2021. Il est détenu depuis le 14 avril 2026. Son affaire est en
+    appel : le 10 décembre 2026, la cour d'appel de Tunis a renvoyé l'audience au
+    24 décembre sans statuer sur le fond, la défense ayant indiqué qu'elle n'avait pas pu
+    consulter le dossier.
   summary_fr_by: model-reviewed
   summary_ar: >-
     تحكم الغرفة المتخصصة في الفساد المالي على شوقي الطبيب، الذي ترأس الهيئة الوطنية لمكافحة
     الفساد من 2016 إلى 2020، بالسجن عشر سنوات بسبب وثائق كان قد أحالها إلى البرلمان اتهم
     فيها رئيس الحكومة آنذاك بتضارب مصالح. كان قد عزله رئيس الحكومة نفسه في 2020 ووُضع تحت
-    الإقامة الجبرية في 2021.
+    الإقامة الجبرية في 2021. وُضع في السجن منذ 14 أفريل 2026. قضيته في مرحلة الاستئناف: في
+    10 ديسمبر 2026، قررت محكمة الاستئناف بتونس تأجيل الجلسة إلى 24 ديسمبر دون الفصل في
+    الموضوع، بعد أن أفادت الدفاع بأنها لم تتمكن من الاطلاع على الملف.
   summary_ar_by: model-reviewed
   actors: [chawki-tabib, elyes-fakhfakh]
   institutions: [inlucc, judiciary]
   location: [gov-tunis]
   confidence: B
+  verification: needs-primary-source
   disputes:
     - claim: >-
         The event's place is attached as gov-tunis (specialised financial
@@ -2649,7 +2658,7 @@
     - framing: The punishment of an anti-corruption official for investigating the powerful
       held_by: Tabib's own account, and rights organisations that recorded his 2021 house arrest
       source: aljazeera-tabib-house-arrest
-  sources: [directinfo-tabib-2026, allafrica-tabib-2026, aljazeera-tabib-house-arrest]
+  sources: [directinfo-tabib-2026, allafrica-tabib-2026, aljazeera-tabib-house-arrest, asf-tabib-appel-2026-12-11, businessnews-tabib-appel-2026-12-10, directinfo-tabib-appel-2026-12-11, kapitalis-tabib-appel-2026-12-11, realites-tabib-appel-2026-12-08, businessnews-tabib-audience-2026-12-08, cnb-tabib-detention-2026-05-26]
 
 - id: relaff-direction-created-1967
   date: "1967-10-05"
@@ -14155,3 +14164,106 @@
     - tunisienumerique-plf-2027-promulgation-ar-2026-12-11
     - tunisienumerique-plf-2027-promulgation-fr-2026-12-11
     - tunisienumerique-plf-2027-promulgation-en-2026-12-11
+- id: ev-regional-marches-four-governorates-2026-12-12
+  date: 2026-12-12
+  title_en: Simultaneous marches in Gafsa, Tozeur, Kebili and Sidi Bouzid demand work, freedom and national dignity
+  title_fr: Des marches simultanées à Gafsa, Tozeur, Kébili et Sidi Bouzid réclament le travail, la liberté et la dignité nationale
+  title_ar: مسيرات متزامنة بقفصة وتوزر وقبلي وسيدي بوزيد تطالب بالشغل والحرية والكرامة الوطنية
+  category: protest
+  summary: >-
+    Simultaneous protest actions took place in four Tunisian governorates on Saturday 12 December 2026: Gafsa and Tozeur in the southwest, Kebili in the south and Sidi Bouzid in the centre-west, per Al Jazeera English, Al Jazeera Arabic, Business News, Diwan FM and Arabi21. Business News describes simultaneous marches in the four governorates at the call of the regional coordinations, around social, economic and political demands, and frames them as a prelude to the national march called in Tunis for Thursday 17 December, the sixteenth anniversary of the revolution. Al Jazeera English says the marches were called by a national coordinating framework of civil-society groups led by the UGTT, the country's largest labour organisation, also including rights groups, the journalists' syndicate and women's organisations, with opposition parties from across the ideological spectrum backing the protests. Al Jazeera Arabic names the body as the coordination framework of national organisations
+    (الإطار التنسيقي للمنظمات الوطنية), headed by the UGTT and including the SNJT, ONAT and LTDH. Le Maghreb, which previewed the day on 9 December, names the national framework as the body behind the four regional coordinations and lists the UGTT, LTDH, ONAT, FTDES, SNJT, ATFD, the Young Doctors organisation and UGET among its components. Business News (21 November) places the Gafsa regional framework within the national initiative "Pour la Tunisie et les Tunisiens" and records that the national framework called the 17 December march. The sources give the national body two names, the organisational Arabic name and the initiative's French name; this record treats them as the same framework, as Le Maghreb and Business News describe the regional coordinations as emanating from it.
+  
+    The actions took different forms. In Gafsa the regional coordination framework organised a peaceful march that went through several streets of the city to demand work, development and better public services, per Diwan FM, which quotes Afef Zarrouk, member of the framework and president of the Gafsa regional branch of the LTDH, saying more protests would follow and that the action fell within the regional framework's defence of the region's entitlements and the general lines set by the national framework; she cited health, education, the judiciary and infrastructure, an unresolved unemployment crisis, the cost of the citizen's basket and a growing sense of insecurity. Le Maghreb and Arabi21 report that the Gafsa coordination gave its action the title "enough of marginalisation" (يزي من التهميش). The Gafsa regional framework, per Diwan FM, brings together the regional labour union, the regional lawyers' branch, the SNJT, the LTDH and the Gafsa mining basin branch of the FTDES. In Sidi
+    Bouzid a peaceful protest march went through several streets of the city at the call of the regional coordination framework, which Diwan FM says includes the regional labour union, the regional lawyers' branch, the union of unemployed higher-education graduates and UGET; the marchers raised slogans demanding development, employment and freedom and the defence of economic and social rights, and Mohamed Azhar Gamoudi, secretary general of the Sidi Bouzid regional labour union, told Diwan FM that 63 projects had been blocked since the last ministerial session held during Habib Essid's government and called on the authorities to accelerate development and create jobs. Le Maghreb reported the call would start in front of the municipality building and pass the square of the martyr Mohamed Bouazizi; Diwan FM confirms the march but not the start point. In Kebili a peaceful gathering was held on Saturday morning in front of the regional labour union headquarters at Farhat Hached square, at
+    the call of the regional coordination framework, which Diwan FM says includes the regional labour union, the LTDH's Kebili branch and unemployed higher-education graduates; Abdeljalil Bouazza, assistant secretary general of the Kebili regional labour union, told Diwan FM the gathering demanded the region's right to development amid what he called a catastrophic date-palm season, deteriorating social conditions and the failure to activate the recruitment instrument for long-term unemployed graduates that Diwan FM calls Law No. 18 and Al Jazeera calls Decree No. 18. In Tozeur the regional coordination called a peaceful march from the front of the regional labour union, per Le Maghreb and Arabi21; Al Jazeera and Business News report that a march took place in Tozeur, but no account read describes its route, speakers or size.
+  
+    The slogans and demands were common. Marchers carried "work, freedom, national dignity" (شغل، حرية، كرامة وطنية; "Travail, liberté, dignité nationale"), the slogan of the 2010-11 revolution, per Al Jazeera English, Al Jazeera Arabic, Le Maghreb and Arabi21. Demands reported across the sources were jobs and development, an end to regional marginalisation, the improvement of public services, especially health, education and transport, the defence of public and individual freedoms, the release of jailed critics, journalists, lawyers and activists, and the removal of the judiciary from politics. Al Jazeera English reports that the authorities have repeatedly denied targeting opponents and had not commented on the protests. Al Jazeera Arabic's correspondent, Saif Eddine Bouallag, reported from Gafsa that the marches proceeded normally, that security measures were organised and limited to protecting participants, that the actions were known to the authorities and authorised, and that they
+    ended at the governorate headquarters; this is the correspondent's account and no permit, authorisation or security statement was read. No source read reports an arrest, an injury, a ban or a clash. No source read gives a crowd figure: Al Jazeera, Business News, Diwan FM, Le Maghreb and Arabi21 describe the actions without a number.
+  
+    The 17 December call is repeated by every source read. Al Jazeera English says a national march is planned in Tunis on 17 December, the anniversary of the start of the revolution; Al Jazeera Arabic attributes the call to the coordination framework; Business News calls the regional marches a prelude to the national mobilisation of Thursday 17 December; Le Maghreb and Arabi21 place the regional actions inside the same sequence, after the 17 October national march and the 5 December gathering. Al Jazeera English also notes that unemployed graduates in El Hamma, in Gabes governorate, are on hunger strike demanding the implementation of a recruitment law, a parallel action and not part of the four-governorate marches. The national framework and the regional coordinations have no graph ids, so only their component institutions are cited; the FTDES, the union of unemployed higher-education graduates and the Young Doctors organisation have no institution records and are named in prose only.
+    The three local officials quoted for the day, Afef Zarrouk, Mohamed Azhar Gamoudi and Abdeljalil Bouazza, have no person records, so no actor ids are attached. Habib Essid and Mohamed Bouazizi, named for context, have records but are not actors in this event.
+  actors: []
+  institutions:
+    - ugtt
+    - ltdh
+    - snjt
+    - onat
+    - atfd
+    - uget
+  location:
+    - gov-gafsa
+    - gov-tozeur
+    - gov-kebili
+    - gov-sidi-bouzid
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Demonstrations also returned to the street in Sfax on Saturday 12 December 2026.
+      held_by: Arabi21 (12 December 2026)
+      source: arabi21-four-governorates-2026-12-12
+      assessment: Not adopted. Arabi21 writes that in Sfax the demonstrations return to the street today, Saturday, after the 29 November march. Al Jazeera English, Al Jazeera Arabic, Business News and Le Maghreb name four governorates, Gafsa, Tozeur, Kebili and Sidi Bouzid, and do not include Sfax; no Sfax-specific report for 12 December was found in the sweep. The sentence may refer to the general resumption of protests or may be an error, and it is kept open rather than resolved.
+      status: open
+    - claim: The recruitment instrument for long-term unemployed graduates is Law No. 18 (Diwan FM) or Decree No. 18 (Al Jazeera).
+      held_by: Diwan FM (12 December 2026) and Al Jazeera Arabic (12 December 2026)
+      source: diwanfm-kebili-tajammou-2026-12-12
+      assessment: Not resolved. Diwan FM attributes "Law No. 18" to Abdeljalil Bouazza and Al Jazeera Arabic attributes "Decree No. 18" to Sabri Zghidi; neither source gives the instrument's full title or date. The record names both designations and does not choose one. The canonical data contains no record of the instrument, so no id or number is asserted beyond the two designations.
+      status: open
+  sources:
+    - aljazeera-en-four-regions-2026-12-12
+    - aljazeera-ar-four-regions-2026-12-12
+    - businessnews-regions-17-december-2026-12-12
+    - diwanfm-gafsa-marche-2026-12-12
+    - diwanfm-sidi-bouzid-marche-2026-12-12
+    - diwanfm-kebili-tajammou-2026-12-12
+    - lemaghreb-four-governorates-2026-12-09
+    - arabi21-four-governorates-2026-12-12
+    - businessnews-gafsa-marche-call-2026-11-21
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Al Jazeera English (12 December 2026) for the four governorates, the national framework led by the UGTT and its broad composition, the slogan, the demands for the release of jailed critics and the judiciary out of politics, the authorities' denial and silence, and the 17 December march; Al Jazeera Arabic (12 December 2026) for the Arabic name of the framework, the account from Gafsa, the security and permit account, the governorate headquarters, and the 17 December call; Business News (12 December 2026) for the simultaneous marches in the four governorates at the call of the regional coordinations, the social and economic demands, and the prelude framing; Diwan FM (12 December 2026) for the Gafsa march, Afef Zarrouk's statements and the Gafsa framework's composition, the Sidi Bouzid march and Mohamed Azhar Gamoudi's statements, and the Kebili gathering and Abdeljalil Bouazza's statements; Le Maghreb (9 December 2026) for the preview of the four governorates, the regional
+    start points, the Gafsa title "enough of marginalisation", and the national framework's composition; Arabi21 (12 December 2026) for the four governorates as a programme before the 17 December march, the Sidi Bouzid start point and the Gafsa title; Business News (21 November 2026) for the Gafsa regional framework's constitutive communiqué, its signatories, the initiative "Pour la Tunisie et les Tunisiens" and the 17 December call.
+  reasoning: "The event reaches B, not C, because three Tunisian outlets published separately written accounts: Business News on the day names the same four governorates and the regional coordinations, and Diwan FM carries governorate-level reports from Gafsa, Sidi Bouzid and Kebili with named local officials. Le Maghreb, a Tunisian daily, independently previewed the same four governorates, the same framework and the same start points on 9 December. Al Jazeera English and Arabic add a fourth and fifth account but are one publisher and one reporting line, so they are counted as one origin. It does not reach A: no communiqué of the national framework or of any regional coordination for 12 December was read, no governorate, interior ministry or police statement was found, no crowd estimate was published, and no video or full speech was reviewed. TAP, the state agency, carried no account in the sections read at about 15:15 Tunis. Diwan FM's three reports are separate pieces with separate
+    interviewees, but they share a newsroom and a regional desk, so they corroborate rather than multiply the origins. Arabi21 is not a Tunisian outlet and its Sfax sentence is not adopted. The record keeps the two names of the national body rather than choosing one, and distinguishes the calls from the occurrence: the start points and the Gafsa title come from the 9 December preview and from Arabi21, while the occurrence and the governorate-level detail come from the 12 December reports. No number is recorded because no source gives one. The event is not a duplicate: no canonical event mentions 12 December 2026, and the 17 October 2026 march (ev-march-17-october-2026), the 5 December Hached march (ev-ugtt-hached-anniversary-march-2026-12-05) and the 8 December UGTT administrative commission record are separate events."
+  falsifiable_by: A communiqué of the national coordination framework or of a regional coordination for 12 December, a governorate, interior ministry or police statement, a permit or authorisation, video of the marches, or an organiser or police crowd estimate would confirm or correct the date, the four governorates, the calling bodies, the routes, the security account and the participation. Reporting that a fifth governorate, including Sfax, marched on 12 December would change the location list and settle the Arabi21 sentence. A correction showing that the UGTT called the marches alone, or that one of the four governorates did not see an action, would change the record.
+  subcategory: regional-marches
+- id: ev-cpg-tickets-verdict-2026-12-11
+  date: 2026-12-11
+  title_en: Tunis court sentences the CPG's former central director of production to five years over the meal-ticket contract
+  title_fr: Le tribunal de première instance de Tunis condamne l'ancien directeur central de la production de la CPG à cinq ans de prison dans l'affaire des tickets-repas
+  title_ar: المحكمة الابتدائية بتونس تحكم بسجن المدير المركزي السابق للإنتاج بشركة فسفاط قفصة خمس سنوات في قضية تذاكر الأكل
+  category: legal
+  summary: On Friday 11 December 2026 the criminal chamber specialised in financial-corruption cases at the Tunis Court of First Instance sentenced the former central director of production of the Compagnie des phosphates de Gafsa to five years in prison. The case concerned suspected financial and administrative corruption in the company's contract to buy meal tickets for its agents and employees. The defendant was prosecuted under article 96 of the penal code, which punishes a public official who uses his position to obtain an undue advantage for himself or another, to harm the administration or to break the regulations in force. Mosaique FM published the first account read, in Arabic at 11:17 and in French at 13:45, without naming him. Business News names him Rafâa Nsib, Tunisie Numerique Rafâa Nécib, and Babnet and Hakaek Online give the Arabic رافع نصيب; Assabah News gives the initials ر.ن. Business News and Webdo date the ruling to Friday 11 December 2026; Babnet, Assabah and
+    Mosaique published between 11:17 and 13:45 that day. The judgment was given by a first-instance court; no source read states whether an appeal was lodged, gives an appeal deadline or describes the judgment as final. No source read describes the CPG as a civil party, reports damages awarded to it or gives the value of the contract. No judgment text, case number, court communique, hearing minute or TAP item on this verdict was found. Webdo links the dossier to its own reporting of 2 August 2022, when the former energy and mines minister Mongi Marzouk and a CPG executive were questioned in Gafsa over the increase in the value of the meal tickets.
+  actors: []
+  institutions:
+    - cpg
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - mosaique-ar-cpg-tickets-2026-12-11
+    - mosaique-fr-cpg-tickets-2026-12-11
+    - babnet-cpg-nsib-verdict-2026-12-11
+    - assabah-cpg-official-verdict-2026-12-11
+    - tunisienumerique-cpg-nsib-verdict-2026-12-11
+    - businessnews-cpg-nsib-verdict-2026-12-11
+    - hakaek-cpg-nsib-verdict-2026-12-11
+    - webdo-cpg-tickets-verdict-2026-12-11
+    - realites-cpg-verdict-2026-12-11
+    - africanmanager-cpg-verdict-2026-12-11
+    - webdo-cpg-tickets-audition-2022-08-02
+    - mosaique-fr-cpg-ten-accused-2025-11-14
+    - businessnews-cpg-23-accused-2026-06-19
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Mosaique FM in Arabic and French for the chamber named in full, the five years, the former post, the meal-ticket contract and article 96; Business News for the ruling day and the full name and for the line that he later held general-management responsibilities; Tunisie Numerique and Hakaek Online for the full name; Babnet for the full name and the meal-ticket contract; Assabah News for the initials ر.ن and the financial-corruption file; Webdo for the ruling day and the 2022 case history; African Manager and Realites Magazine for the Mosaique text, both of which relay it; Webdo of 2 August 2022 for the origin of the dossier.
+  reasoning: "The court, the five-year sentence, the article 96 charge and the meal-ticket contract are carried by Mosaique FM in Arabic and in French on 11 December and by separately written accounts in Business News, Tunisie Numerique, Assabah News, Babnet, Hakaek Online and Webdo, so the event is graded B. It does not reach A: no judgment text, case number, court communique or hearing minute was retrieved, no TAP item was found, and the specific court has no record in the graph, so the institutions field uses judiciary for the court system and cpg for the company. The count of outlets overstates the number of witnesses. African Manager says \"selon mosaique fm\", Directinfo labels the text \"Source (Mosaique FM)\", and Realites reproduces the same paragraphs, so those are read as relays of Mosaique, not as independent accounts. The elements that arrive separately are the ruling day (Business News, Webdo), the full name (Business News, Tunisie Numerique, Babnet, Hakaek Online), the
+    initials (Assabah), the meal-ticket contract (Babnet, Hakaek, Webdo) and the 2022 history (Webdo). The date is carried by Business News, which writes \"vendredi 11 décembre 2026\", and by Webdo, which repeats it; the publication times of Mosaique Arabic at 11:17, Babnet at 11:22 and Assabah at 12:11 are consistent with a ruling on the morning of 11 December. No source read says \"yesterday\" or places it earlier, and no source gives a different day. The name rests on four outlets. Business News and Hakaek give Nsib, Tunisie Numerique gives Nécib, and Assabah gives the initials ر.ن, which fit the same Arabic name رافع نصيب. The French spellings are transliterations of one Arabic name, not a conflict, but the name is recorded as reported and is not used as an identifier: data/people.yaml has no record for him, so the event carries no person id. The court is the tribunal de première instance, so the judgment is first instance by construction; no source read describes an appeal or a
+    final judgment, and none describes the CPG as a civil party or a damages award to the company. The charge as reported is harm to the administration under article 96, and the contract was the company's own. The 2022 Webdo item is used only for the origin of the dossier; it names Marzouk and an unnamed CPG executive and does not connect that executive to the December 2026 verdict. The separate CPG judgments of 14 November 2025 and 19 June 2026 are cited only to keep this event apart from them; Mosaique's 2025 report says three accused were set aside for an independent file, but no source read places the December 2026 defendant among them."
+  falsifiable_by: The judgment text, the case number, a court communique or a hearing minute from the Tunis Court of First Instance would settle the ruling day, the sentence, the charge, the name of the defendant and the status of the judgment. A court record dating the ruling to 10 December or earlier would move the event date. A record of an appeal, or a final judgment, would change the statement that no appeal status is known. A court or company document showing the CPG as a civil party, or a damages award to the company, would add what no source read reports. A court document naming a different person, or a correction by one of the outlets on the name or the sentence, would change the record. A document connecting this file to the Feriani case or to the 19 June 2026 judgment would require the screening note to be revised but would not by itself merge the events.
+  subcategory: corruption-verdict
