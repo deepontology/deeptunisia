@@ -56,7 +56,7 @@
 				<circle cx="32" cy="32" r="9.5" fill="var(--bridge)" />
 			</svg>
 		</span>
-		<span class="word">DEEP <b>TUNISIA</b></span>
+		<span class="word">Deep <b>Tunisia</b></span>
 	</a>
 
 	<!-- Compact only: one button carries the view's name and opens every view.
