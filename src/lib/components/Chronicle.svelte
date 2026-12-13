@@ -1221,17 +1221,19 @@
 												/>
 											{/if}
 											<!-- Name label, measured against the bar core so it never spills onto hatches -->
-											{@const shortName = nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
-											{#if b.coreW > 54 && fits(shortName, b.coreW - 14, BAR_LABEL_TYPE)}
-												{@const isAr = /[\u0600-\u06FF]/.test(shortName)}
-												<text
-													x={isAr ? b.coreX + b.coreW - 6 : b.coreX + 6}
-													y={ROW_H / 2 + 3.5}
-													direction={isAr ? 'rtl' : 'ltr'}
-													class="bar-label"
-												>
-													{shortName}
-												</text>
+											{#if b.coreW > 54}
+												{@const shortName = nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
+												{#if fits(shortName, b.coreW - 14, BAR_LABEL_TYPE)}
+													{@const isAr = /[\u0600-\u06FF]/.test(shortName)}
+													<text
+														x={isAr ? b.coreX + b.coreW - 6 : b.coreX + 6}
+														y={ROW_H / 2 + 3.5}
+														direction={isAr ? 'rtl' : 'ltr'}
+														class="bar-label"
+													>
+														{shortName}
+													</text>
+												{/if}
 											{/if}
 										</g>
 									{/each}
