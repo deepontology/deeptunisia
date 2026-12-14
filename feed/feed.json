@@ -3,6 +3,116 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:0754bd2d83e55b50",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "4 blocs pour 34,6 MDT, au cours et sous le cours",
+      "link": "https://africanmanager.com/4-blocs-pour-346-mdt-au-cours-et-sous-le-cours/",
+      "published": "2026-12-13T16:07:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:93ef73a7273bf229",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Nouvelair, dividendes sonnants et chiffres muets",
+      "link": "https://africanmanager.com/nouvelair-dividendes-sonnants-et-chiffres-muets/",
+      "published": "2026-12-13T16:05:41Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b1b3e3edade6008c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La balance commerciale vissée à un déficit",
+      "link": "https://africanmanager.com/la-balance-commerciale-vissee-a-un-deficit/",
+      "published": "2026-12-13T16:01:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a8bb51910e8e62ae",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les Tunisiens consomment six fois plus que la moyenne mondiale",
+      "link": "https://africanmanager.com/les-tunisiens-consomment-six-fois-plus-que-la-moyenne-mondiale/",
+      "published": "2026-12-13T11:56:02Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:95f523e992ec27db",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Sonede prévoit d’investir 1,4 milliard DT sur 5 ans",
+      "link": "https://africanmanager.com/la-sonede-prevoit-de-lancer-un-programme-dinvestissement-de-14-milliard-dt/",
+      "published": "2026-12-13T09:33:36Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:de586bc51f221872",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Chaque $ de + au prix du baril coûte à la Tunisie 176 MDT",
+      "link": "https://africanmanager.com/chaque-augmentation-dun-dollar-du-prix-du-baril-coute-a-leconomie-tunisienne-environ-176-millions-dt/",
+      "published": "2026-12-13T09:30:34Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:3ec0128bae103ebe",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "55 % des Tunisiens boivent exclusivement l’eau de robinet",
+      "link": "https://africanmanager.com/environ-55-des-tunisiens-consomment-exclusivement-leau-du-robinet/",
+      "published": "2026-12-13T09:27:13Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:ed39ed1814e27ce1",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Nouri prêche le dialogue avec les professionnels",
+      "link": "https://africanmanager.com/nouri-plaide-en-faveur-de-linstauration-dun-espace-permanent-de-dialogue-avec-les-professionnels/",
+      "published": "2026-12-13T09:25:20Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a918f519a48379e8",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunis-Jakarta : MoU pour la coopération sanitaire",
+      "link": "https://africanmanager.com/la-tunisie-et-lindonesie-signent-un-memorandum-dentente-pour-renforcer-la-cooperation-sanitaire/",
+      "published": "2026-12-13T09:23:20Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:8ff28ed01a102f25",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Nouri veut les banques orienter les crédits vers la production",
+      "link": "https://africanmanager.com/nouri-appelle-les-banques-a-orienter-vers-le-financement-de-linvestissement-et-de-la-production/",
+      "published": "2026-12-13T09:19:26Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:12b33408bc0cab83",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "Sub-Saharan Children In Tunisia, Deprived Of Their Right to Education",
+      "link": "https://nawaat.org/2026/12/13/sub-saharan-children-in-tunisia-deprived-of-their-right-to-education/",
+      "published": "2026-12-13T09:00:00Z",
+      "lang": "en",
+      "author": "Rihab Boukhayatia"
+    },
+    {
       "id": "feed:kapitalis:2bd4c16dc5964f0f",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11890,116 +12000,6 @@
       "published": "2026-11-23T14:05:47Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:ba7854985e884396",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Industrial Accelerator Act (IAA) : L’Europe prend-elle vraiment un virage protectionniste ?",
-      "link": "https://africanmanager.com/industrial-accelerator-act-iaa-leurope-prend-elle-vraiment-un-virage-protectionniste/",
-      "published": "2026-11-23T13:18:32Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:b24a49b9b8e4c25a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-Irak : le volume des échanges atteint environ 46,5 MDT",
-      "link": "https://africanmanager.com/tunisie-irak-le-volume-des-echanges-atteint-environ-465-mdt/",
-      "published": "2026-11-23T13:03:41Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:d8ca7d1334f5bd20",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "MP : Etrangers taxés et dépenses secrètes élargies",
-      "link": "https://africanmanager.com/marches-publics-fournisseurs-etrangers-taxes-depenses-secretes-elargies/",
-      "published": "2026-11-23T13:03:41Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:61b3bc10815c4e50",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Paiement électronique, 0 % en DD et commissions intactes",
-      "link": "https://africanmanager.com/paiement-electronique-0-de-douane-des-commissions-intactes/",
-      "published": "2026-11-23T13:00:32Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b4485a50c59bbc2c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sacs biodégradables, taxés plastique. Article reporté",
-      "link": "https://africanmanager.com/sacs-biodegradables-taxes-comme-le-plastique-larticle-reporte/",
-      "published": "2026-11-23T12:58:47Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f1d521eef31f22f9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Douane, la prison pour une erreur de forme, allègement en 2027",
-      "link": "https://africanmanager.com/douane-la-prison-pour-une-erreur-de-forme-un-allegement-en-2027/",
-      "published": "2026-11-23T12:56:23Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:5c39e8a48e34aeda",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "« Il est nécessaire de réviser le programme de sécurité sociale», dixit Smaoui",
-      "link": "https://africanmanager.com/il-est-necessaire-de-reviser-le-programme-de-securite-sociale-dixit-smaoui/",
-      "published": "2026-11-23T12:51:32Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:e7756bd1bd3f36a3",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Encore de lourdes peines pour Imed Trabelsi",
-      "link": "https://africanmanager.com/encore-de-lourdes-peines-pour-imed-trabelsi/",
-      "published": "2026-11-23T12:38:41Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:aa03f6117e06ce8b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des députés veulent des solutions urgentes aux crises",
-      "link": "https://africanmanager.com/des-deputes-demandent-des-solutions-urgentes-face-aux-crises-de-lassainissement-des-dechets-et-de-la-pollution-dans-les-regions/",
-      "published": "2026-11-23T12:23:41Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:624d0cebc137925c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Une attaque contre deux bateaux russes près de la Libye revendiquée par Kiev",
-      "link": "https://africanmanager.com/une-attaque-contre-deux-bateaux-russes-pres-de-la-libye-revendiquee-par-kiev/",
-      "published": "2026-11-23T12:19:12Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f36fea20a0fb5315",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Mise en vente du «palais volant» de Saddam Hussein, en Tunisie",
-      "link": "https://africanmanager.com/mise-en-vente-du-palais-volant-de-saddam-hussein-parmi-deux-boeing-747-immobilises-en-tunisie/",
-      "published": "2026-11-23T12:01:39Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
