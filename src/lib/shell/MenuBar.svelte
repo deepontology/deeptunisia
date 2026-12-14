@@ -49,14 +49,14 @@
 </script>
 
 <header class="menubar" data-tour="chrome">
-	<a class="brand" href="/" data-sveltekit-reload aria-label={t('brand.home')}>
+	<a class="brand" href="/" dir="ltr" data-sveltekit-reload aria-label={t('brand.home')}>
 		<span class="mark" aria-hidden="true">
-			<svg viewBox="0 0 64 64" width="20" height="20">
-				<circle cx="32" cy="32" r="28" fill="none" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="4.5" />
-				<circle cx="32" cy="32" r="10" fill="var(--accent)" />
+			<svg viewBox="0 0 64 64" width="18" height="18">
+				<circle cx="32" cy="32" r="24" fill="none" stroke="var(--bridge)" stroke-opacity="0.86" stroke-width="5" />
+				<circle cx="32" cy="32" r="9.5" fill="var(--bridge)" />
 			</svg>
 		</span>
-		<span class="word">Deep<b>Tunisia</b></span>
+		<span class="word">Deep <b>Tunisia</b></span>
 	</a>
 
 	<!-- Compact only: one button carries the view's name and opens every view.
@@ -211,15 +211,14 @@
 		*/
 		height: calc(var(--menubar-h) + var(--safe-t));
 		padding: var(--safe-t) calc(var(--s-5) + var(--safe-r)) 0 calc(var(--s-5) + var(--safe-l));
-		background: color-mix(in oklch, var(--surface-panel) 90%, transparent);
-		backdrop-filter: blur(18px) saturate(1.3);
+		background: var(--surface-sunken);
 		border-bottom: 1px solid var(--border-default);
 	}
 
 	.brand {
 		display: flex;
 		align-items: center;
-		gap: var(--s-4);
+		gap: var(--s-3);
 		border: none;
 		flex-shrink: 0;
 		/* Full-rail hit area: the wordmark is 20px of content in a 44-52px bar,
@@ -232,20 +231,24 @@
 	.mark {
 		display: grid;
 		place-items: center;
+		color: var(--text-primary);
 		transition: transform var(--dur-slow) var(--ease-spring);
 	}
 	.brand:hover .mark {
 		transform: scale(1.08);
 	}
 	.word {
-		font-size: var(--t-md);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		font-family: var(--font-display);
+		font-size: 13px;
+		font-weight: 500;
+		letter-spacing: 0.14em;
+		line-height: 1;
+		text-transform: uppercase;
 		color: var(--text-secondary);
 		white-space: nowrap;
 	}
 	.word b {
-		font-weight: 620;
+		font-weight: 800;
 		color: var(--text-primary);
 	}
 
@@ -256,11 +259,11 @@
 		display: grid;
 		grid-auto-flow: column;
 		grid-auto-columns: 1fr;
-		gap: 2px;
-		padding: 3px;
-		background: var(--surface-sunken);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-full);
+		gap: 0;
+		padding: 0;
+		background: transparent;
+		border: 0;
+		align-self: stretch;
 		isolation: isolate;
 	}
 	.bubbles a {
@@ -270,13 +273,15 @@
 		align-items: center;
 		justify-content: center;
 		gap: var(--s-3);
-		height: 28px;
-		padding: 0 var(--s-6);
-		font-size: var(--t-base);
+		height: 100%;
+		padding: 0 var(--s-5);
+		font-family: var(--font-mono);
+		font-size: var(--t-xs);
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
 		white-space: nowrap;
 		color: var(--text-muted);
 		border: none;
-		border-radius: var(--r-full);
 		transition: color var(--dur-fast) var(--ease-out);
 	}
 	.bubbles a:hover {
@@ -284,7 +289,7 @@
 	}
 	.bubbles a.on {
 		color: var(--text-primary);
-		font-weight: 560;
+		font-weight: 700;
 	}
 
 	/*
@@ -299,7 +304,7 @@
 		text-transform: uppercase;
 		line-height: 1;
 		padding: 2px 4px;
-		border-radius: var(--r-full);
+		border-radius: var(--r-xs);
 		border: 1px solid var(--border-default);
 		color: var(--text-faint);
 		background: var(--surface-sunken);
@@ -310,17 +315,14 @@
 	.pill {
 		position: absolute;
 		z-index: 0;
-		top: 3px;
-		bottom: 3px;
-		inset-inline-start: 3px;
+		bottom: 0;
+		height: 2px;
+		inset-inline-start: 0;
 		/* One slot per section, however many BUBBLES holds. */
-		width: calc((100% - 6px) / var(--n));
+		width: calc(100% / var(--n));
 		transform: translateX(calc(var(--i) * 100%));
-		background: var(--surface-overlay);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-full);
-		box-shadow: var(--elev-1);
-		transition: transform var(--dur-normal) var(--ease-spring);
+		background: var(--text-primary);
+		transition: transform var(--dur-normal) var(--ease-out);
 	}
 	:global([dir='rtl']) .pill {
 		transform: translateX(calc(var(--i) * -100%));
@@ -363,11 +365,12 @@
 		gap: var(--s-4);
 		height: 28px;
 		padding: 0 var(--s-4) 0 var(--s-5);
-		font-size: var(--t-sm);
+		font-family: var(--font-mono);
+		font-size: var(--t-xs);
 		color: var(--text-muted);
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-md);
+		border-radius: var(--r-sm);
 		transition:
 			border-color var(--dur-fast) var(--ease-out),
 			color var(--dur-fast) var(--ease-out);
@@ -459,6 +462,11 @@
 		border-radius: 50%;
 		background: var(--accent);
 		box-shadow: 0 0 0 1.5px var(--surface-panel);
+	}
+	:global(:root:not([data-custom-accent])[data-palette='eclipse']) .swatch,
+	:global(:root:not([data-custom-accent])[data-palette='paper']) .swatch,
+	:global(:root:not([data-custom-accent])[data-palette='daylight']) .swatch {
+		display: none;
 	}
 	:global([dir='rtl']) .swatch {
 		right: auto;

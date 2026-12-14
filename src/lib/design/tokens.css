@@ -289,12 +289,29 @@
 
 /* --- light --- */
 
-/* Paper — warm cream, soft borders. The system-light default. */
+/* Paper — warm archival newsprint, charcoal ink, crisp hairline rules. The system-light default. */
 [data-palette='paper'] {
-	--n-hue: 80;
-	--n-chroma: 1.5;
-	--n-0: oklch(98.6% 0.0045 85);
-	--n-25: oklch(96.8% 0.0055 85);
+	--n-hue: 78;
+	--n-chroma: 1.45;
+	--n-0: oklch(96.4% 0.008 84);
+	--n-25: oklch(94.2% 0.009 84);
+	--n-50: oklch(91.5% 0.01 84);
+
+	--text-primary: oklch(18% 0.006 75);
+	--text-secondary: oklch(34% 0.006 75);
+	--text-muted: oklch(46% 0.006 75);
+	--text-faint: oklch(56% 0.005 75);
+
+	--border-subtle: oklch(18% 0.006 75 / 0.11);
+	--border-default: oklch(18% 0.006 75 / 0.2);
+	--border-strong: oklch(18% 0.006 75 / 0.36);
+}
+[data-palette='paper']:not([data-custom-accent]) {
+	--accent: oklch(18% 0.006 75);
+	--accent-hover: oklch(28% 0.006 75);
+	--accent-muted: oklch(18% 0.006 75 / 0.1);
+	--accent-border: oklch(18% 0.006 75 / 0.34);
+	--accent-text: oklch(96.4% 0.008 84);
 }
 
 /* Porcelain — cool blue-white, airy. */
@@ -304,21 +321,29 @@
 	--n-0: oklch(99% 0.0035 250);
 }
 
-/* Daylight — near-pure white, near-black text, firm borders. High contrast. */
+/* Daylight — pure B&W editorial light: white paper, pitch ink, firm ink rules. */
 [data-palette='daylight'] {
 	--n-hue: 60;
-	--n-chroma: 0.35;
+	--n-chroma: 0;
 	--n-0: oklch(100% 0 0);
-	--n-25: oklch(99.2% 0.001 60);
+	--n-25: oklch(97.5% 0 0);
+	--n-50: oklch(94.5% 0 0);
 
-	--text-primary: var(--n-1000);
-	--text-secondary: var(--n-700);
-	--text-muted: var(--n-600);
-	--text-faint: var(--n-500);
+	--text-primary: oklch(0% 0 0);
+	--text-secondary: oklch(26% 0 0);
+	--text-muted: oklch(40% 0 0);
+	--text-faint: oklch(52% 0 0);
 
-	--border-subtle: oklch(0% 0 0 / 0.12);
-	--border-default: oklch(0% 0 0 / 0.22);
-	--border-strong: oklch(0% 0 0 / 0.34);
+	--border-subtle: oklch(0% 0 0 / 0.14);
+	--border-default: oklch(0% 0 0 / 0.26);
+	--border-strong: oklch(0% 0 0 / 0.48);
+}
+[data-palette='daylight']:not([data-custom-accent]) {
+	--accent: oklch(0% 0 0);
+	--accent-hover: oklch(22% 0 0);
+	--accent-muted: oklch(0% 0 0 / 0.1);
+	--accent-border: oklch(0% 0 0 / 0.4);
+	--accent-text: oklch(100% 0 0);
 }
 
 /* --- dark --- */
@@ -338,23 +363,31 @@
 	--n-chroma: 1.9;
 }
 
-/* Eclipse — true black under bright text, firm borders. High contrast, OLED. */
+/* Eclipse — full B&W editorial dark: true ink black under pure white type, crisp hairline rules. The system-dark default. */
 [data-palette='eclipse'] {
-	--n-hue: 260;
-	--n-chroma: 0.3;
-	--n-800: oklch(17% 0.004 260);
-	--n-850: oklch(13.5% 0.004 260);
-	--n-900: oklch(9% 0.004 260);
-	--n-950: oklch(5% 0.002 260);
+	--n-hue: 0;
+	--n-chroma: 0;
+	--n-800: oklch(21% 0 0);
+	--n-850: oklch(16.5% 0 0);
+	--n-900: oklch(14% 0 0);
+	--n-950: oklch(13% 0 0);
 	--n-1000: oklch(0% 0 0);
 
-	--text-primary: var(--n-25);
-	--text-secondary: var(--n-200);
-	--text-muted: var(--n-300);
+	--text-primary: oklch(98.5% 0 0);
+	--text-secondary: oklch(80% 0 0);
+	--text-muted: oklch(65% 0 0);
+	--text-faint: oklch(52% 0 0);
 
-	--border-subtle: oklch(100% 0 0 / 0.1);
-	--border-default: oklch(100% 0 0 / 0.17);
-	--border-strong: oklch(100% 0 0 / 0.26);
+	--border-subtle: oklch(100% 0 0 / 0.11);
+	--border-default: oklch(100% 0 0 / 0.2);
+	--border-strong: oklch(100% 0 0 / 0.36);
+}
+[data-palette='eclipse']:not([data-custom-accent]) {
+	--accent: oklch(98.5% 0 0);
+	--accent-hover: oklch(88% 0 0);
+	--accent-muted: oklch(100% 0 0 / 0.12);
+	--accent-border: oklch(100% 0 0 / 0.36);
+	--accent-text: oklch(8% 0 0);
 }
 
 /* ---------------------------------------------------------------------------
@@ -488,11 +521,14 @@
 
 :root {
 	--font-sans: 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
-	/* Reading prose. Libron ships no Arabic glyphs, so Arabic falls through to
-	   the Plex Arabic fallback in the same stack. */
-	--font-read: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
-	--font-serif: 'Newsreader', 'IBM Plex Serif', Georgia, serif;
-	--font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+	/* Editorial broadsheet face: OpenMono by Anomaly drives headings, reading
+	   surfaces, labels, chrome, and figures; Arabic falls through cleanly to
+	   IBM Plex Sans Arabic. Dense instrument canvases keep --font-sans where
+	   proportional packing prevents label clipping. */
+	--font-display: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-read: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-serif: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-mono: 'OpenMono', 'JetBrains Mono', ui-monospace, monospace;
 
 	/* Type scale, 1.2 ratio from 11px. Deliberately tight: this is an instrument
 	   panel, not a landing page. */
@@ -561,11 +597,11 @@
 	--s-11: 56px;
 	--s-12: 72px;
 
-	--r-xs: 3px;
-	--r-sm: 5px;
-	--r-md: 7px;
-	--r-lg: 10px;
-	--r-xl: 14px;
+	--r-xs: 2px;
+	--r-sm: 2px;
+	--r-md: 3px;
+	--r-lg: 4px;
+	--r-xl: 6px;
 	--r-full: 999px;
 
 	/* Motion. One easing per intent, so timing feels like one system.
@@ -583,8 +619,8 @@
 
 	/* OS chrome dimensions. Referenced by the shell layout AND by view components
 	   that need to reserve space, so they can never drift apart. */
-	--menubar-h: 44px;
-	--subnav-h: 38px;
+	--menubar-h: 42px;
+	--subnav-h: 34px;
 	/* The top inset is part of the chrome, because app.html opts into
 	   viewport-fit=cover: under a notch the menubar draws beneath the status
 	   bar and must add --safe-t itself. Views reserve --chrome-h and would
@@ -599,7 +635,7 @@
 	   the whole phone chrome budget at rest. */
 	--pill-h: 44px;
 	/* Vertical Chronicle (phone): width of the year spine. */
-	--cv-spine-w: 48px;
+	--cv-spine-w: 58px;
 	/* Vertical Chronicle: narrowest a post column may be. */
 	--cv-col-min: 96px;
 	/* Vertical Chronicle: height of the sticky column header. */
@@ -698,13 +734,12 @@
 
 /* ---------------------------------------------------------------------------
    Research type. The research pages (the programme, each study, the
-   questionnaire) set their reading text in Libron. Mono stays mono: numbers,
-   labels and the ruler keep JetBrains Mono, which is what makes them read as
-   instruments. Arabic has no Libron glyphs and falls through to IBM Plex
+   questionnaire) set their reading text in OpenMono to match the broadsheet
+   editorial system and The Fiscal Machine. Arabic falls through to IBM Plex
    Sans Arabic, as it does everywhere else.
    --------------------------------------------------------------------------- */
 .research-type {
-	--font-sans: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
-	--font-serif: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
+	--font-sans: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-serif: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
 	font-family: var(--font-sans);
 }

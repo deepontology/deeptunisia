@@ -459,8 +459,8 @@ ok(
 		/\.gl-title\s*\{[^}]*font-size:\s*11px/.test(EVENTS_TIMELINE)
 );
 ok(
-	'the events page opens on a readable window, not the full range',
-	EVENTS_VIEW.includes('export const DEFAULT_LENS = 2021') &&
+	'the events page opens on the full recorded span up to today',
+	EVENTS_VIEW.includes('export const DEFAULT_LENS = FIRST_YEAR') &&
 		EVENTS_VIEW.includes('lens = $state(DEFAULT_LENS)') &&
 		EVENTS_TIMELINE.includes('axis.setDomain(lensStart(view.lens), CUTOFF)')
 );

@@ -305,13 +305,14 @@
 	.cv-tick-line {
 		position: absolute;
 		inset-inline-end: 0;
-		width: 1px;
-		height: 4px;
+		width: 4px;
+		height: 1px;
 		background: var(--border-subtle);
 		transform: translateY(-50%);
 	}
 	.cv-tick.major .cv-tick-line {
-		height: 7px;
+		width: 7px;
+		height: 1px;
 		background: var(--border-strong);
 	}
 

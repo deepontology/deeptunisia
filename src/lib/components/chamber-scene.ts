@@ -83,7 +83,12 @@ export function createChamber(
 		describedby?: string;
 	}
 ) {
-	const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
+	let renderer: THREE.WebGLRenderer;
+	try {
+		renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+	} catch {
+		renderer = new THREE.WebGLRenderer({ alpha: true });
+	}
 	renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 	renderer.outputColorSpace = THREE.SRGBColorSpace;
 	host.appendChild(renderer.domElement);

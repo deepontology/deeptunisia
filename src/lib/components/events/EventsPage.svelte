@@ -209,8 +209,8 @@
 	.toolbar {
 		display: flex;
 		align-items: center;
-		gap: var(--s-6);
-		padding: var(--s-4) var(--s-6);
+		gap: var(--s-5);
+		padding: var(--s-2) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
 		flex-wrap: wrap;
 	}
@@ -218,7 +218,7 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-2);
-		padding: var(--s-3) var(--s-6);
+		padding: var(--s-2) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
 		overflow-x: auto;
 		scrollbar-width: none;

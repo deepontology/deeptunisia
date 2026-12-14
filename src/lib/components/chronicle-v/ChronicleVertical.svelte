@@ -93,7 +93,7 @@
 	import TenureList from '$lib/components/chronicle-v/TenureList.svelte';
 
 	/** The reading line rides this far into the scroller's height. */
-	const LINE_AT = 0.4;
+	const LINE_AT = 0.72;
 
 	/**
 	 * The domain: the first era to the dataset's own horizon. Both ends come from
@@ -235,9 +235,8 @@
 			return;
 		}
 		if (!centred) {
-			// Open with the reading line on the shared date rather than at the top of
-			// the canvas, so this view starts in agreement with the rest of the app.
-			stripEl.scrollTop = Math.max(0, vscale.y(app.t) - stripEl.clientHeight * LINE_AT);
+			// Initial scroll positioning is owned by ReadingLine's ResizeObserver
+			// so mount never triggers a scroll-echo poke of the transient date chip.
 			centred = true;
 		}
 	});
@@ -516,7 +515,7 @@
 	.cv-line {
 		position: absolute;
 		inset-inline: 0;
-		top: 40%;
+		top: 72%;
 		z-index: var(--z-view);
 		pointer-events: none;
 	}

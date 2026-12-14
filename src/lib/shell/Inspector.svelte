@@ -448,9 +448,8 @@
 		position: relative;
 		flex-shrink: 0;
 		width: var(--inspector-w);
-		border-inline-start: 1px solid var(--border-default);
+		border-inline-start: 1px solid var(--border-strong);
 		background: var(--surface-panel);
-		box-shadow: var(--elev-2);
 		display: flex;
 		min-height: 0;
 		animation: dock-in var(--dur-normal) var(--ease-out);

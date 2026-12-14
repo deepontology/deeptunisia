@@ -12,7 +12,7 @@ This document is binding. New interface work follows it. Work that cannot follow
 
 Used by the landing page, `/research`, `/guide`, `/methodology`, `/about` and the media investigations.
 
-- Set in Libron, the reading face, at a measure of 60 to 72 characters.
+- Set in OpenMono (Anomaly's open-source Iosevka build; Arabic falls through to IBM Plex Sans Arabic) at a measure of 60 to 68 characters.
 - Sections are numbered and titled in the same order everywhere: `01 / THE INDEX`.
 - Artwork appears as plates with `FIG.` captions. A plate is ink in both themes.
 - On wide screens a scroll ruler runs beside the prose.
@@ -41,7 +41,7 @@ Colour, rules, the accent, spacing, the basis language and the state language. A
 
 These are the rules. Everything below is how they are carried out.
 
-1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about` and the media investigations. It uses Libron text, a 60 to 72 character measure, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and a scroll ruler on wide screens. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It is dense, sans and mono, with the tight tokens. Both share colours, rules, the accent, spacing and the basis language.
+1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon` and the media investigations. It uses OpenMono, a 60 to 68 character measure, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
 2. **Paper first.** Surfaces are paper in light and ink in dark. Artwork plates are always ink.
 3. **One accent.** There is exactly one accent, the reader-owned accent in `tokens.css`. Era colours and layer colours are data colours, not chrome, and they do not follow the reader's choice.
 4. **Words over codes.** Every label is a word a newcomer understands. An abbreviation appears only next to the full word it shortens.

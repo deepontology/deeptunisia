@@ -1,6 +1,8 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount, type Component } from 'svelte';
+	import { browser } from '$app/environment';
+	import { replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { app } from '$lib/state.svelte';
 	import { initTheme, theme } from '$lib/design/theme.svelte';
@@ -30,7 +32,31 @@
 		void import('$lib/components/SearchPalette.svelte').then((m) => (Palette = m.default));
 	});
 
-	onMount(() => initTheme());
+	onMount(() => {
+		const teardown = initTheme();
+		if (browser) {
+			const params = new URLSearchParams(location.search);
+			const q = params.get('q')?.trim();
+			const year = Number(params.get('year'));
+			if (Number.isFinite(year) && year >= 1956 && year <= 2026) {
+				app.setDate(Date.UTC(year, 0, 14));
+			}
+			if (q) {
+				app.searchQuery = q;
+				app.searchOpen = true;
+				requestAnimationFrame(() => {
+					try {
+						const u = new URL(location.href);
+						u.searchParams.delete('q');
+						replaceState(u, page.state);
+					} catch {
+						/* router not yet ready; query already consumed */
+					}
+				});
+			}
+		}
+		return teardown;
+	});
 
 	// Remember where each section was left, so crossing between Graph and Agora and
 	// back returns the reader to the view they were reading. See nav.svelte.ts.

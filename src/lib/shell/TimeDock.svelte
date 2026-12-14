@@ -501,6 +501,8 @@
 			<div
 				class="playhead"
 				class:dragging
+				class:at-start={head.current < 4}
+				class:at-end={head.current > 96}
 				style:left="{head.current}%"
 				role="slider"
 				tabindex="0"
@@ -565,7 +567,7 @@
 					<span class="meta">
 						{#if currentEra}
 							<i class="era-dot" style:background={currentEra.accent}></i>
-							<span class="era">{currentEra.label_en}</span>
+							<span class="era">{nameOf(currentEra)}</span>
 						{/if}
 						<span class="sep">·</span>
 						<!--
@@ -670,15 +672,8 @@
 		*/
 		height: var(--dock-h);
 		box-sizing: border-box;
-		background: color-mix(in oklch, var(--surface-panel) 92%, transparent);
-		backdrop-filter: blur(18px) saturate(1.3);
-		border-top: 1px solid var(--border-default);
-		box-shadow: 0 -1px 0 var(--border-subtle), var(--elev-3);
-		/*
-		   The dock is layered ABOVE the companion sheet. On a phone a card being
-		   dragged down slides under the dock instead of over it; the chrome stays
-		   put and the card reads as tucked away.
-		*/
+		background: var(--surface-panel);
+		border-top: 1px solid var(--border-strong);
 		z-index: var(--z-dock);
 	}
 
@@ -715,9 +710,10 @@
 		min-width: 172px;
 	}
 	.date {
+		font-family: var(--font-display);
 		font-size: var(--t-md);
-		font-weight: 520;
-		letter-spacing: var(--track-tight);
+		font-weight: 600;
+		letter-spacing: -0.02em;
 		font-variant-numeric: tabular-nums;
 	}
 	.meta {
@@ -1104,6 +1100,16 @@
 		padding: 0 4px;
 		border-radius: var(--r-xs);
 		pointer-events: none;
+		white-space: nowrap;
+	}
+	.playhead.at-end .head-year {
+		left: auto;
+		right: 0;
+		transform: none;
+	}
+	.playhead.at-start .head-year {
+		left: 0;
+		transform: none;
 	}
 
 	/* --- the collapsed filter control, phones only --- */

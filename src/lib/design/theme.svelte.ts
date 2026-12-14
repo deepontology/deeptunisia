@@ -53,7 +53,7 @@ export const THEMES: ThemeDef[] = [
 /** What `system` means while the OS prefers light. */
 export const DEFAULT_LIGHT_THEME: ThemeId = 'paper';
 /** What `system` means while the OS prefers dark. */
-export const DEFAULT_DARK_THEME: ThemeId = 'midnight';
+export const DEFAULT_DARK_THEME: ThemeId = 'eclipse';
 
 function isThemeId(v: string | null | undefined): v is ThemeId {
 	return (
@@ -180,7 +180,7 @@ class ThemeState {
 	setAccent(hue: number) {
 		const h = ((Math.round(hue) % 360) + 360) % 360;
 		this.accent = h;
-		applyAccent(h);
+		applyAccent(h, h !== DEFAULT_ACCENT);
 		if (typeof localStorage !== 'undefined') {
 			if (h === DEFAULT_ACCENT) localStorage.removeItem(ACCENT_KEY);
 			else localStorage.setItem(ACCENT_KEY, String(h));
@@ -190,19 +190,21 @@ class ThemeState {
 
 export const theme = new ThemeState();
 
-function applyAccent(hue: number) {
+function applyAccent(hue: number, custom = false) {
 	if (typeof document === 'undefined') return;
 	document.documentElement.style.setProperty('--accent-hue', String(hue));
+	if (custom) document.documentElement.dataset.customAccent = '1';
+	else delete document.documentElement.dataset.customAccent;
 }
 
 /** The page background of each theme, for the browser bar. Mirror of `bars` in app.html. */
 const THEME_COLOR: Record<ThemeId, string> = {
-	paper: '#fcfaf7',
+	paper: '#f5f2eb',
 	porcelain: '#fafcfe',
 	daylight: '#ffffff',
 	midnight: '#05080c',
 	ember: '#0b0503',
-	eclipse: '#000000'
+	eclipse: '#080808'
 };
 
 /**
@@ -283,9 +285,11 @@ export function initTheme(): () => void {
 	};
 	mq.addEventListener('change', onChange);
 
-	const accent = Number(localStorage.getItem(ACCENT_KEY));
-	if (Number.isFinite(accent) && accent > 0) theme.accent = accent;
-	applyAccent(theme.accent);
+	const rawAccent = localStorage.getItem(ACCENT_KEY);
+	const accent = Number(rawAccent);
+	const hasCustom = rawAccent !== null && Number.isFinite(accent) && accent > 0;
+	if (hasCustom) theme.accent = accent;
+	applyAccent(theme.accent, hasCustom);
 
 	restoreLocale();
 

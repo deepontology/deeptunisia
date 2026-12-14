@@ -146,6 +146,7 @@ export function navigableAxis(node: HTMLElement, params: AxisGestureParams) {
 
 	const pointers = new Map<number, number>();
 	let dragging = false;
+	let pinched = false;
 	let moved = 0;
 	let lastX = 0;
 	let lastT = 0;
@@ -223,6 +224,7 @@ export function navigableAxis(node: HTMLElement, params: AxisGestureParams) {
 
 		if (pointers.size === 1) {
 			dragging = true;
+			pinched = false;
 			moved = 0;
 			vx = 0;
 			lastX = localX(e.clientX);
@@ -231,6 +233,7 @@ export function navigableAxis(node: HTMLElement, params: AxisGestureParams) {
 			const [a, b] = [...pointers.values()];
 			pinch = Math.abs(a - b);
 			dragging = false;
+			pinched = true;
 			// Two fingers is unambiguously a gesture, never a tap, so capture is safe.
 			node.setPointerCapture?.(e.pointerId);
 			captured = true;
@@ -262,7 +265,10 @@ export function navigableAxis(node: HTMLElement, params: AxisGestureParams) {
 		vx = vx * 0.7 + (dx / dt) * 0.3;
 		lastX = x;
 		lastT = e.timeStamp;
-		if (moved > 3) axis.moving = true;
+		if (moved > 3) {
+			axis.moving = true;
+			window.getSelection?.()?.removeAllRanges?.();
+		}
 		if (!captured && moved > 4) {
 			node.setPointerCapture?.(e.pointerId);
 			captured = true;
@@ -283,19 +289,21 @@ export function navigableAxis(node: HTMLElement, params: AxisGestureParams) {
 		if (pointers.size < 2) pinch = 0;
 		if (pointers.size > 0) return;
 
-		if (dragging && moved > 6) {
-			// A drag that ends on a tenure bar would otherwise open that person.
+		if ((dragging && moved > 3) || pinched) {
+			// A drag or pinch that ends on a tenure bar would otherwise open that person.
 			const swallow = (ev: Event) => {
 				ev.stopPropagation();
 				ev.preventDefault();
 			};
-			node.addEventListener('click', swallow, { capture: true, once: true });
-			setTimeout(() => node.removeEventListener('click', swallow, { capture: true }), 350);
-			axis.startGlide(vx, width());
+			window.addEventListener('click', swallow, { capture: true, once: true });
+			setTimeout(() => window.removeEventListener('click', swallow, { capture: true }), 350);
+			if (dragging && moved > 3) axis.startGlide(vx, width());
+			else axis.moving = false;
 		} else {
 			axis.moving = false;
 		}
 		dragging = false;
+		pinched = false;
 	}
 
 	function onWheel(e: WheelEvent) {

@@ -57,7 +57,7 @@
 					<span class="half" data-theme="light" data-palette="paper">
 						<i></i><u></u>
 					</span>
-					<span class="half" data-theme="dark" data-palette="midnight">
+					<span class="half" data-theme="dark" data-palette="eclipse">
 						<i></i><u></u>
 					</span>
 				</span>

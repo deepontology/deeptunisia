@@ -13,11 +13,17 @@
 	let { data } = $props();
 	const investigation = $derived(data.investigation as unknown as InvestigationBundle);
 
+	/*
+	 * The JSON-LD is pinned to the English fields, matching inLanguage below:
+	 * rendered through localized() it differed between the server (default
+	 * locale) and a locale-switched client, and a changed {@html} block is a
+	 * hydration mismatch — the client value is discarded for the server's.
+	 */
 	const articleLd = $derived({
 		'@context': 'https://schema.org',
 		'@type': 'Article',
-		headline: localized(investigation.meta.title),
-		description: localized(investigation.meta.subtitle),
+		headline: investigation.meta.title.en,
+		description: investigation.meta.subtitle.en,
 		datePublished: investigation.meta.published,
 		inLanguage: 'en',
 		author: { '@type': 'Organization', name: 'DeepTunisia' },

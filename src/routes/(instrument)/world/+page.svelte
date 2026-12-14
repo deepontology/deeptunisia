@@ -304,9 +304,6 @@
 
 		{#if !world.inside}
 			<AboutView />
-			<div class="figures">
-				<WorldTotals family={world.family} />
-			</div>
 			<div class="modes">
 				{#if world.view === 'globe'}
 					<Segmented
@@ -334,6 +331,12 @@
 			</div>
 		{/if}
 	</div>
+
+	{#if !world.inside}
+		<div class="totals-bar">
+			<WorldTotals family={world.family} />
+		</div>
+	{/if}
 
 	<div class="stage" class:swapping>
 		{#if world.view === 'globe'}
@@ -386,7 +389,7 @@
 	.toolbar {
 		display: flex;
 		align-items: center;
-		gap: var(--s-6);
+		gap: var(--s-4);
 		padding: var(--s-4) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
 		flex-wrap: wrap;
@@ -405,7 +408,7 @@
 	.trail button,
 	.trail .here {
 		padding: var(--s-1) var(--s-2);
-		border-radius: var(--r-full);
+		border-radius: var(--r-sm);
 		color: inherit;
 		min-height: 28px;
 		display: inline-flex;
@@ -449,16 +452,17 @@
 	.context .muted {
 		color: var(--text-faint);
 	}
-	.figures {
-		flex: 1;
-		min-width: 0;
-		display: flex;
-		justify-content: flex-end;
-	}
 	.modes {
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
+		margin-inline-start: auto;
+	}
+	.totals-bar {
+		padding: var(--s-2) var(--s-6);
+		border-bottom: 1px solid var(--border-subtle);
+		background: var(--surface-base);
+		min-width: 0;
 	}
 
 	@media (max-width: 900px) {
@@ -478,13 +482,11 @@
 		.modes {
 			order: 2;
 			width: 100%;
+			margin-inline-start: 0;
 			justify-content: space-between;
 		}
-		.figures {
-			order: 3;
-			width: 100%;
-			flex-basis: 100%;
-			justify-content: flex-start;
+		.totals-bar {
+			padding: var(--s-2) var(--s-4);
 		}
 	}
 
@@ -510,9 +512,9 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
-		min-height: 38px;
+		min-height: 36px;
 		padding: var(--s-2) var(--s-4);
-		border-radius: 999px;
+		border-radius: var(--r-sm);
 		background: var(--accent);
 		color: var(--accent-text);
 		font-size: var(--t-sm);
@@ -538,9 +540,9 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
-		min-height: 34px;
+		min-height: 32px;
 		padding: var(--s-1) var(--s-3);
-		border-radius: 999px;
+		border-radius: var(--r-sm);
 		background: var(--surface-panel);
 		color: var(--text-secondary);
 		border: 1px solid var(--border-default);

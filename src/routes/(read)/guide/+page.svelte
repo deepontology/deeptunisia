@@ -230,10 +230,11 @@
 	.bases {
 		list-style: none;
 		margin: 0 0 var(--s-7);
-		padding: var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
+		padding: var(--s-5) 0;
+		border-top: 1px solid var(--border-strong);
+		border-bottom: 1px solid var(--border-default);
+		border-radius: 0;
+		background: transparent;
 		display: grid;
 		gap: var(--s-4);
 	}

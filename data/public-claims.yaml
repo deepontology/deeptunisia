@@ -170,7 +170,9 @@ claims:
       - path: landing/index.html
         locator: 'og:description" content="(\d+) people\.'
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.1"'
+        locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.1"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.1"'
     resolver: { source: stats, key: people }
     format: plain
     population: person records in the published graph
@@ -187,7 +189,9 @@ claims:
       - path: landing/index.html
         locator: 'people\. (\d+) offices held\.'
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.2"'
+        locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.2"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.2"'
       - path: landing/index.html
         locator: 'Drawn from (\d+) tenures'
       - path: landing/_strings.en.json
@@ -210,7 +214,9 @@ claims:
     claim: Institutions recorded in the published graph.
     surfaces:
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.3"'
+        locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.3"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.3"'
     resolver: { source: stats, key: institutions }
     format: plain
     population: institution records in the published graph
@@ -227,7 +233,9 @@ claims:
       - path: landing/index.html
         locator: '(\d+) relationships, each graded\.'
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.4"'
+        locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.4"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.4"'
     resolver: { source: stats, key: relationships }
     format: plain
     population: relationship records in the published graph
@@ -244,23 +252,9 @@ claims:
       - path: landing/index.html
         locator: '(\d+) sources\.'
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.5"'
+        locator: 'data-count="(\d+)">\d+</div><div class="fact-l" data-i18n="ledger\.5"'
       - path: landing/index.html
-        locator: 'The current library is (\d+) sources'
-      - path: landing/index.html
-        locator: 'of the (\d+) sources currently back'
-      - path: landing/_strings.en.json
-        locator: 'The current library is (\d+) sources'
-      - path: landing/_strings.en.json
-        locator: 'of the (\d+) sources currently back'
-      - path: landing/_strings.fr.json
-        locator: "compte aujourd'hui (\\d+) sources"
-      - path: landing/_strings.fr.json
-        locator: 'des (\d+) sources n.appuient'
-      - path: landing/_strings.ar.json
-        locator: 'تضم المكتبة اليوم (\d+) مصدراً'
-      - path: landing/_strings.ar.json
-        locator: 'من المصادر الـ(\d+) لا تسند'
+        locator: 'data-count="\d+">(\d+)</div><div class="fact-l" data-i18n="ledger\.5"'
     resolver: { source: stats, key: sources }
     format: plain
     population: sources defined in data/sources.yaml
@@ -286,15 +280,7 @@ claims:
   - id: sources-uncited
     kind: metric
     claim: Sources kept as staged reading and excluded from the published count.
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) of the \d+ sources currently back'
-      - path: landing/_strings.en.json
-        locator: '(\d+) of the \d+ sources currently back'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) des \d+ sources n.appuient'
-      - path: landing/_strings.ar.json
-        locator: 'و(\d+) من المصادر الـ\d+'
+    surfaces: []
     resolver: { source: stats, key: sourcesUncited }
     format: plain
     population: sources defined in data/sources.yaml that back no claim
@@ -309,7 +295,9 @@ claims:
     claim: Events recorded in the published graph.
     surfaces:
       - path: landing/index.html
-        locator: 'data-count="(\d+)">0</div><div class="micro k" data-i18n="ledger\.6"'
+        locator: 'data-count="(\d+)">\d+</div><div class="tot-k" data-i18n="ledger\.6"'
+      - path: landing/index.html
+        locator: 'data-count="\d+">(\d+)</div><div class="tot-k" data-i18n="ledger\.6"'
     resolver: { source: stats, key: events }
     format: plain
     population: event records in the published graph
@@ -501,15 +489,7 @@ claims:
   - id: source-tier-1
     kind: metric
     claim: Sources at tier 1 (decree or gazette entry).
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) at tier 1,'
-      - path: landing/_strings.en.json
-        locator: '(\d+) at tier 1,'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) au niveau 1'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) في المستوى 1'
+    surfaces: []
     resolver: { source: dataset, key: source-tier-1 }
     format: plain
     population: sources with tier=1
@@ -522,15 +502,7 @@ claims:
   - id: source-tier-2
     kind: metric
     claim: Sources at tier 2.
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) at tier 2,'
-      - path: landing/_strings.en.json
-        locator: '(\d+) at tier 2,'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) au niveau 2'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) في المستوى 2'
+    surfaces: []
     resolver: { source: dataset, key: source-tier-2 }
     format: plain
     population: sources with tier=2
@@ -543,15 +515,7 @@ claims:
   - id: source-tier-3
     kind: metric
     claim: Sources at tier 3.
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) at tier 3,'
-      - path: landing/_strings.en.json
-        locator: '(\d+) at tier 3,'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) au niveau 3'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) في المستوى 3'
+    surfaces: []
     resolver: { source: dataset, key: source-tier-3 }
     format: plain
     population: sources with tier=3
@@ -564,15 +528,7 @@ claims:
   - id: source-tier-4
     kind: metric
     claim: Sources at tier 4.
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) at tier 4,'
-      - path: landing/_strings.en.json
-        locator: '(\d+) at tier 4,'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) au niveau 4'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) في المستوى 4'
+    surfaces: []
     resolver: { source: dataset, key: source-tier-4 }
     format: plain
     population: sources with tier=4
@@ -585,15 +541,7 @@ claims:
   - id: source-tier-5
     kind: metric
     claim: Sources at tier 5.
-    surfaces:
-      - path: landing/index.html
-        locator: '(\d+) at tier 5\.'
-      - path: landing/_strings.en.json
-        locator: '(\d+) at tier 5\.'
-      - path: landing/_strings.fr.json
-        locator: '(\d+) au niveau 5'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) في المستوى 5'
+    surfaces: []
     resolver: { source: dataset, key: source-tier-5 }
     format: plain
     population: sources with tier=5
@@ -714,14 +662,6 @@ claims:
     surfaces:
       - path: landing/index.html
         locator: '<span class="v">(\d+) / \d+</span>'
-      - path: landing/index.html
-        locator: '[Aa]ll (\d+) review notes'
-      - path: landing/_strings.en.json
-        locator: '[Aa]ll (\d+) review notes'
-      - path: landing/_strings.fr.json
-        locator: 'Les (\d+) notes de relecture'
-      - path: landing/_strings.ar.json
-        locator: 'ملاحظات المراجعة الـ(\d+)'
     resolver: { source: review, key: editorial-notes }
     format: plain
     population: editorial review notes (not independent checks)
@@ -842,15 +782,7 @@ claims:
   - id: review-flag-unsubstantiated
     kind: metric
     claim: Records flagged unsubstantiated.
-    surfaces:
-      - path: landing/index.html
-        locator: 'the (\d+) unsubstantiated claims'
-      - path: landing/_strings.en.json
-        locator: 'the (\d+) unsubstantiated claims'
-      - path: landing/_strings.fr.json
-        locator: 'les (\d+) affirmations non étayées'
-      - path: landing/_strings.ar.json
-        locator: 'الـ(\d+) ادعاءً غير المُسنَد'
+    surfaces: []
     resolver: { source: review, key: flag-unsubstantiated }
     format: plain
     population: records flagged unsubstantiated (flags overlap)
@@ -863,15 +795,7 @@ claims:
   - id: review-flag-attributed
     kind: metric
     claim: Records that name who is making the claim.
-    surfaces:
-      - path: landing/index.html
-        locator: 'the (\d+) that name a source'
-      - path: landing/_strings.en.json
-        locator: 'the (\d+) that name a source'
-      - path: landing/_strings.fr.json
-        locator: 'les (\d+) qui citent une source'
-      - path: landing/_strings.ar.json
-        locator: 'و(\d+) يسمّون مصدراً'
+    surfaces: []
     resolver: { source: review, key: flag-attributed }
     format: plain
     population: records flagged attributed (flags overlap)
@@ -884,15 +808,7 @@ claims:
   - id: review-flag-inferred
     kind: metric
     claim: Records flagged inferred.
-    surfaces:
-      - path: landing/index.html
-        locator: 'the (\d+)\s+inferences'
-      - path: landing/_strings.en.json
-        locator: 'the (\d+) inferences'
-      - path: landing/_strings.fr.json
-        locator: 'les (\d+) inférences'
-      - path: landing/_strings.ar.json
-        locator: 'و(\d+) استنتاجاً'
+    surfaces: []
     resolver: { source: review, key: flag-inferred }
     format: plain
     population: records flagged inferred (flags overlap)
@@ -983,15 +899,7 @@ claims:
   - id: contested-about-people
     kind: metric
     claim: Recorded relationships about named people that rest on less than an official document.
-    surfaces:
-      - path: landing/index.html
-        locator: 'The (\d+) recorded relationships'
-      - path: landing/_strings.en.json
-        locator: 'The (\d+) recorded relationships'
-      - path: landing/_strings.fr.json
-        locator: 'Les (\d+) relations consignées'
-      - path: landing/_strings.ar.json
-        locator: '(\d+) علاقة مسجّلة'
+    surfaces: []
     resolver: { source: dataset, key: contested-about-people }
     format: plain
     population: relationships whose basis is reported, inferred or unsubstantiated and whose endpoints include at least one person
@@ -1087,23 +995,13 @@ claims:
     surfaces:
       - path: landing/index.html
         locator: '<b>human-translated entries</b> of ([\d,]+) translatable'
-      - path: landing/index.html
-        locator: 'done by people\. ([\d,]+) translatable'
       - path: landing/_strings.en.json
         locator: '<b>human-translated entries</b> of ([\d,]+) translatable'
-      - path: landing/_strings.en.json
-        locator: 'done by people\. ([\d,]+) translatable'
       - path: landing/_strings.fr.json
         locator: 'sur ([\d ]+) chaînes traduisibles'
         format: space
-      - path: landing/_strings.fr.json
-        locator: 'personnes\. ([\d ]+) chaînes traduisibles'
-        format: space
       - path: landing/_strings.ar.json
         locator: 'من أصل ([\d٬]+) سلسلة قابلة'
-        format: ar-comma
-      - path: landing/_strings.ar.json
-        locator: 'أشخاص\. ([\d٬]+) سلسلة قابلة'
         format: ar-comma
     resolver: { source: data-translation, key: fr-total }
     format: comma
@@ -1120,14 +1018,6 @@ claims:
     surfaces:
       - path: landing/index.html
         locator: '<span class="v">(\d+)</span>\s*<span class="d" data-i18n-html="limits\.9"'
-      - path: landing/index.html
-        locator: '(\d+) human-translated'
-      - path: landing/_strings.en.json
-        locator: '(\d+) human-translated'
-      - path: landing/_strings.fr.json
-        locator: 'dont (\d+) traduites par des humains'
-      - path: landing/_strings.ar.json
-        locator: 'منها (\d+) مترجمة بشرياً'
     resolver: { source: data-translation, key: fr-human }
     format: plain
     population: dataset prose strings with translated_by=human in French (Arabic human count is a separate population)

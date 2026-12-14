@@ -131,16 +131,27 @@
 	.page {
 		flex: 1;
 		overflow-y: auto;
-		padding: 32px 22px 90px;
+		padding: 36px 24px 96px;
+	}
+	.page-head,
+	.empty,
+	.legend,
+	.filters,
+	.entries,
+	.foot {
+		max-width: var(--measure);
+		margin-inline: auto;
+		width: 100%;
 	}
 	.page-head {
-		max-width: 76ch;
 		margin-block-end: var(--s-7);
 	}
 	h1 {
-		font-size: 30px;
+		font-size: var(--step-3);
 		margin: 4px 0 12px;
-		font-family: var(--font-serif);
+		font-family: var(--font-read);
+		font-weight: 700;
+		letter-spacing: -0.025em;
 	}
 	.lede {
 		margin: 0;
@@ -149,7 +160,6 @@
 		color: var(--text-secondary);
 	}
 	.empty {
-		max-width: 76ch;
 		padding: var(--s-5) var(--s-6);
 		border-inline-start: 2px solid var(--basis-inferred);
 		background: color-mix(in oklch, var(--basis-inferred) 6%, transparent);
@@ -161,7 +171,6 @@
 	.legend {
 		display: grid;
 		gap: var(--s-3);
-		max-width: 76ch;
 		margin-block-end: var(--s-6);
 	}
 	.leg {
@@ -219,9 +228,8 @@
 
 	.entries {
 		list-style: none;
-		margin: 0;
+		margin-block: 0;
 		padding: 0;
-		max-width: 900px;
 		display: grid;
 		gap: var(--s-5);
 	}

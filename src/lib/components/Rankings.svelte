@@ -6,7 +6,6 @@
 	import { nameOf } from '$lib/names.svelte';
 	import { format } from '$lib/i18n';
 	import Tooltip from '$lib/ui/Tooltip.svelte';
-	import { compact } from '$lib/design/media.svelte';
 	import { INDEX_KEYS, composite, computeIndices, type IndexKey } from '$lib/indices';
 	import { LAYER_COLOR, personById, roleById, type Layer } from '$lib/model';
 	import { indexMeta } from '$lib/t.svelte';
@@ -158,14 +157,10 @@
 	{/if}
 
 	<!--
-		What the six columns measure.
-
-		Open on a wide screen, where the cards sit in one row and are the explanation
-		you read before the table. Folded on a phone, where the same grid collapses to a
-		single column and pushes the ranking itself — the thing the page is for — some
-		450px below the fold.
+		What the six columns measure: collapsed by default so the ranking table sits
+		immediately at the top of the viewport on every screen size.
 	-->
-	<details class="legend-wrap" open={!compact.current}>
+	<details class="legend-wrap">
 		<summary>{t('rankings.what')}</summary>
 		<div class="legend">
 			{#each INDEX_KEYS as key (key)}
@@ -403,7 +398,7 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		padding: var(--s-4) var(--s-6);
+		padding: var(--s-2) var(--s-6);
 		font-family: var(--font-mono);
 		font-size: var(--t-2xs);
 		letter-spacing: var(--track-caps);
@@ -500,7 +495,15 @@
 	th.num,
 	td.num {
 		text-align: end;
-		width: 92px;
+		width: 96px;
+	}
+	th.num :global(.tt-anchor) {
+		display: flex;
+		justify-content: flex-end;
+	}
+	th.num :global(button) {
+		padding-inline: 0;
+		justify-content: flex-end;
 	}
 	th.rank,
 	td.rank {
@@ -552,17 +555,17 @@
 	.bar {
 		position: absolute;
 		left: 10px;
-		right: 34px;
+		right: 10px;
 		bottom: 3px;
 		height: 2.5px;
-		border-radius: 2px;
+		border-radius: 1px;
 		background: linear-gradient(
-			to right,
+			to left,
 			var(--c) 0,
 			var(--c) var(--v),
 			color-mix(in srgb, var(--text-primary) 8%, transparent) var(--v)
 		);
-		opacity: 0.75;
+		opacity: 0.78;
 	}
 	.bar.strong {
 		height: 3.5px;
@@ -607,11 +610,12 @@
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: var(--s-2) var(--s-3);
-		border: 1px solid color-mix(in oklch, var(--basis-inferred) 35%, transparent);
-		background: color-mix(in oklch, var(--basis-inferred) 7%, transparent);
-		border-radius: var(--r-md);
-		padding: var(--s-3) var(--s-4);
-		margin: var(--s-3) 0;
+		border: 1px solid var(--border-default);
+		border-inline-start: 2px solid var(--basis-inferred);
+		background: transparent;
+		border-radius: var(--r-sm);
+		padding: var(--s-3) var(--s-5);
+		margin: var(--s-3) var(--s-6);
 		font-size: var(--t-xs);
 		line-height: 1.5;
 	}

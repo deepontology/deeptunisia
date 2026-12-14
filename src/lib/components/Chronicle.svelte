@@ -91,6 +91,7 @@
 	});
 
 	const domain = $derived<[number, number]>([axis.d0, axis.d1]);
+	const rtl = $derived(app.locale === 'ar');
 
 	/** Must match the `.era-label` rule below, or the fit test lies about the render. */
 	const ERA_LABEL_TYPE = {
@@ -98,6 +99,13 @@
 		family: 'JetBrains Mono, monospace',
 		tracking: 0.1,
 		uppercase: true
+	};
+
+	/** Must match `.bar-label` (10px Inter 500) so in-bar names never overflow onto hatches. */
+	const BAR_LABEL_TYPE = {
+		size: 10,
+		family: 'Inter, system-ui, -apple-system, sans-serif',
+		weight: 500
 	};
 
 	/** Must match `.row-label` (11px Inter) so the truncation decision is honest. */
@@ -184,7 +192,7 @@
 	 * gates the measurement so very long titles are shortened early.
 	 */
 	function gutterLabel(title: string): string {
-		const avail = GUTTER - 30;
+		const avail = GUTTER - 36;
 		if (avail <= 24) return title;
 		// Fast path for narrow gutters: long titles are guaranteed to clip.
 		if (GUTTER < 200 && title.length > 32) {
@@ -715,6 +723,40 @@
 		};
 	}
 
+	/**
+	 * Pick a bar's in-bar name strictly within its unobstructed visible width so
+	 * labels never clip against an overlapping subsequent tenure or chop Arabic
+	 * compound names (e.g. "عبد الرزاق كافي").
+	 */
+	function barLabelInfo(pos: Position, rowPos: Position[], b: Bar): { text: string; x: number; isAr: boolean } | null {
+		let rightBound = Math.min(plotW, b.coreX + b.coreW);
+		for (const other of rowPos) {
+			if (other.id === pos.id) continue;
+			const ox = x(other.interval.startLatest);
+			if (ox > b.coreX + 1 && ox < rightBound) rightBound = ox - 2;
+		}
+		const leftBound = Math.max(0, b.coreX);
+		const freeW = rightBound - leftBound;
+		if (freeW <= 54) return null;
+		const full = nameOf(personById.get(pos.holder));
+		if (!full) return null;
+		const isAr = /[\u0600-\u06FF]/.test(full);
+		let text: string | null = null;
+		if (fits(full, freeW - 14, BAR_LABEL_TYPE)) {
+			text = full;
+		} else if (!isAr) {
+			const parts = full.split(' ');
+			const short = parts.length > 2 ? parts.slice(-2).join(' ') : full;
+			if (short !== full && fits(short, freeW - 14, BAR_LABEL_TYPE)) text = short;
+		}
+		if (!text) return null;
+		return {
+			text,
+			x: isAr ? rightBound - 6 : leftBound + 6,
+			isAr
+		};
+	}
+
 	function isFocused(pos: Position) {
 		return app.selected === pos.holder || app.hovered === pos.holder;
 	}
@@ -832,6 +874,84 @@
 			class:moving={axis.moving}
 			class:focusing={anyFocus && focusRoles === null}
 		>
+			<!-- Sticky timeline header: stays pinned while scrolling vertically through office rows. -->
+			<svg
+				class="axis-sticky"
+				{width}
+				height={PAD_T}
+				style:margin-bottom="{-PAD_T}px"
+				role="presentation"
+			>
+				<defs>
+					<clipPath id="axis-clip-local">
+						<rect x="0" y="0" width={plotW} height={PAD_T} />
+					</clipPath>
+				</defs>
+				<rect x="0" y="0" width={width} height={PAD_T} class="axis-sticky-bg" />
+				<g clip-path="url(#axis-clip-local)" transform="translate({GUTTER},0)">
+					{#each ds.eras as era (era.id)}
+						{@const ex = x(era.interval.startEarliest)}
+						{@const ew = x(era.interval.endLatest ?? CUTOFF) - ex}
+						<rect
+							{...{ x: ex, width: Math.max(0, ew) }}
+							y="0"
+							height={PAD_T}
+							class="era-band-bg"
+							fill={era.accent}
+							opacity="0.022"
+						/>
+						{#if fits(nameOf(era), ew, ERA_LABEL_TYPE)}
+							<text
+								x={ex + 6}
+								y="13"
+								class="era-label"
+								text-anchor={rtl ? 'end' : 'start'}
+								direction={rtl ? 'rtl' : 'ltr'}
+								fill={`color-mix(in srgb, ${era.accent} 42%, var(--text-primary))`}
+							>
+								{nameOf(era)}
+							</text>
+						{/if}
+					{/each}
+					{#each axisTicks as tk (tk.t)}
+						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T - 8} y2={PAD_T} class="grid" />
+						<text x={x(tk.t) + 4} y={PAD_T - 4} direction="ltr" text-anchor="start" class="tick-label" class:major={tk.major}>
+							{tk.label}
+						</text>
+					{/each}
+					{#each ruptures as ev (ev.id)}
+						{@const rx = x(ev.interval.startEarliest)}
+						<line x1={rx} x2={rx} y1={PAD_T - 10} y2={PAD_T} class="rupture-line" />
+					{/each}
+					{#if headInDomain}
+						<g class="axis-head" transform="translate({headX},0)">
+							<rect class="axis-tag-bg" x="-31" y="1" width="62" height="13" rx="3" />
+							<text class="axis-tag" x="0" y="10.5" text-anchor="middle">{axisDateLabel}</text>
+							<path class="axis-grip" d="M -5 {PAD_T - 12} h 10 l -5 10 z" />
+						</g>
+					{/if}
+					<!-- svelte-ignore a11y_no_static_element_interactions -->
+					<rect
+						class="axis-scrub"
+						data-no-pan
+						data-cursor="scrub"
+						data-cursor-hint="drag to scrub"
+						x="0"
+						y="0"
+						width={plotW}
+						height={PAD_T}
+						onpointerdown={onAxisDown}
+						onpointermove={onAxisMove}
+						onpointerup={onAxisUp}
+						onpointercancel={onAxisUp}
+						onlostpointercapture={onAxisUp}
+					/>
+				</g>
+				<rect x="0" y="0" width={GUTTER} height={PAD_T} class="gutter-mask" />
+				<line x1={GUTTER} x2={GUTTER} y1="0" y2={PAD_T} class="gutter-edge" />
+				<line x1="0" x2={width} y1={PAD_T - 0.5} y2={PAD_T - 0.5} class="axis-sticky-rule" />
+			</svg>
+
 			<svg {width} height={layout.height} role="presentation">
 				<defs>
 					<!-- Uncertainty hatch: used for every fuzzy date edge in the chart, so
@@ -868,69 +988,27 @@
 						{@const ew = x(era.interval.endLatest ?? CUTOFF) - ex}
 						<rect
 							{...{ x: ex, width: Math.max(0, ew) }}
-							y="0"
-							height={layout.height}
+							y={PAD_T}
+							height={Math.max(0, layout.height - PAD_T)}
+							class="era-band-bg"
 							fill={era.accent}
-							opacity="0.045"
+							opacity="0.018"
 						/>
-						<!--
-							Named only when the band is wide enough to hold the name.
-
-							SVG text cannot ellipsise, so at the default zoom seven era labels
-							were drawn overlapping one another into an unreadable smear across
-							the top of the chart. Suppressing the ones that do not fit is the
-							only honest option here: the era stays identifiable from the band's
-							tint and from the era chips in the toolbar, and zooming in brings
-							the name back the moment there is room for it.
-
-							Measured rather than estimated — the metrics below must match the
-							.era-label rule. See src/lib/viz/measure.ts.
-						-->
-					{#if fits(nameOf(era), ew, ERA_LABEL_TYPE)}
-							<text
-								x={ex + 6}
-								y="13"
-								class="era-label"
-								fill={`color-mix(in srgb, ${era.accent} 42%, var(--text-primary))`}
-							>
-								{nameOf(era)}
-							</text>
-						{/if}
 					{/each}
 				</g>
 
-				<!-- Time axis. The ticks adapt to the zoom (decade → month → week),
-				     and the strip is a scrub surface: drag it to move the playhead. -->
+				<!-- Vertical time grid lines -->
 				<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
 					{#each axisTicks as tk (tk.t)}
-						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T - 8} y2={layout.height} class="grid" />
-						<text x={x(tk.t) + 4} y={PAD_T - 4} class="tick-label" class:major={tk.major}>
-							{tk.label}
-						</text>
+						<line x1={x(tk.t)} x2={x(tk.t)} y1={PAD_T} y2={layout.height} class="grid" />
 					{/each}
-					<!-- svelte-ignore a11y_no_static_element_interactions -->
-					<rect
-						class="axis-scrub"
-						data-no-pan
-						data-cursor="scrub"
-						data-cursor-hint="drag to scrub"
-						x="0"
-						y="0"
-						width={plotW}
-						height={PAD_T - 2}
-						onpointerdown={onAxisDown}
-						onpointermove={onAxisMove}
-						onpointerup={onAxisUp}
-						onpointercancel={onAxisUp}
-						onlostpointercapture={onAxisUp}
-					/>
 				</g>
 
 				<!-- Ruptures: vertical lines across every row -->
 				<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
 					{#each ruptures as ev (ev.id)}
 						{@const rx = x(ev.interval.startEarliest)}
-						<line x1={rx} x2={rx} y1={PAD_T - 10} y2={layout.height} class="rupture-line" />
+						<line x1={rx} x2={rx} y1={PAD_T} y2={layout.height} class="rupture-line" />
 					{/each}
 				</g>
 
@@ -968,6 +1046,7 @@
 					{#if it.kind === 'mark'}
 						{@const e = it.event}
 						{@const isSel = eventSelected?.id === e.id}
+						{@const mx = Math.max(6, Math.min(plotW - 6, it.x))}
 						{@const w = Math.max(0, x(e.interval.endLatest ?? e.interval.endEarliest ?? e.interval.startEarliest) - it.x)}
 						<g
 							class="ev-mark"
@@ -985,11 +1064,11 @@
 							<title>{formatDate(e.interval.startEarliest, 'day')} — {eventTitle(e)}</title>
 							{#if e.rupture}
 								<rect
-									x={it.x - 4.5}
+									x={mx - 4.5}
 									y={POINT_MID - 4.5}
 									width="9"
 									height="9"
-									transform="rotate(45 {it.x} {POINT_MID})"
+									transform="rotate(45 {mx} {POINT_MID})"
 									class="ev-diamond"
 									class:sel={isSel}
 								/>
@@ -1006,7 +1085,7 @@
 								/>
 							{:else}
 								<circle
-									cx={it.x}
+									cx={mx}
 									cy={POINT_MID}
 									r={isSel ? 5 : 3.5}
 									class="ev-dot"
@@ -1029,6 +1108,7 @@
 					{:else if it.kind === 'cluster'}
 						{@const membersSel = it.members.some((m) => m.id === eventSelected?.id)}
 						{@const w = Math.max(18, Math.min(36, 14 + String(it.members.length).length * 7))}
+						{@const cx = Math.max(w / 2 + 6, Math.min(plotW - w / 2 - 8, it.x))}
 						<g
 							class="ev-mark"
 							data-cluster
@@ -1045,7 +1125,7 @@
 						>
 							<title>{tf('chronicle.vertical.spine.cluster', { n: it.members.length, range: clusterRange(it.members) })}</title>
 							<rect
-								x={it.x - w / 2}
+								x={cx - w / 2}
 								y={POINT_MID - 8}
 								width={w}
 								height="16"
@@ -1053,7 +1133,7 @@
 								class="ev-cluster"
 								class:sel={membersSel}
 							/>
-							<text x={it.x} y={POINT_MID + 3.5} class="ev-cluster-count">{it.members.length}</text>
+							<text x={cx} y={POINT_MID + 3.5} class="ev-cluster-count">{it.members.length}</text>
 						</g>
 					{:else}
 						{@const e = it.event}
@@ -1095,6 +1175,7 @@
 							<rect x="0" y="0" width={width} height={GROUP_H} class="group-bg" />
 						</g>
 					{:else}
+						{@const rowPositions = visiblePositions(item, app.basisFloor)}
 						{@const focusedRow = item.positions.some(isFocused)}
 						{@const tiedRow = !focusedRow && (item.positions.some(isConnected) || (focusRoles?.has(item.roleId) ?? false))}
 						<!-- Stagger keyed to vertical position so the chart assembles top-down.
@@ -1113,8 +1194,9 @@
 
 							<g clip-path="url(#plot-clip)">
 								<g transform="translate({GUTTER},0)">
-									{#each visiblePositions(item, app.basisFloor) as pos (pos.id)}
+									{#each rowPositions as pos (pos.id)}
 										{@const b = barGeometry(pos)}
+										{@const lbl = barLabelInfo(pos, rowPositions, b)}
 										{@const act = activity(pos.interval, app.t)}
 										{@const focus = isFocused(pos)}
 										{@const tied = !focus && isConnected(pos)}
@@ -1174,18 +1256,17 @@
 													class="fuzz"
 												/>
 											{/if}
-											<!-- Documented core -->
+											<!-- Documented core: crisp architectural slab with hairline layer frame -->
 											<rect
 												x={b.coreX}
 												y="5"
 												width={b.coreW}
 												height={ROW_H - 10}
-												rx="2"
-												fill="currentColor"
-												fill-opacity={pos.confidence === 'A' ? 0.92 : pos.confidence === 'B' ? 0.7 : 0.45}
+												rx="1.5"
+												class="bar-core c-{pos.confidence}"
 												stroke="currentColor"
-												stroke-opacity={act === 2 ? 1 : 0.35}
-												stroke-width={act === 2 ? 1.4 : 0.8}
+												stroke-opacity={act === 2 ? 0.92 : 0.58}
+												stroke-width={act === 2 ? 1.3 : 0.9}
 												stroke-dasharray={DASH[pos.basis as Basis]}
 											/>
 											{#if pos.acting}
@@ -1210,10 +1291,15 @@
 													class="fuzz"
 												/>
 											{/if}
-											<!-- Name label, only when the bar is wide enough to hold it -->
-											{#if b.coreW > 54}
-												<text x={b.coreX + 6} y={ROW_H / 2 + 3.5} class="bar-label">
-													{nameOf(personById.get(pos.holder)).split(' ').slice(-2).join(' ')}
+											<!-- Name label, measured against unobstructed bar width so it never clips or chops compound names -->
+											{#if lbl}
+												<text
+													x={lbl.x}
+													y={ROW_H / 2 + 3.5}
+													direction={lbl.isAr ? 'rtl' : 'ltr'}
+													class="bar-label"
+												>
+													{lbl.text}
 												</text>
 											{/if}
 										</g>
@@ -1232,15 +1318,15 @@
 				     the slim lane only: no second events view lives here. -->
 				<a class="lane-head" href="/events" data-no-pan aria-label={t('chronicle.allEvents')}>
 					<title>{t('chronicle.allEvents')}</title>
-					<rect x="4" y={LANE_TOP + 4} width={GUTTER - 10} height="30" rx="6" class="lane-head-bg" />
-					<text x="13" y={LANE_TOP + 23} class="lane-head-label">{t('timeline.lane.event')}</text>
-					<text x={GUTTER - 18} y={LANE_TOP + 23} class="lane-head-count" text-anchor="end">{laneEvents.length}</text>
+					<rect x="4" y={LANE_TOP + 4} width={GUTTER - 10} height="30" rx="2" class="lane-head-bg" />
+					<text x={rtl ? GUTTER - 14 : 13} y={LANE_TOP + 23} class="lane-head-label" direction={rtl ? 'rtl' : 'ltr'}>{t('timeline.lane.event')}</text>
+					<text x={rtl ? 16 : GUTTER - 18} y={LANE_TOP + 23} class="lane-head-count" text-anchor="end" direction={rtl ? 'rtl' : 'ltr'}>{laneEvents.length}</text>
 				</a>
 				{#each rowsInView as item (item.kind === 'group' ? 'lg-' + item.id : 'lr-' + item.roleId)}
 						{#if item.kind === 'group'}
 							<g transform="translate(0,{item.y})">
-								<rect x="0" y="0" width="3" height={GROUP_H} fill={LAYER_COLOR[item.layer]} opacity="0.8" />
-								<text x="14" y={GROUP_H / 2 + 4} class="group-label">{item.label}</text>
+								<rect x={rtl ? GUTTER - 3 : 0} y="0" width="3" height={GROUP_H} fill={LAYER_COLOR[item.layer]} opacity="0.8" />
+								<text x={rtl ? GUTTER - 14 : 14} y={GROUP_H / 2 + 4} class="group-label" direction={rtl ? 'rtl' : 'ltr'}>{item.label}</text>
 							</g>
 						{:else}
 							{@const focusedRow = item.positions.some(isFocused)}
@@ -1252,8 +1338,9 @@
 							     Truncated with `gutterLabel()` so SVG text never clips mid-word;
 							     full title reachable via native <title> tooltip. -->
 							<text
-								x="24"
+								x={rtl ? GUTTER - 22 : 24}
 								y={item.y + ROW_H / 2 + 4}
+								direction={rtl ? 'rtl' : 'ltr'}
 								class="row-label"
 								class:enter={!enterDone}
 								class:row-label-focus={focusedRow}
@@ -1267,13 +1354,7 @@
 
 				{#if headInDomain}
 					<g clip-path="url(#plot-clip-local)" transform="translate({GUTTER},0)">
-						<line x1={x(app.t)} x2={x(app.t)} y1={PAD_T - 2} y2={layout.height} class="playhead" />
-						<!-- The cursor: a date chip and grip on the axis, draggable there. -->
-						<g class="axis-head" transform="translate({headX},0)">
-							<rect class="axis-tag-bg" x="-31" y="1" width="62" height="13" rx="3" />
-							<text class="axis-tag" x="0" y="10.5" text-anchor="middle">{axisDateLabel}</text>
-							<path class="axis-grip" d="M -5 {PAD_T - 12} h 10 l -5 10 z" />
-						</g>
+						<line x1={x(app.t)} x2={x(app.t)} y1={PAD_T} y2={layout.height} class="playhead" />
 					</g>
 				{/if}
 
@@ -1475,6 +1556,19 @@
 	svg {
 		display: block;
 	}
+	.axis-sticky {
+		position: sticky;
+		top: 0;
+		z-index: 6;
+		background: var(--surface-base);
+	}
+	.axis-sticky-bg {
+		fill: var(--surface-base);
+	}
+	.axis-sticky-rule {
+		stroke: var(--border-subtle);
+		stroke-width: 1;
+	}
 
 	.group-bg {
 		fill: var(--surface-panel);
@@ -1484,6 +1578,10 @@
 		font-weight: 500;
 		fill: var(--text-primary);
 		letter-spacing: 0.02em;
+	}
+	:global([dir='rtl']) .group-label,
+	:global([dir='rtl']) .lane-head-label {
+		letter-spacing: 0;
 	}
 	.row-bg {
 		fill: transparent;
@@ -1870,14 +1968,67 @@
 		opacity: 0.5;
 		pointer-events: none;
 	}
+	.bar-core {
+		fill: color-mix(in oklch, currentColor 12%, var(--surface-panel));
+		transition: fill var(--dur-fast) var(--ease-out), stroke-opacity var(--dur-fast) var(--ease-out);
+	}
+	.bar-core.c-A {
+		fill: color-mix(in oklch, currentColor 17%, var(--surface-panel));
+	}
+	.bar-core.c-B {
+		fill: color-mix(in oklch, currentColor 11%, var(--surface-panel));
+	}
+	.bar-core.c-C {
+		fill: color-mix(in oklch, currentColor 6%, var(--surface-panel));
+	}
+	.bar:hover .bar-core,
+	.bar.focus .bar-core {
+		fill: color-mix(in oklch, currentColor 28%, var(--surface-overlay));
+		stroke-opacity: 1;
+	}
+	/* Eclipse & Daylight: pure hardcore monochrome ground — zero yellow/brown tint
+	   mud inside bars or era washes; layer hues stay strictly on crisp hairline strokes. */
+	:global([data-palette='eclipse']) .era-band-bg,
+	:global([data-palette='daylight']) .era-band-bg {
+		opacity: 0;
+	}
+	:global([data-palette='eclipse']) .bar-core.c-A,
+	:global([data-palette='daylight']) .bar-core.c-A {
+		fill: var(--surface-overlay);
+	}
+	:global([data-palette='eclipse']) .bar-core.c-B,
+	:global([data-palette='daylight']) .bar-core.c-B {
+		fill: var(--surface-panel);
+	}
+	:global([data-palette='eclipse']) .bar-core.c-C,
+	:global([data-palette='daylight']) .bar-core.c-C {
+		fill: var(--surface-raised);
+	}
+	:global([data-palette='eclipse']) .bar:hover .bar-core,
+	:global([data-palette='eclipse']) .bar.focus .bar-core,
+	:global([data-palette='daylight']) .bar:hover .bar-core,
+	:global([data-palette='daylight']) .bar.focus .bar-core {
+		fill: color-mix(in oklch, currentColor 18%, var(--surface-overlay));
+		stroke-opacity: 1;
+	}
+	:global([data-palette='paper']) .bar-core.c-A {
+		fill: color-mix(in oklch, currentColor 24%, var(--surface-panel));
+	}
+	:global([data-palette='paper']) .bar-core.c-B {
+		fill: color-mix(in oklch, currentColor 17%, var(--surface-panel));
+	}
+	:global([data-palette='paper']) .bar-core.c-C {
+		fill: color-mix(in oklch, currentColor 11%, var(--surface-panel));
+	}
 	.bar-label {
+		font-family: var(--font-sans);
 		font-size: 10px;
-		fill: var(--accent-text);
+		fill: var(--text-primary);
 		font-weight: 500;
 		pointer-events: none;
 	}
 	.focusing .bar:not(.focus):not(.tied) .bar-label {
-		fill: var(--text-primary);
+		fill: var(--text-muted);
 	}
 
 	.gutter-mask {

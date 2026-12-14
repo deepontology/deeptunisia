@@ -56,8 +56,8 @@ export const LAST_YEAR = yearOfT(CUTOFF);
 export const LENS_PRESETS: number[] = [FIRST_YEAR, 2011, 2021, LAST_YEAR].filter(
 	(y, i, all) => y >= FIRST_YEAR && y <= LAST_YEAR && all.indexOf(y) === i
 );
-/** Where the page opens: the present era, where most of the record is. */
-export const DEFAULT_LENS = 2021;
+/** Where the page opens: all recorded years up to today, maximally dense on first sight. */
+export const DEFAULT_LENS = FIRST_YEAR;
 
 /** The axis starts at the earliest recorded event, which can predate the Chronicle's floor. */
 export const DOMAIN_MIN = Math.min(Date.UTC(FIRST_YEAR, 0, 1), ...ds.events.map((e) => e.interval.startEarliest));

@@ -8,7 +8,7 @@
 	import { loadSearch, search, searchError, searchStatus, type Hit } from '$lib/search.svelte';
 	import { isReadingPath } from '$lib/shell/reading';
 
-	let query = $state('');
+	let query = $state(app.searchQuery);
 	let cursor = $state(0);
 	let inputEl = $state<HTMLInputElement | null>(null);
 
@@ -38,6 +38,10 @@
 	);
 
 	onMount(() => {
+		if (app.searchQuery) {
+			query = app.searchQuery;
+			app.searchQuery = '';
+		}
 		if (reading) {
 			void loadSearch();
 			return;
@@ -179,8 +183,8 @@
 		transform: translateX(-50%);
 		width: min(600px, calc(100vw - 32px));
 		background: var(--surface-panel);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
+		border: 1px solid var(--border-strong);
+		border-radius: var(--r-md);
 		box-shadow: var(--elev-3);
 		z-index: calc(var(--z-search) + 1);
 		overflow: hidden;
@@ -190,10 +194,10 @@
 		border: none;
 		background: transparent;
 		color: var(--text-primary);
-		font: inherit;
-		font-size: 15px;
+		font-family: var(--font-mono);
+		font-size: 14px;
 		padding: 15px 17px;
-		border-bottom: 1px solid var(--border-subtle);
+		border-bottom: 1px solid var(--border-default);
 	}
 	input:focus {
 		outline: none;

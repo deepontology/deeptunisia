@@ -891,7 +891,7 @@
 	.chip.live {
 		background: var(--accent);
 		border-color: var(--accent);
-		color: #000;
+		color: var(--accent-text);
 	}
 	.chip.live::before {
 		content: '●';

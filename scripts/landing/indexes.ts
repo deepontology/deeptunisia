@@ -223,7 +223,7 @@ function renderCard(study: Json, locale: Locale, assetExists: (path: string) => 
 	const cover = own(COVER, slug);
 	const img =
 		cover !== undefined && assetExists(cover)
-			? `\n\t\t\t<img class="plate" src="${esc(cover)}" alt="" loading="lazy" decoding="async">`
+			? `\n\t\t\t<img class="plate" src="${esc(cover)}" alt="" decoding="sync">`
 			: '';
 	const status = typeof study.status === 'string' ? study.status : 'unknown';
 

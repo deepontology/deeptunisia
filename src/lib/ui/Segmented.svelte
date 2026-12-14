@@ -34,6 +34,7 @@
 <div class="seg s-{size}" role="radiogroup" aria-label={label} style:--n={options.length}>
 	<span
 		class="indicator"
+		class:tinted={Boolean(activeTint)}
 		style:--i={index}
 		style:--tint={activeTint}
 		aria-hidden="true"
@@ -88,12 +89,20 @@
 		inset-inline-start: 2px;
 		width: calc((100% - 4px) / var(--n));
 		transform: translateX(calc(var(--i) * 100%));
-		background: var(--tint, var(--accent));
+		background: var(--accent);
 		border-radius: calc(var(--r-md) - 2px);
 		box-shadow: var(--elev-1);
 		transition:
 			transform var(--dur-normal) var(--ease-spring),
 			background var(--dur-fast) var(--ease-out);
+	}
+	/* Tinted dials (like Evidence basis) stay monochrome editorial chrome with a
+	   razor-sharp 2px colored rule underneath instead of flooding the bar with
+	   solid traffic-light yellow/orange blocks. */
+	.indicator.tinted {
+		background: var(--surface-overlay);
+		border: 1px solid var(--border-strong);
+		box-shadow: inset 0 -2px 0 var(--tint);
 	}
 	/* The indicator follows text flow, so its anchor is logical (inset-inline-start)
 	   and the segment index must travel the opposite direction in RTL — the grid
@@ -136,8 +145,13 @@
 	   inspecting computed styles — including the accessibility audit. */
 	button.selected {
 		color: var(--accent-text);
-		background: var(--tint, var(--accent));
-		font-weight: 560;
+		background: var(--accent);
+		font-weight: 600;
+	}
+	.seg:has(.indicator.tinted) button.selected {
+		color: var(--text-primary);
+		background: transparent;
+		font-weight: 600;
 	}
 	/* Segments below the active one in a cumulative control are "included but not
 	   selected" — a genuinely different state that needs its own treatment. */

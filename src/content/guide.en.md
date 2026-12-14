@@ -4,7 +4,7 @@ translated_by: human
 
 {#intro}
 
-DeepTunisia is an instrument, not a page. The claims it makes are drawn from verifiable evidence, and the interface is built so you can always tell which claim rests on what. This guide takes about five minutes: it explains the one rule that governs everything, the sections the interface splits into, how time works here, and which view answers which question.
+DeepTunisia maps Tunisia's political, security, judicial, and economic power structure from verifiable records. Every claim shows what supports it directly on screen. This guide takes five minutes: the single rule that governs every view, how the top navigation divides the record from public debate, how time works, and where to look first.
 
 ## The one rule: an inference is never a fact {#rule}
 
@@ -12,15 +12,16 @@ Every claim in the dataset is filed under one of four epistemic bases. They neve
 
 {#bases}
 
-## The record and the argument {#bubbles}
+## The record, research, and debate {#bubbles}
 
-The top bar splits the interface into three sections. The distinction is the project's whole claim, stated before you open anything:
+The top navigation separates four distinct registers before you open a single record:
 
-- **Graph** — the sourced record. Positions, relationships, events, and the evidence behind them. Everything here carries a basis and a citation.
-- **Media** — the reading surfaces: in-house investigations built from the evidence system, and the third-party news feed. Investigations carry the same graded vocabulary as the record; the feed carries no basis and says so on the page.
-- **Agora** — the community layer: discussion, proposed changes and reports. No basis, no source grade, no verification. It is deliberately rendered in a register no sourced claim ever wears.
+- **Graph** — the sourced historical record: offices, relationships, events, and evidence. Every row carries a basis and a citation.
+- **Media** — long-form investigations built on the same graded evidence grammar, plus an external headline feed that explicitly carries no basis.
+- **Research** — pre-registered public studies and monthly indexes. Numbers here describe self-selected online respondents, never the country as a whole.
+- **Agora** — the staged community layer for discussion and sourced edit proposals, kept visually distinct from the verified record.
 
-Crossing between sections is cheap and safe. The dots next to the names are load-bearing: filled means "this is the record", hollow means "this is not".
+The dot beside each section name is structural: filled marks the sourced record; hollow marks everything outside it.
 
 ## Time is a dimension here {#time}
 

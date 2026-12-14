@@ -41,9 +41,18 @@ h2,
 h3,
 h4 {
 	margin: 0;
-	font-weight: 520;
+	font-family: var(--font-display);
+	font-weight: 600;
 	line-height: var(--lh-tight);
-	letter-spacing: var(--track-tight);
+	letter-spacing: -0.02em;
+	font-feature-settings: 'calt' 1, 'cv01' 1;
+}
+[dir='rtl'] h1,
+[dir='rtl'] h2,
+[dir='rtl'] h3,
+[dir='rtl'] h4 {
+	font-family: 'IBM Plex Sans Arabic', var(--font-display);
+	letter-spacing: 0;
 }
 
 p {
@@ -133,7 +142,7 @@ svg {
 .mono {
 	font-family: var(--font-mono);
 	font-variant-numeric: tabular-nums;
-	font-feature-settings: 'zero';
+	font-feature-settings: 'calt' 1, 'cv01' 1;
 }
 
 .scroll-y {
@@ -209,25 +218,35 @@ svg {
 /* Long-form reading. Used on the document pages, never inside the instrument
    views, which have their own denser typography. */
 .prose {
-	max-width: 70ch;
+	max-width: 66ch;
+	font-family: var(--font-read);
 	font-size: var(--t-md);
 	line-height: var(--lh-relaxed);
 	color: var(--text-secondary);
+	font-feature-settings: 'calt' 1, 'cv01' 1;
+}
+[dir='rtl'] .prose {
+	font-family: 'IBM Plex Sans Arabic', var(--font-read);
 }
 .prose p {
-	margin: 0 0 1em;
+	margin: 0 0 1.15em;
 }
 .prose h2 {
-	font-family: var(--font-serif);
+	font-family: var(--font-display);
 	font-size: var(--t-xl);
+	font-weight: 700;
 	color: var(--text-primary);
-	margin: 2.2em 0 0.6em;
-	letter-spacing: var(--track-normal);
+	margin: 2.4em 0 0.65em;
+	padding-top: 0.9em;
+	border-top: 1px solid var(--border-subtle);
+	letter-spacing: -0.02em;
 }
 .prose h3 {
+	font-family: var(--font-display);
 	font-size: var(--t-md);
+	font-weight: 600;
 	color: var(--text-primary);
-	margin: 1.8em 0 0.4em;
+	margin: 1.8em 0 0.45em;
 }
 .prose ul,
 .prose ol {

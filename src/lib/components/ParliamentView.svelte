@@ -256,21 +256,36 @@
 					onfail={() => (flat = true)}
 				/>
 			{:else}
-				<svg class="flat" viewBox="-1.06 -1.06 2.12 1.12" role="img" aria-label={tf('parl.aria', { name: nameOf(term.institution), n: members.length, seats: term.seats })}>
+				<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
+				<svg
+					class="flat"
+					viewBox="-1.06 -1.06 2.12 1.12"
+					role="img"
+					aria-label={tf('parl.aria', { name: nameOf(term.institution), n: members.length, seats: term.seats })}
+					onpointerleave={() => (hover = null)}
+				>
 					{#each seats as s, i (i)}
+						<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 						<circle
 							cx={s.x}
 							cy={s.y}
-							r={geometry.r}
+							r={hover === s ? geometry.r * 1.24 : geometry.r}
 							class="seat"
 							class:empty={!s.holder && !s.key}
 							class:dim={dim(s)}
+							class:hot={hover === s}
+							class:pickable={Boolean(s.holder || s.key)}
 							data-basis={s.basis ?? undefined}
 							pathLength={s.basis && s.basis !== 'documented' ? 1 : undefined}
 							style:fill={s.holder || s.key ? s.color : 'none'}
-							style:stroke={s.basis && s.basis !== 'documented' ? 'var(--text-secondary)' : undefined}
-							style:stroke-width={s.basis && s.basis !== 'documented' ? geometry.r * 0.34 : undefined}
-							style:stroke-dasharray={s.basis && s.basis !== 'documented' ? RING_DASH[s.basis] : undefined}
+							style:stroke={hover === s ? 'var(--text-primary)' : s.basis && s.basis !== 'documented' ? 'var(--text-secondary)' : undefined}
+							style:stroke-width={hover === s ? geometry.r * 0.42 : s.basis && s.basis !== 'documented' ? geometry.r * 0.34 : undefined}
+							style:stroke-dasharray={hover === s ? undefined : s.basis && s.basis !== 'documented' ? RING_DASH[s.basis] : undefined}
+							onpointerenter={() => (hover = s)}
+							onclick={() => {
+								if (s.holder) app.select(s.holder.position.holder);
+								else if (s.key) picked = picked === s.key ? null : s.key;
+							}}
 						/>
 					{/each}
 				</svg>
@@ -457,6 +472,9 @@
 		stroke: var(--surface-base);
 		stroke-width: 0.004;
 	}
+	.seat.pickable {
+		cursor: pointer;
+	}
 	.seat.empty {
 		stroke: var(--border-strong);
 		stroke-dasharray: 0.008 0.006;
@@ -531,7 +549,7 @@
 	}
 	.chambers button.on {
 		background: var(--accent);
-		color: var(--accent-contrast, var(--surface-base));
+		color: var(--accent-text);
 	}
 	.terms {
 		display: grid;
@@ -551,15 +569,15 @@
 	}
 	.terms button.on {
 		background: var(--accent);
-		color: var(--accent-contrast, var(--surface-base));
+		color: var(--accent-text);
 	}
 	.what h2 {
 		font-size: var(--t-md, var(--t-sm));
 		font-weight: 600;
-		line-height: var(--lh-snug);
+		line-height: 1.35;
 		color: var(--text-primary);
-		/* Two lines at most, always two lines tall, so a long name never moves the panel. */
-		height: calc(2 * 1.25em);
+		/* Two lines at most, with enough height for OpenMono descenders so dates never overlap. */
+		min-height: calc(2 * 1.35em);
 		overflow: hidden;
 		display: -webkit-box;
 		-webkit-line-clamp: 2;

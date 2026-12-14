@@ -85,10 +85,15 @@ const WORLD_SNAPSHOT = JSON.parse(
 };
 const GRAPH_SNAPSHOT = JSON.parse(
 	readFileSync(join(HERE, '..', 'src', 'generated', 'dataset.json'), 'utf8')
-) as { institutions: { id: string; iso2?: string }[] };
+) as { meta: { cutoff: number }; institutions: { id: string; iso2?: string }[] };
 
-/** The Network opens on the same 14 January 2011 instant as the application. */
-const NETWORK_DEFAULT_YEAR = 2011;
+/*
+ * The application opens on the cutoff date (its most current instant), and the
+ * Network mints measurement tie ids under that clock year — so a flow link
+ * that pins on arrival names the cutoff year, whatever snapshot year the
+ * numbers themselves come from.
+ */
+const NETWORK_DEFAULT_YEAR = new Date(GRAPH_SNAPSHOT.meta.cutoff).getUTCFullYear();
 
 function snapshotSlot(years: number[], year: number): number {
 	let slot = -1;
@@ -162,6 +167,12 @@ function graphBackedFlowEndpoints(year: number): string[] {
 interface Check {
 	path: string;
 	name: string;
+	/**
+	 * Index of the Atlas plate tab to open before asserting (01 eras, 02
+	 * survival, 03 crossings, 04 turnover, in tab order). The Atlas shows one
+	 * plate at a time now, so a plate's rows exist only once its tab is open.
+	 */
+	plate?: number;
 	/** CSS selectors that must be present, with a minimum count. */
 	expect: [selector: string, min: number][];
 	/**
@@ -244,7 +255,11 @@ const CHECKS: Check[] = [
 		name: 'world-parliament',
 		expect: [
 			['.parliament', 1],
-			['.chamber', 1],
+			// The chamber renders as the 3D room where WebGL exists, and as
+			// the flat hemicycle where it does not — the designed fallback
+			// for old phones and privacy modes. Either path must actually
+			// draw seats: a canvas, or the flat seats themselves.
+			['.chamber canvas, .flat .seat', 1],
 			['.terms', 1]
 		]
 	},
@@ -272,19 +287,32 @@ const CHECKS: Check[] = [
 		]
 	},
 	{
+		// Plate 01 (eras) is the default-open plate; the other three plates
+		// assert below on their own visits, tab opened first.
 		path: '/atlas',
 		name: 'atlas',
 		expect: [
 			['.dock', 1],
-			['figure svg', 7],
-			['.m-row', 10],
-			['table.cross', 1]
-		],
+			['.plate-tabs button', 4],
+			['figure svg', 7]
+		]
+	},
+	{
+		path: '/atlas',
+		name: 'atlas-survival',
+		plate: 1,
+		expect: [['.m-row', 10]],
 		paint: [
 			// The survival matrix's held cells collapsed to 0x1px for months
 			// (Tooltip wrapper swallowed the grid slot). This floor is its tombstone.
 			['.m-cell.held', 20, 8, 30]
 		]
+	},
+	{
+		path: '/atlas',
+		name: 'atlas-crossings',
+		plate: 2,
+		expect: [['table.cross', 1]]
 	},
 	{
 		path: '/rankings',
@@ -327,7 +355,8 @@ const CHECKS: Check[] = [
 	{ path: '/evidence', name: 'evidence', expect: [['.tabs button', 5], ['.hyp', 6], ['.bb', 4]] },
 	// Turnover rows are derived, so the count moves with the data; 8 is well under the
 	// 18 offices that currently qualify and still catches the panel silently emptying.
-	{ path: '/atlas', name: 'atlas-turnover', expect: [['.turn li', 8], ['.t-notch', 8]] },
+	// Plate 04: the tab opens first, as on the survival and crossings entries.
+	{ path: '/atlas', name: 'atlas-turnover', plate: 3, expect: [['.turn li', 8], ['.t-notch', 8]] },
 	{ path: '/methodology', name: 'method', expect: [['.base', 4], ['table.weights tr', 20]] },
 	{
 		path: '/about',
@@ -448,11 +477,18 @@ function isIgnorable(text: string) {
 	 * the page: a real GPU does not emit them, and silencing them here would be
 	 * wrong for any other warning. Scoped to the three messages Chromium emits
 	 * for this fallback.
+	 *
+	 * Where the headless browser cannot create a WebGL context at all, THREE
+	 * logs the failure and the chamber takes its designed flat fallback (the
+	 * same path as old phones and privacy modes, asserted via the flat seats
+	 * in the theme matrix). Scoped to that one renderer-creation failure:
+	 * every other THREE error still fails the run.
 	 */
 	if (
 		text.includes('Automatic fallback to software WebGL') ||
 		text.includes('GPU stall due to ReadPixels') ||
-		text.includes('GroupMarkerNotSet')
+		text.includes('GroupMarkerNotSet') ||
+		text.includes('THREE.WebGLRenderer: A WebGL context could not be created')
 	) {
 		return true;
 	}
@@ -589,6 +625,14 @@ if (runSection('theme matrix')) for (const themeName of ['dark', 'light'] as con
 			await page.goto(BASE + check.path, { waitUntil: 'networkidle', timeout: 30_000 });
 			// The boot screen runs on first visit; wait it out so we measure the app.
 			await settle(page);
+
+			// An Atlas plate entry opens its tab first: only one plate is in
+			// the DOM at a time, and asserting a closed plate's rows would
+			// measure the switcher, not the plate.
+			if (check.plate !== undefined) {
+				await page.locator('.plate-tabs button').nth(check.plate).click();
+				await page.waitForTimeout(400);
+			}
 
 			// Did anything actually paint? A hydration crash leaves a blank body.
 			const painted = await page.evaluate(() => {
@@ -1612,15 +1656,21 @@ console.log('\n  ── chronicle events lane ──');
 	await context.close();
 }
 
-// --- Chronicle expanded events ----------------------------------------------
+// --- Events timeline ---------------------------------------------------------
 /*
  * The investigative view: events stacked into labelled rows with their own
  * filters. It fixes what the single inline lane cannot — simultaneous events
- * are separable and individually clickable, and expanding lands on a readable
- * window instead of the full-range smudge.
+ * are separable and individually clickable, and a lens preset lands on a
+ * readable window instead of the full-range smudge.
+ *
+ * This used to be an in-place expansion of the Chronicle lane. The full
+ * events view is a page of its own now (/events, timeline face), reached
+ * from the lane header on the Chronicle, so the same assertions run there
+ * against that page's equivalent controls — filter chips, gutter labels,
+ * cluster popover, mark clicks — rather than the retired expanded mode.
  */
-if (runSection('chronicle events expanded')) {
-	console.log('\n  ── chronicle events expanded ──');
+if (runSection('events timeline')) {
+	console.log('\n  ── events timeline ──');
 	const context = await browser.newContext({ viewport: { width: 1600, height: 1000 } });
 	await context.addInitScript(TOUR_SEEN_INIT);
 	const page = await context.newPage();
@@ -1634,44 +1684,54 @@ if (runSection('chronicle events expanded')) {
 
 	await page.goto(BASE + '/chronicle', { waitUntil: 'networkidle' });
 	await settle(page);
-	await page.getByRole('button', { name: 'Open the full events timeline' }).first().click();
+	// The lane header is the door: it links to the events page, whose
+	// timeline face is the expanded view this section asserts.
+	await page.locator('a.lane-head[href="/events"]').first().click();
 	await page.waitForTimeout(800);
+	ok('the lane header lands on the events page', /\/events/.test(page.url()) && (await page.locator('.events').count()) === 1, page.url().replace(BASE, ''));
+	await page.getByRole('radio', { name: 'Timeline' }).click();
+	await page.waitForTimeout(800);
+	ok('the timeline face opens', (await page.locator('.timeline-shell').count()) === 1);
 
-	const rows = await page.locator('.ev-row-line').count();
-	const marks = await page.locator('.ev-mark.clickable').count();
-	const labels = await page.locator('.exp-gl').count();
-	ok('the expanded filter bar appears', (await page.locator('.events-bar').count()) === 1);
-	ok('expanded mode stacks events into rows', rows >= 4 && marks > 0, `${rows} rows / ${marks} marks`);
-	ok('the gutter names every expanded row', labels > 0 && labels === rows, `${labels} labels / ${rows} rows`);
+	const rows = await page.locator('.row-line').count();
+	const marks = await page.locator('.mark').count();
+	const labels = await page.locator('.gl').count();
+	ok('the events filter bar appears', (await page.locator('.events .filters').count()) === 1 && (await page.locator('.zoom-bar').count()) === 1);
+	ok('the timeline stacks events into rows', rows >= 4 && marks > 0, `${rows} rows / ${marks} marks`);
+	ok('the gutter names every timeline row', labels > 0 && labels === rows, `${labels} labels / ${rows} rows`);
 
-	const clusterBadge = page.locator('.ev-mark.clickable').filter({ has: page.locator('.ev-cluster') }).first();
-	ok('dense expanded events aggregate into cluster badges', (await clusterBadge.count()) > 0);
+	const clusterBadge = page.locator('.mark').filter({ has: page.locator('.cluster') }).first();
+	ok('dense timeline events aggregate into cluster badges', (await clusterBadge.count()) > 0);
 	if (await clusterBadge.count()) {
 		await clusterBadge.click();
 		await page.waitForTimeout(400);
 		ok(
-			'clicking an expanded cluster opens its event list',
-			(await page.locator('.ev-pop-row').count()) > 1,
-			`${await page.locator('.ev-pop-row').count()} rows`
+			'clicking a timeline cluster opens its event list',
+			(await page.locator('.pop-row').count()) > 1,
+			`${await page.locator('.pop-row').count()} rows`
 		);
-		await page.locator('.ev-pop-x').click().catch(() => {});
+		await page.locator('.pop-x').click().catch(() => {});
 		await page.waitForTimeout(300);
 	}
 
-	// Expanding from full range must fit a readable window (~25 years), not the
-	// whole record: otherwise the first ticks would be 1960/1970.
+	// A lens preset must fit a readable window, not the whole record:
+	// otherwise the first ticks would be 1960/1970 on the full range.
+	await page.locator('.filters .chip', { hasText: 'Since 2011' }).first().click();
+	await page.waitForTimeout(600);
 	const firstTick = await page.locator('.plot .tick-label').first().textContent();
-	ok('expanding lands on a readable window', Number(firstTick) > 1980, `first tick ${firstTick}`);
+	ok('a lens preset lands on a readable window', Number(firstTick) > 1980, `first tick ${firstTick}`);
+	await page.locator('.filters .chip', { hasText: 'All years' }).first().click();
+	await page.waitForTimeout(600);
 
 	// Row labels live in the gutter and must never sit on top of a mark.
 	const overlaps = await page.evaluate(`(() => {
-		const labels = Array.from(document.querySelectorAll('.exp-gl text')).map((l) => l.getBoundingClientRect());
+		const labels = Array.from(document.querySelectorAll('.gl text')).map((l) => l.getBoundingClientRect());
 		// A span that began before the window is clipped at the gutter's edge, but its box is not:
 		// only the part right of the gutter is on screen, so that is the part that can overlap.
-		const clip = document.querySelector('#plot-clip rect');
+		const clip = document.querySelector('#ev-plot-clip rect');
 		const plotLeft = document.querySelector('.plot').getBoundingClientRect().left;
 		const visibleFrom = plotLeft + (clip ? Number(clip.getAttribute('x')) : 0);
-		const marks = Array.from(document.querySelectorAll('.ev-mark.clickable .ev-dot, .ev-mark.clickable .ev-pill, .ev-mark.clickable .ev-diamond, .ev-mark.clickable .ev-spanbar')).map((el) => {
+		const marks = Array.from(document.querySelectorAll('.mark .dot, .mark .pill, .mark .diamond, .mark .spanbar')).map((el) => {
 			const r = el.getBoundingClientRect();
 			return { left: Math.max(r.left, visibleFrom), right: r.right, top: r.top, bottom: r.bottom };
 		});
@@ -1685,9 +1745,9 @@ if (runSection('chronicle events expanded')) {
 	// Clicking a mark opens the record.
 	// A mark whose span began before the window is centred under the gutter; click one that is on screen.
 	const onScreen = (await page.evaluate(`(() => {
-		const clip = document.querySelector('#plot-clip rect');
+		const clip = document.querySelector('#ev-plot-clip rect');
 		const from = document.querySelector('.plot').getBoundingClientRect().left + (clip ? Number(clip.getAttribute('x')) : 0);
-		for (const el of document.querySelectorAll('.ev-mark.clickable .ev-dot, .ev-mark.clickable .ev-pill, .ev-mark.clickable .ev-diamond')) {
+		for (const el of document.querySelectorAll('.mark .dot, .mark .pill, .mark .diamond')) {
 			const r = el.getBoundingClientRect();
 			const x = r.left + r.width / 2, y = r.top + r.height / 2;
 			if (x > from + 10 && x < window.innerWidth - 10 && y > 0 && y < window.innerHeight) return { x, y };
@@ -1696,33 +1756,39 @@ if (runSection('chronicle events expanded')) {
 	})()`)) as { x: number; y: number } | null;
 	if (onScreen) await page.mouse.click(onScreen.x, onScreen.y);
 	await page.waitForTimeout(600);
-	ok('clicking an expanded mark opens the inspector', (await page.locator('.inspector').count()) === 1);
+	ok('clicking a timeline mark opens the inspector', (await page.locator('.inspector').count()) === 1);
 	await page.keyboard.press('Escape');
 	await page.waitForSelector('.inspector', { state: 'detached', timeout: 2500 }).catch(() => {});
+	ok('Escape clears the event selection', (await page.locator('.inspector').count()) === 0);
 	await page.waitForTimeout(120);
 
 	// Filters: switching a category off must reduce the visible events.
-	const before = await page.locator('.ev-mark.clickable').count();
-	const legal = page.locator('.events-bar .eb-chip', { hasText: 'legal' }).first();
+	const before = await page.locator('.mark').count();
+	const legal = page.locator('.filters .chip', { hasText: 'Legal' }).first();
 	await legal.click();
 	await page.waitForTimeout(500);
-	const after = await page.locator('.ev-mark.clickable').count();
+	const after = await page.locator('.mark').count();
 	ok('a category filter reduces the events shown', after < before, `${before} -> ${after}`);
 	await legal.click();
 	await page.waitForTimeout(400);
-	await page.locator('.events-bar .eb-chip', { hasText: 'Rupture' }).first().click();
+	await page.locator('.filters .chip.rupture').click();
 	await page.waitForTimeout(500);
-	const rupt = await page.locator('.ev-mark.clickable').count();
+	const rupt = await page.locator('.mark').count();
 	ok('the rupture filter narrows to the ruptures', rupt > 0 && rupt < before, `${rupt} ruptures`);
-	await page.locator('.events-bar .eb-chip', { hasText: 'Rupture' }).first().click();
+	await page.locator('.filters .chip.rupture').click();
 	await page.waitForTimeout(300);
 
-	// Collapsing returns the inline overview with its clusters.
-	await page.getByRole('button', { name: 'Back to the timeline' }).first().click();
+	// The faces switch back, and the inline lane the section started from
+	// still carries its clusters on the Chronicle.
+	await page.getByRole('radio', { name: 'Rings' }).click();
 	await page.waitForTimeout(600);
-	ok('collapsing returns the inline overview', (await page.locator('.events-bar').count()) === 0 && (await page.locator('.ev-cluster').count()) > 0);
+	ok('switching faces returns to the rings overview', (await page.locator('.rings').count()) === 1 && (await page.locator('.timeline-shell').count()) === 0);
+	await page.goto(BASE + '/chronicle', { waitUntil: 'networkidle' });
+	await settle(page);
+	await page.waitForTimeout(400);
+	ok('the inline chronicle lane still carries its clusters', (await page.locator('.ev-cluster').count()) > 0);
 
-	ok('expanded events console clean', problems.length === 0, problems.slice(0, 3).join(' | '));
+	ok('events timeline console clean', problems.length === 0, problems.slice(0, 3).join(' | '));
 	await context.close();
 }
 
@@ -1907,7 +1973,25 @@ if (runSection('phone review')) {
 		await page.touchscreen.tap(r!.x + r!.width / 2, r!.y + Math.min(r!.height / 2, 20));
 		await page.waitForTimeout(700);
 		ok('tapping a post opens its record', (await page.locator('.inspector:not(.tucked)').count()) === 1);
-		await page.touchscreen.tap(30, 160);
+		/*
+		 * Touch the canvas clear of blocks, spine marks and chrome: a tap that
+		 * lands on a spine event selects that event instead, and a new
+		 * selection legitimately brings the sheet back at peek height rather
+		 * than tucking it. The point is found, not fixed, for the same reason
+		 * the block above is found.
+		 */
+		const clear = (await page.evaluate(`(() => {
+			const strip = document.querySelector('.cv-strip').getBoundingClientRect();
+			for (let y = strip.top + 90; y < strip.top + 320; y += 18) {
+				for (let x = strip.left + 90; x < strip.right - 30; x += 24) {
+					const el = document.elementFromPoint(x, y);
+					if (el && !el.closest('.tb, .cv-mark, .cv-spine-inner, .inspector, .dock, .menubar, .cv-col-head, button, a')) return { x, y };
+				}
+			}
+			return null;
+		})()`)) as { x: number; y: number } | null;
+		ok('a clear canvas point is in view to touch', clear !== null);
+		if (clear) await page.touchscreen.tap(clear.x, clear.y);
 		await page.waitForTimeout(700);
 		const tucked = (await page.evaluate(`(() => {
 			const el = document.querySelector('.inspector.tucked');
@@ -2283,14 +2367,18 @@ if (runSection('network readings')) {
 	 * party family on and opens the chamber's bundle, whose party it selects.
 	 * The selection is written during the page's first effects, before the
 	 * router is ready, which used to throw and leave ?id= unwritten.
+	 *
+	 * The fixture is a member of the chamber sitting at the default date: a
+	 * past term's tie is not drawn in a bundle at the cutoff, so its link
+	 * lands on the fallback person selection instead, by design.
 	 */
-	await page.goto(BASE + '/network?rel=rel-kamel-chergui-rcd-cdd-xii-member', { waitUntil: 'networkidle' });
+	await page.goto(BASE + '/network?rel=rel-abderrazak-aouidet-arp23-ligne-nationale-souveraine', { waitUntil: 'networkidle' });
 	await settle(page);
 	await page.waitForTimeout(400);
 	const bundled = new URL(page.url()).searchParams;
 	ok(
 		'a bundled party-tie link turns the family on and selects the party',
-		(bundled.get('ties') ?? '').includes('party') && bundled.get('id') === 'rcd',
+		(bundled.get('ties') ?? '').includes('party') && bundled.get('id') === 'arp23-ligne-nationale-souveraine',
 		page.url()
 	);
 
@@ -2323,8 +2411,9 @@ if (runSection('network readings')) {
 	await page.mouse.move(2, 2);
 
 	// A chamber's rank and file hold a seat but are counted on its bar: the
-	// notice says so instead of "no post held".
-	await page.goto(BASE + '/network?id=kamel-chergui', { waitUntil: 'networkidle' });
+	// notice says so instead of "no post held". The fixture sits in the
+	// chamber at the default date, for the reason the bundled tie above does.
+	await page.goto(BASE + '/network?id=abderrazak-aouidet', { waitUntil: 'networkidle' });
 	await settle(page);
 	const memberNote = (await page.locator('.offmap').innerText().catch(() => '')).trim();
 	ok('a chamber member off the map is said to be counted in its seats', /sits in/.test(memberNote) && !/no post held/.test(memberNote), memberNote.slice(0, 90));
@@ -3020,7 +3109,14 @@ console.log('\n  ── deep-link round trips ──');
 	{
 		const page = await context.newPage();
 		const at = problems.length;
-		await page.goto(BASE + '/network?flow=trade:2011:FR', { waitUntil: 'networkidle', timeout: 30_000 });
+		/*
+		 * Measurement tie ids are minted under the clock year on the dial, and
+		 * the app opens on the cutoff date, so the France trade tie that pins
+		 * on arrival carries the cutoff year — a link naming any other year
+		 * legitimately hands off to the World globe, whose card is asserted
+		 * by the energy case below.
+		 */
+		await page.goto(BASE + `/network?flow=trade:${NETWORK_DEFAULT_YEAR}:FR`, { waitUntil: 'networkidle', timeout: 30_000 });
 		await settle(page);
 		/*
 		 * The pin is placed after the layout measures, and the graph has grown
@@ -3030,7 +3126,7 @@ console.log('\n  ── deep-link round trips ──');
 		await page.locator('.edgecard').first().waitFor({ state: 'attached', timeout: 10_000 }).catch(() => {});
 		const edgeCards = await page.locator('.edgecard').count();
 		ok(
-			'deep-link /network?flow=trade:2011:FR pins the France measurement edge',
+			`deep-link /network?flow=trade:${NETWORK_DEFAULT_YEAR}:FR pins the France measurement edge`,
 			edgeCards === 1,
 			`${edgeCards} edge cards at ${page.url().replace(BASE, '')}`
 		);
@@ -3109,9 +3205,16 @@ console.log('\n  ── captions ──');
 		await settle(page);
 		const n = await page.locator('.about').count();
 		const answer = page.locator('.about .answer');
+		/*
+		 * The About is a popover now, closed on arrival so the canvas gets
+		 * the height: its toggle opens the panel the answer lives in. One
+		 * About, opened by its own toggle, with the answer visible inside.
+		 */
+		await page.locator('.about-toggle').first().click();
+		await page.waitForTimeout(300);
 		const text = (await answer.count()) ? (await answer.innerText()).trim() : '';
 		ok(
-			`one About on ${path}, open, with its answer`,
+			`one About on ${path}, opens to its answer`,
 			n === 1 && (await answer.isVisible()) && text.length > 0,
 			JSON.stringify(text.slice(0, 60))
 		);
