@@ -193,11 +193,12 @@ fs.mkdirSync(OUT, { recursive: true });
   page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
 
   await page.goto(ORIGIN + '/', { waitUntil: 'networkidle' });
-  // The count grows with deliberate CTAs (the citizen budget CTA made it 7), so
-  // pin that the page rendered and the study CTA is present, not an exact total.
-  ok(await page.locator('a.enter').count() >= 6, 'the landing page rendered');
+  // The editorial landing carries the atlas entry in the header and a hero CTA
+  // per showcase slide, so pin that the page rendered and the study CTA is
+  // present rather than an exact button total.
+  ok(await page.locator('a.enter').count() >= 1, 'the landing page rendered');
   ok(
-    await page.locator('a.enter[href="/research/citizen-budget"]').count() >= 1,
+    await page.locator('a.btn-primary[href="/research/citizen-budget"]').count() >= 1,
     'the landing page links to the citizen budget study',
   );
   /*
