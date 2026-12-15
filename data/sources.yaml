@@ -40323,3 +40323,111 @@
   lang: fr
   excerpt: Le ministre de la Santé, Moustapha Ferjani, a eu, ce vendredi, une séance de travail avec l'ambassadeur d'Indonésie en Tunisie, Zuhairi Misrawi, pour assurer le suivi des conclusions de l'entretien entre le ministre et son homologue indonésien à Berlin, en marge du Sommet mondial de la santé, le 12 octobre 2026.
   note: "Published Friday 20 November 2026 at 19:52, read in full. The clearest record of the Tunis preparation: digital hospital and telemedicine, electronic medical records, artificial intelligence, pharmaceutical industries, vaccines, medical devices, medicine control and food safety, per the health ministry communique. Calls the pending instrument a \"protocole d'accord\", where the December communique calls the signed one a \"mémorandum d'entente\"; no source reconciles the two names."
+- id: mosaique-ar-gct-mdhilla-restart-2026-12-14
+  title: "بعد توقف لـ3 أسابيع: عودة نشاط وحدات المجمع الكيميائي التونسي بالمظيلة"
+  publisher: Mosaique FM
+  date: 2026-12-14
+  url: https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D9%87%D8%A7%D8%AA/1540328/%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D9%84%D9%803-%D8%A3%D8%B3%D8%A7%D8%A8%D9%8A%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9
+  tier: 3
+  lang: ar
+  excerpt: استأنفت وحدات المجمع الكيميائي التونسي بالمظيلة نشاطها، بعد توقف دام أكثر من ثلاثة أسابيع، وذلك إثر تزويد المصنع بمادة «البخارة» التي تم توريدها من الخارج لتأمين حاجيات الإنتاج.
+  note: Published 09:03, by Emad Toumi. The earliest full account found and the text every other French or Arabic version follows. Page is served client-side and returned no body to a direct fetch; read through the search index. Names no source and no unit list.
+- id: mosaique-fr-gct-mdhilla-restart-2026-12-14
+  title: "GCT: Reprise de l'activité à Mdhilla, après trois semaines d'arrêt"
+  publisher: Mosaique FM
+  date: 2026-12-14
+  url: https://www.mosaiquefm.net/fr/actualite-regional-tunisie/1540330/gct-reprise-de-l-activite-a-mdhilla-apres-trois-semaines-d-arret
+  tier: 3
+  lang: fr
+  excerpt: Les unités du Groupe chimique tunisien (GCT) à Mdhilla ont repris leur activité après plus de trois semaines d'arrêt, à la suite de l'approvisionnement de l'usine en « vapeur », importée de l'étranger pour assurer les besoins de la production.
+  note: Published 09:13, ten minutes after the Arabic edition. Renders «البخارة» as « vapeur », i.e. steam. This is the clearest evidence that the French cluster descends from one Arabic text rather than from separate reporting.
+- id: assabah-gct-mdhilla-restart-2026-12-14
+  title: بعد توقفه لمدة أسبوعين.. استئناف نشاط وحدة انتاج الفسفاط المظيلة1
+  publisher: Assabah News (Dar Assabah)
+  date: 2026-12-14
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1128431-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81%D9%87-%D9%84%D9%85%D8%AF%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD/
+  tier: 3
+  lang: ar
+  excerpt: استأنفت وحدة الانتاج التابعة للمجمع الكيميائي التونسي المظيلة1 نشاطها مساء أمس الأحد 13 ديسمبر 2026، فور وصول شحنة تقدر بأربعة آلاف طن من مادة البخارة، التي تم توريدها من الخارج
+  note: Published 09:57. The only outlet whose headline says two weeks («أسبوعين») rather than three; its body says the unit stopped on Monday 1 December. Page returned a transport error to a direct fetch; text read through the search index, including the closing line «كان قد توقف عن العمل يوم الاثنين 1 ديسمبر الجاري».
+- id: diwanfm-gct-mdhilla-restart-2026-12-14
+  title: "قفصة: استئناف نشاط وحدة انتاج المظيلة 1"
+  publisher: Diwan FM (Radio Diwan)
+  date: 2026-12-14
+  url: https://diwanfm.net/news/%D8%AC%D9%87%D9%88%D9%8A%D8%A9/%D9%82%D9%81%D8%B5%D8%A9%3A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9-1
+  tier: 4
+  lang: ar
+  excerpt: استأنفت وحدة الانتاج التابعة للمجمع الكيميائي التونسي المظيلة1 نشاطها مساء امس، فور وصول شحنة تقدر بأربعة آلاف طن من مادة البخارة، التي تم توريدها من الخارج لتامين تصدير مادة ثلاثي الفسفاط الرفيع و تسويقه بالسوق التونسية، وفق ما أفاد به مصدر مسؤول بالمجمع الكيميائي التونسي
+  note: "Read in full at source; schema.org datePublished 2026-12-14 10:56:12. The clearest attribution of the day: «وفق ما أفاد به مصدر مسؤول بالمجمع الكيميائي التونسي», i.e. a responsible source at the GCT. Names Mdhilla 1 only and adds that it stopped on Monday 1 December. Says the cargo was to secure TSP export and domestic sales."
+- id: africanmanager-gct-mdhilla-restart-2026-12-14
+  title: Le GCT de Mdhilla redémarre après trois semaines à l'arrêt
+  publisher: African Manager
+  date: 2026-12-14
+  url: https://africanmanager.com/le-gct-de-mdhilla-redemarre-apres-trois-semaines-a-larret/
+  tier: 3
+  lang: fr
+  excerpt: Cette reprise fait suite à l'approvisionnement de l'usine en matière première, importé de l'étranger pour répondre aux besoins de la production, selon les informations rapportées par Mosaïque FM.
+  note: Read at source, three paragraphs, filed under « Presse locale » and signed Africanmanager. Says « matière première » and gives no name for it. Credits Mosaique FM. No figure for output or value.
+- id: lapresse-gct-mdhilla-restart-2026-12-14
+  title: "Mdhilla : le complexe chimique reprend sa production après trois semaines d'arrêt"
+  publisher: La Presse de Tunisie
+  date: 2026-12-14
+  url: https://www.lapresse.tn/2026/12/14/mdhilla-le-complexe-chimique-reprend-sa-production-apres-trois-semaines-darret/
+  tier: 3
+  lang: fr
+  excerpt: Les unités du Groupe Chimique Tunisien (GCT) à Mdhilla ont repris leurs activités après un arrêt de plus de trois semaines, à la suite de l'approvisionnement de l'usine en « bakhara », une matière première importée de l'étranger pour répondre aux besoins de la production.
+  note: Read in full at source, signed « La Presse », dated 14 December, three paragraphs. Renders the term « bakhara » and calls it a raw material without saying what it is. No source and no figure.
+- id: businessnews-gct-mdhilla-restart-2026-12-14
+  title: "Mdhilla : le Groupe chimique tunisien relance sa production après trois semaines d'arrêt"
+  publisher: Business News
+  date: 2026-12-14
+  url: https://businessnews.com.tn/2026/12/14/mdhilla-le-groupe-chimique-tunisien-relance-sa-production-apres-trois-semaines-darret/1433695/
+  tier: 3
+  lang: fr
+  excerpt: Cette remise en marche intervient à la faveur de l'arrivée d'une cargaison de 4.000 tonnes de matière première importée, notamment le phosphate lavé destiné à assurer l'approvisionnement de l'usine et la continuité de la production.
+  note: "Read in full at source, by Nadya Jennene, published 09:17 and updated 10:17. The only outlet read that names a material, « notamment le phosphate lavé »; the « notamment » leaves the cargo mixed. Adds background attributed to the GCT chief executive: an April 2026 group activity rate below 40 per cent, about 2 Mt of phosphate a year and about 600,000 t of sulphur, and a 25 per cent supply deficit for DAP and ammonitrate. No source for any of it and no restart figure."
+- id: webdo-gct-mdhilla-restart-2026-12-14
+  title: "GCT : Mdhilla 1 reprend sa production après trois semaines d'arrêt"
+  publisher: Webdo Tunisie
+  date: 2026-12-14
+  url: https://www.webdo.tn/fr/actualite/national/gct-mdhilla-1-reprend-sa-production-apres-trois-semaines-darret/408675/
+  tier: 3
+  lang: fr
+  excerpt: Selon Mosaïque FM, la reprise est intervenue à la suite de l'arrivée d'une cargaison d'environ 4000 tonnes importées de l'étranger.
+  note: "By Mohamed Fethi, dated « lundi 14 décembre 2026 10:06 », four paragraphs. Credits Mosaique FM and adds context not in the others: the May 2026 stoppage for lack of liquid sulphur, the restart at the end of September after more than four months, and November sulphur-supply problems at Mdhilla and Gabes. No source for the November sentence."
+- id: realites-gct-mdhilla-restart-2026-12-14
+  title: "المجمع الكيميائي: استئناف نشاط وحدة المظيلة 1"
+  publisher: Realites (realites.com.tn)
+  date: 2026-12-14
+  url: https://realites.com.tn/ar/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9-1/
+  tier: 4
+  lang: ar
+  excerpt: استأنفت وحدة الإنتاج «المظيلة 1» التابعة للمجمع الكيميائي التونسي نشاطها مساء أمس، فور وصول شحنة تقدر بأربعة آلاف طن من مادة «الأمونيا» (البخارة)، تم توريدها من الخارج
+  note: Signed O.Z, published 10:43, closing with the credit «الديوان اف ام». Adds a gloss found nowhere else, ««الأمونيا» (البخارة)», ammonia; Diwan FM's own text carries no such word, so the gloss is Realites's.
+- id: assabah-gct-mdhilla-stop-2026-12-01
+  title: قفصة.. توقف نشاط مصنع الفسفاط المظيلة1
+  publisher: Assabah News (Dar Assabah)
+  date: 2026-12-01
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%87%D8%A7%D8%AA/1125664-%D9%82%D9%81%D8%B5%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D9%81%D8%B3%D9%81%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A91/
+  tier: 3
+  lang: ar
+  excerpt: توقف العمل منذ أمس الاثنين، بمصنع المظيلة1 التابع للمجمع الكيميائي التونسي، نتيجة نفاد مخزون مادة البخارة التي تُعدّ من المواد الأولية الضرورية لتشغيل وحدات الإنتاج بالمجمع وفق مصدر مسؤول
+  note: By Raouf Ayari, published Tuesday 1 December at 16:53, eighty minutes before Mosaique. « Since yesterday Monday » dates the stoppage to Monday 30 November, the weekday and calendar agreeing; it is the earliest dated statement of the stoppage found, and it cites a responsible source. Text read through the search index; the page itself did not load.
+- id: lapresse-gct-mdhilla-prior-restart-2026-09-30
+  title: "GCT: L'usine Mdhilla 1 reprend du service après plus de quatre mois d'arrêt"
+  publisher: La Presse de Tunisie
+  date: 2026-09-30
+  url: https://www.lapresse.tn/2026/09/30/gct-lusine-mdhilla-1-reprend-du-service-apres-plus-de-quatre-mois-darret/
+  tier: 3
+  lang: fr
+  excerpt: L'usine Mdhilla 1, relevant du Groupe Chimique Tunisien (GCT), a repris ses activités après une période d'arrêt de plus de quatre mois, consécutive à l'épuisement de son stock de soufre liquide, le 18 mai dernier, une matière première indispensable au fonctionnement de plusieurs unités industrielles du groupe.
+  note: Read in full at source, two minutes, 30 September. Dated 18 May as the start of the previous stoppage and names liquid sulphur as the missing material, with the Ormuz strait crisis and supplier defaults as the cause. This is the second restart of the same unit in under three months.
+- id: gct-site-production-2026-12-14
+  title: Production du GCT — Chaine de valeur
+  publisher: Groupe Chimique Tunisien (gct.com.tn)
+  date: 2026-12-14
+  url: http://www.gct.com.tn/chaine-de-valeur/production-du-gct/
+  tier: 2
+  lang: fr
+  excerpt: Après extraction et enrichissement, la roche phosphatée sera transportée par chemin de fer vers les sites de transformation situés à Sfax, Skhira, Gabès et M'dhilla pour être utilisée en tant que matière première dans la production de l'Acide Phosphorique et des Engrais.
+  note: "Institutional site, undated, read 14 December 2026. GCT's own description of the chain: rock phosphate reaches Mdhilla by rail from the Gafsa basin, so a cargo imported by sea is not CPG's ordinary feed. The value-chain page adds that the ports receive imported sulphur and ammonia, sulphur at Sfax and Gabes and ammonia at Gabes, and that Mdhilla makes TSP."

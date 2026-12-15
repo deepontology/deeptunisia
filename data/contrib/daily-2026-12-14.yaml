@@ -1,0 +1,433 @@
+# daily-2026-12-14: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-13T11:56:02Z (the newest feed item of the 2026-12-13
+#   run) to 2026-12-14T13:43:05Z (the newest item after this run's second
+#   `npm run feed` in full mode). 40 items were screened: African Manager 34,
+#   Kapitalis 6. The window was frozen to the run's window.tsv and window.json
+#   before the first data run, because `npm run data` reloads feed/feed.json
+#   from origin/feed.
+# Sources used: `npm run feed` in full mode at 2026-12-14 15:03 local. The
+#   first run skipped African Manager, Inkyfada, BBC News, France 24 and Al
+#   Jazeera on robots.txt network errors (ENETUNREACH, CONNECT_TIMEOUT) and
+#   returned 9 items; a retry at 15:06 fetched African Manager 100 (31 new),
+#   Inkyfada 10 (6 new) and Kapitalis 10 (6 new), and the window became 40.
+#   The Inkyfada additions were older than the window; Nawaat had no new item.
+#   Both runs exited 0; the first was partial, the retry complete.
+# Previous run: the 2026-12-13 sweep is done and merged (canonical 9de01b8).
+#   origin/main is 310 events, 3,451 sources (3,275 cited) and cutoff
+#   2026-12-13. Its one event and 11 sources are not repeated here.
+# Research fanned out to four children with the dt-research brief, one narrow
+#   topic each: gct, jort, budget and gap. At most 4 live. Their findings are
+#   folded below.
+# Cutoff: the proposed event is dated 2026-12-13, equal to origin/main's
+#   cutoff. A merge pass must move time.cutoff to 2026-12-14 (the coverage
+#   date) and update the pinned defaults in scripts/parameters.ts and
+#   scripts/test-parameters.ts by hand, because scripts/merge-daily.ts only
+#   advances the cutoff for a record dated after it.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: mosaique-ar-gct-mdhilla-restart-2026-12-14
+    title: "بعد توقف لـ3 أسابيع: عودة نشاط وحدات المجمع الكيميائي التونسي بالمظيلة"
+    publisher: Mosaique FM
+    date: "2026-12-14"
+    url: "https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D9%87%D8%A7%D8%AA/1540328/%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D9%84%D9%803-%D8%A3%D8%B3%D8%A7%D8%A8%D9%8A%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9"
+    tier: 3
+    lang: ar
+    excerpt: >-
+      استأنفت وحدات المجمع الكيميائي التونسي بالمظيلة نشاطها، بعد توقف دام
+      أكثر من ثلاثة أسابيع، وذلك إثر تزويد المصنع بمادة «البخارة» التي تم
+      توريدها من الخارج لتأمين حاجيات الإنتاج.
+    note: >-
+      Published 09:03, by Emad Toumi. The earliest full account found and the
+      text every other French or Arabic version follows. Page is served
+      client-side and returned no body to a direct fetch; read through the
+      search index. Names no source and no unit list.
+
+  - id: mosaique-fr-gct-mdhilla-restart-2026-12-14
+    title: "GCT: Reprise de l'activité à Mdhilla, après trois semaines d'arrêt"
+    publisher: Mosaique FM
+    date: "2026-12-14"
+    url: https://www.mosaiquefm.net/fr/actualite-regional-tunisie/1540330/gct-reprise-de-l-activite-a-mdhilla-apres-trois-semaines-d-arret
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les unités du Groupe chimique tunisien (GCT) à Mdhilla ont repris leur
+      activité après plus de trois semaines d'arrêt, à la suite de
+      l'approvisionnement de l'usine en « vapeur », importée de l'étranger pour
+      assurer les besoins de la production.
+    note: >-
+      Published 09:13, ten minutes after the Arabic edition. Renders «البخارة»
+      as « vapeur », i.e. steam. This is the clearest evidence that the French
+      cluster descends from one Arabic text rather than from separate
+      reporting.
+
+  - id: assabah-gct-mdhilla-restart-2026-12-14
+    title: "بعد توقفه لمدة أسبوعين.. استئناف نشاط وحدة انتاج الفسفاط المظيلة1"
+    publisher: Assabah News (Dar Assabah)
+    date: "2026-12-14"
+    url: "https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1128431-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81%D9%87-%D9%84%D9%85%D8%AF%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD/"
+    tier: 3
+    lang: ar
+    excerpt: >-
+      استأنفت وحدة الانتاج التابعة للمجمع الكيميائي التونسي المظيلة1 نشاطها
+      مساء أمس الأحد 13 ديسمبر 2026، فور وصول شحنة تقدر بأربعة آلاف طن من مادة
+      البخارة، التي تم توريدها من الخارج
+    note: >-
+      Published 09:57. The only outlet whose headline says two weeks
+      («أسبوعين») rather than three; its body says the unit stopped on Monday
+      1 December. Page returned a transport error to a direct fetch; text read
+      through the search index, including the closing line «كان قد توقف عن
+      العمل يوم الاثنين 1 ديسمبر الجاري».
+
+  - id: diwanfm-gct-mdhilla-restart-2026-12-14
+    title: "قفصة: استئناف نشاط وحدة انتاج المظيلة 1"
+    publisher: Diwan FM (Radio Diwan)
+    date: "2026-12-14"
+    url: "https://diwanfm.net/news/%D8%AC%D9%87%D9%88%D9%8A%D8%A9/%D9%82%D9%81%D8%B5%D8%A9%3A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9-1"
+    tier: 4
+    lang: ar
+    excerpt: >-
+      استأنفت وحدة الانتاج التابعة للمجمع الكيميائي التونسي المظيلة1 نشاطها
+      مساء امس، فور وصول شحنة تقدر بأربعة آلاف طن من مادة البخارة، التي تم
+      توريدها من الخارج لتامين تصدير مادة ثلاثي الفسفاط الرفيع و تسويقه بالسوق
+      التونسية، وفق ما أفاد به مصدر مسؤول بالمجمع الكيميائي التونسي
+    note: >-
+      Read in full at source; schema.org datePublished 2026-12-14 10:56:12.
+      The clearest attribution of the day: «وفق ما أفاد به مصدر مسؤول بالمجمع
+      الكيميائي التونسي», i.e. a responsible source at the GCT. Names Mdhilla
+      1 only and adds that it stopped on Monday 1 December. Says the cargo was
+      to secure TSP export and domestic sales.
+
+  - id: africanmanager-gct-mdhilla-restart-2026-12-14
+    title: "Le GCT de Mdhilla redémarre après trois semaines à l'arrêt"
+    publisher: African Manager
+    date: "2026-12-14"
+    url: https://africanmanager.com/le-gct-de-mdhilla-redemarre-apres-trois-semaines-a-larret/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Cette reprise fait suite à l'approvisionnement de l'usine en matière
+      première, importé de l'étranger pour répondre aux besoins de la
+      production, selon les informations rapportées par Mosaïque FM.
+    note: >-
+      Read at source, three paragraphs, filed under « Presse locale » and
+      signed Africanmanager. Says « matière première » and gives no name for
+      it. Credits Mosaique FM. No figure for output or value.
+
+  - id: lapresse-gct-mdhilla-restart-2026-12-14
+    title: "Mdhilla : le complexe chimique reprend sa production après trois semaines d'arrêt"
+    publisher: La Presse de Tunisie
+    date: "2026-12-14"
+    url: https://www.lapresse.tn/2026/12/14/mdhilla-le-complexe-chimique-reprend-sa-production-apres-trois-semaines-darret/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les unités du Groupe Chimique Tunisien (GCT) à Mdhilla ont repris leurs
+      activités après un arrêt de plus de trois semaines, à la suite de
+      l'approvisionnement de l'usine en « bakhara », une matière première
+      importée de l'étranger pour répondre aux besoins de la production.
+    note: >-
+      Read in full at source, signed « La Presse », dated 14 December, three
+      paragraphs. Renders the term « bakhara » and calls it a raw material
+      without saying what it is. No source and no figure.
+
+  - id: businessnews-gct-mdhilla-restart-2026-12-14
+    title: "Mdhilla : le Groupe chimique tunisien relance sa production après trois semaines d'arrêt"
+    publisher: Business News
+    date: "2026-12-14"
+    url: https://businessnews.com.tn/2026/12/14/mdhilla-le-groupe-chimique-tunisien-relance-sa-production-apres-trois-semaines-darret/1433695/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Cette remise en marche intervient à la faveur de l'arrivée d'une
+      cargaison de 4.000 tonnes de matière première importée, notamment le
+      phosphate lavé destiné à assurer l'approvisionnement de l'usine et la
+      continuité de la production.
+    note: >-
+      Read in full at source, by Nadya Jennene, published 09:17 and updated
+      10:17. The only outlet read that names a material, « notamment le
+      phosphate lavé »; the « notamment » leaves the cargo mixed. Adds
+      background attributed to the GCT chief executive: an April 2026 group
+      activity rate below 40 per cent, about 2 Mt of phosphate a year and
+      about 600,000 t of sulphur, and a 25 per cent supply deficit for DAP and
+      ammonitrate. No source for any of it and no restart figure.
+
+  - id: webdo-gct-mdhilla-restart-2026-12-14
+    title: "GCT : Mdhilla 1 reprend sa production après trois semaines d'arrêt"
+    publisher: Webdo Tunisie
+    date: "2026-12-14"
+    url: https://www.webdo.tn/fr/actualite/national/gct-mdhilla-1-reprend-sa-production-apres-trois-semaines-darret/408675/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Selon Mosaïque FM, la reprise est intervenue à la suite de l'arrivée
+      d'une cargaison d'environ 4000 tonnes importées de l'étranger.
+    note: >-
+      By Mohamed Fethi, dated « lundi 14 décembre 2026 10:06 », four
+      paragraphs. Credits Mosaique FM and adds context not in the others: the
+      May 2026 stoppage for lack of liquid sulphur, the restart at the end of
+      September after more than four months, and November sulphur-supply
+      problems at Mdhilla and Gabes. No source for the November sentence.
+
+  - id: realites-gct-mdhilla-restart-2026-12-14
+    title: "المجمع الكيميائي: استئناف نشاط وحدة المظيلة 1"
+    publisher: Realites (realites.com.tn)
+    date: "2026-12-14"
+    url: "https://realites.com.tn/ar/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A6%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A9-1/"
+    tier: 4
+    lang: ar
+    excerpt: >-
+      استأنفت وحدة الإنتاج «المظيلة 1» التابعة للمجمع الكيميائي التونسي
+      نشاطها مساء أمس، فور وصول شحنة تقدر بأربعة آلاف طن من مادة «الأمونيا»
+      (البخارة)، تم توريدها من الخارج
+    note: >-
+      Signed O.Z, published 10:43, closing with the credit «الديوان اف ام».
+      Adds a gloss found nowhere else, ««الأمونيا» (البخارة)», ammonia; Diwan
+      FM's own text carries no such word, so the gloss is Realites's.
+
+  - id: assabah-gct-mdhilla-stop-2026-12-01
+    title: "قفصة.. توقف نشاط مصنع الفسفاط المظيلة1"
+    publisher: Assabah News (Dar Assabah)
+    date: "2026-12-01"
+    url: "https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%87%D8%A7%D8%AA/1125664-%D9%82%D9%81%D8%B5%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D9%86%D8%B4%D8%A7%D8%B7-%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D9%81%D8%B3%D9%81%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%B8%D9%8A%D9%84%D8%A91/"
+    tier: 3
+    lang: ar
+    excerpt: >-
+      توقف العمل منذ أمس الاثنين، بمصنع المظيلة1 التابع للمجمع الكيميائي
+      التونسي، نتيجة نفاد مخزون مادة البخارة التي تُعدّ من المواد الأولية
+      الضرورية لتشغيل وحدات الإنتاج بالمجمع وفق مصدر مسؤول
+    note: >-
+      By Raouf Ayari, published Tuesday 1 December at 16:53, eighty minutes
+      before Mosaique. « Since yesterday Monday » dates the stoppage to Monday
+      30 November, the weekday and calendar agreeing; it is the earliest dated
+      statement of the stoppage found, and it cites a responsible source. Text
+      read through the search index; the page itself did not load.
+
+  - id: lapresse-gct-mdhilla-prior-restart-2026-09-30
+    title: "GCT: L'usine Mdhilla 1 reprend du service après plus de quatre mois d'arrêt"
+    publisher: La Presse de Tunisie
+    date: "2026-09-30"
+    url: https://www.lapresse.tn/2026/09/30/gct-lusine-mdhilla-1-reprend-du-service-apres-plus-de-quatre-mois-darret/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'usine Mdhilla 1, relevant du Groupe Chimique Tunisien (GCT), a repris
+      ses activités après une période d'arrêt de plus de quatre mois,
+      consécutive à l'épuisement de son stock de soufre liquide, le 18 mai
+      dernier, une matière première indispensable au fonctionnement de
+      plusieurs unités industrielles du groupe.
+    note: >-
+      Read in full at source, two minutes, 30 September. Dated 18 May as the
+      start of the previous stoppage and names liquid sulphur as the missing
+      material, with the Ormuz strait crisis and supplier defaults as the
+      cause. This is the second restart of the same unit in under three
+      months.
+
+  - id: gct-site-production-2026-12-14
+    title: "Production du GCT — Chaine de valeur"
+    publisher: Groupe Chimique Tunisien (gct.com.tn)
+    date: "2026-12-14"
+    url: http://www.gct.com.tn/chaine-de-valeur/production-du-gct/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Après extraction et enrichissement, la roche phosphatée sera transportée
+      par chemin de fer vers les sites de transformation situés à Sfax, Skhira,
+      Gabès et M'dhilla pour être utilisée en tant que matière première dans la
+      production de l'Acide Phosphorique et des Engrais.
+    note: >-
+      Institutional site, undated, read 14 December 2026. GCT's own
+      description of the chain: rock phosphate reaches Mdhilla by rail from the
+      Gafsa basin, so a cargo imported by sea is not CPG's ordinary feed. The
+      value-chain page adds that the ports receive imported sulphur and
+      ammonia, sulphur at Sfax and Gabes and ammonia at Gabes, and that Mdhilla
+      makes TSP.
+
+events:
+  - id: ev-gct-mdhilla-restart-2026-12-13
+    date: "2026-12-13"
+    title_en: "The GCT plant at Mdhilla resumes production after a stoppage of more than three weeks"
+    title_fr: "L'usine du Groupe chimique tunisien à Mdhilla reprend sa production après plus de trois semaines d'arrêt"
+    title_ar: "المجمع الكيميائي التونسي بالمظيلة يستأنف نشاطه بعد أكثر من ثلاثة أسابيع من التوقف"
+    category: economic
+    subcategory: mining-energy
+    location:
+      - gov-gafsa
+    actors: []
+    institutions:
+      - gct
+    causes: []
+    consequences: []
+    summary: >-
+      In the night of Sunday 13 December 2026 the units of the Groupe chimique
+      tunisien (GCT) at Mdhilla, in Gafsa governorate, resumed production,
+      according to Mosaique FM (Arabic at 09:03 and French at 09:13), and the
+      outlets that relay it. Mosaique says the plant was supplied with a raw
+      material it calls «البخارة» (bakhara) imported from abroad, and that the
+      restart began after the arrival of a cargo of about 4,000 tonnes. Diwan
+      FM and Assabah News attribute the account to « a responsible source » at
+      the GCT and name Mdhilla 1, the triple-superphosphate and phosphoric acid
+      plant; African Manager and Webdo credit Mosaique FM outright. La Presse
+      de Tunisie and Business News carry the same account, Business News
+      calling the cargo « notamment le phosphate lavé », and Realites renders
+      the material as ammonia, crediting Diwan FM whose own text does not use
+      the word. No list of units, no restart date beyond the night of 13
+      December and no output figure is given by any of them.
+
+      The stoppage is dated, and the dates do not fit the « more than three
+      weeks ». Assabah News published at 16:53 on Tuesday 1 December that work
+      had stopped « since yesterday Monday », i.e. Monday 30 November, a
+      pairing of weekday and date that holds; Mosaique FM reported the stoppage
+      that evening and African Manager repeated it on 2 December crediting
+      Mosaique. Twelve or thirteen days separate 30 November or 1 December
+      from 13 December, and Assabah's 14 December headline says two weeks, not
+      three. RTCI reported on 3 November that, for lack of sulphur, the Mdhilla
+      and Gabes plants were already running slow with one
+      triple-superphosphate chain still in service, which could support a
+      longer partial shutdown of the complex but dates nothing. No outlet read
+      reconciles the two.
+
+      The previous stoppage frames the episode. Mdhilla 1 stopped on 18 May
+      2026 for lack of liquid sulphur and restarted at the end of September
+      after more than four months, per La Presse de Tunisie. Assabah called
+      that stoppage « the bakhara crisis » while La Presse named liquid
+      sulphur; the co-reference is the strongest evidence in the corpus that
+      bakhara names sulphur, and it is an inference, not a statement any source
+      makes. GCT's own value chain has rock phosphate reaching Mdhilla by rail
+      and imported sulphur and ammonia arriving at Sfax and Gabes, so a cargo
+      imported by sea is not the ordinary CPG feed. No GCT communique, industry
+      ministry, presidency or government statement, and no JORT text, concerns
+      the restart; the only Mdhila item in JORT 116 of 4 December authorises a
+      150 kV line from the Mdhila substation to the El Ksar photovoltaic plant.
+
+      The restart is dated, placed and consistently described, and a GCT source
+      is named as such by two newsrooms, which is enough to know that the
+      company put the fact into circulation. It is not B: every text read
+      descends from one Gafsa account, the French versions share one skeleton,
+      three outlets credit Mosaique FM by name, and the two that name a source
+      name the same unnamed official. Adding mastheads to one report does not
+      add a witness. It is not A: no communique, board or ministry record, JORT
+      text, cargo document or figure. The record stays at C.
+    confidence: C
+    verification: needs-primary-source
+    attributed_to: >-
+      An unnamed « responsible source » at the Groupe chimique tunisien, as
+      Diwan FM and Assabah News put it, relayed by Mosaique FM (Arabic 09:03,
+      French 09:13, Emad Toumi) and copied from it by African Manager (« selon
+      les informations rapportées par Mosaïque FM »), Webdo, La Presse de
+      Tunisie, Business News, Tunisie Numerique, RTCI, Managers, Assabah News
+      and Realites (crediting Diwan FM). The stoppage is Mosaique FM's of
+      1 December 18:30 and 19:12 and Assabah News's of 1 December 16:53. The
+      previous stoppage and restart are La Presse de Tunisie's of 30 September
+      2026. The process description is GCT's own site. No GCT communique,
+      ministry or government statement was found.
+    reasoning: >-
+      The event is a dated production restart at a state-owned industrial
+      complex that sits inside the phosphate recovery thread (see
+      ev-zouari-phosphate-emergency-plan-2026-11-22), so it belongs in the
+      graph as a dated economic event rather than a note. It stays at C: the
+      Mosaique FM report is the origin, African Manager and Webdo say so
+      explicitly, La Presse and Business News reproduce the same wording, and
+      Business News offers context but not an independent account of the
+      restart. Adding mastheads to one radio report does not add a witness, and
+      no primary record exists. Basis is left unset so the pipeline derives it,
+      because a C record with needs-primary-source cannot assert reported. The
+      location is the governorate because Mdhilla is a delegation inside Gafsa
+      and there is no place record for the chemical complex; place-mdhilla-mine
+      is the mine, not the plant. No person id is attached because no official
+      is named in the restart reports.
+
+      Three points are left as they stand rather than harmonised. The length of
+      the stoppage: « more than three weeks » is asserted without a start date,
+      the only dated accounts give 30 November or 1 December, and the
+      arithmetic yields twelve or thirteen days. The material: the corpus
+      offers bakhara, boukhara, steam, washed phosphate and ammonia, and no
+      source defines the word. The unit: « the units at Mdhilla » and
+      « Mdhilla 1 » are both in circulation and no source lists them.
+    falsifiable_by: >-
+      A GCT communique, board minute or ministry statement on the restart, or
+      one that denies it; a customs, port or shipping record for the cargo
+      giving its tonnage, origin, supplier and date, which would also fix what
+      bakhara is; the GCT purchase or import contract behind the cargo; a
+      production figure or a unit-by-unit restart notice for Mdhilla; evidence
+      that the stoppage began in November 2026, which would make « more than
+      three weeks » right and the 1 December date wrong, or evidence that it
+      began on 1 December, which would make the three weeks wrong; an official
+      designation of bakhara as sulphur, phosphate or ammonia; or a report from
+      an independent newsroom that sourced the restart itself rather than
+      repeating Mosaique FM.
+    disputes:
+      - claim: >-
+          The Mdhilla plant had been stopped for more than three weeks before
+          the restart of 13 December 2026.
+        held_by: >-
+          Mosaique FM (14 December 2026), repeated by La Presse de Tunisie,
+          Business News, Tunisie Numerique, RTCI, Webdo, Managers, Diwan FM,
+          African Manager and Realites; contradicted in the same corpus by
+          Assabah News, whose 14 December headline says two weeks, and by the
+          dated reports that put the stoppage on 30 November or 1 December.
+        source: assabah-gct-mdhilla-restart-2026-12-14
+        assessment: >-
+          Twelve or thirteen days separate 30 November or 1 December from
+          13 December, so « more than three weeks » cannot be right for
+          Mdhilla 1 as dated. It could describe the complex, which RTCI
+          reported on 3 November was already running slow with one TSP chain
+          left, but no outlet says so and none gives a start date for that
+          partial shutdown. Unresolved; the record asserts neither figure.
+        status: open
+      - claim: The imported cargo was washed phosphate.
+        held_by: Business News (14 December 2026)
+        source: businessnews-gct-mdhilla-restart-2026-12-14
+        assessment: >-
+          The only outlet read that names a material, and it hedges with
+          « notamment », so at most part of a mixed cargo; its text otherwise
+          follows the common account and gives no source of its own. GCT's own
+          description of the chain has rock phosphate arriving at Mdhilla by
+          rail rather than by sea, which makes an imported phosphate cargo
+          unusual but not impossible if CPG's supply failed. Not adopted and
+          not rejected.
+        status: open
+      - claim: The imported material is ammonia, « الأمونيا » (bakhara).
+        held_by: Realites (14 December 2026), crediting Diwan FM
+        source: realites-gct-mdhilla-restart-2026-12-14
+        assessment: >-
+          The gloss appears nowhere else; Diwan FM's own text, read at source,
+          carries no such word. GCT's site puts ammonia imports at Gabes, for
+          DAP and ammonium nitrate, not at Mdhilla, which makes TSP and
+          phosphoric acid, and the La Presse and Assabah accounts of this
+          unit's earlier stoppage turn on sulphur. One outlet's gloss, not
+          adopted.
+        status: open
+    sources:
+      - mosaique-ar-gct-mdhilla-restart-2026-12-14
+      - mosaique-fr-gct-mdhilla-restart-2026-12-14
+      - assabah-gct-mdhilla-restart-2026-12-14
+      - diwanfm-gct-mdhilla-restart-2026-12-14
+      - africanmanager-gct-mdhilla-restart-2026-12-14
+      - lapresse-gct-mdhilla-restart-2026-12-14
+      - businessnews-gct-mdhilla-restart-2026-12-14
+      - webdo-gct-mdhilla-restart-2026-12-14
+      - realites-gct-mdhilla-restart-2026-12-14
+      - assabah-gct-mdhilla-stop-2026-12-01
+      - lapresse-gct-mdhilla-prior-restart-2026-09-30
+      - gct-site-production-2026-12-14
+
+notes:
+  - "Window and state file. 40 feed items dated after 2026-12-13T11:56:02Z through 2026-12-14T13:43:05Z: African Manager 34, Kapitalis 6. The first full-mode `npm run feed` at 15:03 skipped African Manager, Inkyfada, BBC News, France 24 and Al Jazeera on robots.txt network errors (ENETUNREACH, CONNECT_TIMEOUT) and returned 9 items; the retry at 15:06 fetched African Manager 100 (31 new), Inkyfada 10 (6 new) and Kapitalis 10 (6 new), and the window became 40. The window was frozen to the run's window.tsv and window.json before the first data run, because npm run data reloads feed/feed.json from origin/feed. The inherited .opencode/state/last-run.json was the stale 2026-12-02 file again; it is rewritten at the end of this run."
+  - "Previous run. The 2026-12-13 sweep is done and merged (canonical 9de01b8). origin/main is 310 events, 3,451 sources (3,275 cited) and cutoff 2026-12-13. Its one event (Tunisia-Indonesia health memorandum) and 11 sources are not repeated."
+  - "GCT Mdhilla. ev-gct-mdhilla-restart-2026-12-13: units at Mdhilla resumed in the night of 13 December after a stoppage the outlets describe as more than three weeks, after a cargo of about 4,000 tonnes of imported material. Grade C with needs-primary-source: Mosaique FM is the origin and every French outlet read either credits it or reproduces its wording; Diwan FM and Assabah name the same unnamed GCT source; Business News adds context, not an independent account. Assabah's 1 December report dates the stoppage to 30 November, twelve or thirteen days before the restart, which does not fit the three weeks; the material is rendered bakhara, boukhara, steam, washed phosphate and ammonia and is not defined by any source. Webdo adds the May-September 2026 stoppage for lack of liquid sulphur; La Presse dates that stoppage to 18 May and the restart to the end of September. No GCT, ministry, presidency or JORT release. The full witness map is in the GCT research file."
+  - "JORT and official acts. Zero records. At 15:11 Tunis on 14 December the Imprimerie Officielle's latest-issue block lists laws 118 of 11 December, annonces legales 152 of 11 December, tribunal immobilier 094 of 11 December and the local-collectivities gazette 090 of 11 December; nothing dated 12, 13 or 14 December. index.jort.tn counts 118 Arabic and 118 French issues for 2026. No issue 119 and no special issue exists; the series is twice weekly, Tuesday and Friday, so the next number is expected on Tuesday 15 December, after this window. JORT 118 carries two acts: law 2026-22 at p. 2950 and the finance minister's order of 11 December on the distribution of budget credits at p. 3050, already described in the canonical finance-law event. Presidency, pm.gov.tn, ARP and TAP show no act in the window. The full check is in the JORT research file."
+  - "Budget recruitment answer. Zero candidates. The 32,557 positions and 26,894 new posts are a government staffing programme presented with the 2027 draft budget, not a line of the enacted finance law: law 2026-22, article 9, authorises 692,702 agents in total and contains neither figure. The figure was public from 25 October 2026 in TAP's ministerial distribution and was restated by the finance minister and the head of government in the joint plenary on 9 November. The ARP question by Meriem Cherif is dated 19 October 2026; the government answer is dated 8 December 2026 and was published on the ARP site on 10 December, before the 13 December wave, and Al Chourouk reported it on 11 December. The 2026 comparison (51,878 positions, 22,523 new posts for higher-education graduates) comes from the 2026 budget documents. The only new element in the window is the answer's training detail. The primary documents are in the budget research file."
+  - "Official-news gap. Zero records, and the top of the state is quiet in the window. The scan of TAP, La Presse, Business News, Mosaique FM, the ARP and pm.gov.tn found no decree, verdict, detention, resignation, appointment, procurement award or military communique between 13 December 12:00Z and 14 December 14:00Z. What the feed missed is second-order: Nafti's phone call with the Arab League secretary-general on 13 December; two UGTT statements ahead of the 17 December march; the CTCPM letter before the 15 December UN moratorium vote; the agriculture ministry's answer to MP Senia Ben Mabrouk on felling at Sidi Dhrif (state domain) and Ain Zaghouan (permits to the private landowner); the Zarzis-Marseille winter crossings resuming on 13 December after nine years; STEG smart-meter outages at Le Kram from 14 to 19 December; a Tabarka exchange-office robbery arrest; a drug-trafficking feature resting on customs figures given on 9 December; the SOL by Melia reopening of the former Thabraca hotel at Tabarka; and the Bako Motors and BlueFive items. None carries a decision, instrument or counterparty. The presidency could not be read directly: presidence.tn and presidence.gov.tn return NXDOMAIN from this host, and its silence is inferred from TAP, whose politics section carries no presidency item in the window. An ISIE recall vote in Imada Sidi Boubaker 1 (Gafsa) surfaced 11 minutes after the scan closed and is left for the next run. The full scan is in the gap research file."
+  - "ITCEQ report. The 10th Arab Development Report (2026), co-produced by the ITCEQ, the Arab Planning Institute and the Egyptian Institute of Planning, was published under the title « Competitivite et resilience des economies arabes face au nouveau protectionnisme ». It puts Tunisia's 2015-2024 average competitiveness index at 0.34 and its resilience index at 0.42, its economic complexity at 0.43 for 2020-2024 against 0.35 for 2015-2019, its integration into global value chains at 50.7 per cent, public debt at 82.8 per cent of GDP and the IMF credit outstanding at 0.66 billion dollars. A report, not a dated power event."
+  - "Forests forum. Agriculture minister Ezzeddine Ben Cheikh opened the Forum des forets in Tunis on 14 December on « Investir dans les ecosystemes forestiers » and called on companies, banks, insurers and investors to finance forest and pasture protection. The forestry director general, Mohamed Noufel Ben Haha, put the summer 2026 fires at nearly 23,000 hectares, the forest area at about one million hectares and its users at 800,000 to one million people; six priority initiatives in Kroumirie, Mejel Bel Abbes and the dorsal are offered to private partners, and a dedicated fund is under consideration. A forum and a call, with no instrument, award or fund decision."
+  - "SONEDE and STEG statements. At the 40th Journees de l'Entreprise (Sousse, 10-12 December) SONEDE chief executive Abdelhamid Menja said the main obstacle to the company's projects is a shortage of engineers and specialist executives, with retirement and emigration and foreign offers up to twenty times local pay. Separately, energy-transition expert Nidhal Ouerfelli told Mosaique FM there is no absolute guarantee against power cuts in summer 2027, a statement already reported on 12 December. Statements, no instrument."
+  - "Health, trade and market notes. The president of the Tunisian association for the right to health, Abdelaziz Messaoudi, put the health ministry's budget at no more than 5.5 per cent of the state budget against the WHO's 8 per cent recommendation and said 2.2 million Tunisians remain uninsured, at a seminar on universal health coverage. INS put the eleven-month trade deficit at 26,358.2 MD against 20,168.5 MD a year earlier, with exports at 62,277.8 MD (+7.5 per cent), imports at 88,635.9 MD (+13.5 per cent) and coverage at 70.3 per cent. The BVMT bulletin of 9 December recorded four block trades worth 34.6 MDT, on Banque de Tunisie and STAR. Measurements and market operations, not graph claims."
+  - "Company notes. Nouvelair's 2025 accounts, read through Tuninvest Sicar's report, show revenue growth and a satisfactory EBITDA margin without a single figure, and a 30 MDT dividend paid in 2025 for 2024; the company is unlisted and publishes no accounts. Bako Motors, the Tunisian electric micro-vehicle maker founded in 2021, opened its first dealership in Montreux, Switzerland, per the Tunisian embassy in Bern. Neither is a dated power event."
+  - "Other notes. The INT's Nasreddine Bahri put mobile internet access at 93 per cent and fixed internet at 52.6 per cent, with about 11.3 million mobile subscriptions. Taoufik Mustapha, the environment ministry's national focal point for the UN climate convention, put Tunisia's NDC 3.0 financing need at about 55 billion dollars over 2026-2035 and said the money must come as grants, not commercial loans. The agriculture ministry answered a written ARP question by Nizar Seddik on Nefta and Hazoua water: two substitution wells are planned, the Nefta 22 deep well is back at 22 litres per second and 14 substitution wells were drilled in the decade. The UGTT is mobilising ahead of the 17 December national march; Attayar's Hichem Ajbouni published a critique of the president on Facebook; the CTCPM wrote to the foreign ministry ahead of the 15 December UN moratorium vote. The Journees de l'Entreprise follow-ups and the Africa First Expo opening are event coverage, not records."
+  - "Out of scope. World news (Israel, Gaza, Iran, Libya, Algeria, Morocco, the G20, the Meta outage, the China earthquake), culture (the cathedral Christmas concert, JCC 2026, the Luxembourg competitions, the Neapolis theatre), sport, weather, opinion (the AI and diplomas pieces, the EU association editorial) and accidents were dropped."
+  - "Cutoff and merge. The event is dated 2026-12-13, equal to origin/main's cutoff. A merge pass must move time.cutoff to 2026-12-14 (the coverage date) and update scripts/parameters.ts and scripts/test-parameters.ts by hand, because scripts/merge-daily.ts only advances the cutoff for a record dated after it."
+  - "Hygiene. npm run agents:discover -- --agent verification wrote 149 flags; --agent contradiction wrote 1,657 overlapping-tenure candidates. A static scan of data/positions.yaml finds 20 positions with a verified: end at or before 2026-06. Three V9 influence edges are unmoored: rel-atika-chebil-business-foreign-brands-reported-influence, rel-naoufel-saied-abou-khater-reported-influence and rel-atika-chebil-abdelaziz-makhloufi-reported-influence. V17 has 19 lines mentioning rupture, unchanged. No duplicate event ids were found in the window."
+  - "Landing copy. npm run stats:write refreshed landing/index.html: the inline French and Arabic dictionaries still carried the pre-beta Agora card wording while landing/_strings.fr.json, _strings.ar.json and the committed English HTML were already updated by main's 14 December copy commit. The regenerated file is committed with this run so test-clean-tree sees a clean tree; it changes no figure and no claim."
+  - "Outbox gate. The daily file has 12 sources and 1 event. The outbox gate and a direct schema and reference check are run at the end of the run; their result is recorded in docs/ops/daily-2026-12-14.md."

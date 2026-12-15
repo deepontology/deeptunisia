@@ -14308,3 +14308,58 @@
     the communique and TAP give; TAP files from Tunis, so its dateline is not evidence that the signature happened in Tunis."
   falsifiable_by: The instrument text, a signature page, a joint communique or an official bilateral record giving a different date, venue, signatory, title or scope; an Indonesian health ministry or Indonesian embassy statement describing the instrument differently, or denying that it was signed on 12 December; a JORT or other official publication showing ratification or entry into force; evidence that the November "protocole d'accord" is a different instrument; or evidence that the signed text covers telemedicine, medicine control or food safety, which the December communique's four fields omit.
   subcategory: development-cooperation
+- id: ev-gct-mdhilla-restart-2026-12-13
+  date: 2026-12-13
+  title_en: The GCT plant at Mdhilla resumes production after a stoppage of more than three weeks
+  title_fr: L'usine du Groupe chimique tunisien à Mdhilla reprend sa production après plus de trois semaines d'arrêt
+  title_ar: المجمع الكيميائي التونسي بالمظيلة يستأنف نشاطه بعد أكثر من ثلاثة أسابيع من التوقف
+  category: economic
+  summary: |-
+    In the night of Sunday 13 December 2026 the units of the Groupe chimique tunisien (GCT) at Mdhilla, in Gafsa governorate, resumed production, according to Mosaique FM (Arabic at 09:03 and French at 09:13), and the outlets that relay it. Mosaique says the plant was supplied with a raw material it calls «البخارة» (bakhara) imported from abroad, and that the restart began after the arrival of a cargo of about 4,000 tonnes. Diwan FM and Assabah News attribute the account to « a responsible source » at the GCT and name Mdhilla 1, the triple-superphosphate and phosphoric acid plant; African Manager and Webdo credit Mosaique FM outright. La Presse de Tunisie and Business News carry the same account, Business News calling the cargo « notamment le phosphate lavé », and Realites renders the material as ammonia, crediting Diwan FM whose own text does not use the word. No list of units, no restart date beyond the night of 13 December and no output figure is given by any of them.
+    The stoppage is dated, and the dates do not fit the « more than three weeks ». Assabah News published at 16:53 on Tuesday 1 December that work had stopped « since yesterday Monday », i.e. Monday 30 November, a pairing of weekday and date that holds; Mosaique FM reported the stoppage that evening and African Manager repeated it on 2 December crediting Mosaique. Twelve or thirteen days separate 30 November or 1 December from 13 December, and Assabah's 14 December headline says two weeks, not three. RTCI reported on 3 November that, for lack of sulphur, the Mdhilla and Gabes plants were already running slow with one triple-superphosphate chain still in service, which could support a longer partial shutdown of the complex but dates nothing. No outlet read reconciles the two.
+    The previous stoppage frames the episode. Mdhilla 1 stopped on 18 May 2026 for lack of liquid sulphur and restarted at the end of September after more than four months, per La Presse de Tunisie. Assabah called that stoppage « the bakhara crisis » while La Presse named liquid sulphur; the co-reference is the strongest evidence in the corpus that bakhara names sulphur, and it is an inference, not a statement any source makes. GCT's own value chain has rock phosphate reaching Mdhilla by rail and imported sulphur and ammonia arriving at Sfax and Gabes, so a cargo imported by sea is not the ordinary CPG feed. No GCT communique, industry ministry, presidency or government statement, and no JORT text, concerns the restart; the only Mdhila item in JORT 116 of 4 December authorises a 150 kV line from the Mdhila substation to the El Ksar photovoltaic plant.
+    The restart is dated, placed and consistently described, and a GCT source is named as such by two newsrooms, which is enough to know that the company put the fact into circulation. It is not B: every text read descends from one Gafsa account, the French versions share one skeleton, three outlets credit Mosaique FM by name, and the two that name a source name the same unnamed official. Adding mastheads to one report does not add a witness. It is not A: no communique, board or ministry record, JORT text, cargo document or figure. The record stays at C.
+  actors: []
+  institutions:
+    - gct
+  location:
+    - gov-gafsa
+  confidence: C
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The Mdhilla plant had been stopped for more than three weeks before the restart of 13 December 2026.
+      held_by: Mosaique FM (14 December 2026), repeated by La Presse de Tunisie, Business News, Tunisie Numerique, RTCI, Webdo, Managers, Diwan FM, African Manager and Realites; contradicted in the same corpus by Assabah News, whose 14 December headline says two weeks, and by the dated reports that put the stoppage on 30 November or 1 December.
+      source: assabah-gct-mdhilla-restart-2026-12-14
+      assessment: Twelve or thirteen days separate 30 November or 1 December from 13 December, so « more than three weeks » cannot be right for Mdhilla 1 as dated. It could describe the complex, which RTCI reported on 3 November was already running slow with one TSP chain left, but no outlet says so and none gives a start date for that partial shutdown. Unresolved; the record asserts neither figure.
+      status: open
+    - claim: The imported cargo was washed phosphate.
+      held_by: Business News (14 December 2026)
+      source: businessnews-gct-mdhilla-restart-2026-12-14
+      assessment: The only outlet read that names a material, and it hedges with « notamment », so at most part of a mixed cargo; its text otherwise follows the common account and gives no source of its own. GCT's own description of the chain has rock phosphate arriving at Mdhilla by rail rather than by sea, which makes an imported phosphate cargo unusual but not impossible if CPG's supply failed. Not adopted and not rejected.
+      status: open
+    - claim: The imported material is ammonia, « الأمونيا » (bakhara).
+      held_by: Realites (14 December 2026), crediting Diwan FM
+      source: realites-gct-mdhilla-restart-2026-12-14
+      assessment: The gloss appears nowhere else; Diwan FM's own text, read at source, carries no such word. GCT's site puts ammonia imports at Gabes, for DAP and ammonium nitrate, not at Mdhilla, which makes TSP and phosphoric acid, and the La Presse and Assabah accounts of this unit's earlier stoppage turn on sulphur. One outlet's gloss, not adopted.
+      status: open
+  sources:
+    - mosaique-ar-gct-mdhilla-restart-2026-12-14
+    - mosaique-fr-gct-mdhilla-restart-2026-12-14
+    - assabah-gct-mdhilla-restart-2026-12-14
+    - diwanfm-gct-mdhilla-restart-2026-12-14
+    - africanmanager-gct-mdhilla-restart-2026-12-14
+    - lapresse-gct-mdhilla-restart-2026-12-14
+    - businessnews-gct-mdhilla-restart-2026-12-14
+    - webdo-gct-mdhilla-restart-2026-12-14
+    - realites-gct-mdhilla-restart-2026-12-14
+    - assabah-gct-mdhilla-stop-2026-12-01
+    - lapresse-gct-mdhilla-prior-restart-2026-09-30
+    - gct-site-production-2026-12-14
+  verification: needs-primary-source
+  attributed_to: An unnamed « responsible source » at the Groupe chimique tunisien, as Diwan FM and Assabah News put it, relayed by Mosaique FM (Arabic 09:03, French 09:13, Emad Toumi) and copied from it by African Manager (« selon les informations rapportées par Mosaïque FM »), Webdo, La Presse de Tunisie, Business News, Tunisie Numerique, RTCI, Managers, Assabah News and Realites (crediting Diwan FM). The stoppage is Mosaique FM's of 1 December 18:30 and 19:12 and Assabah News's of 1 December 16:53. The previous stoppage and restart are La Presse de Tunisie's of 30 September 2026. The process description is GCT's own site. No GCT communique, ministry or government statement was found.
+  reasoning: |-
+    The event is a dated production restart at a state-owned industrial complex that sits inside the phosphate recovery thread (see ev-zouari-phosphate-emergency-plan-2026-11-22), so it belongs in the graph as a dated economic event rather than a note. It stays at C: the Mosaique FM report is the origin, African Manager and Webdo say so explicitly, La Presse and Business News reproduce the same wording, and Business News offers context but not an independent account of the restart. Adding mastheads to one radio report does not add a witness, and no primary record exists. Basis is left unset so the pipeline derives it, because a C record with needs-primary-source cannot assert reported. The location is the governorate because Mdhilla is a delegation inside Gafsa and there is no place record for the chemical complex; place-mdhilla-mine is the mine, not the plant. No person id is attached because no official is named in the restart reports.
+    Three points are left as they stand rather than harmonised. The length of the stoppage: « more than three weeks » is asserted without a start date, the only dated accounts give 30 November or 1 December, and the arithmetic yields twelve or thirteen days. The material: the corpus offers bakhara, boukhara, steam, washed phosphate and ammonia, and no source defines the word. The unit: « the units at Mdhilla » and « Mdhilla 1 » are both in circulation and no source lists them.
+  falsifiable_by: A GCT communique, board minute or ministry statement on the restart, or one that denies it; a customs, port or shipping record for the cargo giving its tonnage, origin, supplier and date, which would also fix what bakhara is; the GCT purchase or import contract behind the cargo; a production figure or a unit-by-unit restart notice for Mdhilla; evidence that the stoppage began in November 2026, which would make « more than three weeks » right and the 1 December date wrong, or evidence that it began on 1 December, which would make the three weeks wrong; an official designation of bakhara as sulphur, phosphate or ammonia; or a report from an independent newsroom that sourced the restart itself rather than repeating Mosaique FM.
+  subcategory: mining-energy
