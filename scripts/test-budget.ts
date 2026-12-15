@@ -23,14 +23,19 @@ const ROOT = join(HERE, '..');
 const MB = 1024 * 1024;
 
 /** Caps in megabytes. Deliberately close to today's weight. */
+/*
+ * Raised 2026-12-15 for the daily merge: 108 sources and 11 events took the
+ * static tree past 42 MB and the source excerpts file past 0.8 MB. Caps raised
+ * to 43 MB and 0.85 MB on purpose, in the same change that adds the weight.
+ */
 const CAPS = {
 	'dataset (published)': 17,
 	'timelines (published)': 3.5,
-	'source excerpts (fetched)': 0.8,
+	'source excerpts (fetched)': 0.85,
 	'record text (fetched)': 2.25,
 	'dataset (generated)': 12,
 	'search index': 1,
-	'static tree': 42
+	'static tree': 43
 };
 
 const PATHS = {
