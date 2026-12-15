@@ -14363,3 +14363,485 @@
     Three points are left as they stand rather than harmonised. The length of the stoppage: « more than three weeks » is asserted without a start date, the only dated accounts give 30 November or 1 December, and the arithmetic yields twelve or thirteen days. The material: the corpus offers bakhara, boukhara, steam, washed phosphate and ammonia, and no source defines the word. The unit: « the units at Mdhilla » and « Mdhilla 1 » are both in circulation and no source lists them.
   falsifiable_by: A GCT communique, board minute or ministry statement on the restart, or one that denies it; a customs, port or shipping record for the cargo giving its tonnage, origin, supplier and date, which would also fix what bakhara is; the GCT purchase or import contract behind the cargo; a production figure or a unit-by-unit restart notice for Mdhilla; evidence that the stoppage began in November 2026, which would make « more than three weeks » right and the 1 December date wrong, or evidence that it began on 1 December, which would make the three weeks wrong; an official designation of bakhara as sulphur, phosphate or ammonia; or a report from an independent newsroom that sourced the restart itself rather than repeating Mosaique FM.
   subcategory: mining-energy
+- id: ev-ghannouchi-appareil-secret-appeal-2026-12-14
+  date: 2026-12-14
+  title_en: Tunis appeal court upholds Ghannouchi's life sentence and raises Larayedh's term in Ennahdha 'secret apparatus' case
+  title_fr: La Cour d'appel de Tunis confirme la perpétuité contre Ghannouchi et porte à 47 ans la peine de Larayedh dans l'affaire de l'« appareil secret » d'Ennahdha
+  title_ar: محكمة الاستئناف بتونس تؤيد السجن المؤبد للغنوشي وترفع عقوبة العريض إلى 47 سنة في قضية «الجهاز السري» لحركة النهضة
+  category: legal
+  summary: >-
+    Late on Monday 14 December 2026, in the night of 14 to 15 December, the criminal chamber specialised in terrorism cases at the Tunis Court of Appeal (la chambre criminelle spécialisée dans les affaires de terrorisme près la Cour d'appel de Tunis; الدائرة الجنائية المختصة بالنظر في قضايا الإرهاب بمحكمة الاستئناف بتونس) issued its final rulings on appeal in the Ennahdha "secret apparatus" case, reported to involve 34 accused (Diwan FM, Kapitalis, Business News, Assabah News, Babnet, Realites Magazine, Middle East Online, Arabi21). The chamber had postponed the case to a 14 December hearing on 3 December (Babnet). Most reports place the pronouncement on Monday evening or in the night of 14 to 15 December; Al Jazeera English dates it to Tuesday 15 December, and Tunisie Numerique English gives Monday evening 14 December. The record uses 2026-12-14.
+  
+    Diwan FM, citing an informed source, reported Ghannouchi sentenced to life imprisonment plus 30 additional years; Ali Larayedh to 47 years; Fathi Beldi to life imprisonment plus 50 years; Samir Hannachi to life imprisonment plus 30 years; Ridha Barouni to life imprisonment plus 76 years; Mustapha Khedher to life imprisonment plus 96 years; Kais Baccar to 48 years; and Belhassen Naccache to 46 years. It said the remaining sentences ranged from 18 years for former security cadres to life imprisonment with additional terms for other accused held in detention, at liberty or in absentia, and that all defendants were placed under administrative supervision for five years after serving their prison terms. Mosaique FM, as quoted by Webmanagercenter, Business News, Assabah News, Webdo, Babnet, Realites Magazine, Middle East Online, Arabi21 and Al Jazeera English carry the same central outcomes, with Al Jazeera English saying the court increased Laarayedh's sentence from 42 to 47 years, and
+    Webdo comparing the appeal terms with the 2 June 2026 first-instance judgment (Ghannouchi life plus 30 unchanged, Khedher life plus 96 unchanged, Laarayedh 42 to 47). Al Jazeera English reports that Ghannouchi's lawyer Mounia Bouali said the rulings "add to the rest of the sentences aimed at persecuting the opposition" and called the decision "political in nature and linked to the political context in which they were issued", and that Ennahdha executive bureau member Belkacem Hassan called the rulings "unjust and arbitrary" and said the trials "lack the most basic conditions of a fair trial and violate defence guarantees as well as constitutional and legal principles". Arabi21 carries an Ennahdha statement of Tuesday 15 December calling the rulings a dangerous precedent in the history of political trials, and Al Jazeera English reports the National Salvation Front called for Ghannouchi's release on health grounds.
+  
+    The charges carried by the case file, as restated in appeal reports, are forming a terrorist entente or organisation (تكوين وفاق إرهابي), deliberately joining a terrorist entente or organisation linked to terrorist crimes, placing skills and expertise at the disposal of a terrorist entente or organisation and of persons linked to terrorist crimes, and other terrorist offences under the anti-terrorism law (Diwan FM and La Presse on 2 June; L'Economiste Maghrebin on 2 June; Middle East Online and African Manager on 15 December). The file was opened in early 2022 after a complaint by the public prosecution and the defence committee for Chokri Belaid and Mohamed Brahmi, assassinated in February and July 2013; it was initially handled at the Ariana Court of First Instance and transferred in September 2023 to the Judicial Counter-Terrorism Pole (Business News, Webdo, Middle East Online). Ennahdha denies the existence of a secret apparatus and calls the case political.
+  
+    A conflicting account appears in La Presse, Tunisie Numerique English, one African Manager article and Webmanagercenter's second 15 December article: they say the Court of Appeal "confirmed the first-instance judgment" and reproduce the 2 June list with 35 accused and Laarayedh at 42 years. Webmanagercenter's first article, quoting Mosaique FM, and Diwan FM, Business News, Webdo, Assabah, Babnet, Realites, Middle East Online, Al Jazeera and Arabi21 give Laarayedh 47 years. No judgment text, case number, court communique, hearing minute or TAP item on the appeal ruling was found; the specialised chamber has no graph id, so the record cites judiciary, and ennahda as the movement whose leaders were convicted.
+  actors:
+    - rached-ghannouchi
+    - ali-laarayedh
+  institutions:
+    - judiciary
+    - ennahda
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The appeal ruling was pronounced on Tuesday 15 December 2026.
+      held_by: Al Jazeera English (15 December 2026), which writes "In a ruling on Tuesday".
+      source: aljazeera-en-ghannouchi-appeal-2026-12-15
+      assessment: Diwan FM, Kapitalis, Business News, Webdo, Realites Magazine and Middle East Online place the ruling on Monday evening 14 December or in the night of 14 to 15 December; Tunisie Numerique English gives Monday evening 14 December; La Presse and African Manager write lundi soir. The hearing was set for 14 December (Babnet, 3 December). The record uses 14 December 2026 and treats the Tuesday date as the same overnight pronouncement reported the next day.
+      status: open
+    - claim: The Court of Appeal confirmed the first-instance judgment, leaving Ali Larayedh's sentence at 42 years in a case of 35 accused.
+      held_by: La Presse de Tunisie (15 December 2026), Tunisie Numerique English (15 December 2026) and one African Manager article (15 December 2026), all citing a judicial source; Webmanagercenter's detailed 15 December article repeats the same first-instance list.
+      source: lapresse-appareil-secret-appel-2026-12-15
+      assessment: Diwan FM, Mosaique FM as quoted by Webmanagercenter, Business News, Assabah News, Webdo, Babnet, Realites Magazine, Middle East Online, Al Jazeera English and Arabi21 report 47 years for Larayedh, and Webdo and Al Jazeera English state the increase from 42 to 47; those accounts put the number of accused at 34. The 47-year figure and 34 accused are adopted as the better-supported report, with the confirmation account kept as an unresolved conflict pending the judgment text.
+      status: open
+  sources:
+    - diwanfm-appareil-secret-appel-2026-12-15
+    - kapitalis-appareil-secret-appel-2026-12-15
+    - mosaique-webmanager-ar-appareil-secret-appel-2026-12-15
+    - businessnews-appareil-secret-appel-2026-12-15
+    - webdo-appareil-secret-appel-2026-12-15
+    - assabah-appareil-secret-appel-2026-12-15
+    - babnet-appareil-secret-appel-2026-12-15
+    - realites-appareil-secret-appel-2026-12-15
+    - meo-appareil-secret-appel-2026-12-15
+    - lapresse-appareil-secret-appel-2026-12-15
+    - tunisienumerique-en-appareil-secret-appel-2026-12-15
+    - africanmanager-appareil-secret-appel-2026-12-15
+    - aljazeera-en-ghannouchi-appeal-2026-12-15
+    - arabi21-ennahdha-statement-appeal-2026-12-15
+    - babnet-appareil-secret-audience-2026-12-03
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Diwan FM (15 December 2026, citing a source it describes as informed) for the full sentence list, the 34 accused, the five-year administrative supervision and the Monday night date; Mosaique FM as quoted by Webmanagercenter for the 47 years for Laarayedh, the life sentence for Ghannouchi, the remote hearing and Ghannouchi's refusal to attend; Business News, Assabah News, Webdo, Babnet, Realites Magazine and Middle East Online for the same main terms and the night of 14 to 15 December; Kapitalis for the Monday evening 14 December date, explicitly relaying Diwan FM; Al Jazeera English for the increase of Laarayedh's sentence from 42 to 47 years, the Tuesday 15 December date and the reactions of Mounia Bouali and Belkacem Hassan; Arabi21 for the Ennahdha statement of 15 December; La Presse de Tunisie, Tunisie Numerique English and one African Manager article for the conflicting account that the court confirmed the first-instance judgment with 35 accused and 42 years for Laarayedh.
+  reasoning: "The event is graded B because separately written accounts by several credible outlets carry the court, the life sentence plus 30 years for Ghannouchi, the 34 accused, the five-year administrative supervision and the long terms against named co-defendants: Diwan FM cites its own informed source, Mosaique FM is quoted by Webmanagercenter, Business News publishes its own article by Nadya Jennene, Assabah News has its own byline (Saida Missaoui), Webdo compares the appeal terms with 2 June, and Al Jazeera English reports the increase for Laarayedh and quotes Mounia Bouali and Belkacem Hassan. It does not reach A: no judgment, case number, court communique, hearing minute or TAP appeal item was retrieved, and all accounts rest on anonymous judicial or informed sources. The count of mastheads overstates the number of origins: Kapitalis explicitly relays Diwan FM and is one origin with it; Webmanagercenter relays Mosaique FM; several French-language lists (Business News, Realites,
+    Middle East Online) share wording and ordering; La Presse, Tunisie Numerique English, one African Manager article and Webmanagercenter's other 15 December article reproduce the first-instance list (35 accused, Laarayedh 42) while describing the appeal as a confirmation, which may reflect a TAP judicial source report or recycled first-instance text. The Larayedh term and the accused count are therefore recorded with an explicit dispute; the weight of separately written reports gives 47 years and 34 accused, but the conflict is not resolved. The date discrepancy is likewise kept: the hearing was set for 14 December, the earliest reports published on 15 December (Babnet updated at 09:09, Business News at 09:38, Diwan FM at 11:14) say the ruling came on Monday night or in the night of 14 to 15 December, while Al Jazeera English dates it to Tuesday; the record date 2026-12-14 marks the evening the ruling began. Diwan FM and Babnet describe the rulings as final; no source read states
+    whether cassation is open. The case is distinct from the other Ghannouchi cases (conspiracy, Instalingo, foreign funding) mentioned by Webdo and Al Jazeera, and from the \"black room\" case linked to Mustapha Khedher. The event is not a duplicate: no canonical event in data/events.yaml mentions the secret apparatus case."
+  falsifiable_by: The appeal judgment text, its case number, a court communique, a hearing minute or a TAP judicial report on the appeal ruling would settle the ruling date (14 or 15 December), the exact sentence list, the number of accused (34 or 35), whether Ali Larayedh's term was raised from 42 to 47 years or left at 42, and whether the rulings are final or open to cassation. A correction by Diwan FM, Mosaique FM or the court on the sentence list or the accused count would change the record. Any document showing that the court upheld the first-instance judgment without change would change the Larayedh and accused-count statements and the dispute assessment.
+  subcategory: appeal-ruling
+- id: ev-ghannouchi-appareil-secret-verdict-2026-06-02
+  date: 2026-06-02
+  title_en: Tunis first-instance court sentences Ghannouchi to life in Ennahdha 'secret apparatus' case
+  title_fr: Le tribunal de première instance de Tunis condamne Ghannouchi à la perpétuité dans l'affaire de l'« appareil secret » d'Ennahdha
+  title_ar: المحكمة الابتدائية بتونس تحكم بالسجن المؤبد على الغنوشي في قضية «الجهاز السري» لحركة النهضة
+  category: legal
+  summary: "On Tuesday evening 2 June 2026 the criminal chamber specialised in terrorism cases at the Tunis Court of First Instance (المحكمة الابتدائية بتونس; tribunal de première instance de Tunis) delivered its judgments in the Ennahdha \"secret apparatus\" case, with sentences ranging from 10 years to life imprisonment, according to a judicial source cited by Tunis Afrique Presse (TAP) at 19:21 and relayed by Diwan FM at 19:57, La Presse de Tunisie, L'Economiste Maghrebin and Al Jazeera English (published 3 June and referring to Tuesday). TAP reported the convictions on charges of forming a terrorist entente (تكوين وفاق إرهابي), deliberately joining a terrorist entente related to terrorist crimes (الانضمام عمدا بأي عنوان كان داخل تراب الجمهورية إلى وفاق إرهابي له علاقة بالجرائم الإرهابية), placing skills and expertise at the disposal of a terrorist entente and of persons linked to terrorist crimes (وضع كفاءات وخبرات على ذمة وفاق إرهابي وعلى ذمة أشخاص لهم علاقة بالجرائم الإرهابية), and
+    other terrorist offences under the anti-terrorism law. The court sentenced Mustapha Khedher to life imprisonment plus 96 years; Ridha Barouni, Taher Boubahri, Kamel Laifi and seven other accused to life imprisonment plus 76 years; Fathi Beldi to life imprisonment plus 50 years; Abdelaziz Daghsni to life imprisonment plus 37 years; Kamel Bedoui to life imprisonment plus 32 years; Samir Hannachi to life imprisonment plus 30 years; Rached Ghannouchi to life imprisonment plus 30 years; Kais Baccar to 48 years; Belhassen Naccache to 46 years; Ali Larayedh to 42 years; and Ali Ferchichi to 34 years, with three accused sentenced to 18 years, four to 12 years and two to 10 years. All convicted persons were placed under administrative supervision for five years. The number of accused was 35: Mosaique FM (1 June), La Presse and L'Economiste Maghrebin give 35, with Mosaique FM specifying five in detention, twelve at liberty, eleven in absentia and seven detained in other cases. The file was
+    opened in early 2022 after a complaint by the public prosecution and the defence committee for Chokri Belaid and Mohamed Brahmi, assassinated in February and July 2013, and was initially handled by the public prosecution at the Ariana Court of First Instance before being transferred in September 2023 to the Judicial Counter-Terrorism Pole (La Presse, L'Economiste, Diwan FM, Al Jazeera). Ennahdha denied the allegations and called the case political (La Presse, Al Jazeera). No judgment text, case number, court communique or hearing minute was retrieved; the specialised chamber has no graph id, so the record cites judiciary and ennahda."
+  actors:
+    - rached-ghannouchi
+    - ali-laarayedh
+  institutions:
+    - judiciary
+    - ennahda
+  location:
+    - gov-tunis
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - tap-ar-appareil-secret-verdict-2026-06-02
+    - lapresse-appareil-secret-verdict-2026-06-02
+    - diwanfm-appareil-secret-verdict-2026-06-02
+    - leconomiste-appareil-secret-verdict-2026-06-02
+    - aljazeera-en-ghannouchi-verdict-2026-06-03
+    - mosaique-fr-appareil-secret-preview-2026-06-01
+  verification: needs-primary-source
+  attributed_to: "A judicial source cited by Tunis Afrique Presse (TAP) in its Arabic report published 2 June 2026 at 19:21 and relayed by Diwan FM (19:57, marked \"Source: TAP\"), La Presse de Tunisie, L'Economiste Maghrebin and Al Jazeera English (3 June); Mosaique FM (1 June) for the 35 accused and their procedural status and for confirming the hearing before TAP; La Presse and Al Jazeera for the Ennahdha denial and case history."
+  reasoning: "The event is graded C because every outlet read traces the verdict and the sentence list to one origin: a judicial source cited by Tunis Afrique Presse, the state news agency. Diwan FM marks its report \"Source: TAP\" and reproduces the TAP text; La Presse and L'Economiste Maghrebin attribute the details to a judicial source to TAP; Al Jazeera English says the court sentenced Ghannouchi to life plus 30 years, reported Tunis Afrique Presse; RT Arabic, Tunisie Telegraph and Realites relay the same TAP text. Multiple mastheads do not make several independent witnesses. It is not A because no judgment text, case number, court communique or hearing minute was retrieved, and it is not B because the corroborating outlets are relays of the same TAP report rather than separate reporting. The date is fixed by TAP's timestamp (2 June 2026, 19:21) and its text \"Tuesday evening\"; La Presse says \"mardi soir\"; Al Jazeera English is dated 3 June and refers to Tuesday, and no source
+    read places the verdict on another day. The 35 accused and the sentence list come from the TAP copy relayed by Diwan FM, La Presse and L'Economiste; the appeal reports of 15 December 2026 give 34 accused and a Larayedh term of 47 years, and the change between the two figures is not explained by any source. The specialised chamber has no graph id, so the record cites judiciary; ennahda is cited as the movement whose leaders were convicted. The event is not a duplicate: no canonical event in data/events.yaml mentions the secret apparatus case."
+  falsifiable_by: The judgment text, case number, court communique or hearing minute of the Tunis Court of First Instance would settle the exact date (2 June 2026), the accused count (35), the charge wording and the sentence list. A TAP correction or a court document giving a different date, number of accused or sentence would change the record. Any document showing the case is the same proceeding as the appeal ruling recorded separately is expected and does not merge the two dated events.
+  subcategory: terrorism-court-verdict
+- id: ev-chiboub-land-verdict-2026-12-15
+  date: 2026-12-15
+  title_en: Tunis court sentences Slim Chiboub to four years in prison plus a fine in a land reclassification case
+  title_fr: Le tribunal de première instance de Tunis condamne Slim Chiboub à quatre ans de prison et à une amende dans une affaire foncière
+  title_ar: المحكمة الابتدائية بتونس تحكم بسجن سليم شيبوب أربعة أعوام مع خطية مالية في قضية عقارية
+  category: legal
+  summary: On Tuesday 15 December 2026 the criminal chamber specialised in financial corruption cases at the Tunis Court of First Instance sentenced the businessman Slim Chiboub to four years in prison plus a fine, in first instance and in his presence, in a land case. According to Annahar News's report of the 14 December hearing, the accusation was exploitation by a public official of his position to obtain an undue advantage for himself or another and harm to the administration. The court reserved the file for deliberation after the Monday 14 December session and pronounced the verdict the next day, as Kapitalis (relaying Diwan FM citing a judicial source), Business News, Webdo, Assabah News, Al Chourouk, L'Economiste Maghrebin, Tunisie Telegraph, Tuniscope and Annahar News report. The file concerns a property expropriated for public interest and replaced by another property whose agricultural classification was changed to building land without respect for legal procedures, according
+    to Webdo and Business News; Tunisie Telegraph places the replacement property at Karch El Ghaba (كرش الغابة). Kapitalis, relaying Diwan FM, describes it as state real estate acquired illegally after a change of its original purpose. The same chamber imposed an identical four-year prison sentence and a fine on a second accused; Al Chourouk, Tuniscope and Tunisie Telegraph name him الحبيب النيفر, while Webdo says his identity and the fine amount were not communicated. No source read gives the amount of the fine, a case number, a judgment text or a court communique. Chiboub appeared free in this file while detained in another case; Kapitalis recalls his last detention on 27 June 2024. No source read reports an appeal lodged. The event is separate from the 26 June 2026 IVD reconciliation verdict, where the same Tunis court imposed a five-year term on Chiboub and a joint fine of 1.776 billion dinars, and from the May 2022 Marina de Gammarth case.
+  actors:
+    - slim-chiboub
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - kapitalis-chiboub-land-verdict-2026-12-15
+    - businessnews-chiboub-land-verdict-2026-12-15
+    - webdo-chiboub-land-verdict-2026-12-15
+    - assabah-chiboub-land-verdict-2026-12-15
+    - alchourouk-chiboub-land-verdict-2026-12-15
+    - leconomiste-chiboub-land-verdict-2026-12-15
+    - tunisietelegraph-chiboub-land-verdict-2026-12-15
+    - tuniscope-chiboub-land-verdict-2026-12-15
+    - annahar-chiboub-hearing-2026-12-14
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Kapitalis relaying Diwan FM citing a judicial source for the verdict date, court and four-year sentence plus fine; Business News, Webdo, Assabah News, Al Chourouk, L'Economiste Maghrebin, Tunisie Telegraph, Tuniscope and Annahar News for the court, the first-instance in-presence character, the identical four-year sentence on a second accused and the land-case particulars; Al Chourouk, Tuniscope and Tunisie Telegraph for the second accused's name الحبيب النيفر; Webdo and Business News for the expropriation, replacement property and agricultural reclassification; Tunisie Telegraph for the Karch El Ghaba location and the reclassification; Annahar News for the 14 December hearing and the charge; Webdo for the statement that the fine amount was not published.
+  reasoning: "The event reaches B, not C, because several separately written accounts carry the same court, date, sentence and land-case facts: Business News, Webdo, Assabah News, Al Chourouk, L'Economiste Maghrebin, Tunisie Telegraph, Tuniscope and Kapitalis published accounts on 15 December, and Annahar News reported the 14 December hearing and the charge. It does not reach A: no judgment text, case number, court communique or hearing minute was retrieved, no official source was read, and Kapitalis explicitly relays Diwan FM citing a judicial source. The date is fixed by Kapitalis (\"ce mardi 15 décembre 2026\") and by the 15 December publication times of Al Chourouk (10:24), Business News (10:33), Assabah (11:02), Webdo (12:29) and L'Economiste (15:11), all after the 14 December hearing that Annahar News reports. The court is the criminal chamber specialised in financial corruption at the Tunis Court of First Instance, named in full by Kapitalis, Business News, Webdo, L'Economiste and
+    Annahar. The first-instance character follows from every account (\"ابتدائيا حضوريا\", \"en première instance et en présence\"). The four-year sentence and the fine are consistent across all nine accounts; the second accused received the same four-year prison term, and Al Chourouk, Tuniscope and Tunisie Telegraph name him الحبيب النيفر. The fine amount is absent from every account read, and Webdo says it was not communicated, so none is recorded. The property descriptions differ in emphasis: Kapitalis, relaying Diwan FM, says state real estate was acquired illegally after a change of its original purpose; Annahar, Webdo, Business News, Tunisie Telegraph and Tuniscope say Chiboub's property was expropriated for public use and replaced by another property whose agricultural classification was changed without legal procedures. The record preserves both formulations with attribution rather than choosing one. Chiboub's detention in another case is consistently noted as separate from his
+    free status in this file; the June 2026 IVD verdict and the May 2022 Marina de Gammarth sentence are distinct files, as Webdo itself stresses. As a first-instance judgment in presence, the verdict is subject to ordinary appeal, but no source read reports an appeal lodged and none gives an appeal deadline, so the record states only that no appeal is reported. No canonical event covers this land verdict, and canonical data contains the person id slim-chiboub, the institution id judiciary and the place id gov-tunis; the second accused has no canonical person id and is named only in prose."
+  falsifiable_by: The judgment text, the case number, a court communique or a hearing minute from the Tunis Court of First Instance would settle the exact date, the charge article, the fine amount, the second accused's full identity and the description of the property. A court or defence record showing an appeal lodged, or a final judgment, would change the statement that no appeal is reported. A correction by one of the outlets on the fine, the second accused's name or the nature of the property (state property acquired by Chiboub rather than his expropriated property replaced by state land) would require the corresponding sentence to be revised. A court document linking the file to the IVD or Marina de Gammarth cases would require the separation note to be reconsidered, though it would not by itself merge the events.
+  subcategory: corruption-verdict
+- id: ev-chahed-fine-2026-12-14
+  date: 2026-12-14
+  title_en: Ariana court fines former prime minister Youssef Chahed 80,000 dinars for failing to declare assets
+  title_fr: Le tribunal de première instance de l'Ariana condamne l'ancien chef du gouvernement Youssef Chahed à une amende de 80 000 dinars pour non-déclaration de patrimoine
+  title_ar: المحكمة الابتدائية بأريانة تقضي بتخطئة رئيس الحكومة الأسبق يوسف الشاهد بـ80 ألف دينار من أجل عدم التصريح بالمكاسب
+  category: legal
+  summary: On Monday 14 December 2026 the misdemeanour or criminal chamber (الدائرة الجناحية; Business News calls it the chambre correctionnelle) of the Ariana Court of First Instance fined former prime minister Youssef Chahed 80,000 dinars in a case concerning failure to declare assets and other financial offences, according to Babnet (22:50), Al Chourouk (23:37), Assabah News (15 December, 08:13), Business News (15 December, 12:56), L'Economiste Maghrebin (15 December, 15:56), Hakaek Online (15 December) and Tunisie Telegraph (15 December). Business News writes that the court pronounced the fine on 14 December 2026 and that the Ariana public prosecutor had referred Chahed free (renvoyé en liberté); Babnet, Assabah, Hakaek and L'Economiste say the prosecution referred him free (بحالة سراح). Business News and L'Economiste report that Chahed is abroad. No source read states whether the judgment was in presence or in absentia, gives the case number, quotes the judgment, describes a court
+    communique, or reports an appeal, a payment or the enforcement status of the fine. The file is distinct from the 2 March 2026 six-year prison sentence imposed on Chahed by the financial-corruption criminal chamber of the Tunis Court of First Instance over the unfreezing of Marouane Mabrouk's assets, which the appeal court upheld on 3 July 2026 and which canonical event mabrouk-chahed-sentenced already carries.
+  actors:
+    - youssef-chahed
+  institutions:
+    - judiciary
+  location:
+    - gov-ariana
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - babnet-chahed-fine-2026-12-14
+    - alchourouk-chahed-fine-2026-12-14
+    - assabah-chahed-fine-2026-12-15
+    - businessnews-chahed-fine-2026-12-15
+    - leconomiste-chahed-fine-2026-12-15
+    - hakaekonline-chahed-fine-2026-12-15
+    - tunisietelegraph-chahed-fine-2026-12-15
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Babnet (14 December 2026, 22:50) for the Ariana Court of First Instance misdemeanour chamber, the 80,000 dinar fine, the failure-to-declare charges and the free referral; Al Chourouk (14 December 2026, 23:37) for the same chamber, amount and charges; Assabah News (15 December 2026, 08:13) for the fine and charges; Business News (15 December 2026, 12:56) for the date 14 December 2026, the chambre correctionnelle, the failure-to-declare-assets and other financial offences, the free referral, and Chahed's residence abroad; L'Economiste Maghrebin (15 December 2026, 15:56) for the chamber, the fine, the free referral and his residence abroad; Hakaek Online and Tunisie Telegraph (15 December 2026) for the corroborating account and the separate six-year sentence.
+  reasoning: "The event reaches B, not C, because several separately written accounts carry the same court, date, amount and charges: Babnet and Al Chourouk published late on 14 December, and Assabah News, Business News, L'Economiste Maghrebin, Hakaek Online and Tunisie Telegraph followed on 15 December. It does not reach A: no judgment text, case number, court communique or hearing minute was retrieved, the accounts rely on the court outcome without naming a judicial source, and no TAP dispatch was read directly. The date is fixed by Business News (\"le 14 décembre 2026\") and by the publication times of Babnet (22:50) and Al Chourouk (23:37) on 14 December. The court is the Ariana Court of First Instance, sitting in its misdemeanour or criminal chamber. The amount, 80,000 dinars, is consistent across every account read. The accusation is failure to declare assets (عدم التصريح بالمكاسب) and other financial offences; no article number is given. The prosecution had referred Chahed free;
+    the sources do not say whether he was present at the hearing or tried in absentia, and Business News and L'Economiste state only that he is abroad. No appeal, payment or enforcement status is reported, so none is recorded. The record separates this fine from the 2 March 2026 six-year prison sentence in the Marouane Mabrouk asset-unfreezing case, which canonical event mabrouk-chahed-sentenced already carries; other proceedings mentioned by Tunisie Telegraph are in separate files and are not part of this record. Canonical data has the person id youssef-chahed, the institution id judiciary and the region id gov-ariana."
+  falsifiable_by: The judgment text, the case number, a court communique or a hearing minute from the Ariana Court of First Instance would settle the exact date, the chamber's name, the charge articles, whether the judgment was in presence or in absentia, and the fine's payment or appeal status. A court or defence record showing an appeal lodged or a different amount would change the record. Reporting that the fine was imposed on another date or by a different court would move the date or location. A court document linking this file to the Marouane Mabrouk asset-unfreezing case or to another prosecution of Chahed would require the separation note to be revised.
+  subcategory: sentencing
+- id: ev-court-of-accounts-sanad-2026-12-14
+  date: 2026-12-14
+  title_en: Tunisia's Court of Accounts announces deployment of the Sanad AI platform developed with Libya's audit bureau
+  title_fr: La Cour des comptes tunisienne annonce le déploiement de la plateforme d'IA Sanad développée avec son homologue libyenne
+  title_ar: محكمة المحاسبات التونسية تعلن تفعيل منصة الذكاء الاصطناعي سند المطورة مع ديوان المحاسبة الليبي
+  category: political
+  summary: On Monday 14 December 2026 Tunisia's Court of Accounts announced the deployment of the artificial intelligence platform "Sanad" (سند) under the memorandum of understanding concluded with Libya's audit bureau, Diwan al Muhasaba (ديوان المحاسبة), on cooperation in artificial intelligence, according to the Court's announcement reported by TAP at 21:53 and reproduced by La Presse de Tunisie, African Manager and Webmanagercenter on 15 December. The Court said a technical team from the Libyan institution carried out the installation, configuration and commissioning during a working visit in Tunisia; the platform is adapted from the Libyan "Diwan Bot" platform to the technical and institutional environment of the Tunisian Court; and the deployment crowns joint visits, expertise exchanges and workshops on AI in audit work and its governance. Libya's state news agency LANA reported on 29 November 2026 that the Libyan Audit Bureau had announced the completion of installation,
+    configuration and deployment of Sanad by a technical team led by the director of its information technology office during a working visit to Tunisia, under clause 4 of the memorandum of understanding between the two institutions, and described Sanad as a customized second iteration of Diwan Bot equipped with a knowledge base of Tunisian laws, legislation, regulations and administrative directives and the Court's visual identity. No signed memorandum text, signature date, instrument number, duration or JORT publication was found. The Tunisian announcement date is Monday 14 December 2026; LANA's earlier date of 29 November 2026 is recorded as the date the Libyan side announced completion of the installation.
+  actors: []
+  institutions:
+    - audit-court
+    - libya
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - tap-fr-cour-des-comptes-sanad-2026-12-14
+    - lapresse-cour-des-comptes-sanad-2026-12-15
+    - africanmanager-cour-des-comptes-sanad-2026-12-15
+    - webmanagercenter-cour-des-comptes-sanad-2026-12-15
+    - lana-sanad-2026-11-29
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: The Tunisian Court of Accounts, in an announcement of Monday 14 December 2026 carried by TAP at 21:53 (Tier 2) and reproduced by La Presse de Tunisie, African Manager and Webmanagercenter (with TAP) on 15 December, for the deployment announcement, the Libyan technical team's visit, the derivation from Diwan Bot and the cooperation framework; the Libyan Audit Bureau, in its announcement reported by Libyan News Agency LANA on 29 November 2026, for the completion of installation and commissioning, clause 4 of the memorandum of understanding, the platform's knowledge base and visual identity. All Tunisian outlets read carry the same TAP text.
+  reasoning: "The event reaches B because both audit institutions announced the platform in their own names on different dates: the Libyan Audit Bureau through LANA on 29 November 2026 for the completion of installation and commissioning, and the Tunisian Court of Accounts through TAP on 14 December 2026 for the public announcement of the deployment. It does not reach A: the memorandum of understanding itself was not retrieved, no signature date, instrument number or text is given, no JORT publication was found, and the Court of Accounts site (courdescomptes.tn) did not resolve. The Tunisian outlets La Presse, African Manager and Webmanagercenter reproduce the same TAP text and add no independent witness; the record rests on the two institutional announcements. The date 2026-12-14 is the date of the Tunisian Court's public announcement as TAP dates it (\"annoncé, lundi\", TAP timestamp 14/12/2026 21:53); the 29 November 2026 date in LANA is the completion and Libyan announcement date and
+    is kept in the summary rather than used as the event date. The record is an event, not an agreement record, because what is documented is the deployment and announcement of a platform, not a treaty or a newly signed instrument. Canonical data has the institution ids audit-court and libya, and the region id gov-tunis; no individual actor is named in the sources, so actors is empty."
+  falsifiable_by: The memorandum of understanding text, its signature date and parties, a Court of Accounts or Libyan Audit Bureau communique giving a different announcement date, a different deployment date, or different platform ownership or scope; a JORT or official publication recording an instrument; a correction by the Court of Accounts or LANA on the 14 December or 29 November dates; or a statement that Sanad is not based on Diwan Bot or does not incorporate Tunisian legal materials would require the corresponding sentence to be revised. Evidence that the platform was installed or launched earlier than 29 November 2026 would move the completion date.
+  subcategory: institutional-cooperation
+- id: ev-tunisia-algeria-electricity-cooperation-2026-12-15
+  date: 2026-12-15
+  title_en: Tunisia and Algeria agree to reinforce Algerian electricity supplies for the summer 2027 peak and continue studies on a 1,400 MW plant
+  title_fr: La Tunisie et l'Algérie conviennent de renforcer les livraisons d'électricité algérienne pour la pointe de l'été 2027 et de poursuivre les études sur une centrale de 1 400 MW
+  title_ar: تونس والجزائر تتفقان على تعزيز إمدادات الكهرباء الجزائرية لتغطية ذروة صائفة 2027 ومواصلة دراسات محطة بقدرة 1400 ميغاواط
+  category: economic
+  summary: >-
+    On Tuesday 15 December 2026 in Tunis, Tunisia's Minister of Equipment and Housing, charged with managing the Ministry of Industry, Mines and Energy, Salah Zouari (also written Slah and Sleh), met Algeria's Minister of Energy and Renewable Energies, Mourad Adjal, at the Industry, Mines and Energy ministry headquarters. The meeting opened Adjal's two-day working visit to Tunisia on 15 and 16 December, announced by APS on 14 December from an Algerian ministry statement. After the meeting the two ministers held a joint press conference. The meeting and their statements were reported by TAP in French, La Presse de Tunisie, Mosaique FM, Business News, Webdo, African Manager, TSA Algerie, Tunisie Numerique and Nessma's TAP copy.
+  
+    Zouari said the two sides agreed to strengthen electricity supplies from Algeria to cover Tunisia's consumption peaks in summer 2027. The additional capacity is described as at least 500 MW at peak hours, to be mobilized through the existing Tunisia-Algeria electricity interconnection in coordination between STEG and Sonelgaz. TAP's French dispatch says this is "dans le cadre d'un accord conclu entre les deux pays" (in the framework of an agreement concluded between the two countries) and Nessma's TAP copy says "dans le cadre d'un accord bilatéral". No source names an instrument, a signature, a signatory or a signature date for that accord, and no agreement text, memorandum or joint communique was found. Adjal said Algeria is ready to supply additional quantities when needed and that Sonelgaz and STEG coordination covers network maintenance and technical preparation, after last summer's fires affected grid performance. No price, schedule of volumes beyond the at least 500 MW minimum,
+    or contract was published.
+  
+    The talks also covered a project to build a power plant of around 1,400 MW in Tunisia. It is a proposed combined-cycle (gas-fired) plant, not an interconnection and not a 1,400 MW transmission link. Zouari said STEG and Sonelgaz will complete the technical studies during 2027 on the site, technical characteristics and implementation scenarios, with a final scenario to be chosen before the end of 2027. Adjal estimated construction at about 48 months if the project goes ahead and said the plant would represent nearly a quarter of Tunisia's current electricity production capacity. No site, cost, financing, ownership split or construction calendar has been decided. The dossier had been raised as a 1,400 MW combined-cycle proposal in May 2026, when Adjal received STEG CEO Faycal Trifa, and was advanced at a 1 October 2026 meeting in Algiers. Mosaique FM's French account of 15 December calls it "une proposition tunisienne", while TSA Algerie and Tunisie Numerique date the proposal to the
+    Algerian side; the discrepancy is not resolved here. Adjal also offered cooperation through Sonelgaz International on small 20 to 40 MW plants, buildable in three to four months, if Tunisia makes a formal request.
+  
+    On regional interconnection, the two ministers discussed the planned tripartite electricity interconnection between Tunisia, Algeria and Libya, described in several reports as a 400 kV regional line. Both said preparatory work and consultations are under way toward an agreement or memorandum of understanding and called for signature as soon as possible. No tripartite agreement was signed on 15 December and no draft text was published. Business News adds that a second Tunisia-Algeria line could be extended to Libya. Adjal framed the cooperation as part of a strategic partnership desired by the two presidents, Kais Saied and Abdelmadjid Tebboune, and mentioned preparing networks to integrate solar power and future electricity exports to Europe.
+  
+    The Algerian ministry statement, as reported by TSA Algerie, presented the meeting as an opportunity to review bilateral energy cooperation and common projects, including the 1,400 MW plant and strengthening interconnection capacity with a possible extension to Libya. No Tunisian ministry communique, joint statement, JORT text or Algerian official journal publication was retrieved. The "accord" in TAP's phrasing is the ministers' announced agreement in principle on supplies, not a document. The record is written as an event rather than a note because the date, venue, ministers, the at least 500 MW measure for summer 2027 and the agreement to continue the 1,400 MW studies in 2027 are carried by several separately written outlets and attributed to named public statements at a press conference. It is not written as an agreement record because no instrument, signatory, terms or text is documented in the sources read.
+  actors:
+    - salah-zouari
+  institutions:
+    - ministry-equipment-housing
+    - steg
+    - algeria
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - africanmanager-tunis-alger-1400mw-2026-12-15
+    - africanmanager-sonelgaz-petites-centrales-2026-12-15
+    - africanmanager-adjal-feu-vert-2026-12-15
+    - tap-fr-algerie-500mw-2026-12-15
+    - tap-fr-cooperation-2026-12-15
+    - nessma-tap-algerie-500mw-2026-12-15
+    - lapresse-500mw-2026-12-15
+    - mosaiquefm-1400mw-2026-12-15
+    - mosaiquefm-algerie-pret-2026-12-15
+    - businessnews-500mw-2026-12-15
+    - webdo-500mw-2026-12-15
+    - webdo-visite-preview-2026-12-15
+    - tsa-algerie-tunisie-electricite-2026-12-15
+    - tsa-algerie-1400mw-mai-2026
+    - tunisienumerique-1400mw-oct-2026
+    - tunisienumerique-centrale-2026-12-15
+    - aps-en-adjal-visit-2026-12-14
+    - letemps-cooperation-energetique-2026-12-15
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Slah Zouari, Minister of Equipment and Housing charged with managing the Ministry of Industry, Mines and Energy, in statements to media at the joint press conference of 15 December 2026, as reported by TAP (French dispatches of 13:25 and 14:58), Nessma's TAP copy, La Presse de Tunisie, Mosaique FM, Business News, Webdo, Tunisie Numerique, African Manager and TSA Algerie, for the agreement in principle to reinforce Algerian electricity supplies by at least 500 MW in the summer 2027 peak through the existing interconnection, and for the 2027 STEG-Sonelgaz studies on the 1,400 MW plant and the planned tripartite 400 kV interconnection. Mourad Adjal, Algerian Minister of Energy and Renewable Energies, for Algeria's readiness to supply additional electricity, the Sonelgaz-STEG maintenance and technical coordination, the 48-month estimate and one-quarter capacity comparison for the 1,400 MW plant, the 20 to 40 MW Sonelgaz International offers, the stated need for a formal
+    Tunisian request, and the acceleration of consultations toward a tripartite memorandum of understanding, as reported by Mosaique FM, Business News, African Manager, TSA Algerie and La Presse. The Algerian ministry of Energy and Renewable Energies statement, as cited by TSA Algerie, for the meeting agenda and common projects. TAP for the wording "dans le cadre d'un accord conclu entre les deux pays". APS, from an Algerian ministry statement of 14 December 2026, for the two-day visit of 15 and 16 December at Zouari's invitation. TSA Algerie (26 May 2026) and Tunisie Numerique (2 October 2026) for the May 2026 origin of the 1,400 MW combined-cycle proposal and the 1 October 2026 Algiers meeting. Webdo (15 December, 09:06) for the site, financing, responsibility split and calendar still being undetermined.
+  reasoning: "Grade B, not A: no agreement text, memorandum, signature page, joint communique, ministry press release with the full text, instrument number, JORT publication or Algerian official journal text was retrieved. The Algerian ministry statement exists only through TSA Algerie's quotation, and the Tunisian side communicated through ministers' statements to the press. The grade does not rest on outlet count. TAP is the state agency, Nessma's 13:27 copy is TAP-bylined, Le Temps' 13:45 account reproduces the TAP 13:25 dispatch, and Assabah's Arabic item carries the same text, so those count as one origin. Separately written accounts by La Presse, Mosaique FM, Business News, Webdo, African Manager, TSA Algerie and Tunisie Numerique carry the meeting, the ministers' statements and the main figures, and TSA quotes the Algerian ministry's own readout of the meeting. That supports B but not A. The record is an event, not an agreement record, because the \"accord\" in TAP's wording has
+    no named instrument or signatory and the concrete announced measure is a supply reinforcement for summer 2027 plus a decision to continue studies; a signed agreement would require a text, date and parties that no source provides. The 1,400 MW project is identified as a proposed combined-cycle power plant in Tunisia from the May 2026 and October 2026 coverage, not as the tripartite interconnection, which is a separate 400 kV line at the agreement or memorandum preparation stage. Mosaique FM's description of the plant as a Tunisian proposal conflicts with TSA Algerie and Tunisie Numerique, which place the May 2026 proposal on the Algerian side; the discrepancy is noted and the record does not settle it. The 500 MW and 1,400 MW figures and the 48-month estimate are the ministers' claims, not independently verified engineering or market data. Sonelgaz, the Algerian energy ministry and Mourad Adjal have no canonical records, so they are named in prose only and no ids were invented; STEG
+    is steg, Salah Zouari is salah-zouari, Algeria is algeria and Tunis is gov-tunis. The ministry-equipment-housing record states that its minister runs Industry, Mines and Energy in interim."
+  falsifiable_by: An agreement text, memorandum, signature page, joint communique, full ministry press release or JORT/Journal officiel publication giving a different date, venue, signatory, instrument or volume; a STEG or Sonelgaz statement denying the 2027 studies or the 48-month estimate; documents on the 1,400 MW project showing a different capacity, fuel type, site, ownership or proponent (Algerian or Tunisian); evidence that a bilateral or tripartite agreement was signed on 15 December 2026; evidence that the existing interconnection cannot carry an additional 500 MW or that the measure was not agreed; or evidence that no formal Tunisian request was needed for the 20 to 40 MW plants.
+  subcategory: energy
+- id: ev-afdb-tunis-bizerte-railway-loan-2026-12-11
+  date: 2026-12-11
+  title_en: AfDB board approves a EUR 154 million loan for phase 1 of the Tunis-Bizerte railway rehabilitation
+  title_fr: Le conseil d'administration de la BAD approuve un prêt de 154 millions d'euros pour la première phase de la réhabilitation de la ligne ferroviaire Tunis-Bizerte
+  title_ar: البنك الأفريقي للتنمية يوافق على قرض بقيمة 154 مليون يورو للمرحلة الأولى من إعادة تأهيل الخط الحديدي تونس-بنزرت
+  category: economic
+  summary: On 11 December 2026 in Abidjan the Board of Directors of the African Development Bank Group approved a EUR 154 million loan to Tunisia for the first phase of the Tunis-Bizerte Railway Rehabilitation Programme (Programme de financement multi-tranches pour la réhabilitation de la desserte ferroviaire Tunis-Bizerte, PRDF-TB, Phase 1, project P-TN-DC0-012), the Bank announced in a press release dated 14 December 2026. The phase covers the rehabilitation of 90.5 kilometres of track, installation of safety fencing, modernisation of seven stations and railway stops, and acquisition of rolling stock. Four multimodal transport hubs are to be developed around the stations of Jedeida, Mateur, Menzel Bourguiba-Tinja and Bizerte. The programme is to be implemented between 2027 and 2031 by the Société Nationale des Chemins de Fer Tunisiens (SNCFT). The Bank says commercial speeds are expected to increase from the current 40 to 50 km/h to 120 km/h upon completion of the first phase. It puts
+    the employment effect at more than 3,300 direct and indirect jobs, including about 1,200 direct jobs during construction and more than 2,100 indirect and induced jobs, with targets of at least 60 per cent for young people and 30 per cent for women. The line links Greater Tunis, home to about 2.7 million people, to the Bizerte-Menzel Bourguiba industrial and port hub, which has more than 270 industrial enterprises; the repair of the section shared with the Tunis-Annaba rail link restored in 2024 is described as opening opportunities for trade with Algeria. The Bank places the programme under Tunisia's 2026-2030 Development Plan and its own 2024-2029 Country Strategy Paper for Tunisia. The release quotes Malinne Blomberg, Deputy Director General of the African Development Bank Group for North Africa and Country Manager for Tunisia, and Mike Salawou, Director of the Infrastructure and Urban Development Department. African Manager on 15 December reported the approval as about USD 180
+    million, citing Channel Africa, which published the USD figure on 14 December; the Bank's release states EUR 154 million, and the USD figure is an approximate conversion of that euro amount, not a second financing. La Presse de Tunisie on 11 September 2026, reporting the study presentation by SNCFT project chief Maha Bousrih at the Bizerte governorate, put the whole programme at 945 million dinars with phase one at 724.5 million dinars, said it would be financed by the European Investment Bank and the African Development Bank, and gave speed targets of 140 km/h after a first phase and 160 km/h after a second; the AfDB release of 14 December gives 120 km/h after phase one and states no total programme cost or co-financier, so the September figures are carried as pre-approval study-stage context and the difference is left open.
+  actors: []
+  institutions:
+    - afdb
+    - sncft
+  location:
+    - gov-tunis
+    - gov-manouba
+    - gov-bizerte
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Phase 1 will raise the maximum train speed to 140 km/h, with a second phase later raising it to 160 km/h.
+      held_by: La Presse de Tunisie (11 September 2026).
+      source: lapresse-tunis-bizerte-945mdt-2026-09-11
+      assessment: The AfDB release of 14 December 2026 says commercial speeds are expected to increase from 40-50 km/h to 120 km/h upon completion of the first phase, and describes 120 km/h as the phase one target, whereas La Presse reported study-stage maximum-speed targets of 140 km/h then 160 km/h. The two may use different speed definitions or reflect a revised scope; the difference is not reconciled here. The record carries 120 km/h as the Bank's stated target for the approved phase.
+      status: open
+    - claim: The programme costs 945 million dinars in total, with 724.5 million dinars for phase 1, financed by the European Investment Bank and the African Development Bank.
+      held_by: La Presse de Tunisie (11 September 2026).
+      source: lapresse-tunis-bizerte-945mdt-2026-09-11
+      assessment: The AfDB release of 14 December 2026 gives a EUR 154 million loan for phase one and states no total programme cost and no co-financier. The September figures came from a study presentation before Board approval; whether 945 million dinars remains the programme cost and how the EIB and AfDB shares are divided are not settled by the sources read. The record does not treat the 154 million euro loan as the total cost.
+      status: open
+  sources:
+    - afdb-tunis-bizerte-railway-loan-2026-12-14
+    - afdb-prdf-tb-phase1-page-2026-11-13
+    - channelafrica-afdb-tunis-bizerte-2026-12-14
+    - am-bad-tunis-bizerte-2026-12-15
+    - lecm-bad-tunis-bizerte-2026-12-15
+    - lapresse-tunis-bizerte-945mdt-2026-09-11
+  basis: documented
+  attributed_to: African Development Bank Group press release of 14 December 2026 for the Board approval, lender, EUR 154 million loan, project identity, scope, implementation period, speed and jobs figures and quoted officials; La Presse de Tunisie (11 September 2026) for the 945 million dinar study estimate, the 724.5 million dinar first phase, EIB and AfDB co-financing and the 140 and 160 km/h study targets; Channel Africa (14 December 2026) and African Manager (15 December 2026) for the approximate USD 180 million conversion.
+  reasoning: "Grade A because the Bank's own public record of its Board decision, read in full in the release of 14 December 2026, carries the core facts: approval date and venue, lender, instrument (a EUR 154 million loan to Tunisia), implementing agency SNCFT, 90.5 km, seven stations and stops, rolling stock, four multimodal hubs, 2027-2031 implementation, 120 km/h target and the jobs figures. The Bank's project page for P-TN-DC0-012 fixes the French programme name, the project reference and SNCFT as promoter. L'Economiste Maghrébin independently relays the EUR 154 million figure and the same details. No board resolution, minutes, appraisal report, signed loan agreement or JORT ratification law was read, so A rests on the Bank's public record of its own decision, as with ev-afdb-monastir-nord-wastewater-approval-2026-11-25, and not on an independent verification; the verification flag is left unset. This is an event rather than an agreement record because the Board approved a loan and
+    no signature, loan terms or agreement text is reported. The September figures are attributed to La Presse's report of the SNCFT study and are not folded into the approval terms."
+  falsifiable_by: The Bank's Board resolution or minutes for 11 December 2026, the appraisal report, the signed loan agreement or a JORT ratification law would confirm or correct the approval date, amount, instrument, tenor and co-financiers. The project financing plan or appraisal report would settle the total programme cost, the EIB share and whether phase one is costed at 724.5 million dinars. Project technical documents would settle whether the phase one commercial speed target is 120 km/h or the 140 km/h then 160 km/h maximum-speed targets reported in September.
+  subcategory: infrastructure
+  documents:
+    - https://www.afdb.org/en/news-and-events/press-releases/tunisia-african-development-bank-approves-eu154-99393
+    - https://www.afdb.org/en/projects-operations/p-tn-dc0-012
+- id: ev-eu-iaa-committee-vote-2026-12-14
+  date: 2026-12-14
+  title_en: European Parliament committees adopt their Industrial Accelerator Act position and negotiating mandate, leaving Tunisia outside the automotive perimeter
+  title_fr: Les commissions du Parlement européen adoptent leur position sur l'Industrial Accelerator Act et leur mandat de négociation, laissant la Tunisie hors du périmètre automobile
+  title_ar: لجان البرلمان الأوروبي تتبنى موقفها من قانون مسرّع الصناعة وتفويضها التفاوضي وتُبقي تونس خارج النطاق الخاص بالسيارات
+  category: economic
+  summary: >-
+    On Monday 14 December 2026, in Strasbourg, the European Parliament's Committee on Industry, Research and Energy (ITRE), Committee on the Internal Market and Consumer Protection (IMCO) and Committee on International Trade (INTA), sitting under the joint committee procedure of Rule 59, adopted their report A10-0349/2026 on the European Commission's Industrial Accelerator Act (IAA) proposal (COM(2026)0100, procedure 2026/0068(COD)) by 106 votes to 54 with 15 abstentions. The same committees adopted a mandate to open interinstitutional negotiations with the Council by 114 votes to 52 with 6 abstentions. European Parliament press release 20261214IPR49384 and the report's procedure table record both tallies. The co-rapporteurs are Anna Cavazzini (Greens/EFA, Germany) for INTA, Christophe Grudler (Renew, France) for ITRE and Pierre Jouvet (S&D, France) for IMCO. The vote adopted Parliament's position at first reading; it is a committee negotiating position, not the final regulation.
+  
+    Under the adopted text, only companies from the EU and EFTA countries would be automatically allowed to take part in European public tenders, benefit from public support schemes and count towards Union-origin requirements. Other third countries could be admitted through an opt-in mechanism based on reciprocity, economic security, labour standards and the Paris Agreement, but the Parliament press release states that no opt-in mechanism is envisaged for other third countries in the automotive sector. For vehicles the geographical scope includes the United Kingdom, and components from Japan and South Korea, except batteries, may count towards certain origin requirements. The adopted text raises the minimum share of EU-origin components, excluding the battery, in publicly procured or supported electric vehicles to 75 per cent of ex-factory value, up from 70 per cent in the Commission proposal, and requires battery components and subcomponents, including cells, to meet origin criteria on
+    a progressive timetable. According to TelQuel's reading of Annex III of the report, the component and battery conditions are cumulative, whereas the Commission allowed meeting one or the other depending on the scheme; Medias24 and Journal Auto corroborate the 75 per cent threshold and distinct battery criteria, and Journal Auto says battery cells must be produced in the EU two years after entry into force. The committees also lowered the foreign direct investment screening threshold from EUR 100 million to EUR 70 million, EUR 30 million for hydrogen, set a 25 per cent EU-origin and low-carbon threshold in public tenders for steel, cement and aluminium from 2029 rising to 40 per cent by 2036 for steel and cement, and barred beneficiaries of public support from relocating manufacturing outside the EU for five years, three for SMEs.
+  
+    Tunisia is not included in the automotive perimeter. Africa Income, La Presse de Tunisie, Webdo and L'Economiste Maghrebin report that the adopted compromise leaves Tunisia, like Morocco, outside the geographical scope for automotive preference or automatic recognition. Tunisia's automotive industry is concentrated on components supplied to European assembly plants rather than on vehicle assembly, as Webdo and La Presse describe, so its exposure runs through the component-origin threshold: Tunisian components would not count towards the 75 per cent share in the committee text. The exclusion is the application of the adopted geographical scope to Tunisia, not a clause naming Tunisia in the European Parliament press release, which says that no opt-in mechanism is envisaged for other third countries in the automotive sector. Outside the automotive sector, Webdo notes that third countries linked to the EU by a free trade agreement, the Government Procurement Agreement or a customs union
+    could request access, with the conditions and their application to Tunisia still to be clarified. TelQuel reports a derogation under which a manufacturer may have all its concerned vehicles treated as compliant for twelve months if its compliant vehicles represent 85 per cent of its concerned vehicles registered in the EU in the prior year for public procurement, or 80 per cent for other public aid.
+  
+    The Tunisian sector figures are the Tunisian Automotive Association's, cited by Le Monde on 14 December 2026 and relayed by Webdo, L'Economiste Maghrebin and La Presse de Tunisie on 15 December 2026: more than 300 companies, more than 130,000 direct jobs, EUR 3.9 billion of exports in 2025 and average annual growth of 16 per cent since 2018. Germany takes 37 per cent of exports, France 21 per cent, Romania 12 per cent and Italy 11 per cent, the four markets together 81 per cent. The TAA said on 11 December 2026 that 80 per cent of automotive exports go to the European market; a Le Monde passage of 14 December puts the Commission proposal's threshold at 70 per cent of components and 10 per cent for batteries. These figures are industry claims, not independently verified statistics.
+  
+    Tunisian lobbying preceded the vote without securing inclusion. On 30 November 2026, UTICA president Samir Majoul met the EU ambassador to Tunisia, Giuseppe Perrone, with TAA representatives and called for a road map and a monitoring mechanism; Perrone said the text was not final, according to L'Economiste Maghrebin on 2 December 2026. On 7 December the UTICA executive bureau called for moving from "Made in Europe" to "Made with Europe" and asked for an assessment of the IAA's effects on automotive components and on firms inserted in European value chains, according to African Manager on 15 December 2026. On 8 December, Tunisia's ambassador to the EU, Sahbi Khalfallah, met Commission officials Valère Moutarlier and Ditte Juul Jørgensen to seek recognition of Tunisian industrial content as equivalent to European content, according to Business News on 9 December 2026. On 11 December the TAA took part in a Brussels meeting between Khalfallah and ITRE chair Borys Budka, with TAA
+    vice-president Imed Charfeddine present, and the ambassador asked for privileged status for Tunisia, according to the TAA. The same day, Foreign Minister Mohamed Ali Nafti told EU member state ambassadors in Tunis that Tunisian automotive components and European industry are complementary and should be taken into account in the IAA negotiations, according to La Presse de Tunisie on 11 December 2026. The brief's account of lobbying in seven European capitals, with named ambassadors in Helsinki, Paris, Berlin, Warsaw, The Hague and Rome, could not be confirmed in the sources read and is not carried in this record.
+  
+    The committee's decision to open negotiations is scheduled to be announced in plenary on Tuesday 15 December 2026; if no objection is tabled it is deemed adopted without a vote, and if 72 or more MEPs object the plenary votes on whether to confirm the mandate later that week, according to the European Parliament press release and Agence Europe. Member states had not agreed a Council position, and Coreper was due to try again on Wednesday 16 December 2026, according to Agence Europe, TelQuel, Medias24 and Webdo. Medias24 and Africa Income report that the final regulation is expected in early 2027 after trilogue negotiations. No final law has been adopted.
+  
+    No MEP, ambassador, Commission official or TAA leader named in the sources has a canonical person record; Mohamed Ali Nafti has one (mohamed-ali-nafti) and is named in prose as the foreign minister who spoke to EU ambassadors on 11 December, not as an actor of the committee vote. The European Union has an institution record (european-union) and is cited; UTICA has one (utica) and is cited; the TAA, the European Parliament, the European Commission and the Council have no separate institution records and are named in prose. Location is left empty because the vote took place in Strasbourg, outside the Tunisian governorates used as event locations in canonical data.
+  actors: []
+  institutions:
+    - european-union
+    - utica
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - ep-press-iaa-committee-vote-2026-12-14
+    - ep-report-a10-0349-iaa-2026-12-14
+    - agenceeurope-iaa-parliament-ready-2026-12-14
+    - webdo-tunisie-made-in-europe-2026-12-15
+    - leconomistemaghrebin-tunisie-made-in-europe-2026-12-15
+    - africaincome-bruxelles-automobile-maghrebine-2026-12-15
+    - telquel-made-in-europe-75-pourcent-maroc-2026-12-15
+    - medias24-vote-commissions-made-in-europe-2026-12-15
+    - journalauto-parlement-75-contenu-europeen-2026-12-15
+    - africanmanager-utica-iaa-2026-12-15
+    - businessnews-tunis-bruxelles-equivalence-2026-12-09
+    - taa-iaa-mobilisee-bruxelles-2026-12-11
+    - leconomistemaghrebin-utica-perrone-2026-12-02
+    - lapresse-tunisie-ue-ambassadeurs-iaa-2026-12-11
+    - lapresse-made-in-europe-tunisie-maroc-2026-12-15
+    - lemonde-made-in-europe-maroc-tunisie-2026-12-14
+  basis: documented
+  attributed_to: European Parliament press release 20261214IPR49384 and report A10-0349/2026 for the committee vote, the adopted position and the negotiating mandate; Tunisian Automotive Association figures relayed by Le Monde (14 December 2026), Webdo, L'Economiste Maghrebin and La Presse de Tunisie (15 December 2026) for the sector exposure; Webdo, L'Economiste Maghrebin, Africa Income, La Presse de Tunisie, TelQuel, Medias24 and Journal Auto (14-15 December 2026) for Tunisia's exclusion from the automotive perimeter and the 75 per cent threshold; African Manager, Business News, TAA, L'Economiste Maghrebin and La Presse de Tunisie for the UTICA, TAA and diplomatic lobbying sequence.
+  reasoning: "Grade A because the event is a formal institutional act documented by the European Parliament's own press release and report A10-0349/2026, both tier 2, which record the date and both vote tallies: the procedure table shows adoption on 14.12.2026 with 106 votes in favour, 54 against and 15 abstentions, and the release gives 106 to 54 with 15 abstentions for the position and 114 to 52 with 6 abstentions for the negotiating mandate. The EU and EFTA automatic perimeter, the UK vehicle scope, the Japan and South Korea component treatment and the absence of an opt-in for other third countries in the automotive sector are stated in the press release itself. The 75 per cent component threshold and battery origin conditions come from Annex III of the report as read by TelQuel and are corroborated by Medias24, Journal Auto and Africa Income; the report page returned HTTP 403 on direct fetch from this host, so the exact Annex III wording is carried on secondary reading while the vote
+    and procedure table are on the official page as indexed. It is not grade B because the core act does not rest on press alone. The record stays at the level of a committee position and a negotiating mandate: it does not say the regulation is adopted, and it notes the plenary announcement and possible 72-MEP objection, the pending Council position at Coreper on 16 December and the trilogues expected in early 2027. The exclusion of Tunisia from the automotive perimeter is the application of the adopted closed automotive scope, reported in those terms by Africa Income, La Presse, Webdo and L'Economiste Maghrebin; no source read contains a clause naming Tunisia. The sector figures are TAA claims relayed by Le Monde and Tunisian outlets, carried with attribution and not presented as independent statistics."
+  falsifiable_by: Official committee minutes or a corrected report showing a different tally; a plenary decision rejecting or amending the negotiating mandate; a Council or trilogue text that adds Tunisia to the automotive origin perimeter or changes the 75 per cent threshold or battery rules; a correction by the European Parliament or TelQuel on the Annex III conditions; or corrected TAA sector figures would require the record to be revised. Evidence of the seven-capital ambassador campaign would allow the lobbying paragraph to be expanded.
+  subcategory: trade-policy
+- id: ev-cellule-surveillance-assassinats-appel-2026-12-14
+  date: 2026-12-14
+  title_en: Tunis appeal court confirms sentences in the assassination-planning cell case naming Belaid among targets
+  title_fr: La Cour d'appel de Tunis confirme les peines dans l'affaire de la cellule de surveillance et de planification d'assassinats citant Belaïd parmi les cibles
+  title_ar: محكمة الاستئناف بتونس تقر الأحكام الابتدائية في ملف خلية الرصد والتخطيط لاغتيال شخصيات من بينهم شكري بلعيد
+  category: legal
+  summary: >-
+    On the evening of Monday 14 December 2026 the criminal chamber specialised in terrorism cases at the Tunis Court of Appeal (la chambre criminelle spécialisée dans les affaires de terrorisme près la Cour d'appel de Tunis; الدائرة الجنائية المختصة بالنظر في قضايا الإرهاب بمحكمة الاستئناف بتونس) confirmed the judgment of 12 May 2026 of the same chamber at the Tunis Court of First Instance in the case known as the "cellule de surveillance, de recrutement et de planification d'assassinats de journalistes, de magistrats, de responsables politiques et de personnalites nationales", which names the opposition figure Chokri Belaid, assassinated in February 2013, among the targets, according to a judicial source cited by Tunis Afrique Presse (TAP) on 15 December 2026. TAP Arabic, relayed with the "(وات)" credit by Diwan FM, Assabah News and Al Chourouk, dates the ruling to "مساء أمس الاثنين" (Monday evening); Business News, quoting the TAP judicial source of Tuesday 15 December, dates it "lundi
+    14 décembre 2026"; Tunisie Numerique French and English say "lundi soir 14 décembre 2026". Al Ain News dates the ruling to Tuesday 15 December. The record uses 2026-12-14.
+  
+    According to the TAP judicial source as carried by Mosaique FM, Business News, Tunisie Numerique, Diwan FM, Assabah News, Al Chourouk, Tunisie Tribune and African Manager, the Court of Appeal confirmed the first-instance sentences: Fathi Dammak 38 years; Belhassen Nakkach 30 years; Mohamed Sadok Dammak 29 years with immediate execution; Ali Ferchichi 22 years; Kais Baccar 20 years; Kamel El Aifi 16 years with immediate execution; Mustapha Khedher 16 years with immediate execution; Hichem Cherbib 16 years with immediate execution; Taher Boubahri 16 years with immediate execution; Jamel Nefzi 2 years; and Sami Hichri 2 years. It also confirmed five years of administrative supervision for all convicted persons except Nefzi and Hichri. The charges as reported are joining, in any capacity on Tunisian territory, an entente that uses terrorism as a means to achieve its ends, intent accompanied by a preparatory act to supply weapons to an entente and to persons linked to terrorist crimes,
+    and other terrorist offences. Most accounts describe "ten" convicted persons ("dix prévenus", "10 متهمين") while listing eleven names, and Diwan FM writes "11 متهما" with the same eleven names.
+  
+    Annahar News reports a different outcome, that the appeal raised Fathi Dammak's term from 38 to 51 years and Kais Baccar's from 18 to 20 years; no other outlet read reports this, and the first-instance coverage gives Kais Baccar 20 years. Al Ain News adds political labels, calling several convicted persons Ennahdha leaders and Sami Hichri a former director general of national security; those labels are its own. No judgment text, case number, court communique, hearing minute or TAP English item was found. The case is separate from the Ennahdha "appareil secret" appeal ruling of the same night, despite some overlapping names (Kais Baccar, Belhassen Nakkach, Mustapha Khedher), and it is not merged with it. data/events.yaml has no event for the first-instance judgment of 12 May 2026 or for this appeal; a separate backfill event for 12 May 2026 is justified on the first-instance sources held, and only the appellate confirmation is proposed here.
+  actors:
+    - chokri-belaid
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: C
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The Court of Appeal raised Fathi Dammak's sentence from 38 to 51 years and Kais Baccar's from 18 to 20 years, and placed all convicted persons under five years of administrative supervision.
+      held_by: Annahar News (15 December 2026), in an editorial article.
+      source: annaharnews-cellule-surveillance-appel-2026-12-15
+      assessment: The TAP judicial source as relayed by Mosaique FM, Business News, Tunisie Numerique, Diwan FM, Assabah News, Al Chourouk, Tunisie Tribune and African Manager reports that the first-instance sentences were confirmed, with Fathi Dammak at 38 years and Kais Baccar at 20 years, and that Nefzi and Hichri were excluded from administrative supervision. The first-instance coverage of 12 May 2026 gives Kais Baccar 20 years, not 18. No other outlet read reports a 51-year term. Pending the judgment text, the TAP account is used and the Annahar claim is kept as an unresolved dispute.
+      status: open
+    - claim: The Court of Appeal pronounced its ruling on Tuesday 15 December 2026.
+      held_by: Al Ain News (15 December 2026), which writes that the Tunisian judiciary handed down the sentences on Tuesday.
+      source: alain-cellule-surveillance-appel-2026-12-15
+      assessment: TAP Arabic, as relayed by Diwan FM, Assabah News and Al Chourouk, writes that the chamber ruled "Monday evening" (مساء أمس الاثنين) in a report published on 15 December; TAP French via Mosaique FM says "lundi soir"; Business News, Tunisie Numerique and Tunisie Numerique English date the ruling to Monday 14 December 2026. The record uses 2026-12-14 and treats the Tuesday dating as the publication day or a variance not supported by the other accounts.
+      status: open
+    - claim: The first-instance judgment of 12 May 2026 convicted ten defendants.
+      held_by: TAP's judicial source as relayed by Mosaique FM, Assabah News, Al Chourouk and Tunisie Numerique, whose text says ten accused while naming eleven convicted persons.
+      source: tap-ar-cellule-surveillance-appel-2026-12-15
+      assessment: The list names eleven persons, nine with terms of 16 to 38 years and two with two years each, and Diwan FM's version of the TAP text says eleven accused with the same eleven names. The count cannot be reconciled from the texts read and requires the judgment text.
+      status: open
+  sources:
+    - tap-ar-cellule-surveillance-appel-2026-12-15
+    - tap-fr-cellule-surveillance-appel-2026-12-15
+    - mosaique-fr-cellule-surveillance-appel-2026-12-15
+    - mosaique-ar-cellule-surveillance-appel-2026-12-15
+    - businessnews-cellule-surveillance-appel-2026-12-15
+    - tunisienumerique-fr-cellule-surveillance-appel-2026-12-15
+    - tunisienumerique-en-cellule-surveillance-appel-2026-12-15
+    - diwanfm-cellule-surveillance-appel-2026-12-15
+    - assabah-cellule-surveillance-appel-2026-12-15
+    - alchourouk-cellule-surveillance-appel-2026-12-15
+    - africanmanager-cellule-surveillance-appel-2026-12-15
+    - tunistribune-cellule-surveillance-appel-2026-12-15
+    - alain-cellule-surveillance-appel-2026-12-15
+    - annaharnews-cellule-surveillance-appel-2026-12-15
+    - lapresse-cellule-surveillance-verdict-2026-05-13
+    - webdo-cellule-surveillance-verdict-2026-05-13
+    - radionationale-cellule-surveillance-verdict-2026-05-13
+    - tunisienumerique-fr-cellule-surveillance-verdict-2026-05-13
+  verification: needs-primary-source
+  attributed_to: A judicial source cited by Tunis Afrique Presse (TAP) on 15 December 2026 in Arabic and French, relayed by Mosaique FM, Business News, Tunisie Numerique, Diwan FM, Assabah News, Al Chourouk, Tunisie Tribune and African Manager; Al Ain News for its Tuesday dating and political labels; Annahar News for the conflicting claim of increased sentences.
+  reasoning: 'Graded C because every outlet read that reports the confirmation and the sentence list descends from one origin: a judicial source cited by TAP on 15 December 2026. Business News names that origin explicitly, Mosaique FM credits "(Avec TAP)", Diwan FM, Assabah News and Al Chourouk end with "(وات)", and African Manager and Tunisie Tribune carry the same French wording without adding an independent witness. Multiple mastheads do not make several independent witnesses, and no judgment text, case number, court communique or hearing minute was retrieved, so the record is not B or A. Al Ain News repeats the sentence list but dates the ruling to Tuesday and adds unverified political labels; Annahar News diverges on Fathi Dammak and Kais Baccar; both are recorded as disputes rather than used as corroboration. The first-instance date of 12 May 2026 is fixed by Radio Nationale, La Presse, Webdo and Tunisie Numerique of 13 May, which write "ليلة أمس الثلاثاء 12 ماي 2026" or "mardi
+    soir" and attribute the details to a judicial source cited by TAP; no canonical event records it. The event is separate from the Ennahdha "appareil secret" appeal ruling of the same night; overlapping names do not merge the two cases. No La Presse, Webdo, Kapitalis, Realites or Middle East Online item on this appeal was found, and searches for Reuters, AFP or Al Jazeera English coverage returned only the separate secret apparatus case.'
+  falsifiable_by: The appeal judgment text, its case number, a court communique, a hearing minute or a direct TAP judicial report would settle the ruling date (14 or 15 December 2026), confirm whether the first-instance sentences were confirmed unchanged, resolve the Annahar News claim of a 51-year term for Fathi Dammak and a change for Kais Baccar, fix the number of convicted persons (ten or eleven), and establish whether the administrative supervision order covered all convicted persons or excluded Nefzi and Hichri. A correction by TAP or any relaying outlet would change the corresponding sentence. First-instance court records would confirm the 12 May 2026 date and the sentence list used for the backfill note.
+  subcategory: appeal-ruling
+- id: ev-tunisia-japan-health-protocol-2026-12-14
+  date: 2026-12-14
+  title_en: Ferjani agrees in Tokyo to sign a health protocol with AFRECO and Tokushukai and urges a 2027-2031 JICA partnership
+  title_fr: Ferjani convient à Tokyo de signer un protocole d'accord sanitaire avec AFRECO et Tokushukai et plaide pour un partenariat JICA 2027-2031
+  title_ar: الفرجاني يتفق في طوكيو على إبرام مذكرة تفاهم صحية مع الجمعية اليابانية للاقتصاد والتنمية في إفريقيا ومجموعة توكوشوكاي ويدعو إلى تفعيل شراكة استراتيجية 2027-2031 مع جايكا
+  category: economic
+  summary: |-
+    On Monday 14 December 2026 in Tokyo, Health Minister Mustapha Ferjani held a series of working meetings following his participation in the high-level forum on universal health coverage the previous Saturday (12 December), according to a Ministry of Health communique relayed by TAP in Arabic at 17:24 and French at 17:57 and reproduced or cited by La Presse de Tunisie, African Manager, Business News, Mosaique FM and Nessma TV. The meetings were held with Takashi Fujiwara, Japanese vice-minister of Health, Labour and Welfare; Yuko Mitsui, JICA vice-president (her exact title varies across outlets: deputy, senior, executive or first vice-president); Tetsuro Yano, president of the Association of African Economy and Development (AFRECO); and Kenji Nishimura, president of G-cube. None of the four has a graph record and they are named but not actors.
+    At the close of the meetings the ministry says the parties agreed to sign a protocol of accord, also rendered as a memorandum of understanding, between the Tunisian Ministry of Health, AFRECO and the Japanese medical group Tokushukai, to boost Japanese investment in Tunisia's health sector. TAP French says the minister "a convenu ... de signer un protocole d'accord", TAP Arabic says agreement to conclude a memorandum (إبرام مذكرة تفاهم), La Presse says the parties agreed to prepare the signature of a "mémorandum d'entente" and Business News cites the ministry communique for "un accord en vue de la signature d'un mémorandum d'entente". Some Arabic outlets lead with a signature (وقع / أمضى) while TAP says agreement to sign; the wording drifts between protocole d'accord and mémorandum d'entente, and no signed text, signature page, instrument number, signature date, duration or publication was found.
+    Ferjani stressed the need to activate or implement a 2027-2031 strategic partnership plan with JICA to consolidate Tunisia as a regional platform for health cooperation between Japan and Africa, according to the communique. The partnership axes listed are developing digital health and artificial intelligence to bring health services closer to citizens and accelerate diagnosis across the regions; training Tunisian health professionals in care for older persons drawing on Japanese experience; and encouraging investment in the pharmaceutical industry and medical equipment together with technology transfer.
+    The communique as carried by African Manager and La Presse also reports that Ferjani visited Keio University Hospital in Tokyo, described as ranked first in Japan and 33rd globally in the Newsweek-Statista World's Best Smart Hospitals 2027 ranking, where he saw applications of artificial intelligence, medical robotics and advanced medical imaging. AFRECO's own Japanese notice, published on 14 December 2026, confirms that it met the Tunisian health minister, with photographs, but gives no details on the protocol, the JICA plan or the scope; its title carries the date 2026-12-13, which differs from the 14 December date given by TAP and the Tunisian outlets. No JICA, Tokushukai, Japanese Ministry of Health, Labour and Welfare, MOFA or Japanese embassy readout on these meetings was found.
+  actors:
+    - mustapha-ferjani
+  institutions:
+    - etat-tunisien
+    - ministry-health
+    - jica
+    - japan
+  location: []
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - tap-fr-tunisie-japon-protocole-2026-12-14
+    - tap-ar-tunisie-japon-mou-2026-12-14
+    - lapresse-tunisie-japon-cooperation-2026-12-14
+    - africanmanager-tunisie-japon-ferjani-2026-12-14
+    - businessnews-tunisie-japon-sante-2026-12-14
+    - mosaique-tunisie-japon-accord-2026-12-14
+    - nessma-tunisie-japon-sante-2026-12-14
+    - afreco-tunisie-ministre-sante-2026-12-14
+  verification: needs-primary-source
+  attributed_to: The Tunisian Ministry of Health, in a communique of 14 December 2026 relayed by TAP in Arabic (17:24) and French (17:57) and reproduced or cited by La Presse de Tunisie, African Manager, Business News (which says "Selon un communiqué du ministère de la Santé"), Mosaique FM, Nessma TV and other Tunisian outlets; the same ministry's official Facebook page carries posts on the Japan visit, seen in search snippets only. AFRECO's own Japanese notice of 14 December 2026 confirms a meeting with the Tunisian health minister, without detail. The list of Japanese participants, the planned protocol, the 2027-2031 JICA plan axes and the Keio University Hospital visit are as stated in the ministry communique and its relays. No Japanese government, JICA or Tokushukai statement was read.
+  reasoning: "The meetings are dated, placed and attributed, and TAP carried the ministry communique in two languages, which is enough to know that the Tunisian health ministry put the account into circulation. It is not enough for B: every Tunisian outlet read reproduces the same communique, Business News says so outright, and one government source on several mastheads is one witness, as recorded for ev-tunisia-indonesia-health-mou-2026-12-12. AFRECO's institutional notice confirms only that it met the Tunisian health minister; it says nothing of the protocol, JICA plan, scope or named officials, and its title date of 13 December conflicts with the 14 December date in TAP and the Tunisian outlets. It is not A: no instrument text, signature page, joint statement, JICA or Tokushukai readout, Japanese ministry record or JORT publication was found. The grade stays C because the claim rests on one government's communique. The record states an agreement to sign, not a signature, because TAP
+    French and Arabic and La Presse describe an agreement or preparation, while some Arabic outlets lead with a signature and no instrument is produced. The 2027-2031 JICA plan is recorded as Ferjani's stated call to activate or implement it, not as an existing signed plan evidenced by JICA. The Keio visit and ranking are carried as the outlets state them. No ACTOR ids are created for the four Japanese interlocutors and no institution ids for AFRECO, Tokushukai, G-cube or Keio University Hospital, none of which exists in canonical data."
+  falsifiable_by: The protocol or memorandum text, a signature page, or a joint statement giving a different title, date, place, signatory or scope; evidence that Ferjani signed an instrument on 14 December or another date; a JICA, Tokushukai, Japanese Ministry of Health, Labour and Welfare, MOFA or Japanese embassy readout describing the meetings, the protocol or the 2027-2031 plan differently or denying them; a JICA document showing whether a 2027-2031 strategic partnership plan exists or is under preparation; an AFRECO correction of the meeting date (13 versus 14 December 2026); or a hospital record of the Keio University Hospital visit.
+  subcategory: development-cooperation
+- id: ev-cellule-surveillance-assassinats-verdict-2026-05-12
+  date: 2026-05-12
+  title_en: Tunis first-instance court hands two to 38 year sentences in the assassination-planning cell case naming Belaid among targets
+  title_fr: Le tribunal de première instance de Tunis prononce des peines de deux à 38 ans dans l'affaire de la cellule de planification d'assassinats citant Belaïd parmi les cibles
+  title_ar: المحكمة الابتدائية بتونس تصدر أحكاما من عامين إلى 38 سنة في ملف خلية الرصد والتخطيط لاغتيال شخصيات من بينهم شكري بلعيد
+  category: legal
+  summary: Late on Tuesday 12 May 2026 the criminal chamber specialised in terrorism cases at the Tunis Court of First Instance handed down sentences of two to 38 years in the case known as the "cellule de surveillance, de recrutement et de planification d'assassinats de journalistes, de magistrats, de responsables politiques et de personnalites nationales", which names the opposition figure Chokri Belaid, assassinated in February 2013, among the targets, according to a judicial source cited by Tunis Afrique Presse (TAP) on Wednesday 13 May 2026 and relayed by La Presse de Tunisie, Webdo, Radio Nationale and Tunisie Numerique. Radio Nationale dates the ruling to "ليلة أمس الثلاثاء 12 ماي 2026" and La Presse, Webdo and Tunisie Numerique write "mardi soir". The reports list eleven convicted persons while most texts say ten accused. The names and terms as carried by La Presse, Webdo and Tunisie Numerique are Fathi Dammak 38 years, Belhassen Nakkach 30 years, Mohamed Sadok Dammak 29 years,
+    Ali Ferchichi 22 years, Kais Baccar 20 years, and Kamel El Aifi, Mustapha Khedher, Hichem Cherbib and Taher Boubahri 16 years each; Jamel Nefzi and Sami Hichri were sentenced to two years each. The judicial source joined by TAP adds five years of administrative supervision for all convicted persons except Nefzi and Hichri. The charges as reported are joining an entente that adopts terrorism as a means to its ends, and intent accompanied by a preparatory act to supply weapons to an entente and to persons linked to terrorist crimes. No judgment text, case number, court communique or hearing minute was found. The case is separate from the execution case of Chokri Belaid (canonical belaid-verdict-2024) and from the appellate confirmation of 14 December 2026 recorded in ev-cellule-surveillance-assassinats-appel-2026-12-14.
+  actors:
+    - chokri-belaid
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - lapresse-cellule-surveillance-verdict-2026-05-13
+    - webdo-cellule-surveillance-verdict-2026-05-13
+    - radionationale-cellule-surveillance-verdict-2026-05-13
+    - tunisienumerique-fr-cellule-surveillance-verdict-2026-05-13
+  verification: needs-primary-source
+  attributed_to: A judicial source cited by Tunis Afrique Presse (TAP) on 13 May 2026 and relayed by La Presse de Tunisie, Webdo, Radio Nationale and Tunisie Numerique, all published on 13 May 2026 and dating the verdict to Tuesday evening 12 May 2026.
+  reasoning: Graded C because all four outlets read attribute the sentence list, the date and the administrative supervision to one judicial source cited by TAP; multiple mastheads do not make independent witnesses. No judgment text, case number, court communique or hearing minute was retrieved. The reports name eleven convicted persons while most say ten accused; the count is left unresolved and the names are recorded as reported. No canonical event records this first-instance judgment; this backfill is proposed alongside the appellate confirmation so the May and December steps of the same case are both dated in the graph. The accused have no canonical person records and are named in prose only; the record cites Chokri Belaid, one of the named targets, as actor, and judiciary as institution.
+  falsifiable_by: The first-instance judgment text, case number, court communique or hearing minute would settle the date, the ten or eleven accused count, the exact terms, the administrative supervision and the charge wording. A correction by TAP or any relaying outlet would change the corresponding sentence.
+  subcategory: terrorism-court-verdict
