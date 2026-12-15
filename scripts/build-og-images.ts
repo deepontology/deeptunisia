@@ -12,16 +12,76 @@
  * so the image stays cacheable and theme-stable.
  */
 
-import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, existsSync, readFileSync, mkdtempSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import sharp from 'sharp';
 import { parse } from 'yaml';
 import { linesFrom } from '../src/lib/budget-game/lines.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const OUT_DIR = join(ROOT, 'static', 'og');
+const OG_FONT_DIR = join(HERE, 'og-fonts', 'openmono');
+
+/** Filled in main() after fontconfig points at the checked-in OpenMono TTFs. */
+let sharpLib!: typeof import('sharp').default;
+
+const OG_FONT_FACES = [
+	{ spec: 'OpenMono:style=Bold', file: 'OpenMono-Bold.ttf' },
+	{ spec: 'OpenMono:style=SemiBold', file: 'OpenMono-SemiBold.ttf' },
+	{ spec: 'OpenMono:style=Regular', file: 'OpenMono-Regular.ttf' }
+] as const;
+
+function escapeXml(value: string): string {
+	return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/**
+ * Point fontconfig at the OpenMono TTFs in scripts/og-fonts/openmono before
+ * sharp is imported, then prove each requested weight resolves to that file.
+ * System font dirs stay listed so the other cards keep their own families.
+ */
+function prepareOgFontconfig(): { tmpDir: string } {
+	for (const face of OG_FONT_FACES) {
+		if (!existsSync(join(OG_FONT_DIR, face.file))) {
+			throw new Error(`missing OG font ${join(OG_FONT_DIR, face.file)}`);
+		}
+	}
+	const tmpDir = mkdtempSync(join(tmpdir(), 'dt-og-fonts-'));
+	const cacheDir = join(tmpDir, 'cache');
+	mkdirSync(cacheDir, { recursive: true });
+	const home = process.env.HOME;
+	const systemDirs = [
+		'/usr/share/fonts',
+		'/usr/local/share/fonts',
+		...(home ? [join(home, '.local/share/fonts'), join(home, '.fonts')] : [])
+	];
+	const dirs = [OG_FONT_DIR, ...systemDirs].filter((dir) => existsSync(dir));
+	const conf = `<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+<fontconfig>
+${dirs.map((dir) => `  <dir>${escapeXml(dir)}</dir>`).join('\n')}
+  <cachedir>${escapeXml(cacheDir)}</cachedir>
+</fontconfig>
+`;
+	const confPath = join(tmpDir, 'fonts.conf');
+	writeFileSync(confPath, conf);
+	process.env.FONTCONFIG_FILE = confPath;
+	for (const face of OG_FONT_FACES) {
+		const out = execFileSync('fc-match', ['-f', '%{file}\n%{family}\n', face.spec], {
+			env: process.env,
+			encoding: 'utf8'
+		});
+		const [file = '', family = ''] = out.split('\n');
+		const expected = join(OG_FONT_DIR, face.file);
+		if (file !== expected || !family.includes('OpenMono')) {
+			throw new Error(`fontconfig resolved ${face.spec} to ${file || 'nothing'} (${family}) instead of ${expected}`);
+		}
+	}
+	return { tmpDir };
+}
 
 const WORDMARK_INNER = `
   <circle cx="32" cy="32" r="29" fill="none" stroke="#ddb049" stroke-opacity="0.42" stroke-width="3"/>
@@ -82,10 +142,10 @@ async function renderStudyCard(outPath: string) {
 		console.warn(`  og  skipped ${outPath.replace(ROOT + '/', '')} (artwork missing)`);
 		return;
 	}
-	const strip = await sharp(art)
+	const strip = await sharpLib(art)
 		.resize(1200, 360, { fit: 'cover', position: 'north' })
 		.toBuffer();
-	const png = await sharp({
+	const png = await sharpLib({
 		create: { width: 1200, height: 630, channels: 4, background: '#11100e' }
 	})
 		.composite([
@@ -191,21 +251,24 @@ function buildBudgetSvg(): string {
 </svg>`;
 }
 /**
- * The Fiscal Machine's card, in the citizen budget's manner: a field of
- * squares in the cover's manner. The squares are decoration here and carry
- * no count: the page prints the live figures, and a number in an image
- * outlives the record it describes.
+ * The Fiscal Machine's card, a 1200x1200 square so Facebook's centered square
+ * crop of a link preview takes the whole design instead of cutting the title
+ * and the mosaic. Text and squares stay at least ~90px from the edges (96px on
+ * the left, 90px on the right, 120px from the bottom) so nothing important
+ * sits near a crop line. Set in OpenMono via the fontconfig hook above. The
+ * squares are decoration and carry no count: the page prints the live figures,
+ * and a number in an image outlives the record it describes.
  */
 function buildFiscalSvg(): string {
-	const cols = 16;
-	const rows = 19;
+	const cols = 11;
+	const rows = 11;
 	const cell = 25;
-	const sq = 16;
-	const x0 = 782;
-	const y0 = 62;
+	const sq = 15;
+	const x0 = 845;
+	const y0 = 815;
 	let squares = '';
 	for (let r = 0; r < rows; r++) {
-		const op = r % 3 === 0 ? 0.78 : r % 3 === 1 ? 0.46 : 0.18;
+		const op = r % 3 === 0 ? 0.82 : r % 3 === 1 ? 0.5 : 0.22;
 		let band = '';
 		for (let c = 0; c < cols; c++) {
 			if ((c * 7 + r * 3) % 5 === 0) continue;
@@ -214,21 +277,22 @@ function buildFiscalSvg(): string {
 		squares += `<g fill="#f4f4f6" fill-opacity="${op}">${band}</g>`;
 	}
 	return `<?xml version="1.0" encoding="UTF-8"?>
-<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Fiscal Machine, a DeepTunisia investigation">
-  <rect width="1200" height="630" fill="#0d0b09"/>
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Fiscal Machine, a DeepTunisia investigation">
+  <rect width="1200" height="1200" fill="#0d0b09"/>
   ${squares}
-  <rect x="0" y="0" width="1200" height="5" fill="#c9a227" opacity="0.9"/>
-  <text x="72" y="104" font-family="'JetBrains Mono', 'JetBrainsMono NF', 'Liberation Mono', monospace" font-size="15" letter-spacing="2.4" fill="#c9a227">DEEPTUNISIA RESEARCH · PUBLIC FINANCE LEDGER</text>
-  <text font-family="'Liberation Serif', 'Noto Serif', serif" font-weight="700" font-size="92" fill="#f2f0eb" letter-spacing="1">
-    <tspan x="68" y="240">THE FISCAL</tspan>
-    <tspan x="68" y="342">MACHINE</tspan>
+  <rect x="0" y="0" width="1200" height="10" fill="#ddb049" opacity="0.9"/>
+  <text x="96" y="170" font-family="OpenMono" font-weight="600" font-size="28" letter-spacing="2.4" fill="#ddb049">DEEPTUNISIA RESEARCH · PUBLIC FINANCE LEDGER</text>
+  <text font-family="OpenMono" font-weight="700" font-size="160" fill="#f2f0eb" letter-spacing="-2">
+    <tspan x="94" y="392">THE FISCAL</tspan>
+    <tspan x="94" y="558">MACHINE</tspan>
   </text>
-  <text font-family="'Liberation Serif', 'Noto Serif', serif" font-size="26" fill="#a8a49c">
-    <tspan x="72" y="420">Tunisia's post-IMF budget, universal subsidies,</tspan>
-    <tspan x="72" y="458">and the domestic credit crunch, 2023-2027</tspan>
+  <text font-family="OpenMono" font-weight="400" font-size="38" fill="#c9c4b9">
+    <tspan x="96" y="678">Tunisia's post-IMF budget, universal</tspan>
+    <tspan x="96" y="730">subsidies, and the domestic credit</tspan>
+    <tspan x="96" y="782">crunch, 2023-2027</tspan>
   </text>
-  <rect x="72" y="520" width="56" height="2" fill="#c9a227"/>
-  <text x="72" y="566" font-family="'JetBrains Mono', 'JetBrainsMono NF', 'Liberation Mono', monospace" font-size="17" fill="#c9a227">deeptunisia.org/media/the-fiscal-machine</text>
+  <rect x="96" y="835" width="96" height="4" fill="#ddb049"/>
+  <text x="96" y="1096" font-family="OpenMono" font-weight="600" font-size="30" fill="#ddb049">deeptunisia.org/media/the-fiscal-machine</text>
 </svg>`;
 }
 
@@ -237,41 +301,50 @@ async function renderIntroCard(outPath: string) {
 }
 
 async function render(svg: string, outPath: string) {
-	const png = await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();
+	const png = await sharpLib(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();
 	mkdirSync(dirname(outPath), { recursive: true });
 	writeFileSync(outPath, png);
 	console.log(`  og  ${outPath.replace(ROOT + '/', '')}  ${Math.round(png.length / 1024)}KB`);
 }
 
 async function main() {
-	if (!existsSync(OUT_DIR)) mkdirSync(OUT_DIR, { recursive: true });
+	const { tmpDir } = prepareOgFontconfig();
+	try {
+		const sharpModule = await import('sharp');
+		sharpLib = sharpModule.default;
 
-	// Dark — midnight/ember surface, dark text is #f0eeec (as in provided SVG)
-	const darkBg = '#11100e'; // close to --surface-base dark (oklch 12.5%)
-	const darkText = '#f0eeec';
-	const accent = '#ddb049';
-	await render(buildSvg(darkBg, darkText, SUBLINE, accent), join(OUT_DIR, 'default.png'));
-	// Also emit explicit dark variant for share shells that want theme-matched
-	await render(buildSvg(darkBg, darkText, SUBLINE, accent), join(OUT_DIR, 'default-dark.png'));
+		if (!existsSync(OUT_DIR)) mkdirSync(OUT_DIR, { recursive: true });
 
-	// Light — paper surface
-	const lightBg = '#fefcf7'; // paper --n-0
-	const lightText = '#1a1816'; // near --text-primary light
-	await render(buildSvg(lightBg, lightText, SUBLINE, accent), join(OUT_DIR, 'default-light.png'));
-	// Keep an SVG source for auditing / fallback
-	writeFileSync(join(OUT_DIR, 'default.svg'), buildSvg(darkBg, darkText, SUBLINE, accent));
-	console.log('  og  default.svg (source) written');
+		// Dark — midnight/ember surface, dark text is #f0eeec (as in provided SVG)
+		const darkBg = '#11100e'; // close to --surface-base dark (oklch 12.5%)
+		const darkText = '#f0eeec';
+		const accent = '#ddb049';
+		await render(buildSvg(darkBg, darkText, SUBLINE, accent), join(OUT_DIR, 'default.png'));
+		// Also emit explicit dark variant for share shells that want theme-matched
+		await render(buildSvg(darkBg, darkText, SUBLINE, accent), join(OUT_DIR, 'default-dark.png'));
 
-	// A scoring study's preview card. One per study that ships one; the page
-	// falls back to the default for any study without artwork.
-	await renderStudyCard(join(OUT_DIR, 'police.png'));
+		// Light — paper surface
+		const lightBg = '#fefcf7'; // paper --n-0
+		const lightText = '#1a1816'; // near --text-primary light
+		await render(buildSvg(lightBg, lightText, SUBLINE, accent), join(OUT_DIR, 'default-light.png'));
+		// Keep an SVG source for auditing / fallback
+		writeFileSync(join(OUT_DIR, 'default.svg'), buildSvg(darkBg, darkText, SUBLINE, accent));
+		console.log('  og  default.svg (source) written');
 
-	// The introduction, sent as a link more than it is browsed to.
-	await renderIntroCard(join(OUT_DIR, 'introduction.png'));
-	// The citizen budget, a design-stage study with its own card.
-	await render(buildBudgetSvg(), join(OUT_DIR, 'citizen-budget.png'));
-	// The Fiscal Machine investigation, published on /media.
-	await render(buildFiscalSvg(), join(OUT_DIR, 'fiscal-machine.png'));
+		// A scoring study's preview card. One per study that ships one; the page
+		// falls back to the default for any study without artwork.
+		await renderStudyCard(join(OUT_DIR, 'police.png'));
+
+		// The introduction, sent as a link more than it is browsed to.
+		await renderIntroCard(join(OUT_DIR, 'introduction.png'));
+		// The citizen budget, a design-stage study with its own card.
+		await render(buildBudgetSvg(), join(OUT_DIR, 'citizen-budget.png'));
+		// The Fiscal Machine investigation, published on /media. The square
+		// filename busts social caches that hold the old 1200x630 card.
+		await render(buildFiscalSvg(), join(OUT_DIR, 'fiscal-machine-square.png'));
+	} finally {
+		rmSync(tmpDir, { recursive: true, force: true });
+	}
 }
 
 main().catch((e) => {

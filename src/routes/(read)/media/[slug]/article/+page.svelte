@@ -31,7 +31,7 @@
 		mainEntityOfPage: `https://deeptunisia.org/media/${investigation.slug}/article`,
 		image:
 			investigation.slug === 'the-fiscal-machine'
-				? 'https://deeptunisia.org/og/fiscal-machine.png'
+				? 'https://deeptunisia.org/og/fiscal-machine-square.png'
 				: 'https://deeptunisia.org/og/default.png',
 		keywords: (investigation.meta.tags ?? []).join(', ')
 	});
