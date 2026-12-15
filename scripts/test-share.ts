@@ -128,6 +128,53 @@ ok(
 	ownsPreviewTags('/share/relationship/abc') && ownsPreviewTags('/research/police') && ownsPreviewTags('/introduction/')
 );
 
+/* The Fiscal Machine card is a 1200x1200 square so Facebook's centered square
+   thumbnail takes the whole design. The built page, the article JSON-LD and the
+   emitted PNG must agree on the square dimensions and the cache-busted name. */
+const FISCAL_OG = 'https://deeptunisia.org/og/fiscal-machine-square.png';
+const fiscalPage = join(ROOT, 'build', 'media', 'the-fiscal-machine.html');
+if (existsSync(fiscalPage)) {
+	const html = readFileSync(fiscalPage, 'utf8');
+	const meta = (attr: string, marker: string) =>
+		new RegExp(`<meta ${attr}="${marker}" content="([^"]*)"\\s*/?>`).exec(html)?.[1] ?? null;
+	ok(
+		'fiscal machine page sets the square OpenMono card once',
+		(html.match(/property="og:image"/g) ?? []).length === 1 &&
+			meta('property', 'og:image') === FISCAL_OG &&
+			meta('property', 'og:image:width') === '1200' &&
+			meta('property', 'og:image:height') === '1200',
+		`${meta('property', 'og:image')} ${meta('property', 'og:image:width')}x${meta('property', 'og:image:height')}`
+	);
+	ok(
+		'fiscal machine twitter card matches the square image',
+		meta('name', 'twitter:card') === 'summary' && meta('name', 'twitter:image') === FISCAL_OG,
+		`${meta('name', 'twitter:card')} ${meta('name', 'twitter:image')}`
+	);
+	ok(
+		'fiscal machine page carries no old 1200x630 fiscal card URL',
+		!html.includes('/og/fiscal-machine.png') && !html.includes('og/default.png')
+	);
+} else {
+	ok('fiscal machine page is built for the preview card check', false, 'build/media/the-fiscal-machine.html missing');
+}
+const fiscalPng = join(ROOT, 'build', 'og', 'fiscal-machine-square.png');
+if (existsSync(fiscalPng)) {
+	const png = readFileSync(fiscalPng);
+	const width = png.readUInt32BE(16);
+	const height = png.readUInt32BE(20);
+	ok('fiscal machine card PNG is 1200x1200', width === 1200 && height === 1200, `${width}x${height}`);
+} else {
+	ok('fiscal machine card PNG is built', false, 'build/og/fiscal-machine-square.png missing');
+}
+const fiscalArticleSource = readFileSync(
+	join(ROOT, 'src', 'routes', '(read)', 'media', '[slug]', 'article', '+page.svelte'),
+	'utf8'
+);
+ok(
+	'fiscal article JSON-LD image uses the square card',
+	fiscalArticleSource.includes(`'${FISCAL_OG}'`) && !fiscalArticleSource.includes('/og/fiscal-machine.png')
+);
+
 console.log(`
   ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
 `);

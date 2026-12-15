@@ -25,7 +25,7 @@
 		lang === 'ar' ? FISCAL_PAPER_AR : lang === 'fr' ? FISCAL_PAPER_FR : FISCAL_PAPER_EN
 	);
 
-	const OG_IMAGE = 'https://deeptunisia.org/og/fiscal-machine.png';
+	const OG_IMAGE = 'https://deeptunisia.org/og/fiscal-machine-square.png';
 	const OG_ALT = 'The Fiscal Machine: Tunisia 2023-2027, a DeepTunisia investigation into the post-IMF budget, subsidies and credit crunch.';
 
 	let shellEl = $state<HTMLElement | undefined>(undefined);
@@ -443,8 +443,8 @@
 	<meta property="og:image" content={OG_IMAGE} />
 	<meta property="og:image:alt" content={OG_ALT} />
 	<meta property="og:image:width" content="1200" />
-	<meta property="og:image:height" content="630" />
-	<meta name="twitter:card" content="summary_large_image" />
+	<meta property="og:image:height" content="1200" />
+	<meta name="twitter:card" content="summary" />
 	<meta name="twitter:image" content={OG_IMAGE} />
 	<meta name="twitter:image:alt" content={OG_ALT} />
 </svelte:head>
