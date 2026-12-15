@@ -328,6 +328,28 @@ console.log('\n  ── links, ordering and bad slugs ──\n');
 	}
 }
 
+console.log('\n  ── inline dictionaries match the locale files ──\n');
+{
+	const html = readFileSync(join(ROOT, 'landing', 'index.html'), 'utf8');
+	const begin = html.indexOf('/* ---- BEGIN GENERATED DICTIONARIES');
+	const end = html.indexOf('/* ---- END GENERATED DICTIONARIES ---- */');
+	const region = begin !== -1 && end > begin ? html.slice(begin, end) : '';
+	const at = region.indexOf('var DICT = ');
+	const semi = region.lastIndexOf(';');
+	let matches = false;
+	try {
+		const parsed = at !== -1 && semi > at ? JSON.parse(region.slice(at + 'var DICT = '.length, semi)) : null;
+		const expected = {
+			fr: JSON.parse(readFileSync(join(ROOT, 'landing', '_strings.fr.json'), 'utf8')),
+			ar: JSON.parse(readFileSync(join(ROOT, 'landing', '_strings.ar.json'), 'utf8'))
+		};
+		matches = JSON.stringify(parsed) === JSON.stringify(expected);
+	} catch {
+		matches = false;
+	}
+	check('landing/index.html inlines the current FR and AR dictionaries', matches, 'run npm run stats:write');
+}
+
 console.log('\n  ── every translatable element has a key, and no number is in one ──\n');
 {
 	const all = render(
