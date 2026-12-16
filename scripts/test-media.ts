@@ -516,6 +516,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 
 	const editions: Array<{
 		id: 'EN' | 'FR' | 'AR';
+		pdfTitle: string;
 		heading: string;
 		appendixA: string;
 		appendixB: string;
@@ -525,6 +526,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 	}> = [
 		{
 			id: 'EN',
+			pdfTitle: 'The Fiscal Machine: Empirical Policy Working Paper (English)',
 			heading: 'Appendix C: Primary Sources (S01-S28)',
 			appendixA: 'Appendix A: Full 20 Source Contradictions Reconciliation Table',
 			appendixB: 'Appendix B: Full 13 Open Data Gaps Transparency Ledger',
@@ -541,6 +543,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		},
 		{
 			id: 'FR',
+			pdfTitle: 'La Machine budgétaire : document de travail empirique (français)',
 			heading: 'Annexe C : Sources primaires (S01-S28)',
 			appendixA: 'Annexe A : Tableau complet de rapprochement des 20 contradictions entre sources',
 			appendixB: 'Annexe B : Registre complet de transparence des 13 lacunes de données ouvertes',
@@ -557,6 +560,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		},
 		{
 			id: 'AR',
+			pdfTitle: 'الآلة المالية: ورقة عمل تجريبية في السياسات (العربية)',
 			heading: 'الملحق ج: المصادر الأولية (S01-S28)',
 			appendixA: 'الملحق أ',
 			appendixB: 'الملحق ب',
@@ -598,6 +602,26 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 			/Title:\s+\S/.test(infoText) && !/slim_PAPER|file:|\/tmp\/|\/home\//.test(infoText),
 			(infoText.match(/Title:\s+[^\n]+/) ?? ['missing'])[0]
 		);
+		const pdfField = (label: string) =>
+			(infoText.match(new RegExp(`^${label}:\\s+(.*)$`, 'm'))?.[1] ?? '').trim();
+		ok(`${edition.id} PDF Title is the localized paper title`, pdfField('Title') === edition.pdfTitle, pdfField('Title'));
+		ok(`${edition.id} PDF Creator and Producer are DeepTunisia`, pdfField('Creator') === 'DeepTunisia' && pdfField('Producer') === 'DeepTunisia', `${pdfField('Creator')} / ${pdfField('Producer')}`);
+		ok(
+			`${edition.id} PDF has no generation timestamps`,
+			!/^CreationDate:/m.test(infoText) && !/^ModDate:/m.test(infoText),
+			(infoText.match(/^(CreationDate|ModDate):.*$/gm) ?? []).join(' | ')
+		);
+		ok(
+			`${edition.id} PDF declares no custom metadata, metadata stream or JavaScript`,
+			pdfField('Custom Metadata') === 'no' && pdfField('Metadata Stream') === 'no' && pdfField('JavaScript') === 'no'
+		);
+		{
+			const rawPdfBefore = readFileSync(pdfPath).toString('latin1');
+			const forbidden = ['slim_', 'HeadlessChrome', 'Skia/PDF', 'Chromium', 'Mozilla/5.0', 'X11; Linux', '/CreationDate', '/ModDate', '/Metadata', '/ID ['];
+			const hits = forbidden.filter((needle) => rawPdfBefore.includes(needle));
+			ok(`${edition.id} PDF bytes carry no browser, timestamp, XMP or ID metadata`, hits.length === 0, hits.join(', '));
+			ok(`${edition.id} PDF bytes carry no generation timestamp literal`, !/D:\d{14}/.test(rawPdfBefore));
+		}
 
 		const run = spawnSync('pdftotext', ['-q', pdfPath, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 		ok(
@@ -687,7 +711,9 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 			builder.includes('paper-sources') &&
 				builder.includes("'fiscal-machine'") &&
 				builder.includes("'sources.yaml'") &&
-				builder.includes('appendixCHtml')
+				builder.includes('appendixCHtml') &&
+				builder.includes('sanitizePdfMetadata') &&
+				builder.includes("Creator (DeepTunisia)")
 		);
 	}
 }

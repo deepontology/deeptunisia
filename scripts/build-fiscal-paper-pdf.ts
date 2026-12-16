@@ -16,7 +16,7 @@
  * Requires Chromium (system /usr/bin/chromium or DT_CHROMIUM) and poppler is
  * only needed for the test assertions, not for rendering.
  */
-import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
@@ -327,6 +327,76 @@ function footerTemplate(edition: Edition): string {
 	return `<div style="width:100%;font-family:'Liberation Sans',Arial,sans-serif;font-size:7.4pt;color:#666;padding:0 16mm;display:flex;justify-content:space-between;${direction}"><span>${escapeHtml(edition.footerLeft)}</span><span dir="ltr"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`;
 }
 
+function pdfLiteral(value: string): string {
+	return value.replaceAll('\\', '\\\\').replaceAll('(', '\\(').replaceAll(')', '\\)');
+}
+
+function pdfTextString(value: string): string {
+	// ASCII titles stay literal strings; non-ASCII titles use UTF-16BE with BOM,
+	// matching the PDF string encoding Chromium emits for localized metadata.
+	if (/^[\x20-\x7e]*$/.test(value)) return `(${pdfLiteral(value)})`;
+	const le = Buffer.from(value, 'utf16le');
+	const be = Buffer.alloc(le.length);
+	for (let i = 0; i < le.length; i += 2) {
+		be[i] = le[i + 1];
+		be[i + 1] = le[i];
+	}
+	return `<FEFF${be.toString('hex').toUpperCase()}>`;
+}
+
+/**
+ * Replace Chromium's browser/timestamp Info dictionary with clean localized
+ * metadata, preserving every other PDF object byte-for-byte and repairing the
+ * classic xref offsets after the object 1 length change. Keeps the original
+ * absence of XMP/ID and leaves text, links and annotations untouched.
+ */
+function sanitizePdfMetadata(pdfPath: string, title: string): void {
+	const raw = readFileSync(pdfPath, 'latin1');
+	const objStart = raw.indexOf('1 0 obj');
+	if (objStart < 0) throw new Error(`${pdfPath}: Info object 1 0 obj not found`);
+	const objEnd = raw.indexOf('endobj', objStart);
+	if (objEnd < 0) throw new Error(`${pdfPath}: Info object endobj not found`);
+	const oldObj = raw.slice(objStart, objEnd + 'endobj'.length);
+	if (!oldObj.includes('/Title') || !oldObj.includes('/Creator') || !oldObj.includes('/Producer')) {
+		throw new Error(`${pdfPath}: object 1 is not the expected Chromium Info dictionary`);
+	}
+	const newObj = `1 0 obj\n<</Title ${pdfTextString(title)}\n/Creator (DeepTunisia)\n/Producer (DeepTunisia)>>\nendobj`;
+	const delta = newObj.length - oldObj.length;
+	let out = raw.slice(0, objStart) + newObj + raw.slice(objStart + oldObj.length);
+
+	const xrefMarker = '\nxref\n';
+	const xrefIdx = out.lastIndexOf(xrefMarker);
+	if (xrefIdx < 0) throw new Error(`${pdfPath}: classic xref table not found`);
+	const xrefStart = xrefIdx + 1;
+	const trailerIdx = out.indexOf('trailer', xrefStart);
+	if (trailerIdx < 0) throw new Error(`${pdfPath}: trailer not found`);
+	if (!out.slice(trailerIdx, trailerIdx + 120).includes('/Info 1 0 R')) {
+		throw new Error(`${pdfPath}: trailer does not point Info at object 1`);
+	}
+	const xrefBody = out.slice(xrefStart + 'xref\n'.length, trailerIdx);
+	const lines = xrefBody.split('\n');
+	const updated = [lines[0]];
+	for (let i = 1; i < lines.length; i++) {
+		const line = lines[i];
+		if (line === '') {
+			updated.push(line);
+			continue;
+		}
+		const match = line.match(/^(\d{10}) (\d{5}) ([nf]) $/);
+		if (!match) throw new Error(`${pdfPath}: unexpected xref line: ${JSON.stringify(line)}`);
+		let offset = Number(match[1]);
+		if (match[3] === 'n' && offset > objStart) offset += delta;
+		updated.push(`${String(offset).padStart(10, '0')} ${match[2]} ${match[3]} `);
+	}
+	out = out.slice(0, xrefStart + 'xref\n'.length) + updated.join('\n') + out.slice(trailerIdx);
+	const startxrefRe = /startxref\n(\d+)\n%%EOF\s*$/;
+	const tail = out.match(startxrefRe);
+	if (!tail) throw new Error(`${pdfPath}: startxref/%%EOF tail not found`);
+	const newStartxref = Number(tail[1]) + delta;
+	out = out.replace(startxrefRe, `startxref\n${newStartxref}\n%%EOF\n`);
+	writeFileSync(pdfPath, Buffer.from(out, 'latin1'));
+}
+
 function parseArgs(): { outDir: string; only?: EditionId } {
 	let outDir = OUT_DEFAULT;
 	let only: EditionId | undefined;
@@ -370,7 +440,8 @@ async function main() {
 				margin: { top: '18mm', bottom: '18mm', left: '16mm', right: '16mm' },
 				preferCSSPageSize: false
 			});
-			console.log(`fiscal paper pdf: ${outPath} (${edition.id}, ${sources.length} sources in Appendix C)`);
+			sanitizePdfMetadata(outPath, edition.title);
+			console.log(`fiscal paper pdf: ${outPath} (${edition.id}, ${sources.length} sources in Appendix C, metadata sanitized)`);
 		}
 	} finally {
 		await browser.close();
