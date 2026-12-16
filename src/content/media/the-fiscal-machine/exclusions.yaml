@@ -13,7 +13,7 @@ exclusions:
   # --- DATA GAPS (as of 11 December 2026; Gap 01 resolved by enactment) ---
 
   - claim: "DATA GAP 01 (RESOLVED 11 Dec 2026): Final enacted finance law and JORT text"
-    reason: "Resolved by enactment: Law No. 2026-22 of 10 December 2026, published in JORT No. 118 on Friday 11 December 2026 (p. 2950), general entry into force 1 January 2027 (Art. 100). Headline totals in Arts. 1, 2, 5 and 7 match the draft figures re-verified here. This entry is kept as a resolved-gap record; Gaps 02-14 remain open below."
+    reason: "Resolved by enactment: Law No. 2026-22 of 10 December 2026, published in JORT No. 118 on Friday 11 December 2026 (pp. 2950-2976), general entry into force 1 January 2027 (Art. 100). Headline totals in Arts. 1, 2, 5 and 7 match the draft figures re-verified here; direct check confirms Arts. 54 (pp. 2963-2964) and 66 (p. 2966) were published as enacted despite CNRD rejection. Gaps 02-14 remain open below."
     grade: documented
     sources: [S28]
     category: data-gap
@@ -31,9 +31,9 @@ exclusions:
     category: data-gap
 
   - claim: "DATA GAP 04: Afreximbank June 2026 USD 500M contract financial annexes"
-    reason: "Presidential Decree 2026-108 (JORT 8 June 2026) was published without the financial annex. No internal annex article numbers are cited anywhere in this bundle. Whether a blocked low-yield cash deposit applies like 2022 ($400M) and 2024 ($350M) is publicly unverifiable."
+    reason: "Presidential Decree No. 2026-108 (8 June 2026) authorized BCT to conclude Amendment 2, and Law No. 2026-20 (30 July 2026, JORT No. 78) ratified it following the 29 July ARP vote (65-20-11), but neither published the contract text or financial and collateral annexes. No internal annex article numbers are cited anywhere in this bundle. Whether a blocked low-yield cash deposit applies like 2022 ($400M) and 2024 ($350M) is publicly unverifiable."
     grade: documented
-    sources: [S14]
+    sources: [S14, S32]
     category: data-gap
 
   - claim: "DATA GAP 05: Bilateral loan terms and non-resident BCT FX deposit conditions"
@@ -43,9 +43,9 @@ exclusions:
     category: data-gap
 
   - claim: "DATA GAP 06: Contracted status of PLF 2027's 2,589 MD international market/private placement"
-    reason: "No underwriters, signed agreements, yields, or maturities have been published for the 37.65% market-dependent slice of planned 2027 external borrowing."
-    grade: documented
-    sources: [S01, S02]
+    reason: "The 2,589 MD split (reported via Assabah and Tuniscope as EUR 450M + USD 350M private/bond placements, Grade B) is not printed in Law No. 2026-22 Art. 7 (6,877 MD total), and no underwriters, signed agreements, yields, or maturities are published."
+    grade: reported
+    sources: [S01, S02, S28]
     category: data-gap
 
   - claim: "DATA GAP 07: Post-2021 formal IMF Article IV report and Debt Sustainability Analysis"
@@ -66,16 +66,16 @@ exclusions:
     sources: [S05, S06, S07]
     category: data-gap
 
-  - claim: "DATA GAP 10: Full EBCNV 2021 decile-by-product incidence tables and full Hodges/El Lahga 2019 PDF"
-    reason: "Lafi 2026 draft archive failed to download and Hodges 2019 full PDF was unreachable (verified via Grade A UNICEF briefs); STEG 2026 LNG pass-through and fuel smuggling shares are also unpublished."
+  - claim: "DATA GAP 10: Full EBCNV 2021 decile-by-product incidence tables, AfDB 2026 PDF internal pages, and Hodges/El Lahga 2019 full text"
+    reason: "Lafi 2026 draft archive failed to download, Hodges & El Lahga 2019 full PDF was unreachable (verified via Grade A UNICEF 2022 Brief fn. 26 / Fig. 11; 16.4% vs 6.1% is in fn. 25 citing IPC-IG 2018), and the AfDB 2026 Tunisia Country Report PDF could not be opened for direct page verification (SOE ~40% GDP retained Grade B); STEG 2026 LNG pass-through and fuel smuggling shares are also unpublished."
     grade: documented
-    sources: [S09, S20]
+    sources: [S09, S20, S24]
     category: data-gap
 
-  - claim: "DATA GAP 11: Audited SOE accounts after 2022 and enacted Arts. 56-61 settlement amounts"
-    reason: "Last published MoF SOE report stops at 2020-2022 accounts. Enacted Arts. 56-61 of Law No. 2026-22 (draft Arts. 52-57) print no dinar amounts for the CNRPS assumptions, the STS-to-SNDP/AGIL setoff, or the OACA waiver, and audited 2023-2026 accounts for CPG/GCT/STEG/STIR remain unpublished. Existence of each settlement is documented in S28; amounts are the open gap."
+  - claim: "DATA GAP 11: Audited SOE accounts after 2022 and enacted Arts. 56-62 settlement amounts"
+    reason: "Last published MoF SOE report stops at 2020-2022 accounts. Enacted Arts. 56-62 of Law No. 2026-22 (JORT No. 118 pp. 2964-2965; draft Arts. 52-57 & 76) print no dinar amounts for the CNRPS assumptions, STS-to-SNDP/AGIL setoff, OACA waiver, or CPG dividend conversion (134.9 MD is Grade B external reporting), and audited 2023-2026 accounts remain unpublished."
     grade: documented
-    sources: [S01, S24]
+    sources: [S24, S28]
     category: data-gap
 
   - claim: "DATA GAP 12: Community companies financial performance and salaried employment outcomes"
@@ -164,10 +164,10 @@ exclusions:
     sources: [S19]
     category: contradiction-resolved
 
-  - claim: "CONTRADICTION 12: Afreximbank sequence ('2023 $500M') and rates (9% vs 9.45% vs 5.86% vs 10-11.5%)"
-    reason: "Resolved: three distinct deals (Apr 2022 $700M at 5.76%/$400M collateral; Nov 2024 $500M at 5.51%/$350M collateral with 10-11.5% Grade C effective net cost; Jun-Jul 2026 $500M at 5.86% fixed negotiated from ~9%/9.45% variable, collateral undisclosed)."
+  - claim: "CONTRADICTION 12: Afreximbank facility count ($1.2B/$1.7B vs $2.20B across 4 deals) and rates (5.76% vs 10.28% vs 5.51% vs 5.86% vs 10%-11.5% / 14.52%)"
+    reason: "Resolved via two legal tracks: Afreximbank's June 2026 Cairo PR and Managers.tn ('$1.2B previously disbursed / $1.7B total') counted only the BCT-signed master contract track (Apr 2022 $700M Decree 2022-369 + Nov 2024 Amendment 1 $500M Law 2024-52 + Jun-Jul 2026 Amendment 2 $500M Decree 2026-108 / Law 2026-20). Primary ARP, JORT, MoF, and BCT records confirm FOUR facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024, 0 MDT in 2025), including the standalone 4 Apr 2023 Republic of Tunisia (MoF) USD 500M loan under Law No. 2023-1 (JORT No. 57; ARP PDF 85563) at 3M SOFR + 5.25% (~10.28% variable, Grade A). BCT 2024 External Debt Report confirms all three 2022-2024 loans via 1,588.6 MDT disbursed 31 Dec 2024, 5,010.9 MDT end-2024 stock, and 281.1 MDT interest paid in 2024 (Grade A). Rates: 5.76% fixed (2022, $400M deposit Grade B; 11.24% simple net cost), ~10.28% var. (2023, Grade A, no deposit cited), 5.51% fixed (2024, $350M deposit Grade B; 14.52% simple 1st-year net cost on 2024 alone vs Business News 10%-11.5% Grade C 2022-2024 combined net estimate), and 5.86% fixed down from ~9%/9.45% var. (2026, annex unpublished)."
     grade: reported
-    sources: [S14]
+    sources: [S14, S29, S30, S31, S32, S33, S34]
     category: contradiction-resolved
 
   - claim: "CONTRADICTION 13: LF 2026 external borrowing identified (2.98B vs full breakdown)"

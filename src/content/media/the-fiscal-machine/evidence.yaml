@@ -1,4 +1,4 @@
-# The Fiscal Machine - Evidence Ledger (71 verified figures A01-E12; grades: documented / reported / unsubstantiated)
+# The Fiscal Machine - Evidence Ledger (73 verified figures A01-E12; grades: documented / reported / unsubstantiated)
 claims:
 - id: A01
   text:
@@ -135,12 +135,13 @@ claims:
     adopted: 8.44 percent verified in Loi no. 2025-17 (LF 2026), JORT no. 148 (Art. 2, p. 3343 (4,437 / 52,560 MD))
 - id: A10
   text:
-    en: 'Finance Law 2027 total budget expenditure (payment credits, excl. debt principal): 68895.0 MD (Law No. 2026-22, Arts. 1 and 5, JORT No. 118). Up 8.37% vs LF 2026 (63,575 MD) and +7.98% vs 2026 expected (63,803 MD). Global budget incl. debt principal = 82,402 MD.'
+    en: 'Finance Law 2027 total budget expenditure (payment credits, excl. debt principal): 68895.0 MD (Law No. 2026-22, Arts. 1 and 5, JORT No. 118 p. 2950). Up 8.37% vs LF 2026 (63,575 MD) and +7.98% vs 2026 expected (63,803 MD). Global budget volume = 82,402 MD (68,895 spending + 13,307 debt principal + 200 net treasury loans; spending plus principal = 82,202 MD).'
   grade: documented
   scope: institutional-statement
   sources:
   - S01
   - S02
+  - S28
   entities:
   - arp-parliament
   - mof-tunisia
@@ -231,12 +232,13 @@ claims:
   disputed: false
 - id: A17
   text:
-    en: 'Finance Law 2027 external borrowing authorised: 6877.0 MD (Law No. 2026-22, Art. 7 table, JORT No. 118). Reported split (Grade B, not printed in Art. 7): 2,000 project + 200 retroceded + 2,088 budget support (incl. 1,500 Afreximbank) + 2,589 uncontracted international market/private placement.'
+    en: 'Finance Law 2027 external borrowing authorised (Grade A total): 6877.0 MD (Law No. 2026-22, Art. 7 table, JORT No. 118 p. 2951; draft S01/S02). Separate reported lender split (Grade B external press/MoF reporting via Assabah https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/156573-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-2027-%D8%A7%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%AA/ and Tuniscope https://www.tuniscope.com/ar/article/443198/iktisad/arabe/2027-credit-tunisie-budget-etat-183915; not printed in Art. 7 or ARP 122075/122289): 2,000 project + 200 retroceded + 2,088 budget support (incl. 1,500 Afreximbank) + 2,589 uncontracted international market/private placement (EUR 450M + USD 350M).'
   grade: documented
   scope: institutional-statement
   sources:
   - S01
   - S02
+  - S28
   entities:
   - arp-parliament
   - mof-tunisia
@@ -325,13 +327,14 @@ claims:
   disputed: false
 - id: A24
   text:
-    en: 'Finance Law 2027 community companies FNE funding envelope: 40.0 MD (Law No. 2026-22, Arts. 21-22, JORT No. 118; draft Arts. 20-21). Art. 21 extends the LF 2023 Art. 29 line to 31 Dec 2028 and adds 35 MD. Art. 22 creates a 5 MD zero-interest, no-collateral founders line for 1 Jan to 31 Dec 2027 only, managed by banks under convention.'
+    en: 'Finance Law 2027 community companies FNE funding envelope: 40.0 MD (Law No. 2026-22, Arts. 21-22, JORT No. 118 p. 2953; draft Arts. 20-21). Art. 21 explicitly amends Art. 29 of Decree-Law No. 2022-79 of 22 Dec 2022 (LF 2023) to extend the line to 31 Dec 2028 and adds 35 MD. Art. 22 creates a 5 MD zero-interest, no-collateral founders line for 1 Jan to 31 Dec 2027 only, managed by banks under convention.'
   grade: documented
   scope: institutional-statement
   sources:
   - S01
   - S03
   - S27
+  - S28
   entities:
   - arp-parliament
   - mof-tunisia
@@ -367,7 +370,7 @@ claims:
   disputed: false
 - id: B02
   text:
-    en: 'Overall CPI index level (base 2015 = 100): 200.381 index (2015=100) (October 2026). Published rounded as 200.4 (+100.4% vs 2015 annual average; +96.95% vs Dec 2015; +90.1% vs Oct 2016).'
+    en: 'Overall CPI index level (base 2015 = 100): crossed 200, reaching 200.381 index (2015=100) (October 2026), published rounded as 200.4 (+100.4% vs 2015 annual average; +96.95% vs Dec 2015; +90.1% vs Oct 2016).'
   grade: documented
   scope: measurement
   sources:
@@ -492,7 +495,7 @@ claims:
   disputed: false
 - id: C02
   text:
-    en: 'Tunisia energy subsidy share captured by richest 10% vs poorest 10%: 16.4 percent (decile 10 vs 6.1% decile 1) (EBCNV 2016 (pub. 2019/2022)). Primary source behind ISS African Futures ''>16% vs 6.1%''. Grade A for UNICEF brief, Grade B for direct Hodges report.'
+    en: 'Tunisia energy subsidy share captured by richest 10% vs poorest 10%: 16.4 percent (decile 10 vs 6.1% decile 1) (EBCNV 2016 data in UNICEF Social Protection Budget Brief 2022 p. 8 fn. 25 citing IPC-IG 2018; distinct from Hodges & El Lahga 2019 in fn. 26 / Fig. 11). Primary source behind ISS African Futures ''>16% vs 6.1%''.'
   grade: documented
   scope: measurement
   sources:
@@ -623,17 +626,34 @@ claims:
   disputed: false
 - id: D02
   text:
-    en: 'Afreximbank June-July 2026 budget-support loan (Amendment 2): 500.0 million USD (~1,460 MD) (signed 16 Jun 2026; ARP voted 29 Jul 2026). 5.86% fixed (negotiated down from ~9%/9.45% variable) + 0.25% fee, 7y/2y grace. Third deal after Apr 2022 ($700M, 5.76%, $400M collateral at 1.65%) and Nov 2024 ($500M, 5.51%, $350M collateral at 1.65%). Presidential Decree 2026-108 (JORT 8 Jun 2026) published no financial annex: collateral terms for 2026 are unpublished and no internal annex article numbers are cited.'
+    en: 'Afreximbank budget-support facilities (four deals, 2022-2026): USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025). (1) Apr 2022 BCT-for-State initial contract (Decree No. 2022-369): USD 700M, 5.76% fixed, 7y/2y grace, USD 400M deposit at 1.65% (Grade B; 2,089.4 MDT drawn in 2022; 11.24% simple net cost). (2) 4 Apr 2023 standalone Republic of Tunisia (MoF) loan (Law No. 2023-1, JORT No. 57, ARP PDF 85563): USD 500M, 3M SOFR + 5.25% (~10.28% var.), 5y/2y grace, 0.25% fee, no cash deposit reported (Grade A; 1,466.0 MDT drawn in 2023; see D15). (3) Nov 2024 Amendment 1 to 2022 BCT contract (Law No. 2024-52): USD 500M disbursed 31 Dec 2024 (1,588.6 MDT BCT pp. 21-22 [Grade A] / 1,595.3 MDT MoF [Grade B]), 5.51% fixed, 5y/1y grace, USD 350M deposit at 1.65% (Grade B; 14.52% simple 1st-year net cost on 2024 alone vs 10%-11.5% Business News Grade C 2022-2024 combined estimate). (4) Jun-Jul 2026 Amendment 2: USD 500M (~1,460 MD; $427M + $73M), 5.86% fixed (down from ~9%/9.45% var.) + 0.25% fee, 7y/2y grace; Decree No. 2026-108 (8 Jun 2026) authorized BCT to conclude and Law No. 2026-20 (30 Jul 2026, JORT No. 78; ARP 65-20-11) ratified it; financial and collateral annexes remain unpublished (Data Gap 4).'
   grade: reported
   scope: measurement
   sources:
   - S14
+  - S29
+  - S31
+  - S32
+  - S33
+  - S34
   entities:
   - afreximbank
   - arp-parliament
+  - bct-central-bank
+  - mof-tunisia
   sections:
   - S04
-  disputed: false
+  disputed: true
+  dispute:
+    description: 'Reconciliation of Afreximbank facility count ($1.2B prior / $1.7B total vs 4 facilities totaling $2.20B committed, $1.70B drawn 2022-2024)'
+    positions:
+    - claim: '$1.2B previously disbursed and $1.7B total after June 2026 (three facilities)'
+      source: S14
+      holder: 'Afreximbank June 2026 Cairo PR / Managers.tn (counting BCT master contract track only: 2022 + 2024 Amend. 1 + 2026 Amend. 2)'
+    - claim: 'Four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024)'
+      source: S29
+      holder: 'ARP Report 85563 / Law 2023-1 / MoF execution / BCT External Debt Report 2024 (including standalone 2023 Republic of Tunisia loan)'
+    adopted: 'Four facilities totaling USD 2.20B committed and USD 1.70B drawn 2022-2024 verified across both legal tracks (BCT track USD 1.70B + standalone 2023 MoF loan USD 0.50B), corroborated by BCT 2024 stock (5,010.9 MDT) and 2024 interest (281.1 MDT)'
 - id: D03
   text:
     en: 'AfDB September-November 2026 sovereign project loans: Sep 22 package headlined near USD 240 million for EUR 111.5M SONEDE + USD 110M GCT (about USD 237 million at EUR/USD 1.135: EUR 111.5M converts to about USD 126.6M). ONAS Monastir EUR 71M was Board-approved on 25 Nov 2026, pending signing and ratification, not disbursed. SONEDE EUR 111.5M terms (Grade B): 20y maturity, 5y grace, 6M EURIBOR + 0.80%, 0.25% front-end + 0.25% commitment fees.'
@@ -649,7 +669,7 @@ claims:
   disputed: false
 - id: D04
   text:
-    en: 'Gross External Debt Position (all sectors, incl. short-term): 127692.4 MD (USD 43.12B at 2.9612 TND/USD) (30 June 2026). General Gov 54,390.1; BCT 4,760.3; Banks 18,934.0; Other Sectors 49,608.0 MD. Narrower LT external debt stock = 68,512 MD (39.9% GDP, end-2025, Table XIX-4 p. 85).'
+    en: 'Gross External Debt Position (all sectors, incl. short-term): 127692.4 MD (USD 43.12B at 2.9612 TND/USD) (30 June 2026, BCT Statistical Series Portal PL130200). General Gov 54,390.1; BCT 4,760.3; Banks 18,934.0; Other Sectors 49,608.0 MD. Narrower LT external debt stock = 68,512 MD (39.9% GDP, end-2025, BCT Bulletin 236 Table XIX-4 p. 85; Table IX-1 p. 55 covers exchange rates, not debt).'
   grade: documented
   scope: measurement
   sources:
@@ -698,7 +718,7 @@ claims:
   disputed: false
 - id: D07
   text:
-    en: 'Commercial bank (ODC) direct claims on Central Government as share of total bank assets: 18.34 percent (35,935.2 / 195,937.9 MD) (August 2026). Doubled from 9.04% (Dec 2019); peaked at 18.81% (Dec 2025). Including BCT deposits = 25.18% (Aug 2026). Weighted avg Treasury auction yield = 9.052% (Sep 2026).'
+    en: 'Commercial bank (ODC) direct claims on Central Government as share of total bank assets: 18.34 percent (35,935.2 / 195,937.9 MD) (August 2026, BCT Bulletin 236 Tables II-1-A & II-2-A). Doubled from 9.04% (Dec 2019); peaked at 18.81% (Dec 2025). Including cash balance (1,238.2 MD) and deposits at BCT (12,156.1 MD) = 25.18% (deposits at BCT alone + claims = 24.54%). Weighted avg Treasury auction yield = 9.052% (Sep 2026).'
   grade: documented
   scope: measurement
   sources:
@@ -711,11 +731,12 @@ claims:
   disputed: false
 - id: D08
   text:
-    en: 'Real growth of banking-system credit (BCT Claims on the Economy aggregate, 2022-2025): -2.45 percent in 2025 (prior years: -0.33% 2022, -6.23% 2023, -3.24% 2024). Definition: the BCT-bulletin aggregate for credit to the economy by the banking system, deflated by CPI; it is not Central Bank lending to businesses. Formula: ((1 + nominal_growth) / (1 + CPI inflation)) - 1. In 8M 2026, 66.1% of nominal ODC loan expansion was rising frozen/impaired claims (+12.49% YTD); performing discount portfolio shrank -1.53%. NPLs = 15.1% (Jun 2026); private-company NPLs = 20.8% (2025).'
+    en: 'Real growth of banking-system credit (BCT Claims on the Economy aggregate, 2022-2025, S17/S06 derived): -2.45 percent in 2025 (prior years: -0.33% 2022, -6.23% 2023, -3.24% 2024). Definition: the BCT-bulletin aggregate for credit to the economy by the banking system, deflated by CPI; it is not Central Bank lending to businesses. Formula: ((1 + nominal_growth) / (1 + CPI inflation)) - 1. In 8M 2026 (S17), 66.1% of nominal ODC loan expansion was rising frozen/impaired claims (+12.49% YTD); performing discount portfolio shrank -1.53%. Separate Grade B reporting (S18, ilBoursa citing BCT 15th Supervision Report / Macroprudential data): sector NPLs = 15.1% (Jun 2026), private-company NPLs = 20.8% (2025).'
   grade: documented
   scope: inference
   sources:
   - S17
+  - S18
   entities:
   - bct-central-bank
   - mof-tunisia
@@ -799,7 +820,7 @@ claims:
   disputed: false
 - id: E01
   text:
-    en: 'CPG commercial phosphate output (2010 vs 2023-2025): 8.131 million tonnes (2010; 2023 = 2.911 Mt; 2024 = 3.03 Mt; 2025 ~3.6 Mt) (2010 vs 2023-2025). Output at 35%-44% of 2010 level. 2010 exports = 2,158.3 MD (9.2% of exports, INS Comex 2011 Table II) vs 2,265 MD nominal in 2025 (-16.5% YoY in 9M 2026). Enacted Art. 62 of Law No. 2026-22 (formerly Draft Art. 76) converts CPG''s unpaid 2022 state dividend share into state equity; see E12 (no dinar amount is printed in Art. 62; 134.9 MD is Grade B external reporting).'
+    en: 'Phosphate rock output (USGS Grade A baseline) vs Ministry/WMC commercial series: 3.275 million tonnes in 2024 (3.094 Mt in 2023, vs 8.2 Mt pre-2011 baseline, USGS Minerals Yearbook 2024 p. 1, Grade A); 2010 phosphate & derivative exports = 2,158.3 MD (9.2% of total exports, INS Comex 2011 Table II, Grade A). Separate Grade B/C Ministry of Mines commercial series via WebManagerCenter (12 Nov 2026, not in USGS): 8.131 Mt (2010), 2.911 Mt (2023), 3.03 Mt (2024), ~3.6 Mt (2025), 2,265 MD nominal 2025 exports (-16.5% YoY in 9M 2026). Enacted Art. 62 of Law No. 2026-22 (JORT p. 2965) converts CPG''s unpaid 2022 state dividend share into equity; see E12 (134.9 MD is Grade B external reporting, not in JORT).'
   grade: documented
   scope: measurement
   sources:
@@ -837,7 +858,7 @@ claims:
   disputed: false
 - id: E04
   text:
-    en: 'Primary energy independence rate (2010 vs 2025 and 9M 2026): 32.0 percent (9M 2026 incl. Algerian royalty; 26% excl. royalty; vs 35% in 2025 and 80.5% in 2010) (9M 2026 vs 2010). Refutes ''near energy-balanced in 2010'' and unverified ''93%-95%'' press claims; 2010 had a 2,011 ktep physical deficit (80.5% independence).'
+    en: 'Primary energy independence rate (2010 vs 2025 and 9M 2026): 32.0 percent (9M 2026 incl. Algerian royalty; 26% excl. royalty; vs 35% in 2025 and 80.5% in 2010) (9M 2026 vs 2010). Refutes ''near energy-balanced in 2010'' and unverified ''93%-95%'' press claims; 2010 physical deficit is printed 2,011 ktep in ONEM Table 18 (10,306 - 8,293 = 2,013 ktep due to source component rounding, 80.5% independence).'
   grade: documented
   scope: measurement
   sources:
@@ -873,8 +894,8 @@ claims:
   disputed: false
 - id: E06
   text:
-    en: 'State-owned enterprise (SOE) debt stock as share of GDP: 40.0 percent of GDP (of which 15% of GDP state-guaranteed) (2026). 114 SOEs total (88 in last MoF report); 2022 aggregate net losses ~4.27B TND; 2026 budget transfers to SOEs = 17,640 MD (35.7% of non-debt spending, Grade B); direct non-financial SOE dividends fell from 605.3 MD (2023) to 107.9 MD partial (2025, Grade B).'
-  grade: documented
+    en: 'State-owned enterprise (SOE) debt stock as share of GDP (Grade B / unverified PDF pages): ~40 percent of GDP (of which 15% of GDP state-guaranteed) cited from AfDB Tunisia Country Report 2026 (July 2026 PDF URL located and excerpt indexed, but the PDF could not be opened so its internal pages remain unverified); 114 SOEs total (88 in last MoF report); 2022 aggregate net losses ~4.27B TND; 2026 budget transfers to SOEs = 17,640 MD (35.7% of non-debt spending, African Manager Annex 8, Grade B); direct non-financial SOE dividends fell from 605.3 MD (2023) to 107.9 MD partial (2025, Grade B).'
+  grade: reported
   scope: measurement
   sources:
   - S24
@@ -944,12 +965,14 @@ claims:
     adopted: '373 companies created (23 Nov 2026; 105 notified, 77 disbursed; 29 Oct snapshot: 325 constituted, 97 active = 29.8%) verified in Employment Minister Riadh Chaoued parliamentary & press statements (WMC, La Presse, Realites) (29 Oct 2026 parliamentary committee; 23 Nov 2026 briefing)'
 - id: E10
   text:
-    en: 'Cumulative FNE public credit lines committed to community companies (2023-2027): 135.0 MD (95 MD LF 2023-2026 + 40 MD Finance Law 2027 Arts. 21-22; plus 10 MD SOTUGAR guarantee) (2023-2027). Actual BTS financing reported by MoF in Nov 2026 committee (123130.pdf p. 66, Grade A): 28 MD across ''over 100'' companies. State land: 38 farms / 17,014 ha announced; 24 farms / 11,216 ha allocated (Grade B).'
+    en: 'Cumulative FNE public credit lines committed to community companies (2023-2027, Grade A): 135.0 MD (95 MD Decree-Law 2022-79 Art. 29 / LF 2024-26 + 40 MD Law No. 2026-22 Arts. 21-22, JORT p. 2953; plus 10 MD SOTUGAR guarantee). Actual BTS financing reported by MoF in Nov 2026 committee (123130.pdf p. 66, Grade A): 28 MD across ''over 100'' companies. Separate Grade B press reporting (S26 / Espace Manager / African Manager, not in S03/S27): state land 38 farms / 17,014 ha announced, 24 farms / 11,216 ha allocated.'
   grade: documented
   scope: measurement
   sources:
   - S27
   - S03
+  - S26
+  - S28
   entities:
   - bts-bank
   - kais-saied
@@ -972,7 +995,7 @@ claims:
   disputed: false
 - id: A27
   text:
-    en: 'Articles published in the enacted text that require care against draft-stage reporting: Art. 54 (personal income-tax deduction for residential solar self-consumption and home electricity storage, capped at 10,000 TND of base per installation and 1,000 TND of tax per installation, for investments from 1 Jan 2027) and Art. 66 (7% VAT rate instead of the general rate for access-to-justice professional services: lawyers, notaries, enforcement agents and judicial experts) both appear in JORT No. 118 as enacted. Any draft-stage claim that either numbered article was excluded must be checked against this published numbering before use.'
+    en: 'Articles published in the enacted text that require care against draft-stage reporting (JORT No. 118 pp. 2963-2966): Art. 54 (pp. 2963-2964; personal income-tax deduction from 1 Jan 2027 of amounts paid for residential solar PV or home electricity storage installation, capped at a 10,000 TND base deduction per independent station/system, with the tax reduction capped at 1,000 TND for each independent residential solar PV station and separately 1,000 TND for each independent home electricity storage station/system, combinable within their separate caps) and Art. 66 (p. 2966; 7% VAT rate for lawyers, notaries, enforcement agents and judicial experts) both appear in JORT No. 118 as enacted despite CNRD rejection. Any draft-stage claim that either numbered article was excluded is inaccurate.'
   grade: documented
   scope: institutional-statement
   sources:
@@ -985,7 +1008,7 @@ claims:
   disputed: false
 - id: D14
   text:
-    en: 'International bond maturities repaid Feb 2024 to Jul 2026 (four bonds): three Eurobonds totalling about 8.91B TND (EUR 850M Feb 2024; USD 1.0B Jan 2025; EUR 700M Jul 2026 incl. interest as reported) plus one JPY 50B Samurai bond in Oct 2024 (about 1.06B TND), for a combined total of about 9.97B TND. Dinar equivalents are repayment-date conversions as reported; the July 2026 payment was made from reserves through the financial account.'
+    en: 'International bond maturities repaid Feb 2024 to Jul 2026 (four bonds): three Eurobonds (EUR 850M Feb 2024 = 3,028.1 MD; USD 1.0B Jan 2025 = 3,365.6 MD; EUR 700M Jul 2026 = 2,512.8 MD; totalling about 8.91B TND) plus one JPY 50B Samurai bond (Oct 2024 = 1,062 MD / about 1.06B TND), for a combined total of about 9.97B TND. All four TND totals include coupon interest at repayment-date conversions (Grade B reporting); the July 2026 EUR 700M payment (2,362.2 MD principal + 150.6 MD interest) was made from reserves through the financial account.'
   grade: reported
   scope: measurement
   sources:
@@ -999,7 +1022,7 @@ claims:
   disputed: false
 - id: E11
   text:
-    en: 'SOE cross-debt settlement enacted in Arts. 56-61 of Law No. 2026-22 (formerly Draft Arts. 52-57): Art. 56 waives CNRPS tax-control and late-payment penalties to 31 Dec 2026; Arts. 57-58 substitute the state for OTD, SNCFT, Transtu and SNCPA in their CNRPS debts to 31 Dec 2026, settle by setoff order and subscribe capital up to those amounts; Arts. 59-60 substitute the state for the Sugar Company (STS) in its debt to the fuel distributor SNDP/AGIL to 31 Dec 2025 (a supplier debt, not a CNRPS claim), settle by setoff against the state deferred-profit share and subscribe STS capital; Art. 61 waives OACA recorded tax debts and penalties remaining at 31 Dec 2026. No dinar amounts are printed in Arts. 56-61.'
+    en: 'SOE cross-debt settlement enacted in Arts. 56-61 of Law No. 2026-22 (JORT No. 118 pp. 2964-2965; formerly Draft Arts. 52-57): Art. 56 (p. 2964) waives CNRPS tax-control and late-payment penalties to 31 Dec 2026; Arts. 57-58 (pp. 2964-2965) substitute the state for OTD, SNCFT, Transtu and SNCPA in their CNRPS debts to 31 Dec 2026, settle by setoff and increase capital/funds up to assumed amounts; Arts. 59-60 (p. 2965) substitute the state for STS in its debt to fuel supplier SNDP/AGIL to 31 Dec 2025 (setoff vs deferred profit share) and subscribe STS capital; Art. 61 (p. 2965) waives OACA recorded tax debts and penalties remaining at 31 Dec 2026 (no CNRPS assumption or capital increase). No dinar amounts are printed in Arts. 56-61.'
   grade: documented
   scope: institutional-statement
   sources:
@@ -1015,7 +1038,7 @@ claims:
   disputed: false
 - id: E12
   text:
-    en: 'CPG dividend-to-equity conversion enacted in Art. 62 of Law No. 2026-22 (formerly Draft Art. 76): the Finance Minister, acting for the state, is authorised to subscribe the conversion of CPG debt to the state represented by the unpaid instalment of the state share of profits whose distribution was decided for 2022 into state capital participation, with no corporate-tax consequence under the article. Art. 62 prints no dinar amount. The 134.9 MD figure circulating for this share is Grade B external reporting, not a JORT figure, and must be labelled as such.'
+    en: 'CPG dividend-to-equity conversion enacted in Art. 62 of Law No. 2026-22 (JORT No. 118 p. 2965; formerly Draft Art. 76): the Finance Minister, acting for the state, is authorised to subscribe the conversion of CPG debt to the state represented by the unpaid instalment of the state share of profits whose distribution was decided for 2022 into state capital participation, with no corporate-tax consequence under the article. Art. 62 prints no dinar amount; 134.9 MD is Grade B external reporting, not a JORT figure.'
   grade: documented
   scope: institutional-statement
   sources:
@@ -1025,4 +1048,33 @@ claims:
   - mof-tunisia
   sections:
   - S05
+  disputed: false
+- id: D15
+  text:
+    en: 'Standalone April 2023 Republic of Tunisia-Afreximbank budget-support loan (Law No. 2023-1, JORT No. 57): USD 500.0M (~1,530 MD at contract) signed 4 April 2023 directly by the Ministry of Finance (separate from the BCT master contract track). Adopted by ARP plenary on 1 June 2023 (126 for, 2 against, 5 abstentions; Finance Committee 12-0 on 30 May). Variable rate 3-month SOFR + 5.25% (~10.28% at March 2023 SOFR 5.03%, down from initial SOFR + 6.8% offer on $400M), 5y/2y grace, 0.25% admin fee (down from 1.5%), 1% late penalty (down from 2%); no cash collateral deposit mentioned in ARP Finance Committee Report 85563 (pp. 1-8).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S29
+  - S30
+  entities:
+  - mof-tunisia
+  - arp-parliament
+  - afreximbank
+  sections:
+  - S04
+  disputed: false
+- id: D16
+  text:
+    en: 'BCT External Debt Report 2024 primary Afreximbank verification (pp. 18, 21-22, Tables A4, A6, A9, A12): confirms 1,588.6 MDT (USD 500M Amendment 1, Law No. 2024-52) disbursed 31 December 2024, end-2024 outstanding stock of 5,010.9 MDT (6.6% of LT external debt, up from 4.4% in 2023), and 2024 debt service of 609.7 MDT (328.6 MDT principal + 281.1 MDT interest = ~$90.4M). Stock and 2024 interest independently prove all three 2022-2024 facilities (USD 1.70B gross) were drawn; BCT pp. 21-22 verifies only the 2024 disbursement, not the 5.51% rate or $350M deposit (Grade B).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S31
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  - afreximbank
+  sections:
+  - S04
   disputed: false

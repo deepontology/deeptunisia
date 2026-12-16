@@ -1,12 +1,12 @@
 {
-  "ticket": "0126",
   "title": "Tunisia Finance Law 2027 Investigation (Law No. 2026-22): Subsidies, the IMF Exit, Inflation, and Productivity",
-  "compiled_date": "2026-12-11",
+  "compiled_date": "2026-12-16",
+  "revision": "1.2",
   "plf_2027_stage": "enacted-law-2026-22-jort-118-general-entry-2027-01-01",
   "currency_note": "MD = millions of nominal Tunisian dinars (TND) unless otherwise specified.",
   "grade_definitions": {
-    "A": "Directly verified in primary official or multilateral document (Law No. 2026-22 in JORT No. 118, draft bill and ARP reports for presentation splits, JORT, MoF series, INS bulletin/Excel, BCT bulletin/tables, ONEM PDFs, IMF/WB/UN-ESCWA/UNICEF/AfDB).",
-    "B": "Reputable institutional, wire, or parliamentary press reporting quoting official documents or hearings not directly downloaded, or two independent compilations agreeing to the dinar.",
+    "A": "Directly verified in primary official or multilateral document (Law No. 2026-22 in JORT No. 118 pp. 2950-2976, JORT Laws 2023-1, 2024-52, 2026-20, ARP General/Committee Reports including Report 85563, MoF series, INS bulletin/Excel, BCT Bulletin 236 / Portal PL130200 / External Debt Report 2024, ONEM PDFs, USGS MYB 2024, IMF, WB, UN-ESCWA, UNICEF).",
+    "B": "Reputable institutional, wire, or parliamentary press reporting quoting official documents or hearings not publicly posted in readable PDF form (including the AfDB 2026 Country Report excerpt whose PDF could not be opened for direct page verification), or two independent legal compilations agreeing to the dinar.",
     "C": "Single secondary source, individual working paper draft, or unverified/unpublished primary contract.",
     "derived": "Computed transparently from cited inputs with formula recorded in notes."
   },
@@ -20,8 +20,8 @@
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
       "source": "Law No. 2026-22 (JORT No. 118)",
-      "source_ref": "Art. 1, p. 2950",
-      "url": "https://www.iort.gov.tn",
+      "source_ref": "Art. 1, JORT No. 118 p. 2950",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "Unchanged from draft bill through ARP adoption 4 Dec 2026; enacted 10 Dec 2026."
@@ -35,8 +35,8 @@
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
       "source": "Law No. 2026-22 (JORT No. 118) & ARP General Report splits",
-      "source_ref": "Art. 2, p. 2950; General Report 122289.pdf pp. 48, 63 (split)",
-      "url": "https://www.iort.gov.tn",
+      "source_ref": "Art. 2, JORT No. 118 p. 2950; General Report 122289.pdf pp. 48, 63 (split)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "Split into 37,368 MD internal regime and 12,232 MD customs regime. Refutes WMC/TAP typo '49,006 MD'."
@@ -49,9 +49,9 @@
       "value": 4330.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Art. 2, p. 2950",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Art. 2, JORT No. 118 p. 2950",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "7.98% of total budget revenue including grants; 8.03% of own-raised revenue excluding grants."
@@ -64,9 +64,9 @@
       "value": 350.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Art. 2, p. 2950",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Art. 2, JORT No. 118 p. 2950",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "0.64% of total budget revenue; unchanged from LF 2024, LF 2025, LF 2026."
@@ -79,9 +79,9 @@
       "value": 91.38,
       "unit": "percent",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "Derived from PLF 2027 Art. 2",
+      "source": "Derived from Law No. 2026-22 Arts. 1-2 (JORT No. 118)",
       "source_ref": "Derived from A02/A01 (Law No. 2026-22 Arts. 1-2)",
-      "url": "https://www.arp.tn/document/download/122075",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "91.38% including grants (rounds to 91.4%). Excluding grants: 49,600 / 53,930 = 91.97% (92.0%). Keep denominators distinct."
@@ -154,12 +154,12 @@
       "value": 68895.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Arts. 1 and 5, p. 2950",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Arts. 1 and 5, JORT No. 118 p. 2950",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
-      "notes": "Up 8.37% vs LF 2026 (63,575 MD) and +7.98% vs 2026 expected (63,803 MD). Global budget incl. debt principal = 82,402 MD."
+      "notes": "Up 8.37% vs LF 2026 (63,575 MD) and +7.98% vs 2026 expected (63,803 MD). Global budget volume = 82,402 MD (68,895 spending + 13,307 debt principal + 200 net treasury loans; spending + principal = 82,202 MD)."
     },
     {
       "id": "A11",
@@ -169,9 +169,9 @@
       "value": 14615.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Art. 7 financing table, p. 2950",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Art. 7 financing table, JORT No. 118 p. 2951",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "Including grants: 14,615 MD. Excluding 350 MD grants: 14,965 MD (7.5% of GDP). Distinct rows; do not interchange. Primary deficit = 6,997 MD (3.5% GDP)."
@@ -229,9 +229,9 @@
       "value": 28122.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Art. 7, p. 2950",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Art. 7, JORT No. 118 p. 2951",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "Resources: borrowing 26,722 MD (domestic 19,845 + external 6,877) + other treasury 1,400 = 28,122 MD. Uses: deficit incl. grants 14,615 + principal 13,307 (6,823 dom + 6,484 ext) + net treasury loans 200 = 28,122 MD."
@@ -244,11 +244,11 @@
       "value": 9800.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063",
-      "source_ref": "Art. 12, p. 2950 (exception to Art. 25, Law 2016-35)",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Art. 12, JORT No. 118 p. 2951 (exception to Art. 25, Law 2016-35)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
-      "status": "draft",
+      "status": "enacted-law-2026-22",
       "notes": "0% interest, 15 years including 3 years grace, under Finance Minister/BCT Governor convention. Cumulative 2024-2027 ceilings = 34,800 MD."
     },
     {
@@ -259,12 +259,12 @@
       "value": 6877.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063 & Assabah/Tuniscope",
-      "source_ref": "Art. 7 table, p. 2950 (total); press split Grade B (not in Art. 7)",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118, Grade A total) & Assabah / Tuniscope (Grade B split)",
+      "source_ref": "Art. 7 table, JORT No. 118 p. 2951 (6,877 MD total); press/MoF split via Assabah & Tuniscope (Grade B, not printed in Art. 7)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
-      "status": "draft",
-      "notes": "Press split (Grade B): 2,000 project + 200 retroceded + 2,088 budget support (incl. 1,500 Afreximbank) + 2,589 uncontracted international market/private placement."
+      "status": "enacted-law-2026-22",
+      "notes": "Grade A total = 6,877 MD (Law No. 2026-22 Art. 7, JORT p. 2951). Separate Grade B parliamentary/press reporting (Assabah 156573: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/156573-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-2027-%D8%A7%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%AA/ and Tuniscope 443198: https://www.tuniscope.com/ar/article/443198/iktisad/arabe/2027-credit-tunisie-budget-etat-183915; not in Art. 7 or 122075/122289): 2,000 project + 200 retroceded + 2,088 budget support (incl. 1,500 Afreximbank) + 2,589 uncontracted international market/private placement (EUR 450M + USD 350M)."
     },
     {
       "id": "A18",
@@ -364,12 +364,12 @@
       "value": 40.0,
       "unit": "MD",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "ARP PLF 2027 Bill 2026/063 & Committee Report 123130.pdf",
-      "source_ref": "Arts. 21-22, p. 2952 (formerly draft Arts. 20-21)",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Law No. 2026-22 (JORT No. 118) & Committee Report 123130.pdf",
+      "source_ref": "Arts. 21-22, JORT No. 118 p. 2953 (amending Decree-Law No. 2022-79 Art. 29; formerly draft Arts. 20-21)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
-      "status": "draft",
-      "notes": "35 MD main line extended to 31 Dec 2028 (Art. 21) + 5 MD zero-interest no-collateral founders line for 2027 only (Art. 22, managed by banks)."
+      "status": "enacted-law-2026-22",
+      "notes": "Art. 21 explicitly amends Art. 29 of Decree-Law No. 2022-79 of 22 Dec 2022 (LF 2023) to extend the FNE community-companies line to 31 Dec 2028 and adds 35 MD + 5 MD zero-interest no-collateral founders line for 2027 only (Art. 22, managed by banks)."
     },
     {
       "id": "A25",
@@ -395,8 +395,8 @@
       "unit": "law",
       "period": "Enacted 10 Dec 2026; JORT 11 Dec 2026; general entry 1 Jan 2027",
       "source": "JORT No. 118",
-      "source_ref": "p. 2950 (title); Art. 100 (entry into force); footnote (ARP approval 4 Dec 2026)",
-      "url": "https://www.iort.gov.tn",
+      "source_ref": "p. 2950 (title & ARP approval 4 Dec 2026 fn. 1); Art. 100 p. 2976 (entry into force)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
       "notes": "Resolves Data Gap 01. Supersedes draft citations for enacted articles. Remaining gaps 02-14 stay open."
@@ -410,11 +410,11 @@
       "unit": "articles",
       "period": "Finance Law 2027 (Law No. 2026-22)",
       "source": "JORT No. 118",
-      "source_ref": "Art. 54 (pp. 2962-2963); Art. 66 (p. 2965)",
-      "url": "https://www.iort.gov.tn",
+      "source_ref": "Art. 54 (pp. 2963-2964); Art. 66 (p. 2966)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
-      "notes": "Both numbered articles appear in the published text. Check any draft-stage exclusion claim against this numbering before use. Art. 54 caps: 10,000 TND base and 1,000 TND tax per installation, investments from 1 Jan 2027."
+      "notes": "Both numbered articles appear in JORT No. 118 as enacted despite CNRD rejection. Art. 54 caps verified directly from JORT pp. 2963-2964: income-tax deduction from 1 Jan 2027 of amounts paid for residential solar PV or home electricity storage installation, capped at a 10,000 TND base deduction per independent station/system, with the tax reduction capped at 1,000 TND for each independent residential solar PV station and separately 1,000 TND for each independent home electricity storage station/system, combinable within their separate caps. Art. 66 (p. 2966): 7% VAT access-to-justice."
     },
     {
       "id": "B01",
@@ -444,7 +444,7 @@
       "url": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/R%C3%A9sultats_d%C3%A9finitifs_IPC_Base_2015_Octobre_2026.xlsx",
       "grade": "A",
       "status": "verified",
-      "notes": "Published rounded as 200.4 (+100.4% vs 2015 annual average; +96.95% vs Dec 2015; +90.1% vs Oct 2016)."
+      "notes": "Index crossed 200, reaching 200.381, published rounded as 200.4 (+100.4% vs 2015 annual average; +96.95% vs Dec 2015; +90.1% vs Oct 2016)."
     },
     {
       "id": "B03",
@@ -574,12 +574,12 @@
       "value": 16.4,
       "unit": "percent (decile 10 vs 6.1% decile 1)",
       "period": "EBCNV 2016 (pub. 2019/2022)",
-      "source": "UNICEF Tunisia Social Protection Budget Brief 2022 (citing Hodges & El Lahga 2019)",
-      "source_ref": "Section 'Les subventions', Note 26",
+      "source": "UNICEF Tunisia Social Protection Budget Brief 2022 (citing IPC-IG 2018)",
+      "source_ref": "Section 'Les subventions', p. 8 fn. 25 citing IPC-IG 2018 (distinct from Hodges & El Lahga 2019 in fn. 26 / Fig. 11)",
       "url": "https://www.unicef.org/tunisia/media/6136/file/Social%20Protection%20Budget%20Brief-2022.pdf",
       "grade": "A",
       "status": "verified",
-      "notes": "Primary source behind ISS African Futures '>16% vs 6.1%'. Grade A for UNICEF brief, Grade B for direct Hodges report."
+      "notes": "Primary source behind ISS African Futures '>16% vs 6.1%'. Attributable to UNICEF 2022 Brief fn. 25 citing IPC-IG 2018; Hodges & El Lahga 2019 is cited in fn. 26 / Fig. 11."
     },
     {
       "id": "C03",
@@ -705,16 +705,16 @@
       "id": "D02",
       "lane": "D",
       "category": "external_borrowing",
-      "label": "Afreximbank June-July 2026 budget-support loan (Amendment 2)",
-      "value": 500.0,
-      "unit": "million USD (~1,460 MD)",
-      "period": "Signed 16 Jun 2026; ARP voted 29 Jul 2026 (65-20-11)",
-      "source": "Managers.tn / African Manager / ilBoursa citing ARP Bill 52 committee report",
-      "source_ref": "Decree 2026-108 (JORT 8 Jun 2026); ARP Bill 52",
+      "label": "Afreximbank budget-support facilities (four deals, 2022-2026)",
+      "value": 2200.0,
+      "unit": "million USD committed (USD 1,700M / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025)",
+      "period": "Apr 2022 - Jul 2026",
+      "source": "JORT Decrees 2022-369 & 2026-108; Laws 2023-1, 2024-52, 2026-20; ARP PDF 85563; BCT 2024; Managers.tn / IRBE7 / African Manager",
+      "source_ref": "JORT Nos. 40 (2022), 57 (2023), 158 (2024), 78 (2026); BCT 2024 pp. 21-22 & Tables A4/A6/A12",
       "url": "https://managers.tn/2026/07/30/la-tunisie-obtient-un-nouveau-pret-de-500-millions-de-dollars-dafreximbank/",
       "grade": "B",
-      "status": "verified",
-      "notes": "5.86% fixed (negotiated down from ~9%/9.45% variable) + 0.25% fee, 7y/2y grace. Third deal after Apr 2022 ($700M, 5.76%, $400M collateral at 1.65%) and Nov 2024 ($500M, 5.51%, $350M collateral at 1.65%). Decree 2026-108 (JORT 8 Jun 2026) published no financial annex: 2026 collateral unpublished; cite no internal annex article numbers."
+      "status": "corrected",
+      "notes": "Four facilities across two legal tracks: (1) Apr 2022 BCT-for-State USD 700M (Decree 2022-369; 5.76% fixed, 7y/2y grace, USD 400M deposit at 1.65% Grade B, 11.24% simple net cost, 2,089.4 MDT drawn 2022); (2) 4 Apr 2023 standalone Republic of Tunisia / MoF USD 500M (Law 2023-1, ARP 126-2-5; 3M SOFR + 5.25% ~10.28% var., 5y/2y grace, 0.25% fee, no deposit reported in ARP 85563, 1,466.0 MDT drawn 2023; see D15); (3) Nov 2024 Amendment 1 USD 500M (Law 2024-52; 1,588.6 MDT disbursed 31 Dec 2024 per BCT pp. 21-22 [Grade A] / 1,595.3 MDT MoF [Grade B]; 5.51% fixed, 5y/1y grace, USD 350M deposit at 1.65% [Grade B], 14.52% simple 1st-year net cost vs 10%-11.5% Grade C 2022-2024 combined est.); (4) Jun-Jul 2026 Amendment 2 USD 500M (~1,460 MD, $427M+$73M, 5.86% fixed down from ~9%/9.45% var. + 0.25% fee, 7y/2y grace; Decree 2026-108 of 8 Jun authorized BCT and Law 2026-20 of 30 Jul ratified it; financial/collateral annexes unpublished, Data Gap 4)."
     },
     {
       "id": "D03",
@@ -739,12 +739,12 @@
       "value": 127692.4,
       "unit": "MD (USD 43.12B at 2.9612 TND/USD)",
       "period": "30 June 2026",
-      "source": "BCT Gross External Debt Table & Bulletin No. 236",
-      "source_ref": "Table IX-1, p. 55",
+      "source": "BCT Statistical Series Portal (PL130200) & Bulletin No. 236",
+      "source_ref": "Portal PL130200 (Jun 2026 Gross External Debt); Bulletin 236 Table XIX-4 p. 85 (LT External Debt)",
       "url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique.jsp?params=PL130200&la=AN",
       "grade": "A",
       "status": "verified",
-      "notes": "General Gov 54,390.1; BCT 4,760.3; Banks 18,934.0; Other Sectors 49,608.0 MD. Narrower LT external debt stock = 68,512 MD (39.9% GDP, end-2025, Table XIX-4 p. 85)."
+      "notes": "General Gov 54,390.1; BCT 4,760.3; Banks 18,934.0; Other Sectors 49,608.0 MD. Narrower LT external debt stock = 68,512 MD (39.9% GDP, end-2025, Table XIX-4 p. 85). Note Bulletin 236 Table IX-1 p. 55 covers exchange rates, not debt."
     },
     {
       "id": "D05",
@@ -774,7 +774,7 @@
       "url": "https://www.bct.gov.tn/bct/siteprod/documents/BSF_ang.pdf",
       "grade": "A",
       "status": "verified",
-      "notes": "Up >10x from 2,181.9 MD in 2019. Statutory derogation ceilings: 7,000 MD (2024) + 7,000 MD (2025) + 11,000 MD (2026) + 9,800 MD proposed (PLF 2027)."
+      "notes": "Up >10x from 2,181.9 MD in 2019. Statutory derogation ceilings: 7,000 MD (2024) + 7,000 MD (2025) + 11,000 MD (2026) + 9,800 MD enacted (Law No. 2026-22 Art. 12, 2027)."
     },
     {
       "id": "D07",
@@ -789,7 +789,7 @@
       "url": "https://www.bct.gov.tn/bct/siteprod/documents/BSF_ang.pdf",
       "grade": "A",
       "status": "verified",
-      "notes": "Doubled from 9.04% (Dec 2019); peaked at 18.81% (Dec 2025). Including BCT deposits = 25.18% (Aug 2026). Weighted avg Treasury auction yield = 9.052% (Sep 2026)."
+      "notes": "Doubled from 9.04% (Dec 2019); peaked at 18.81% (Dec 2025). Including cash balance (1,238.2 MD) and deposits at BCT (12,156.1 MD) = 25.18% (Aug 2026); strictly deposits-only + claims = 24.54%. Weighted avg Treasury auction yield = 9.052% (Sep 2026)."
     },
     {
       "id": "D08",
@@ -799,12 +799,12 @@
       "value": -2.45,
       "unit": "percent (2025; prior years: -0.33% 2022, -6.23% 2023, -3.24% 2024)",
       "period": "2022-2025",
-      "source": "Derived from BCT Bulletin No. 236 (Oct 2026)",
-      "source_ref": "Table III-2-B-d p. 15 & Table XIII-2 p. 64",
+      "source": "Derived from BCT Bulletin No. 236 (Grade A) & separate BCT Supervision/Macroprudential NPL reporting via ilBoursa (Grade B)",
+      "source_ref": "Table III-2-B-d p. 15, Table XIII-2 p. 64 & Table II-1-A p. 6 (Grade A); ilBoursa 15.1%/20.8% NPLs (Grade B)",
       "url": "https://www.bct.gov.tn/bct/siteprod/documents/BSF_ang.pdf",
       "grade": "derived",
       "status": "derived",
-      "notes": "Definition: BCT-bulletin banking-system credit to the economy aggregate deflated by CPI, not Central Bank lending to businesses. Formula: ((1 + nominal_growth) / (1 + CPI inflation)) - 1. In 8M 2026, 66.1% of nominal ODC loan expansion was rising frozen/impaired claims (+12.49% YTD); discount portfolio -1.53%. NPLs = 15.1% (Jun 2026); private NPLs = 20.8% (2025)."
+      "notes": "Definition: BCT-bulletin banking-system credit to the economy aggregate deflated by CPI, not Central Bank lending to businesses. Formula: ((1 + nominal_growth) / (1 + CPI inflation)) - 1. In 8M 2026 (Grade A), 66.1% of nominal ODC loan expansion was rising frozen/impaired claims (+12.49% YTD); discount portfolio -1.53%. Separate Grade B reporting (ilBoursa citing BCT Macroprudential/Supervision figures): NPLs = 15.1% (Jun 2026); private NPLs = 20.8% (2025)."
     },
     {
       "id": "D09",
@@ -816,7 +816,7 @@
       "period": "FY 2025",
       "source": "BCT 15th Annual Banking Supervision Report (via ilBoursa, 4 Dec 2026)",
       "source_ref": "FY 2025 Banking Supervision Report (pub. 4 Nov 2026)",
-      "url": "https://www.bct.gov.tn",
+      "url": "https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129",
       "grade": "B",
       "status": "verified",
       "notes": "Sovereign securities income overtook traditional lending margin for the first time."
@@ -894,22 +894,22 @@
       "url": "https://www.bct.gov.tn",
       "grade": "B",
       "status": "reported",
-      "notes": "Dinar equivalents are as reported at repayment. July 2026 EUR 700M was paid from reserves (financial account)."
+      "notes": "All four TND totals include coupon interest at repayment-date conversions (Grade B reporting): EUR 850M (3,028.1 MD, Feb 2024), JPY 50B Samurai (1,062 MD, Oct 2024), USD 1.0B (3,365.6 MD, Jan 2025), and EUR 700M (2,362.2 MD principal + 150.6 MD interest = 2,512.8 MD, 15 Jul 2026 paid from reserves via financial account)."
     },
     {
       "id": "E01",
       "lane": "E",
       "category": "phosphate",
-      "label": "CPG commercial phosphate output (2010 vs 2023-2025)",
-      "value": 8.131,
-      "unit": "million tonnes (2010; 2023 = 2.911 Mt; 2024 = 3.03 Mt; 2025 ~3.6 Mt)",
-      "period": "2010 vs 2023-2025",
-      "source": "Ministry of Mines series via WMC (B); USGS MYB 2024 p. 1 (A: 8.2 Mt pre-2011, 3.3 Mt 2024)",
-      "source_ref": "USGS MYB 2024 Tunisia p. 1; WMC 12 Nov 2026",
+      "label": "Phosphate rock output (USGS Grade A baseline; separate Grade B/C Ministry/WMC commercial series)",
+      "value": 3.275,
+      "unit": "million tonnes in 2024 (USGS Grade A; 3.094 Mt in 2023; 8.2 Mt pre-2011; INS 2010 exports 2,158.3 MD = 9.2%)",
+      "period": "Pre-2011 to 2024 (USGS Grade A) & 2010-2026 (WMC Grade B/C)",
+      "source": "USGS Minerals Yearbook 2024 Tunisia p. 1 & INS Comex 2011 Table II (Grade A); WMC / Ministry of Mines 12 Nov 2026 (Grade B/C)",
+      "source_ref": "USGS MYB 2024 Tunisia p. 1 (Grade A); INS Comex 2011 Table II (Grade A); WMC 12 Nov 2026 (Grade B/C)",
       "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-tunisia.pdf",
-      "grade": "A",
+      "grade": "A (USGS/INS) / B-C (WMC)",
       "status": "verified",
-      "notes": "Output at 35%-44% of 2010 level. 2010 exports = 2,158.3 MD (9.2% of exports, INS Comex 2011 Table II) vs 2,265 MD nominal in 2025 (-16.5% YoY in 9M 2026). Enacted Art. 62 (formerly Draft Art. 76) converts the unpaid 2022 state dividend share to equity; no amount in Art. 62, see E12."
+      "notes": "USGS Grade A rock output: 8.2 Mt pre-2011 -> 3.094 Mt (2023) -> 3.275 Mt (2024, down ~60%). INS 2010 exports = 2,158.3 MD (9.2% of total exports, Grade A). Separate Grade B/C Ministry/WMC commercial series (not in USGS): 8.131 Mt (2010), 2.911 Mt (2023), 3.03 Mt (2024), ~3.6 Mt (2025), 2,265 MD nominal 2025 exports (-16.5% YoY in 9M 2026). Enacted Art. 62 (JORT p. 2965) converts CPG unpaid 2022 state dividend into equity; 134.9 MD is Grade B external reporting, see E12."
     },
     {
       "id": "E02",
@@ -954,7 +954,7 @@
       "url": "https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__septembre_2026.pdf",
       "grade": "A",
       "status": "corrected",
-      "notes": "Refutes 'near energy-balanced in 2010' and unverified '93%-95%' press claims; 2010 had a 2,011 ktep physical deficit (80.5% independence)."
+      "notes": "Refutes 'near energy-balanced in 2010' and unverified '93%-95%' press claims; 2010 physical deficit is printed as 2,011 ktep in ONEM Table 18 (10,306 - 8,293 = 2,013 ktep due to source component rounding, 80.5% independence)."
     },
     {
       "id": "E05",
@@ -975,16 +975,16 @@
       "id": "E06",
       "lane": "E",
       "category": "soes",
-      "label": "State-owned enterprise (SOE) debt stock as share of GDP",
+      "label": "State-owned enterprise (SOE) debt stock as share of GDP (Grade B / unverified PDF pages)",
       "value": 40.0,
       "unit": "percent of GDP (of which 15% of GDP state-guaranteed)",
       "period": "2026",
       "source": "African Development Bank (AfDB) Tunisia Country Report 2026",
       "source_ref": "SOE debt section",
-      "url": "https://www.afdb.org",
-      "grade": "A",
-      "status": "verified",
-      "notes": "114 SOEs total (88 in last MoF report); 2022 aggregate net losses ~4.27B TND; 2026 budget transfers to SOEs = 17,640 MD (35.7% of non-debt spending, Grade B); direct non-financial SOE dividends fell from 605.3 MD (2023) to 107.9 MD partial (2025, Grade B)."
+      "url": "https://www.afdb.org/sites/default/files/documents/publications/cfr_2026-_tunisie_francais_03-07-2026_compressed.pdf",
+      "grade": "B",
+      "status": "reported",
+      "notes": "AfDB Tunisia Country Report 2026 PDF URL located and excerpt indexed (~40% GDP / 15% state-guaranteed); retained Grade B because the PDF could not be opened so its internal pages remain unverified. 114 SOEs total (88 in last MoF report); 2022 aggregate net losses ~4.27B TND; 2026 budget transfers to SOEs = 17,640 MD (35.7% of non-debt spending via African Manager Annex 8, Grade B); direct non-financial SOE dividends fell from 605.3 MD (2023) to 107.9 MD partial (2025, Grade B)."
     },
     {
       "id": "E07",
@@ -1037,14 +1037,14 @@
       "category": "community_companies",
       "label": "Cumulative FNE public credit lines committed to community companies (2023-2027)",
       "value": 135.0,
-      "unit": "MD (95 MD LF 2023-2026 + 40 MD PLF 2027; plus 10 MD SOTUGAR guarantee)",
+      "unit": "MD (95 MD LF 2023-2026 + 40 MD enacted Law 2026-22 Arts. 21-22; plus 10 MD SOTUGAR guarantee)",
       "period": "2023-2027",
-      "source": "LF 2023 Art. 29, LF 2024 Art. 32, LF 2025 Art. 56, LF 2026 Art. 24, PLF 2027 Arts. 20-21",
-      "source_ref": "JORT finance laws & PLF 2027 Bill 122075.pdf p. 12",
-      "url": "https://www.arp.tn/document/download/122075",
+      "source": "Decree-Law No. 2022-79 Art. 29 (LF 2023) through Law No. 2026-22 Arts. 21-22 (JORT No. 118)",
+      "source_ref": "Decree-Law 2022-79 Art. 29, LF 2024 Art. 32, LF 2025 Art. 56, LF 2026 Art. 24, Law 2026-22 Arts. 21-22 (JORT p. 2953); BTS 28 MD in Report 123130.pdf p. 66",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
-      "status": "verified",
-      "notes": "Actual BTS financing (MoF Nov 2026 committee, 123130.pdf p. 66, Grade A): 28 MD across 'over 100' companies. Finance Law 2027 component is Arts. 21-22 (40 MD). State land: 38 farms / 17,014 ha announced; 24 farms / 11,216 ha allocated (Grade B)."
+      "status": "enacted-law-2026-22",
+      "notes": "Actual BTS financing (MoF Nov 2026 committee, 123130.pdf p. 66, Grade A): 28 MD across 'over 100' companies. Finance Law 2027 component is enacted Arts. 21-22 (40 MD, JORT p. 2953). Separate Grade B press/ministry reporting (WMC 30 Oct & La Presse 24 Nov 2026): state land 38 farms / 17,014 ha announced, 24 farms / 11,216 ha allocated."
     },
     {
       "id": "E11",
@@ -1054,12 +1054,12 @@
       "value": "No dinar amounts printed in Arts. 56-61",
       "unit": "MD (unstated)",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "JORT No. 118",
-      "source_ref": "Arts. 56-61, pp. 2963-2964",
-      "url": "https://www.iort.gov.tn",
+      "source": "Law No. 2026-22 (JORT No. 118)",
+      "source_ref": "Arts. 56-61, JORT No. 118 pp. 2964-2965",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
       "grade": "A",
       "status": "enacted-law-2026-22",
-      "notes": "Art. 56 CNRPS penalties waived; Arts. 57-58 OTD/SNCFT/Transtu/SNCPA CNRPS debts assumed/setoff/capital; Arts. 59-60 STS debt to SNDP/AGIL (fuel supplier, not CNRPS) setoff/capital; Art. 61 OACA tax debts waived. Amounts remain Data Gap 11."
+      "notes": "Art. 56 (p. 2964) CNRPS penalties waived; Arts. 57-58 (pp. 2964-2965) OTD/SNCFT/Transtu/SNCPA CNRPS debts assumed/setoff/capital; Arts. 59-60 (p. 2965) STS debt to SNDP/AGIL (fuel supplier, not CNRPS) setoff/capital; Art. 61 (p. 2965) OACA recorded tax debts & penalties waived only (no CNRPS debt assumption or capital increase). Amounts remain Data Gap 11."
     },
     {
       "id": "E12",
@@ -1069,12 +1069,48 @@
       "value": "No dinar amount printed in Art. 62 (134.9 MD is Grade B external reporting)",
       "unit": "MD (external report only)",
       "period": "Finance Law 2027 (Law No. 2026-22)",
-      "source": "JORT No. 118 (mechanism); external reporting (amount)",
-      "source_ref": "Art. 62, p. 2964 (formerly Draft Art. 76)",
-      "url": "https://www.iort.gov.tn",
-      "grade": "A/B",
+      "source": "Law No. 2026-22 (JORT No. 118, mechanism Grade A); external reporting (134.9 MD Grade B)",
+      "source_ref": "Art. 62, JORT No. 118 p. 2965 (formerly Draft Art. 76)",
+      "url": "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf",
+      "grade": "A (mechanism) / B (134.9 MD)",
       "status": "enacted-law-2026-22",
-      "notes": "Mechanism documented in JORT; 134.9 MD figure must be labelled Grade B external, not JORT."
+      "notes": "Mechanism documented in JORT No. 118 Art. 62 p. 2965; 134.9 MD figure is Grade B external reporting and does not appear in JORT."
+    },
+    {
+      "id": "D15",
+      "lane": "D",
+      "category": "external_borrowing",
+      "label": "Standalone April 2023 Republic of Tunisia-Afreximbank budget-support loan (Law No. 2023-1)",
+      "value": 500.0,
+      "unit": "million USD (~1,530 MD at contract; 1,466.0 MDT drawn 2023)",
+      "period": "Signed 4 Apr 2023; ARP adopted 1 Jun 2023 (126-2-5)",
+      "source": "ARP Finance Committee Report 85563; MoF Notice 2 Jun 2023; Law No. 2023-1 (JORT No. 57)",
+      "source_ref": "ARP Bill 2023/04 PDF 85563 pp. 1-8",
+      "url": "https://www.arp.tn/document/download/85563",
+      "grade": "A",
+      "status": "verified",
+      "notes": "Direct sovereign loan by Republic of Tunisia (MoF), separate from BCT master contract track. 3-month SOFR + 5.25% (~10.28% at Mar 2023 SOFR 5.03%), 5y/2y grace, 0.25% admin fee, 1% late penalty; no cash collateral deposit reported in ARP Report 85563."
+    },
+    {
+      "id": "D16",
+      "lane": "D",
+      "category": "external_borrowing",
+      "label": "BCT External Debt Report 2024 Afreximbank disbursement, stock, and debt service",
+      "value": 5010.9,
+      "unit": "MD end-2024 stock (1,588.6 MD disbursed 31 Dec 2024; 609.7 MD service in 2024)",
+      "period": "FY 2024 (31 December 2024)",
+      "source": "BCT Statistical Report on External Debt 2024",
+      "source_ref": "pp. 18, 21-22, Tables A4 (p. 41), A6 (p. 43), A9 (p. 46), A12 (p. 49)",
+      "url": "https://www.bct.gov.tn/bct/siteprod/documents/dette.pdf",
+      "grade": "A",
+      "status": "verified",
+      "notes": "Independently proves all three 2022-2024 Afreximbank loans (USD 1.70B gross) were drawn via end-2024 stock (5,010.9 MDT after 328.6 MDT principal repaid) and 2024 interest paid (281.1 MDT = ~$90.4M). BCT pp. 21-22 verifies only the 2024 1,588.6 MDT disbursement; 5.51% rate and $350M deposit terms come from Grade B reporting."
     }
-  ]
+  ],
+  "sources_count": 34,
+  "primary_tier1_sources": 25,
+  "claims_count": 73,
+  "disputed_claims": 10,
+  "open_data_gaps": 13,
+  "revision_note": "v1.2 (2026-12-16): With thanks to a Reddit user (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). Updated Afreximbank records to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement, clarified Business News 10%-11.5% (Grade C) vs 14.52%/11.24%, updated JORT No. 118 page citations (pp. 2950-2976; Art. 7/12 p. 2951; Arts. 21-22 p. 2953; Art. 54 pp. 2963-2964; Arts. 56-62 pp. 2964-2965; Art. 66 p. 2966; Art. 100 p. 2976), replaced Table IX-1 with BCT Portal PL130200, separated USGS Grade A phosphate rock from Grade B/C WMC commercial series, retained Grade B for AfDB 2026 SOE debt, clarified IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18%/24.54% BCT cash+deposits vs deposits-only, Grade B splits (134.9 MD, NPLs, 2,589 MD, state farms), ONEM 2,011 ktep rounding, and dataset metadata counts."
 }

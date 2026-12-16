@@ -1,6 +1,6 @@
 # =============================================================================
 # "The Fiscal Machine" - Source Registry
-# All accessed November to 11 December 2026.
+# All accessed November to 16 December 2026.
 # Tiers: 1 = primary official/multilateral document (PLF, ARP, JORT, MoF, INS, BCT, ONEM, IMF, WB, UN-ESCWA, UNICEF, AfDB)
 #        2 = official portal / institutional compilation
 #        3 = established press / parliamentary wire quoting official documents
@@ -91,8 +91,8 @@ sources:
 
   - id: S09
     citation:
-      en: "UNICEF Tunisia, Social Protection Budget Brief 2022 (Note 26, Fig. 11) and Note d'orientation 2019 (Encadre 1, citing Hodges & El Lahga 2019)"
-      ar: "يونيسف تونس، موجز ميزانية الحماية الاجتماعية 2022 ومذكرة التوجيه 2019"
+      en: "UNICEF Tunisia, Social Protection Budget Brief 2022 (p. 8 fn. 25 citing IPC-IG 2018 on D10 16.4% vs D1 6.1% energy subsidy share; fn. 26 & Fig. 11 citing OPM/PEP and Hodges & El Lahga 2019 on +2.6 pp poverty shock and cost-per-pp child poverty reduction) and Note d'orientation 2019 (Encadre 1)"
+      ar: "يونيسف تونس، موجز ميزانية الحماية الاجتماعية 2022 (الهامش 25 نقلا عن IPC-IG 2018 لنسب 16.4% مقابل 6.1%، والهامش 26 والشكل 11 لهودجز واللحقة 2019) ومذكرة التوجيه 2019"
     url: "https://www.unicef.org/tunisia/media/6136/file/Social%20Protection%20Budget%20Brief-2022.pdf"
     tier: 1
     date_consulted: 2026-12-04
@@ -141,11 +141,11 @@ sources:
 
   - id: S14
     citation:
-      en: "Managers.tn / African Manager / ilBoursa / BCT External Debt Report 2024 on Afreximbank facilities (Apr 2022, Nov 2024, Jun-Jul 2026); Presidential Decree 2026-108 (JORT 8 Jun 2026) published without the financial annex, so no internal annex article numbers are cited"
-      ar: "تقارير الصحافة البرلمانية وتقرير الدين الخارجي للبنك المركزي 2024 حول قروض أفريكسيمبنك الثلاثة (2022، 2024، 2026)"
+      en: "Managers.tn (30 Jul 2026) / ilBoursa / MosaiqueFM parliamentary reporting on Afreximbank Amendment 2 (Jun-Jul 2026 USD 500M, 5.86% fixed, 7y/2y grace, $427M+$73M, 0.25% fee, ARP 65-20-11 vote; cites $1.2B prior on the BCT contract track only)"
+      ar: "تقارير الصحافة البرلمانية (Managers.tn وilBoursa وموزاييك أف أم) حول الملحق التعديلي عدد 2 لأفريكسيمبنك (جوان-جويلية 2026 بقيمة 500 مليون دولار بفائدة 5.86% وتصويت 65-20-11)"
     url: "https://managers.tn/2026/07/30/la-tunisie-obtient-un-nouveau-pret-de-500-millions-de-dollars-dafreximbank/"
     tier: 3
-    date_consulted: 2026-12-04
+    date_consulted: 2026-12-16
     access: live
     archive_url: null
 
@@ -171,8 +171,8 @@ sources:
 
   - id: S17
     citation:
-      en: "Central Bank of Tunisia (BCT), Financial Statistics Bulletin No. 236 (Oct 2026), Tables I-1-A, I-1-B, II-1-A, II-2-A, III-2-B-d, IX-1, XIII-2, XIX-1 to XIX-4"
-      ar: "البنك المركزي التونسي، النشرة الإحصائية المالية عدد 236 (أكتوبر 2026)، جداول الميزانية والائتمان والدين الخارجي وميزان المدفوعات"
+      en: "Central Bank of Tunisia (BCT), Financial Statistics Bulletin No. 236 (Oct 2026), Tables I-1-A, I-1-B, II-1-A, II-2-A, III-2-B-d, XIII-2, XIX-1 to XIX-4; plus BCT Statistical Series Portal (PL130200 Gross External Debt Position: https://www.bct.gov.tn/bct/siteprod/tableau_statistique.jsp?params=PL130200&la=AN)"
+      ar: "البنك المركزي التونسي، النشرة الإحصائية المالية عدد 236 (أكتوبر 2026)، جداول الميزانية والائتمان وميزان المدفوعات والدين الخارجي طويل المدى، وبوابة المعطيات الإحصائية للدين الخارجي الخام (PL130200)"
     url: "https://www.bct.gov.tn/bct/siteprod/documents/BSF_ang.pdf"
     tier: 1
     date_consulted: 2026-12-04
@@ -181,9 +181,9 @@ sources:
 
   - id: S18
     citation:
-      en: "BCT 15th Annual Banking Supervision Report (FY 2025, published 4 Nov 2026, via ilBoursa 4 Dec 2026) and Macroprudential Committee NPL data"
-      ar: "التقرير السنوي الـ 15 للرقابة البنكية للبنك المركزي التونسي (سنة 2025) وبيانات القروض المصنفة"
-    url: "https://www.bct.gov.tn"
+      en: "BCT 15th Annual Banking Supervision Report (FY 2025, published 4 Nov 2026) via ilBoursa reporting: 4 Dec 2026 NBI crossover 43.4% vs 37.7% and private NPLs 20.8% (https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129); 15.1% Jun 2026 headline NPLs (https://www.ilboursa.com/marches/secteur-bancaire-solvabilite-a-15-2-et-croissance-des-credits-limitee-a-1-3-a-fin-juin_63964)"
+      ar: "التقرير السنوي الـ 15 للرقابة البنكية للبنك المركزي التونسي (سنة 2025) وتقارير موقع البورصة حول تقاطع الناتج البنكي الصافي والقروض المصنفة"
+    url: "https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129"
     tier: 3
     date_consulted: 2026-12-04
     access: live
@@ -211,8 +211,8 @@ sources:
 
   - id: S21
     citation:
-      en: "USGS Minerals Yearbook 2024: Tunisia (p. 1) and Ministry of Mines phosphate output series via Webmanagercenter (12 Nov 2026); INS Comex 2011 Table II"
-      ar: "الكتاب السنوي للمعادن للمسح الجيولوجي الأمريكي 2024 (تونس) وسلسلة وزارة المناجم لإنتاج الفوسفات"
+      en: "USGS Minerals Yearbook 2024: Tunisia (p. 1, Grade A: 8.2 Mt pre-2011, 3,093,600 t in 2023, 3,274,900 t in 2024) and INS Comex 2011 Table II (Grade A: 2,158.3 MD 2010 exports); separate Ministry of Mines commercial series via WebManagerCenter (12 Nov 2026, Grade B/C: 8.131 / 2.911 / 3.03 / ~3.6 Mt, 2,265 MD, -16.5%: https://www.webmanagercenter.com/2026/11/12/576697/dossier-phosphate-tunisien-ce-que-revelent-124-ans-de-statistiques-sur-son-poids-economique/)"
+      ar: "الكتاب السنوي للمعادن للمسح الجيولوجي الأمريكي 2024 (تونس، مستوى أ: 8.2 ثم 3.09 و3.27 مليون طن)؛ وتقارير ويب ماناغر سنتر حول سلسلة وزارة المناجم التجارية (مستوى ب/ج)"
     url: "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-tunisia.pdf"
     tier: 1
     date_consulted: 2026-12-04
@@ -241,10 +241,10 @@ sources:
 
   - id: S24
     citation:
-      en: "AfDB Tunisia Country Report 2026 (SOE debt ~40% GDP, 15% state-guaranteed) and PLF 2027 Annex 8 SOE transfers via African Manager / TeraFinances"
-      ar: "تقرير البنك الإفريقي للتنمية حول تونس 2026 وملحق المؤسسات العمومية في مشروع 2027"
-    url: "https://www.afdb.org"
-    tier: 1
+      en: "AfDB Tunisia Country Report 2026 (July 2026 PDF URL located and excerpt indexed: SOE debt ~40% GDP, 15% state-guaranteed; the PDF could not be opened so its internal pages remain unverified, retained as Grade B alongside African Manager Annex 8 reporting: https://africanmanager.com/entreprises-publiques-letat-paie-sans-compter-et-sans-demander-des-comptes/)"
+      ar: "التقرير القطري للبنك الإفريقي للتنمية حول تونس 2026 (رابط PDF محدد ومقتطف مفهرس؛ تعذر فتح الملف للتحقق المباشر من صفحاته الداخلية، مصنف مستوى ب) وتقرير أفريكان ماناغر حول ملحق المؤسسات العمومية في مشروع 2027"
+    url: "https://www.afdb.org/sites/default/files/documents/publications/cfr_2026-_tunisie_francais_03-07-2026_compressed.pdf"
+    tier: 3
     date_consulted: 2026-12-04
     access: live
     archive_url: null
@@ -261,9 +261,9 @@ sources:
 
   - id: S26
     citation:
-      en: "Minister of Employment Riadh Chaoued parliamentary & press briefings (29 Oct & 23 Nov 2026, WMC/La Presse/Realites): 325 constituted (Aug 2026 snapshot) and 97 active (Oct 2026 snapshot); 373 created / 105 notified / 77 disbursed (23 Nov 2026); INS Enterprise Register 2024 (836,808 firms); MoF Jul 2025 written answer (5 filings)"
-      ar: "تصريحات وزير التشغيل رياض شواد (أكتوبر ونوفمبر 2026)، سجل المؤسسات للمعهد الوطني للإحصاء 2024، وجواب وزارة المالية البرلماني جويلية 2025"
-    url: "https://www.webmanagercenter.com"
+      en: "Minister of Employment Riadh Chaoued parliamentary & press briefings covered in WebManagerCenter (30 Oct 2026: 325 constituted Aug 2026 snapshot, 97 active Oct 2026 snapshot) and La Presse (24 Nov 2026: 373 created, 105 notified, 77 disbursed, https://www.lapresse.tn/2026/11/24/examen-du-budget-2027-du-ministere-de-lemploi-les-societes-communautaires-au-coeur-du-debat/); INS RNE 2024 (836,808 firms); MoF Jul 2025 answer (5 filings); State Domains 24/38 farms via Espace Manager (Grade B)"
+      ar: "تقارير ويب ماناغر سنتر (30 أكتوبر 2026) ولابريس (24 نوفمبر 2026) حول معطيات وزير التشغيل رياض شواد، وسجل المؤسسات 2024، وجواب وزارة المالية البرلماني جويلية 2025"
+    url: "https://www.webmanagercenter.com/2026/10/30/575831/entreprises-communautaires-en-tunisie-pourquoi-seulement-97-sur-325-sont-elles-operationnelles/"
     tier: 3
     date_consulted: 2026-12-04
     access: live
@@ -271,8 +271,8 @@ sources:
 
   - id: S27
     citation:
-      en: "Finance Laws 2023 Art. 29, 2024 Art. 32, 2025 Art. 56, 2026 Art. 24, and enacted Law No. 2026-22 Arts. 21-22 (draft Arts. 20-21; cumulative 135 MD FNE community-company credit lines)"
-      ar: "قوانين المالية 2023-2026 ومشروع قانون المالية 2027 (الفصلان 20 و21) حول خطوط الصندوق الوطني للتشغيل للشركات الأهلية"
+      en: "Decree-Law No. 2022-79 Art. 29 (LF 2023), Law No. 2023-13 Art. 32 (LF 2024), LF 2025 Art. 56, LF 2026 Art. 24, and enacted Law No. 2026-22 Arts. 21-22 (JORT No. 118 p. 2953; draft Arts. 20-21; cumulative 135 MD FNE community-company credit lines)"
+      ar: "المرسوم عدد 2022-79 الفصل 29 (قانون مالية 2023) وقوانين المالية 2024-2026 والقانون عدد 2026-22 الفصلان 21 و22 (الرائد الرسمي عدد 118 ص 2953) حول خطوط الصندوق الوطني للتشغيل للشركات الأهلية"
     url: "https://www.arp.tn/document/download/122075"
     tier: 1
     date_consulted: 2026-12-04
@@ -281,10 +281,70 @@ sources:
 
   - id: S28
     citation:
-      en: "JORT No. 118 (Friday 11 December 2026), Law No. 2026-22 of 10 December 2026 on the Finance Law for 2027, p. 2950 ff. (Arts. 1, 2, 5, 7, 12, 21, 22, 54, 56-62, 66, 100)"
-      ar: "الرائد الرسمي عدد 118 (الجمعة 11 ديسمبر 2026)، القانون عدد 22 لسنة 2026 مؤرخ في 10 ديسمبر 2026 يتعلق بقانون المالية لسنة 2027، ص 2950 وما بعدها"
-    url: "https://www.iort.gov.tn"
+      en: "JORT No. 118 (Friday 11 December 2026), Law No. 2026-22 of 10 December 2026 on the Finance Law for 2027, pp. 2950-2976 (Arts. 1, 2, 5 p. 2950; Arts. 7, 11-12 p. 2951; Arts. 21-22 p. 2953; Art. 54 pp. 2963-2964; Arts. 56-62 pp. 2964-2965; Art. 66 p. 2966; Art. 100 p. 2976; official Imprimerie Officielle text hosted as PDF)"
+      ar: "الرائد الرسمي عدد 118 (الجمعة 11 ديسمبر 2026)، القانون عدد 22 لسنة 2026 مؤرخ في 10 ديسمبر 2026 يتعلق بقانون المالية لسنة 2027، ص 2950-2976 (الفصل 54 ص 2963-2964، الفصلان 21-22 ص 2953، الفصل 66 ص 2966)"
+    url: "https://www.tunisienumerique.com/wp-content/uploads/2026/12/JournalArabe1182026.pdf"
     tier: 1
     date_consulted: 2026-12-11
+    access: live
+    archive_url: null
+
+  - id: S29
+    citation:
+      en: "ARP Finance Committee Report on Bill 2023/04 (31 May 2023, PDF 85563, pp. 1-8) and Law No. 2023-1 of 1 June 2023 (JORT No. 57) approving the 4 April 2023 Republic of Tunisia-Afreximbank USD 500M loan (3M SOFR + 5.25%, ~10.28%)"
+      ar: "تقرير لجنة المالية والميزانية بمجلس نواب الشعب حول مشروع القانون عدد 2023/04 (31 ماي 2023، الوثيقة 85563) والقانون عدد 2023-1 المؤرخ في 1 جوان 2023 (الرائد الرسمي عدد 57) لقرض الجمهورية التونسية وأفريكسيمبنك البالغ 500 مليون دولار"
+    url: "https://www.arp.tn/document/download/85563"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S30
+    citation:
+      en: "Ministry of Finance Notice (2 June 2023) confirming ARP plenary adoption (126 for, 2 against, 5 abstentions) of the 4 April 2023 Republic of Tunisia-Afreximbank USD 500M loan agreement"
+      ar: "بلاغ وزارة المالية (2 جوان 2023) حول مصادقة الجلسة العامة لمجلس نواب الشعب (126 نعم، 2 لا، 5 احتفاظ) على اتفاقية قرض 4 أفريل 2023 بقيمة 500 مليون دولار"
+    url: "https://www.finances.gov.tn/fr/actualites-evenements/le-parlement-adopte-un-projet-de-loi-relatif-un-accord-de-pret-de-500"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S31
+    citation:
+      en: "Central Bank of Tunisia (BCT), Statistical Report on External Debt 2024 (pp. 18, 21-22, Tables A4, A6, A9, A12: 1,588.6 MDT disbursed 31 Dec 2024, 5,010.9 MDT stock, 328.6 MDT principal + 281.1 MDT interest paid in 2024) and Law No. 2024-52 (JORT No. 158, 30 Dec 2024, p. 6782); BCT report does not verify the 5.51% rate or $350M deposit"
+      ar: "البنك المركزي التونسي، التقرير الإحصائي حول الدين الخارجي لسنة 2024 (ص 18 و21-22 والجداول A4 وA6 وA9 وA12: صرف 1,588.6 مليون دينار في 31 ديسمبر 2024 وقائم 5,010.9 مليون دينار وخدمة 609.7 مليون دينار) والقانون عدد 2024-52 (الرائد الرسمي عدد 158)؛ ولا يتضمن التقرير نسبة 5.51% أو وديعة 350 مليون دولار"
+    url: "https://www.bct.gov.tn/bct/siteprod/documents/dette.pdf"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S32
+    citation:
+      en: "JORT Presidential Decree No. 2022-369 of 12 April 2022 (JORT No. 40, p. 1013, authorizing BCT for USD 700M, hosted on JuriDoc); Decree No. 2026-108 of 8 June 2026 (JORT No. 59, authorizing BCT to conclude Amendment 2, cf. https://sabbq.tn/archives/2125); and Law No. 2026-20 of 30 July 2026 (JORT No. 78, 31 Jul 2026, ratifying Amendment 2; financial/collateral annexes unpublished)"
+      ar: "الرائد الرسمي: الأمر الرئاسي عدد 2022-369 المؤرخ في 12 أفريل 2022 (العدد 40، ص 1013، نص JuriDoc)؛ الأمر عدد 2026-108 المؤرخ في 8 جوان 2026 (الرائد عدد 59) للترخيص للبنك المركزي؛ والقانون عدد 2026-20 المؤرخ في 30 جويلية 2026 (العدد 78، مصادقة الملحق التعديلي عدد 2 دون نشر الملاحق المالية)"
+    url: "https://www.juridoc.tn/fr/document/decret-presidentiel-n--2022-369-du-12-avril-2022-portant-approbation-de-la-deliberation-du-conseil-d-administration-de-la-banque-centrale-de-tunisie-du-14-mars-2022-autorisant-la-conclusion-au-nom-et-pour-le-compte-de-l-etat-d-une-convention-de-pret-d-un-montant-de-700-millions-de-dollars-avec-la-banque-africaine-d-import-export---afreximbank--/198931"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S33
+    citation:
+      en: "IRBE7 (28 Dec 2024) parliamentary report on ARP Bill 083/2024 detailing Amendment 1 (5.51% fixed, 0.25% fee, USD 350M deposit at 1.65% over 5y) and April 2022 initial terms (USD 700M, 5.76% fixed, 7y/2y grace, USD 400M deposit)"
+      ar: "تقرير IRBE7 (28 ديسمبر 2024) حول مشروع القانون عدد 083/2024 المتضمن لشروط الملحق الأول (5.51%، عمولة 0.25%، وديعة 350 مليون دولار بـ 1.65% على 5 سنوات) وشروط قرض أفريل 2022 (700 مليون دولار، 5.76%، وديعة 400 مليون دولار)"
+    url: "https://irbe7.com/actualites/articles/larp-approuve-un-credit-supplementaire-de-500-millions-de-dollars-dafreximbank/67700d2248c5ad0d5d273aed"
+    tier: 3
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S34
+    citation:
+      en: "African Manager (June 2026) citing MoF Provisional Budget Execution to end-2025 (2,089.4 + 1,466.0 + 1,595.3 + 0 = 5,150.7 MDT across 2022-2025), identifying June 2026 as a fourth loan agreement, and citing Business News 10%-11.5% 2022-2024 combined net-cost estimate"
+      ar: "تقرير African Manager (جوان 2026) نقلا عن التنفيذ المؤقت لميزانية وزارة المالية حتى نهاية 2025 (2,089.4 + 1,466.0 + 1,595.3 + 0 = 5,150.7 مليون دينار)، باعتبار قرض جوان 2026 الاتفاق الرابع، ونقلا عن تقدير Business News للكلفة الصافية المجمعة 10%-11.5% لسنتي 2022-2024"
+    url: "https://africanmanager.com/afreximbank-tunisie-515-milliards-de-dinars-en-quatre-ans-et-une-relation-financiere-qui-merite-detre-nommee/"
+    tier: 3
+    date_consulted: 2026-12-16
     access: live
     archive_url: null
