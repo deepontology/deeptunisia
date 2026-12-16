@@ -1,21 +1,27 @@
 researcher: "DeepTunisia research team"
-research_period: "2026-11-15 to 2026-12-11"
+research_period: "2026-11-15 to 2026-12-16"
 datasets_consulted:
   - data/plf2027_budget.csv
+  - data/cpi_smig.csv
   - data/cpi_smig_2015_2026.csv
   - data/subsidy_incidence.csv
+  - data/afreximbank_afdb.csv
   - data/debt_external_bct.csv
+  - data/bct_crowding_out.csv
+  - data/community_companies.csv
   - data/productive_assets_soes.csv
 records_created:
   - plf2027_budget.csv
-  - cpi_smig_2015_2026.csv
+  - cpi_smig.csv
   - subsidy_incidence.csv
-  - debt_external_bct.csv
+  - afreximbank_afdb.csv
+  - bct_crowding_out.csv
+  - community_companies.csv
   - productive_assets_soes.csv
-sources_consulted_count: 43
-primary_sources_count: 29
+sources_consulted_count: 34
+primary_sources_count: 25
 entities_identified: 22
-claims_extracted: 71
-disputed_claims: 12
-unresolved_claims: 2
-documented_negatives: 14
+claims_extracted: 73
+disputed_claims: 10
+unresolved_claims: 0
+documented_negatives: 13

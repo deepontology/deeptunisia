@@ -124,7 +124,7 @@ entities:
     mention_count: 3
     graph_link: /network?entity=cpg-phosphate
     description:
-      en: "State phosphate producer whose commercial output dropped from 8.131 Mt in 2010 to 3.03-3.6 Mt in 2024-2025"
+      en: "State phosphate producer whose rock output fell from 8.2 Mt pre-2011 to 3.09-3.27 Mt in 2023-2024 (USGS Grade A; separate Ministry/WMC commercial series: 8.131 Mt in 2010 to 3.03-~3.6 Mt in 2024-2025, Grade B/C)"
   - id: onem-energy
     name:
       en: "National Observatory of Energy and Mines (ONEM)"

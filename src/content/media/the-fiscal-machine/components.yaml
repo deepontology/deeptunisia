@@ -24,8 +24,8 @@ components:
         - file: data/plf2027_budget.csv
           title:
             en: "Enacted Law 2026-22 fiscal balance sheet and LF 2026 comparison"
-            fr: "Projet de Loi de Finances 2027 et comparaison LF 2026"
-            ar: "الميزانية العمومية لمشروع قانون المالية 2027 مقارنة بقانون 2026"
+            fr: "Loi de finances 2027 promulguée (Loi n° 2026-22) et comparaison LF 2026"
+            ar: "قانون المالية لسنة 2027 النافذ (القانون عدد 22 لسنة 2026) ومقارنته بقانون 2026"
           description:
             en: "Revenue, expenditure, deficit, subsidies, debt service, and treasury borrowing needs in million TND and indicative USD at 2.96 TND/USD"
         - file: data/cpi_smig.csv
@@ -41,7 +41,7 @@ components:
             fr: "Incidence des subventions universelles selon les deux dénominateurs"
             ar: "توزيع الدعم الشامل وفق المقامين الحسابيين"
           description:
-            en: "UN-ESCWA Table 4.8 corrected shares, Table 4.7 income ratios, Hodges/UNICEF energy deciles, and World Bank quintile ratios"
+            en: "UN-ESCWA Table 4.8 corrected shares, Table 4.7 income ratios, IPC-IG 2018 / UNICEF 2022 energy deciles, Hodges & El Lahga 2019 microsimulation, and World Bank quintile ratios"
         - file: data/afreximbank_afdb.csv
           title:
             en: "Afreximbank budget-support deals, AfDB project loans, and IMF EFF benchmark"

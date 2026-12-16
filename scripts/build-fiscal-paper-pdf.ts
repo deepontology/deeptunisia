@@ -6,7 +6,7 @@
  * scripts/paper-sources/fiscal-machine/PAPER_<EDITION>.md; the flat
  * Appendix C source list is generated from the investigation's tracked
  * source registry in src/content/media/the-fiscal-machine/sources.yaml so
- * the PDF appendix can never drift from the web edition's 28 sources.
+ * the PDF appendix can never drift from the web edition's 34 sources.
  *
  * Run:
  *   npx tsx scripts/build-fiscal-paper-pdf.ts

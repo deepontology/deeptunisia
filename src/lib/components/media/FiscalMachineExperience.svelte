@@ -62,24 +62,24 @@
 
 	const budgetScale = 30000;
 	const budgetRows = $derived([
-		{ id: 'wages', lbl: lang === 'ar' ? 'كتلة الأجور العمومية' : lang === 'fr' ? 'Masse salariale publique' : 'Public Wage Bill', lf26: 25200, law27: 27349, stress: 27349, locked: true },
-		{ id: 'debt', lbl: lang === 'ar' ? 'خدمة الدين (فوائد + أصل)' : lang === 'fr' ? 'Service de la dette (int. + princ.)' : 'Debt Service (Interest + Principal)', lf26: 19650, law27: 21275, stress: 21275, locked: true },
+		{ id: 'wages', lbl: lang === 'ar' ? 'كتلة الأجور العمومية' : lang === 'fr' ? 'Masse salariale publique' : 'Public Wage Bill', lf26: 25267, law27: 27349, stress: 27349, locked: true },
+		{ id: 'debt', lbl: lang === 'ar' ? 'خدمة الدين (فوائد + أصل)' : lang === 'fr' ? 'Service de la dette (int. + princ.)' : 'Debt Service (Interest + Principal)', lf26: 23057, law27: 21275, stress: 21275, locked: true },
 		{ id: 'dom', lbl: lang === 'ar' ? 'الاقتراض الداخلي (فصل 7)' : lang === 'fr' ? 'Emprunt intérieur (Art. 7)' : 'Domestic Borrowing (Art. 7)', lf26: 19056, law27: 19845, stress: adjDomesticMd, locked: false },
-		{ id: 'sub', lbl: lang === 'ar' ? 'نفقات الدعم' : lang === 'fr' ? 'Subventions (énergie, alim., transp.)' : 'Subsidies (Energy, Food, Transport)', lf26: 9773, law27: 11846, stress: adjSubsidiesMd, locked: false },
+		{ id: 'sub', lbl: lang === 'ar' ? 'نفقات الدعم' : lang === 'fr' ? 'Subventions (énergie, alim., transp.)' : 'Subsidies (Energy, Food, Transport)', lf26: 9772, law27: 11846, stress: adjSubsidiesMd, locked: false },
 		{ id: 'bct', lbl: lang === 'ar' ? 'سقف المركزي (فصل 12)' : lang === 'fr' ? 'Plafond avances BCT (Art. 12)' : 'BCT Zero-Interest Ceiling (Art. 12)', lf26: 11000, law27: 9800, stress: 9800, locked: true },
-		{ id: 'inv', lbl: lang === 'ar' ? 'الاستثمار المباشر (القسم 4)' : lang === 'fr' ? 'Investissement direct (Section 4)' : 'Direct Capital Investment (Sec. 4)', lf26: 6500, law27: 6971, stress: 6971, locked: false }
+		{ id: 'inv', lbl: lang === 'ar' ? 'الاستثمار المباشر (القسم 4)' : lang === 'fr' ? 'Investissement direct (Section 4)' : 'Direct Capital Investment (Sec. 4)', lf26: 6463, law27: 6971, stress: 6971, locked: false }
 	]);
 
-	// Sec 2: CPI vs Real SMIG
+	// Sec 2: CPI vs Real SMIG (INS Oct 2026 Excel + cpi_smig.csv)
 	const cpiSeries = [
 		{ yr: '2015', cpi: 100.0, food: 100.0, smigCpi: 100.0, smigFood: 100.0 },
-		{ yr: '2017', cpi: 109.2, food: 111.5, smigCpi: 97.4, smigFood: 95.4 },
-		{ yr: '2019', cpi: 124.8, food: 129.4, smigCpi: 95.1, smigFood: 91.7 },
-		{ yr: '2021', cpi: 139.5, food: 146.2, smigCpi: 92.0, smigFood: 87.8 },
-		{ yr: '2023', cpi: 165.4, food: 184.0, smigCpi: 88.2, smigFood: 79.3 },
-		{ yr: '2024', cpi: 178.1, food: 199.5, smigCpi: 87.6, smigFood: 78.2 },
-		{ yr: '2025', cpi: 189.8, food: 211.2, smigCpi: 86.1, smigFood: 77.4 },
-		{ yr: 'Oct 26', cpi: 200.4, food: 227.1, smigCpi: 85.5, smigFood: 76.5 }
+		{ yr: '2018', cpi: 117.1, food: 116.4, smigCpi: 95.5, smigFood: 96.1 },
+		{ yr: '2020', cpi: 132.0, food: 130.2, smigCpi: 93.5, smigFood: 94.8 },
+		{ yr: '2022', cpi: 151.1, food: 153.5, smigCpi: 87.1, smigFood: 85.8 },
+		{ yr: '2024', cpi: 176.8, food: 192.1, smigCpi: 81.9, smigFood: 75.4 },
+		{ yr: '2025', cpi: 186.3, food: 204.4, smigCpi: 85.4, smigFood: 77.9 },
+		{ yr: '26 10M', cpi: 195.3, food: 218.7, smigCpi: 85.5, smigFood: 76.5 },
+		{ yr: 'Oct 26', cpi: 200.4, food: 227.1, smigCpi: 83.4, smigFood: 73.6 }
 	];
 	let hoveredCpiIdx = $state<number>(7);
 	const hoveredPt = $derived(cpiSeries[hoveredCpiIdx] ?? cpiSeries[7]);
@@ -104,18 +104,18 @@
 		return 206 - ((val - 65) / (240 - 65)) * (206 - 20);
 	}
 
-	// Sec 3: Subsidy Denominator Flipper
+	// Sec 3: Subsidy Denominator Flipper (UN-ESCWA 2022 Tables 4.7 & 4.8)
 	let subMode = $state<'dinars' | 'income'>('dinars');
 	const deciles = [
-		{ d: 'D1', dinars: 5.0, income: 16.47 },
-		{ d: 'D2', dinars: 6.55, income: 11.95 },
-		{ d: 'D3', dinars: 7.54, income: 9.85 },
-		{ d: 'D4', dinars: 8.21, income: 8.4 },
-		{ d: 'D5', dinars: 8.85, income: 7.35 },
-		{ d: 'D6', dinars: 9.48, income: 6.5 },
-		{ d: 'D7', dinars: 11.76, income: 5.85 },
-		{ d: 'D8', dinars: 12.15, income: 5.1 },
-		{ d: 'D9', dinars: 13.59, income: 4.35 },
+		{ d: 'D1', dinars: 5.00, income: 16.47 },
+		{ d: 'D2', dinars: 6.64, income: 13.23 },
+		{ d: 'D3', dinars: 7.45, income: 11.22 },
+		{ d: 'D4', dinars: 8.51, income: 10.26 },
+		{ d: 'D5', dinars: 9.32, income: 9.22 },
+		{ d: 'D6', dinars: 9.68, income: 7.97 },
+		{ d: 'D7', dinars: 10.79, income: 7.30 },
+		{ d: 'D8', dinars: 11.91, income: 6.33 },
+		{ d: 'D9', dinars: 13.83, income: 5.37 },
 		{ d: 'D10', dinars: 16.87, income: 3.42 }
 	];
 
@@ -243,7 +243,7 @@
 			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118 · V1.2',
 			readNote: 'Full interactive edition (9 sections, {claims} graded claims, {sources} primary sources, 20 reconciled contradictions, 13 open data gaps).',
 			correctionTitle: 'Correction v1.2 (16 December 2026)',
-			correctionBody: 'Thanks to a reader who pointed us to Assembly Finance Committee Report No. 85563, we corrected the Afreximbank record from three facilities totaling USD 1.70B to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn across 2022-2024): adding the standalone 4 April 2023 Republic of Tunisia USD 500M loan (Law No. 2023-1, 3M SOFR + 5.25% ~10.28% variable, no cash deposit reported in Report 85563); scoping BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement while keeping 2022/2024 deposit and fixed-rate terms at Grade B; clarifying that Business News 10%-11.5% (Grade C) covers 2022-2024 combined whereas 2024 alone carries a 14.52% simple first-year net cost (2022 alone 11.24%); and distinguishing Decree No. 2026-108 (authorizing BCT) from Law No. 2026-20 (ratifying Amendment 2, financial annexes unpublished).',
+			correctionBody: 'With thanks to a Reddit user (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). We updated the Afreximbank record to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn across 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement while keeping 2022/2024 deposit and fixed-rate terms at Grade B, clarified that Business News 10%-11.5% (Grade C) covers 2022-2024 combined whereas 2024 alone carries a 14.52% simple first-year net cost (2022 alone 11.24%), and distinguished Decree No. 2026-108 (authorizing BCT) from Law No. 2026-20 (ratifying Amendment 2, annexes unpublished). This v1.2 edition also updates JORT No. 118 page locators (pp. 2950-2976; Art. 54 pp. 2963-2964; Art. 66 p. 2966; Arts. 56-62 pp. 2964-2965; Arts. 21-22 p. 2953), replaces BCT Table IX-1 with BCT Portal PL130200, separates USGS Grade A phosphate rock from Grade B/C WMC commercial series, retains Grade B for AfDB 2026 SOE debt, clarifies IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18% cash-plus-BCT-deposits (24.54% deposits-only), Grade B labels for 134.9 MD / NPLs / state farms, ONEM 2,011 ktep rounding, chart series (Figures 1-4), and dataset metadata (73 claims, 34 sources, 10 disputed, 13 open gaps).',
 			heroStats: [
 				{ k: 'TAX SHARE (LAW 2026-22)', v: '91.38%', s: '49.60B / 54.28B TND' },
 				{ k: 'GROSS TREASURY NEEDS', v: '28.12B TND', s: '≈ $9.50B · 9.80B BCT Art. 12' },
@@ -299,7 +299,7 @@
 			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118 · V1.2',
 			readNote: 'Édition interactive intégrale (9 sections, {claims} faits gradués, {sources} sources primaires, 20 contradictions réconciliées, 13 lacunes de données).',
 			correctionTitle: 'Correction v1.2 (16 décembre 2026)',
-			correctionBody: 'Grâce à un lecteur qui nous a signalé le rapport de la commission des finances de l\'ARP n° 85563, nous avons corrigé le bilan Afreximbank de trois facilités totalisant 1,70 Md$ à quatre facilités totalisant 2,20 Md$ engagés (1,70 Md$ / 5 150,7 MDT tirés sur 2022-2024) : ajout du prêt autonome de la République tunisienne du 4 avril 2023 de 500 M$ (Loi n° 2023-1, SOFR 3M + 5,25 % ~10,28 % variable, sans dépôt en numéraire mentionné dans le rapport 85563) ; restriction de la référence au Rapport de la BCT sur la dette extérieure 2024 (pp. 21-22) au seul décaissement de 1 588,6 MDT en 2024 tout en maintenant les dépôts et taux fixes 2022/2024 au grade B ; précision que l\'estimation de 10 %-11,5 % (grade C) couvre l\'ensemble 2022-2024 alors que 2024 seule présente un coût net simple la première année de 14,52 % (11,24 % sur 2022 seule) ; et distinction entre le décret n° 2026-108 (autorisant la BCT) et la loi n° 2026-20 (ratifiant l\'avenant n° 2, annexes non publiées).',
+			correctionBody: 'Avec nos remerciements à un utilisateur de Reddit (relecture publique de correction, 16 déc. 2026) qui nous a signalé le rapport de la commission des finances de l\'ARP n° 85563, notre examen initial avait suivi les trois facilités relevant du contrat-cadre signé par la BCT (1,70 Md$) et omis le prêt autonome distinct d\'avril 2023 de 500 M$ signé directement par la République tunisienne / ministère des Finances (Loi n° 2023-1). Nous avons mis à jour le bilan Afreximbank à quatre facilités totalisant 2,20 Md$ engagés (1,70 Md$ / 5 150,7 MDT tirés sur 2022-2024 ; 0 MDT en 2025), restreint le Rapport de la BCT sur la dette extérieure 2024 pp. 21-22 au seul décaissement de 1 588,6 MDT en 2024 tout en maintenant les dépôts et taux fixes 2022/2024 au grade B, précisé que l\'estimation de 10 %-11,5 % (grade C) couvre 2022-2024 combinés contre 14,52 % sur 2024 seule (11,24 % sur 2022 seule), et distingué le décret n° 2026-108 (autorisant la BCT) de la loi n° 2026-20 (ratifiant l\'avenant n° 2, annexes non publiées). Cette édition v1.2 actualise également les pages du JORT n° 118 (pp. 2950-2976 ; art. 54 pp. 2963-2964 ; art. 66 p. 2966 ; arts. 56-62 pp. 2964-2965 ; arts. 21-22 p. 2953), cite le portail BCT PL130200, sépare les séries phosphate USGS (Grade A) et WMC (B/C), maintient la BAD en Grade B, précise IPC-IG 2018 (UNICEF note 25), les coupons obligataires, 25,18 % / 24,54 %, l\'arrondi ONEM 2 011 ktep, les séries graphiques (Figures 1-4) et les métadonnées du jeu de données (73 affirmations, 34 sources, 10 contestées, 13 lacunes ouvertes).',
 			heroStats: [
 				{ k: 'PART FISCALE (LOI 2026-22)', v: '91,38 %', s: '49,60 / 54,28 Md TND' },
 				{ k: 'BESOINS TRÉSOR 2027', v: '28,12 Md TND', s: '≈ 9,50 Md$ · BCT 9,80 Md' },
@@ -355,7 +355,7 @@
 			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118 · النسخة 1.2',
 			readNote: 'النسخة التفاعلية الكاملة (9 أقسام، {claims} معطى مصنفا، {sources} مصدرا أوليا، 20 تناقضا مسوى، و13 فجوة بيانات).',
 			correctionTitle: 'تصحيح النسخة 1.2 (16 ديسمبر 2026)',
-			correctionBody: 'بفضل قارئ لفت انتباهنا إلى تقرير لجنة المالية بمجلس نواب الشعب عدد 85563، صححنا سجل أفريكسيمبنك من ثلاثة قروض بقيمة 1.70 مليار دولار إلى أربعة تسهيلات بقيمة إجمالية متعاقد عليها تبلغ 2.20 مليار دولار (سُحب منها 1.70 مليار دولار / 5,150.7 مليون دينار بين 2022 و2024): بإضافة القرض المستقل للجمهورية التونسية بتاريخ 4 أفريل 2023 البالغ 500 مليون دولار (القانون عدد 2023-1، سوفر 3 أشهر + 5.25% نحو 10.28% متغيرة، دون ذكر وديعة ضمان في التقرير 85563)؛ وحصر استشهاد تقرير البنك المركزي حول الدين الخارجي 2024 (ص 21-22) في صرف 1,588.6 مليون دينار لسنة 2024 مع إبقاء شروط الودائع والفوائد الثابتة لسنتي 2022 و2024 في الدرجة B؛ وتوضيح أن تقدير 10%-11.5% (الدرجة C) يشمل 2022-2024 معا بينما تبلغ الكلفة الصافية البسيطة للسنة الأولى على 2024 وحده 14.52% (وعلى 2022 وحده 11.24%)؛ والتمييز بين الأمر عدد 2026-108 (المرخص للبنك المركزي) والقانون عدد 2026-20 (المصادق على الملحق التعديلي عدد 2 دون نشر الملاحق المالية).',
+			correctionBody: 'مع الشكر لمستخدم ريديت (مراجعة تصحيح علنية، 16 ديسمبر 2026) الذي لفت انتباهنا إلى تقرير لجنة المالية بمجلس نواب الشعب عدد 85563، فقد تتبعت مراجعتنا الأولية التسهيلات الثلاثة المندرجة تحت العقد الإطاري الموقع من البنك المركزي التونسي (1.70 مليار دولار) وأغفلت القرض المنفصل المستقل المؤرخ في أفريل 2023 بقيمة 500 مليون دولار الموقع مباشرة من الجمهورية التونسية / وزارة المالية (القانون عدد 2023-1). وقد حدثنا سجل أفريكسيمبنك إلى أربعة تسهيلات بقيمة متعاقد عليها تبلغ 2.20 مليار دولار (سُحب منها 1.70 مليار دولار / 5,150.7 مليون دينار بين 2022 و2024 و0 م.د في 2025)، وحصرنا استشهاد تقرير البنك المركزي حول الدين الخارجي 2024 ص 21-22 في صرف 1,588.6 م.د لسنة 2024 مع إبقاء الودائع والفوائد الثابتة لسنتي 2022 و2024 في الدرجة B، وتوضيح أن 10%-11.5% (الدرجة C) تشمل 2022-2024 معا مقابل 14.52% على 2024 وحده (11.24% على 2022 وحده)، والتمييز بين الأمر 2026-108 والقانون 2026-20. كما تحدث هذه النسخة صفحات الرائد الرسمي 118 (صص. 2950-2976؛ الفصل 54 صص. 2963-2964؛ الفصل 66 ص. 2966؛ الفصول 56-62 صص. 2964-2965؛ الفصول 21-22 ص. 2953)، وتعتمد بوابة PL130200، وتفصل سلاسل الفوسفات (USGS مقابل WMC)، وتبقي تقرير البنك الإفريقي بالدرجة B، وتوضح إحالة IPC-IG 2018 وتقريب 2,011 ktep والرسوم البيانية (الأشكال 1-4) وبيانات وصفية للمجموعة (73 ادعاء، 34 مصدرا، 10 متنازع عليها، 13 فجوة مفتوحة).',
 			heroStats: [
 				{ k: 'حصة الجباية (قانون 2026-22)', v: '91.38%', s: '49.60 / 54.28 مليار دينار' },
 				{ k: 'حاجيات الخزينة 2027', v: '28.12B TND', s: '≈ $9.50B · سقف المركزي 9.80' },
@@ -654,6 +654,7 @@
 										{/if}
 										<circle cx={cpiX(idx)} cy={cpiY(pt.food)} r={hoveredCpiIdx === idx ? 5 : 3} fill="var(--basis-unsubstantiated)" />
 										<circle cx={cpiX(idx)} cy={cpiY(pt.cpi)} r={hoveredCpiIdx === idx ? 4.5 : 2.8} fill="var(--accent)" />
+										<circle cx={cpiX(idx)} cy={cpiY(pt.smigCpi)} r={hoveredCpiIdx === idx ? 4.5 : 2.8} fill="var(--basis-documented)" />
 										<circle cx={cpiX(idx)} cy={cpiY(pt.smigFood)} r={hoveredCpiIdx === idx ? 4.5 : 2.8} fill="var(--text-muted)" />
 										<text x={cpiX(idx)} y="226" text-anchor="middle" class="ax">{pt.yr}</text>
 									</g>
@@ -675,7 +676,7 @@
 									{@const val = subMode === 'dinars' ? row.dinars : row.income}
 									{@const hPct = Math.min(100, (val / 18) * 100)}
 									<div class="dec-col">
-										<span class="dec-n">{`${val.toFixed(1)}%`}</span>
+										<span class="dec-n">{`${val.toFixed(2)}%`}</span>
 										<div class="dec-well">
 											<div class="dec-bar" class:rich={subMode === 'dinars'} class:poor={subMode === 'income'} style="height: {hPct}%"></div>
 										</div>
@@ -691,16 +692,26 @@
 							<figcaption class="fig-cap-top">{c.fig4Title}</figcaption>
 							<div class="s4-grid">
 								<div class="s4-pane">
-									<svg viewBox="0 0 320 140" class="chart-svg" role="img" aria-label={c.fig4Title}>
-										<line x1="20" x2="300" y1="26" y2="26" stroke="var(--border-subtle)" />
-										<line x1="20" x2="300" y1="74" y2="74" stroke="var(--border-subtle)" />
-										<line x1="20" x2="300" y1="120" y2="120" stroke="var(--border-subtle)" />
-										<path d="M 32 36 L 160 58 L 288 82" fill="none" stroke="var(--text-muted)" stroke-width="2.2" stroke-dasharray="5 3" />
-										<path d="M 32 106 L 160 68 L 288 32" fill="none" stroke="var(--basis-unsubstantiated)" stroke-width="2.8" />
-										<circle cx="176" cy="62" r="5" fill="var(--accent)" />
-										<text x="32" y="135" class="ax">{'2023'}</text>
-										<text x="150" y="135" class="ax">{'2024'}</text>
-										<text x="270" y="135" class="ax">{'2025'}</text>
+									<svg viewBox="0 0 320 144" class="chart-svg" role="img" aria-label={c.fig4Title}>
+										<line x1="42" x2="306" y1="26" y2="26" stroke="var(--border-subtle)" />
+										<line x1="42" x2="306" y1="73" y2="73" stroke="var(--border-subtle)" />
+										<line x1="42" x2="306" y1="120" y2="120" stroke="var(--border-subtle)" />
+										<text x="6" y="30" class="ax">{'45%'}</text>
+										<text x="6" y="77" class="ax">{'35%'}</text>
+										<text x="6" y="124" class="ax">{'25%'}</text>
+										<path d="M 64 34 L 166 44 L 272 60.3" fill="none" stroke="var(--text-muted)" stroke-width="2.1" stroke-dasharray="5 3" />
+										<path d="M 64 106 L 166 76.8" fill="none" stroke="var(--basis-unsubstantiated)" stroke-width="2" stroke-dasharray="3 3" opacity="0.7" />
+										<path d="M 166 76.8 L 272 33.5" fill="none" stroke="var(--basis-unsubstantiated)" stroke-width="2.8" />
+										<circle cx="166" cy="76.8" r="3.4" fill="var(--basis-unsubstantiated)" />
+										<circle cx="272" cy="33.5" r="3.8" fill="var(--basis-unsubstantiated)" />
+										<circle cx="272" cy="60.3" r="3.8" fill="var(--text-muted)" />
+										<circle cx="222" cy="54" r="4.5" fill="var(--accent)" />
+										<text x="166" y="92" text-anchor="middle" class="ax">{'34.2%'}</text>
+										<text x="272" y="21" text-anchor="middle" class="ax">{'43.4%'}</text>
+										<text x="276" y="76" text-anchor="middle" class="ax">{'37.7%'}</text>
+										<text x="64" y="137" text-anchor="middle" class="ax">{'2023 (est.)'}</text>
+										<text x="166" y="137" text-anchor="middle" class="ax">{'2024'}</text>
+										<text x="272" y="137" text-anchor="middle" class="ax">{'2025'}</text>
 									</svg>
 									<div class="s4-leg">
 										<span class="c-red">{c.fig4Sec}</span>

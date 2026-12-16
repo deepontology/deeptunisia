@@ -631,6 +631,10 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		);
 		const raw = run.stdout ?? '';
 		const flat = stripBidi(raw).replace(/\s+/g, ' ');
+		const flatNoFurniture = stripBidi(raw)
+			.replace(/The Fiscal Machine · DeepTunisia\s*\d+\s*\/\s*\d+/g, ' ')
+			.replace(/DeepTunisia Empirical Policy Working Paper\s*The Fiscal Machine · v1\.2 · 16 December 2026/g, ' ')
+			.replace(/\s+/g, ' ');
 		const comp = compact(raw);
 
 		ok(
@@ -669,6 +673,28 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 			`${edition.id} markdown source carries the localized source-locator note`,
 			edition.note.every((part) => md.includes(part)),
 			edition.note.filter((part) => !md.includes(part)).join(' | ')
+		);
+		ok(
+			`${edition.id} markdown records the anonymous Reddit public correction review without claiming full peer review`,
+			/(a Reddit user|un utilisateur de Reddit|مستخدم ريديت)/.test(md) &&
+				/(public correction review|relecture publique de correction|مراجعة تصحيح علنية)/.test(md) &&
+				/(not a full peer review|non comme un examen par les pairs complet|لا كمراجعة أقران كاملة)/.test(md) &&
+				!/No reviewer recorded|Aucun relecteur enregistré|keanu/i.test(md),
+			md.slice(md.indexOf('Verification') >= 0 ? md.indexOf('Verification') : Math.max(0, md.indexOf('Méthode') >= 0 ? md.indexOf('Méthode') : md.indexOf('منهجية')), 180)
+		);
+		ok(
+			`${edition.id} PDF carries the corrected citations, JORT pagination, PL130200 and anonymous Reddit credit`,
+			raw.includes('85563') &&
+				flat.includes('PL130200') &&
+				!flat.includes('2962') &&
+				!flat.includes('No reviewer recorded') &&
+				!flat.includes('Aucun relecteur enregistré') &&
+				(edition.id === 'EN'
+					? flatNoFurniture.includes('With thanks to a Reddit') && flatNoFurniture.includes('public correction review, 16 Dec 2026') && flat.includes('not a full peer review')
+					: edition.id === 'FR'
+						? flat.includes('Avec nos remerciements à un utilisateur de Reddit (relecture publique de correction, 16 déc. 2026)') && flat.includes('non comme un examen par les pairs complet')
+						: comp.includes('ريديت') && comp.includes('تصحيح')),
+			`${raw.length} chars`
 		);
 
 		const missingIds = sources.filter((s) => !flat.includes(s.id)).map((s) => s.id);

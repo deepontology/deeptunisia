@@ -3,9 +3,9 @@ events:
     date: "2010"
     end_date: null
     description:
-      en: "Pre-revolution productive baseline: CPG produces 8.131 Mt phosphate, domestic crude reaches 3,788 ktep, primary energy independence stands at 80.5%, and the energy trade deficit is just -483.4 MD."
-      ar: "المرجع الإنتاجي لسنة 2010: إنتاج الفوسفات 8.131 مليون طن، النفط الخام 3,788 ألف طن، الاستقلالية الطاقية 80.5%، والعجز التجاري الطاقي -483.4 مليون دينار فقط."
-    source: S23
+      en: "Pre-revolution productive baseline: USGS Grade A rock baseline = 8.2 Mt pre-2011 (separate Ministry/WMC commercial series = 8.131 Mt, Grade B/C); domestic crude 3,788 ktep; primary energy independence 80.5%; energy trade deficit -483.4 MD."
+      ar: "المرجع الإنتاجي لسنة 2010: إنتاج الفوسفات 8.2 مليون طن وفق USGS (وسلسلة وزارة المناجم التجارية 8.131 مليون طن)، النفط الخام 3,788 ألف طن، الاستقلالية الطاقية 80.5%، والعجز الطاقي -483.4 مليون دينار."
+    source: S21
     entity: onem-energy
     type: baseline
     section: S05
@@ -115,7 +115,7 @@ events:
     description:
       en: "Decree-Law No. 2025-3 dated 2 October 2025 (JORT No. 121 published 3 October 2025) repeals 2022 community-company minimums, cutting thresholds to 10/15 members and 5k/10k TND with 10-year tax exemption and 25-40y state land leases."
       ar: "صدور المرسوم عدد 2025-3 المخفض لشروط تأسيس الشركات الأهلية إلى 10/15 عضوا و5/10 آلاف دينار مع إعفاء جبائي لعشر سنوات."
-    source: S27
+    source: S25
     entity: kais-saied
     type: legislation
     section: S05
@@ -150,14 +150,34 @@ events:
     type: legislation
     section: S02
   - id: T015
-    date: "2026-07-15"
+    date: "2026-06-08"
     end_date: null
     description:
-      en: "Tunisia repays EUR 700M Eurobond (2,512.8 MD incl. interest) from reserves (financial account, not current account). On 29 July 2026 ARP approves Afreximbank Amendment 2 (fourth facility overall, USD 500M, 5.86% fixed, 65-20-11), ratified by Law No. 2026-20 of 30 July 2026 (JORT No. 78) after Decree No. 2026-108 (8 June 2026) authorized BCT to conclude it; financial annexes unpublished."
-      ar: "تسديد يوروبوند بـ 700 مليون يورو نقدا من الاحتياطي، تليه مصادقة البرلمان يوم 29 جويلية 2026 (65-20-11) على الملحق التعديلي عدد 2 لأفريكسيمبنك (القرض الرابع إجمالا، 500 مليون دولار بفائدة 5.86% ثابتة) المختوم بالقانون عدد 2026-20 (الرائد الرسمي 78) بعد ترخيص الأمر عدد 2026-108 (8 جوان 2026) للبنك المركزي، دون نشر الملاحق المالية."
+      en: "Decree No. 2026-108 of 8 June 2026 authorizes BCT to conclude Afreximbank Amendment No. 2 on behalf of the State (USD 500M, fourth facility overall; signed in Cairo 16 June; 5.86% fixed)."
+      ar: "الأمر عدد 2026-108 المؤرخ في 8 جوان 2026 يرخص للبنك المركزي لإبرام الملحق التعديلي عدد 2 مع أفريكسيمبنك باسم الدولة (500 مليون دولار، القرض الرابع إجمالا؛ وُقع بالقاهرة في 16 جوان؛ بنسبة 5.86% ثابتة)."
     source: S32
     entity: afreximbank
     type: financing
+    section: S04
+  - id: T015b
+    date: "2026-07-15"
+    end_date: null
+    description:
+      en: "Tunisia repays EUR 700M 2019 Eurobond (2,512.8 MD incl. 150.6 MD interest) from FX reserves via the financial account, not the current account."
+      ar: "تسديد يوروبوند 2019 بـ 700 مليون يورو (2,512.8 مليون دينار شاملة للفوائد) نقدا من الاحتياطي عبر الحساب المالي."
+    source: S16
+    entity: bct-central-bank
+    type: financing
+    section: S04
+  - id: T015a
+    date: "2026-07-29"
+    end_date: "2026-07-31"
+    description:
+      en: "ARP approves Afreximbank Amendment No. 2 on 29 July 2026 (65 for, 20 against, 11 abstentions) and Law No. 2026-20 of 30 July 2026 (JORT No. 78, 31 July 2026) ratifies it, with financial and collateral annexes unpublished."
+      ar: "صادق مجلس نواب الشعب على الملحق التعديلي عدد 2 مع أفريكسيمبنك يوم 29 جويلية 2026 (65 نعم، 20 لا، 11 امتناعا)، وصادق القانون عدد 2026-20 المؤرخ في 30 جويلية 2026 (الرائد الرسمي عدد 78 بتاريخ 31 جويلية 2026) عليه دون نشر الملاحق المالية والضمانات."
+    source: S32
+    entity: afreximbank
+    type: legislation
     section: S04
   - id: T016
     date: "2026-10-14"
@@ -193,8 +213,8 @@ events:
     date: "2026-12-11"
     end_date: null
     description:
-      en: "JORT No. 118 publishes Law No. 2026-22 (Friday 11 December 2026, p. 2950). Data Gap 01 (final enacted text) is resolved at this point."
-      ar: "نشر الرائد الرسمي عدد 118 للقانون عدد 22 لسنة 2026 (الجمعة 11 ديسمبر 2026، ص 2950)."
+      en: "JORT No. 118 publishes Law No. 2026-22 (Friday 11 December 2026, pp. 2950-2976, incl. Art. 54 pp. 2963-2964 and Art. 66 p. 2966). Data Gap 01 is resolved at this point."
+      ar: "نشر الرائد الرسمي عدد 118 للقانون عدد 22 لسنة 2026 (الجمعة 11 ديسمبر 2026، ص 2950-2976)."
     source: S28
     entity: mof-tunisia
     type: legislation

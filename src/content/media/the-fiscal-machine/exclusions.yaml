@@ -13,7 +13,7 @@ exclusions:
   # --- DATA GAPS (as of 11 December 2026; Gap 01 resolved by enactment) ---
 
   - claim: "DATA GAP 01 (RESOLVED 11 Dec 2026): Final enacted finance law and JORT text"
-    reason: "Resolved by enactment: Law No. 2026-22 of 10 December 2026, published in JORT No. 118 on Friday 11 December 2026 (p. 2950), general entry into force 1 January 2027 (Art. 100). Headline totals in Arts. 1, 2, 5 and 7 match the draft figures re-verified here. This entry is kept as a resolved-gap record; Gaps 02-14 remain open below."
+    reason: "Resolved by enactment: Law No. 2026-22 of 10 December 2026, published in JORT No. 118 on Friday 11 December 2026 (pp. 2950-2976), general entry into force 1 January 2027 (Art. 100). Headline totals in Arts. 1, 2, 5 and 7 match the draft figures re-verified here; direct check confirms Arts. 54 (pp. 2963-2964) and 66 (p. 2966) were published as enacted despite CNRD rejection. Gaps 02-14 remain open below."
     grade: documented
     sources: [S28]
     category: data-gap
@@ -43,9 +43,9 @@ exclusions:
     category: data-gap
 
   - claim: "DATA GAP 06: Contracted status of PLF 2027's 2,589 MD international market/private placement"
-    reason: "No underwriters, signed agreements, yields, or maturities have been published for the 37.65% market-dependent slice of planned 2027 external borrowing."
-    grade: documented
-    sources: [S01, S02]
+    reason: "The 2,589 MD split (reported via Assabah and Tuniscope as EUR 450M + USD 350M private/bond placements, Grade B) is not printed in Law No. 2026-22 Art. 7 (6,877 MD total), and no underwriters, signed agreements, yields, or maturities are published."
+    grade: reported
+    sources: [S01, S02, S28]
     category: data-gap
 
   - claim: "DATA GAP 07: Post-2021 formal IMF Article IV report and Debt Sustainability Analysis"
@@ -66,16 +66,16 @@ exclusions:
     sources: [S05, S06, S07]
     category: data-gap
 
-  - claim: "DATA GAP 10: Full EBCNV 2021 decile-by-product incidence tables and full Hodges/El Lahga 2019 PDF"
-    reason: "Lafi 2026 draft archive failed to download and Hodges 2019 full PDF was unreachable (verified via Grade A UNICEF briefs); STEG 2026 LNG pass-through and fuel smuggling shares are also unpublished."
+  - claim: "DATA GAP 10: Full EBCNV 2021 decile-by-product incidence tables, AfDB 2026 PDF internal pages, and Hodges/El Lahga 2019 full text"
+    reason: "Lafi 2026 draft archive failed to download, Hodges & El Lahga 2019 full PDF was unreachable (verified via Grade A UNICEF 2022 Brief fn. 26 / Fig. 11; 16.4% vs 6.1% is in fn. 25 citing IPC-IG 2018), and the AfDB 2026 Tunisia Country Report PDF could not be opened for direct page verification (SOE ~40% GDP retained Grade B); STEG 2026 LNG pass-through and fuel smuggling shares are also unpublished."
     grade: documented
-    sources: [S09, S20]
+    sources: [S09, S20, S24]
     category: data-gap
 
-  - claim: "DATA GAP 11: Audited SOE accounts after 2022 and enacted Arts. 56-61 settlement amounts"
-    reason: "Last published MoF SOE report stops at 2020-2022 accounts. Enacted Arts. 56-61 of Law No. 2026-22 (draft Arts. 52-57) print no dinar amounts for the CNRPS assumptions, the STS-to-SNDP/AGIL setoff, or the OACA waiver, and audited 2023-2026 accounts for CPG/GCT/STEG/STIR remain unpublished. Existence of each settlement is documented in S28; amounts are the open gap."
+  - claim: "DATA GAP 11: Audited SOE accounts after 2022 and enacted Arts. 56-62 settlement amounts"
+    reason: "Last published MoF SOE report stops at 2020-2022 accounts. Enacted Arts. 56-62 of Law No. 2026-22 (JORT No. 118 pp. 2964-2965; draft Arts. 52-57 & 76) print no dinar amounts for the CNRPS assumptions, STS-to-SNDP/AGIL setoff, OACA waiver, or CPG dividend conversion (134.9 MD is Grade B external reporting), and audited 2023-2026 accounts remain unpublished."
     grade: documented
-    sources: [S01, S24]
+    sources: [S24, S28]
     category: data-gap
 
   - claim: "DATA GAP 12: Community companies financial performance and salaried employment outcomes"
