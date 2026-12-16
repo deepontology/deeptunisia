@@ -1024,6 +1024,34 @@ ok(
 		BASIS_LINE.includes('encyclopediaOnly') &&
 		BASIS_LINE.includes('restsOnOrigins')
 );
+
+console.log('\n  ── D4: Archive reading typography stays proportional and legible ──\n');
+
+const FISCAL_EXPERIENCE = readFileSync(join(SRC, 'lib', 'components', 'media', 'FiscalMachineExperience.svelte'), 'utf8');
+
+ok(
+	'tokens pair Libron reading prose with OpenMono display and mono',
+	/--font-read:\s*'Libron'/.test(TOKENS_CSS) &&
+		/--font-serif:\s*'Libron'/.test(TOKENS_CSS) &&
+		/--font-display:\s*'OpenMono'/.test(TOKENS_CSS) &&
+		/--font-mono:\s*'OpenMono'/.test(TOKENS_CSS) &&
+		/\.research-type\s*\{[^}]*'Libron'/.test(TOKENS_CSS)
+);
+ok(
+	'app prose uses fluid --step-0 reading size with scaled headings and without leaking Inter cv11/ss01 onto body',
+	/\.prose\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*var\(--step-0\);/.test(APP_CSS) &&
+		/\.prose h2\s*\{[^}]*font-size:\s*var\(--step-2\);/.test(APP_CSS) &&
+		/\.prose h3\s*\{[^}]*font-size:\s*var\(--step-1\);/.test(APP_CSS) &&
+		!/html,\s*\r?\nbody\s*\{[^}]*cv11/.test(APP_CSS)
+);
+ok(
+	'FiscalMachineExperience sets prose in --font-read at --step-0 and <= 56ch without duplicate OpenMono or Noto Kufi',
+	/\.sec-p\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*var\(--step-0\);[^}]*max-width:\s*56ch;[^}]*color:\s*var\(--text-secondary\);/.test(
+		FISCAL_EXPERIENCE
+	) &&
+		!FISCAL_EXPERIENCE.includes('/media/the-fiscal-machine/fonts/openmono.css') &&
+		!FISCAL_EXPERIENCE.includes('Noto Kufi Arabic')
+);
 console.log(`
    ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
 `);

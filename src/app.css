@@ -26,7 +26,6 @@ body {
 	font-family: var(--font-sans);
 	font-size: var(--t-base);
 	line-height: var(--lh-snug);
-	font-feature-settings: 'cv11', 'ss01';
 	-webkit-font-smoothing: antialiased;
 	text-rendering: optimizeLegibility;
 	transition: background var(--dur-normal) var(--ease-in-out), color var(--dur-normal) var(--ease-in-out);
@@ -220,33 +219,44 @@ svg {
 .prose {
 	max-width: 66ch;
 	font-family: var(--font-read);
-	font-size: var(--t-md);
+	font-size: var(--step-0);
 	line-height: var(--lh-relaxed);
 	color: var(--text-secondary);
-	font-feature-settings: 'calt' 1, 'cv01' 1;
+	font-feature-settings: normal;
 }
 [dir='rtl'] .prose {
 	font-family: 'IBM Plex Sans Arabic', var(--font-read);
+}
+.prose .content:not(.compact) {
+	font-size: inherit;
+	max-width: none;
 }
 .prose p {
 	margin: 0 0 1.15em;
 }
 .prose h2 {
 	font-family: var(--font-display);
-	font-size: var(--t-xl);
+	font-size: var(--step-2);
 	font-weight: 700;
 	color: var(--text-primary);
 	margin: 2.4em 0 0.65em;
 	padding-top: 0.9em;
 	border-top: 1px solid var(--border-subtle);
 	letter-spacing: -0.02em;
+	font-feature-settings: 'calt' 1, 'cv01' 1;
 }
 .prose h3 {
 	font-family: var(--font-display);
-	font-size: var(--t-md);
+	font-size: var(--step-1);
 	font-weight: 600;
 	color: var(--text-primary);
 	margin: 1.8em 0 0.45em;
+	font-feature-settings: 'calt' 1, 'cv01' 1;
+}
+[dir='rtl'] .prose h2,
+[dir='rtl'] .prose h3 {
+	font-family: 'IBM Plex Sans Arabic', var(--font-display);
+	letter-spacing: 0;
 }
 .prose ul,
 .prose ol {
@@ -257,7 +267,7 @@ svg {
 	margin-bottom: 0.4em;
 }
 .prose strong {
-	font-weight: 560;
+	font-weight: 700;
 	color: var(--text-primary);
 }
 .prose em {
