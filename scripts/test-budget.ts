@@ -27,13 +27,16 @@ const MB = 1024 * 1024;
  * Raised 2026-12-15 for the daily merge: 108 sources and 11 events took the
  * static tree past 42 MB and the source excerpts file past 0.8 MB. Caps raised
  * to 43 MB and 0.85 MB on purpose, in the same change that adds the weight.
+ * Raised again 2026-12-16 for the 16 December sweep: 42 sources and 11 events
+ * took the published dataset past 17 MB and the generated dataset past 12 MB.
+ * Caps raised to 18 MB and 12.5 MB on purpose, in the same change.
  */
 const CAPS = {
-	'dataset (published)': 17,
+	'dataset (published)': 18,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 0.85,
 	'record text (fetched)': 2.25,
-	'dataset (generated)': 12,
+	'dataset (generated)': 12.5,
 	'search index': 1,
 	'static tree': 43
 };
