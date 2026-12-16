@@ -44,8 +44,13 @@ export function sanitizePdfMetadata(pdfPath: string, title: string): void {
 	if (!infoMatch) throw new Error(`${pdfPath}: trailer has no /Info reference`);
 	const infoId = infoMatch[1];
 	const objToken = `${infoId} 0 obj`;
-	const objStart = raw.indexOf(objToken);
-	if (objStart < 0) throw new Error(`${pdfPath}: Info object ${infoId} 0 obj not found`);
+	const objMatch = raw.match(new RegExp(`(?:^|[\\r\\n])(${objToken})(?=[\\r\\n])`));
+	if (!objMatch || objMatch.index === undefined) {
+		throw new Error(`${pdfPath}: Info object ${infoId} 0 obj not found at an object boundary`);
+	}
+	// The match may include the preceding newline; objStart must stay on the first
+	// byte of the object header so xref offsets compare correctly.
+	const objStart = objMatch.index + objMatch[0].length - objMatch[1].length;
 	const objEnd = raw.indexOf('endobj', objStart);
 	if (objEnd < 0) throw new Error(`${pdfPath}: Info object endobj not found`);
 	const oldObj = raw.slice(objStart, objEnd + 'endobj'.length);
