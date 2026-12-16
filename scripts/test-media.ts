@@ -17,7 +17,7 @@
  * Component logic (ClaimIndicator's grade-to-tint switch) is checked at the
  * source level, the way test-ui.ts checks component logic it cannot import.
  */
-import { cpSync, rmSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { cpSync, rmSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
@@ -481,6 +481,241 @@ try {
 	}
 } finally {
 	rmSync(WORK, { recursive: true, force: true });
+}
+
+// ── §5: Fiscal Machine PDFs — Appendix C Primary Sources and locator notes ──
+
+console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
+
+{
+	const PDF_DIR = join(ROOT, 'static', 'media', 'the-fiscal-machine');
+	const SRC_DIR = join(ROOT, 'scripts', 'paper-sources', 'fiscal-machine');
+	const SOURCES = parseYaml(
+		readFileSync(join(ROOT, 'src', 'content', 'media', 'the-fiscal-machine', 'sources.yaml'), 'utf8')
+	) as {
+		sources: Array<{ id: string; citation: { en?: string; ar?: string }; url: string; tier: number; date_consulted: string }>;
+	};
+	const sources = SOURCES.sources;
+	ok(
+		'the Fiscal Machine source registry carries S01-S28 with URLs, tiers and dates',
+		sources.length === 28 &&
+			sources.every(
+				(s, i) =>
+					s.id === `S${String(i + 1).padStart(2, '0')}` &&
+					/^https?:\/\//.test(s.url) &&
+					typeof s.tier === 'number' &&
+					/^\d{4}-\d{2}-\d{2}$/.test(s.date_consulted)
+			),
+		`${sources.length} sources`
+	);
+	const stripBidi = (s: string) => s.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '');
+	const compact = (s: string) => stripBidi(s).replace(/\s+/g, '');
+	const dateCounts = new Map<string, number>();
+	for (const s of sources) dateCounts.set(s.date_consulted, (dateCounts.get(s.date_consulted) ?? 0) + 1);
+	const tiers = new Set(sources.map((s) => s.tier));
+
+	const editions: Array<{
+		id: 'EN' | 'FR' | 'AR';
+		pdfTitle: string;
+		heading: string;
+		appendixA: string;
+		appendixB: string;
+		intro: string[];
+		tierWord: string;
+		note: string[];
+	}> = [
+		{
+			id: 'EN',
+			pdfTitle: 'The Fiscal Machine: Empirical Policy Working Paper (English)',
+			heading: 'Appendix C: Primary Sources (S01-S28)',
+			appendixA: 'Appendix A: Full 20 Source Contradictions Reconciliation Table',
+			appendixB: 'Appendix B: Full 13 Open Data Gaps Transparency Ledger',
+			intro: [
+				'Where the sources are:',
+				'Appendix C of this PDF lists all 28 primary sources',
+				'highlight selected paragraph claims',
+				'not every claim is marked inline',
+				'The Forensic Claim and Primary-Source Ledger holds all 71 graded claims',
+				'the Sources appendix lists all 28 primary sources'
+			],
+			tierWord: 'tier',
+			note: ['Where the sources are:', 'highlight selected paragraph claims', 'not every claim is marked inline', '71 graded claims', '28 primary sources']
+		},
+		{
+			id: 'FR',
+			pdfTitle: 'La Machine budgétaire : document de travail empirique (français)',
+			heading: 'Annexe C : Sources primaires (S01-S28)',
+			appendixA: 'Annexe A : Tableau complet de rapprochement des 20 contradictions entre sources',
+			appendixB: 'Annexe B : Registre complet de transparence des 13 lacunes de données ouvertes',
+			intro: [
+				'Où trouver les sources',
+				"L'annexe C de ce PDF dresse la liste complète des 28 sources primaires",
+				"sélection d'affirmations dans les paragraphes",
+				'toutes les affirmations ne sont pas marquées en ligne',
+				'71 affirmations graduées',
+				'28 sources primaires'
+			],
+			tierWord: 'niveau',
+			note: ['Où trouver les sources', "sélection d'affirmations dans les paragraphes", 'toutes les affirmations ne sont pas marquées en ligne', '71 affirmations graduées', '28 sources primaires']
+		},
+		{
+			id: 'AR',
+			pdfTitle: 'الآلة المالية: ورقة عمل تجريبية في السياسات (العربية)',
+			heading: 'الملحق ج: المصادر الأولية (S01-S28)',
+			appendixA: 'الملحق أ',
+			appendixB: 'الملحق ب',
+			intro: [
+				'D01',
+				'deeptunisia.org/media/the-fiscal-machine',
+				'71',
+				'28'
+			],
+			tierWord: 'المستوى',
+			note: [
+				'أين تجد المصادر',
+				'تبرز المربعات مثل D01 مجموعة مختارة من الادعاءات في الفقرات',
+				'الادعاءات المصنفة الـ 71',
+				'المصادر الأولية الـ 28'
+			]
+		}
+	];
+
+	for (const edition of editions) {
+		const pdfPath = join(PDF_DIR, `PAPER_${edition.id}.pdf`);
+		const mdPath = join(SRC_DIR, `PAPER_${edition.id}.md`);
+		ok(`${edition.id} Fiscal Machine PDF exists`, existsSync(pdfPath), pdfPath);
+		ok(`${edition.id} Fiscal Machine markdown source exists in the repo`, existsSync(mdPath), mdPath);
+		if (!existsSync(pdfPath) || !existsSync(mdPath)) continue;
+
+		const info = spawnSync('pdfinfo', [pdfPath], { encoding: 'utf8' });
+		ok(
+			`${edition.id} pdfinfo reads the PDF (install poppler-utils where it is missing)`,
+			info.status === 0 && typeof info.stdout === 'string' && /Pages:\s+\d+/.test(info.stdout),
+			info.error ? String(info.error.message) : `exit ${info.status}`
+		);
+		const infoText = info.stdout ?? '';
+		const pageCount = Number(infoText.match(/Pages:\s+(\d+)/)?.[1] ?? 0);
+		ok(`${edition.id} PDF page count is reasonable`, pageCount >= 16 && pageCount <= 32, `${pageCount} pages`);
+		ok(`${edition.id} PDF page size is A4`, /Page size:\s+595(\.\d+)? x 842(\.\d+)? pts/.test(infoText), (infoText.match(/Page size:\s+[^\n]+/) ?? ['missing'])[0]);
+		ok(
+			`${edition.id} PDF title is a readable edition title, not a local filename`,
+			/Title:\s+\S/.test(infoText) && !/slim_PAPER|file:|\/tmp\/|\/home\//.test(infoText),
+			(infoText.match(/Title:\s+[^\n]+/) ?? ['missing'])[0]
+		);
+		const pdfField = (label: string) =>
+			(infoText.match(new RegExp(`^${label}:\\s+(.*)$`, 'm'))?.[1] ?? '').trim();
+		ok(`${edition.id} PDF Title is the localized paper title`, pdfField('Title') === edition.pdfTitle, pdfField('Title'));
+		ok(`${edition.id} PDF Creator and Producer are DeepTunisia`, pdfField('Creator') === 'DeepTunisia' && pdfField('Producer') === 'DeepTunisia', `${pdfField('Creator')} / ${pdfField('Producer')}`);
+		ok(
+			`${edition.id} PDF has no generation timestamps`,
+			!/^CreationDate:/m.test(infoText) && !/^ModDate:/m.test(infoText),
+			(infoText.match(/^(CreationDate|ModDate):.*$/gm) ?? []).join(' | ')
+		);
+		ok(
+			`${edition.id} PDF declares no custom metadata, metadata stream or JavaScript`,
+			pdfField('Custom Metadata') === 'no' && pdfField('Metadata Stream') === 'no' && pdfField('JavaScript') === 'no'
+		);
+		{
+			const rawPdfBefore = readFileSync(pdfPath).toString('latin1');
+			const forbidden = ['slim_', 'HeadlessChrome', 'Skia/PDF', 'Chromium', 'Mozilla/5.0', 'X11; Linux', '/CreationDate', '/ModDate', '/Metadata', '/ID ['];
+			const hits = forbidden.filter((needle) => rawPdfBefore.includes(needle));
+			ok(`${edition.id} PDF bytes carry no browser, timestamp, XMP or ID metadata`, hits.length === 0, hits.join(', '));
+			ok(`${edition.id} PDF bytes carry no generation timestamp literal`, !/D:\d{14}/.test(rawPdfBefore));
+		}
+
+		const run = spawnSync('pdftotext', ['-q', pdfPath, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+		ok(
+			`${edition.id} pdftotext reads the PDF`,
+			run.status === 0 && typeof run.stdout === 'string' && run.stdout.length > 30000,
+			run.error ? String(run.error.message) : `exit ${run.status}, ${(run.stdout ?? '').length} chars`
+		);
+		const raw = run.stdout ?? '';
+		const flat = stripBidi(raw).replace(/\s+/g, ' ');
+		const comp = compact(raw);
+
+		ok(
+			`${edition.id} PDF carries no local path or temp filename`,
+			!/\/home\/|\/Users\/|file:\/\/\/|slim_PAPER|\/tmp\//.test(raw)
+		);
+
+		if (edition.id === 'AR') {
+			ok(
+				'AR PDF carries the localized Appendix C heading',
+				comp.includes(compact('الملحق ج: المصادر الأولية')) && comp.includes('S01-S28')
+			);
+			ok(
+				'AR PDF preserves the Appendix A and B headings',
+				comp.includes(compact(edition.appendixA)) && comp.includes(compact(edition.appendixB))
+			);
+			ok(
+				'AR PDF carries the Arabic source-locator note near the top',
+				edition.intro.every((part) => comp.includes(compact(part))),
+				edition.intro.join(' | ')
+			);
+			ok('AR PDF keeps headline content and the grading vocabulary', flat.includes('UN-ESCWA') && flat.includes('Grade A') && comp.includes(compact('الملخص التنفيذي')));
+		} else {
+			ok(`${edition.id} PDF carries the localized Appendix C heading`, flat.includes(edition.heading));
+			ok(`${edition.id} PDF preserves Appendix A`, flat.includes(edition.appendixA));
+			ok(`${edition.id} PDF preserves Appendix B`, flat.includes(edition.appendixB));
+			ok(
+				`${edition.id} PDF carries the localized source-locator note near the top`,
+				edition.intro.every((part) => flat.includes(part)),
+				edition.intro.filter((part) => !flat.includes(part)).join(' | ')
+			);
+		}
+
+		const md = readFileSync(mdPath, 'utf8');
+		ok(
+			`${edition.id} markdown source carries the localized source-locator note`,
+			edition.note.every((part) => md.includes(part)),
+			edition.note.filter((part) => !md.includes(part)).join(' | ')
+		);
+
+		const missingIds = sources.filter((s) => !flat.includes(s.id)).map((s) => s.id);
+		ok(`${edition.id} PDF lists every source id S01-S28`, missingIds.length === 0, missingIds.join(', '));
+		const missingUrls = sources.filter((s) => !comp.includes(compact(s.url))).map((s) => s.id);
+		ok(`${edition.id} PDF displays all 28 source URLs`, missingUrls.length === 0, missingUrls.join(', '));
+		const missingDates = [...dateCounts.entries()].filter(([date, count]) => comp.split(date).length - 1 < count);
+		ok(
+			`${edition.id} PDF shows the consultation date for all 28 sources`,
+			missingDates.length === 0,
+			missingDates.map(([d]) => d).join(', ')
+		);
+		if (edition.id === 'AR') {
+			ok(
+				'AR PDF shows a tier label for every source',
+				comp.split(edition.tierWord).length - 1 >= 28 && [...tiers].every((t) => comp.includes(`·${t}`))
+			);
+		} else {
+			const missingTiers = [...tiers].filter((t) => !flat.includes(`${edition.tierWord} ${t}`));
+			ok(`${edition.id} PDF shows each source tier label`, missingTiers.length === 0, missingTiers.join(', '));
+		}
+
+		const rawPdf = readFileSync(pdfPath).toString('latin1');
+		const uriTargets = new Set(
+			[...rawPdf.matchAll(/\/URI\s*\(([^)]+)\)/g)].map((m) => m[1].replace(/\/$/, ''))
+		);
+		const expectedTargets = new Set(sources.map((s) => s.url.replace(/\/$/, '')));
+		const missingLinks = [...expectedTargets].filter((url) => !uriTargets.has(url));
+		ok(
+			`${edition.id} PDF has clickable link annotations for all unique source URLs`,
+			missingLinks.length === 0 && uriTargets.size >= expectedTargets.size,
+			`${uriTargets.size}/${expectedTargets.size} targets`
+		);
+	}
+
+	{
+		const builder = readFileSync(join(ROOT, 'scripts', 'build-fiscal-paper-pdf.ts'), 'utf8');
+		ok(
+			'the tracked PDF builder reads the tracked markdown sources and the source registry',
+			builder.includes('paper-sources') &&
+				builder.includes("'fiscal-machine'") &&
+				builder.includes("'sources.yaml'") &&
+				builder.includes('appendixCHtml') &&
+				builder.includes('sanitizePdfMetadata') &&
+				builder.includes("Creator (DeepTunisia)")
+		);
+	}
 }
 
 console.log(`\n  ${checks - failures}/${checks} media checks passed${failures ? `, ${failures} FAILED` : ''}\n`);
