@@ -497,8 +497,8 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 	};
 	const sources = SOURCES.sources;
 	ok(
-		'the Fiscal Machine source registry carries S01-S28 with URLs, tiers and dates',
-		sources.length === 28 &&
+		'the Fiscal Machine source registry carries S01-S34 with URLs, tiers and dates',
+		sources.length === 34 &&
 			sources.every(
 				(s, i) =>
 					s.id === `S${String(i + 1).padStart(2, '0')}` &&
@@ -527,55 +527,55 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		{
 			id: 'EN',
 			pdfTitle: 'The Fiscal Machine: Empirical Policy Working Paper (English)',
-			heading: 'Appendix C: Primary Sources (S01-S28)',
+			heading: 'Appendix C: Primary Sources (S01-S34)',
 			appendixA: 'Appendix A: Full 20 Source Contradictions Reconciliation Table',
 			appendixB: 'Appendix B: Full 13 Open Data Gaps Transparency Ledger',
 			intro: [
 				'Where the sources are:',
-				'Appendix C of this PDF lists all 28 primary sources',
+				'Appendix C of this PDF lists all 34 primary sources',
 				'highlight selected paragraph claims',
 				'not every claim is marked inline',
-				'The Forensic Claim and Primary-Source Ledger holds all 71 graded claims',
-				'the Sources appendix lists all 28 primary sources'
+				'The Forensic Claim and Primary-Source Ledger holds all 73 graded claims',
+				'the Sources appendix lists all 34 primary sources'
 			],
 			tierWord: 'tier',
-			note: ['Where the sources are:', 'highlight selected paragraph claims', 'not every claim is marked inline', '71 graded claims', '28 primary sources']
+			note: ['Where the sources are:', 'highlight selected paragraph claims', 'not every claim is marked inline', '73 graded claims', '34 primary sources']
 		},
 		{
 			id: 'FR',
 			pdfTitle: 'La Machine budgétaire : document de travail empirique (français)',
-			heading: 'Annexe C : Sources primaires (S01-S28)',
+			heading: 'Annexe C : Sources primaires (S01-S34)',
 			appendixA: 'Annexe A : Tableau complet de rapprochement des 20 contradictions entre sources',
 			appendixB: 'Annexe B : Registre complet de transparence des 13 lacunes de données ouvertes',
 			intro: [
 				'Où trouver les sources',
-				"L'annexe C de ce PDF dresse la liste complète des 28 sources primaires",
+				"L'annexe C de ce PDF dresse la liste complète des 34 sources primaires",
 				"sélection d'affirmations dans les paragraphes",
 				'toutes les affirmations ne sont pas marquées en ligne',
-				'71 affirmations graduées',
-				'28 sources primaires'
+				'73 affirmations graduées',
+				'34 sources primaires'
 			],
 			tierWord: 'niveau',
-			note: ['Où trouver les sources', "sélection d'affirmations dans les paragraphes", 'toutes les affirmations ne sont pas marquées en ligne', '71 affirmations graduées', '28 sources primaires']
+			note: ['Où trouver les sources', "sélection d'affirmations dans les paragraphes", 'toutes les affirmations ne sont pas marquées en ligne', '73 affirmations graduées', '34 sources primaires']
 		},
 		{
 			id: 'AR',
 			pdfTitle: 'الآلة المالية: ورقة عمل تجريبية في السياسات (العربية)',
-			heading: 'الملحق ج: المصادر الأولية (S01-S28)',
+			heading: 'الملحق ج: المصادر الأولية (S01-S34)',
 			appendixA: 'الملحق أ',
 			appendixB: 'الملحق ب',
 			intro: [
 				'D01',
 				'deeptunisia.org/media/the-fiscal-machine',
-				'71',
-				'28'
+				'73',
+				'34'
 			],
 			tierWord: 'المستوى',
 			note: [
 				'أين تجد المصادر',
 				'تبرز المربعات مثل D01 مجموعة مختارة من الادعاءات في الفقرات',
-				'الادعاءات المصنفة الـ 71',
-				'المصادر الأولية الـ 28'
+				'الادعاءات المصنفة الـ 73',
+				'المصادر الأولية الـ 34'
 			]
 		}
 	];
@@ -631,6 +631,10 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		);
 		const raw = run.stdout ?? '';
 		const flat = stripBidi(raw).replace(/\s+/g, ' ');
+		const flatNoFurniture = stripBidi(raw)
+			.replace(/The Fiscal Machine · DeepTunisia\s*\d+\s*\/\s*\d+/g, ' ')
+			.replace(/DeepTunisia Empirical Policy Working Paper\s*The Fiscal Machine · v1\.2 · 16 December 2026/g, ' ')
+			.replace(/\s+/g, ' ');
 		const comp = compact(raw);
 
 		ok(
@@ -641,7 +645,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		if (edition.id === 'AR') {
 			ok(
 				'AR PDF carries the localized Appendix C heading',
-				comp.includes(compact('الملحق ج: المصادر الأولية')) && comp.includes('S01-S28')
+				comp.includes(compact('الملحق ج: المصادر الأولية')) && comp.includes('S01-S34')
 			);
 			ok(
 				'AR PDF preserves the Appendix A and B headings',
@@ -670,21 +674,46 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 			edition.note.every((part) => md.includes(part)),
 			edition.note.filter((part) => !md.includes(part)).join(' | ')
 		);
+		ok(
+			`${edition.id} markdown records the anonymous Reddit public correction review without claiming full peer review`,
+			/(a Reddit user|un utilisateur de Reddit|مستخدم ريديت)/.test(md) &&
+				/(public correction review|relecture publique de correction|مراجعة تصحيح علنية)/.test(md) &&
+				/(not a full peer review|non comme un examen par les pairs complet|لا كمراجعة أقران كاملة)/.test(md) &&
+				!/No reviewer recorded|Aucun relecteur enregistré|keanu/i.test(md),
+			md.slice(md.indexOf('Verification') >= 0 ? md.indexOf('Verification') : Math.max(0, md.indexOf('Méthode') >= 0 ? md.indexOf('Méthode') : md.indexOf('منهجية')), 180)
+		);
+		ok(
+			`${edition.id} PDF carries the corrected citations, JORT pagination, PL130200 and anonymous Reddit credit`,
+			raw.includes('85563') &&
+				flat.includes('PL130200') &&
+				!flat.includes('2962') &&
+				!flat.includes('No reviewer recorded') &&
+				!flat.includes('Aucun relecteur enregistré') &&
+				(edition.id === 'EN'
+					? flatNoFurniture.includes('With thanks to a Reddit') && flatNoFurniture.includes('public correction review, 16 Dec 2026') && flat.includes('not a full peer review')
+					: edition.id === 'FR'
+						? flat.includes('Avec nos remerciements à un utilisateur de Reddit (relecture publique de correction, 16 déc. 2026)') && flat.includes('non comme un examen par les pairs complet')
+						: comp.includes('ريديت') && comp.includes('تصحيح')),
+			`${raw.length} chars`
+		);
 
 		const missingIds = sources.filter((s) => !flat.includes(s.id)).map((s) => s.id);
-		ok(`${edition.id} PDF lists every source id S01-S28`, missingIds.length === 0, missingIds.join(', '));
-		const missingUrls = sources.filter((s) => !comp.includes(compact(s.url))).map((s) => s.id);
-		ok(`${edition.id} PDF displays all 28 source URLs`, missingUrls.length === 0, missingUrls.join(', '));
+		ok(`${edition.id} PDF lists every source id S01-S34`, missingIds.length === 0, missingIds.join(', '));
+		const compNoHyphen = comp.replace(/-/g, '');
+		const missingUrls = sources
+			.filter((s) => !comp.includes(compact(s.url)) && !compNoHyphen.includes(compact(s.url).replace(/-/g, '')))
+			.map((s) => s.id);
+		ok(`${edition.id} PDF displays all 34 source URLs`, missingUrls.length === 0, missingUrls.join(', '));
 		const missingDates = [...dateCounts.entries()].filter(([date, count]) => comp.split(date).length - 1 < count);
 		ok(
-			`${edition.id} PDF shows the consultation date for all 28 sources`,
+			`${edition.id} PDF shows the consultation date for all 34 sources`,
 			missingDates.length === 0,
 			missingDates.map(([d]) => d).join(', ')
 		);
 		if (edition.id === 'AR') {
 			ok(
 				'AR PDF shows a tier label for every source',
-				comp.split(edition.tierWord).length - 1 >= 28 && [...tiers].every((t) => comp.includes(`·${t}`))
+				comp.split(edition.tierWord).length - 1 >= 34 && [...tiers].every((t) => comp.includes(`·${t}`))
 			);
 		} else {
 			const missingTiers = [...tiers].filter((t) => !flat.includes(`${edition.tierWord} ${t}`));

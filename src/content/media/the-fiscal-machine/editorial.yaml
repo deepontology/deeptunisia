@@ -1,5 +1,5 @@
 author: "DeepTunisia"
-reviewer: null
+reviewer: "a Reddit user (public correction review, 16 Dec 2026)"
 status: published
 published_date: 2026-12-11
 revisions:
@@ -16,5 +16,12 @@ revisions:
     supersedes: "1.0"
     claims_added: 5
     claims_changed: 32
+    claims_removed: 0
+  - version: "1.2"
+    date: 2026-12-16
+    notes: "Public correction and verification record for v1.2: a Reddit user publicly flagged the missing April 2023 Afreximbank facility and pointed us to ARP Finance Committee Report 85563. We verified the report and corrected the record, and record this as a public correction review credit (not a full peer review of the paper). Our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1, JORT No. 57, 3M SOFR + 5.25% ~10.28% variable, 5y/2y grace, no cash deposit reported in ARP 85563), bringing Afreximbank commitments to 4 facilities totaling USD 2.20B (USD 1.70B / 5,150.7 MDT drawn 2022-2024); added primary sources S29-S32, S33-S34 and Grade A claims D15-D16; clarified BCT External Debt Report 2024 pp. 21-22 scope (1,588.6 MDT disbursement, 5,010.9 MDT end-2024 stock, 609.7 MDT 2024 service) vs Grade B terms and Business News 2022-2024 combined 10%-11.5% estimate; clarified Decree 2026-108 / Law 2026-20 authorization vs ratification; fixed JORT No. 118 page citations (Arts. 21-22 p. 2953; Art. 54 pp. 2963-2964 separate caps; Arts. 56-62 pp. 2964-2965 separating OACA tax waiver from STS/SNDP and CNRPS assumptions; Art. 66 p. 2966); replaced BCT Table IX-1 with Statistical Series Portal PL130200; clarified D07 cash+deposits (25.18% vs 24.54% deposits-only), C02 IPC-IG 2018 citation in UNICEF Brief fn. 25, D14 coupon-inclusive bond totals, E01 USGS Grade A baseline vs WMC/Ministry Grade B/C commercial series, E04 ONEM 2,011 ktep rounding note, E06 Grade B retention because the AfDB 2026 PDF could not be opened for direct page verification, D08/E10/A17 Grade B sub-item splits, verified source URLs (S18, S21, S24, S26, S28, S32), real-SMIG annual CPI series and UN-ESCWA Table 4.7/4.8 chart alignment, and synchronized research metadata."
+    supersedes: "1.1"
+    claims_added: 2
+    claims_changed: 1
     claims_removed: 0
 license: CC-BY-4.0

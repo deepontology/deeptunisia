@@ -3,9 +3,9 @@ events:
     date: "2010"
     end_date: null
     description:
-      en: "Pre-revolution productive baseline: CPG produces 8.131 Mt phosphate, domestic crude reaches 3,788 ktep, primary energy independence stands at 80.5%, and the energy trade deficit is just -483.4 MD."
-      ar: "المرجع الإنتاجي لسنة 2010: إنتاج الفوسفات 8.131 مليون طن، النفط الخام 3,788 ألف طن، الاستقلالية الطاقية 80.5%، والعجز التجاري الطاقي -483.4 مليون دينار فقط."
-    source: S23
+      en: "Pre-revolution productive baseline: USGS Grade A rock baseline = 8.2 Mt pre-2011 (separate Ministry/WMC commercial series = 8.131 Mt, Grade B/C); domestic crude 3,788 ktep; primary energy independence 80.5%; energy trade deficit -483.4 MD."
+      ar: "المرجع الإنتاجي لسنة 2010: إنتاج الفوسفات 8.2 مليون طن وفق USGS (وسلسلة وزارة المناجم التجارية 8.131 مليون طن)، النفط الخام 3,788 ألف طن، الاستقلالية الطاقية 80.5%، والعجز الطاقي -483.4 مليون دينار."
+    source: S21
     entity: onem-energy
     type: baseline
     section: S05
@@ -53,9 +53,9 @@ events:
     date: "2022-04"
     end_date: null
     description:
-      en: "Tunisia signs its first USD 700M budget-support facility with Afreximbank (5.76% fixed, 7y/2y grace) backed by USD 400M in blocked cash collateral earning 1.65%."
-      ar: "توقيع أول قرض لدعم الميزانية مع أفريكسيمبنك بقيمة 700 مليون دولار بفائدة 5.76% مقابل حجز 400 مليون دولار وديعة ضمان بفائدة 1.65%."
-    source: S14
+      en: "BCT (acting on behalf of the Tunisian State) signs the initial USD 700M budget-support facility with Afreximbank (BCT Board 14 March 2022; Presidential Decree No. 2022-369 of 12 April 2022, JORT No. 40; 5.76% fixed, 7y/2y grace, USD 400M deposit at 1.65%; 2,089.4 MDT drawn in 2022)."
+      ar: "البنك المركزي التونسي يوقع باسم الدولة أول عقد قرض لدعم الميزانية مع أفريكسيمبنك بقيمة 700 مليون دولار (الأمر الرئاسي عدد 2022-369 بتاريخ 12 أفريل 2022، فائدة 5.76%، 7 سنوات مع سنتي إمهال، وديعة ضمان 400 مليون دولار بـ 1.65%؛ سحب 2,089.4 مليون دينار في 2022)."
+    source: S32
     entity: afreximbank
     type: financing
     section: S04
@@ -79,6 +79,16 @@ events:
     entity: kais-saied
     type: policy
     section: S04
+  - id: T008b
+    date: "2023-04-04"
+    end_date: "2023-06-01"
+    description:
+      en: "Republic of Tunisia (Ministry of Finance, separate from the BCT master contract track) signs a standalone USD 500M Afreximbank loan (3M SOFR + 5.25%, ~10.28% variable, 5y/2y grace, 0.25% fee, no cash deposit mentioned in ARP Report 85563); ARP adopts Bill 2023/04 on 1 June 2023 (126-2-5), promulgated as Law No. 2023-1 (JORT No. 57); 1,466.0 MDT drawn in 2023."
+      ar: "الجمهورية التونسية (وزارة المالية، خارج مسار عقد البنك المركزي) توقع قرضا مستقلا مع أفريكسيمبنك بقيمة 500 مليون دولار (سوفر 3 أشهر + 5.25% أي نحو 10.28% متغيرة، 5 سنوات مع سنتي إمهال، عمولة 0.25%، دون ذكر وديعة ضمان في تقرير البرلمان 85563)؛ صادق البرلمان يوم 1 جوان 2023 (126-2-5) وصدر بالقانون عدد 2023-1 (الرائد الرسمي 57) مع سحب 1,466.0 مليون دينار في 2023."
+    source: S29
+    entity: afreximbank
+    type: financing
+    section: S04
   - id: T009
     date: "2024-02"
     end_date: null
@@ -93,9 +103,9 @@ events:
     date: "2024-11"
     end_date: null
     description:
-      en: "Afreximbank Amendment 1 (USD 500M, 5.51% fixed, 5y/1y grace) locks USD 350M in 5-year collateral at 1.65%, leaving only USD 150M net usable liquidity."
-      ar: "ملحق قرض أفريكسيمبنك الثاني بقيمة 500 مليون دولار (5.51%) يحجز 350 مليون دولار لخمس سنوات بفائدة 1.65%، تاركا 150 مليون دولار صافية فقط."
-    source: S14
+      en: "Afreximbank Amendment 1 to the 2022 BCT contract (third facility overall; signed 25 Nov 2024, Law No. 2024-52 of 30 Dec 2024, JORT No. 158): USD 500M disbursed 31 Dec 2024 (1,588.6 MDT in BCT 2024 Report; 1,595.3 MDT MoF); 5.51% fixed, 5y/1y grace, USD 350M deposit at 1.65% (Grade B, leaving USD 150M net usable)."
+      ar: "الملحق التعديلي عدد 1 لعقد البنك المركزي لسنة 2022 (التسهيل الثالث إجمالا؛ توقيع 25 نوفمبر 2024، القانون عدد 2024-52 بالرائد الرسمي 158): 500 مليون دولار صُرفت في 31 ديسمبر 2024 (1,588.6 مليون دينار بتقرير البنك المركزي 2024) بفائدة 5.51% ووديعة إضافية 350 مليون دولار بـ 1.65% تاركة 150 مليون دولار صافية."
+    source: S31
     entity: afreximbank
     type: financing
     section: S04
@@ -105,7 +115,7 @@ events:
     description:
       en: "Decree-Law No. 2025-3 dated 2 October 2025 (JORT No. 121 published 3 October 2025) repeals 2022 community-company minimums, cutting thresholds to 10/15 members and 5k/10k TND with 10-year tax exemption and 25-40y state land leases."
       ar: "صدور المرسوم عدد 2025-3 المخفض لشروط تأسيس الشركات الأهلية إلى 10/15 عضوا و5/10 آلاف دينار مع إعفاء جبائي لعشر سنوات."
-    source: S27
+    source: S25
     entity: kais-saied
     type: legislation
     section: S05
@@ -140,14 +150,34 @@ events:
     type: legislation
     section: S02
   - id: T015
+    date: "2026-06-08"
+    end_date: null
+    description:
+      en: "Decree No. 2026-108 of 8 June 2026 authorizes BCT to conclude Afreximbank Amendment No. 2 on behalf of the State (USD 500M, fourth facility overall; signed in Cairo 16 June; 5.86% fixed)."
+      ar: "الأمر عدد 2026-108 المؤرخ في 8 جوان 2026 يرخص للبنك المركزي لإبرام الملحق التعديلي عدد 2 مع أفريكسيمبنك باسم الدولة (500 مليون دولار، القرض الرابع إجمالا؛ وُقع بالقاهرة في 16 جوان؛ بنسبة 5.86% ثابتة)."
+    source: S32
+    entity: afreximbank
+    type: financing
+    section: S04
+  - id: T015b
     date: "2026-07-15"
     end_date: null
     description:
-      en: "Tunisia repays EUR 700M Eurobond (2,512.8 MD incl. interest) from reserves (financial account, not the current account); two weeks later ARP ratifies Afreximbank Amendment 2 (USD 500M, 5.86% fixed). Presidential Decree 2026-108 (JORT 8 Jun 2026) was published without the financial annex."
-      ar: "تسديد يوروبوند بـ 700 مليون يورو نقدا، تليه مصادقة البرلمان يوم 29 جويلية على قرض أفريكسيمبنك الثالث (500 مليون دولار بفائدة 5.86%) دون نشر الملحق المالي."
+      en: "Tunisia repays EUR 700M 2019 Eurobond (2,512.8 MD incl. 150.6 MD interest) from FX reserves via the financial account, not the current account."
+      ar: "تسديد يوروبوند 2019 بـ 700 مليون يورو (2,512.8 مليون دينار شاملة للفوائد) نقدا من الاحتياطي عبر الحساب المالي."
     source: S16
-    entity: afreximbank
+    entity: bct-central-bank
     type: financing
+    section: S04
+  - id: T015a
+    date: "2026-07-29"
+    end_date: "2026-07-31"
+    description:
+      en: "ARP approves Afreximbank Amendment No. 2 on 29 July 2026 (65 for, 20 against, 11 abstentions) and Law No. 2026-20 of 30 July 2026 (JORT No. 78, 31 July 2026) ratifies it, with financial and collateral annexes unpublished."
+      ar: "صادق مجلس نواب الشعب على الملحق التعديلي عدد 2 مع أفريكسيمبنك يوم 29 جويلية 2026 (65 نعم، 20 لا، 11 امتناعا)، وصادق القانون عدد 2026-20 المؤرخ في 30 جويلية 2026 (الرائد الرسمي عدد 78 بتاريخ 31 جويلية 2026) عليه دون نشر الملاحق المالية والضمانات."
+    source: S32
+    entity: afreximbank
+    type: legislation
     section: S04
   - id: T016
     date: "2026-10-14"
@@ -183,8 +213,8 @@ events:
     date: "2026-12-11"
     end_date: null
     description:
-      en: "JORT No. 118 publishes Law No. 2026-22 (Friday 11 December 2026, p. 2950). Data Gap 01 (final enacted text) is resolved at this point."
-      ar: "نشر الرائد الرسمي عدد 118 للقانون عدد 22 لسنة 2026 (الجمعة 11 ديسمبر 2026، ص 2950)."
+      en: "JORT No. 118 publishes Law No. 2026-22 (Friday 11 December 2026, pp. 2950-2976, incl. Art. 54 pp. 2963-2964 and Art. 66 p. 2966). Data Gap 01 is resolved at this point."
+      ar: "نشر الرائد الرسمي عدد 118 للقانون عدد 22 لسنة 2026 (الجمعة 11 ديسمبر 2026، ص 2950-2976)."
     source: S28
     entity: mof-tunisia
     type: legislation

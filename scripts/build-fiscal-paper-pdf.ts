@@ -6,7 +6,7 @@
  * scripts/paper-sources/fiscal-machine/PAPER_<EDITION>.md; the flat
  * Appendix C source list is generated from the investigation's tracked
  * source registry in src/content/media/the-fiscal-machine/sources.yaml so
- * the PDF appendix can never drift from the web edition's 28 sources.
+ * the PDF appendix can never drift from the web edition's 34 sources.
  *
  * Run:
  *   npx tsx scripts/build-fiscal-paper-pdf.ts
@@ -27,6 +27,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const SOURCE_DIR = join(HERE, 'paper-sources', 'fiscal-machine');
 const SOURCES_YAML = join(ROOT, 'src', 'content', 'media', 'the-fiscal-machine', 'sources.yaml');
+const EVIDENCE_YAML = join(ROOT, 'src', 'content', 'media', 'the-fiscal-machine', 'evidence.yaml');
 const OUT_DEFAULT = join(ROOT, 'static', 'media', 'the-fiscal-machine');
 
 type EditionId = 'EN' | 'FR' | 'AR';
@@ -50,7 +51,7 @@ const EDITIONS: Edition[] = [
 		dir: 'ltr',
 		out: 'PAPER_EN.pdf',
 		headerLeft: 'DeepTunisia Empirical Policy Working Paper',
-		headerRight: 'The Fiscal Machine · 11 December 2026',
+		headerRight: 'The Fiscal Machine · v1.2 · 16 December 2026',
 		footerLeft: 'The Fiscal Machine · DeepTunisia',
 		title: 'The Fiscal Machine: Empirical Policy Working Paper (English)'
 	},
@@ -60,7 +61,7 @@ const EDITIONS: Edition[] = [
 		dir: 'ltr',
 		out: 'PAPER_FR.pdf',
 		headerLeft: 'Document de travail empirique DeepTunisia',
-		headerRight: 'La Machine budgétaire · 11 décembre 2026',
+		headerRight: 'La Machine budgétaire · v1.2 · 16 décembre 2026',
 		footerLeft: 'La Machine budgétaire · DeepTunisia',
 		title: 'La Machine budgétaire : document de travail empirique (français)'
 	},
@@ -70,7 +71,7 @@ const EDITIONS: Edition[] = [
 		dir: 'rtl',
 		out: 'PAPER_AR.pdf',
 		headerLeft: 'ورقة عمل تجريبية في السياسات من DeepTunisia',
-		headerRight: 'الآلة المالية · 11 ديسمبر 2026',
+		headerRight: 'الآلة المالية · النسخة 1.2 · 16 ديسمبر 2026',
 		footerLeft: 'الآلة المالية · DeepTunisia',
 		title: 'الآلة المالية: ورقة عمل تجريبية في السياسات (العربية)'
 	}
@@ -85,17 +86,27 @@ interface SourceRecord {
 	archive_url?: string | null;
 }
 
-const APPENDIX_C_HEADING: Record<Locale, string> = {
-	en: 'Appendix C: Primary Sources (S01-S28)',
-	fr: 'Annexe C : Sources primaires (S01-S28)',
-	ar: 'الملحق ج: المصادر الأولية (S01-S28)'
-};
+function appendixCHeading(locale: Locale, lastId: string): string {
+	switch (locale) {
+		case 'en':
+			return `Appendix C: Primary Sources (S01-${lastId})`;
+		case 'fr':
+			return `Annexe C : Sources primaires (S01-${lastId})`;
+		case 'ar':
+			return `الملحق ج: المصادر الأولية (S01-${lastId})`;
+	}
+}
 
-const APPENDIX_C_INTRO: Record<Locale, string> = {
-	en: 'Flat list of all 28 primary sources cited by the 71 graded claims, with tier, date consulted, citation and a direct link.',
-	fr: 'Liste complète des 28 sources primaires citées par les 71 affirmations graduées, avec niveau, date de consultation, citation et lien direct.',
-	ar: 'قائمة موحدة بجميع المصادر الأولية الـ 28 المستشهد بها في الادعاءات المصنفة الـ 71، مع المستوى وتاريخ الاطلاع والاقتباس والرابط المباشر.'
-};
+function appendixCIntro(locale: Locale, sourceCount: number, claimCount: number): string {
+	switch (locale) {
+		case 'en':
+			return `Flat list of all ${sourceCount} primary sources cited by the ${claimCount} graded claims, with tier, date consulted, citation and a direct link.`;
+		case 'fr':
+			return `Liste complète des ${sourceCount} sources primaires citées par les ${claimCount} affirmations graduées, avec niveau, date de consultation, citation et lien direct.`;
+		case 'ar':
+			return `قائمة موحدة بجميع المصادر الأولية الـ ${sourceCount} المستشهد بها في الادعاءات المصنفة الـ ${claimCount}، مع المستوى وتاريخ الاطلاع والاقتباس والرابط المباشر.`;
+	}
+}
 
 const LABEL_TIER: Record<Locale, string> = { en: 'tier', fr: 'niveau', ar: 'المستوى' };
 const LABEL_CONSULTED: Record<Locale, string> = { en: 'Consulted', fr: 'Consulté le', ar: 'تاريخ الاطلاع' };
@@ -119,7 +130,7 @@ function citationFor(source: SourceRecord, locale: Locale): string {
 function loadSources(): SourceRecord[] {
 	const parsed = parseYaml(readFileSync(SOURCES_YAML, 'utf8')) as { sources?: SourceRecord[] };
 	const list = parsed.sources ?? [];
-	if (list.length !== 28) throw new Error(`expected 28 Fiscal Machine sources, got ${list.length}`);
+	if (list.length < 28) throw new Error(`expected at least 28 Fiscal Machine sources, got ${list.length}`);
 	for (let i = 0; i < list.length; i++) {
 		const expected = `S${String(i + 1).padStart(2, '0')}`;
 		if (list[i].id !== expected) throw new Error(`source #${i + 1} is ${list[i].id}, expected ${expected}`);
@@ -133,9 +144,17 @@ function loadSources(): SourceRecord[] {
 	return list;
 }
 
-function appendixCHtml(locale: Locale, sources: SourceRecord[]): string {
-	const heading = escapeHtml(APPENDIX_C_HEADING[locale]);
-	const intro = escapeHtml(APPENDIX_C_INTRO[locale]);
+function loadClaimCount(): number {
+	const parsed = parseYaml(readFileSync(EVIDENCE_YAML, 'utf8')) as { claims?: unknown[] };
+	const count = parsed.claims?.length ?? 0;
+	if (count < 71) throw new Error(`expected at least 71 Fiscal Machine claims, got ${count}`);
+	return count;
+}
+
+function appendixCHtml(locale: Locale, sources: SourceRecord[], claimCount: number): string {
+	const lastId = `S${String(sources.length).padStart(2, '0')}`;
+	const heading = escapeHtml(appendixCHeading(locale, lastId));
+	const intro = escapeHtml(appendixCIntro(locale, sources.length, claimCount));
 	const items = sources
 		.map((source) => {
 			const citation = escapeHtml(citationFor(source, locale));
@@ -416,6 +435,7 @@ function parseArgs(): { outDir: string; only?: EditionId } {
 async function main() {
 	const { outDir, only } = parseArgs();
 	const sources = loadSources();
+	const claimCount = loadClaimCount();
 	const selected = EDITIONS.filter((e) => !only || e.id === only);
 	if (!selected.length) throw new Error(`no edition matches ${only}`);
 	mkdirSync(outDir, { recursive: true });
@@ -427,7 +447,7 @@ async function main() {
 			const mdPath = join(SOURCE_DIR, `PAPER_${edition.id}.md`);
 			const raw = readFileSync(mdPath, 'utf8');
 			const body = await marked.parse(raw, { gfm: true, breaks: false });
-			const appendix = appendixCHtml(edition.locale, sources);
+			const appendix = appendixCHtml(edition.locale, sources, claimCount);
 			const html = buildHtml(edition, body, appendix);
 			await page.setContent(html, { waitUntil: 'load' });
 			await page.evaluate(() => document.fonts.ready);

@@ -4,8 +4,8 @@
  * The page keeps inline evidence chips as highlights on selected paragraphs,
  * never as a complete claim-to-table mapping. This module owns the mapping so
  * the selection can be tested directly instead of only through the DOM, and
- * owns the ledger's filter and source-aware search so the 28-source appendix
- * and the 71-claim ledger stay queryable by the same rule in every locale.
+ * owns the ledger's filter and source-aware search so the sources appendix
+ * and the graded claims ledger stay queryable by the same rule in every locale.
  */
 import { translate, type Locale } from '../i18n';
 import type { Claim, Source } from './types';
@@ -14,11 +14,11 @@ export type LedgerFilter = 'all' | 'documented' | 'reported' | 'unsubstantiated'
 
 /**
  * Paragraph anchors: each claim attaches to a paragraph only when its own
- * defining phrase or figure appears in that paragraph. The A26, D02 and B06
- * anchors are deliberately narrow: A26 is the enacted-law identity paragraph,
- * D02 is the June-July 2026 Afreximbank facility paragraph, and B06 only
- * matches a standalone 9.60%/9.595%/20.978% free-products figure (not the
- * "19.60%" tax-share substring).
+ * defining phrase or figure appears in that paragraph. The A26, D02, D15, D16
+ * and B06 anchors are deliberately narrow: A26 is the enacted-law identity
+ * paragraph, D02/D15/D16 anchor to the Afreximbank Section 4.1 paragraph, and
+ * B06 only matches a standalone 9.60%/9.595%/20.978% free-products figure (not
+ * the "19.60%" tax-share substring).
  */
 export const CLAIM_ANCHORS: Array<[RegExp, string]> = [
 	[/54[.,]28|54[.,]280/i, 'A01'],
@@ -50,6 +50,8 @@ export const CLAIM_ANCHORS: Array<[RegExp, string]> = [
 	[/93[.,]00|Hormuz|هرمز|Ormuz/i, 'C09'],
 	[/1[.,]472|1[.,]9 billion|1[.,]9 مليار|1[.,]9 Md/i, 'D01'],
 	[/June-July 2026|juin-juillet 2026|جوان-جويلية 2026/i, 'D02'],
+	[/85563/, 'D15'],
+	[/5,010\.9|5 010,9/, 'D16'],
 	[/SONEDE|111[.,]5|71M|71 مليون/i, 'D03'],
 	[/127[.,]692|43[.,]12/i, 'D04'],
 	[/EUR 700|700 million|700 مليون|2[.,]512[.,]8/i, 'D05'],
