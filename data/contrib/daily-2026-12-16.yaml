@@ -1,0 +1,2047 @@
+# daily-2026-12-16: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-15T15:42:00Z (the newest feed item of the 2026-12-15
+#   run, merged as PR #217 / c093bca) to 2026-12-16T13:46:15Z (the newest item
+#   after this run's second npm run feed in full mode). 66 items were screened:
+#   African Manager 47, Kapitalis 16, Nawaat 2, Al Jazeera 1. The window was
+#   frozen to the run's window.tsv and window.json before the first data run,
+#   because npm run data reloads feed/feed.json from origin/feed.
+# Sources used: npm run feed in full mode at 2026-12-16 15:02 local. The first
+#   pass exited 0 but Inkyfada was skipped on robots.txt
+#   UND_ERR_CONNECT_TIMEOUT and returned +21 new; the retry exited 0 with
+#   Inkyfada 6 new and the archive at 1,200 items with +27 new.
+# Previous run: the 2026-12-15 sweep is merged on main at c093bca (PR #217).
+#   Its 11 events and 108 sources are canonical and are not repeated here. At
+#   sweep time origin/main was 322 events, 3,495 sources (3,395 cited, 176
+#   defined but backing no claim) and cutoff 2026-12-15.
+# Research fanned out to nine children with the dt-research brief, one narrow
+#   topic each: pardon, bargaoui, jort, italy, jaziri, gap, infra, eu-iaa and
+#   diplomacy. At most four live. Their findings are folded below; italy,
+#   infra and eu-iaa wrote zero records.
+# Cutoff: the sweep read through 2026-12-16. The latest proposed event dates
+#   are 2026-12-16; a merge pass would advance time.cutoff from 2026-12-15 to
+#   2026-12-16 with the pinned defaults in scripts/parameters.ts and
+#   scripts/test-parameters.ts.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: lapresse-saied-revolution-pardon-2026-12-16
+    title: Kaïs Saïed accorde une grâce présidentielle à 1 621 détenus
+    publisher: La Presse de Tunisie
+    date: "2026-12-16"
+    url: https://www.lapresse.tn/2026/12/16/kais-saied-accorde-une-grace-presidentielle-a-1-621-detenus
+    tier: 3
+    lang: fr
+    excerpt: Le président de la République, Kaïs Saïed, a décidé d’accorder une
+      grâce présidentielle à 1 621 détenus, dont 992 bénéficieront d’une
+      libération, selon un communiqué de la présidence de la République publié
+      mardi 15 décembre 2026. Le chef de l’État a également ordonné l’octroi
+      d’une libération conditionnelle au profit de 173 autres détenus. Cette
+      décision intervient à l’occasion de la célébration du 17 décembre,
+      marquant la fête de la Révolution, précise la même source.
+    note: Published 16 December 2026; read in full. Says the Presidency communiqué
+      was published Tuesday 15 December 2026.
+  - id: webdo-grace-presidentielle-revolution-2026-12-16
+    title: "Grâce présidentielle : 992 détenus retrouveront la liberté"
+    publisher: Webdo
+    date: "2026-12-16"
+    url: https://www.webdo.tn/fr/actualite/national/grace-presidentielle-992-detenus-retrouveront-la-liberte/408788/
+    tier: 3
+    lang: fr
+    excerpt: Le président de la République, Kaïs Saïed, a accordé une grâce
+      présidentielle à 1 621 détenus, dont 992 bénéficieront d’une libération, à
+      l’occasion de la célébration de la fête de la Révolution du 17 décembre.
+      La décision a été prise mardi 15 décembre 2026. Le chef de l’État a
+      également ordonné d’accorder la libération conditionnelle à 173 autres
+      détenus.
+    note: Published 16 December 2026 at 06:49, by Wided Belhaj; read in full. Adds a
+      comparison series of earlier pardons and distinguishes presidential pardon
+      (remise totale ou partielle de la peine) from conditional release.
+  - id: realites-grace-presidentielle-revolution-2026-12-16
+    title: "17 décembre: 992 détenus bénéficient d’une grâce présidentielle"
+    publisher: Réalités Magazine
+    date: "2026-12-16"
+    url: https://realites.com.tn/fr/17-decembre-992-detenus-beneficient-dune-grace-presidentielle/
+    tier: 3
+    lang: fr
+    excerpt: À l’occasion de la célébration de la fête de la Révolution du 17
+      décembre, le président de la République, Kaïs Saïed, a décidé d’accorder
+      une grâce spéciale à 1 621 personnes condamnées à des peines de prison.
+      Cette mesure permettra la libération de 992 détenus. La décision a été
+      prise mardi 15 décembre 2026. Par ailleurs, le chef de l’État a donné ses
+      instructions afin que 173 autres détenus bénéficient d’une libération
+      conditionnelle.
+    note: Published 16 December 2026, unsigned (La Rédaction); read in full. Uses
+      "grâce spéciale" and says the decision was taken Tuesday 15 December 2026.
+  - id: assabah-pardon-revolution-2026-12-16
+    title: بمناسبة "عيد الثورة".. عفو خاص عن 1621 محكوما عليهم بالسجن
+    publisher: Assabah News
+    date: "2026-12-16"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1128730-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B9%D9%81%D9%88-%D8%AE%D8%A7%D8%B5-%D8%B9%D9%86-1621-%D9%85%D8%AD%D9%83%D9%88%D9%85%D8%A7/
+    tier: 3
+    lang: ar
+    excerpt: بمناسبة عيد ثورة 17 ديسمبر، أصدر رئيس الجمهوريّة قيس سعيّد، يوم أمس
+      الثلاثاء 15 ديسمبر 2026، عفوا خاصا عن 1621 محكوما عليهم بالسجن. ويُفضى هذا
+      العفو الخاص إلى سراح 992 سجينا منهم. كما أسدى رئيس الدّولة تعليماته بتمتيع
+      173 سجينا إضافيًا بالسّراح الشّرطي.
+    note: Published 16 December 2026 at 07:33, by Assabah News editorial staff; read
+      in full.
+  - id: diwanfm-pardon-revolution-2026-12-16
+    title: رئيس الجمهوريّة يصدر عفوا خاصا عن 1621 محكوما عليهم بالسجن
+    publisher: Diwan FM
+    date: "2026-12-16"
+    url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D9%91%D8%A9-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%B9%D9%81%D9%88%D8%A7-%D8%AE%D8%A7%D8%B5%D8%A7-%D8%B9%D9%86-1621-%D9%85%D8%AD%D9%83%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%8A%D9%87%D9%85-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86
+    tier: 3
+    lang: ar
+    excerpt: أصدر رئيس الجمهورية قيس سعيّد، أمس الثلاثاء 15 ديسمبر 2026، عفواً خاصاً
+      عن 1621 محكوماً عليهم بالسجن، بمناسبة عيد ثورة 17 ديسمبر. وأفادت رئاسة
+      الجمهورية، في بلاغ لها، بأن هذا العفو الخاص يفضي إلى سراح 992 سجيناً من
+      بين المشمولين بالقرار. وأضافت رئاسة الجمهورية أن رئيس الدولة أسدى تعليماته
+      بتمتيع 173 سجيناً إضافياً بالسراح الشرطي.
+    note: Published 16 December 2026 at 07:25; read in full. Attributes the facts to
+      a Presidency communiqué.
+  - id: radionationale-pardon-revolution-2026-12-16
+    title: "بمناسبة عيد الثورة: رئيس الجمهورية يصدر عفوا خاصا عن 1621 محكوما عليهم
+      بالسجن"
+    publisher: Radio Nationale (Radionationale.tn)
+    date: "2026-12-16"
+    url: https://www.radionationale.tn/article/6b223907da2f5e5f98a7f87e/%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%B9%D9%81%D9%88%D8%A7-%D8%AE%D8%A7%D8%B5%D8%A7-%D8%B9%D9%86-1621-%D9%85%D8%AD%D9%83%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%8A%D9%87%D9%85-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86
+    tier: 3
+    lang: ar
+    excerpt: أصدر رئيس الجمهوريّة قيس سعيّد، يوم أمس الثلاثاء 15 ديسمبر 2026،
+      بمناسبة عيد ثورة 17 ديسمبر، عفوا خاصا عن 1621 محكوما عليهم بالسجن يُفضى
+      إلى سراح 992 سجينا منهم. كما أسدى رئيس الدّولة وفق بلاغ صادر عن رئاسة
+      الجمهورية تعليماته بتمتيع 173 سجينا إضافيًا بالسّراح الشّرطي.
+    note: Published 16 December 2026 at 08:06; read in full. Attributes the facts to
+      a Presidency communiqué.
+  - id: kapitalis-bargaoui-release-2026-12-16
+    title: Siwar Bargaoui libérée après deux ans de détention
+    publisher: Kapitalis
+    date: "2026-12-16"
+    url: https://kapitalis.com/tunisie/2026/12/16/siwar-bargaoui-liberee-apres-deux-ans-de-detention/
+    tier: 3
+    lang: fr
+    excerpt: La trésorière du mouvement Azimoun, Siwar Bargaoui, qui s’était portée
+      volontaire pour recueillir les parrainages nécessaires à la candidature
+      d’Ayachi Zammel à l’élection présidentielle du 6 octobre 2024, a été
+      libérée ce mercredi 16 décembre 2026, après plus de deux ans de détention.
+    note: The seed, published 16 December 2026 (11:44Z per the brief), byline I. B.,
+      read in full. Relays a CRLDHT communiqué welcoming the release and
+      renewing solidarity; recalls she was 24 at her first arrest in August
+      2024, was imprisoned then freed under administrative control, rearrested
+      on 27 September while going to the police station for her daily sign-in,
+      and that the Tunis 2 Court of First Instance gave her cumulative 12-year
+      sentences three days later, reduced on appeal. Says Zammel was freed on 23
+      July 2026 and Bargaoui stayed nearly five months longer. Quotes the CRLDHT
+      that she should never have spent a single day in prison and that her
+      conviction and detention were an injustice. Does not say "conditional
+      release" and does not name the pardon.
+  - id: kapitalis-ar-bargaoui-release-2026-12-16
+    title: إطلاق سراح سوار البرقاوي بعد عامين من السجن
+    publisher: Kapitalis (Anbaa Tounes)
+    date: "2026-12-16"
+    url: https://kapitalis.com/anbaa-tounes/2026/12/16/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%b3%d8%b1%d8%a7%d8%ad-%d8%b3%d9%88%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d8%a7%d9%88%d9%8a-%d8%a8%d8%b9%d8%af-%d8%b9%d8%a7%d9%85%d9%8a%d9%86-%d9%85%d9%86-%d8%a7/
+    tier: 3
+    lang: ar
+    excerpt: أُطلق سراح سوار البرقاوي، أمينة مال حركة عازمون، يوم الأربعاء 16 ديسمبر
+      2026، وذلك بعد أكثر من عامين من السجن.
+    note: Arabic companion of the Kapitalis French report, published 16 December
+      2026, read in full. Same publisher and same CRLDHT communiqué, so not an
+      independent witness. Adds that she was 24 at her first arrest in August
+      2024 and calls her "أمينة مال حركة عازمون".
+  - id: crldht-bargaoui-release-2026-12-16
+    title: "Siwar Bargaoui : libérée après plus de deux ans de détention. Mais qui
+      lui rendra ces deux années ?"
+    publisher: CRLDHT
+    date: "2026-12-16"
+    url: https://crldht.com/portraits/siwar-bargaoui/
+    tier: 2
+    lang: fr
+    excerpt: Le CRLDHT accueille avec soulagement la libération de Siwar Bargaoui,
+      après plus de deux ans de détention. ... Pour le CRLDHT, Siwar n’aurait
+      jamais dû passer un seul jour en prison. La grâce présidentielle ne
+      dispense pas l’État tunisien de reconnaître l’injustice commise à son
+      égard et de réparer le préjudice qu’elle a subi.
+    note: "CRLDHT portrait page, French version, read in full on 16 December 2026.
+      The page header shows 27 November 2026 (profile creation), but the
+      communiqué is dated Paris, 16 December 2026; the sheet says \"Libérée le:
+      16 décembre 2026\", \"Situation vérifiée le 15 décembre 2026\", case
+      \"Parrainages de la présidentielle 2024\", profession \"Journaliste ·
+      Responsable politique\", texts invoked \"Loi électorale\". It states she
+      was 24 at her first arrest in August 2024, was imprisoned, freed under
+      administrative control, rearrested on 27 September 2024 while going to the
+      police station for daily sign-in; three days later the Tunis 2 Court of
+      First Instance gave cumulative 12-year sentences, reduced on appeal. Says
+      Zammel was freed on 23 July 2026 and she remained nearly five months
+      longer. Tier 2 as the organisation's own statement; it is the origin of
+      the Kapitalis report, not an independent confirmation of it."
+  - id: alchourouk-bargaoui-release-2026-12-16
+    title: إطلاق سراح سوار البرقاوي
+    publisher: Al Chourouk
+    date: "2026-12-16"
+    url: https://www.alchourouk.com/article/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B3%D8%B1%D8%A7%D8%AD-%D8%B3%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D8%A7%D9%88%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: تم إطلاق سراح سوار البرقاوي بموجب السراح الشرطي. و يذكر ان سوار
+      البرقاوي امينة مال حزب "حركة عازمون" اودعت السجن لشبهات افتعال وتدليس
+      التزكيات الخاصة بالانتخابات الرئاسية للعياشي زمال.
+    note: Published 16 December 2026 at 10:48, by إيمان بن عزيزة, read in full. A
+      short report saying she was released under conditional release (السراح
+      الشرطي), that she is treasurer of "حركة عازمون" (called a party here) and
+      was imprisoned over suspicions of fabricating and falsifying endorsements
+      for Ayachi Zammel's presidential election. Gives no release date, no
+      pardon wording and no figures. Its wording does not derive from the CRLDHT
+      communiqué.
+  - id: jawharafm-bargaoui-release-2026-12-16
+    title: إطلاق سراح سوار البرقاوي في العفو الرئاسي
+    publisher: Jawhara FM
+    date: "2026-12-16"
+    url: https://www.jawharafm.net/ar/article/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B3%D8%B1%D8%A7%D8%AD-%D8%B3%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D8%A7%D9%88%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%81%D9%88-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A/105/303564
+    tier: 3
+    lang: ar
+    excerpt: تم ليلة أمس الثلاثاء، الإفراج عن منسقة الحملة الانتخابية للعياشي زمال،
+      سوار البرقاوي، وذلك في إطار العفو الصادر عن رئيس الجمهورية بمناسبة عيد
+      الثورة.
+    note: Published 16 December 2026 at 11:33, read in full. Calls her campaign
+      coordinator for Ayachi Zammel and places the release on "last night,
+      Tuesday" in the framework of the presidential pardon for Revolution Day.
+      Gives the first-instance sentence as 12 years with immediate execution in
+      nine cases and the Tunis 2 Court of Appeal's 10 January 2025 reduction to
+      four years and seven months. Does not mention conditional release.
+  - id: babnet-bargaoui-release-2026-12-16
+    title: الإفراج عن سوار البرقاوي، منسقة الحملة الانتخابية للعياشي الزمال
+    publisher: Babnet
+    date: "2026-12-16"
+    url: https://www.babnet.net/rttdetail-341680.asp
+    tier: 3
+    lang: ar
+    excerpt: تم ليلة أمس الثلاثاء الإفراج عن سوار البرقاوي، منسقة الحملة الانتخابية
+      الرئاسية للمرشح الرئاسي السابق العياشي الزمال. وجاء الإفراج عنها بمقتضى
+      العفو الصادر عن رئاسة الجمهورية بمناسبة عيد الثورة الموافق لـ 17 ديسمبر
+      الجاري، حيث تقرر تمتيعها بالسراح الشرطي.
+    note: Published Wednesday 16 December 2026 at 11:02 (datePublished 11:02:40
+      +01:00), read at source after decoding the page's legacy encoding. Says
+      the release came "last night, Tuesday" under the pardon issued by the
+      Presidency for Revolution Day (17 December) and that she was granted
+      conditional release (السراح الشرطي). Gives no further detail.
+  - id: businessnews-bargaoui-release-2026-12-16
+    title: Siwar Bargaoui libérée après plus de deux ans de détention
+    publisher: Business News
+    date: "2026-12-16"
+    url: https://businessnews.com.tn/2026/12/16/siwar-bargaoui-liberee-apres-plus-de-deux-ans-de-detention/1434030/
+    tier: 3
+    lang: fr
+    excerpt: La militante Siwar Bargaoui devrait être libérée dans le cadre de la
+      grâce présidentielle annoncée par Kaïs Saïed à l’occasion de la fête de la
+      Révolution du 17 décembre. Le chef de l’État a décidé, le 15 décembre
+      2026, d’accorder une grâce à 1.621 détenus, dont 992 doivent retrouver la
+      liberté. 173 autres détenus doivent bénéficier d’une libération
+      conditionnelle.
+    note: Published 16 December 2026 at 09:39, updated 09:41, by S.F., read in full.
+      Uses the conditional "devrait être libérée". Says she was arrested in
+      September 2024 over suspicions of falsifying electoral endorsements; on 30
+      September 2024 sentenced to 12 years in nine cases with immediate
+      execution; on 10 January 2025 the appeal reduced the sentence to four
+      years and seven months; eight other proceedings remained underway. Says
+      Zammel was released on 23 July 2026 under a previous presidential pardon
+      and links to its 3 December 2026 profile of Bargaoui. Page is marked
+      subscriber-only but the text was visible.
+  - id: espacemanager-bargaoui-release-2026-12-16
+    title: "Grâce présidentielle : Siwar Bargaoui retrouve la liberté après plus de
+      deux ans de détention"
+    publisher: Espace Manager
+    date: "2026-12-16"
+    url: https://espacemanager.com/grace-presidentielle-siwar-bargaoui-retrouve-la-liberte-apres-plus-de-deux-ans-de-detention/
+    tier: 4
+    lang: fr
+    excerpt: La militante Siwar Bargaoui a retrouvé la liberté dans le cadre de la
+      grâce présidentielle accordée par le président de la République, Kaïs
+      Saïed, à l’occasion de la célébration du 17 décembre, fête de la
+      Révolution.
+    note: Published 16 December 2026, unsigned, read in full. Gives the 15 December
+      2026 decision, 1,621 detainees, 992 immediately freed and 173 conditional
+      releases; places Bargaoui's release in that pardon after more than two
+      years and repeats the September 2024 arrest over endorsement falsification
+      suspicions. Does not say whether she is among the 992 or the 173.
+  - id: tunisienumerique-bargaoui-release-2026-12-16
+    title: "Grâce présidentielle du 17 décembre : Siwar Bargaoui devrait retrouver
+      la liberté"
+    publisher: Tunisie Numerique
+    date: "2026-12-16"
+    url: https://www.tunisienumerique.com/grace-presidentielle-du-17-decembre-siwar-bargaoui-devrait-retrouver-la-liberte/
+    tier: 3
+    lang: fr
+    excerpt: La militante Siwar Bargaoui devrait retrouver la liberté après plus de
+      deux ans de détention, dans le cadre de la grâce présidentielle décidée
+      par le président de la République, Kaïs Saïed, à l’occasion de la fête de
+      la Révolution du 17 décembre.
+    note: "Published 16 December 2026 at 10:02 UTC, by Yassine Atoui, read in full.
+      Written before confirmation: says the release is expected under the pardon
+      and that \"sa sortie effective de prison reste toutefois à confirmer\".
+      Repeats the 30 September 2024 sentence of 12 years in nine cases, the 10
+      January 2025 reduction to four years and seven months, and Zammel's
+      release on 23 July 2026."
+  - id: tap-fr-grace-revolution-2026-12-16
+    title: "Fête de la Révolution : Grâce présidentielle en faveur de 1621 détenus"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-16"
+    url: https://www.tap.info.tn/fr/Portail-%C3%A0-la-Une-FR-top/20918386-f%C3%AAte-de-la
+    tier: 2
+    lang: fr
+    excerpt: Le président de la République, Kais Saïed, a accordé, mardi, 15
+      décembre 2026, une grâce présidentielle en faveur de 1621 détenus, dont
+      992 avec libération. Il a également ordonné d'accorder la libération
+      conditionnelle à 173 autres détenus.
+    note: TAP dispatch timestamped 16/12/2026 04:56, dateline Tunis, citing a
+      Presidency of the Republic communiqué and the Revolution Day of 17
+      December. Read through the search result because the direct page fetch
+      returned a transport error. Does not name Bargaoui.
+  - id: nawaat-bargaoui-oubliee-2025-10-27
+    title: Siwar Bargaoui, oubliée en prison
+    publisher: Nawaat
+    date: "2025-10-27"
+    url: https://nawaat.org/2025/10/27/siwar-bargaoui-oubliee-en-prison/
+    tier: 3
+    lang: fr
+    excerpt: Depuis plus d’un an, Siwar Bargaoui attend désespérément, dans une
+      cellule de la prison civile de Manouba, le verdict final dans l’affaire
+      dite de falsification des parrainages du candidat à la présidence Ayachi
+      Zammel. Elle a déjà été condamnée, en appel, à quatre ans et sept mois de
+      prison dans huit affaires, tandis que la justice n’a pas encore statué sur
+      huit autres.
+    note: "Published 27 October 2025, by Najla Ben Salah (translation Moussa
+      Acherchour), read in full. Background: describes her as a 24-year-old
+      graduate of the Institut de presse et des sciences de l'information, a
+      member of Ayachi Zammel's campaign and a volunteer collecting endorsements
+      for the 2024 presidential election; first arrest 19 August 2024 after a 16
+      August summons, release on 30 August under administrative control,
+      rearrest 27 September 2024 while going to sign in, and a 12-year sentence
+      three days later; appeal on 10 January 2025 reduced to four years and
+      seven months. It says eight cases/plaints, while Business News, Jawhara FM
+      and Tunisie Numerique say nine cases at first instance and on appeal.
+      Quotes lawyer Sami Ben Ghazi saying 16 cases in total and sister Yousr
+      Bargaoui alleging ill treatment; those allegations are attributed and not
+      adjudicated here."
+  - id: kapitalis-jaziri-arrest-2026-12-15
+    title: Tunisie | Radio Coran annonce l'arrestation de son patron Saïd Jaziri
+    publisher: Kapitalis
+    date: "2026-12-15"
+    url: https://kapitalis.com/tunisie/2026/12/15/tunisie-radio-coran-annonce-larrestation-de-son-patron-said-jaziri/
+    tier: 3
+    lang: fr
+    excerpt: Selon un communiqué urgent diffusé dans l’après-midi de ce mardi 15
+      décembre 2026 par la station radio Coran, l’ancien député Saïd Jaziri a
+      été interpellé.
+    note: The seed report, published 15 December 2026 (18:50Z), byline "Y. N.", read
+      in full. Adds that the station owner, former Islamist MP Saïd Jaziri,
+      "aurait été arrêté dans le cadre des activités de radio Coran", without
+      further precision, and recalls HAICA's 14 June 2021 appeal win against
+      Jaziri over the radio broadcasting illegally on state frequencies. It
+      gives no charges, place, authority or official confirmation.
+  - id: businessnews-jaziri-arrest-2026-12-15
+    title: Arrestation de Saïd Jaziri
+    publisher: Business News
+    date: "2026-12-15"
+    url: https://businessnews.com.tn/2026/12/15/said-jaziri-arrete-radio-coran-evoque-une-affaire-liee-a-la-station/1433946/
+    tier: 3
+    lang: fr
+    excerpt: Le prédicateur et ancien député Saïd Jaziri aurait été arrêté, mardi 15
+      décembre 2026, selon une alerte publiée par Radio Coran, dont il est le
+      propriétaire. […] Selon les informations dont nous disposons, il aurait
+      été condamné à quatre ans de prison pour des injures et diffamations
+      proférées à l’antenne. Il aurait toutefois pris la fuite juste avant le
+      prononcé du verdict.
+    note: Published 15 December 2026 at 18:44, updated 19:23, by Sarra Hlaoui;
+      subscriber article read in full. Says the station announced the
+      interpellation on its Facebook page for a reason linked to Radio Coran,
+      gives no circumstances, charges or judicial authority, and states that
+      "aucune confirmation officielle n'a été rendue publique". Its four-year
+      sentence claim is attributed only to "les informations dont nous
+      disposons", without court, case number or judgment, and conflicts with the
+      two years and eight months reported by Medina FM from Radio Coran's
+      broadcast. Recaps his 1991 and 1994 convictions, 2007 expulsion from
+      Canada, HAICA actions and the 9 August 2021 garde à vue in the
+      broken-seals case.
+  - id: realites-jaziri-arrest-2026-12-15
+    title: Radio Coran annonce l'arrestation de son propriétaire, Saïd Jaziri
+    publisher: Realites Magazine
+    date: "2026-12-15"
+    url: https://realites.com.tn/fr/radio-coran-annonce-larrestation-de-son-proprietaire-said-jaziri/
+    tier: 3
+    lang: fr
+    excerpt: Le prédicateur et ancien député Saïd Jaziri aurait été arrêté ce mardi
+      15 décembre 2026, selon une alerte publiée par Radio Coran, dont il est le
+      propriétaire. […] À ce stade, aucune source officielle ne confirme les
+      motifs de cette nouvelle arrestation.
+    note: Published 15 December 2026 (metadata 18:52Z), byline WKB, read in full.
+      Says the station announced the interpellation on its Facebook page for a
+      reason linked to the radio, without circumstances or charges, and
+      explicitly states that no official source confirms the grounds. Recalls
+      the 17 March 2021 seizure of broadcasting equipment at Djebel Zaghouan and
+      the 9 August 2021 garde à vue for breaking seals, released the next day.
+  - id: directinfo-jaziri-arrest-2026-12-15
+    title: "Tunisie : arrestation de Saïd Jaziri, fondateur de la radio « Al Quran
+      Al Karim »"
+    publisher: Directinfo
+    date: "2026-12-15"
+    url: https://directinfo.webmanagercenter.com/2026/12/15/tunisie-arrestation-de-said-jaziri-fondateur-de-la-radio-al-quran-al-karim/
+    tier: 3
+    lang: fr
+    excerpt: La radio « Al Quran Al Karim » a annoncé, dans une publication diffusée
+      sur sa page Facebook dans la soirée du mardi 15 décembre 2026,
+      l’arrestation de son fondateur et propriétaire, Saïd Jaziri. […] Les
+      circonstances et les motifs de son arrestation n’ont pas été précisés dans
+      l’annonce de la radio.
+    note: Published 15 December 2026 (metadata 20:22Z), by Rym Maalaoui, read in
+      full. Notes that Jaziri is a former ARP member who sat for Errahma and
+      that the radio's announcement gave neither circumstances nor grounds.
+  - id: assabah-jaziri-arrest-2026-12-15
+    title: ايقاف سعيد الجزيري
+    publisher: Assabah News
+    date: "2026-12-15"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/1128723-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D9%8A/
+    tier: 3
+    lang: ar
+    excerpt: أعلنت الصفحة الرسمية لإذاعة القرآن الكريم في تونس عن إيقاف مؤسسها
+      والمشرف عليها سعيد الجزيري، و أشارت الإذاعة إلى أن عملية الايقاف تتعلق
+      بملف الإذاعة.
+    note: Published Tuesday 15 December 2026 at 22:28, read. Uses the Arabic term
+      "إيقاف", which can mean stopping/suspension or arrest, and says the
+      measure concerns the radio's file. It gives no authority, place, charge or
+      sentence.
+  - id: jawharafm-jaziri-arrest-2026-12-15
+    title: إيقاف صاحب إذاعة "القرآن الكريم" سعيد الجزيري
+    publisher: Jawhara FM
+    date: "2026-12-15"
+    url: https://www.jawharafm.net/ar/article/%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D9%8A/105/303535
+    tier: 3
+    lang: ar
+    excerpt: أعلنت إذاعة "القرآن الكريم" في منشور على فيسبوك مساء اليوم الثلاثاء،
+      أنه تم ايقاف صاحبها ومؤسسها، سعيد الجزيري.
+    note: Published Tuesday 15 December 2026 at 19:11, read. Adds only that Jaziri
+      is a former MP for Errahma. Gives no circumstances or grounds.
+  - id: alchourouk-jaziri-arrest-2026-12-15
+    title: إيقاف سعيد الجزيري
+    publisher: Al Chourouk
+    date: "2026-12-15"
+    url: https://www.alchourouk.com/index.php/article/%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: أعلنت اذاعة القرآن الكريم ظهر اليوم الثلاثاء على صفحتها الرسمية عن
+      "إيقاف الشيخ سعيد الجزيري". ولم يتم بعد تحديد السبب الذي من أجله إيقاف
+      الجزيري.
+    note: Published 15 December 2026 at 19:30, read. Places the station's
+      announcement at midday ("ظهر اليوم الثلاثاء") and says the reason had not
+      yet been established.
+  - id: babnet-jaziri-arrest-2026-12-15
+    title: إيقاف مؤسس إذاعة القرآن الكريم سعيد الجزيري
+    publisher: Babnet
+    date: "2026-12-15"
+    url: https://www.babnet.net/rttdetail-341677.asp
+    tier: 3
+    lang: ar
+    excerpt: أفادت الثلاثاء 15 ديسمبر، الصفحة الرسمية لإذاعة القرآن الكريم، بأنه تم
+      إيقاف مؤسس الإذاعة والمشرف عليها سعيد الجزيري. وأوضحت في منشور لها على
+      الفايسبوك أن هذا الإجراء مرتبط بملف الإذاعة، دون أن تكشف عن الجهة الأمنية
+      أو القضائية التي نفّذت الإيقاف ولا عن تفاصيل التتبع القانوني.
+    note: Published Wednesday 16 December 2026 at 08:17, read. Relays the Tuesday 15
+      December station statement and explicitly notes that it did not reveal the
+      security or judicial authority that carried out the measure or the legal
+      follow-up.
+  - id: medinafm-jaziri-statement-2026-12-15
+    title: إذاعة القرآن الكريم تعلن تعليق بثّها إثر إيقاف مديرها سعيد الجزيري وتكشف
+      تفاصيل الحكم الصادر في حقه
+    publisher: Radio Med / Medina FM
+    date: "2026-12-15"
+    url: https://medinafm.tn/?p=49979
+    tier: 4
+    lang: ar
+    excerpt: أعلنت إذاعة القرآن الكريم تعليق بثّها إلى حين، وذلك من خلال كلمة بثّتها
+      عبر موجاتها، على إثر إيقاف مديرها سعيد الجزيري. […] إيقاف الجزيري تمّ
+      بمطار تونس قرطاج الدولي، أثناء استعداده للسفر إلى البقاع المقدّسة لأداء
+      مناسك العمرة، مشيرة إلى أن ذلك جاء على خلفية ما وصفته السلطات بكونه بثًّا
+      غير قانوني. […] مديرها سعيد الجزيري موجود بسجن المرناقية، وأنه صدر في حقه
+      حكم بالسجن لمدة عامين وثمانية أشهر.
+    note: "Published 15 December 2026 (metadata 22:11Z), read in full. Reports a
+      message broadcast on Radio Coran's airwaves: the station suspends its
+      broadcasts, says Jaziri was stopped at Tunis-Carthage International
+      Airport while preparing to travel for Umrah over what the authorities
+      described as illegal broadcasting, and says he is in Mornaguia prison
+      under a two-year and eight-month prison sentence. The outlet cautions that
+      these are the station's own account and that official clarification of the
+      circumstances and legal follow-up is awaited."
+  - id: jort-119-2026-12-15-fr-pdf
+    title: Journal officiel de la République tunisienne n° 119 du 15 décembre 2026,
+      édition française
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-12-15"
+    url: https://www.pist.tn/jort/2026/2026F/Jo1192026.pdf
+    tier: 1
+    lang: fr
+    excerpt: Décret n° 2026-298 du 10 décembre 2026, portant convocation des
+      électeurs inscrits dans la circonscription électorale locale de secteur «
+      Mosrata », relevant de la délégation d'El Aroussa, gouvernorat de Siliana,
+      aux élections locales partielles.
+    note: "The signed French edition, headed \"TRADUCTION FRANÇAISE POUR
+      INFORMATION\", 169th year, n° 119, Tuesday 6 rajab 1448 - 15 December
+      2026, 54 pages, 77 texts. The PDF carries the digital signature of the
+      Imprimerie Officielle dated 15 December 2026 at 17:57:08 +01:00. Read
+      directly at pages 3012 (decree 298), 3015-3017 (joint order on Takaful
+      sharia supervision committees), 3017-3018 (two 225 kV line
+      authorisations), and 3018-3021 (three mineral research permits). The file
+      is hosted by pist.tn, a Tunisian documentation site, not by the printer;
+      it is the printer's signed PDF, not a retyped copy. The Arabic edition,
+      which is authoritative, was not read directly; jort.tn's Arabic issue page
+      gives 56 pages and 77 texts for the same issue. The issue appeared after
+      the 17:37 Tunis check of 15 December: its PDF signature is 17:57:08 that
+      day."
+  - id: african-manager-tunisie-libye-tourisme-2026-12-16
+    title: "Tunisie-Libye : Partenariat pour le renforcement de la coopération
+      touristique"
+    publisher: African Manager
+    date: "2026-12-16"
+    url: https://africanmanager.com/tunisie-libye-partenariat-pour-le-renforcement-de-la-cooperation-touristique/
+    tier: 3
+    lang: fr
+    excerpt: La Fédération Tunisienne des Agences de Voyages et de Tourisme (FTAV)
+      et l’Union générale libyenne des chambres de tourisme ont scellé un
+      partenariat visant à renforcer la coopération touristique entre la Tunisie
+      et la Libye.
+    note: Published 16 December 2026 (feed timestamp 09:49Z), read in full. Says the
+      FTAV indicated the account, names the signatories and the ONTT
+      director-general present, and lists the stated aims. Gives no signing
+      date, venue, instrument number, term or text. Carries the FTAV statement
+      and names the same axes; no sector statistics.
+  - id: lapresse-ftav-libye-accord-2026-12-16
+    title: "Tourisme : la Tunisie et la Libye signent un accord pour renforcer leur
+      coopération"
+    publisher: La Presse de Tunisie
+    date: "2026-12-16"
+    url: https://www.lapresse.tn/2026/12/16/tourisme-la-tunisie-et-la-libye-signent-un-accord-pour-renforcer-leur-cooperation
+    tier: 3
+    lang: fr
+    excerpt: L’accord a été signé par le président de la FTAV, Mohamed Ali Toumi, et
+      son homologue libyen, Khaled Abdelwahed, selon une publication diffusée
+      sur la page officielle de la Fédération.
+    note: Published 16 December 2026, read in full. Explicitly attributes the
+      signature to a post on the FTAV's official page. Adds that several members
+      of the Libyan union attended the signing ceremony and lists the same axes.
+      No venue, separate signing date or instrument text.
+  - id: webdo-ftav-libye-tourisme-2026-12-16
+    title: "Tourisme : Comment la Tunisie et la Libye veulent développer leurs
+      échanges"
+    publisher: Webdo
+    date: "2026-12-16"
+    url: https://www.webdo.tn/fr/actualite/national/tourisme-comment-la-tunisie-et-la-libye-veulent-developper-leurs-echanges/408804/
+    tier: 3
+    lang: fr
+    excerpt: La Fédération tunisienne des agences de voyages et de tourisme (FTAV)
+      et l’Union générale libyenne des chambres de tourisme ont signé, mercredi
+      16 décembre, un accord destiné à développer les échanges entre les deux
+      marchés.
+    note: Published 16 December 2026 at 11:17, by Mohamed Fethi, read in full. The
+      only outlet read that dates the signature to Wednesday 16 December 2026.
+      Describes the axes in more detail and adds sector context (11-month
+      Tunisian tourism down 4-5 per cent overall; Algerian and Libyan markets
+      down more than 10 per cent) without naming a source for those figures.
+  - id: apa-tunisie-libye-tourisme-2026-12-16
+    title: "Tunisie-Libye : accord pour dynamiser les échanges touristiques"
+    publisher: APA News (Agence de Presse Africaine)
+    date: "2026-12-16"
+    url: https://fr.apanews.net/society/tunisie-libye-accord-pour-dynamiser-les-echanges-touristiques/
+    tier: 3
+    lang: fr
+    excerpt: La Fédération tunisienne des agences de voyages et de tourisme (FTAV)
+      et l’Union générale des chambres de tourisme libyennes ont signé un accord
+      de coopération et de partenariat visant à renforcer les relations
+      touristiques entre la Tunisie et la Libye.
+    note: Published 16 December 2026 at 11:10, APA-Tunis dateline, read in full.
+      Attributes the account to the FTAV, then relays the online outlet Tunisie
+      Numérique. Confirms the signatories and the ONTT director-general's
+      presence; gives no instrument text or venue.
+  - id: african-manager-tunisie-irak-petrole-2026-12-16
+    title: "Tunisie & Irak : on parle pétrole, sans parler barils"
+    publisher: African Manager
+    date: "2026-12-16"
+    url: https://africanmanager.com/tunisie-irak-on-parle-petrole-sans-parler-barils/
+    tier: 3
+    lang: fr
+    excerpt: Tunisiens et Irakiens ont parlé pétrole à Bagdad, les 13 et 14 décembre
+      2026. Investissement commun, exploration et raffinage étaient au menu. Le
+      communiqué de l’ambassade de Tunisie n’annonce aucun accord.
+    note: "Published 16 December 2026 (feed timestamp 09:33Z), read in full. Says
+      the embassy reported the session on Monday 14 December on its Facebook
+      page, names the two delegations and states no accord, volume, amount or
+      calendar. Adds background figures: Iraqi exports back to 3.6 million b/d
+      per the Iraqi oil minister's 26 November statement; Bizerte refinery
+      covering about 30 per cent of Tunisian oil-product needs per the 2027
+      economic budget; BCT governor putting 2025 foreign-currency payments of
+      the refiner and STEG at USD 5.1 billion and a USD 1/bbl rise at about 176
+      million dinars a year. No Embassy page or Iraqi readout retrieved
+      directly."
+  - id: managers-tunisie-irak-petrole-2026-12-15
+    title: "Pétrole irakien: la Tunisie explore de nouvelles pistes de partenariat"
+    publisher: Managers
+    date: "2026-12-15"
+    url: https://managers.tn/2026/12/15/petrole-irakien-la-tunisie-explore-de-nouvelles-pistes-de-partenariat/
+    tier: 3
+    lang: fr
+    excerpt: Les 13 et 14 décembre 2026, une session de travail conjointe s'est
+      tenue au siège du ministère irakien du Pétrole, sous la supervision de
+      Chokri Latif, ambassadeur de Tunisie en Irak.
+    note: Published 15 December 2026, by Wejden Jlassi, read in full. Gives the
+      composition of both delegations, the three axes (exploration and drilling,
+      refining capacity and technology, joint energy projects) and the extension
+      to alternative and renewable energies. Says no formal agreement or
+      deadline was disclosed. Does not explicitly cite the embassy Facebook
+      post.
+  - id: tunigate-tunisie-irak-petrole-2026-12-15
+    title: تونس تبحث مع العراق إمكانية الاستثمار المشترك في قطاع النفط
+    publisher: بوابة تونس (Tunigate)
+    date: "2026-12-15"
+    url: https://tunigate.net/posts/%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1/
+    tier: 3
+    lang: ar
+    excerpt: جاء ذلك خلال إشراف سفير تونس ببغداد، شكري اللطيف يومي 13و 14 ديسمبر
+      الحالي، على جلسة عمل مشتركة بمقر وزارة النفط العراقية.
+    note: Published Tuesday 15 December 2026 at 13:17, by Nizar Rihani, read in
+      full. Explicitly attributes the details to an embassy post ("حسب منشور
+      السفارة"). Names the Tunisian Ministry of Industry, Energy and Mines and
+      the Tunisian refining company STIR, and the Iraqi Oil Ministry and public
+      oil companies; reports talks on energy, oil exploration and refining, and
+      alternative and renewable energies.
+  - id: gap-babnet-complot1-verdict-2026-12-15
+    title: "قضية التآمر على أمن الدولة 1: ثلاثة وعشرين عاما سجنا مع النفاذ العاجل في
+      حق بن تيشة والجندوبي و 11عاما للشعيبي"
+    publisher: Babnet
+    date: "2026-12-15"
+    url: https://www.babnet.net/rttdetail-341667.asp
+    tier: 3
+    lang: ar
+    excerpt: قضت الدائرة الجنائية الخامسة المختصة بالنظر في قضايا الإرهاب بالمحكمة
+      الابتدائية بتونس، ابتدائيا وغيابيا، بالسجن مدة 23 عاما مع النفاذ العاجل في
+      حق كل من نور الدين بن تيشة وكمال الجندوبي، وذلك على ذمة القضية المتعلقة
+      بالتآمر على أمن الدولة 1. كما قضت الدائرة الجنائية المختصة بقضايا الإرهاب
+      بالمحكمة الابتدائية بتونس بسجن القيادي بحركة النهضة رياض الشعيبي مدة 11
+      عاما مع النفاذ العاجل.
+    note: Published Tuesday 15 December 2026 at 21:51 (the earliest report found).
+      Page body served in legacy Arabic encoding; text read through the clean
+      search-index rendering. It says the fifth criminal chamber specialised in
+      terrorism cases at the Tunis Court of First Instance ruled at first
+      instance and in absentia, gave 23 years plus immediate execution to
+      Noureddine Ben Ticha and Kamel Jendoubi, and 11 years plus immediate
+      execution to Ennahdha leader Riadh Chaibi. It recalls that the three had
+      appealed to the Court of Cassation against the indictment chamber's
+      referral decision and that a criminal chamber of the Court of Cassation
+      rejected their appeals and upheld the referral.
+  - id: gap-mosaiquefm-complot1-verdict-2026-12-16
+    title: Kamel Jendoubi et Noureddine Ben Ticha condamnés à 23 ans de prison
+    publisher: Mosaique FM
+    date: "2026-12-16"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1540566/kamel-jendoubi-et-noureddine-ben-ticha-condamnes-a-23-ans-de-prison
+    tier: 3
+    lang: fr
+    excerpt: La Chambre criminelle spécialisée dans l'examen des affaires de
+      terrorisme, près du Tribunal de première instance de Tunis, a condamné
+      Kamel Jendoubi et Noureddine Ben Ticha à 23 ans de prison ferme. De son
+      côté, le dirigeant du mouvement Ennahdha, Riadh Chaïbi, a, lui, écopé de
+      11 ans de prison ferme. Ces condamnations ont été prononcées dans le cadre
+      de l'affaire de "Complot contre la sûreté de l'Etat 1".
+    note: Published Wednesday 16 December 2026 at 11:17; read in full via the AMP
+      page. Gives the court, the three terms and the case name; does not state
+      the ruling date, in absentia status or immediate execution.
+  - id: gap-businessnews-complot1-verdict-2026-12-16
+    title: "Affaire de complot 1 : de lourdes condamnations pour Kamel Jendoubi,
+      Noureddine Ben Ticha et Riadh Chaïbi"
+    publisher: Business News
+    date: "2026-12-16"
+    url: https://businessnews.com.tn/2026/12/16/affaire-de-complot-1-de-lourdes-condamnations-pour-kamel-jendoubi-noureddine-ben-ticha-et-riadh-chaibi/1434052/
+    tier: 3
+    lang: fr
+    excerpt: De nouvelles condamnations sont tombées dans l’affaire dite de «
+      complot contre la sûreté de l’État 1 ». L’ancien président de l’Instance
+      supérieure indépendante pour les élections (Isie), Kamel Jendoubi, et
+      l’ancien conseiller à la présidence de la République, Noureddine Ben
+      Ticha, ont écopé de 23 ans de prison chacun, tandis que le dirigeant du
+      mouvement Ennahdha, Riadh Chaïbi, a été condamné à onze ans de prison.
+      Selon des informations rapportées mercredi 16 décembre 2026, la cinquième
+      chambre criminelle spécialisée dans les affaires de terrorisme près le
+      Tribunal de première instance de Tunis a prononcé ces condamnations en
+      première instance, par contumace pour les deux premiers. Les trois peines
+      sont assorties de l’exécution immédiate.
+    note: Published Wednesday 16 December 2026 at 11:55, by Imen Nouira; subscriber
+      article read in full. Says "informations rapportées mercredi 16 décembre
+      2026"; does not explicitly date the ruling. Reports the fifth terrorism
+      chamber at the Tunis Court of First Instance, first instance, in absentia
+      for Jendoubi and Ben Ticha, immediate execution for all three. Recaps the
+      February 2023 arrests, 14 months of investigation, the main trial opening
+      4 March 2025, the 19 April 2025 first-instance sentences of four to 66
+      years, the 27 November 2025 appeal sentences up to 45 years with three
+      acquittals, and the Court of Cassation rejection of the appeals against
+      those judgments which it dates 3 September 2026.
+  - id: gap-webdo-complot1-verdict-2026-12-16
+    title: "Complot contre l’État 1 : 23 ans de prison pour Kamel Jendoubi et
+      Noureddine Ben Ticha"
+    publisher: Webdo
+    date: "2026-12-16"
+    url: https://www.webdo.tn/fr/actualite/national/complot-contre-letat-1-23-ans-de-prison-pour-kamel-jendoubi-et-noureddine-ben-ticha/408810/
+    tier: 3
+    lang: fr
+    excerpt: La chambre criminelle spécialisée dans les affaires de terrorisme a
+      condamné Kamel Jendoubi et Noureddine Ben Ticha à 23 ans de prison chacun,
+      et Riadh Chaibi à 11 ans. Ces décisions, assorties de l’exécution
+      immédiate, concernent les trois prévenus dont le jugement avait été
+      dissocié du procès principal.
+    note: Published Wednesday 16 December 2026 at 11:58, by Mohamed Fethi; read in
+      full. Says the decisions were rendered Tuesday 15 December according to
+      Mosaique FM; the convictions of Jendoubi and Ben Ticha were by default;
+      all three decisions are first instance. Says their cases were severed from
+      the main trial examined in April 2025 and dates the Court of Cassation
+      rejection of their appeals to 4 September 2026 (Business News gives 3
+      September 2026).
+  - id: gap-directinfo-complot1-verdict-2026-12-16
+    title: "Tunisie : de lourdes peines de prison prononcées dans l’affaire du «
+      Complot 1 »"
+    publisher: Directinfo (Webmanagercenter)
+    date: "2026-12-16"
+    url: https://directinfo.webmanagercenter.com/2026/12/16/tunisie-de-lourdes-peines-de-prison-prononcees-dans-laffaire-du-complot-1/
+    tier: 3
+    lang: fr
+    excerpt: La Chambre criminelle spécialisée dans les affaires de terrorisme,
+      relevant du Tribunal de première instance de Tunis, a condamné Kamel
+      Jendoubi et Noureddine Ben Ticha à 23 ans de prison ferme chacun. Pour sa
+      part, le dirigeant du mouvement Ennahdha, Riadh Chaïbi, a été condamné à
+      11 ans de prison ferme. Ces verdicts ont été rendus dans le cadre de
+      l’affaire dite du « Complot contre la sûreté de l’État 1 ».
+    note: Published 16 December 2026, read in full. Short brief confirming the same
+      court and three terms; gives no ruling date, in absentia status or
+      immediate execution detail.
+  - id: gap-kapitalis-ar-intersection-bsaies-2026-12-15
+    title: تقاطع تنشر تفاصيل محاكمة الأستاذة مصدق و الصحفي بسيس
+    publisher: Kapitalis / Anbaa Tounes
+    date: "2026-12-15"
+    url: https://kapitalis.com/anbaa-tounes/2026/12/15/%d8%aa%d9%82%d8%a7%d8%b7%d8%b9-%d8%aa%d9%86%d8%b4%d8%b1-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b3%d8%aa%d8%a7%d8%b0%d8%a9-%d9%85%d8%b5%d8%af/
+    tier: 3
+    lang: ar
+    excerpt: تُعقد اليوم الثلاثاء 15 ديسمبر 2026، أمام محكمة الاستئناف بتونس، الجلسة
+      الثانية في الطور الاستئنافي من القضية المرفوعة ضدّ المحامية دليلة مصدّق بن
+      مبارك والإعلامي برهان بسيّس، وذلك إثر تأجيل الجلسة الاستئنافية الأولى التي
+      كانت مقرّرة يوم الجمعة 4 ديسمبر 2026. وتعود القضية إلى حلقة تلفزية بثّتها
+      قناة « حنبعل » منذ قرابة ثلاث سنوات، استضاف فيها الإعلامي برهان بسيّس
+      الأستاذة دليلة مصدّق بن مبارك، وتناولت الملف المعروف إعلاميا بـ«قضية
+      التآمر على أمن الدولة»، الذي صدر في شأنه قرار قضائي بمنع التداول الإعلامي.
+      وقد قضت الدائرة الجنائية بالمحكمة الابتدائية بتونس، يوم الجمعة 23 جانفي
+      2026، بسجن المتّهمَين مدة 15 يومًا مع خطية مالية، على خلفية التصريحات
+      الواردة في تلك الحلقة. ويُذكر أنّ الإعلامي برهان بسيّس مودَع بالسجن منذ 11
+      ماي 2024 في قضايا أخرى.
+    note: Published Tuesday 15 December 2026; read in full. Relays an Association
+      Intersection for Rights and Freedoms statement. Fixes the second appeal
+      hearing at the Tunis Court of Appeal for Tuesday 15 December 2026 after
+      the first appeal hearing of Friday 4 December was postponed; describes the
+      case as arising from a Hannibal TV interview about the state-security
+      conspiracy case subject to a judicial ban on media discussion; gives the
+      23 January 2026 first-instance sentence of 15 days plus a fine for each;
+      says Bsaies has been detained since 11 May 2024 in other cases. The
+      association's fair-trial criticism and calls to drop the prosecutions are
+      attributed advocacy, not court findings.
+  - id: gap-annaharnews-bsaies-adjournment-2026-12-16
+    title: تأجيل قضية برهان بسيس ودليلة مصدق استئنافيا إلى 29 ديسمبر
+    publisher: Annahar News
+    date: "2026-12-16"
+    url: https://annaharnews.net/bsaies-mosadak-appeal-postponed-dec-29
+    tier: 3
+    lang: ar
+    excerpt: قررت الدائرة الجنائية بمحكمة الاستئناف بتونس تأجيل النظر في القضية
+      المرفوعة ضد الإعلامي برهان بسيس والمحامية دليلة مصدق إلى جلسة يوم 29
+      ديسمبر الجاري. وكانت الدائرة الجنائية بالمحكمة الابتدائية بتونس قد أصدرت،
+      في 23 جانفي الماضي، حكما يقضي بسجن كل من برهان بسيس ودليلة مصدق مدة 15
+      يوما، مع تسليط خطية مالية على كل واحد منهما. وتتصل القضية بتصريحات تلفزية
+      أدلى بها المعنيان على إحدى القنوات الخاصة حول قضية التآمر على أمن الدولة
+      1، وذلك على معنى المرسوم عدد 54.
+    note: Published Wednesday 16 December 2026, by the editorial staff; read in
+      full. Reports the criminal chamber of the Tunis Court of Appeal postponed
+      the case to 29 December and recalls the 23 January first-instance sentence
+      (15 days plus a fine for each) over televised remarks about the
+      state-security conspiracy 1 case under Decree 54.
+  - id: gap-babnet-bsaies-adjournment-2026-12-16
+    title: تأخير قضية برهان بسيس ودليلة مصدق إلى يوم 29 ديسمبر
+    publisher: Babnet
+    date: "2026-12-16"
+    url: https://www.babnet.net/rttdetail-341674.asp
+    tier: 3
+    lang: ar
+    excerpt: قررت الدائرة الجنائية لدى محكمة الاستئناف بتونس تأخير النظر في القضية
+      المرفوعة ضد الإعلامي برهان بسيس والمحامية دليلة مصدق إلى جلسة يوم 29
+      ديسمبر الجاري.
+    note: Published Wednesday 16 December 2026; read through the search-index
+      rendering of the legacy-encoded page. Confirms the postponement to 29
+      December and recalls the 23 January first-instance 15-day sentence plus
+      fine.
+events:
+  - id: ev-saied-revolution-pardon-2026-12-15
+    date: "2026-12-15"
+    title_en: Saïed grants special pardon to 1,621 prisoners on Revolution Day
+    title_fr: Saïed accorde une grâce spéciale à 1 621 détenus à l'occasion de la
+      fête de la Révolution
+    title_ar: قيس سعيد يصدر عفوا خاصا عن 1621 محكوما عليهم بالسجن بمناسبة عيد ثورة
+      17 ديسمبر
+    category: political
+    subcategory: pardon
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+    causes: []
+    consequences: []
+    summary: On Tuesday 15 December 2026, according to a Presidency of the Republic
+      communiqué, President Kaïs Saïed granted a special pardon (grâce
+      présidentielle / grâce spéciale; عفو خاص) to 1,621 people sentenced to
+      prison on the occasion of Revolution Day on 17 December (fête de la
+      Révolution; عيد ثورة 17 ديسمبر), of whom 992 are to be released, and
+      ordered that 173 other detainees benefit from conditional release
+      (libération conditionnelle; سراح شرطي). La Presse de Tunisie says the
+      communiqué was published on Tuesday 15 December 2026; Webdo, Réalités,
+      Assabah News, Diwan FM and Radio Nationale also date the decision to
+      Tuesday 15 December, with publication on 16 December. No report read gives
+      a decree or order number, names a beneficiary or gives a breakdown by
+      offence; no report read states whether political detainees are included or
+      excluded.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: Presidency of the Republic communiqué of Tuesday 15 December
+      2026, as relayed by La Presse de Tunisie, Webdo and Réalités Magazine (16
+      December 2026), and by Assabah News, Diwan FM and Radio Nationale
+      (Radionationale.tn) (16 December 2026).
+    reasoning: 'Grade B, not A: six credible outlets in French and Arabic carry the
+      same figures and occasion on 16 December 2026, all attributing them to a
+      Presidency of the Republic communiqué of Tuesday 15 December 2026, but the
+      communiqué itself was not retrieved (presidence.tn and presidence.gov.tn
+      did not resolve) and they relay one official origin rather than
+      independent witnesses. La Presse says the communiqué was published Tuesday
+      15 December; Webdo, Réalités, Assabah News, Diwan FM and Radio Nationale
+      say the decision was taken Tuesday 15 December ("أمس الثلاثاء"), and the
+      reports were published on 16 December. The record uses 2026-12-15 for the
+      decision. The act is reported as a special presidential pardon (grâce
+      spéciale / عفو خاص), with a separate instruction for conditional release
+      covering 173 other detainees; Webdo explains that presidential pardon may
+      remit all or part of a sentence while conditional release is a distinct
+      mechanism. No source read gives a decree or order number, JORT reference
+      or publication date for the act. The jort.tn index of issue 119 of 15
+      December 2026 (56 pages, 77 texts) lists only decree 298 of 10 December
+      2026 under the Presidency; no issue 120 was indexed at research time.
+      Categories of beneficiaries are stated only as persons sentenced to prison
+      (محكومين بالسجن / personnes condamnées à des peines de prison); no outlet
+      names any beneficiary or gives an offence breakdown, and none states
+      whether political detainees are included or excluded. A same-day call by
+      seven opposition parties for the release of political detainees and a
+      civil initiative of 11 December for a general amnesty are separate
+      statements (see notes), not evidence about this measure. Not a duplicate:
+      the only canonical pardon event is ev-saied-evacuation-pardon-2026-10-13
+      (13 October 2026, Evacuation Day); no canonical record mentions the 17
+      December 2026 pardon or these figures.'
+    falsifiable_by: The Presidency communiqué, a JORT text of the pardon (decree or
+      order number and publication date), the Directorate-General of Prisons'
+      release figures or an official list of beneficiaries would confirm or
+      correct the counts (1,621 pardoned, 992 released, 173 conditionally
+      released), the instrument, the decision date and the beneficiaries'
+      categories, and would settle whether political detainees are included.
+    sources:
+      - lapresse-saied-revolution-pardon-2026-12-16
+      - webdo-grace-presidentielle-revolution-2026-12-16
+      - realites-grace-presidentielle-revolution-2026-12-16
+      - assabah-pardon-revolution-2026-12-16
+      - diwanfm-pardon-revolution-2026-12-16
+      - radionationale-pardon-revolution-2026-12-16
+  - id: ev-siwar-bargaoui-release-2026-12-16
+    date: "2026-12-16"
+    title_en: Siwar Bargaoui released after more than two years in detention under
+      the December 2026 presidential pardon
+    title_fr: Siwar Bargaoui libérée après plus de deux ans de détention dans le
+      cadre de la grâce présidentielle de décembre 2026
+    title_ar: إطلاق سراح سوار البرقاوي بعد أكثر من عامين من السجن في إطار العفو
+      الرئاسي لشهر ديسمبر 2026
+    category: legal
+    subcategory: pardon-release
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+    causes: []
+    consequences: []
+    summary: >-
+      Siwar Bargaoui, treasurer of the Azimoun movement and a member of Ayachi
+      Zammel's campaign for the 2024 Tunisian presidential election - where she
+      volunteered to collect the endorsements (parrainages) required for
+      Zammel's candidacy - was released on Wednesday 16 December 2026 after more
+      than two years in detention, as the CRLDHT, Kapitalis, Al Chourouk, Espace
+      Manager, Business News and other outlets report. The CRLDHT describes her
+      as a journalist and political official; Nawaat describes her as a
+      24-year-old graduate of the Institut de presse et des sciences de
+      l'information at her first arrest in August 2024. She was first arrested
+      on 19 August 2024 (Nawaat) over suspicions of falsifying electoral
+      endorsements, released on 30 August 2024 under administrative control, and
+      rearrested on 27 September 2024 as she went to the police station for her
+      daily sign-in (CRLDHT, Nawaat). On 30 September 2024 the Tunis 2 Court of
+      First Instance sentenced her to cumulative 12-year prison terms with
+      immediate execution in nine cases (Business News, Jawhara FM, Tunisie
+      Numerique; Nawaat reported eight), and on 10 January 2025 the Tunis 2
+      Court of Appeal reduced the sentence to four years and seven months in the
+      same cases; eight further proceedings remained pending (Business News,
+      Tunisie Numerique).
+
+      The release came within the special presidential pardon granted by
+      President Kaïs Saïed on 15 December 2026 for Revolution Day (17 December).
+      The Presidency of the Republic communiqué, relayed by TAP and Diwan FM,
+      says the pardon covers 1,621 prisoners, leads to the release of 992 of
+      them, and orders conditional release for 173 additional prisoners; the
+      communiqué does not name Bargaoui. CRLDHT and Kapitalis date her release
+      to Wednesday 16 December, while Babnet and Jawhara FM, publishing on 16
+      December, say she was released "last night, Tuesday". Al Chourouk says she
+      was released under conditional release (السراح الشرطي); Babnet says the
+      pardon granted her conditional release; Jawhara FM places the release
+      within the presidential pardon without specifying the category. Business
+      News (09:39) and Tunisie Numerique (10:02) first reported that she should
+      be released and that her effective exit remained to be confirmed, while
+      Espace Manager reported she had regained her liberty.
+
+      Kapitalis relays a CRLDHT communiqué dated Paris, 16 December 2026, which
+      welcomes the release, says she should never have spent a single day in
+      prison, calls her conviction and imprisonment an injustice, recalls that
+      Zammel was freed on 23 July 2026 under an earlier pardon while she
+      remained detained nearly five months longer, and says the presidential
+      pardon does not relieve the Tunisian state of recognising the injustice
+      and repairing the harm. No source read names another individual
+      beneficiary of the same pardon. Bargaoui has no person record in
+      data/people.yaml and is not listed in `actors`; `institutions` records the
+      Presidency as the grantor of the pardon.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: CRLDHT communiqué of 16 December 2026, relayed by Kapitalis
+      (French and Arabic), for the release, its date, her role and the CRLDHT's
+      characterisation; Al Chourouk for the release under conditional release;
+      Jawhara FM and Babnet for the release on "last night, Tuesday" under the
+      Revolution Day pardon and, in Babnet, conditional release; Business News,
+      Espace Manager and Tunisie Numerique for the release, the pardon figures
+      and the case history; TAP and Diwan FM relaying the Presidency of the
+      Republic communiqué of 15 December 2026 for the pardon, 1,621 prisoners,
+      992 releases and 173 conditional releases; Nawaat for the background (age,
+      IPSI diploma, arrest and detention dates, Manouba civil prison).
+    reasoning: "Graded B because the release is carried by several separately
+      written outlets beyond the CRLDHT communiqué: Al Chourouk's short report
+      on conditional release, Jawhara FM and Babnet dating it to Tuesday night
+      under the Revolution Day pardon, Business News and Tunisie Numerique
+      reporting the expected release under the pardon, and Espace Manager
+      reporting it as done. The pardon itself is Tier 2: TAP relays the
+      Presidency of the Republic communiqué of 15 December 2026 and Diwan FM
+      carries the same communiqué in Arabic. It is not A because no official
+      document, JORT text, court record or prison administration release list
+      naming Bargaoui was found; the Presidency communiqué gives aggregate
+      figures only. The date is set to 16 December 2026 as given by the CRLDHT
+      sheet and Kapitalis and reported by Espace Manager and Al Chourouk, with
+      the \"last night, Tuesday\" wording of Jawhara FM and Babnet noted rather
+      than resolved. The source accounts differ on whether her release is one of
+      the 992 releases or one of the 173 conditional releases, and on whether
+      she was convicted in eight cases (Nawaat) or nine (Business News, Jawhara
+      FM, Tunisie Numerique); both points are kept as open disputes and not
+      adjudicated. It is not a duplicate: no canonical event in data/events.yaml
+      mentions Bargaoui, Zammel's 2024 campaign prosecutions or the December
+      2026 Revolution Day pardon. Bargaoui has no canonical person id and is
+      therefore named in prose only; kais-saied is listed as actor because he
+      granted the pardon and presidency as the granting institution."
+    falsifiable_by: The JORT text or full text of the December 2026 pardon, a list
+      of named beneficiaries from the Presidency or the Directorate-General of
+      Prisons, or a prison release record would settle whether Bargaoui was
+      among the 992 releases or the 173 conditional releases, the exact release
+      time and the case count. A CRLDHT correction, a court judgment or a TAP
+      report naming her would confirm or correct the record; a source showing
+      she remained detained or that the release was for another reason would
+      falsify it.
+    disputes:
+      - claim: Whether Siwar Bargaoui was released on the night of 15 December 2026 or
+          during Wednesday 16 December 2026.
+        held_by: CRLDHT and Kapitalis date the release to Wednesday 16 December 2026;
+          Jawhara FM and Babnet, publishing on 16 December, say she was released
+          "last night, Tuesday".
+        source: crldht-bargaoui-release-2026-12-16
+        assessment: The record uses 16 December 2026, the date given by CRLDHT and
+          Kapitalis and the publication date of the other reports. "Last night,
+          Tuesday" may refer to the night of 15 to 16 December; a prison release
+          record or the pardon document would settle the time.
+        status: open
+      - claim: Whether her release under the Revolution Day pardon is one of the 992
+          releases or one of the 173 conditional releases.
+        held_by: Al Chourouk and Babnet say conditional release (السراح الشرطي);
+          Business News, Kapitalis, CRLDHT, Jawhara FM and Espace Manager place
+          the release under the presidential pardon without specifying the
+          category; the Presidency communiqué does not name her.
+        source: babnet-bargaoui-release-2026-12-16
+        assessment: Open. The record says she was released under the presidential pardon
+          and notes that two Arabic outlets specify conditional release. The
+          pardon text or a prison record would settle it.
+        status: open
+    sources:
+      - kapitalis-bargaoui-release-2026-12-16
+      - kapitalis-ar-bargaoui-release-2026-12-16
+      - crldht-bargaoui-release-2026-12-16
+      - alchourouk-bargaoui-release-2026-12-16
+      - jawharafm-bargaoui-release-2026-12-16
+      - babnet-bargaoui-release-2026-12-16
+      - businessnews-bargaoui-release-2026-12-16
+      - espacemanager-bargaoui-release-2026-12-16
+      - tunisienumerique-bargaoui-release-2026-12-16
+      - tap-fr-grace-revolution-2026-12-16
+      - diwanfm-pardon-revolution-2026-12-16
+      - nawaat-bargaoui-oubliee-2025-10-27
+  - id: ev-jaziri-arrest-2026-12-15
+    date: "2026-12-15"
+    title_en: Radio Coran announces Saïd Jaziri's arrest over station file; station
+      broadcast claims Mornaguia detention and 2y8m sentence
+    title_fr: Radio Coran annonce l'arrestation de Saïd Jaziri dans l'affaire de la
+      station ; la radio évoque une détention à la Mornaguia et une peine de
+      deux ans et huit mois
+    title_ar: إذاعة القرآن الكريم تعلن إيقاف سعيد الجزيري على خلفية ملف الإذاعة
+      وتتحدث عن احتجازه بسجن المرناقية وحكم بعامين وثمانية أشهر
+    category: legal
+    subcategory: press-detention
+    location: []
+    actors:
+      - said-jaziri
+    institutions:
+      - judiciary
+      - haica
+    causes: []
+    consequences: []
+    summary: >-
+      On Tuesday 15 December 2026 the Tunisian radio station Radio Coran (Al
+      Quran Al Karim / إذاعة القرآن الكريم) announced in an urgent communique on
+      its official Facebook page, and in an afternoon statement relayed by
+      Arabic and French outlets, that its founder, owner and director Saïd
+      Jaziri, a preacher, former Errahma MP and party leader, had been "stopped"
+      (إيقاف; rendered "arrêté" or "interpellé" in French) in connection with
+      the station's file ("لأجل إذاعة القرآن الكريم" / "dans le cadre des
+      activités de radio Coran"). The announcement gave no circumstances, place,
+      authority, charges, case number or sentence, and did not name a judicial
+      or security body. Kapitalis, Business News, Realites Magazine and
+      Directinfo reported the announcement in French; Assabah News, Jawhara FM,
+      Al Chourouk and Babnet carried it in Arabic, several noting that the
+      authority and legal follow-up were not revealed and that "إيقاف" is also
+      the word for suspension. Business News and Realites wrote that no official
+      confirmation had been made public. Kapitalis recalled, as background,
+      HAICA's 14 June 2021 appeal win against Jaziri over Radio Coran's illegal
+      broadcasting on state frequencies.
+
+      Later on 15 December, Radio Med / Medina FM (22:11) reported a message
+      broadcast on Radio Coran's own airwaves announcing the suspension of its
+      broadcasts and stating that Jaziri was stopped at Tunis-Carthage
+      International Airport while preparing to travel for Umrah, over what the
+      authorities described as illegal broadcasting; the same station message
+      said he was in Mornaguia prison (سجن المرناقية) and had received a prison
+      sentence of two years and eight months. That account is Radio Coran's own
+      and Medina FM noted that official clarification was still awaited. No
+      judicial or prison record, judgment text, case number, arrest warrant or
+      prosecutor's statement was found. Business News, citing only "the
+      information we have", separately claimed that he had been sentenced to
+      four years for insults and defamation on air and had fled just before the
+      verdict was pronounced; that claim is unsourced, conflicts with the
+      two-year-eight-month sentence reported from the station's broadcast, and
+      no other outlet read carries it. The place, authority, exact charge and
+      sentence thus remain unestablished, and whether Jaziri remains detained
+      rests on the station's account of his detention in Mornaguia. This is
+      distinct from his August 2021 garde à vue in the HAICA broken-seals case,
+      released the next day, and from his 2023 electoral-offence fine.
+    confidence: C
+    verification: needs-primary-source
+    attributed_to: Radio Coran's official Facebook statement and on-air message of
+      15 December 2026, relayed by Kapitalis, Business News, Realites Magazine,
+      Directinfo, Assabah News, Jawhara FM, Al Chourouk and Babnet (announcement
+      of the "إيقاف"/arrest over the station's file); Radio Coran's broadcast
+      message as reported by Radio Med / Medina FM for the Tunis-Carthage
+      airport account, the suspension of broadcasts, Mornaguia prison and the
+      two-year-eight-month sentence; Business News, "selon les informations dont
+      nous disposons", for the conflicting four-year sentence and alleged flight
+      before verdict; Kapitalis for the recalled 14 June 2021 HAICA appeal win.
+    reasoning: "Graded C because every report of the arrest on 15 December 2026
+      descends from one self-interested origin: Radio Coran's own statement
+      about its owner and director. Multiple mastheads relaying the same
+      communique are not independent witnesses, and Business News and Realites
+      expressly say no official confirmation or grounds had been published. The
+      station's more detailed account, carried by Medina FM, is also the
+      station's own version; no court, prosecutor, interior ministry or prison
+      administration statement, judgment text, warrant or case number was found,
+      so the record cannot be B or A. The claim is not D: the announcement is
+      published and consistently relayed, and the station's message was
+      broadcast on air. The date 15 December 2026 is consistent across all
+      outlets, though they differ on whether the communique came at
+      midday/afternoon (Kapitalis, Al Chourouk, news.tn) or in the evening
+      (Babnet, Directinfo). Only Radio Coran's broadcast via Medina FM places
+      the measure at Tunis-Carthage airport and Jaziri in Mornaguia under a
+      two-year-eight-month sentence; Business News alone, on unsourced
+      information, says four years for insults and defamation and a flight
+      before verdict. Facebook and Instagram posts circulating on 15 December,
+      with no retrievable outlet article, attributed the measure to an order of
+      the public prosecutor at the Zaghouan Court of First Instance executed by
+      the National Guard judicial research brigade; that attribution is not
+      carried as fact here. The Arabic word \"إيقاف\" is ambiguous between
+      stopping/suspension and arrest, which French outlets resolved as arrest.
+      The event is not a duplicate: data/events.yaml has no record of Jaziri or
+      Radio Coran, and the 2021 HAICA ruling and 2021 garde à vue are background
+      context, not this event. The actor said-jaziri exists in data/people.yaml;
+      judiciary and haica exist in data/institutions.yaml. Radio Coran has no
+      canonical institution id and is named in prose only. Location is left
+      empty because the place of arrest is not officially confirmed."
+    falsifiable_by: A judgment, arrest warrant, prosecutor's communique, court or
+      prison record, or TAP judicial report would settle the date, place,
+      ordering authority, legal basis, sentence and detention facility; in
+      particular whether Jaziri was stopped at Tunis-Carthage airport or
+      elsewhere, whether the case is execution of a sentence or a new
+      prosecution over unlicensed broadcasting, whether the sentence is two
+      years and eight months (Radio Coran via Medina FM) or four years for
+      insults and defamation (Business News), and whether he is in Mornaguia and
+      still detained. A correction by Radio Coran, an official denial, or a
+      statement from the Zaghouan court or the interior or justice ministry
+      would change the record.
+    disputes:
+      - claim: Jaziri was stopped at Tunis-Carthage International Airport while
+          preparing to travel for Umrah, and is held in Mornaguia prison under a
+          two-year and eight-month prison sentence over illegal broadcasting.
+        held_by: Radio Coran broadcast message, as reported by Radio Med / Medina FM
+        source: medinafm-jaziri-statement-2026-12-15
+        assessment: Station's own account, with no judgment text, case number, court or
+          prison record retrieved; Medina FM notes official clarification was
+          still awaited. Conflicts with Business News's four-year claim.
+        status: open
+      - claim: Jaziri had been sentenced to four years in prison for insults and
+          defamation broadcast on air and had fled just before the verdict was
+          pronounced.
+        held_by: Business News, citing "les informations dont nous disposons"
+        source: businessnews-jaziri-arrest-2026-12-15
+        assessment: Single-outlet claim not attributed to a court document or judicial
+          source, not reproduced by any other outlet read, and in tension with
+          the two-year-eight-month sentence and Mornaguia account relayed by
+          Medina FM.
+        status: open
+    sources:
+      - kapitalis-jaziri-arrest-2026-12-15
+      - businessnews-jaziri-arrest-2026-12-15
+      - realites-jaziri-arrest-2026-12-15
+      - directinfo-jaziri-arrest-2026-12-15
+      - assabah-jaziri-arrest-2026-12-15
+      - jawharafm-jaziri-arrest-2026-12-15
+      - alchourouk-jaziri-arrest-2026-12-15
+      - babnet-jaziri-arrest-2026-12-15
+      - medinafm-jaziri-statement-2026-12-15
+  - id: ev-jort-119-mosrata-partial-local-election-2026-12-10
+    date: "2026-12-10"
+    title_en: JORT 119 publishes decree 2026-298 convoking Mosrata voters to a
+      partial local election on 28 March 2027
+    title_fr: Le JORT n° 119 publie le décret n° 2026-298 convoquant les électeurs
+      de Mosrata à une élection locale partielle le 28 mars 2027
+    category: political
+    subcategory: local-elections
+    location:
+      - gov-siliana
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+      - isie
+    causes: []
+    consequences: []
+    summary: Decree n° 2026-298 of 10 December 2026, published in JORT n° 119 of 15
+      December 2026 at page 3012, convokes the registered voters of the local
+      electoral district of sector « Mosrata », in the delegation of El Aroussa,
+      Siliana governorate, to partial local elections to elect their
+      representative to the local council of El Aroussa on Sunday 28 March 2027
+      from 08:00 to 18:00. The decree recites ISIE decision n° 2026-15 of 20
+      November 2026 proclaiming the final results of the vote on the revocation
+      of the mandate of a member of the local council of El Aroussa from the
+      Mosrata district, and the opinion of ISIE. It is signed at Tunis on 10
+      December 2026 by President Kaïs Saïed. The decree gives no reason beyond
+      those recitals. This is the only presidential decree in issue 119; the
+      issue contains no pardon decree.
+    confidence: A
+    basis: documented
+    reasoning: The instrument, its number, date, signatory, electoral district, poll
+      date and recitals are read directly from the signed gazette PDF, page
+      3012, so the grade is A. The French edition is labelled a translation for
+      information and the Arabic edition, which is authoritative, was not read
+      directly; a discrepancy between the two would correct the record. The
+      record does not infer the identity of the revoked local councillor, who is
+      not named in the decree, and does not assert a reason for the revocation
+      beyond the recital of ISIE decision 2026-15. Both cited institutions and
+      the actor exist in canonical data. No canonical event records the Mosrata
+      convocation or decree 2026-298; the earlier JORT 91 step (decree 2026-219
+      on the revocation vote) was a source note, not an event record.
+    falsifiable_by: The Arabic edition of JORT n° 119, page 3012 or its
+      corresponding Arabic page, and ISIE decision n° 2026-15 of 20 November
+      2026 would confirm or correct the district, the delegation, the poll date,
+      the voting hours and the recourse to a partial election. An ISIE or
+      Interior Ministry notice postponing, cancelling or rescheduling the 28
+      March 2027 vote would correct the record, as would a decree or gazette
+      correction giving a different date or district.
+    sources:
+      - jort-119-2026-12-15-fr-pdf
+  - id: ev-jort-119-pv-grid-lines-2026-12-15
+    date: "2026-12-15"
+    title_en: Government chief authorises two 225 kV lines for the Menzel Habib and
+      Elkhobna photovoltaic plants
+    title_fr: La Cheffe du Gouvernement autorise deux lignes de 225 kV pour les
+      centrales photovoltaïques de Menzel Habib et d'Elkhobna
+    category: economic
+    subcategory: energy
+    location:
+      - gov-gabes
+      - gov-sidi-bouzid
+    actors:
+      - sara-zaafarani
+    institutions:
+      - head-of-government
+      - steg
+    causes: []
+    consequences: []
+    summary: Two unnumbered arrêtés of the Cheffe du Gouvernement dated 15 December
+      2026, published in JORT n° 119 at pages 3017 and 3018, authorise the
+      construction and operation of two 225 kV overhead electricity lines. The
+      first links the existing « Bouchemma-Mdhila » line to the Menzel Habib
+      photovoltaic production plant in Gabès governorate; it cites the Gabès
+      governor's posting and non-opposition certificate dated 22 April 2026. The
+      second links the Meknassi transformer substation to the Elkhobna
+      photovoltaic production plant in Sidi Bouzid governorate; it cites the
+      Sidi Bouzid governor's posting and non-opposition certificate dated 20
+      October 2026. Each order authorises agents of the Ministry of Industry,
+      Mines and Energy, STEG and the works contractor to enter unbuilt
+      properties not enclosed by walls or an equivalent fence, as listed at the
+      governorate headquarters. Both are signed at Tunis on 15 December 2026 by
+      Cheffe du Gouvernement Sarra Zaafrani Zenzri. No order number is printed,
+      and the gazette states no plant capacity, cost, owner or construction
+      timetable.
+    confidence: A
+    basis: documented
+    reasoning: The two orders, their dates, signatory, line voltage, connected
+      substations and plants, governorate certificates and property-entry
+      provisions are read directly from the signed gazette PDF, pages 3017 and
+      3018, so the grade is A. The instruments carry no printed order number and
+      are identified by their date, title and page; no number is invented. The
+      record states only the grid-connection authorisation and does not infer
+      that either photovoltaic plant is already built, financed or generating,
+      because the gazette gives no capacity, cost, owner or timetable. The
+      French edition is a translation for information and the Arabic edition was
+      not read directly. The industry ministry has no canonical institution
+      record, so the record cites head-of-government (the issuing authority) and
+      STEG (named in the orders); actor sara-zaafarani exists in canonical data.
+      No canonical event mentions the Menzel Habib or Elkhobna plants, the
+      Bouchemma-Mdhila or Meknassi connections, or these two orders; the 150 kV
+      Mdhila-El Ksar line noted in JORT 116 coverage is separate.
+    falsifiable_by: The Arabic edition of JORT n° 119 at the corresponding pages, or
+      a correction in the Journal officiel, would confirm or correct the plant
+      and substation names, the 225 kV voltage, the governorate certificates and
+      the signature date. A later order, decree or STEG/ministry notice
+      cancelling, modifying or replacing either authorisation would supersede
+      the record. A plant or grid document showing a different connection point,
+      voltage or location for Menzel Habib or Elkhobna would correct the claim;
+      evidence that no such order was signed on 15 December 2026 would falsify
+      it.
+    sources:
+      - jort-119-2026-12-15-fr-pdf
+  - id: ev-jort-119-mining-research-permits-2026-11-19
+    date: "2026-11-19"
+    title_en: Acting industry minister grants three mineral research permits in
+      Tataouine and Jendouba
+    title_fr: Le ministre chargé à titre temporaire de l'Industrie accorde trois
+      permis de recherche minière à Tataouine et Jendouba
+    category: economic
+    subcategory: mining-energy
+    location:
+      - gov-tataouine
+      - gov-jendouba
+    actors:
+      - salah-zouari
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: "Three unnumbered arrêtés of the minister charged temporarily with
+      directing the Ministry of Industry, Mines and Energy, dated 19 November
+      2026 and published in JORT n° 119 at pages 3018-3021, grant mineral
+      research permits for an initial period of three years from publication.
+      The permit « ZEMLET EL GUETTAR » (fourth group, gypsum), in Tataouine
+      governorate, is granted to ALMAJED EGE INTERNATIONAL (unique identifier
+      1817517X): one elementary perimeter of 400 hectares and a minimum works
+      programme estimated at 160,000 dinars. The permit « FEJ TAMER » (third
+      group), in Jendouba governorate, is granted to Himilco Resources PTY LTD
+      Tunisian Branch (unique identifier 1830249B): eight elementary perimeters
+      totalling 3,200 hectares and a minimum works programme estimated at
+      1,000,000 dinars. The permit « KRACHOU » (fourth group, gypsum), in
+      Tataouine governorate, is granted to Société Tunisienne d'Exploit
+      Carrières TECA (unique identifier 1308646X): two elementary perimeters
+      totalling 800 hectares and a minimum works programme estimated at 195,000
+      dinars. Each order recites a favourable advisory mining committee opinion
+      of 6 April 2026 and a defence ministry non-objection on security grounds
+      dated 1 September 2026. Each is signed at Tunis on 19 November 2026 by
+      acting industry minister Slah Zouari. No permit number is printed; each
+      instrument is identified by permit name and holder."
+    confidence: A
+    basis: documented
+    reasoning: "The three orders, the permit names, holder companies and unique
+      identifiers, governorates, areas, initial terms, minimum works values,
+      prior opinions and signatures are read directly from the signed gazette
+      PDF, pages 3018-3021, so the grade is A. No permit number is printed and
+      none is invented. The record does not describe the 19 November 2026
+      instruments as new decisions of 15 December 2026: they are dated 19
+      November and appear in the 15 December issue, and the event date is the
+      instrument date. The three companies and the industry ministry have no
+      canonical institution records and are named in prose; actor salah-zouari
+      and institution etat-tunisien exist in canonical data. The French edition
+      is a translation for information and the Arabic edition was not read
+      directly. No canonical event mentions these permit names, companies or
+      holdings; the existing Knauf Tataouine gypsum working-session event of 17
+      September 2026 concerns a separate announced project and no permit."
+    falsifiable_by: The Arabic edition of JORT n° 119 at the corresponding pages, or
+      a correction in the Journal officiel, would confirm or correct the permit
+      names, holder names and identifiers, areas, governorates, minimum works
+      values and dates. The mining registry or a later ministry order or
+      Official Gazette notice showing that a permit was refused, withdrawn,
+      cancelled, renewed or amended, or that a different company or area was
+      granted, would supersede or correct the record; evidence that the orders
+      were not signed on 19 November 2026 would falsify it.
+    sources:
+      - jort-119-2026-12-15-fr-pdf
+  - id: ev-jort-119-takaful-sharia-committee-rules-2026-12-10
+    date: "2026-12-10"
+    title_en: Finance and religious affairs ministers tighten Takaful sharia
+      supervision committee rules
+    title_fr: Les ministres des Finances et des Affaires religieuses resserrent les
+      règles des comités de supervision de la charia des assurances Takaful
+    category: economic
+    subcategory: regulation
+    location: []
+    actors:
+      - michkat-khaldi
+      - ahmed-bouhali
+    institutions:
+      - ministry-finance
+      - ministry-religious-affairs
+    causes: []
+    consequences: []
+    summary: An unnumbered joint arrêté of the minister of finance and the minister
+      of religious affairs dated 10 December 2026, published in JORT n° 119 at
+      pages 3015-3017, amends the arrêté of 12 February 2023 on the sharia
+      supervision committee of Takaful insurance undertakings. It replaces
+      articles 1 and 3 and adds article 3 bis. Each Takaful insurance
+      undertaking must form a three-member sharia supervision committee chosen
+      from a list of persons authorised to sit on Takaful sharia supervision
+      committees, kept by the Comité Général des Assurances and published on its
+      official website; at least one member must hold a university degree in
+      Islamic finance. Members are appointed by the company's general assembly
+      for three years, renewable twice. Candidates must be Tunisian nationals,
+      hold a maîtrise, licence or equivalent diploma in Islamic finance, Islamic
+      jurisprudence (fiqh) or sharia, and justify at least one year of sharia
+      control or audit experience for Islamic finance graduates, or at least
+      three years for fiqh or sharia graduates. Members must not be
+      shareholders, employees or service providers of the company, must not fall
+      under the prohibitions of article 85 of the insurance code, and may not
+      hold more than two sharia committee mandates. Existing members are
+      automatically listed if they meet the conditions and their appointment was
+      not opposed by the finance ministry, with a one-month opt-out; members not
+      meeting the new conditions may finish their current mandate if their
+      appointment was not opposed. Under article 5, articles 1 and 2 enter into
+      force six months after publication. It is signed at Tunis on 10 December
+      2026 by finance minister Michket Slama Khaldi and religious affairs
+      minister Ahmed Bouhali, with the visa of Cheffe du Gouvernement Sarra
+      Zaafrani Zenzri.
+    confidence: A
+    basis: documented
+    reasoning: The joint order, its date, signatories, replaced and added articles,
+      composition, term limits, qualification and experience requirements,
+      independence rules, transitional regime and six-month entry into force are
+      read directly from the signed gazette PDF, pages 3015-3017, so the grade
+      is A. The order carries no printed number and is identified by its date,
+      title and pages; no number is invented. The record does not assert the
+      number of Takaful insurers currently operating in Tunisia or predict the
+      order's market effect, because the gazette states neither. The French
+      edition is a translation for information and the Arabic edition was not
+      read directly. Both issuing ministers, the finance ministry and the
+      religious affairs ministry exist in canonical data; the Comité Général des
+      Assurances and the CGA list have no canonical institution record and are
+      named in prose. No canonical event mentions Takaful insurance or sharia
+      supervision committees.
+    falsifiable_by: The Arabic edition of JORT n° 119 at the corresponding pages, or
+      a correction in the Journal officiel, would confirm or correct the
+      replaced and added articles, the qualification and experience
+      requirements, the transitional rules and the six-month entry into force.
+      The consolidated 2023 arrêté, a CGA implementing regulation or list, or a
+      later joint order would show how the new rules operate or would amend
+      them. Evidence that the order was not signed on 10 December 2026 or that
+      its publication date was different would falsify the record.
+    sources:
+      - jort-119-2026-12-15-fr-pdf
+  - id: ev-tunisia-libya-tourism-agreement-2026-12-16
+    date: "2026-12-16"
+    title_en: Tunisia's FTAV and Libya's General Union of Tourism Chambers sign a
+      tourism cooperation and partnership agreement
+    title_fr: La FTAV tunisienne et l'Union générale libyenne des chambres de
+      tourisme signent un accord de coopération et de partenariat touristique
+    title_ar: الاتحاد التونسي لوكالات الأسفار والسياحة والاتحاد العام الليبي لغرف
+      السياحة يوقعان اتفاق شراكة للتعاون السياحي
+    category: economic
+    subcategory: private-sector
+    location: []
+    actors:
+      - mohamed-ali-toumi
+    institutions: []
+    causes: []
+    consequences: []
+    summary: >-
+      On Wednesday 16 December 2026, according to Webdo, Tunisia's Fédération
+      Tunisienne des Agences de Voyages et de Tourisme (FTAV) and the Libyan
+      General Union of Tourism Chambers (Union générale libyenne des chambres de
+      tourisme) signed a cooperation and partnership agreement on tourism, as
+      reported by African Manager, La Presse de Tunisie, Webdo and APA News on
+      16 December. The signatories are FTAV president Mohamed Ali Toumi and the
+      Libyan union's president Khaled Abdelwahed. La Presse de Tunisie and APA
+      News attribute the account to a publication on the FTAV's official
+      social-media page, and African Manager attributes it to the FTAV. The
+      signing ceremony took place in the presence of the director-general of the
+      Office National du Tourisme Tunisien (ONTT), Mohamed Mehdi Haloui, and,
+      according to La Presse and APA News, several members of the Libyan union.
+
+      The FTAV is an independent professional federation of travel and tourism
+      agencies; the Libyan counterpart is a union of tourism chambers. They are
+      professional bodies, not states, and no source read makes ONTT a party to
+      the agreement; its director-general is described as present at the
+      signing. No source gives the venue, an instrument title or number, the
+      duration, entry-into-force or signature page, and no agreement text or
+      financial amount was published.
+
+      The reported scope is to strengthen bilateral tourism relations, create
+      business opportunities and direct partnerships between Tunisian and Libyan
+      travel agencies, promote the Tunisian destination in the Libyan market and
+      showcase its tourism offer, boost intraregional tourism and facilitate
+      year-round movement of travellers between the two countries, exchange
+      professional and logistical expertise and experience, and set up permanent
+      coordination mechanisms, notably in training, professional development and
+      tourism-service quality. Webdo adds sector context that Tunisian tourism
+      fell 4-5 per cent over eleven months and the Algerian and Libyan markets
+      fell more than 10 per cent, without citing a source for those figures.
+    confidence: C
+    verification: needs-primary-source
+    attributed_to: Fédération Tunisienne des Agences de Voyages et de Tourisme
+      (FTAV), in a statement on its official social-media page, as reported by
+      African Manager, La Presse de Tunisie, Webdo and APA News (16 December
+      2026).
+    reasoning: >-
+      Graded C because the account has one origin: the FTAV's own official
+      statement. La Presse and APA News explicitly cite the federation's
+      official page; African Manager says the FTAV indicated the account; Webdo
+      rewrites the same announcement and is the only outlet read that dates the
+      signature to Wednesday 16 December 2026. Several mastheads do not make
+      independent witnesses, and no TAP, ONTT or FTAV website article, Facebook
+      post or instrument text was retrieved directly. It is not A: there is no
+      instrument text, number, signature page, venue, duration or official
+      publication. It is not B: the corroborating outlets relay one party's own
+      statement rather than separately verified accounts.
+
+      It is proposed as an event record because a named, dated cooperation and
+      partnership accord was signed by two national professional federations
+      with named presidents and reported across several credible outlets; no
+      agreement record is proposed because the parties are non-state
+      professional bodies and no legal form, terms or instrument are documented.
+      The person record mohamed-ali-toumi matches the former 2020 tourism
+      minister who became FTAV president; Khaled Abdelwahed and Mohamed Mehdi
+      Haloui have no person records and are named only. FTAV, the Libyan union
+      and ONTT have no institution records, so institutions is empty and libya
+      and etat-tunisien are not cited. No canonical event in data/events.yaml
+      covers this or any Tunisia-Libya tourism cooperation; data/agreements.yaml
+      holds only the 1989 Arab Maghreb Union treaty mentioning Libya, which is
+      unrelated. If editors judge that non-state professional-federation accords
+      fall outside the graph's event scope, this item should be kept as a note.
+    falsifiable_by: The agreement text, signature page, FTAV or ONTT official
+      website page or social-media post giving a different signing date, venue,
+      signatory, title or scope; evidence that no accord was signed on 16
+      December 2026 or that the signing occurred on another date; evidence that
+      ONTT was a party rather than a witness; evidence that the text is only a
+      memorandum or was never concluded; or a correction to Webdo's 16 December
+      dating.
+    disputes: []
+    sources:
+      - african-manager-tunisie-libye-tourisme-2026-12-16
+      - lapresse-ftav-libye-accord-2026-12-16
+      - webdo-ftav-libye-tourisme-2026-12-16
+      - apa-tunisie-libye-tourisme-2026-12-16
+  - id: ev-tunisia-iraq-oil-working-session-2026-12-13
+    date: "2026-12-13"
+    date_end: "2026-12-14"
+    title_en: Tunisian and Iraqi oil ministries hold a joint working session in
+      Baghdad on exploration, refining and renewables
+    title_fr: Les ministères tunisien de l'Industrie et irakien du Pétrole tiennent
+      à Bagdad une séance de travail conjointe sur l'exploration, le raffinage
+      et les renouvelables
+    title_ar: تونس والعراق يبحثان إمكانية الاستثمار المشترك في قطاع النفط
+    category: economic
+    subcategory: energy
+    location: []
+    actors: []
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: >-
+      On 13 and 14 December 2026 a joint working session was held at the
+      headquarters of the Iraqi Ministry of Oil in Baghdad, supervised by
+      Tunisia's ambassador to Baghdad, Chokri Latif (شكري اللطيف), according to
+      Managers and Tunigate on 15 December and African Manager on 16 December.
+      Tunigate attributes the account to a post by the Tunisian embassy, and
+      African Manager says the embassy reported the session on Monday 14
+      December on its Facebook page. On the Tunisian side the session brought
+      together representatives of the Ministry of Industry, Mines and Energy and
+      the Société tunisienne des industries de raffinage (STIR); on the Iraqi
+      side, officials of the Ministry of Oil and representatives of several
+      public oil companies, per African Manager, Managers and Tunigate.
+
+      According to the reports, the two sides discussed possibilities for joint
+      investment and cooperation in hydrocarbon exploration, prospecting and
+      drilling, in refining and the strengthening of production capacity and
+      technological means, and in joint participation in energy projects of
+      mutual interest. They also discussed cooperation in alternative and
+      renewable energies, which the embassy was reported to see as offering
+      "large opportunities". No agreement, memorandum, volume, amount, price,
+      deadline or purchase of Iraqi crude was announced, and the Enterprise
+      tunisienne d'activités pétrolières (ETAP) was not mentioned, per African
+      Manager. Managers says no formal agreement or deadline was disclosed and
+      frames the talks as exploratory.
+
+      African Manager frames the session against Iraq's recovery of oil exports
+      to 3.6 million barrels a day, attributed to the Iraqi oil minister's
+      statement of 26 November, and against Tunisia's refining dependence,
+      citing the 2027 economic budget for the Bizerte refinery covering about 30
+      per cent of Tunisian oil-product needs and the BCT governor's 12 December
+      figures of USD 5.1 billion of 2025 foreign-currency payments by the
+      refiner and STEG and about 176 million dinars a year per USD 1 rise per
+      barrel. Those are outlet context, not terms of the session. No Tunisian
+      embassy page, Tunisian ministry communiqué, Iraqi Oil Ministry or Iraqi
+      government statement was retrieved.
+    confidence: C
+    verification: needs-primary-source
+    attributed_to: Tunisian embassy in Baghdad, in a post on its Facebook page of
+      Monday 14 December 2026, as reported by Tunigate (15 December 2026) and
+      African Manager (16 December 2026), and the account given by Managers (15
+      December 2026).
+    reasoning: >-
+      Graded C because every outlet read traces the session to the Tunisian
+      embassy's own Facebook post, with no Iraqi side readout, independent
+      reporting or document retrieved; Tunigate says "per the embassy's post",
+      and African Manager says the embassy reported it on Facebook on 14
+      December. Managers gives the same dates, venue and delegations without
+      naming its source, and adds the three axes; multiple mastheads relaying
+      one embassy post are one origin, not B. No instrument, signature,
+      signatory, terms or decision was announced, so it is not an agreement
+      record and the summary carries no outcome beyond talks.
+
+      It is proposed as an event record because it is a dated, formal
+      state-level working session between a Tunisian ministry and public refiner
+      and the Iraqi Oil Ministry and public oil companies, supervised by
+      Tunisia's ambassador in Baghdad, and it is the first Iraq-related event in
+      the canonical graph. It remains exploratory: if the sweep requires a
+      signed instrument or formal decision for state-level items, this should be
+      kept as a note instead. Date 2026-12-13 with date_end 2026-12-14 follows
+      the three outlets and Tunigate's embassy quote; the session was reported
+      after it took place and lies before the 15-16 December feed window. The
+      ambassador has no person record and no individual is named as an actor;
+      Iraq, its Oil Ministry, STIR and Tunisia's Industry Ministry have no
+      canonical institution records, so only etat-tunisien is cited, and Baghdad
+      has no location id so location is empty. No canonical event in
+      data/events.yaml mentions Iraq or this session; the 16 November 2026 Iraqi
+      business mission and the 18 October 2026 foreign-ministers meeting are
+      distinct earlier items and none appears as a canonical event.
+    falsifiable_by: The Tunisian embassy Baghdad Facebook post or a Tunisian
+      Industry Ministry or STIR communiqué, an Iraqi Oil Ministry or Iraqi
+      government statement, or a later embassy readout giving a different date,
+      delegation, agenda or venue; evidence that a memorandum, agreement or
+      crude-supply deal was signed or that a figure was agreed; or evidence that
+      the meeting was cancelled or is misdated. If the embassy post shows the
+      session was only a courtesy meeting with no energy agenda, the record
+      would need correction or be reduced to a note.
+    disputes: []
+    sources:
+      - african-manager-tunisie-irak-petrole-2026-12-16
+      - managers-tunisie-irak-petrole-2026-12-15
+      - tunigate-tunisie-irak-petrole-2026-12-15
+  - id: ev-complot1-jendoubi-benticha-chaibi-verdict-2026-12-15
+    date: "2026-12-15"
+    title_en: Tunis first-instance terrorism court sentences Jendoubi and Ben Ticha
+      to 23 years in absentia and Chaibi to 11 years in the 'conspiracy 1' case
+    title_fr: Le tribunal tunisien de première instance condamne par contumace Kamel
+      Jendoubi et Noureddine Ben Ticha à 23 ans et Riadh Chaïbi à 11 ans dans
+      l'affaire du « complot 1 »
+    title_ar: المحكمة الابتدائية بتونس تحكم غيابيا على كمال الجندوبي ونور الدين بن
+      تيشة بـ23 عاما وعلى رياض الشعيبي بـ11 عاما في قضية التآمر على أمن الدولة 1
+    category: legal
+    subcategory: terrorism-court-verdict
+    location:
+      - gov-tunis
+    actors:
+      - kamel-jendoubi
+    institutions:
+      - judiciary
+    causes: []
+    consequences: []
+    summary: >-
+      On Tuesday 15 December 2026 the fifth criminal chamber specialised in
+      terrorism cases at the Tunis Court of First Instance (la cinquième chambre
+      criminelle spécialisée dans les affaires de terrorisme près le Tribunal de
+      première instance de Tunis; الدائرة الجنائية الخامسة المختصة بالنظر في
+      قضايا الإرهاب بالمحكمة الابتدائية بتونس) sentenced former ISIE president
+      Kamel Jendoubi and former presidency adviser Noureddine Ben Ticha to 23
+      years' imprisonment each, in absentia (par contumace; غيابيا), and
+      Ennahdha leader Riadh Chaibi to 11 years' imprisonment, in first-instance
+      proceedings in the case known as "conspiracy against state security 1"
+      (قضية التآمر على أمن الدولة 1; « complot contre la sûreté de l'État 1 »),
+      with immediate execution (exécution immédiate; النفاذ العاجل). Babnet
+      published the ruling on Tuesday 15 December at 21:51; Mosaique FM,
+      Business News, Webdo and Directinfo reported it on Wednesday 16 December.
+      Webdo says the decisions were rendered Tuesday 15 December according to
+      Mosaique FM, and Business News says "informations rapportées mercredi 16
+      décembre 2026" without giving the ruling day; the record uses 2026-12-15.
+      Business News and Webdo say the Jendoubi and Ben Ticha convictions were by
+      default (par contumace / par défaut); Babnet's "first instance and in
+      absentia" wording covers the 23-year terms of Ben Ticha and Jendoubi and
+      does not state Chaibi's presence status, and no report read says Chaibi
+      was tried in absentia. Business News and Babnet place the ruling before
+      the fifth criminal chamber specialised in terrorism cases; Mosaique FM,
+      Webdo and Directinfo name the terrorism chamber of the Tunis Court of
+      First Instance without its number.
+
+      The three men had challenged before the Court of Cassation the referral
+      decision of the indictment chamber specialised in terrorism cases at the
+      Tunis Court of Appeal; the Court of Cassation rejected their appeals and
+      upheld their referral to the criminal chamber (Babnet; Business News,
+      which dates that rejection to 3 September 2026; Webdo, which dates it to 4
+      September 2026). Webdo says their files were severed from the main trial
+      examined in April 2025. Business News recalls the February 2023 wave of
+      arrests of opposition figures, businessmen, lawyers and media figures, the
+      14 months of investigation, and the main trial's first-instance sentences
+      of four to 66 years on 19 April 2025 and appeal sentences up to 45 years
+      with three acquittals on 27 November 2025. No judgment text, case number,
+      court communique or hearing minute was retrieved; Kamel Jendoubi has a
+      record in data/people.yaml (kamel-jendoubi), while Noureddine Ben Ticha
+      and Riadh Chaibi have none, so they are named in prose and no actor ids
+      are invented; the graph cites judiciary for the specialised chamber.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: Babnet (15 December 2026, 21:51) for the fifth chamber,
+      first-instance in absentia character, 23 years with immediate execution
+      for Noureddine Ben Ticha and Kamel Jendoubi and 11 years with immediate
+      execution for Riadh Chaibi; Mosaique FM (16 December 2026, 11:17) for the
+      terms and case name; Business News (16 December 2026, 11:55) for the
+      court, in absentia character for the first two, immediate execution and
+      case background; Webdo (16 December 2026, 11:58) for the Tuesday 15
+      December ruling date per Mosaique FM, default character of the first two
+      convictions and severed-procedure context; Directinfo (16 December 2026)
+      for the same three terms and court.
+    reasoning: "Grade B, not A: five credible French and Arabic outlets on 15–16
+      December 2026 report the same three sentences, the Tunis Court of First
+      Instance terrorism chamber, first-instance character and immediate
+      execution, and no single origin is named for the core report (unlike
+      TAP-sourced court items that are graded C). Directinfo's brief and
+      Mosaique FM's short item match the fuller Business News, Webdo and Babnet
+      accounts. The grade is not A because no judgment text, case number, court
+      communique or signed court record was retrieved and no primary source
+      confirms the names, terms or in absentia status. Babnet (21:51 on Tuesday
+      15 December) is the earliest report found; Webdo states the decisions were
+      rendered Tuesday 15 December according to Mosaique FM, while Business News
+      only says it reports them on Wednesday 16 December, so the record uses
+      2026-12-15. Business News, Webdo and Babnet agree on immediate execution;
+      Mosaique FM and Directinfo do not mention it. Business News and Webdo say
+      the Jendoubi and Ben Ticha convictions were in absentia/by default; no
+      source read states Chaibi's presence status. The cassation-rejection date
+      differs between Business News (3 September 2026, matching canonical
+      ev-complot-cassation-2026-09-03) and Webdo (4 September 2026). This is a
+      separate severed-defendant first-instance ruling in \"complot 1\", not a
+      duplicate of the canonical cassation event for the main conspiracy case."
+    falsifiable_by: The first-instance judgment or its case number, a court
+      communique, a hearing minute or a direct court registry extract would
+      confirm or correct the ruling date (15 December 2026), the chamber number
+      (fifth criminal chamber), the three terms, the in absentia scope, the
+      immediate execution orders and the presence status of Riadh Chaibi. A
+      Court of Cassation record or referral decision would settle the 3 versus 4
+      September 2026 rejection date.
+    sources:
+      - gap-babnet-complot1-verdict-2026-12-15
+      - gap-mosaiquefm-complot1-verdict-2026-12-16
+      - gap-businessnews-complot1-verdict-2026-12-16
+      - gap-webdo-complot1-verdict-2026-12-16
+      - gap-directinfo-complot1-verdict-2026-12-16
+  - id: ev-bsaies-msaddak-appeal-adjournment-2026-12-15
+    date: "2026-12-15"
+    title_en: Tunis appeal court postpones Borhen Bsaies and Dalila Msaddak Decree
+      54 TV-interview case to 29 December
+    title_fr: La cour d'appel de Tunis reporte au 29 décembre l'affaire de Borhen
+      Bsaies et Dalila Msaddak au titre du décret 54
+    title_ar: محكمة الاستئناف بتونس تؤجل قضية برهان بسيس ودليلة مصدق إلى 29 ديسمبر
+    category: legal
+    subcategory: trial-adjournment
+    location:
+      - gov-tunis
+    actors:
+      - borhen-bsaies
+    institutions:
+      - judiciary
+    causes: []
+    consequences: []
+    summary: On Tuesday 15 December 2026 the criminal chamber of the Tunis Court of
+      Appeal held the second appeal hearing in the case against the lawyer
+      Dalila Msaddak (دليلة مصدّق بن مبارك) and the journalist Borhen Bsaies
+      (برهان بسيس; record borhen-bsaies) over a television interview broadcast
+      about three years earlier on the private Hannibal channel, in which Bsaies
+      hosted Msaddak and they discussed the "conspiracy against state security"
+      case that was subject to a judicial ban on media discussion, according to
+      Kapitalis Arabic relaying an Association Intersection for Rights and
+      Freedoms statement published on 15 December. The first appeal hearing
+      scheduled for Friday 4 December 2026 had been postponed (Kapitalis
+      Arabic). Annahar News and Babnet report on Wednesday 16 December that the
+      criminal chamber of the Tunis Court of Appeal postponed the case to 29
+      December 2026. On Friday 23 January 2026 the criminal chamber of the Tunis
+      Court of First Instance had sentenced both to 15 days' imprisonment and a
+      fine each over the remarks in that interview (Kapitalis Arabic and Annahar
+      News). Bsaies has been in detention since 11 May 2024 in other cases
+      (Kapitalis Arabic). The Association Intersection called for an end to the
+      prosecutions and criticised the absence of precise identification of the
+      criminalised words and the fair-trial guarantees; that criticism is
+      attributed advocacy, not a judicial finding. No judgment text, case
+      number, court communique or hearing minute was retrieved; this record
+      covers only this TV-interview case under Decree 54, not other proceedings
+      against Bsaies. Dalila Msaddak has no record in data/people.yaml, so she
+      is named in prose and no actor id is invented; the graph cites judiciary
+      for the appeal chamber.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: Annahar News (16 December 2026) and Babnet (16 December 2026) for
+      the criminal chamber of the Tunis Court of Appeal's decision to postpone
+      the case to 29 December and for the 23 January 2026 first-instance 15-day
+      sentence plus fine; Kapitalis Arabic / Anbaa Tounes (15 December 2026) for
+      the second appeal hearing fixed for Tuesday 15 December after the 4
+      December postponement, the Hannibal TV interview origin, the Decree 54 /
+      state-security conspiracy subject matter, Bsaies's detention since 11 May
+      2024 in other cases, and the Intersection statement.
+    reasoning: "Grade B: two independent news reports (Annahar News and Babnet) on
+      16 December confirm the postponement to 29 December and the first-instance
+      sentence, and Kapitalis Arabic on 15 December fixes the hearing date and
+      details the appeal stage and the origin of the case. Kapitalis relays an
+      Intersection statement, which is advocacy and is labelled as such; its
+      factual account of the hearing date, the prior 4 December postponement,
+      the 23 January first-instance sentence and Bsaies's detention is not
+      contradicted by the other two outlets. The record is not A because no
+      judgment text, case number, court communique or hearing minute was read.
+      The postponement decision was made at the Tuesday 15 December hearing and
+      reported on Wednesday 16 December, so the event date is 2026-12-15.
+      Canonical events contain the 5 November 2026 adjournment in the Ben
+      Sedrine–Krichi case but no event for the Bsaies–Msaddak Decree 54 case;
+      this is a new record, not a duplicate."
+    falsifiable_by: The Tunis Court of Appeal cause list or hearing minute for 15
+      December 2026, the first-instance judgment of 23 January 2026 or its case
+      number, or a court communique would confirm or correct the hearing date,
+      the 29 December adjournment, the 15-day sentences and fines, and the
+      presence of the two defendants. A record showing the first appeal hearing
+      was not held on 15 December or that the case was not adjourned to 29
+      December would refute the record.
+    sources:
+      - gap-kapitalis-ar-intersection-bsaies-2026-12-15
+      - gap-annaharnews-bsaies-adjournment-2026-12-16
+      - gap-babnet-bsaies-adjournment-2026-12-16
+notes:
+  - "Window and state file. 66 feed items dated after 2026-12-15T15:42:00Z (the
+    newest item of the 2026-12-15 sweep) through 2026-12-16T13:46:15Z: African
+    Manager 47, Kapitalis 16, Nawaat 2, Al Jazeera 1. The first full-mode npm
+    run feed at 15:02 local exited 0 but was partial: Inkyfada was skipped on
+    robots.txt UND_ERR_CONNECT_TIMEOUT, and only Nawaat (0 new), African Manager
+    (17 new), Kapitalis (3 new), BBC News (0 new, 32 skipped), France 24 (0 new,
+    30 skipped) and Al Jazeera (1 new, 24 skipped) returned, +21 new. The retry
+    exited 0 with Nawaat 0 new, African Manager 17 new, Kapitalis 3 new,
+    Inkyfada 6 new and Al Jazeera 1 new, and the archive held 1,200 items with
+    +27 new. The window was frozen to the run's window.tsv and window.json
+    before the first data run, because npm run data reloads feed/feed.json from
+    origin/feed. The inherited state file was the stale 2026-12-02 file again;
+    it is rewritten at the end of the run with the 66 window ids."
+  - "Previous run. The 2026-12-15 sweep is merged on main at c093bca (PR #217):
+    its 11 events and 108 sources are canonical and are not repeated or
+    duplicated here. The previous candidate file was read before folding. At
+    sweep time origin/main was 322 events, 3,495 sources (3,395 cited, 176
+    defined but backing no claim) and cutoff 2026-12-15."
+  - "Research fan-out. Nine research children in three waves, one narrow topic
+    each, at most four live: pardon, bargaoui, jort and italy; then jaziri, gap,
+    infra and eu-iaa; then diplomacy. Each read the research brief and wrote
+    only its own data/contrib/research-0178-<slug>.yaml. Italy (the 16 December
+    Kapitalis article on the 48 million euro Italy-Tunisia grants) came back as
+    a duplicate of canonical ev-tunisia-italy-cooperation-agreements-2026-12-09,
+    with zero records. Infra (road megaprojects, GNV line, 'Trois locomotives')
+    and EU IAA follow-up came back as notes only, zero records. Their files
+    remain uncommitted outbox material."
+  - "Revolution Day pardon. ev-saied-revolution-pardon-2026-12-15 (B,
+    needs-primary-source): a Presidency of the Republic communiqué of Tuesday 15
+    December 2026 says President Kaïs Saïed granted a special pardon (grâce
+    spéciale; عفو خاص) to 1,621 people sentenced to prison on the occasion of
+    Revolution Day on 17 December, of whom 992 are to be released, and ordered
+    conditional release for 173 other detainees. La Presse, Webdo, Réalités,
+    Assabah News, Diwan FM and Radio Nationale carried it on 16 December, all
+    attributing the figures to the Presidency communiqué; TAP and Diwan FM also
+    relay the communiqué in the Bargaoui record. No decree or order number, JORT
+    text, beneficiary list or offence breakdown was found, and no report read
+    states whether political detainees are included. The pardon is not in JORT
+    issue 119. Not a duplicate of the 13 October 2026 Evacuation Day pardon
+    ev-saied-evacuation-pardon-2026-10-13."
+  - "Siwar Bargaoui release. ev-siwar-bargaoui-release-2026-12-16 (B,
+    needs-primary-source): Siwar Bargaoui, treasurer of the Azimoun movement and
+    a campaign member who collected endorsements for Ayachi Zammel's 2024
+    presidential candidacy, was released on 16 December 2026 after more than two
+    years in detention, within the Revolution Day pardon. Arrested 19 August
+    2024 over alleged falsification of electoral endorsements, released 30
+    August 2024 under administrative control, rearrested 27 September 2024;
+    sentenced 30 September 2024 to cumulative 12-year terms with immediate
+    execution (nine cases per Business News, Jawhara FM and Tunisie Numerique;
+    eight per Nawaat), reduced on appeal on 10 January 2025 to four years and
+    seven months, with eight further proceedings pending. CRLDHT and Kapitalis
+    date the release to 16 December, Jawhara FM and Babnet say 'last night,
+    Tuesday'; Al Chourouk and Babnet specify conditional release (السراح
+    الشرطي). She has no canonical person record, so she is named in prose and
+    the actor cited is kais-saied as grantor of the pardon."
+  - "Saïd Jaziri arrest. ev-jaziri-arrest-2026-12-15 (C, needs-primary-source):
+    Radio Coran (Al Quran Al Karim) announced on its official Facebook page and
+    on air on Tuesday 15 December 2026 that its founder, owner and director Saïd
+    Jaziri, a preacher and former Errahma MP, had been 'stopped' (إيقاف,
+    rendered arrêté/interpellé in French) over the station's file. Kapitalis,
+    Business News, Realites and Directinfo reported it in French; Assabah News,
+    Jawhara FM, Al Chourouk and Babnet in Arabic. All trace to Radio Coran's own
+    statement, hence C. Medina FM relayed Radio Coran's later broadcast saying
+    he was stopped at Tunis-Carthage airport while preparing for Umrah, that
+    broadcasts were suspended, and that he is in Mornaguia prison under a
+    two-year-eight-month sentence; Business News alone, citing 'the information
+    we have', said four years for on-air insults and defamation and a flight
+    before verdict. No official confirmation, judgment text, case number,
+    warrant or prison record was found. The actor said-jaziri exists; no prior
+    Jaziri or Radio Coran event is canonical."
+  - "JORT issue 119 and official acts. Issue 119 of 15 December 2026 appeared
+    after the previous run's 17:37 check: the signed French PDF carries the
+    Imprimerie Officielle signature of 15 December 2026 at 17:57:08 +01:00, 54
+    French pages and 77 texts (56 Arabic pages, same 77 texts). It was read at
+    https://www.pist.tn/jort/2026/2026F/Jo1192026.pdf; no issue 120 existed by
+    14:10 UTC on 16 December and the next regular issue is due Friday 18
+    December. Four grade A, documented event candidates come from this tier 1
+    source, each new and non-duplicative:
+    ev-jort-119-mosrata-partial-local-election-2026-12-10 (decree 2026-298 of 10
+    December, p. 3012, convoking Mosrata, delegation of El Aroussa, Siliana, to
+    a partial local election on 28 March 2027);
+    ev-jort-119-pv-grid-lines-2026-12-15 (two unnumbered orders of Cheffe du
+    Gouvernement Sarra Zaafrani Zenzri, pp. 3017-3018, authorising 225 kV lines
+    for the Menzel Habib plant in Gabès and the Elkhobna plant in Sidi Bouzid);
+    ev-jort-119-mining-research-permits-2026-11-19 (three unnumbered orders of
+    acting minister Slah Zouari dated 19 November, pp. 3018-3021: ZEMLET EL
+    GUETTAR to ALMAJED EGE INTERNATIONAL, FEJ TAMER to Himilco Resources PTY LTD
+    Tunisian Branch, KRACHOU to Société Tunisienne d'Exploit Carrières TECA, in
+    Tataouine and Jendouba); and
+    ev-jort-119-takaful-sharia-committee-rules-2026-12-10 (joint order of
+    Michket Slama Khaldi and Ahmed Bouhali, pp. 3015-3017, amending the rules on
+    Takaful sharia supervision committees). The issue's remaining acts are
+    routine competitions, mid-level appointments and one defence programme
+    appointment, recorded as notes, not events. Issue 119 contains no pardon
+    decree."
+  - "Complot 1 severed-defendant verdict.
+    ev-complot1-jendoubi-benticha-chaibi-verdict-2026-12-15 (B,
+    needs-primary-source): on Tuesday 15 December 2026 the fifth criminal
+    chamber specialised in terrorism cases at the Tunis Court of First Instance
+    sentenced former ISIE president Kamel Jendoubi and former presidency adviser
+    Noureddine Ben Ticha to 23 years in prison each in absentia, and Ennahdha
+    leader Riadh Chaibi to 11 years, with immediate execution, in the
+    'conspiracy against state security 1' case. Babnet published the ruling at
+    21:51 on 15 December; Mosaique FM, Business News, Webdo and Directinfo
+    reported it on 16 December. Business News and Webdo say Jendoubi and Ben
+    Ticha were tried in absentia while no source states Chaibi's presence
+    status. No judgment text, case number or court communique was found;
+    Business News dates the cassation rejection of their referral appeals to 3
+    September 2026 and Webdo to 4 September. Only kamel-jendoubi has a person
+    record; the other two are named in prose. Separate from the canonical
+    main-case cassation event ev-complot-cassation-2026-09-03."
+  - "Bsaies-Msaddak Decree 54 appeal.
+    ev-bsaies-msaddak-appeal-adjournment-2026-12-15 (B, needs-primary-source):
+    on Tuesday 15 December 2026 the criminal chamber of the Tunis Court of
+    Appeal held the second appeal hearing in the Decree 54 case against lawyer
+    Dalila Msaddak and journalist Borhen Bsaies over a Hannibal TV interview
+    about the state-security conspiracy case, and postponed the case to 29
+    December 2026, per Annahar News and Babnet on 16 December. Kapitalis Arabic,
+    relaying an Association Intersection for Rights and Freedoms statement,
+    fixes the 15 December hearing after a 4 December postponement and recalls
+    the 23 January 2026 first-instance sentence of 15 days plus a fine each.
+    Bsaies has been detained since 11 May 2024 in other cases. The Intersection
+    fair-trial criticism is attributed advocacy; no judgment text or case number
+    was found. Dalila Msaddak has no person record."
+  - "Tunisia-Libya tourism accord and Tunisia-Iraq oil session.
+    ev-tunisia-libya-tourism-agreement-2026-12-16 (C, needs-primary-source): the
+    Fédération Tunisienne des Agences de Voyages et de Tourisme (FTAV),
+    president Mohamed Ali Toumi, and the Libyan General Union of Tourism
+    Chambers, president Khaled Abdelwahed, signed a tourism cooperation and
+    partnership agreement, dated 16 December by Webdo, in the presence of ONTT
+    director-general Mohamed Mehdi Haloui; African Manager, La Presse, Webdo and
+    APA all trace to the FTAV's own statement, the parties are professional
+    federations not states, and no text, venue, term or amount was published.
+    ev-tunisia-iraq-oil-working-session-2026-12-13 (C, needs-primary-source,
+    date_end 2026-12-14): a joint working session at the Iraqi Ministry of Oil
+    in Baghdad between the Tunisian Industry Ministry and STIR and the Iraqi Oil
+    Ministry and public oil companies, supervised by ambassador Chokri Latif, on
+    exploration, refining and renewables; Tunigate and African Manager trace it
+    to the Tunisian embassy's Facebook post, Managers gives the same account,
+    and no agreement, figure or deadline was announced. Both records note that
+    an editor who requires a signed instrument may keep them as notes. The Iraqi
+    session predates the 15-16 December feed window."
+  - "Italy-Tunisia 48 million euro grants (duplicate check). Kapitalis on 16
+    December recaps the 9 December 2026 signature already recorded as canonical
+    ev-tunisia-italy-cooperation-agreements-2026-12-09 (three grants totaling
+    EUR 48 million: TEEC EUR 8.5m, TANIT KT EUR 34m, NEMO HOUT EUR 5.5m). The
+    article adds nothing new beyond a single-outlet EUR 33 million 'Blue
+    Tunisia' programme background figure and confirms the Italian MFA list
+    (Nabeul, Sfax, Médenine) for NEMO HOUT against the Tunisian communiqué
+    (Gabès, Sfax, Médenine). No event, source or dispute is added."
+  - "EU Industrial Accelerator Act follow-up (no new record). Coreper I did not
+    adopt an IAA negotiating mandate on 16 December: revised Council agenda
+    17193/1/26 REV 1 transfers the IAA mandate (17079/26) and the car CO2
+    mandate (17099/26) to Thursday 17 December at 14:30, confirmed by Agence
+    Europe and CNBC-e. The committee's 14 December decision to open negotiations
+    was announced in plenary on 15 December; ECR and The Left mounted
+    challenges, but no source confirms 72 objections were tabled or a plenary
+    confirmation vote scheduled, and the EP weekly agenda for 14-20 December
+    lists no IAA vote. No change to third-country or automotive-origin rules and
+    no trilogue started. African Manager on 15 December now carries the
+    seven-embassy lobbying account the canonical record said it could not
+    confirm; that is a single-outlet note for editors, not a dispute.
+    Tunisia-specific coverage in the window is recap and commentary only."
+  - Infrastructure and transport notes (no records). The Ministry of Equipment
+    and Housing data relayed by African Manager on 16 December on four road
+    projects under study totaling about 9 billion dinars (Djerba-Ajim-El Jorf
+    bridge 2.5 km and 1,080 MDT; 490 km economic corridors 3,300 MDT; A3
+    Fernana-border 35 km 1,800 MDT of a 2,500 MDT total; Medjez El Bab-Le Kef
+    motorway 115 km 2,100 MDT in 7 lots) is study-stage, with no contract, award
+    or tender in the window and no ministry page dated 15-16 December; the 4.4
+    billion dinar 2027 programme is a recap of the 7 and 20 November ministerial
+    budget presentation. Cost estimates differ from earlier reporting and the
+    four figures sum to 8,980 or 8,280 MDT depending on the A3 figure used. The
+    Kapitalis GNV piece is a late recap of the 10 December Palermo consular
+    meeting already reported 12-14 December and noted on 12-13 December, with no
+    timetable, frequency or launch decision. 'Trois locomotives et un convoi au
+    point mort' is an INS export-statistics commentary using a railway metaphor,
+    not an SNCFT development.
+  - Diplomacy and cooperation notes (no records). The Tunisian-Italian
+    automotive-components B2B meetings in Turin on 4-5 February 2027 are a
+    future-event call already published by CEPEX and the TAA and covered on 12
+    December. MedWaves and partners revising the Mediterranean Manifesto at a
+    Tunis conference on 16 December is a civil-society advocacy exercise with no
+    state instrument. The Tunisia-Africa Business Council (TABC) launched a
+    permanent showroom for Tunisian products in Lagos with the Tunisian embassy
+    in Abuja, with a presentation workshop on 23 December; a business-promotion
+    initiative, not a state act.
+  - Abir Moussi Amnesty call (note only). Amnesty International published a
+    statement on 15 December 2026 calling for the release of PDL president Abir
+    Moussi, denouncing her continued detention since 3 October 2023 and
+    restating her 13 March 2026 appeal sentence of ten years in the 'attempt to
+    change the form of the state' and 'incitement to disorder' case, plus a
+    petition. Canonical data already records the 13 March 2026 sentence and the
+    29 September 2026 cassation rejection
+    (ev-moussi-cassation-rejet-2026-09-29); the Amnesty statement is advocacy,
+    not a new event or decision.
+  - Official and non-feed gap scan. Beyond the records above, the scan of TAP,
+    La Presse, Business News, Mosaique FM, Webdo, Assabah, Al Chourouk, Babnet,
+    Tunisie Numerique, Inkyfada, Realites, pm.gov.tn, arp.tn, justice.gov.tn,
+    BCT, ISIE, agence Europe and ministry sites found no other new state-level
+    act of 15-16 December. The presidency domains presidence.tn and
+    presidence.gov.tn did not resolve or load; carthage.tn's latest items remain
+    10 December; pm.gov.tn and arp.tn latest items are 11 December;
+    justice.gov.tn's 16 December item is the pardon; BCT carried only market
+    indicators and a 14 December governor visit to Abuja. ISIE posted routine
+    notices for the Sandes Fm El Khanqa (Tamaghza, Tozeur) partial local
+    election and the Mosrata convocation; no new Sidi Boubaker 1 recall campaign
+    item. The 17 December national march has no new ban, security measure or
+    authorities' response beyond the seven-party statement of 15 December
+    already noted in the previous candidate file. No follow-up step was found on
+    the 14-15 December Ennahdha appeal, Chiboub verdict, Chahed fine,
+    Tunisia-Algeria electricity meeting, AfDB railway loan, Court of Accounts
+    Sanad or Tokyo health protocol; the NSF's 16 December reaction is a
+    statement only.
+  - Political and social notes. On the afternoon of Tuesday 15 December
+    President Kaïs Saïed met Social Affairs Minister Issam Lahmar and Family,
+    Women, Childhood and Elderly Minister Asma Jabri at Carthage Palace and said
+    social justice is not limited to figures and indicators; a Presidency
+    communiqué relayed by African Manager, Mosaique FM, Assabah and Radio
+    Nationale, a meeting and statements, not an event. The same day seven
+    opposition parties (Attayar, Afek Tounes, Al Qotb, Parti socialiste, Al
+    Massar, Ettakatol and Al Joumhouri) called for the release of political
+    detainees and participation in the 17 December march (Business News). On 11
+    December a citizens' initiative sought a general amnesty excluding blood
+    crimes and honour offences (Kapitalis). None is tied by any source to the
+    presidential pardon. Webdo's comparison series of earlier pardons (2,288 on
+    13 October 2026, 2,439 in July 2026, 1,187 in May 2026, 1,473 in March 2026
+    and 2,014 in December 2025) is one outlet's account and no records are
+    proposed for them.
+  - Economic and trade statistics notes. Telecom sector revenue reached 334.1
+    MDT; cosmetics exports reached 295.2 MDT in 11 months; furniture and seating
+    exports doubled and US exports rebounded with a narrowing deficit; the
+    coffee and tea bill rose faster than volumes; consumption showed a small
+    deficit; the fourth client of Tunisia was left unnamed; olive oil and dates
+    were described as the winning pair in Africa; Egypt was described as a small
+    client and large supplier; SMEs finance themselves through suppliers;
+    economic dismissal insurance entered the Tunisian debate; Trade Minister
+    Zouari called for a precise action programme on lease-to-vente projects; the
+    Commerce Ministry held information meetings on storage activity; inclusive
+    public kindergartens rose to 52; a survey reported 70 per cent of Tunisians
+    had stopped drinking tap water; animal health was described as stable; the
+    Nabdh Tounes cardiology project was launched; the Ordre des experts
+    comptables presented a new visual identity; foreign Tunisians pressed for
+    10-year validity documents. None is a graph record.
+  - Local, security, culture and sport notes. Kairouan's Sidi Arfa central
+    market is 72 per cent advanced for a planned opening before end-2027 and
+    minister Abdelhafidh called for faster Kairouan projects; Siliana reported
+    hydraulic works in irrigated perimeters; El Ksour hospital in Le Kef
+    modernised its physiotherapy unit; Nabeul's water deficit affected the
+    citrus harvest; four Tunis metro trains were damaged by stone-throwing and a
+    group of minors was arrested; Tunis health and commercial inspections were
+    reported; Sousse prepared for the Arab water-polo championship; Dhafer
+    L'Abidine ended his relationship with his British agent over Palestine;
+    Chaoued honoured Tunisian participants in the African skills olympiads; a
+    debate arose over 'les enfants de l'aube' in mosques; a North-West forest
+    preservation feature and a Kapitalis opinion on the Mediterranean
+    environment were noted. Weather, sport results, culture reviews, world news
+    and opinion were dropped.
+  - "Hygiene. npm run agents:discover -- --agent verification wrote 149 flags to
+    data/contrib/verification-2026-12-16.yaml; --agent contradiction wrote 1,657
+    overlapping-tenure candidates to data/contrib/contradiction-2026-12-16.yaml.
+    Both are worklists, not candidate records; the outbox gate reports them as
+    rejected by design. A static scan of data/positions.yaml finds 20 positions
+    with a verified end older than six months (before 2026-06), plus six more
+    dated 2026-06 at the boundary. The same three V9 influence edges remain
+    unmoored: rel-atika-chebil-business-foreign-brands-reported-influence,
+    rel-naoufel-saied-abou-khater-reported-influence and
+    rel-atika-chebil-abdelaziz-makhloufi-reported-influence. V17 has 19 lines
+    mentioning rupture, unchanged. No duplicate event ids were found; the 11
+    events and 42 sources in this file do not collide with canonical ids or each
+    other."
+  - Cutoff and merge. The previous cutoff is 2026-12-15. The new events carry
+    dates up to 2026-12-16 (Bargaoui release and FTAV-Libya accord); a merge
+    pass should move time.cutoff to 2026-12-16, the sweep's coverage date, and
+    update the pinned defaults in scripts/parameters.ts and
+    scripts/test-parameters.ts. scripts/merge-daily.ts advances the cutoff to
+    the newest new record date, so verify it lands on 2026-12-16 or set it by
+    hand. No canonical edit, PR, merge or deploy is part of gate 1.
+  - Outbox gate. The daily file has 42 sources and 11 events (4 A, 4 B, 3 C);
+    the outbox gate reports 53 candidates and 0 rejected, and a direct schema
+    and reference check finds 0 errors across the 11 events and 42 sources. The
+    events are not in canonical data, and every cited actor, institution and
+    location resolves in canonical data (people, institutions, regions).
+  - Access caveats. The African Manager pardon article URL returned HTTP 404 on
+    direct fetch while its text was visible through the search index; the six
+    cited pardon sources returned HTTP 200. TAP and Diwan FM for the pardon were
+    read through search results and are cited in the Bargaoui event sources; the
+    TAP direct page returned a transport error. jort.tn direct fetches met a
+    Cloudflare challenge, so the signed French JORT 119 PDF on pist.tn was read
+    directly. TAP, jort.tn and some ministry sites were read through
+    search-index excerpts or copies; direct sources not read in full are
+    indicated in the research files.
