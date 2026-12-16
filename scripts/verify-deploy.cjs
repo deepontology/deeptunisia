@@ -47,7 +47,7 @@ const KNOWN_RECORD = 'bourguiba';
 /** The address Cloudflare gives the Worker; it must stay out of search indexes. */
 const WORKERS_DEV = 'https://deeptunisia.deeptunisia.workers.dev';
 const RELEASE_PAPER = '/deeptunisia-release-paper-v1.0.0.pdf';
-const RELEASE_PAPER_TITLE = '/Title (deeptunisia-release-paper-v1.0.0)';
+const RELEASE_PAPER_TITLE = '/Title (The Epistemology Is the Compiler)';
 const OUT = (process.env.SHOT_DIR || path.join(os.tmpdir(), 'dt-deploy-shots')) + path.sep;
 fs.mkdirSync(OUT, { recursive: true });
 

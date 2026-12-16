@@ -41,6 +41,7 @@ import { certainlyActive, DASH, BASIS_OPACITY, BASIS_ORDER } from '../src/lib/mo
 import { VALIDATOR_REGISTER } from './validator-register.ts';
 import { loadPublicClaims } from './public-claims.ts';
 import { APPENDIX_BEGIN, extractAppendixA, renderAppendixA } from './paper-appendix.ts';
+import { paperTitleFromMarkdown } from './pdf-metadata.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -575,6 +576,113 @@ const papers = new Map<string, string>();
 			source.includes('/deeptunisia-release-paper-v1.0.0.pdf') && source.includes('the copy bound to that commit')
 		);
 	}
+}
+
+// Release-paper PDF metadata and content checks for both public URLs.
+{
+	const EXPECTED_TITLE = 'The Epistemology Is the Compiler';
+	const papers = [
+		{
+			file: 'deeptunisia-release-paper-v1.0.0.pdf',
+			pages: 47,
+			phrases: ['The Epistemology Is the Compiler', 'Release V1.0.0', 'The tagged GitHub Release for V1.0.0']
+		},
+		{
+			file: 'deeptunisia-release-paper-v1.0.pdf',
+			pages: 18,
+			phrases: ['The Epistemology Is the Compiler', 'DeepEpisteme Systems Paper', 'ABSTRACT']
+		}
+	];
+	for (const paper of papers) {
+		const pdfPath = join(HERE, '..', 'static', paper.file);
+		ok(`the site serves ${paper.file}`, existsSync(pdfPath), paper.file);
+		if (!existsSync(pdfPath)) continue;
+		const info = spawnSync('pdfinfo', [pdfPath], { encoding: 'utf8' });
+		ok(
+			`pdfinfo reads ${paper.file} (install poppler-utils where it is missing)`,
+			info.status === 0 && typeof info.stdout === 'string' && /Pages:\s+\d+/.test(info.stdout),
+			info.error ? String(info.error.message) : `exit ${info.status}`
+		);
+		const infoText = info.stdout ?? '';
+		const field = (label: string) =>
+			(infoText.match(new RegExp(`^${label}:\\s+(.*)$`, 'm'))?.[1] ?? '').trim();
+		ok(`${paper.file} has the clean human paper title`, field('Title') === EXPECTED_TITLE, field('Title'));
+		ok(
+			`${paper.file} Creator and Producer are DeepTunisia`,
+			field('Creator') === 'DeepTunisia' && field('Producer') === 'DeepTunisia',
+			`${field('Creator')} / ${field('Producer')}`
+		);
+		ok(
+			`${paper.file} has no generation timestamps`,
+			!/^CreationDate:/m.test(infoText) && !/^ModDate:/m.test(infoText),
+			(infoText.match(/^(CreationDate|ModDate):.*$/gm) ?? []).join(' | ')
+		);
+		ok(
+			`${paper.file} declares no custom metadata, metadata stream or JavaScript`,
+			field('Custom Metadata') === 'no' && field('Metadata Stream') === 'no' && field('JavaScript') === 'no'
+		);
+		const pages = Number(infoText.match(/Pages:\s+(\d+)/)?.[1] ?? 0);
+		ok(`${paper.file} keeps its page count`, pages === paper.pages, `${pages} vs ${paper.pages}`);
+		ok(`${paper.file} keeps letter page size`, /Page size:\s+612 x 792 pts/.test(infoText), (infoText.match(/Page size:[^\n]+/) ?? [''])[0]);
+		const raw = readFileSync(pdfPath).toString('latin1');
+		const forbidden = [
+			'Chromium',
+			'Skia/PDF',
+			'HeadlessChrome',
+			'Mozilla/5.0',
+			'X11; Linux',
+			'/CreationDate',
+			'/ModDate',
+			'/Metadata',
+			'/ID [',
+			'/Title (deeptunisia-release-paper-v1.0.0)',
+			'/Title (deeptunisia-release-paper-v1.0)'
+		];
+		const hits = forbidden.filter((needle) => raw.includes(needle));
+		ok(`${paper.file} bytes carry no browser, filename-title, timestamp, XMP or ID metadata`, hits.length === 0, hits.join(', '));
+		ok(`${paper.file} bytes carry no generation timestamp literal`, !/D:\d{14}/.test(raw));
+		ok(
+			`${paper.file} raw Info title is the clean human title`,
+			raw.includes(`/Title (${EXPECTED_TITLE})`),
+			'expected /Title literal'
+		);
+		const run = spawnSync('pdftotext', ['-q', pdfPath, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+		const text = (run.stdout ?? '').replace(/\s+/g, ' ');
+		ok(
+			`${paper.file} text remains readable after metadata sanitization`,
+			run.status === 0 && text.length > 80000,
+			`${text.length} chars`
+		);
+		ok(
+			`${paper.file} keeps its expected title and content markers`,
+			paper.phrases.every((phrase) => text.includes(phrase)),
+			paper.phrases.filter((phrase) => !text.includes(phrase)).join(', ')
+		);
+	}
+	const paperSource = readFileSync(join(HERE, '..', 'output', 'deeptunisia-release-paper-v1.0.0.md'), 'utf8');
+	ok('the release-paper title comes from the markdown H1', paperTitleFromMarkdown(paperSource, 'v1.0.0.md') === EXPECTED_TITLE);
+	ok(
+		'the title extractor rejects a source with no H1',
+		(() => {
+			try {
+				paperTitleFromMarkdown('No heading here', 'empty.md');
+				return false;
+			} catch {
+				return true;
+			}
+		})()
+	);
+	const builder = readFileSync(join(HERE, 'build-paper-pdf.ts'), 'utf8');
+	ok(
+		'the release-paper builder sets the HTML title from the markdown H1, not the filename',
+		builder.includes('paperTitleFromMarkdown(markdown, paperPath)') && builder.includes('<title>${escapeHtml(paperTitle)}</title>')
+	);
+	ok(
+		'the release-paper builder sanitizes metadata after rendering',
+		builder.includes("from './pdf-metadata.ts'") && builder.includes('sanitizePdfMetadata(outPath, paperTitle)')
+	);
+	const deployVerifier = readFileSync(join(HERE, 'verify-deploy.cjs'), 'utf8');
+	ok('the deploy verifier expects the sanitized release-paper title', deployVerifier.includes(`'/Title (${EXPECTED_TITLE})'`));
 }
 
 console.log(
