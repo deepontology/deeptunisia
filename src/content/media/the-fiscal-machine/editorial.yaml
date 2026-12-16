@@ -17,4 +17,11 @@ revisions:
     claims_added: 5
     claims_changed: 32
     claims_removed: 0
+  - version: "1.2"
+    date: 2026-12-16
+    notes: "Public correction following reader verification of ARP Finance Committee Report 85563 and primary JORT, BCT, and MoF records: revised Afreximbank total from 3 facilities (USD 1.7B) to 4 facilities (USD 2.20B committed, USD 1.70B / 5,150.7 MDT drawn 2022-2024) by adding the standalone 4 April 2023 Republic of Tunisia (Ministry of Finance) USD 500M loan (Law No. 2023-1, JORT No. 57, 3M SOFR + 5.25% ~10.28% variable, 5y/2y grace, no cash deposit reported in ARP 85563); added primary Grade A sources S29-S32, press/parliamentary sources S33-S34, and Grade A claims D15-D16; clarified that BCT External Debt Report 2024 pp. 21-22 verifies only the 2024 1,588.6 MDT disbursement, end-2024 stock (5,010.9 MDT) and 2024 debt service (609.7 MDT) while 2022/2024 deposit and fixed-rate terms remain Grade B reporting; corrected Business News 10%-11.5% attribution from 2024 alone to 2022-2024 combined (simple first-year net cost on 2024 alone is 14.52%, on 2022 alone 11.24%); and clarified that Decree No. 2026-108 (8 Jun 2026) authorized BCT to conclude Amendment 2 while Law No. 2026-20 (30 Jul 2026, JORT No. 78) ratified it with financial/collateral annexes unpublished."
+    supersedes: "1.1"
+    claims_added: 2
+    claims_changed: 1
+    claims_removed: 0
 license: CC-BY-4.0

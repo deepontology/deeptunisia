@@ -1,4 +1,4 @@
-# The Fiscal Machine - Evidence Ledger (71 verified figures A01-E12; grades: documented / reported / unsubstantiated)
+# The Fiscal Machine - Evidence Ledger (73 verified figures A01-E12; grades: documented / reported / unsubstantiated)
 claims:
 - id: A01
   text:
@@ -623,17 +623,34 @@ claims:
   disputed: false
 - id: D02
   text:
-    en: 'Afreximbank June-July 2026 budget-support loan (Amendment 2): 500.0 million USD (~1,460 MD) (signed 16 Jun 2026; ARP voted 29 Jul 2026). 5.86% fixed (negotiated down from ~9%/9.45% variable) + 0.25% fee, 7y/2y grace. Third deal after Apr 2022 ($700M, 5.76%, $400M collateral at 1.65%) and Nov 2024 ($500M, 5.51%, $350M collateral at 1.65%). Presidential Decree 2026-108 (JORT 8 Jun 2026) published no financial annex: collateral terms for 2026 are unpublished and no internal annex article numbers are cited.'
+    en: 'Afreximbank budget-support facilities (four deals, 2022-2026): USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025). (1) Apr 2022 BCT-for-State initial contract (Decree No. 2022-369): USD 700M, 5.76% fixed, 7y/2y grace, USD 400M deposit at 1.65% (Grade B; 2,089.4 MDT drawn in 2022; 11.24% simple net cost). (2) 4 Apr 2023 standalone Republic of Tunisia (MoF) loan (Law No. 2023-1, JORT No. 57, ARP PDF 85563): USD 500M, 3M SOFR + 5.25% (~10.28% var.), 5y/2y grace, 0.25% fee, no cash deposit reported (Grade A; 1,466.0 MDT drawn in 2023; see D15). (3) Nov 2024 Amendment 1 to 2022 BCT contract (Law No. 2024-52): USD 500M disbursed 31 Dec 2024 (1,588.6 MDT BCT pp. 21-22 [Grade A] / 1,595.3 MDT MoF [Grade B]), 5.51% fixed, 5y/1y grace, USD 350M deposit at 1.65% (Grade B; 14.52% simple 1st-year net cost on 2024 alone vs 10%-11.5% Business News Grade C 2022-2024 combined estimate). (4) Jun-Jul 2026 Amendment 2: USD 500M (~1,460 MD; $427M + $73M), 5.86% fixed (down from ~9%/9.45% var.) + 0.25% fee, 7y/2y grace; Decree No. 2026-108 (8 Jun 2026) authorized BCT to conclude and Law No. 2026-20 (30 Jul 2026, JORT No. 78; ARP 65-20-11) ratified it; financial and collateral annexes remain unpublished (Data Gap 4).'
   grade: reported
   scope: measurement
   sources:
   - S14
+  - S29
+  - S31
+  - S32
+  - S33
+  - S34
   entities:
   - afreximbank
   - arp-parliament
+  - bct-central-bank
+  - mof-tunisia
   sections:
   - S04
-  disputed: false
+  disputed: true
+  dispute:
+    description: 'Reconciliation of Afreximbank facility count ($1.2B prior / $1.7B total vs 4 facilities totaling $2.20B committed, $1.70B drawn 2022-2024)'
+    positions:
+    - claim: '$1.2B previously disbursed and $1.7B total after June 2026 (three facilities)'
+      source: S14
+      holder: 'Afreximbank June 2026 Cairo PR / Managers.tn (counting BCT master contract track only: 2022 + 2024 Amend. 1 + 2026 Amend. 2)'
+    - claim: 'Four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024)'
+      source: S29
+      holder: 'ARP Report 85563 / Law 2023-1 / MoF execution / BCT External Debt Report 2024 (including standalone 2023 Republic of Tunisia loan)'
+    adopted: 'Four facilities totaling USD 2.20B committed and USD 1.70B drawn 2022-2024 verified across both legal tracks (BCT track USD 1.70B + standalone 2023 MoF loan USD 0.50B), corroborated by BCT 2024 stock (5,010.9 MDT) and 2024 interest (281.1 MDT)'
 - id: D03
   text:
     en: 'AfDB September-November 2026 sovereign project loans: Sep 22 package headlined near USD 240 million for EUR 111.5M SONEDE + USD 110M GCT (about USD 237 million at EUR/USD 1.135: EUR 111.5M converts to about USD 126.6M). ONAS Monastir EUR 71M was Board-approved on 25 Nov 2026, pending signing and ratification, not disbursed. SONEDE EUR 111.5M terms (Grade B): 20y maturity, 5y grace, 6M EURIBOR + 0.80%, 0.25% front-end + 0.25% commitment fees.'
@@ -1025,4 +1042,33 @@ claims:
   - mof-tunisia
   sections:
   - S05
+  disputed: false
+- id: D15
+  text:
+    en: 'Standalone April 2023 Republic of Tunisia-Afreximbank budget-support loan (Law No. 2023-1, JORT No. 57): USD 500.0M (~1,530 MD at contract) signed 4 April 2023 directly by the Ministry of Finance (separate from the BCT master contract track). Adopted by ARP plenary on 1 June 2023 (126 for, 2 against, 5 abstentions; Finance Committee 12-0 on 30 May). Variable rate 3-month SOFR + 5.25% (~10.28% at March 2023 SOFR 5.03%, down from initial SOFR + 6.8% offer on $400M), 5y/2y grace, 0.25% admin fee (down from 1.5%), 1% late penalty (down from 2%); no cash collateral deposit mentioned in ARP Finance Committee Report 85563 (pp. 1-8).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S29
+  - S30
+  entities:
+  - mof-tunisia
+  - arp-parliament
+  - afreximbank
+  sections:
+  - S04
+  disputed: false
+- id: D16
+  text:
+    en: 'BCT External Debt Report 2024 primary Afreximbank verification (pp. 18, 21-22, Tables A4, A6, A9, A12): confirms 1,588.6 MDT (USD 500M Amendment 1, Law No. 2024-52) disbursed 31 December 2024, end-2024 outstanding stock of 5,010.9 MDT (6.6% of LT external debt, up from 4.4% in 2023), and 2024 debt service of 609.7 MDT (328.6 MDT principal + 281.1 MDT interest = ~$90.4M). Stock and 2024 interest independently prove all three 2022-2024 facilities (USD 1.70B gross) were drawn; BCT pp. 21-22 verifies only the 2024 disbursement, not the 5.51% rate or $350M deposit (Grade B).'
+  grade: documented
+  scope: measurement
+  sources:
+  - S31
+  entities:
+  - bct-central-bank
+  - mof-tunisia
+  - afreximbank
+  sections:
+  - S04
   disputed: false

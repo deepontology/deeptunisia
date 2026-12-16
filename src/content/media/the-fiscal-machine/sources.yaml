@@ -1,6 +1,6 @@
 # =============================================================================
 # "The Fiscal Machine" - Source Registry
-# All accessed November to 11 December 2026.
+# All accessed November to 16 December 2026.
 # Tiers: 1 = primary official/multilateral document (PLF, ARP, JORT, MoF, INS, BCT, ONEM, IMF, WB, UN-ESCWA, UNICEF, AfDB)
 #        2 = official portal / institutional compilation
 #        3 = established press / parliamentary wire quoting official documents
@@ -141,11 +141,11 @@ sources:
 
   - id: S14
     citation:
-      en: "Managers.tn / African Manager / ilBoursa / BCT External Debt Report 2024 on Afreximbank facilities (Apr 2022, Nov 2024, Jun-Jul 2026); Presidential Decree 2026-108 (JORT 8 Jun 2026) published without the financial annex, so no internal annex article numbers are cited"
-      ar: "تقارير الصحافة البرلمانية وتقرير الدين الخارجي للبنك المركزي 2024 حول قروض أفريكسيمبنك الثلاثة (2022، 2024، 2026)"
+      en: "Managers.tn (30 Jul 2026) / ilBoursa / MosaiqueFM parliamentary reporting on Afreximbank Amendment 2 (Jun-Jul 2026 USD 500M, 5.86% fixed, 7y/2y grace, $427M+$73M, 0.25% fee, ARP 65-20-11 vote; cites $1.2B prior on the BCT contract track only)"
+      ar: "تقارير الصحافة البرلمانية (Managers.tn وilBoursa وموزاييك أف أم) حول الملحق التعديلي عدد 2 لأفريكسيمبنك (جوان-جويلية 2026 بقيمة 500 مليون دولار بفائدة 5.86% وتصويت 65-20-11)"
     url: "https://managers.tn/2026/07/30/la-tunisie-obtient-un-nouveau-pret-de-500-millions-de-dollars-dafreximbank/"
     tier: 3
-    date_consulted: 2026-12-04
+    date_consulted: 2026-12-16
     access: live
     archive_url: null
 
@@ -286,5 +286,65 @@ sources:
     url: "https://www.iort.gov.tn"
     tier: 1
     date_consulted: 2026-12-11
+    access: live
+    archive_url: null
+
+  - id: S29
+    citation:
+      en: "ARP Finance Committee Report on Bill 2023/04 (31 May 2023, PDF 85563, pp. 1-8) and Law No. 2023-1 of 1 June 2023 (JORT No. 57) approving the 4 April 2023 Republic of Tunisia-Afreximbank USD 500M loan (3M SOFR + 5.25%, ~10.28%)"
+      ar: "تقرير لجنة المالية والميزانية بمجلس نواب الشعب حول مشروع القانون عدد 2023/04 (31 ماي 2023، الوثيقة 85563) والقانون عدد 2023-1 المؤرخ في 1 جوان 2023 (الرائد الرسمي عدد 57) لقرض الجمهورية التونسية وأفريكسيمبنك البالغ 500 مليون دولار"
+    url: "https://www.arp.tn/document/download/85563"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S30
+    citation:
+      en: "Ministry of Finance Notice (2 June 2023) confirming ARP plenary adoption (126 for, 2 against, 5 abstentions) of the 4 April 2023 Republic of Tunisia-Afreximbank USD 500M loan agreement"
+      ar: "بلاغ وزارة المالية (2 جوان 2023) حول مصادقة الجلسة العامة لمجلس نواب الشعب (126 نعم، 2 لا، 5 احتفاظ) على اتفاقية قرض 4 أفريل 2023 بقيمة 500 مليون دولار"
+    url: "https://www.finances.gov.tn/fr/actualites-evenements/le-parlement-adopte-un-projet-de-loi-relatif-un-accord-de-pret-de-500"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S31
+    citation:
+      en: "Central Bank of Tunisia (BCT), Statistical Report on External Debt 2024 (pp. 18, 21-22, Tables A4, A6, A9, A12: 1,588.6 MDT disbursed 31 Dec 2024, 5,010.9 MDT stock, 328.6 MDT principal + 281.1 MDT interest paid in 2024) and Law No. 2024-52 (JORT No. 158, 30 Dec 2024, p. 6782); BCT report does not verify the 5.51% rate or $350M deposit"
+      ar: "البنك المركزي التونسي، التقرير الإحصائي حول الدين الخارجي لسنة 2024 (ص 18 و21-22 والجداول A4 وA6 وA9 وA12: صرف 1,588.6 مليون دينار في 31 ديسمبر 2024 وقائم 5,010.9 مليون دينار وخدمة 609.7 مليون دينار) والقانون عدد 2024-52 (الرائد الرسمي عدد 158)؛ ولا يتضمن التقرير نسبة 5.51% أو وديعة 350 مليون دولار"
+    url: "https://www.bct.gov.tn/bct/siteprod/documents/dette.pdf"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S32
+    citation:
+      en: "JORT Presidential Decree No. 2022-369 of 12 April 2022 (JORT No. 40, p. 1013, authorizing BCT for USD 700M); Decree No. 2026-108 of 8 June 2026 (authorizing BCT to conclude Amendment 2); and Law No. 2026-20 of 30 July 2026 (JORT No. 78, 31 Jul 2026, ratifying Amendment 2; financial/collateral annexes unpublished)"
+      ar: "الرائد الرسمي: الأمر الرئاسي عدد 2022-369 المؤرخ في 12 أفريل 2022 (العدد 40، ص 1013)؛ الأمر عدد 2026-108 المؤرخ في 8 جوان 2026 للترخيص للبنك المركزي؛ والقانون عدد 2026-20 المؤرخ في 30 جويلية 2026 (العدد 78، مصادقة الملحق التعديلي عدد 2 دون نشر الملاحق المالية)"
+    url: "https://www.iort.gov.tn"
+    tier: 1
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S33
+    citation:
+      en: "IRBE7 (28 Dec 2024) parliamentary report on ARP Bill 083/2024 detailing Amendment 1 (5.51% fixed, 0.25% fee, USD 350M deposit at 1.65% over 5y) and April 2022 initial terms (USD 700M, 5.76% fixed, 7y/2y grace, USD 400M deposit)"
+      ar: "تقرير IRBE7 (28 ديسمبر 2024) حول مشروع القانون عدد 083/2024 المتضمن لشروط الملحق الأول (5.51%، عمولة 0.25%، وديعة 350 مليون دولار بـ 1.65% على 5 سنوات) وشروط قرض أفريل 2022 (700 مليون دولار، 5.76%، وديعة 400 مليون دولار)"
+    url: "https://irbe7.com/actualites/articles/larp-approuve-un-credit-supplementaire-de-500-millions-de-dollars-dafreximbank/67700d2248c5ad0d5d273aed"
+    tier: 3
+    date_consulted: 2026-12-16
+    access: live
+    archive_url: null
+
+  - id: S34
+    citation:
+      en: "African Manager (June 2026) citing MoF Provisional Budget Execution to end-2025 (2,089.4 + 1,466.0 + 1,595.3 + 0 = 5,150.7 MDT across 2022-2025), identifying June 2026 as a fourth loan agreement, and citing Business News 10%-11.5% 2022-2024 combined net-cost estimate"
+      ar: "تقرير African Manager (جوان 2026) نقلا عن التنفيذ المؤقت لميزانية وزارة المالية حتى نهاية 2025 (2,089.4 + 1,466.0 + 1,595.3 + 0 = 5,150.7 مليون دينار)، باعتبار قرض جوان 2026 الاتفاق الرابع، ونقلا عن تقدير Business News للكلفة الصافية المجمعة 10%-11.5% لسنتي 2022-2024"
+    url: "https://africanmanager.com/afreximbank-tunisie-515-milliards-de-dinars-en-quatre-ans-et-une-relation-financiere-qui-merite-detre-nommee/"
+    tier: 3
+    date_consulted: 2026-12-16
     access: live
     archive_url: null

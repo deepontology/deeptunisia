@@ -76,8 +76,8 @@ const FISCAL_KEYS = [
 
 console.log('\n  ── fiscal evidence: bundle and vocabulary ──\n');
 
-ok('the bundle carries 71 graded claims', claims.length === 71, `${claims.length} claims`);
-ok('the bundle carries 28 primary sources', sources.length === 28, `${sources.length} sources`);
+ok('the bundle carries 73 graded claims', claims.length === 73, `${claims.length} claims`);
+ok('the bundle carries 34 primary sources', sources.length === 34, `${sources.length} sources`);
 ok(
 	'every source has a live URL and EN + AR citation',
 	sources.every(
@@ -102,8 +102,8 @@ for (const locale of ['en', 'fr', 'ar'] as const) {
 	ok(`${locale} grade labels are distinct and name their letter`, new Set(labels).size === 3 && /\bA\b/.test(labels[0]) && /\bB\b/.test(labels[1]) && /\bC\b/.test(labels[2]), labels.join(' / '));
 	ok(
 		`${locale} source title formats the count`,
-		format(locale, 'media.fiscal.sources.title', { sources: 28 }).includes('28'),
-		format(locale, 'media.fiscal.sources.title', { sources: 28 })
+		format(locale, 'media.fiscal.sources.title', { sources: 34 }).includes('34'),
+		format(locale, 'media.fiscal.sources.title', { sources: 34 })
 	);
 }
 ok('EN grade label is Documented (Grade A)', gradeLabel('en', 'documented') === 'Documented (Grade A)', gradeLabel('en', 'documented'));
@@ -130,6 +130,8 @@ for (const [name, paper] of [
 	const counts: Record<string, number> = {};
 	const a26: string[] = [];
 	const d02: string[] = [];
+	const d15: string[] = [];
+	const d16: string[] = [];
 	const b06: string[] = [];
 	let total = 0;
 	let sourceNoteChips = 0;
@@ -146,12 +148,14 @@ for (const [name, paper] of [
 				counts[id] = (counts[id] ?? 0) + 1;
 				if (id === 'A26') a26.push(block.text);
 				if (id === 'D02') d02.push(block.text);
+				if (id === 'D15') d15.push(block.text);
+				if (id === 'D16') d16.push(block.text);
 				if (id === 'B06') b06.push(`${sec.id} ${block.text.slice(0, 120)}`);
 			}
 		}
 	}
 	const unique = Object.keys(counts).length;
-	ok(`${name}: inline chips are selected highlights, not all 71`, total === 32 && unique === 24, `${total} chips, ${unique} unique`);
+	ok(`${name}: inline chips are selected highlights, not all 73`, total === 34 && unique === 26, `${total} chips, ${unique} unique`);
 	ok(`${name}: no chip lands on an italic source note`, sourceNoteChips === 0, `${sourceNoteChips} notes`);
 	ok(`${name}: no paragraph carries more than three chips`, overCap === 0);
 	ok(`${name}: A26 attaches exactly once`, counts.A26 === 1 && a26.length === 1, `${counts.A26 ?? 0}`);
@@ -166,10 +170,12 @@ for (const [name, paper] of [
 		Boolean(d02[0] && /June-July 2026|juin-juillet 2026|جوان-جويلية 2026/i.test(d02[0])),
 		d02[0]?.slice(0, 70) ?? 'missing'
 	);
+	ok(`${name}: D15 attaches once to the 85563 Afreximbank paragraph`, counts.D15 === 1 && d15.length === 1, `${counts.D15 ?? 0}`);
+	ok(`${name}: D16 attaches once to the BCT 5,010.9 stock paragraph`, counts.D16 === 1 && d16.length === 1, `${counts.D16 ?? 0}`);
 	ok(`${name}: B06 attaches only to the free-products paragraph`, counts.B06 === 1 && b06.length === 1 && b06[0].includes('sec-2'), b06.join(' | ') || 'none');
 	ok(`${name}: B07 attaches once and not on a source note`, counts.B07 === 1, `${counts.B07 ?? 0}`);
 	ok(
-		`${name}: every chip names a real 71-claim id`,
+		`${name}: every chip names a real claim id`,
 		Object.keys(counts).every((id) => claims.some((c) => c.id === id))
 	);
 }
@@ -191,13 +197,13 @@ const citationMatches = (q: string) =>
 		)
 		.map((c) => c.id);
 
-ok('ledger filter all keeps 71 claims', idsFor('all', '').length === 71, `${idsFor('all', '').length}`);
-ok('ledger filter documented keeps 63', idsFor('documented', '').length === 63);
+ok('ledger filter all keeps 73 claims', idsFor('all', '').length === 73, `${idsFor('all', '').length}`);
+ok('ledger filter documented keeps 65', idsFor('documented', '').length === 65);
 ok('ledger filter reported keeps 7', idsFor('reported', '').length === 7);
 ok('ledger filter unsubstantiated keeps 1', idsFor('unsubstantiated', '').length === 1);
-ok('ledger filter disputed keeps 9', idsFor('disputed', '').length === 9);
+ok('ledger filter disputed keeps 10', idsFor('disputed', '').length === 10);
 
-for (const sourceId of ['S05', 'S14', 'S28']) {
+for (const sourceId of ['S05', 'S14', 'S28', 'S29', 'S31', 'S32']) {
 	const expected = claims.filter((c) => (c.sources ?? []).includes(sourceId)).map((c) => c.id);
 	const got = idsFor('all', sourceId);
 	ok(
@@ -217,7 +223,7 @@ for (const term of ['BCT', 'IMF', 'Central Bank']) {
 		`${got.size} results`
 	);
 }
-ok('search "BCT" surfaces a citation-only match (D02)', idsFor('all', 'BCT').includes('D02') && !textOnly('BCT').includes('D02'));
+ok('search "IRBE7" surfaces a citation-only match (D02)', idsFor('all', 'IRBE7').includes('D02') && !textOnly('IRBE7').includes('D02'));
 ok('search "IMF" still finds claim text matches', textOnly('IMF').every((id) => idsFor('all', 'IMF').includes(id)));
 ok('search "Afreximbank" still finds claim text matches', idsFor('all', 'Afreximbank').includes('D02'));
 ok('search "91.38" finds a numeric text match', idsFor('all', '91.38').length > 0, `${idsFor('all', '91.38').length} results`);
@@ -246,41 +252,41 @@ const sourceStart = html.lastIndexOf('<section', html.indexOf('id="sec-sources"'
 const sourceEnd = html.indexOf('</section>', html.indexOf('id="sec-sources"'));
 const sourceSection = sourceStart >= 0 && sourceEnd > sourceStart ? html.slice(sourceStart, sourceEnd) : '';
 const sourceText = text(sourceSection);
-ok('sources appendix heading says Sources (28)', sourceText.includes('Sources (28)'), sourceText.slice(0, 80));
+ok('sources appendix heading says Sources (34)', sourceText.includes('Sources (34)'), sourceText.slice(0, 80));
 ok(
-	'sources appendix describes all 28 sources cited by the 71 claims',
-	sourceText.includes('All 28 primary sources cited by the 71 graded claims'),
+	'sources appendix describes all 34 sources cited by the 73 claims',
+	sourceText.includes('All 34 primary sources cited by the 73 graded claims'),
 	sourceText.slice(0, 160)
 );
 const sourceItemCount = (sourceSection.match(/class="[^"]*\bsource-item\b[^"]*"/g) ?? []).length;
-ok('sources appendix renders 28 source entries', sourceItemCount === 28, `${sourceItemCount} entries`);
+ok('sources appendix renders 34 source entries', sourceItemCount === 34, `${sourceItemCount} entries`);
 const sourceAnchors = [...sourceSection.matchAll(/<a\b[^>]*>/g)]
 	.map((m) => m[0])
 	.filter((tag) => /class="[^"]*\bsource-link\b/.test(tag));
-ok('sources appendix has 28 live source links', sourceAnchors.length === 28, `${sourceAnchors.length} links`);
+ok('sources appendix has 34 live source links', sourceAnchors.length === 34, `${sourceAnchors.length} links`);
 const hrefs = sourceAnchors.map((tag) => {
 	const m = tag.match(/href="([^"]+)"/);
 	return m ? decode(m[1]) : '';
 });
 const wantedUrls = new Set(sources.map((s) => String(s.url)));
-ok('every source link href matches the bundle URL set', hrefs.length === 28 && new Set(hrefs).size === wantedUrls.size && hrefs.every((h) => wantedUrls.has(h)));
+ok('every source link href matches the bundle URL set', hrefs.length === 34 && new Set(hrefs).size === wantedUrls.size && hrefs.every((h) => wantedUrls.has(h)));
 ok('every source link opens a new tab safely', sourceAnchors.every((tag) => /target="_blank"/.test(tag) && /rel="noopener"/.test(tag)));
 ok('sources appendix lists every source id and consultation date', sources.every((s) => sourceSection.includes(`>${s.id}<`) && sourceText.includes('Consulted')));
 ok(
-	'cover actions carry a visible Sources (28) jump link',
+	'cover actions carry a visible Sources (34) jump link',
 	(() => {
 		const start = html.indexOf('class="cover-actions');
 		const cover = start >= 0 ? html.slice(start, html.indexOf('</header>', start)) : '';
-		return /href="#sec-sources"/.test(cover) && text(cover).includes('Sources (28)');
+		return /href="#sec-sources"/.test(cover) && text(cover).includes('Sources (34)');
 	})()
 );
 ok(
-	'ledger top carries a 28 sources cited jump link',
+	'ledger top carries a 34 sources cited jump link',
 	(() => {
 		const start = html.lastIndexOf('<section', html.indexOf('id="sec-ledger"'));
 		const end = html.indexOf('</section>', html.indexOf('id="sec-ledger"'));
 		const ledger = start >= 0 && end > start ? html.slice(start, end) : '';
-		return /href="#sec-sources"/.test(ledger) && text(ledger).includes('28 sources cited');
+		return /href="#sec-sources"/.test(ledger) && text(ledger).includes('34 sources cited');
 	})()
 );
 ok(
@@ -291,7 +297,7 @@ ok(
 		return /href="#sec-0"/.test(m[1]) && /href="#sec-ledger"/.test(m[1]) && /href="#sec-sources"/.test(m[1]);
 	})()
 );
-ok('desktop toc includes the sources appendix item', /class="[^"]*\btoc-item\b[^"]*"[^>]*>\s*Sources \(28\)\s*<\/button>/.test(html));
+ok('desktop toc includes the sources appendix item', /class="[^"]*\btoc-item\b[^"]*"[^>]*>\s*Sources \(34\)\s*<\/button>/.test(html));
 ok('page shows the evidence explainer', text(html).includes('Boxes like D01 highlight selected paragraph claims'));
 const keyStart = html.indexOf('class="evidence-key');
 const keyHtml = keyStart >= 0 ? html.slice(keyStart, keyStart + 5000) : '';
@@ -299,22 +305,28 @@ const keyText = text(keyHtml);
 ok('evidence key names all three grades and the dispute mark', ['Grade A · documented', 'Grade B · reported', 'Grade C · unsubstantiated', '! · disputed'].every((part) => keyText.includes(part)), keyText.slice(0, 160));
 ok(
 	'ledger filters use the unified grade vocabulary',
-	['All (71)', 'Documented (Grade A)', 'Reported (Grade B)', 'Unsubstantiated (Grade C)', 'Disputed'].every((label) =>
+	['All (73)', 'Documented (Grade A)', 'Reported (Grade B)', 'Unsubstantiated (Grade C)', 'Disputed'].every((label) =>
 		new RegExp(`>\\s*${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*<`).test(html)
 	)
 );
 ok('ledger row grade text is the unified label', text(html).includes('Documented (Grade A)') && text(html).includes('Unsubstantiated (Grade C)'));
 ok(
-	'built page renders 32 chips with a disclosure cue and 24 unique claim ids',
+	'built page renders 34 chips with a disclosure cue and 26 unique claim ids',
 	(() => {
 		const labels = [...html.matchAll(/aria-label="Evidence claim ([A-DE][0-9]{2}), grade: [^"]*"/g)].map((m) => m[1]);
-		return labels.length === 32 && new Set(labels).size === 24 && (html.match(/class="[^"]*\bcue\b[^"]*"/g) ?? []).length === 32;
+		return labels.length === 34 && new Set(labels).size === 26 && (html.match(/class="[^"]*\bcue\b[^"]*"/g) ?? []).length === 34;
 	})()
 );
-ok('built page has one A26 chip and one D02 chip', (html.match(/aria-label="Evidence claim A26,/g) ?? []).length === 1 && (html.match(/aria-label="Evidence claim D02,/g) ?? []).length === 1);
+ok(
+	'built page has one A26, D02, D15 and D16 chip',
+	(html.match(/aria-label="Evidence claim A26,/g) ?? []).length === 1 &&
+		(html.match(/aria-label="Evidence claim D02,/g) ?? []).length === 1 &&
+		(html.match(/aria-label="Evidence claim D15,/g) ?? []).length === 1 &&
+		(html.match(/aria-label="Evidence claim D16,/g) ?? []).length === 1
+);
 ok(
 	'ledger rows expose aria-expanded in the built page',
-	(html.match(/<button\b[^>]*class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded="false"/g) ?? []).length === 71,
+	(html.match(/<button\b[^>]*class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded="false"/g) ?? []).length === 73,
 	`${(html.match(/<button\b[^>]*class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded="false"/g) ?? []).length} rows`
 );
 
@@ -335,6 +347,57 @@ ok('mobile contents closes before measuring target', experienceSrc.includes('fun
 ok('mobile contents control appears below 980px and stays in flow', /@media \(max-width: 980px\)\s*\{\s*\.mobile-toc\s*\{\s*display:\s*block;/.test(experienceSrc));
 ok('source appendix links are accent and underlined at rest', /\.source-link\s*\{[\s\S]*?color:\s*var\(--accent\)[\s\S]*?text-decoration:\s*underline/.test(experienceSrc));
 ok('ledger sources link is accent and underlined', /\.ledger-sources-link\s*\{[\s\S]*?color:\s*var\(--accent\)[\s\S]*?text-decoration:\s*underline/.test(experienceSrc));
+
+console.log('\n  ── fiscal evidence: Afreximbank v1.2 corrections ──\n');
+
+const d02Claim = claims.find((c) => c.id === 'D02');
+const d15Claim = claims.find((c) => c.id === 'D15');
+const d16Claim = claims.find((c) => c.id === 'D16');
+ok(
+	'D02 reflects four facilities totaling USD 2.20B committed and 1.70B / 5,150.7 MDT drawn',
+	Boolean(
+		d02Claim &&
+			d02Claim.grade === 'reported' &&
+			d02Claim.disputed === true &&
+			['2.20B', '1.70B', '5,150.7', '85563', '14.52%', 'Decree No. 2026-108', 'Law No. 2026-20'].every((t) =>
+				d02Claim.text.en.includes(t)
+			)
+	)
+);
+ok(
+	'D15 is Grade A and documents the standalone 2023 MoF USD 500M loan',
+	Boolean(
+		d15Claim &&
+			d15Claim.grade === 'documented' &&
+			['Law No. 2023-1', '85563', 'SOFR + 5.25%', '10.28%'].every((t) => d15Claim.text.en.includes(t))
+	)
+);
+ok(
+	'D16 is Grade A and isolates BCT 2024 verification vs Grade B collateral/rates',
+	Boolean(
+		d16Claim &&
+			d16Claim.grade === 'documented' &&
+			['1,588.6 MDT', '5,010.9 MDT', '281.1 MDT'].every((t) => d16Claim.text.en.includes(t))
+	)
+);
+const afrexCsv = readFileSync(join(ROOT, 'src', 'content', 'media', 'the-fiscal-machine', 'data', 'afreximbank_afdb.csv'), 'utf8');
+ok(
+	'afreximbank_afdb.csv carries all four Afreximbank facility rows (2022, 2023, 2024, 2026)',
+	['D02_2022', 'D02_2023', 'D02_2024', 'D02_2026', 'Law 2023-1', '14.52%', '85563', 'Decree 2026-108', 'Law 2026-20'].every((t) =>
+		afrexCsv.includes(t)
+	)
+);
+ok(
+	'Afreximbank deal explorer models all four deals and gates deposit display on locked > 0',
+	["yr: '2022'", "yr: '2023'", "yr: '2024'", "yr: '2026'", 'selectedDeal.locked > 0', '14.52%', 'Decree 2026-108'].every((t) =>
+		experienceSrc.includes(t)
+	)
+);
+const pageText = text(html);
+ok(
+	'built page carries visible v1.2 correction note and key Afreximbank corrections',
+	['Correction v1.2 (16 December 2026)', '85563', '14.52%', 'Decree 2026-108', 'Law 2026-20', '5,150.7'].every((t) => pageText.includes(t))
+);
 
 console.log(`\n  ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}\n`);
 process.exit(failures > 0 ? 1 : 0);

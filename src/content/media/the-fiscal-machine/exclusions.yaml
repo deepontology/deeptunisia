@@ -31,9 +31,9 @@ exclusions:
     category: data-gap
 
   - claim: "DATA GAP 04: Afreximbank June 2026 USD 500M contract financial annexes"
-    reason: "Presidential Decree 2026-108 (JORT 8 June 2026) was published without the financial annex. No internal annex article numbers are cited anywhere in this bundle. Whether a blocked low-yield cash deposit applies like 2022 ($400M) and 2024 ($350M) is publicly unverifiable."
+    reason: "Presidential Decree No. 2026-108 (8 June 2026) authorized BCT to conclude Amendment 2, and Law No. 2026-20 (30 July 2026, JORT No. 78) ratified it following the 29 July ARP vote (65-20-11), but neither published the contract text or financial and collateral annexes. No internal annex article numbers are cited anywhere in this bundle. Whether a blocked low-yield cash deposit applies like 2022 ($400M) and 2024 ($350M) is publicly unverifiable."
     grade: documented
-    sources: [S14]
+    sources: [S14, S32]
     category: data-gap
 
   - claim: "DATA GAP 05: Bilateral loan terms and non-resident BCT FX deposit conditions"
@@ -164,10 +164,10 @@ exclusions:
     sources: [S19]
     category: contradiction-resolved
 
-  - claim: "CONTRADICTION 12: Afreximbank sequence ('2023 $500M') and rates (9% vs 9.45% vs 5.86% vs 10-11.5%)"
-    reason: "Resolved: three distinct deals (Apr 2022 $700M at 5.76%/$400M collateral; Nov 2024 $500M at 5.51%/$350M collateral with 10-11.5% Grade C effective net cost; Jun-Jul 2026 $500M at 5.86% fixed negotiated from ~9%/9.45% variable, collateral undisclosed)."
+  - claim: "CONTRADICTION 12: Afreximbank facility count ($1.2B/$1.7B vs $2.20B across 4 deals) and rates (5.76% vs 10.28% vs 5.51% vs 5.86% vs 10%-11.5% / 14.52%)"
+    reason: "Resolved via two legal tracks: Afreximbank's June 2026 Cairo PR and Managers.tn ('$1.2B previously disbursed / $1.7B total') counted only the BCT-signed master contract track (Apr 2022 $700M Decree 2022-369 + Nov 2024 Amendment 1 $500M Law 2024-52 + Jun-Jul 2026 Amendment 2 $500M Decree 2026-108 / Law 2026-20). Primary ARP, JORT, MoF, and BCT records confirm FOUR facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024, 0 MDT in 2025), including the standalone 4 Apr 2023 Republic of Tunisia (MoF) USD 500M loan under Law No. 2023-1 (JORT No. 57; ARP PDF 85563) at 3M SOFR + 5.25% (~10.28% variable, Grade A). BCT 2024 External Debt Report confirms all three 2022-2024 loans via 1,588.6 MDT disbursed 31 Dec 2024, 5,010.9 MDT end-2024 stock, and 281.1 MDT interest paid in 2024 (Grade A). Rates: 5.76% fixed (2022, $400M deposit Grade B; 11.24% simple net cost), ~10.28% var. (2023, Grade A, no deposit cited), 5.51% fixed (2024, $350M deposit Grade B; 14.52% simple 1st-year net cost on 2024 alone vs Business News 10%-11.5% Grade C 2022-2024 combined net estimate), and 5.86% fixed down from ~9%/9.45% var. (2026, annex unpublished)."
     grade: reported
-    sources: [S14]
+    sources: [S14, S29, S30, S31, S32, S33, S34]
     category: contradiction-resolved
 
   - claim: "CONTRADICTION 13: LF 2026 external borrowing identified (2.98B vs full breakdown)"

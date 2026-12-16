@@ -61,7 +61,7 @@ entities:
     mention_count: 5
     graph_link: /network?entity=afreximbank
     description:
-      en: "African Export-Import Bank providing three direct budget-support facilities to Tunisia in 2022, 2024, and 2026 totaling USD 1.7B"
+      en: "African Export-Import Bank providing four direct budget-support facilities to Tunisia in 2022, 2023, 2024, and 2026 totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024 across three BCT-signed master contract tranches and one standalone 2023 Republic of Tunisia contract)"
   - id: afdb-bank
     name:
       en: "African Development Bank (AfDB)"

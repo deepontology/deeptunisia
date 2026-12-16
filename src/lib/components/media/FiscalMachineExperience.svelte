@@ -120,13 +120,50 @@
 	];
 
 	// Sec 4: Afreximbank Deal Explorer
-	let afrexIdx = $state<number>(1);
+	let afrexIdx = $state<number>(2);
 	const afrexDeals = [
-		{ yr: '2022', headline: '$700M', rate: '5.76%', locked: 400, net: 300, total: 700, redacted: false, eff: 'Locked $400M @ 1.65%' },
-		{ yr: '2024', headline: '$500M', rate: '5.51%', locked: 350, net: 150, total: 500, redacted: false, eff: '70% locked -> $150M net (~10-11.5% eff.)' },
-		{ yr: '2026', headline: '$500M', rate: '5.86% fixed', locked: 0, net: 500, total: 500, redacted: true, eff: 'Decree 2026-108: Financial annex unpublished' }
+		{
+			yr: '2022',
+			headline: '$700M',
+			rate: '5.76% fixed',
+			locked: 400,
+			net: 300,
+			total: 700,
+			redacted: false,
+			eff: 'BCT-for-State (Decree 2022-369) · $400M deposit @ 1.65% (Grade B) · 11.24% simple net cost'
+		},
+		{
+			yr: '2023',
+			headline: '$500M',
+			rate: '3M SOFR + 5.25% (~10.28% var.)',
+			locked: 0,
+			net: 500,
+			total: 500,
+			redacted: false,
+			eff: 'Direct MoF/Republic of Tunisia loan (Law 2023-1) · No cash deposit reported in ARP 85563 (Grade A)'
+		},
+		{
+			yr: '2024',
+			headline: '$500M',
+			rate: '5.51% fixed',
+			locked: 350,
+			net: 150,
+			total: 500,
+			redacted: false,
+			eff: 'BCT Amend. 1 (Law 2024-52; BCT 2024 disb. Grade A) · 70% locked @ 1.65% (Grade B) -> $150M net (14.52% 1st-yr simple net cost)'
+		},
+		{
+			yr: '2026',
+			headline: '$500M',
+			rate: '5.86% fixed',
+			locked: 0,
+			net: 500,
+			total: 500,
+			redacted: true,
+			eff: 'BCT Amend. 2 · Decree 2026-108 (authorizing BCT) & Law 2026-20 (ratifying)'
+		}
 	];
-	const selectedDeal = $derived(afrexDeals[afrexIdx] ?? afrexDeals[1]);
+	const selectedDeal = $derived(afrexDeals[afrexIdx] ?? afrexDeals[2]);
 
 	// Forensic Ledger
 	let ledgerFilter = $state<LedgerFilter>('all');
@@ -203,8 +240,10 @@
 
 	const dict = {
 		en: {
-			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118',
-			readNote: 'Full interactive edition (9 sections, 71 graded claims, 28 primary sources, 20 reconciled contradictions, 13 open data gaps).',
+			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118 · V1.2',
+			readNote: 'Full interactive edition (9 sections, {claims} graded claims, {sources} primary sources, 20 reconciled contradictions, 13 open data gaps).',
+			correctionTitle: 'Correction v1.2 (16 December 2026)',
+			correctionBody: 'Thanks to a reader who pointed us to Assembly Finance Committee Report No. 85563, we corrected the Afreximbank record from three facilities totaling USD 1.70B to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn across 2022-2024): adding the standalone 4 April 2023 Republic of Tunisia USD 500M loan (Law No. 2023-1, 3M SOFR + 5.25% ~10.28% variable, no cash deposit reported in Report 85563); scoping BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement while keeping 2022/2024 deposit and fixed-rate terms at Grade B; clarifying that Business News 10%-11.5% (Grade C) covers 2022-2024 combined whereas 2024 alone carries a 14.52% simple first-year net cost (2022 alone 11.24%); and distinguishing Decree No. 2026-108 (authorizing BCT) from Law No. 2026-20 (ratifying Amendment 2, financial annexes unpublished).',
 			heroStats: [
 				{ k: 'TAX SHARE (LAW 2026-22)', v: '91.38%', s: '49.60B / 54.28B TND' },
 				{ k: 'GROSS TREASURY NEEDS', v: '28.12B TND', s: '≈ $9.50B · 9.80B BCT Art. 12' },
@@ -212,7 +251,7 @@
 				{ k: 'NET FX RESERVES', v: '87 Days', s: '22.89B TND (3 Dec 2026)' }
 			],
 			tocTitle: 'CONTENTS',
-			tocLedger: 'Forensic Claim Ledger (71)',
+			tocLedger: 'Forensic Claim Ledger ({claims})',
 			pdfEn: 'PDF (EN)',
 			pdfFr: 'PDF (FR)',
 			pdfAr: 'PDF (AR)',
@@ -240,13 +279,13 @@
 			fig3Income: 'Share of Household Income',
 			fig3CapDinars: 'Measured as share of total subsidy dinars, the top 3 deciles capture 42.61% vs 19.09% for the bottom 3 (gasoline gap: 202x-212x).',
 			fig3CapIncome: 'Measured as share of household disposable income, subsidies equal 16.47% for D1 vs 3.42% for D10 (+2.6 pp poverty if cut uncompensated).',
-			fig4Title: 'Figure 4: 2025 Commercial-Bank Crossover & Afreximbank Collateral Terms',
+			fig4Title: 'Figure 4: 2025 Commercial-Bank Crossover & Four Afreximbank Facilities ($2.20B)',
 			fig4Sec: 'Securities Portfolio Gains: 43.4% (3,652 MD, +33.2%)',
 			fig4Lend: 'Lending Net Interest Margin: 37.7% (3,170 MD, -14.6%)',
-			fig4Redacted: 'Financial annex unpublished (Decree 2026-108)',
+			fig4Redacted: 'Financial annex unpublished (Decree 2026-108 authorizing BCT & Law 2026-20 ratifying)',
 			fig4Causal: 'Causal boundary: observed bank sovereign exposure doubled (9.04% -> 18.34%) alongside 4 years of real credit contraction; 9.05% zero-risk Treasury yields provide a plausible balance-sheet mechanism, though aggregate series alone do not isolate credit supply from demand.',
 			ledgerTitle: 'Forensic Claim & Primary-Source Ledger',
-			ledgerSub: 'Filter or click any of the 71 graded claims to inspect its exact primary sources and audit note.',
+			ledgerSub: 'Filter or click any of the {claims} graded claims to inspect its exact primary sources and audit note.',
 			ledgerPlaceholder: 'Search claims or sources (e.g. Afreximbank, SMIG, BCT, S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'Policy Paper (EN PDF)' },
@@ -257,8 +296,10 @@
 			]
 		},
 		fr: {
-			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118',
-			readNote: 'Édition interactive intégrale (9 sections, 71 faits gradués, 28 sources primaires, 20 contradictions réconciliées, 13 lacunes de données).',
+			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118 · V1.2',
+			readNote: 'Édition interactive intégrale (9 sections, {claims} faits gradués, {sources} sources primaires, 20 contradictions réconciliées, 13 lacunes de données).',
+			correctionTitle: 'Correction v1.2 (16 décembre 2026)',
+			correctionBody: 'Grâce à un lecteur qui nous a signalé le rapport de la commission des finances de l\'ARP n° 85563, nous avons corrigé le bilan Afreximbank de trois facilités totalisant 1,70 Md$ à quatre facilités totalisant 2,20 Md$ engagés (1,70 Md$ / 5 150,7 MDT tirés sur 2022-2024) : ajout du prêt autonome de la République tunisienne du 4 avril 2023 de 500 M$ (Loi n° 2023-1, SOFR 3M + 5,25 % ~10,28 % variable, sans dépôt en numéraire mentionné dans le rapport 85563) ; restriction de la référence au Rapport de la BCT sur la dette extérieure 2024 (pp. 21-22) au seul décaissement de 1 588,6 MDT en 2024 tout en maintenant les dépôts et taux fixes 2022/2024 au grade B ; précision que l\'estimation de 10 %-11,5 % (grade C) couvre l\'ensemble 2022-2024 alors que 2024 seule présente un coût net simple la première année de 14,52 % (11,24 % sur 2022 seule) ; et distinction entre le décret n° 2026-108 (autorisant la BCT) et la loi n° 2026-20 (ratifiant l\'avenant n° 2, annexes non publiées).',
 			heroStats: [
 				{ k: 'PART FISCALE (LOI 2026-22)', v: '91,38 %', s: '49,60 / 54,28 Md TND' },
 				{ k: 'BESOINS TRÉSOR 2027', v: '28,12 Md TND', s: '≈ 9,50 Md$ · BCT 9,80 Md' },
@@ -266,7 +307,7 @@
 				{ k: 'RÉSERVES NETTES BCT', v: '87 Jours', s: '22,89 Md TND (3 déc 2026)' }
 			],
 			tocTitle: 'SOMMAIRE',
-			tocLedger: 'Registre des preuves (71)',
+			tocLedger: 'Registre des preuves ({claims})',
 			pdfEn: 'PDF (EN)',
 			pdfFr: 'PDF (FR)',
 			pdfAr: 'PDF (AR)',
@@ -294,13 +335,13 @@
 			fig3Income: 'Part du revenu des ménages',
 			fig3CapDinars: 'En part des dinars de subvention, les 30 % les plus aisés captent 42,61 % contre 19,09 % pour les 30 % les plus pauvres (écart essence : 202x-212x).',
 			fig3CapIncome: 'En part du revenu disponible, les subventions pèsent 16,47 % pour D1 contre 3,42 % pour D10 (+2,6 pts de pauvreté sans compensation).',
-			fig4Title: 'Figure 4 : Croisement bancaire 2025 et garanties Afreximbank',
+			fig4Title: 'Figure 4 : Croisement bancaire 2025 et quatre facilités Afreximbank (2,20 Md$)',
 			fig4Sec: 'Gains portefeuille-titres : 43,4 % (3 652 MD, +33,2 %)',
 			fig4Lend: 'Marge nette sur crédits : 37,7 % (3 170 MD, -14,6 %)',
-			fig4Redacted: 'Annexe financière non publiée (Décret 2026-108)',
+			fig4Redacted: 'Annexe financière non publiée (Décret 2026-108 autorisant la BCT et Loi 2026-20 ratifiant)',
 			fig4Causal: 'Limite causale : l’exposition souveraine bancaire a doublé (9,04 % -> 18,34 %) pendant 4 ans de recul du crédit réel ; les rendements souverains à 9,05 % offrent un mécanisme plausible sans isoler à eux seuls offre et demande.',
 			ledgerTitle: 'Registre forensique des preuves et sources primaires',
-			ledgerSub: 'Filtrez ou cliquez sur l’un des 71 faits gradués pour inspecter ses sources primaires.',
+			ledgerSub: 'Filtrez ou cliquez sur l’un des {claims} faits gradués pour inspecter ses sources primaires.',
 			ledgerPlaceholder: 'Rechercher affirmations ou sources (ex. Afreximbank, SMIG, BCT, S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'Rapport complet (PDF FR)' },
@@ -311,8 +352,10 @@
 			]
 		},
 		ar: {
-			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118',
-			readNote: 'النسخة التفاعلية الكاملة (9 أقسام، 71 معطى مصنفا، 28 مصدرا أوليا، 20 تناقضا مسوى، و13 فجوة بيانات).',
+			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118 · النسخة 1.2',
+			readNote: 'النسخة التفاعلية الكاملة (9 أقسام، {claims} معطى مصنفا، {sources} مصدرا أوليا، 20 تناقضا مسوى، و13 فجوة بيانات).',
+			correctionTitle: 'تصحيح النسخة 1.2 (16 ديسمبر 2026)',
+			correctionBody: 'بفضل قارئ لفت انتباهنا إلى تقرير لجنة المالية بمجلس نواب الشعب عدد 85563، صححنا سجل أفريكسيمبنك من ثلاثة قروض بقيمة 1.70 مليار دولار إلى أربعة تسهيلات بقيمة إجمالية متعاقد عليها تبلغ 2.20 مليار دولار (سُحب منها 1.70 مليار دولار / 5,150.7 مليون دينار بين 2022 و2024): بإضافة القرض المستقل للجمهورية التونسية بتاريخ 4 أفريل 2023 البالغ 500 مليون دولار (القانون عدد 2023-1، سوفر 3 أشهر + 5.25% نحو 10.28% متغيرة، دون ذكر وديعة ضمان في التقرير 85563)؛ وحصر استشهاد تقرير البنك المركزي حول الدين الخارجي 2024 (ص 21-22) في صرف 1,588.6 مليون دينار لسنة 2024 مع إبقاء شروط الودائع والفوائد الثابتة لسنتي 2022 و2024 في الدرجة B؛ وتوضيح أن تقدير 10%-11.5% (الدرجة C) يشمل 2022-2024 معا بينما تبلغ الكلفة الصافية البسيطة للسنة الأولى على 2024 وحده 14.52% (وعلى 2022 وحده 11.24%)؛ والتمييز بين الأمر عدد 2026-108 (المرخص للبنك المركزي) والقانون عدد 2026-20 (المصادق على الملحق التعديلي عدد 2 دون نشر الملاحق المالية).',
 			heroStats: [
 				{ k: 'حصة الجباية (قانون 2026-22)', v: '91.38%', s: '49.60 / 54.28 مليار دينار' },
 				{ k: 'حاجيات الخزينة 2027', v: '28.12B TND', s: '≈ $9.50B · سقف المركزي 9.80' },
@@ -320,7 +363,7 @@
 				{ k: 'صافي احتياطي العملة', v: '87 يوما', s: '22.89 مليار دينار (3 ديسمبر)' }
 			],
 			tocTitle: 'الفهرس',
-			tocLedger: 'سجل الأدلة الجنائي (71)',
+			tocLedger: 'سجل الأدلة الجنائي ({claims})',
 			pdfEn: 'PDF (EN)',
 			pdfFr: 'PDF (FR)',
 			pdfAr: 'PDF (AR)',
@@ -348,13 +391,13 @@
 			fig3Income: 'الحصة من دخل الأسرة',
 			fig3CapDinars: 'بمقياس الحصة من دنانير الدعم، تحوز الـ 30% الأغنى 42.61% مقابل 19.09% للأفقر (وفجوة البنزين 202-212 ضعفا).',
 			fig3CapIncome: 'بمقياس الحصة من الدخل المتاح، يمثل الدعم 16.47% للعشر الأفقر مقابل 3.42% للأغنى (+2.6 نقطة فقر عند الرفع دون تعويض).',
-			fig4Title: 'الشكل 4: تقاطع البنوك التجارية 2025 وشروط ضمانات أفريكسيمبنك',
+			fig4Title: 'الشكل 4: تقاطع البنوك التجارية 2025 وتسهيلات أفريكسيمبنك الأربعة (2.20 مليار دولار)',
 			fig4Sec: 'عائدات محفظة الأوراق المالية: 43.4% (3,652 م.د، +33.2%)',
 			fig4Lend: 'هامش الفائدة على الإقراض: 37.7% (3,170 م.د، -14.6%)',
-			fig4Redacted: 'الملحق المالي غير منشور (الأمر 2026-108)',
+			fig4Redacted: 'الملحق المالي غير منشور (الأمر 2026-108 المرخص للبنك المركزي والقانون 2026-20 المصادق)',
 			fig4Causal: 'حدود السببية: تضاعف انكشاف البنوك السيادي (9.04% -> 18.34%) بالتوازي مع 4 سنوات انكماش ائتماني حقيقي؛ ويوفر عائد 9.05% آلية مرجحة دون أن تفصل السلاسل الكلية وحدها بين العرض والطلب.',
 			ledgerTitle: 'السجل الجنائي للأدلة والمصادر الأولية',
-			ledgerSub: 'ابحث أو اضغط على أي من المعطيات الـ 71 لعرض مصادره الأولية وملاحظات التدقيق.',
+			ledgerSub: 'ابحث أو اضغط على أي من المعطيات الـ {claims} لعرض مصادره الأولية وملاحظات التدقيق.',
 			ledgerPlaceholder: 'ابحث في الادعاءات أو المصادر (مثل أفريكسيمبنك، BCT، S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_AR.pdf', lbl: 'الورقة الكاملة (PDF AR)' },
@@ -449,7 +492,7 @@
 						class:active={activeSecId === 'sec-ledger'}
 						onclick={() => jumpTo('sec-ledger')}
 					>
-						{c.tocLedger}
+						{c.tocLedger.replace('{claims}', String(claimCount))}
 					</button>
 					<button
 						type="button"
@@ -487,7 +530,7 @@
 						href="#sec-ledger"
 						class:active={activeSecId === 'sec-ledger'}
 						onclick={(e) => { e.preventDefault(); jumpFromMobileToc('sec-ledger'); }}
-					>{c.tocLedger}</a>
+					>{c.tocLedger.replace('{claims}', String(claimCount))}</a>
 					<a
 						href="#sec-sources"
 						class:active={activeSecId === 'sec-sources'}
@@ -495,7 +538,11 @@
 					>{tf('media.fiscal.sources.title', { sources: sourceCount })}</a>
 				</nav>
 			</details>
-			<p class="edition-note">{c.readNote}</p>
+			<p class="edition-note">{c.readNote.replace('{claims}', String(claimCount)).replace('{sources}', String(sourceCount))}</p>
+			<div class="correction-note" role="note" aria-label={c.correctionTitle}>
+				<div class="cn-title">{c.correctionTitle}</div>
+				<p class="cn-body">{c.correctionBody}</p>
+			</div>
 			<p class="evidence-explainer">{tf('media.fiscal.explainer', { claims: claimCount, sources: sourceCount })}</p>
 			<div class="evidence-key" role="note" aria-label={tf('media.fiscal.key.title')}>
 				<div class="ek-title">{tf('media.fiscal.key.title')}</div>
@@ -671,7 +718,9 @@
 										<div class="redact-note">{`${c.fig4Redacted} · ${selectedDeal.headline} (${selectedDeal.rate})`}</div>
 									{:else}
 										<div class="vault-track" dir="ltr">
-											<div class="v-lock" style="width: {(selectedDeal.locked / selectedDeal.total) * 100}%">{`$${selectedDeal.locked}M`}</div>
+											{#if selectedDeal.locked > 0}
+												<div class="v-lock" style="width: {(selectedDeal.locked / selectedDeal.total) * 100}%">{`$${selectedDeal.locked}M`}</div>
+											{/if}
 											<div class="v-net" style="width: {(selectedDeal.net / selectedDeal.total) * 100}%">{`$${selectedDeal.net}M`}</div>
 										</div>
 										<div class="fig-note" dir="ltr">{`${selectedDeal.rate} · ${selectedDeal.eff}`}</div>
@@ -757,7 +806,7 @@
 			<!-- INTERACTIVE FORENSIC EVIDENCE LEDGER -->
 			<section class="paper-sec" id="sec-ledger">
 				<h2 class="sec-h2">{c.ledgerTitle}</h2>
-				<p class="sec-p muted">{c.ledgerSub}</p>
+				<p class="sec-p muted">{c.ledgerSub.replace('{claims}', String(claimCount))}</p>
 				<p class="ledger-top-link">
 					<a
 						class="ledger-sources-link"
@@ -1165,9 +1214,32 @@
 		line-height: 1.55;
 		color: var(--text-muted);
 		max-width: 56ch;
-		margin: 0 0 28px;
+		margin: 0 0 18px;
 		padding-bottom: 14px;
 		border-bottom: 1px solid var(--border-subtle);
+	}
+	.correction-note {
+		max-width: 56ch;
+		margin: 0 0 18px;
+		padding: 12px 15px;
+		border-inline-start: 3px solid var(--basis-reported);
+		background: color-mix(in oklch, var(--basis-reported) 8%, var(--surface-panel));
+	}
+	.cn-title {
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--text-primary);
+		margin-bottom: 5px;
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+	}
+	.cn-body {
+		margin: 0;
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.58;
+		color: var(--text-secondary);
 	}
 	.evidence-explainer {
 		max-width: 56ch;
@@ -1304,6 +1376,7 @@
 	:global([dir='rtl']) .sec-quote,
 	:global([dir='rtl']) .takeaway-box p,
 	:global([dir='rtl']) .edition-note,
+	:global([dir='rtl']) .cn-body,
 	:global([dir='rtl']) .evidence-explainer,
 	:global([dir='rtl']) .ek-item,
 	:global([dir='rtl']) .toc-item,
