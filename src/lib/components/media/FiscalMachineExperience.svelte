@@ -1,9 +1,16 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { app } from '$lib/state.svelte';
-	import { formatDate } from '$lib/t.svelte';
+	import { tf, formatDate } from '$lib/t.svelte';
 	import { localized } from '$lib/media/meta';
 	import type { InvestigationBundle } from '$lib/media/types';
+	import {
+		claimsForParagraph,
+		filterClaims,
+		gradeLabel,
+		sourceCitation,
+		type LedgerFilter
+	} from '$lib/media/fiscal-evidence';
 	import { FISCAL_PAPER_EN, FISCAL_PAPER_FR, FISCAL_PAPER_AR, type PaperSection } from '$lib/media/fiscal-machine-paper';
 	import ClaimIndicator from './ClaimIndicator.svelte';
 	import ClaimExpansion from './ClaimExpansion.svelte';
@@ -20,6 +27,8 @@
 	const meta = $derived(investigation.meta);
 	const evidence = $derived(investigation.evidence);
 	const sources = $derived(investigation.sources);
+	const sourceCount = $derived(sources.sources.length);
+	const claimCount = $derived(evidence.claims.length);
 	const interpretations = $derived(investigation.interpretations?.interpretations ?? []);
 	const paperSections: PaperSection[] = $derived(
 		lang === 'ar' ? FISCAL_PAPER_AR : lang === 'fr' ? FISCAL_PAPER_FR : FISCAL_PAPER_EN
@@ -32,69 +41,13 @@
 	let activeSecId = $state<string>('sec-0');
 	let scrollPct = $state<number>(0);
 	let expandedInlineClaim = $state<string | null>(null);
+	let mobileTocOpen = $state(false);
 
 	function findClaim(id: string) {
 		return evidence.claims.find((c) => c.id === id);
 	}
 	function toggleInlineClaim(key: string) {
 		expandedInlineClaim = expandedInlineClaim === key ? null : key;
-	}
-
-	/** Maps verified empirical anchors in paper paragraphs to their exact claim IDs so readers can open inline primary-source boxes anywhere in the body text. */
-	const claimAnchors: Array<[RegExp, string]> = [
-		[/54[.,]28|54[.,]280/i, 'A01'],
-		[/49[.,]60|91[.,]38%/i, 'A02'],
-		[/68[.,]895/i, 'A10'],
-		[/14[.,]615|14[.,]965/i, 'A11'],
-		[/27[.,]349/i, 'A12'],
-		[/21[.,]275/i, 'A14'],
-		[/28[.,]12|28[.,]122/i, 'A15'],
-		[/9[.,]80|9,800|9 800/i, 'A16'],
-		[/2[.,]589|37[.,]65%/i, 'A17'],
-		[/11[.,]846|11[.,]85/i, 'A19'],
-		[/172 MD|172 مليون/i, 'A23'],
-		[/2026-22|JORT.*118|الرائد الرسمي.*118/i, 'A26'],
-		[/200[.,]4|200[.,]381/i, 'B02'],
-		[/227[.,]1|227[.,]133/i, 'B03'],
-		[/5[.,]238%/i, 'B05'],
-		[/20[.,]978%|9[.,]595%|9[.,]60%/i, 'B06'],
-		[/554[.,]736|2026-67/i, 'B07'],
-		[/-14[.,]5%/i, 'B08'],
-		[/-23[.,]5%|-27[.,]0%/i, 'B09'],
-		[/42[.,]61%|19[.,]09%/i, 'C03'],
-		[/16[.,]47%|3[.,]42%/i, 'C04'],
-		[/202x|212x|202.*212/i, 'C05'],
-		[/851 MD|251 MD|851.*251|\+2[.,]6/i, 'C06'],
-		[/93[.,]00|Hormuz|هرمز|Ormuz/i, 'C09'],
-		[/1[.,]472|1[.,]9 billion|1[.,]9 مليار|1[.,]9 Md/i, 'D01'],
-		[/Afreximbank|أفريكسيمبنك|2026-108/i, 'D02'],
-		[/SONEDE|111[.,]5|71M|71 مليون/i, 'D03'],
-		[/127[.,]692|43[.,]12/i, 'D04'],
-		[/EUR 700|700 million|700 مليون|2[.,]512[.,]8/i, 'D05'],
-		[/23[.,]82|23[.,]818|10[.,]9x/i, 'D06'],
-		[/18[.,]34%|35[.,]94|35[.,]935/i, 'D07'],
-		[/66[.,]1%|-6[.,]23%/i, 'D08'],
-		[/43[.,]4%|37[.,]7%|3[.,]652/i, 'D09'],
-		[/87 days|87 jours|87 يوما|22[.,]886|22[.,]89/i, 'D10'],
-		[/-3[.,]0%|5[.,]704/i, 'D11'],
-		[/15[.,]97|8[.,]277/i, 'D12'],
-		[/8[.,]131|3[.,]03 Mt/i, 'E01'],
-		[/80[.,]5%/i, 'E04'],
-		[/-11[.,]39|-11[.,]392/i, 'E05'],
-		[/17[.,]640|107[.,]9/i, 'E06'],
-		[/373|836[.,]808/i, 'E09'],
-		[/135 MD|135 مليون/i, 'E10']
-	];
-
-	function claimsForParagraph(text: string): string[] {
-		const found: string[] = [];
-		for (const [re, cid] of claimAnchors) {
-			if (re.test(text) && !found.includes(cid)) {
-				found.push(cid);
-				if (found.length >= 3) break;
-			}
-		}
-		return found;
 	}
 
 	// Sec 1: Quiet Oil-Shock & External Financing Stress Test
@@ -176,19 +129,20 @@
 	const selectedDeal = $derived(afrexDeals[afrexIdx] ?? afrexDeals[1]);
 
 	// Forensic Ledger
-	let ledgerFilter = $state<'all' | 'documented' | 'reported' | 'unsubstantiated' | 'disputed'>('all');
+	let ledgerFilter = $state<LedgerFilter>('all');
 	let ledgerQuery = $state<string>('');
 	let expandedLedgerRow = $state<string | null>(null);
 
-	const filteredClaims = $derived.by(() => {
-		const q = ledgerQuery.trim().toLowerCase();
-		return evidence.claims.filter((c) => {
-			if (ledgerFilter === 'disputed' && !c.disputed) return false;
-			if (ledgerFilter !== 'all' && ledgerFilter !== 'disputed' && c.grade !== ledgerFilter) return false;
-			if (!q) return true;
-			return `${c.id} ${c.text.en ?? ''} ${c.text.ar ?? ''}`.toLowerCase().includes(q);
-		});
-	});
+	const sourceById = $derived(new Map(sources.sources.map((s) => [s.id, s] as const)));
+	const filters = $derived([
+		{ id: 'all' as LedgerFilter, lbl: tf('media.fiscal.filter.all', { n: claimCount }) },
+		{ id: 'documented' as LedgerFilter, lbl: gradeLabel(app.locale, 'documented') },
+		{ id: 'reported' as LedgerFilter, lbl: gradeLabel(app.locale, 'reported') },
+		{ id: 'unsubstantiated' as LedgerFilter, lbl: gradeLabel(app.locale, 'unsubstantiated') },
+		{ id: 'disputed' as LedgerFilter, lbl: tf('media.claim.disputed') }
+	]);
+
+	const filteredClaims = $derived(filterClaims(evidence.claims, sourceById, ledgerFilter, ledgerQuery));
 
 	function findSources(sourceIds: string[]) {
 		const ids = new Set(sourceIds);
@@ -200,6 +154,11 @@
 	function jumpTo(id: string) {
 		const el = document.getElementById(id);
 		if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+	}
+	/** Close the phone contents sheet first so the target offset is measured after the layout settles. */
+	function jumpFromMobileToc(id: string) {
+		mobileTocOpen = false;
+		void tick().then(() => jumpTo(id));
 	}
 
 	/** Safe inline formatter for bold, italic, and monospace code in paper prose/tables. */
@@ -230,7 +189,7 @@
 			const max = Math.max(1, scroller.scrollHeight - scroller.clientHeight);
 			scrollPct = Math.min(100, Math.max(0, (scroller.scrollTop / max) * 100));
 			const topEdge = scroller.getBoundingClientRect().top + 140;
-			const ids = [...paperSections.map((s) => s.id), 'sec-ledger'];
+			const ids = [...paperSections.map((s) => s.id), 'sec-ledger', 'sec-sources'];
 			for (const id of ids) {
 				const el = document.getElementById(id);
 				if (el && el.getBoundingClientRect().top <= topEdge) activeSecId = id;
@@ -288,14 +247,7 @@
 			fig4Causal: 'Causal boundary: observed bank sovereign exposure doubled (9.04% -> 18.34%) alongside 4 years of real credit contraction; 9.05% zero-risk Treasury yields provide a plausible balance-sheet mechanism, though aggregate series alone do not isolate credit supply from demand.',
 			ledgerTitle: 'Forensic Claim & Primary-Source Ledger',
 			ledgerSub: 'Filter or click any of the 71 graded claims to inspect its exact primary sources and audit note.',
-			ledgerPlaceholder: 'Search claims (e.g. Afreximbank, SMIG, 91.38%, JORT 118)...',
-			filters: [
-				{ id: 'all', lbl: 'All (71)' },
-				{ id: 'documented', lbl: 'Grade A' },
-				{ id: 'reported', lbl: 'Grade B' },
-				{ id: 'unsubstantiated', lbl: 'Grade C' },
-				{ id: 'disputed', lbl: 'Disputed' }
-			],
+			ledgerPlaceholder: 'Search claims or sources (e.g. Afreximbank, SMIG, BCT, S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'Policy Paper (EN PDF)' },
 				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'Policy Paper (FR PDF)' },
@@ -349,14 +301,7 @@
 			fig4Causal: 'Limite causale : l’exposition souveraine bancaire a doublé (9,04 % -> 18,34 %) pendant 4 ans de recul du crédit réel ; les rendements souverains à 9,05 % offrent un mécanisme plausible sans isoler à eux seuls offre et demande.',
 			ledgerTitle: 'Registre forensique des preuves et sources primaires',
 			ledgerSub: 'Filtrez ou cliquez sur l’un des 71 faits gradués pour inspecter ses sources primaires.',
-			ledgerPlaceholder: 'Rechercher parmi 71 faits (Afreximbank, SMIG, 91,38 %, JORT 118)...',
-			filters: [
-				{ id: 'all', lbl: 'Tous (71)' },
-				{ id: 'documented', lbl: 'Grade A' },
-				{ id: 'reported', lbl: 'Grade B' },
-				{ id: 'unsubstantiated', lbl: 'Grade C' },
-				{ id: 'disputed', lbl: 'Disputé' }
-			],
+			ledgerPlaceholder: 'Rechercher affirmations ou sources (ex. Afreximbank, SMIG, BCT, S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_FR.pdf', lbl: 'Rapport complet (PDF FR)' },
 				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'Rapport complet (PDF EN)' },
@@ -410,14 +355,7 @@
 			fig4Causal: 'حدود السببية: تضاعف انكشاف البنوك السيادي (9.04% -> 18.34%) بالتوازي مع 4 سنوات انكماش ائتماني حقيقي؛ ويوفر عائد 9.05% آلية مرجحة دون أن تفصل السلاسل الكلية وحدها بين العرض والطلب.',
 			ledgerTitle: 'السجل الجنائي للأدلة والمصادر الأولية',
 			ledgerSub: 'ابحث أو اضغط على أي من المعطيات الـ 71 لعرض مصادره الأولية وملاحظات التدقيق.',
-			ledgerPlaceholder: 'ابحث في المعطيات (أفريكسيمبنك، الأجر، 91.38%، الرائد)...',
-			filters: [
-				{ id: 'all', lbl: 'الكل (71)' },
-				{ id: 'documented', lbl: 'درجة A' },
-				{ id: 'reported', lbl: 'درجة B' },
-				{ id: 'unsubstantiated', lbl: 'درجة C' },
-				{ id: 'disputed', lbl: 'متنازع عليه' }
-			],
+			ledgerPlaceholder: 'ابحث في الادعاءات أو المصادر (مثل أفريكسيمبنك، BCT، S05)...',
 			subViews: [
 				{ href: '/media/the-fiscal-machine/PAPER_AR.pdf', lbl: 'الورقة الكاملة (PDF AR)' },
 				{ href: '/media/the-fiscal-machine/PAPER_EN.pdf', lbl: 'الورقة الكاملة (PDF EN)' },
@@ -473,6 +411,7 @@
 					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_FR.pdf" target="_blank" rel="noopener">{c.pdfFr}</a>
 					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_AR.pdf" target="_blank" rel="noopener">{c.pdfAr}</a>
 					<a class="c-btn mono" href="/media/the-fiscal-machine/numbers.json" target="_blank" rel="noopener">{c.json}</a>
+					<a class="c-btn accent" href="#sec-sources" onclick={(e) => { e.preventDefault(); jumpTo('sec-sources'); }}>{tf('media.fiscal.sources.title', { sources: sourceCount })}</a>
 					<a class="c-btn accent" href="/research/citizen-budget">{c.budget}</a>
 				</div>
 			</div>
@@ -513,6 +452,14 @@
 					>
 						{c.tocLedger}
 					</button>
+					<button
+						type="button"
+						class="toc-item"
+						class:active={activeSecId === 'sec-sources'}
+						onclick={() => jumpTo('sec-sources')}
+					>
+						{tf('media.fiscal.sources.title', { sources: sourceCount })}
+					</button>
 				</nav>
 
 				<div class="toc-files">
@@ -527,7 +474,39 @@
 
 		<!-- CALM READING-FIRST PAPER COLUMN -->
 		<article class="paper-main">
+			<details class="mobile-toc" bind:open={mobileTocOpen}>
+				<summary>{c.tocTitle}</summary>
+				<nav aria-label={c.tocTitle}>
+					{#each paperSections as sec (sec.id)}
+						<a
+							href={`#${sec.id}`}
+							class:active={activeSecId === sec.id}
+							onclick={(e) => { e.preventDefault(); jumpFromMobileToc(sec.id); }}
+						>{sec.title}</a>
+					{/each}
+					<a
+						href="#sec-ledger"
+						class:active={activeSecId === 'sec-ledger'}
+						onclick={(e) => { e.preventDefault(); jumpFromMobileToc('sec-ledger'); }}
+					>{c.tocLedger}</a>
+					<a
+						href="#sec-sources"
+						class:active={activeSecId === 'sec-sources'}
+						onclick={(e) => { e.preventDefault(); jumpFromMobileToc('sec-sources'); }}
+					>{tf('media.fiscal.sources.title', { sources: sourceCount })}</a>
+				</nav>
+			</details>
 			<p class="edition-note">{c.readNote}</p>
+			<p class="evidence-explainer">{tf('media.fiscal.explainer', { claims: claimCount, sources: sourceCount })}</p>
+			<div class="evidence-key" role="note" aria-label={tf('media.fiscal.key.title')}>
+				<div class="ek-title">{tf('media.fiscal.key.title')}</div>
+				<ul class="ek-list">
+					<li class="ek-item"><span class="ek-dot documented" aria-hidden="true"></span><span>{tf('media.fiscal.key.documented')}</span></li>
+					<li class="ek-item"><span class="ek-dot reported" aria-hidden="true"></span><span>{tf('media.fiscal.key.reported')}</span></li>
+					<li class="ek-item"><span class="ek-dot unsubstantiated" aria-hidden="true"></span><span>{tf('media.fiscal.key.unsubstantiated')}</span></li>
+					<li class="ek-item"><span class="ek-bang" aria-hidden="true">!</span><span>{tf('media.fiscal.key.disputed')}</span></li>
+				</ul>
+			</div>
 
 			{#each paperSections as sec (sec.id)}
 				<section class="paper-sec" id={sec.id}>
@@ -780,11 +759,18 @@
 			<section class="paper-sec" id="sec-ledger">
 				<h2 class="sec-h2">{c.ledgerTitle}</h2>
 				<p class="sec-p muted">{c.ledgerSub}</p>
+				<p class="ledger-top-link">
+					<a
+						class="ledger-sources-link"
+						href="#sec-sources"
+						onclick={(e) => { e.preventDefault(); jumpTo('sec-sources'); }}
+					>{tf('media.fiscal.sources.ledgerLink', { sources: sourceCount })}</a>
+				</p>
 
 				<div class="ledger-bar">
 					<input type="search" class="ledger-q" bind:value={ledgerQuery} placeholder={c.ledgerPlaceholder} />
 					<div class="pill-row">
-						{#each c.filters as f}
+						{#each filters as f (f.id)}
 							<button type="button" class:on={ledgerFilter === f.id} onclick={() => (ledgerFilter = f.id)}>{f.lbl}</button>
 						{/each}
 					</div>
@@ -796,10 +782,11 @@
 							<button
 								type="button"
 								class="l-btn"
+								aria-expanded={expandedLedgerRow === claim.id}
 								onclick={() => (expandedLedgerRow = expandedLedgerRow === claim.id ? null : claim.id)}
 							>
 								<span class="l-id" dir="ltr">{claim.id}</span>
-								<span class="l-g" data-g={claim.grade}>{claim.grade}</span>
+								<span class="l-g" data-g={claim.grade}>{gradeLabel(app.locale, claim.grade)}</span>
 								<span class="l-t">{lang === 'ar' && claim.text.ar ? claim.text.ar : claim.text.en}</span>
 							</button>
 							{#if expandedLedgerRow === claim.id}
@@ -820,6 +807,35 @@
 						<a href={sv.href}>{sv.lbl}</a>
 					{/each}
 				</div>
+			</section>
+
+			<!-- FLAT PRIMARY-SOURCE APPENDIX -->
+			<section class="paper-sec" id="sec-sources">
+				<h2 class="sec-h2">{tf('media.fiscal.sources.title', { sources: sourceCount })}</h2>
+				<p class="sec-p muted">{tf('media.fiscal.sources.sub', { sources: sourceCount, claims: claimCount })}</p>
+				<ol class="source-list">
+					{#each sources.sources as s (s.id)}
+						<li class="source-item" id={`source-${s.id}`}>
+							<div class="source-meta">
+								<span class="source-id" dir="ltr">{s.id}</span>
+								{#if s.tier != null}
+									<span class="source-tier">{tf('media.claim.tier', { n: s.tier })}</span>
+								{/if}
+								{#if s.date_consulted}
+									<span class="source-date">{tf('media.fiscal.sources.consulted', { date: when(String(s.date_consulted)) })}</span>
+								{/if}
+							</div>
+							{#if s.url}
+								<a class="source-link" href={s.url} target="_blank" rel="noopener">
+									{sourceCitation(s, app.locale)}
+									<span class="ext-mark" aria-hidden="true">{'↗'}</span>
+								</a>
+							{:else}
+								<span class="source-cite">{sourceCitation(s, app.locale)}</span>
+							{/if}
+						</li>
+					{/each}
+				</ol>
 			</section>
 		</article>
 	</div>
@@ -938,6 +954,60 @@
 	.toc-files a.accent {
 		border-color: var(--accent);
 		color: var(--accent);
+	}
+
+	/* Compact in-flow contents control for phones and narrow tablets. Keeps the
+	   reading-first column and adds no fixed chrome. */
+	.mobile-toc {
+		display: none;
+		margin: 0 0 1.5rem;
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-panel);
+	}
+	@media (max-width: 980px) {
+		.mobile-toc { display: block; }
+	}
+	.mobile-toc summary {
+		min-height: var(--touch, 44px);
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		padding: 0.5rem 0.75rem;
+		cursor: pointer;
+		list-style: none;
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		letter-spacing: 0.1em;
+		color: var(--text-muted);
+	}
+	.mobile-toc summary::-webkit-details-marker { display: none; }
+	.mobile-toc summary::after { content: '▾'; font-size: 0.8rem; }
+	.mobile-toc[open] summary::after { content: '▴'; }
+	.mobile-toc nav {
+		display: flex;
+		flex-direction: column;
+		border-top: 1px solid var(--border-subtle);
+	}
+	.mobile-toc nav a {
+		display: flex;
+		align-items: center;
+		min-height: var(--touch, 44px);
+		padding: 0.45rem 0.75rem;
+		border-bottom: 1px solid var(--border-subtle);
+		border-inline-start: 2px solid transparent;
+		color: var(--text-muted);
+		font-size: 0.79rem;
+		line-height: 1.35;
+		text-decoration: none;
+	}
+	.mobile-toc nav a:last-child { border-bottom: none; }
+	.mobile-toc nav a:hover,
+	.mobile-toc nav a:focus-visible { color: var(--text-primary); }
+	.mobile-toc nav a.active {
+		color: var(--text-primary);
+		font-weight: 600;
+		border-inline-start-color: var(--accent);
 	}
 
 	/* Refined Full-Width Editorial Cover Hero */
@@ -1063,6 +1133,70 @@
 		margin: 0 0 2rem;
 		padding-bottom: 1rem;
 		border-bottom: 1px solid var(--border-subtle);
+	}
+	.evidence-explainer {
+		margin: 0 0 1rem;
+		padding: 0.75rem 0.9rem;
+		border-inline-start: 2px solid var(--accent);
+		background: var(--surface-panel);
+		font-size: 0.82rem;
+		line-height: 1.55;
+		color: var(--text-secondary);
+	}
+	.evidence-key {
+		margin: 0 0 2rem;
+		padding: 0.85rem 0.95rem;
+		border: 1px solid var(--border-subtle);
+		background: var(--surface-base);
+	}
+	.ek-title {
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--text-faint);
+		margin-bottom: 0.55rem;
+	}
+	.ek-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.45rem;
+	}
+	.ek-item {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.55rem;
+		font-size: 0.77rem;
+		line-height: 1.5;
+		color: var(--text-muted);
+	}
+	.ek-dot {
+		width: 7px;
+		height: 7px;
+		border-radius: 50%;
+		flex-shrink: 0;
+		margin-top: 0.32rem;
+	}
+	.ek-dot.documented { background: var(--basis-documented); }
+	.ek-dot.reported { background: var(--basis-reported); }
+	.ek-dot.unsubstantiated { background: var(--basis-unsubstantiated); }
+	.ek-bang {
+		flex-shrink: 0;
+		margin-top: 0.18rem;
+		width: 13px;
+		height: 13px;
+		border-radius: 50%;
+		display: inline-grid;
+		place-items: center;
+		font-family: var(--font-mono);
+		font-size: 9px;
+		font-weight: 700;
+		color: var(--basis-unsubstantiated);
+		background: color-mix(in oklch, var(--basis-unsubstantiated) 22%, var(--surface-sunken));
+		border: 1px solid color-mix(in oklch, var(--basis-unsubstantiated) 35%, transparent);
 	}
 
 	/* Main Reading Column */
@@ -1405,6 +1539,21 @@
 		color: var(--text-primary);
 		font-size: 0.85rem;
 	}
+	.ledger-top-link { margin: 0 0 0.85rem; }
+	.ledger-sources-link {
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.16em;
+		border-bottom: none;
+	}
+	.ledger-sources-link:hover,
+	.ledger-sources-link:focus-visible {
+		text-decoration-thickness: 2px;
+		background: color-mix(in oklch, var(--accent) 10%, transparent);
+	}
 	.ledger-box {
 		border-top: 1.5px solid var(--text-primary);
 		border-bottom: 1.5px solid var(--text-primary);
@@ -1418,19 +1567,89 @@
 		text-align: start;
 		padding: 0.65rem 0.5rem;
 		display: grid;
-		grid-template-columns: 48px 104px 1fr;
+		grid-template-columns: 48px 176px minmax(0, 1fr);
 		gap: 0.65rem;
 		cursor: pointer;
 		color: var(--text-primary);
 	}
 	.l-btn:hover { background: var(--surface-panel); }
 	.l-id { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; color: var(--accent); }
-	.l-g { font-family: var(--font-mono); font-size: 0.69rem; color: var(--text-muted); }
+	.l-g { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); }
 	.l-g[data-g='documented'] { color: var(--basis-documented); }
 	.l-g[data-g='reported'] { color: var(--basis-reported); }
 	.l-g[data-g='unsubstantiated'] { color: var(--basis-unsubstantiated); }
 	.l-t { font-size: 0.85rem; line-height: 1.45; }
 	.l-exp { padding: 0 0.5rem 0.9rem; }
+
+	/* Phone ledger rows stack to full width instead of holding the three-column
+	   desktop grid that squeezed the claim text into ~180px. */
+	@media (max-width: 680px) {
+		.l-btn {
+			grid-template-columns: minmax(0, 1fr) auto;
+			grid-template-areas: 'id grade' 'text text';
+			row-gap: 0.35rem;
+			padding: 0.75rem 0.5rem;
+			min-height: var(--touch, 44px);
+		}
+		.l-id { grid-area: id; }
+		.l-g { grid-area: grade; text-align: end; }
+		.l-t { grid-area: text; }
+		.l-exp { padding: 0 0 0.9rem; }
+	}
+
+	/* Flat sources appendix */
+	.source-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		border-top: 1.5px solid var(--text-primary);
+	}
+	.source-item {
+		padding: 0.75rem 0;
+		border-bottom: 1px solid var(--border-subtle);
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+	.source-meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.35rem 0.75rem;
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		color: var(--text-faint);
+	}
+	.source-id { color: var(--accent); font-weight: 600; }
+	.source-tier { color: var(--text-muted); }
+	.source-date { color: var(--text-faint); }
+	.source-link {
+		font-size: 0.84rem;
+		line-height: 1.55;
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.16em;
+		border-bottom: none;
+		word-break: break-word;
+	}
+	.source-link:hover,
+	.source-link:focus-visible {
+		text-decoration-thickness: 2px;
+		background: color-mix(in oklch, var(--accent) 10%, transparent);
+	}
+	.source-link .ext-mark {
+		display: inline-block;
+		margin-inline-start: 0.28em;
+		font-family: var(--font-mono);
+		font-size: 0.9em;
+		line-height: 1;
+	}
+	.source-cite {
+		font-size: 0.84rem;
+		line-height: 1.55;
+		color: var(--text-secondary);
+	}
 
 	.subview-row {
 		margin-top: 1.5rem;

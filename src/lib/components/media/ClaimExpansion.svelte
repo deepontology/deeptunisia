@@ -5,8 +5,10 @@
 	 * the claim, its grade, its sources and any dispute — nothing decorative.
 	 */
 
-	import type { Claim, Source } from '$lib/media/types';
+	import { app } from '$lib/state.svelte';
 	import { t, tf } from '$lib/t.svelte';
+	import { gradeLabel as formatGradeLabel, sourceCitation } from '$lib/media/fiscal-evidence';
+	import type { Claim, Source } from '$lib/media/types';
 
 	interface Props {
 		claim: Claim;
@@ -17,16 +19,17 @@
 	let { claim, sources, onclose }: Props = $props();
 
 	const grade = $derived(claim.grade);
+	const gradeLabel = $derived(formatGradeLabel(app.locale, grade));
 	const dispute = $derived(claim.dispute);
 	const isNegative = $derived(Boolean(claim.negative));
 	const claimText = $derived(claim.text.en ?? '');
 </script>
 
-<div class="expansion" id={`claim-expansion-${claim.id}`} role="region" aria-label={tf('media.claim.aria', { id: claim.id, grade: claim.grade })}>
+<div class="expansion" id={`claim-expansion-${claim.id}`} role="region" aria-label={tf('media.claim.aria', { id: claim.id, grade: gradeLabel })}>
 	<header class="card-head">
 		<span class="id">{claim.id}</span>
 		<span class="grade" class:documented={grade === 'documented'} class:reported={grade === 'reported'} class:inferred={grade === 'inferred'} class:unsubstantiated={grade === 'unsubstantiated'}>
-			{grade}
+			{gradeLabel}
 		</span>
 		{#if isNegative}
 			<span class="negative">{t('media.claim.negative')}</span>
@@ -44,11 +47,12 @@
 					<span class="source-id">{source.id}</span>
 					{#if source.url}
 						<a href={source.url} target="_blank" rel="noopener" class="source-cite">
-							{source.citation.en ?? source.url}
+							{sourceCitation(source, app.locale)}
+							<span class="ext-mark" aria-hidden="true">{'↗'}</span>
 						</a>
 					{:else}
 						<span class="source-cite">
-							{source.citation.en ?? 'Source'}
+							{sourceCitation(source, app.locale) || 'Source'}
 						</span>
 					{/if}
 					<span class="tier">{tf('media.claim.tier', { n: source.tier ?? '' })}</span>
@@ -149,6 +153,11 @@
 
 	.close {
 		margin-inline-start: auto;
+		min-width: var(--touch, 44px);
+		min-height: var(--touch, 44px);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
 		font-size: var(--t-sm);
 		color: var(--text-faint);
 		padding: var(--s-1) var(--s-2);
@@ -209,6 +218,27 @@
 		color: var(--text-secondary);
 		word-break: break-word;
 		flex: 1;
+	}
+	a.source-cite {
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.16em;
+		border-bottom: none;
+		display: inline;
+	}
+	a.source-cite:hover,
+	a.source-cite:focus-visible {
+		color: var(--accent);
+		text-decoration-thickness: 2px;
+		background: color-mix(in oklch, var(--accent) 10%, transparent);
+	}
+	.ext-mark {
+		display: inline-block;
+		margin-inline-start: 0.28em;
+		font-family: var(--font-mono);
+		font-size: 0.9em;
+		line-height: 1;
 	}
 
 	.tier {
