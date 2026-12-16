@@ -126,7 +126,9 @@ function loadSources(): SourceRecord[] {
 		if (!list[i].url) throw new Error(`${list[i].id} has no URL`);
 		if (!list[i].date_consulted) throw new Error(`${list[i].id} has no date_consulted`);
 		if (list[i].tier == null) throw new Error(`${list[i].id} has no tier`);
-		if (!citationFor(list[i], 'en') || !citationFor(list[i], 'ar')) throw new Error(`${list[i].id} is missing a citation`);
+		if (!String(list[i].citation?.en ?? '').trim() || !String(list[i].citation?.ar ?? '').trim()) {
+			throw new Error(`${list[i].id} is missing an English or Arabic citation`);
+		}
 	}
 	return list;
 }
