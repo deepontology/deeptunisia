@@ -312,7 +312,11 @@ ok(
 	})()
 );
 ok('built page has one A26 chip and one D02 chip', (html.match(/aria-label="Evidence claim A26,/g) ?? []).length === 1 && (html.match(/aria-label="Evidence claim D02,/g) ?? []).length === 1);
-ok('ledger rows expose aria-expanded', (html.match(/class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded=/g) ?? []).length === 71 || (html.match(/aria-expanded="false"[^>]*class="[^"]*\bl-btn\b/g) ?? []).length === 71 || readFileSync(join(ROOT, 'src', 'lib', 'components', 'media', 'FiscalMachineExperience.svelte'), 'utf8').includes('aria-expanded={expandedLedgerRow === claim.id}'));
+ok(
+	'ledger rows expose aria-expanded in the built page',
+	(html.match(/<button\b[^>]*class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded="false"/g) ?? []).length === 71,
+	`${(html.match(/<button\b[^>]*class="[^"]*\bl-btn\b[^"]*"[^>]*aria-expanded="false"/g) ?? []).length} rows`
+);
 
 console.log('\n  ── fiscal evidence: component wiring and phone rules ──\n');
 
