@@ -1,8 +1,11 @@
 <script lang="ts">
 	/**
 	 * ClaimIndicator — renders a [C048] claim reference as an inline evidence
-	 * marker. A small mono chip with a basis-colour dot; the colour stays quiet
-	 * at rest and emerges on hover/expand, so the prose keeps the reading flow.
+	 * marker. A small mono chip with a basis-colour dot and a disclosure chevron
+	 * so the chip reads as an evidence affordance, not a static status tag. The
+	 * colour stays quiet at rest and emerges on hover/expand, so the prose keeps
+	 * the reading flow. On touch screens the hit area is at least 44px while the
+	 * visible box stays compact.
 	 *
 	 * The dot is the same register the graph uses for basis colours — the reader
 	 * who has learned the Chronicle's colours reads this without re-learning.
@@ -52,17 +55,36 @@
 	aria-expanded={expanded}
 	aria-controls={`claim-expansion-${id}`}
 	aria-label={format(app.locale, 'media.claim.aria', { id, grade: gradeLabel })}
+	title={format(app.locale, 'media.fiscal.chip.title', { id })}
 	onclick={(e) => { e.stopPropagation(); onclick(); }}
 >
-	<span class="dot" aria-hidden="true"></span>
-	{id}
-	{#if claim.disputed}
-		<span class="disputed-mark" aria-label={t('media.claim.disputed')}>!</span>
-	{/if}
+	<span class="chip">
+		<span class="dot" aria-hidden="true"></span>
+		{id}
+		{#if claim.disputed}
+			<span class="disputed-mark" aria-label={t('media.claim.disputed')}>!</span>
+		{/if}
+		<svg class="cue" viewBox="0 0 10 10" width="8" height="8" aria-hidden="true">
+			<path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+		</svg>
+	</span>
 </button>
 
 <style>
 	.indicator {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		vertical-align: 1px;
+		border: none;
+		background: transparent;
+		padding: 0;
+		margin: 0;
+		cursor: pointer;
+		color: inherit;
+	}
+
+	.chip {
 		display: inline-flex;
 		align-items: center;
 		gap: 4px;
@@ -73,8 +95,6 @@
 		line-height: 1.6;
 		padding: 0 5px 0 4px;
 		border-radius: 3px;
-		vertical-align: 1px;
-		cursor: pointer;
 		border: 1px solid var(--border-default);
 		background: var(--surface-sunken);
 		color: var(--text-muted);
@@ -96,7 +116,15 @@
 		transition: opacity var(--dur-fast) var(--ease-out);
 	}
 
-	.indicator:hover {
+	.cue {
+		width: 8px;
+		height: 8px;
+		flex-shrink: 0;
+		opacity: 0.7;
+		transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+	}
+
+	.indicator:hover .chip {
 		border-color: color-mix(in oklch, var(--c) 45%, var(--border-default));
 		color: var(--text-primary);
 		background: var(--surface-raised);
@@ -104,9 +132,20 @@
 	.indicator:hover .dot {
 		opacity: 1;
 	}
+	.indicator:hover .cue {
+		opacity: 1;
+	}
+
+	.indicator:focus-visible {
+		outline: none;
+	}
+	.indicator:focus-visible .chip {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
 
 	/* Expanded: the colour steps up but never fills — the prose stays readable. */
-	.indicator.expanded {
+	.indicator.expanded .chip {
 		border-color: color-mix(in oklch, var(--c) 55%, transparent);
 		background: color-mix(in oklch, var(--c) 12%, var(--surface-raised));
 		color: color-mix(in oklch, var(--c) 72%, var(--text-primary));
@@ -115,6 +154,21 @@
 	.indicator.expanded .dot {
 		opacity: 1;
 		box-shadow: 0 0 0 2px color-mix(in oklch, var(--c) 22%, transparent);
+	}
+	.indicator.expanded .cue {
+		transform: rotate(180deg);
+		opacity: 1;
+	}
+
+	/* Touch-sized hit area; the visual chip inside stays compact. */
+	@media (max-width: 680px), (pointer: coarse) {
+		.indicator {
+			min-width: var(--touch, 44px);
+			min-height: var(--touch, 44px);
+			margin-block: -12px;
+			margin-inline: -4px;
+			vertical-align: middle;
+		}
 	}
 
 	.disputed-mark {
