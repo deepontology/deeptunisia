@@ -24,6 +24,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { marked } from 'marked';
 import { chromium } from 'playwright';
+import { sanitizePdfMetadata, paperTitleFromMarkdown } from './pdf-metadata.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -42,6 +43,17 @@ function newestGatedPaper(): string {
 const paperPath = process.argv[2] ? resolve(process.argv[2]) : newestGatedPaper();
 if (!existsSync(paperPath)) throw new Error(`paper source not found: ${paperPath}`);
 const markdown = readFileSync(paperPath, 'utf8');
+
+function escapeHtml(value: string): string {
+	return value
+		.replaceAll('&', '&amp;')
+		.replaceAll('<', '&lt;')
+		.replaceAll('>', '&gt;')
+		.replaceAll('"', '&quot;')
+		.replaceAll("'", '&#39;');
+}
+
+const paperTitle = paperTitleFromMarkdown(markdown, paperPath);
 
 // The one check that binds the PDF to the release commit. The build emits
 // `stats.json meta.commitSha`; at release time `DT_RELEASE_SHA` populates it and
@@ -88,7 +100,7 @@ const html = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>${basename(paperPath, '.md')}</title>
+<title>${escapeHtml(paperTitle)}</title>
 <style>
 	body { font: 10.5pt/1.5 Georgia, 'Times New Roman', serif; color: #111; margin: 0; }
 	h1 { font-size: 20pt; line-height: 1.2; margin: 0 0 4pt; }
@@ -111,7 +123,8 @@ const html = `<!doctype html>
 <body>${body}</body>
 </html>`;
 
-const browser = await chromium.launch();
+const chromiumPath = process.env.DT_CHROMIUM ?? (existsSync('/usr/bin/chromium') ? '/usr/bin/chromium' : undefined);
+const browser = await chromium.launch(chromiumPath ? { executablePath: chromiumPath, args: ['--no-sandbox'] } : {});
 try {
 	const page = await browser.newPage();
 	await page.setContent(html, { waitUntil: 'load' });
@@ -122,8 +135,9 @@ try {
 		printBackground: true,
 		margin: { top: '18mm', right: '16mm', bottom: '18mm', left: '16mm' }
 	});
+	sanitizePdfMetadata(outPath, paperTitle);
 	console.log(
-		`paper pdf: ${outPath}\n  source ${basename(paperPath)} · release commit ${builtSha || '(local build, commitSha tag empty)'}`
+		`paper pdf: ${outPath}\n  source ${basename(paperPath)} · title "${paperTitle}" · release commit ${builtSha || '(local build, commitSha tag empty)'}`
 	);
 } finally {
 	await browser.close();
