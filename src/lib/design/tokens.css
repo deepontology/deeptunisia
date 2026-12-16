@@ -521,13 +521,14 @@
 
 :root {
 	--font-sans: 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
-	/* Editorial broadsheet face: OpenMono by Anomaly drives headings, reading
-	   surfaces, labels, chrome, and figures; Arabic falls through cleanly to
-	   IBM Plex Sans Arabic. Dense instrument canvases keep --font-sans where
-	   proportional packing prevents label clipping. */
+	/* Editorial broadsheet pairing: OpenMono drives display headings, labels,
+	   navigation chrome, and figures; Libron carries long-form reading prose
+	   (Arabic falls through cleanly to IBM Plex Sans Arabic). Dense instrument
+	   canvases keep --font-sans where proportional packing prevents label
+	   clipping. */
 	--font-display: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
-	--font-read: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
-	--font-serif: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-read: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
+	--font-serif: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
 	--font-mono: 'OpenMono', 'JetBrains Mono', ui-monospace, monospace;
 
 	/* Type scale, 1.2 ratio from 11px. Deliberately tight: this is an instrument
@@ -734,12 +735,13 @@
 
 /* ---------------------------------------------------------------------------
    Research type. The research pages (the programme, each study, the
-   questionnaire) set their reading text in OpenMono to match the broadsheet
-   editorial system and The Fiscal Machine. Arabic falls through to IBM Plex
-   Sans Arabic, as it does everywhere else.
+   questionnaire) set their reading text in Libron. Mono stays mono: numbers,
+   labels and the ruler keep OpenMono / JetBrains Mono, which is what makes
+   them read as instruments. Arabic has no Libron glyphs and falls through to
+   IBM Plex Sans Arabic, as it does everywhere else.
    --------------------------------------------------------------------------- */
 .research-type {
-	--font-sans: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
-	--font-serif: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+	--font-sans: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
+	--font-serif: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
 	font-family: var(--font-sans);
 }
