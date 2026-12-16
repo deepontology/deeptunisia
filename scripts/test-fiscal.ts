@@ -299,11 +299,17 @@ ok(
 	})()
 );
 ok('desktop toc includes the sources appendix item', /class="[^"]*\btoc-item\b[^"]*"[^>]*>\s*Sources \(34\)\s*<\/button>/.test(html));
-ok('page shows the evidence explainer', text(html).includes('Boxes like D01 highlight selected paragraph claims'));
 const keyStart = html.indexOf('class="evidence-key');
-const keyHtml = keyStart >= 0 ? html.slice(keyStart, keyStart + 5000) : '';
+const keyUlEnd = keyStart >= 0 ? html.indexOf('</ul>', keyStart) : -1;
+const keyHtml = keyStart >= 0 && keyUlEnd > keyStart ? html.slice(keyStart, keyUlEnd + 5) : '';
 const keyText = text(keyHtml);
-ok('evidence key names all three grades and the dispute mark', ['Grade A · documented', 'Grade B · reported', 'Grade C · unsubstantiated', '! · disputed'].every((part) => keyText.includes(part)), keyText.slice(0, 160));
+ok(
+	'evidence key keeps its four grade/dispute notes and includes the explainer as a fifth note',
+	['Grade A · documented', 'Grade B · reported', 'Grade C · unsubstantiated', '! · disputed', 'Boxes like D01 highlight selected paragraph claims'].every((part) => keyText.includes(part)) &&
+		(keyHtml.match(/class="[^"]*\bek-item\b[^"]*"/g) ?? []).length === 5,
+	keyText.slice(0, 180)
+);
+ok('separate evidence explainer box is removed from the built page', !/class="[^"]*\bevidence-explainer\b/.test(html));
 ok(
 	'ledger filters use the unified grade vocabulary',
 	['All (73)', 'Documented (Grade A)', 'Reported (Grade B)', 'Unsubstantiated (Grade C)', 'Disputed'].every((label) =>
@@ -344,6 +350,20 @@ ok('expanded-card close control meets the 44px touch floor', /\.close\s*\{[\s\S]
 ok('source links in evidence cards are accent, underlined and marked external', /a\.source-cite\s*\{[\s\S]*?color:\s*var\(--accent\)[\s\S]*?text-decoration:\s*underline/.test(expansionSrc) && expansionSrc.includes("class=\"ext-mark\""));
 ok('ledger row toggles expose aria-expanded', experienceSrc.includes('aria-expanded={expandedLedgerRow === claim.id}'));
 ok('mobile ledger stacks id/grade above full-width claim text', /@media \(max-width: 680px\)[\s\S]*?grid-template-areas:\s*'id grade'\s*'text text'/.test(experienceSrc));
+ok('evidence explainer lives as a fifth note inside the evidence key and its separate box CSS is gone', /<li class="ek-item ek-explainer"><span class="ek-info" aria-hidden="true">i<\/span><span>\{tf\('media\.fiscal\.explainer'/.test(experienceSrc) && !/evidence-explainer/.test(experienceSrc));
+ok('correction note is a native collapsed-by-default details disclosure with summary and chevron', /<details class="correction-note">/.test(experienceSrc) && !/<details class="correction-note"[^>]*\bopen\b/.test(experienceSrc) && /<summary class="cn-summary">/.test(experienceSrc) && /class="cn-chevron" aria-hidden="true"/.test(experienceSrc));
+ok('correction disclosure styles hover, focus-visible, open chevron and RTL chevron', /\.cn-summary:hover .cn-title/.test(experienceSrc) && /\.cn-summary:focus-visible\s*\{[^}]*outline:\s*2px solid var\(--accent\)/.test(experienceSrc) && /\.correction-note\[open\] \.cn-chevron\s*\{[^}]*transform:\s*rotate\(90deg\)/.test(experienceSrc) && /:global\(\[dir='rtl'\]\) \.cn-chevron\s*\{[^}]*transform:\s*scaleX\(-1\)/.test(experienceSrc) && /:global\(\[dir='rtl'\]\) \.correction-note\[open\] \.cn-chevron\s*\{[^}]*transform:\s*scaleX\(-1\) rotate\(90deg\)/.test(experienceSrc));
+const correctionStart = html.indexOf('<details class="correction-note');
+const correctionTag = correctionStart >= 0 ? (html.slice(correctionStart).match(/^<details[^>]*>/) ?? [''])[0] : '';
+const correctionOpenEnd = correctionStart >= 0 ? html.indexOf('</details>', correctionStart) : -1;
+const correctionHtml = correctionStart >= 0 && correctionOpenEnd > correctionStart ? html.slice(correctionStart, correctionOpenEnd + 10) : '';
+ok('built correction block is collapsed by default and keeps the full correction text in its summary/body', Boolean(correctionTag) && !/\bopen\b/.test(correctionTag) && correctionHtml.includes('<summary') && correctionHtml.includes('class="cn-summary') && correctionHtml.includes('class="cn-chevron') && correctionHtml.includes('Correction v1.2 (16 December 2026)') && correctionHtml.includes('With thanks to a Reddit user (public correction review, 16 Dec 2026)') && correctionHtml.includes('73 claims, 34 sources, 10 disputed, 13 open gaps'));
+const coverStart = html.indexOf('<header class="cover-hero');
+const coverEnd = coverStart >= 0 ? html.indexOf('</header>', coverStart) : -1;
+const coverText = coverStart >= 0 && coverEnd > coverStart ? text(html.slice(coverStart, coverEnd)) : '';
+ok('built cover keeps the Reviewer credit line at the top', coverText.includes('Reviewer: a Reddit user (public correction review, 16 Dec 2026)'));
+const builtPageText = text(html);
+ok('built page still shows 73 claims, 34 sources and 13 open data gaps', ['73 graded claims', '34 primary sources', '13 open data gaps'].every((part) => builtPageText.includes(part)));
 ok('mobile contents closes before measuring target', experienceSrc.includes('function jumpFromMobileToc') && experienceSrc.includes('void tick().then(() => jumpTo(id))'));
 ok('mobile contents control appears below 980px and stays in flow', /@media \(max-width: 980px\)\s*\{\s*\.mobile-toc\s*\{\s*display:\s*block;/.test(experienceSrc));
 ok('source appendix links are accent and underlined at rest', /\.source-link\s*\{[\s\S]*?color:\s*var\(--accent\)[\s\S]*?text-decoration:\s*underline/.test(experienceSrc));
