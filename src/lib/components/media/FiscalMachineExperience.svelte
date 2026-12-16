@@ -539,11 +539,17 @@
 				</nav>
 			</details>
 			<p class="edition-note">{c.readNote.replace('{claims}', String(claimCount)).replace('{sources}', String(sourceCount))}</p>
-			<div class="correction-note" role="note" aria-label={c.correctionTitle}>
-				<div class="cn-title">{c.correctionTitle}</div>
+			<details class="correction-note">
+				<summary class="cn-summary">
+					<span class="cn-title">{c.correctionTitle}</span>
+					<span class="cn-chevron" aria-hidden="true">
+						<svg width="12" height="12" viewBox="0 0 16 16" focusable="false">
+							<path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+						</svg>
+					</span>
+				</summary>
 				<p class="cn-body">{c.correctionBody}</p>
-			</div>
-			<p class="evidence-explainer">{tf('media.fiscal.explainer', { claims: claimCount, sources: sourceCount })}</p>
+			</details>
 			<div class="evidence-key" role="note" aria-label={tf('media.fiscal.key.title')}>
 				<div class="ek-title">{tf('media.fiscal.key.title')}</div>
 				<ul class="ek-list">
@@ -551,6 +557,7 @@
 					<li class="ek-item"><span class="ek-dot reported" aria-hidden="true"></span><span>{tf('media.fiscal.key.reported')}</span></li>
 					<li class="ek-item"><span class="ek-dot unsubstantiated" aria-hidden="true"></span><span>{tf('media.fiscal.key.unsubstantiated')}</span></li>
 					<li class="ek-item"><span class="ek-bang" aria-hidden="true">!</span><span>{tf('media.fiscal.key.disputed')}</span></li>
+					<li class="ek-item ek-explainer"><span class="ek-info" aria-hidden="true">i</span><span>{tf('media.fiscal.explainer', { claims: claimCount, sources: sourceCount })}</span></li>
 				</ul>
 			</div>
 
@@ -1232,34 +1239,50 @@
 	.correction-note {
 		max-width: 56ch;
 		margin: 0 0 18px;
-		padding: 12px 15px;
 		border-inline-start: 3px solid var(--basis-reported);
 		background: color-mix(in oklch, var(--basis-reported) 8%, var(--surface-panel));
 	}
+	.cn-summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 10px;
+		min-height: var(--touch, 44px);
+		padding: 9px 15px;
+		cursor: pointer;
+		list-style: none;
+		border-radius: 2px;
+	}
+	.cn-summary::-webkit-details-marker { display: none; }
+	.cn-summary:hover .cn-title,
+	.cn-summary:hover .cn-chevron { color: var(--accent); }
+	.cn-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 	.cn-title {
 		font-family: var(--font-mono);
 		font-size: 11.5px;
 		font-weight: 700;
 		letter-spacing: 0.05em;
 		color: var(--text-primary);
-		margin-bottom: 5px;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-align: start;
 	}
+	.cn-chevron {
+		flex-shrink: 0;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: var(--text-muted);
+		transition: transform 160ms ease, color 160ms ease;
+	}
+	.cn-chevron svg { display: block; }
+	.correction-note[open] .cn-chevron { transform: rotate(90deg); }
+	:global([dir='rtl']) .cn-chevron { transform: scaleX(-1); }
+	:global([dir='rtl']) .correction-note[open] .cn-chevron { transform: scaleX(-1) rotate(90deg); }
 	.cn-body {
 		margin: 0;
+		padding: 0 15px 12px;
 		font-family: var(--font-read);
 		font-size: 13.5px;
-		line-height: 1.58;
-		color: var(--text-secondary);
-	}
-	.evidence-explainer {
-		max-width: 56ch;
-		margin: 0 0 14px;
-		padding: 10px 14px;
-		border-inline-start: 2px solid var(--accent);
-		background: var(--surface-panel);
-		font-family: var(--font-read);
-		font-size: 14px;
 		line-height: 1.58;
 		color: var(--text-secondary);
 	}
@@ -1320,6 +1343,27 @@
 		color: var(--basis-unsubstantiated);
 		background: color-mix(in oklch, var(--basis-unsubstantiated) 22%, var(--surface-sunken));
 		border: 1px solid color-mix(in oklch, var(--basis-unsubstantiated) 35%, transparent);
+	}
+	.ek-explainer {
+		margin-top: 2px;
+		padding-top: 9px;
+		border-top: 1px solid var(--border-subtle);
+		color: var(--text-muted);
+	}
+	.ek-info {
+		flex-shrink: 0;
+		margin-top: 4px;
+		width: 13px;
+		height: 13px;
+		border-radius: 50%;
+		display: inline-grid;
+		place-items: center;
+		font-family: var(--font-mono);
+		font-size: 8px;
+		font-weight: 700;
+		line-height: 1;
+		color: var(--text-faint);
+		border: 1px solid var(--border-strong);
 	}
 
 	/* Main Reading Column */
@@ -1388,7 +1432,6 @@
 	:global([dir='rtl']) .takeaway-box p,
 	:global([dir='rtl']) .edition-note,
 	:global([dir='rtl']) .cn-body,
-	:global([dir='rtl']) .evidence-explainer,
 	:global([dir='rtl']) .ek-item,
 	:global([dir='rtl']) .toc-item,
 	:global([dir='rtl']) .mobile-toc nav a,
