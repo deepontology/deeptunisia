@@ -26,7 +26,7 @@ import {
 	sourceCitation
 } from '../src/lib/media/fiscal-evidence.ts';
 import { FISCAL_PAPER_EN, FISCAL_PAPER_FR, FISCAL_PAPER_AR } from '../src/lib/media/fiscal-machine-paper.ts';
-import { FISCAL_REVIEWS_TEXT, MOHAMED_EL_MASMOUDI } from '../src/lib/media/fiscal-reviews.ts';
+import { MOHAMED_EL_MASMOUDI } from '../src/lib/media/fiscal-reviews.ts';
 import { format, translate } from '../src/lib/i18n.ts';
 import { parse as parseYaml } from 'yaml';
 
