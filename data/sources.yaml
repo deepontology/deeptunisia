@@ -41790,3 +41790,643 @@
   lang: ar
   excerpt: قررت الدائرة الجنائية لدى محكمة الاستئناف بتونس تأخير النظر في القضية المرفوعة ضد الإعلامي برهان بسيس والمحامية دليلة مصدق إلى جلسة يوم 29 ديسمبر الجاري.
   note: Published Wednesday 16 December 2026; read through the search-index rendering of the legacy-encoded page. Confirms the postponement to 29 December and recalls the 23 January first-instance 15-day sentence plus fine.
+- id: cmf-notice-tunisair-2026-1-2026-12-14
+  title: "Émission d'un emprunt obligataire sans recours à l'appel public à l'épargne : « Emprunt Obligataire Tunisair 2026-1 » (notice d'information)"
+  publisher: Conseil du Marché Financier (CMF)
+  date: 2026-12-14
+  url: https://www.cmf.tn/sites/default/files/pdfs/emetteurs/creance/autres/notice_dinformation_eo_tunisair_2026-1_sans_ape-mehdi.pdf
+  tier: 2
+  lang: fr
+  excerpt: "Émission de l'« Emprunt Obligataire Tunisair 2026-1 » de 24 millions de dinars sans recours à l'appel public à l'épargne. L'Assemblée Générale Ordinaire ... réunie le 10/11/2026 a autorisé l'émission ... pour un montant global de 24 millions de dinars, sur une période de 12 mois. ... Le montant nominal du présent emprunt obligataire est fixé à 24 millions de dinars divisé en 240 000 obligations de 100 dinars de nominal. ... Taux d'intérêt : 10 % l'an. Durée : 7 ans dont une année de grâce. Amortissement du principal : constant à partir de la 2ème année, mensuellement, sur 6 ans. ... Les souscriptions et les versements à cet emprunt seront reçus à partir du 16/12/2026 et seront clôturées au plus tard le 22/12/2026. ... Le but de la présente émission est de renforcer les ressources financières de la société afin de faire face à ses engagements financiers."
+  note: Primary notice d'information, read directly as a 4-page PDF downloaded from cmf.tn on 17 December 2026. It fixes the 10% rate, 240,000 bonds of 100 dinars, 7-year term with one grace year, 1/72 monthly amortisation from year 2, full repayment 22/12/2033, subscription window 16/12/2026 to 22/12/2026, head office subscription address, no particular guarantee, exclusion of OPCVM and managed accounts, Tunisair keeping the register, interest entitlement 22/12/2026, first interest 22/01/2027, first principal 22/01/2028, 10.47% actuarial yield, 4.04-year average life and 3.24-year duration. The text carries no "subordonné" qualification and says monthly payments fall "le 11 de chaque mois" while giving the 22nd for the dated cash flows; both points are recorded in disputes.
+- id: cmf-tunisair-2026-1-annonce-2026-12-14
+  title: "Émission d'un emprunt obligataire subordonné sans recours à l'Appel Public à l'Épargne : « Emprunt Obligataire Tunisair 2026-1»"
+  publisher: Conseil du Marché Financier (CMF)
+  date: 2026-12-14
+  url: https://www.cmf.tn/?q=emission-dun-emprunt-obligataire-subordonn%C3%A9-sans-recours-%C3%A0-lappel-public-%C3%A0-lepargne-%C2%AB-emprunt
+  tier: 2
+  lang: fr
+  excerpt: "Émission d'un emprunt obligataire subordonné sans recours à l'Appel Public à l'Épargne : « Emprunt Obligataire Tunisair 2026-1». 14 déc 2026."
+  note: CMF announcement page read in full on 17 December 2026, dated 14 December 2026 and embedding the notice d'information PDF above. Its headline uses "subordonné" although the linked notice d'information does not mention subordination; the discrepancy is recorded in disputes and not adopted as a bond characteristic.
+- id: tap-tunisair-emprunt-24mdt-2026-12-16
+  title: "Tunisair : ouverture mercredi de la souscription à un emprunt obligataire de 24 millions de dinars au taux annuel de 10 %"
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-16
+  url: https://www.tap.info.tn/fr/Portail-Titres-de-l%27actualit%C3%A9/20920737-tunisair
+  tier: 2
+  lang: fr
+  excerpt: TUNIS, 16 décembre 2026 (TAP) - La souscription à l'emprunt obligataire de Tunisair au titre de l'année 2026 a débuté, mercredi, pour un montant de 24 millions de dinars (MD), assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra...
+  note: TAP dispatch datelined 16/12/2026 16:26 Tunis; headline and lede read on the TAP page on 17 December 2026. The page preview truncates the body after "L'opération se poursuivra"; the full TAP copy is carried by Webmanagercenter (WMC avec TAP), cited below.
+- id: africanmanager-tunisair-emprunt-24mdt-2026-12-16
+  title: Tunisair lance un emprunt obligataire de 24 MDT à 10 % dès mercredi
+  publisher: African Manager
+  date: 2026-12-16
+  url: https://africanmanager.com/tunisair-lance-un-emprunt-obligataire-de-24-mdt-a-10-des-mercredi/
+  tier: 3
+  lang: fr
+  excerpt: La souscription à l'emprunt obligataire de Tunisair au titre de l'année 2026 a débuté, mercredi, pour un montant de 24 millions de dinars tunisiens (MDT), assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra jusqu'au 22 décembre 2026 au plus tard. Cet emprunt, émis sans recours à l'appel public à l'épargne, porte sur 240 mille obligations d'une valeur nominale de 100 dinars chacune.
+  note: The seed article, read in full on 17 December 2026. Published 16 December 2026, credited "Par African Manager". Repeats the CMF notice terms, the 1/72 monthly amortisation and the 22 December 2033 final repayment; cites the CMF Bulletin Officiel note d'émission as its source.
+- id: lapresse-tunisair-emprunt-24mdt-2026-12-16
+  title: Tunisair lance un emprunt obligataire de 24 millions de dinars au taux de 10 %
+  publisher: La Presse de Tunisie
+  date: 2026-12-16
+  url: https://www.lapresse.tn/2026/12/16/tunisair-lance-un-emprunt-obligataire-de-24-millions-de-dinars-au-taux-de-10/
+  tier: 3
+  lang: fr
+  excerpt: Tunisair a ouvert, mercredi 16 décembre 2026, la souscription à un emprunt obligataire de 24 millions de dinars (MD) au titre de l'année 2026, assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra jusqu'au 22 décembre 2026 au plus tard. Cet emprunt obligataire, émis sans recours à l'appel public à l'épargne, porte sur 240 000 obligations d'une valeur nominale de 100 dinars chacune.
+  note: Read in full on 17 December 2026, dated 16 December 2026 and bylined La Presse. Repeats the CMF notice terms and the 22 December 2033 maturity.
+- id: webdo-tunisair-emprunt-24mdt-2026-12-15
+  title: Tunisair lance un emprunt de 24 millions de dinars à un taux de 10 %
+  publisher: Webdo
+  date: 2026-12-15
+  url: https://www.webdo.tn/fr/actualite/national/tunisair-lance-un-emprunt-de-24-millions-de-dinars-a-un-taux-de-10/408754
+  tier: 3
+  lang: fr
+  excerpt: Tunisair s'apprête à mobiliser 24 millions de dinars à travers un nouvel emprunt obligataire rémunéré à 10 % par an. Les souscriptions à cette opération, autorisée par l'assemblée générale ordinaire du 10 novembre 2026, seront ouvertes du 16 au 22 décembre, avec une possibilité de clôture anticipée.
+  note: Read in full on 17 December 2026; published Tuesday 15 December 2026 at 13:15 by Wided Belhaj, before the 16 December launch. Says the company "s'apprête à mobiliser" 24 MDT and gives the 16 to 22 December window, the 10 November 2026 ordinary meeting authorisation and the 2024 accounts context as reported figures (equity negative 1,948.4 million dinars, negative working capital 2,559.9 million dinars).
+- id: espacemanager-tunisair-emprunt-24mdt-2026-12-16
+  title: "Tunisair : ouverture mercredi de la souscription à un emprunt obligataire de 24 millions de dinars au taux annuel de 10 %"
+  publisher: Espace Manager
+  date: 2026-12-16
+  url: https://espacemanager.com/tunisair-ouverture-mercredi-de-la-souscription-a-un-emprunt-obligataire-de-24-millions-de-dinars-au-taux-annuel-de-10/
+  tier: 3
+  lang: fr
+  excerpt: La souscription à l'emprunt obligataire de Tunisair au titre de l'année 2026 a débuté, mercredi, pour un montant de 24 millions de dinars tunisiens (MDT), assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra jusqu'au 22 décembre 2026 au plus tard.
+  note: Read in full on 17 December 2026, dated 16 December 2026, unsigned. Repeats the CMF notice terms, including 1/72 monthly amortisation from year 2 and 22 December 2033 final repayment.
+- id: mosaiquefm-tunisair-emprunt-24mdt-2026-12-16
+  title: Tunisair lance un emprunt obligataire de 24 millions de dinars
+  publisher: Mosaique FM
+  date: 2026-12-16
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1540625/tunisair-lance-un-emprunt-obligataire-de-24-millions-de-dinars
+  tier: 3
+  lang: fr
+  excerpt: La compagnie Tunisair a lancé, mercredi, la souscription à un emprunt obligataire de 24 millions de dinars au titre de l'année 2026, assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra jusqu'au 22 décembre 2026 au plus tard. Cet emprunt, émis sans appel public à l'épargne, porte sur 240 000 obligations d'une valeur nominale de 100 dinars chacune, pour une durée de sept ans, dont une année de grâce pour le remboursement du principal.
+  note: Read from the page's embedded article data on 17 December 2026; start publish 2026-12-16 17:43 Africa/Tunis. Says principal is repaid in 72 equal monthly instalments from the second year at 1/72 of nominal per bond and gives 22 December 2033 as final repayment.
+- id: ilboursa-tunisair-emprunt-24mdt-2026-12-16
+  title: Nouvelle levée obligataire pour Tunisair, la troisième en un peu plus d'un an
+  publisher: ilBoursa
+  date: 2026-12-16
+  url: https://www.ilboursa.com/marches/nouvelle-levee-obligataire-pour-tunisair-la-troisieme-en-un-peu-plus-d-un-an_66384
+  tier: 3
+  lang: fr
+  excerpt: La compagnie nationale ouvre les souscriptions du 16 au 22 décembre 2026 pour renforcer ses ressources financières. Tunisair revient sur le marché de la dette. Sa Direction Générale a décidé d'émettre un emprunt obligataire de 24 millions de dinars (MDT), sans recours à l'appel public à l'épargne. L'opération se compose de 240 000 obligations d'une valeur nominale de 100 dinars chacune.
+  note: "Read in full on 17 December 2026; by Omar El Oudi, published 16/12/2026 07:56. Gives the terms and places the issue after two 2025 tranches: 30 MDT solicited in October 2025 and closed at 25.2 MDT on 17 October 2025, then 124.8 MDT launched on 20 November 2025 raising 100.8 MDT."
+- id: leconomistemaghrebin-tunisair-emprunt-24mdt-2026-12-15
+  title: Tunisair émet une dette obligataire de 24 MDT
+  publisher: L'Économiste Maghrébin
+  date: 2026-12-15
+  url: https://www.leconomistemaghrebin.com/2026/12/15/tunisair-emet-une-dette-obligataire-de-24-mdt/
+  tier: 3
+  lang: fr
+  excerpt: Tunisair a lancé l'émission d'un nouvel Emprunt Obligataire « Tunisair 2026-1 », pour un montant nominal de 24 MDT, sans recours à l'appel public à l'épargne. L'opération vise à renforcer les ressources financières de la compagnie Tunisair afin de faire face à ses engagements financiers.
+  note: Read in full on 17 December 2026; published 15 December 2026 at 11:10 by Bassem Ennaifar. Says the board has authorisation from the ordinary general meeting of 10 November 2026 to issue 24 MDT over 12 months; gives the 16 to 22 December 2026 subscription window, the 10% rate, the seven year term with one grace year and monthly amortisation from year 2.
+- id: terafinances-tunisair-emprunt-24mdt-2026-12-15
+  title: Tunisair dévoile les caractéristiques de son emprunt obligataire de 24 millions de dinars au taux de 10 %
+  publisher: Tera Finances
+  date: 2026-12-15
+  url: https://terafinances.com/tunisair-devoile-les-caracteristiques-de-son-emprunt-obligataire-de-24-millions-de-dinars-au-taux-de-10-765
+  tier: 3
+  lang: fr
+  excerpt: Selon la notice d'information publiée lundi 14 décembre 2026 sur le site du CMF, l'emprunt, dénommé « Emprunt Obligataire Tunisair 2026-1 », porte sur l'émission de 240 000 obligations nominatives, d'une valeur nominale de 100 dinars chacune... D'une durée totale de sept ans, l'emprunt bénéficie d'une année de grâce... À compter de la deuxième année, le capital sera amorti de manière constante sur six ans, à raison de 1/72e de la valeur nominale de chaque obligation par mois.
+  note: "Read in full on 17 December 2026; published 15 December 2026 at 19:48 by Moez Hadidane. Gives the CMF notice terms and flags two apparent material errors in the published information: the CMF page's \"subordonné\" label, absent from the notice, and the notice's \"11 de chaque mois\" payment wording against the 22nd dates fixed in the same notice."
+- id: webmanagercenter-tunisair-emprunt-24mdt-2026-12-16
+  title: Tunisair lance un emprunt obligataire de 24 MD sur sept ans
+  publisher: Webmanagercenter (WMC avec TAP)
+  date: 2026-12-16
+  url: https://www.webmanagercenter.com/2026/12/16/579471/tunisair-lance-un-emprunt-obligataire-de-24-md-sur-sept-ans/
+  tier: 3
+  lang: fr
+  excerpt: La souscription à l'emprunt obligataire de Tunisair au titre de l'année 2026 a débuté, mercredi, pour un montant de 24 millions de dinars (MD), assorti d'un taux d'intérêt annuel de 10 %. L'opération se poursuivra jusqu'au 22 décembre 2026 au plus tard. Cet emprunt, émis sans recours à l'appel public à l'épargne, porte sur 240 mille obligations d'une valeur nominale de 100 dinars chacune.
+  note: Read in full on 17 December 2026; dated 16 December 2026, credited "WMC avec TAP". Repeats the TAP/CMF terms, including the 1/72 monthly amortisation from the second year and the 22 December 2033 full repayment.
+- id: kapitalis-soumoud-appeal-release-2026-12-16
+  title: Cour d’appel | Libération des membres Al-Soumoud
+  publisher: Kapitalis
+  date: 2026-12-16
+  url: https://kapitalis.com/tunisie/2026/12/16/cour-dappel-liberation-des-membres-al-soumoud/
+  tier: 3
+  lang: fr
+  excerpt: La Cour d’appel de Tunis a accepté les demandes de remise en liberté de Wael Nawar, Ghassan Henchiri, Nabil Chennoufi et Ghassen Boughdiri, membres du comité de la flottille Soumoud. Cette décision a été rendu, ce mercredi 16 décembre 2026 par la chambre d’accusation près la Cour d’appel, sachant que les quatre membres d’Al-Soumoud restent toutefois soumis à une interdiction de voyage et d’pararition dans les lieux publics. Cette mesure intervient après la clôture de l’instruction menée depuis mars 2026 par le pôle judiciaire économique et financier sur des soupçons de falsification de documents, faits fermement contestés par les intéressés et leur défense.
+  note: The seed report, published 16 December 2026, byline Y. N., read in full. Spells the names Nawar, Henchiri, Chennoufi and Ghassen Boughdiri; the original text has the typo "d’pararition". Gives only document falsification as the suspected offence and says the four and their defence firmly contest it. Does not name the chamber number, the investigating judge's closure date or the file's next step.
+- id: tap-fr-soumoud-release-2026-12-16
+  title: "Flottille Soumoud : quatre membres du comité directeur remis en liberté"
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-16
+  url: https://www.tap.info.tn/fr/Portail-Politique/20921311-flottille-soumoud
+  tier: 2
+  lang: fr
+  excerpt: Tunis, 16 déc. (TAP) – La chambre d'accusation spécialisée dans les affaires de corruption financière près la Cour d'appel de Tunis a ordonné, mercredi, la remise en liberté de quatre membres du comité directeur de la Flottille Soumoud, à savoir...
+  note: Dispatch timestamped 16/12/2026 20:00, dateline Tunis. Only the teaser was readable on the page; the article body is behind TAP's client login ("Connexion Client") and the four names and restrictions are not in the teaser. Jawhara FM and African Manager Arabic carry the TAP copy with the names and details. Tier 2 as an institutional wire dispatch citing a judicial source, but the record is graded B because the full dispatch text and the underlying court order were not retrieved.
+- id: jawharafm-soumoud-release-2026-12-16
+  title: الإفراج عن باقي أعضاء الهيئة التسييرية لأسطول الصمود
+  publisher: Jawhara FM
+  date: 2026-12-16
+  url: https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC-%D8%B9%D9%86-%D8%A8%D8%A7%D9%82%D9%8A-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D9%8A%D9%8A%D8%B1%D9%8A%D8%A9-%D9%84%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF/105/303591
+  tier: 3
+  lang: ar
+  excerpt: قررت دائرة الاتهام المختصة بالنظر في قضايا الفساد المالي بمحكمة الاستئناف بتونس ، مساء اليوم الأربعاء ، الإفراج عن أعضاء الهيئة التسييرية "لأسطول الصمود" وائل نوار ومحمد غسان البوغديري وغسان الهنشيري ونبيل الشنوفي، وفق ما أكّده مصدر قضائي لوكالة تونس إفريقيا للأنباء . كما قرّرت دائرة الاتهام ، وفق ذات المصدر ، اتخاذ تدابير احترازية في حقهم وإرجاع الملف إلى قاضي التحقيق المتعهد بالقطب القضائي الاقتصادي والمالي لاستكمال الأبحاث الاستقرائية.
+  note: 'Published 16 December 2026 at 18:59, read in full, credited "وات" (TAP) at the end. Carries the TAP copy: names Wael Naouar, Mohamed Ghassan Boughdiri, Ghassan Henchiri and Nabil Channoufi; says the chamber took precautionary measures and returned the file to the investigating judge at the economic-financial judicial pole to complete the investigation. Also recalls the 16 March 2026 detention warrants against seven steering committee members and lists the charges (forgery, possession and use of forged documents, fraud, breach of trust, use of forged accounting documents, books and registers, money laundering by a gang). Same TAP origin as the African Manager Arabic copy, not an independent witness of TAP.'
+- id: mosaiquefm-soumoud-release-2026-12-16
+  title: "Flottille 'Soumoud': Tous les détenus libérés"
+  publisher: Mosaique FM
+  date: 2026-12-16
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1540627/flottille-soumoud-tous-les-detenus-liberes
+  tier: 3
+  lang: fr
+  excerpt: La Chambre d’accusation près la Cour d’appel de Tunis a répondu favorablement, ce mercredi, aux demandes de remise en liberté de Wael Nawar et de l’ensemble des membres du comité de pilotage de la Flottille Soumoud, à savoir Ghassen Henchiri, Nabil Chennoufi et Ghassen Boughdiri. Cette décision est assortie d’une interdiction de voyage et de parution dans les lieux publics. Le juge d’instruction près le Pôle judiciaire économique et financier de Tunis avait auparavant clôturé l’instruction dans l’affaire liée à la « Flottille de la résolience » et transmis le dossier à la Chambre d’accusation près la Cour d’appel de Tunis, afin qu’elle statue sur les suites à donner.
+  note: Published 16 December 2026 at 18:19, read in full from the page's embedded article data. Spells Wael Nawar, Ghassen Henchiri, Nabil Chennoufi and Ghassen Boughdiri; uses "parution" where Webdo renders the same point as "paraître". Says the investigation opened in March 2026 concerned financial and accounting suspicions including falsification, possession and use of falsified documents, double accounting, and collecting and managing donations outside legal frameworks and official banking channels; says the detainees and defence committee denied the accusations. Webdo cites Mosaique FM for the restrictions.
+- id: businessnews-soumoud-release-2026-12-16
+  title: "Flottille Soumoud : Wael Naouar et trois autres responsables libérés sous conditions"
+  publisher: Business News
+  date: 2026-12-16
+  url: https://businessnews.com.tn/2026/12/16/flottille-soumoud-wael-nawar-et-trois-autres-responsables-liberes-sous-conditions/1434122/
+  tier: 3
+  lang: fr
+  excerpt: "Après près de neuf mois de détention, Wael Naouar, Nabil Chennoufi, Ghassen Boughdiri et Ghassen Henchiri retrouveront la liberté ce mercredi 16 décembre 2026. La chambre d’accusation n° 32, spécialisée dans les affaires de corruption financière auprès de la cour d’appel de Tunis, a décidé de remettre en liberté les quatre membres de l’instance dirigeante de la Flottille Soumoud. Leur libération reste toutefois assortie de mesures restrictives : une interdiction de voyager et une interdiction de paraître dans les lieux publics."
+  note: Published 16 December 2026 at 17:27, by Sarra Hlaoui, subscriber article read in full. Gives chamber no. 32, the restrictions and the case as money laundering, document falsification and collection of donations outside legal procedures. Says the investigating judge had informed the steering committee of the closure and transmission to the chambre d'accusation. Its 17 December follow-up reports that Boughdiri was not released because of the separate Maersk sentence.
+- id: webdo-soumoud-release-2026-12-16
+  title: "Flottille Soumoud : Les quatre responsables détenus, remis en liberté sous conditions"
+  publisher: Webdo
+  date: 2026-12-16
+  url: https://www.webdo.tn/fr/actualite/national/flottille-soumoud-les-quatre-responsables-detenus-remis-en-liberte-sous-conditions/408819/
+  tier: 3
+  lang: fr
+  excerpt: La chambre d’accusation près la Cour d’appel de Tunis a accepté, mercredi 16 décembre, les demandes de mise en liberté de Wael Nawar, Ghassen Henchiri, Nabil Chennoufi et Ghassen Boughediri. Les quatre membres de l’instance dirigeante de la flottille restent toutefois soumis à une interdiction de voyager et à une interdiction de paraître dans les lieux publics.
+  note: Published 16 December 2026 at 18:31, by Mohamed Fethi, read in full. Attributes the restrictions to Mosaique FM. Spells the fourth name Boughediri. Lists the suspicions as falsification, possession and use of forged documents, double accounting and collecting and managing donated funds outside legal frameworks and official banking circuits; says the persons concerned and their defence committee rejected the accusations. Says the decision ends the detention but not the proceedings. Links its 7 May 2026 article on Boughdiri's seven-month sentence.
+- id: realites-soumoud-release-2026-12-16
+  title: "Flottille Al Soumoud : quatre dirigeants remis en liberté sous conditions"
+  publisher: Realites Magazine
+  date: 2026-12-16
+  url: https://realites.com.tn/fr/flottille-al-soumoud-quatre-dirigeants-remis-en-liberte-sous-conditions/
+  tier: 3
+  lang: fr
+  excerpt: La chambre d’accusation n° 32 de la cour d’appel de Tunis, spécialisée dans les affaires de corruption financière, a ordonné la libération de Wael Naouar, Nabil Chennoufi, Ghassen Boughdiri et Ghassen Henchiri. Membres de l’instance dirigeante de la Flottille Soumoud, ils devaient sortir de détention ce mercredi 16 décembre 2026, après près de neuf mois d’incarcération. Ils restent toutefois interdits de voyager et de paraître dans les lieux publics.
+  note: Published 16 December 2026, by WKB, read in full. Gives chamber no. 32, the restrictions and the case as suspicions of money laundering, document falsification and illegal collection of donations, notably to finance a maritime solidarity initiative with the Palestinians aimed at breaking the Gaza blockade. Uses the conditional "devaient sortir".
+- id: directinfo-soumoud-release-2026-12-16
+  title: "Tunisie : Wael Nouar et les autres membres de la Flottille Al Soumoud libérés"
+  publisher: Directinfo (Webmanagercenter)
+  date: 2026-12-16
+  url: https://directinfo.webmanagercenter.com/2026/12/16/tunisie-wael-nouar-et-les-autres-membres-de-la-flottille-al-soumoud-liberes/
+  tier: 3
+  lang: fr
+  excerpt: La chambre d’accusation près la Cour d’appel de Tunis a décidé, mercredi 16 décembre 2026, de répondre favorablement aux demandes de remise en liberté de Wael Nouar ainsi que des autres membres du comité de pilotage de la Flottille Al Soumoud, à savoir Ghassen Hanchiri, Nabil Chennoufi et Ghassen Boughediri. Leur libération est toutefois assortie de mesures restrictives, notamment une interdiction de voyage et une interdiction de paraître dans les lieux publics.
+  note: Published 16 December 2026, by Rym Maalaoui, read in full. Spells the names Nouar, Hanchiri and Boughediri. Says the decision followed the closure of the investigation by the investigating judge of the economic-financial judicial pole in a case opened in March 2026, lists the financial and accounting suspicions including falsification, possession and use of forged documents, double accounting and donations collected and managed outside legal and official banking circuits, and says the persons concerned and their defence committee rejected the accusations.
+- id: espacemanager-ar-soumoud-release-2026-12-16
+  title: الإفراج عن وائل نوار وعدد من أعضاء الهيئة التسييرية لأسطول الصمود
+  publisher: Espace Manager
+  date: 2026-12-16
+  url: https://espacemanager.com/ar/%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC-%D8%B9%D9%86-%D9%88%D8%A7%D8%A6%D9%84-%D9%86%D9%88%D8%A7%D8%B1-%D9%88%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%87%D9%8A/
+  tier: 4
+  lang: ar
+  excerpt: قررت دائرة الاتهام بمحكمة الاستئناف بتونس، اليوم الأربعاء 16 ديسمبر 2026، الاستجابة لمطالب الإفراج عن وائل نوار وبقية الموقوفين من أعضاء الهيئة التسييرية لأسطول الصمود، وهم غسان الهنشيري ونبيل الشنوفي وغسان البوغديري. وقضت الدائرة بالإفراج عن جميع الموقوفين، مع إخضاعهم لإجراء تحجير السفر ومنعهم من الظهور في الأماكن العامة.
+  note: Published 16 December 2026, read in full. Tier 4 as in the 16 December 2026 sweep's treatment of Espace Manager. Confirms all four names, the travel ban and the public-appearance ban. Lists the suspicions as forgery, possession and use of forged documents, double accounting, and collecting and disposing of funds from donations outside legal frameworks and official banking channels; says the detainees and defence had denied the accusations.
+- id: alchourouk-soumoud-release-2026-12-17
+  title: قضية شبهات التدفّقات المالية ... الإفراج عن أعضاء «أسطول الصمود»
+  publisher: Al Chourouk
+  date: 2026-12-17
+  url: https://www.alchourouk.com/article/%D9%82%D8%B6%D9%8A%D8%A9-%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AF%D9%81%D9%91%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC-%D8%B9%D9%86-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%C2%AB%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF%C2%BB
+  tier: 3
+  lang: ar
+  excerpt: قرّرت دائرة الإتهام 32 المختصة بالنظر في قضايا الفساد المالي بمحكمة الاستئناف بتونس امس الإفراج عن أعضاء الهيئة التسييرية لأسطول الصمود وهم كل من وائل نوار و نبيل الشنوفي و غسان البوغديري و غسان الهنشيري. كما قررت الدائرة منعهم من الظهور في الأماكن العامة.
+  note: By إيمان بن عزيزة. Print publication date 17 December 2026; online brief timestamped 17:52 on 16 December. The web text is truncated with a reference to the print edition; read through the web brief. Gives chamber no. 32 and "امس" (yesterday), placing the decision on Wednesday 16 December. The web brief mentions the public-appearance ban; the print edition was not retrieved.
+- id: kapitalis-ar-soumoud-release-2026-12-16
+  title: في الايقاف أكثر من 40 أسبوعا، الافراج عن أبطال الصمود مع تحجير السفر و منعهم من الظهور في الأماكن العامة...
+  publisher: Kapitalis / Anbaa Tounes
+  date: 2026-12-16
+  url: https://kapitalis.com/anbaa-tounes/2026/12/16/%d9%81%d9%8a-%d8%a7%d9%84%d8%a7%d9%8a%d9%82%d8%a7%d9%81-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-40-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d8%a7%d8%8c-%d8%a7%d9%84%d8%a7%d9%81%d8%b1%d8%a7%d8%ac-%d8%b9%d9%86/
+  tier: 3
+  lang: ar
+  excerpt: و نقلا عن باب نات، قررت دائرة الاتهام 32 المختصة بالنظر في قضايا الفساد المالي لدى محكمة الاستئناف الافراج عن أعضاء الهيئة التسييرية لأسطول الصمود. ويتعلق قرار الافراج بكل من وائل نوار، نبيل الشنوفي، غسان البوغديري وغسان الهنشيري.. ووفق نفس المصدر، قررت الدائرة الاتهام لقضايا الفساد المالي تحجير السفر عن اعضاء هيئة اسطول الصمود المفرج عنهم مع المنع من الظهور في الأماكن العامة.
+  note: Published 16 December 2026, read in full. Relays Babnet and says the release was "according to what circulated on some media platforms". Gives chamber no. 32, the four names, the travel ban and the public-appearance ban. Because it cites Babnet it is not an independent witness beyond the Babnet report.
+- id: aljazeera-ar-soumoud-release-2026-12-16
+  title: بعد 9 أشهر من توقيفهم.. القضاء التونسي يفرج عن 4 من منظمي أسطول الصمود المغاربي
+  publisher: Al Jazeera Arabic
+  date: 2026-12-16
+  url: https://www.aljazeera.net/news/2026/12/16/%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC-%D8%B9%D9%86-4-%D9%85%D9%86-%D9%86%D8%B4%D8%B7%D8%A7%D8%A1-%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF
+  tier: 3
+  lang: ar
+  excerpt: قررت دائرة الاتهام المختصة بقضايا الفساد المالي لدى محكمة الاستئناف بتونس، اليوم الأربعاء، الإفراج عن أربعة من أعضاء اللجنة المنظمة لأسطول الصمود المغاربي، وهم وائل نوار ونبيل الشنوفي وغسان الهنشيري وغسان البوغديري، بعد نحو تسعة أشهر من توقيفهم. وأعلن المحامي سامي بن غازي، عضو هيئة الدفاع عن نشطاء أسطول الصمود، صدور قرار الإفراج عن النشطاء الأربعة، في تدوينة نشرها على صفحته بمنصة فيسبوك.
+  note: Published 16 December 2026, updated 23:04 Mecca time, by علي القاسمي, read in full. The announcement is attributed to defence lawyer Sami Ben Ghazi's Facebook post. Says the decision followed referral to the chambre d'accusation after the investigating judge at the economic-financial pole completed the investigation in early December. Lists the charges as money laundering, fraud, breach of trust, forgery, possession and use of forged documents, and violations related to collecting and disposing of donations. Says three steering committee members (Sanaa Msahli, Jawaher Channa and Mohamed Amine Bennour) had been released earlier while prosecutions continued against them.
+- id: ultratunisia-soumoud-release-2026-12-16
+  title: إطلاق سراح نشطاء أسطول الصمود بعد 9 أشهر من الإيقاف في سجون تونس
+  publisher: Ultra Tunisia (Ultrasawt)
+  date: 2026-12-16
+  url: https://ultratunisia.ultrasawt.com/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B3%D8%B1%D8%A7%D8%AD-%D9%86%D8%B4%D8%B7%D8%A7%D8%A1-%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF-%D8%A8%D8%B9%D8%AF-9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%81%D9%8A-%D8%B3%D8%AC%D9%88%D9%86-%D8%AA%D9%88%D9%86%D8%B3/%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D8%A8/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%94%D8%AE%D8%A8%D8%A7%D8%B1
+  tier: 3
+  lang: ar
+  excerpt: وقال عضو هيئة الدفاع غسان الغريبي إن دائرة الاتهام بمحكمة الاستئناف بتونس قررت الأربعاء، إطلاق سراح موقوفي أسطول الصمود الأربعة، وأضاف في تصريح لإذاعة ديوان (محلية/خاصة) أنه تم البت في مطالب الإفراج إثر الجلسة المنعقدة، كما قضت دائرة الاتهام بتأجيل النظر في الملف والإبقاء على النشطاء بحالة سراح. ويشار إلى أن قاضي التحقيق بالقطب القضائي الاقتصادي والمالي، كان قد قرر في 11 سبتمبر/أيلول 2026، التمديد في الإيقاف التحفظي في حق النشطاء لمدة أربعة أشهر إضافية. وأعلم قاضي التحقيق بالقطب القضائي الاقتصادي والمالي بتونس، يوم الثلاثاء 8 ديسمبر 2026، أعضاء الهيئة التسييرية لأسطول الصمود بقرار ختم الأبحاث وإحالة الملف على دائرة الاتهام بمحكمة الاستئناف بتونس.
+  note: Published 16 December 2026, by أسماء المؤدب, read in full. Attributes the release to defence lawyer Ghassan Gharibi on Diwan radio and says the chamber postponed examination of the file and left the activists at liberty. Fixes the closure and referral notice on Tuesday 8 December 2026. Recalls the 6 March 2026 judicial investigation authorised by the public prosecutor at the economic-financial pole and assigned to the National Guard financial-crimes brigade in El Aouina, the 16 March 2026 detention warrants against seven members, the later release of three, the 11 September 2026 four-month extension, the 2025 donations at issue and the defence denial.
+- id: crldht-soumoud-release-2026-12-16
+  title: "Détenus de la Flottille Soumoud : sortir de prison ne signifie pas retrouver sa liberté"
+  publisher: CRLDHT
+  date: 2026-12-16
+  url: https://crldht.com/detenus-de-la-flottille-soumoud-sortir-de-prison-ne-signifie-pas-retrouver-sa-liberte/
+  tier: 2
+  lang: fr
+  excerpt: Le Comité pour le respect des libertés et des droits de l’Homme en Tunisie (CRLDHT) accueille avec soulagement la mise en liberté de Waël Naouar, Nabil Chennoufi, Mohamed Ghassen Boughdiri et Ghassen Henchiri, membres de la flottille Soumoud, après neuf mois de détention préventive. La décision de remise en liberté prononcée dans le cadre de l’affaire de la flottille Soumoud ne suffit pas à garantir sa sortie effective de prison. En effet, Mohamed Ghassen Boughdiri a été condamné, le 6 mai 2026, à sept mois de prison ferme, peine confirmée en appel le 14 août 2026, à la suite d’une plainte déposée par la compagnie maritime Maersk, après sa participation, le 18 mars 2025, à une manifestation devant le siège de cette société.
+  note: Communiqué dated Paris, 16 December 2026, updated 17 December 2026, read in full. Tier 2 as the organisation's own statement; it is an advocacy and rights organisation, not an independent confirmation of the court decision. Confirms the four names and says the restrictions, including the ban on appearing in public places, were reported by the press; argues a general public-appearance ban exceeds article 86 of the Code of Criminal Procedure and demands its lifting. The 17 December update clarifies that the release order does not guarantee Boughdiri's effective exit because of the separate Maersk sentence and demands his immediate release.
+- id: businessnews-boughdiri-prison-2026-12-17
+  title: Ghassen Boughdiri reste en prison malgré la décision de remise en liberté des quatre responsables de la Flottille Soumoud
+  publisher: Business News
+  date: 2026-12-17
+  url: https://businessnews.com.tn/2026/12/17/ghassen-boughdiri-reste-en-prison-malgre-la-decision-de-remise-en-liberte-des-quatre-responsables-de-la-flottille-soumoud/1434228/
+  tier: 3
+  lang: fr
+  excerpt: La remise en liberté annoncée des quatre responsables de la Flottille Soumoud ne concerne finalement pas Ghassen Boughdiri. Dans un communiqué publié tard dans la soirée du jeudi 17 décembre 2026, la Flottille a indiqué que ce dernier n’avait pas été libéré en raison d’une autre condamnation à sept mois de prison, prononcée à la suite d’une plainte déposée par la compagnie maritime Maersk.
+  note: Displayed publication time 17 December 2026 at 10:02, by R.B.H, read in full. The text says the Flottille Soumoud communiqué was published late in the evening of Thursday 17 December 2026, which sits oddly with the 10:02 timestamp. Reports the Flottille's own communiqué, not a prison or court record. Recalls the chamber no. 32 decision, the restrictions and the investigation's money-laundering, document-falsification and donations suspicions.
+- id: businessnews-boughdiri-appeal-2026-08-14
+  title: Ghassen Boughdiri condamné en appel à sept mois de prison
+  publisher: Business News
+  date: 2026-08-14
+  url: https://businessnews.com.tn/2026/08/14/ghassen-boughdiri-condamne-en-appel-a-sept-mois-de-prison/1414265/
+  tier: 3
+  lang: fr
+  excerpt: La condamnation de l’activiste Ghassen Boughdiri à sept mois de prison a été confirmée en appel, vendredi 14 août 2026. Détenu à la prison civile de la Mornaguia, il était poursuivi dans une affaire liée à une manifestation organisée devant les locaux de la compagnie maritime Maersk.
+  note: Published 14 August 2026 at 21:37, by Raouf Ben Hédi, subscriber article read in full. Background to the 17 December non-release report. Says the facts date to a protest of 18 March 2025 outside Maersk over its alleged transport of equipment for Israel; the defence committee called the confirmation political and vindictive; Boughdiri contested the accusations and said he lacked legal assistance at first instance. The source for the defence criticism is the national defence committee for the Flottille Soumoud activists.
+- id: businessnews-soumoud-closure-2026-12-10
+  title: "Flottille Al Soumoud : quatre membres de l’instance dirigeante maintenus en détention après la clôture de l’instruction"
+  publisher: Business News
+  date: 2026-12-10
+  url: https://businessnews.com.tn/2026/12/10/flottille-al-soumoud-quatre-membres-de-linstance-dirigeante-maintenus-en-detention-apres-la-cloture-de-linstruction/1433230/
+  tier: 3
+  lang: fr
+  excerpt: Le juge d’instruction près le pôle judiciaire économique et financier a annoncé, mardi 8 décembre 2026, la clôture de l’instruction et le renvoi de l’affaire devant la chambre d’accusation près la Cour d’appel de Tunis. Une décision qui ne met toutefois pas fin à la détention de quatre membres de l’instance dirigeante de cette initiative de solidarité avec Gaza, incarcérés depuis près de neuf mois.
+  note: Published 10 December 2026 at 17:36, by Sarra Hlaoui, subscriber article read in full. Fixes the closure and referral on Tuesday 8 December 2026. Relays an Instance tunisienne Al-Soumoud statement of 10 December saying the double-accounting charge was dropped for some accused and maintained for others, the other charges were maintained, and the investigation found no evidence of suspicious transactions or personal enrichment; the organisation also said donations were collected publicly under huissier and lawyer supervision and that about 505,000 dinars remained and was transferred to SOS Villages d'Enfants for Palestinian children. That account is the organisation's advocacy position, not a court finding. Names the four as Wael Nouar, Nabil Chennoufi, Ghassen Henchiri and Mohamed Ghassen Boughdiri.
+- id: pid-pr230-pakistan-tunisia-2026-12-16
+  title: PR No. 230 Pakistan, Tunisia to Strengthen Trade and Investment Ties, Advance PTA Negotiations and Explore Joint Ventures
+  publisher: Press Information Department (PID), Government of Pakistan
+  date: 2026-12-16
+  url: https://pid.gov.pk/site/press_detail/35279
+  tier: 2
+  lang: en
+  excerpt: "PR No. 230 Pakistan, Tunisia to Strengthen Trade and Investment Ties, Advance PTA Negotiations and Explore Joint Ventures ... ISLAMABAD:December 16, 2026: Federal Minister for Commerce Jam Kamal Khan held a meeting with the visiting delegation of the Tunisian Parliamentary Friendship Group..."
+  note: Government of Pakistan press release. The pid.gov.pk page itself returned a transport error to direct fetch; the PR number, title, timestamp 2026-12-16 10:56:32 and opening were read from the PID press list and search-index rendering, and the body is known through outlets that reproduce or cite the release (Radio Pakistan, Daily Business News, Mettis Global, Annahar News). Tier 2 as the issuing government's readout; one official origin, not independent corroboration.
+- id: radiopakistan-jam-kamal-tunisia-trade-2026-12-16
+  title: Jam Kamal stresses need to diversify Pakistan-Tunisia trade
+  publisher: Radio Pakistan (Pakistan Broadcasting Corporation)
+  date: 2026-12-16
+  url: https://radio.gov.pk/16-12-2026/jam-kamal-stresses-need-to-diversify-pakistan-tunisia-trade
+  tier: 2
+  lang: en
+  excerpt: Minister for Commerce Jam Kamal Khan has stressed the need to diversify bilateral trade, enhance institutional engagement and translate the longstanding brotherly relations between Pakistan and Tunisia into tangible economic partnerships. He was talking to a visiting delegation of the Tunisian Parliamentary Friendship Group, which called on him in Islamabad.
+  note: Published 16 December 2026, read in full. Reports the delegation called on him in Islamabad, and carries the Joint Ministerial Commission, PTA technical negotiations, olive and phosphate proposals, Rana Ihsaan Afzal and the Joint Business Council. Does not name the delegation head. Tier 2 as state broadcaster carrying the commerce ministry's account; wording closely tracks the PID release.
+- id: brecorder-pakistan-tunisia-pta-2026-12-16
+  title: Pakistan, Tunisia advance PTA negotiations and explore joint ventures
+  publisher: Business Recorder
+  date: 2026-12-16
+  url: https://www.brecorder.com/news/40453896/pakistan-tunisia-advance-pta-negotiations-and-explore-joint-ventures
+  tier: 3
+  lang: en
+  excerpt: Pakistan and Tunisia agreed on Wednesday to accelerate negotiations on a Preferential Trade Agreement (PTA) and convene the long-stalled Joint Ministerial Commission, as Islamabad sought to expand trade, investment and joint ventures with Tunis.
+  note: Published 16 December 2026, updated 11:31, by BR Web Desk; read in full. Dates the agreement to Wednesday (16 December 2026); names Jam Kamal Khan, Rana Ihsaan Afzal and Romina Khurshid Alam; says the Joint Ministerial Commission last convened in 2018; covers the Joint Business Council, olive oil, phosphates and sector lists. Does not name the Tunisian delegation head.
+- id: dailybusinessnews-pakistan-tunisia-pta-2026-12-16
+  title: Pakistan, Tunisia agree to advance PTA talks, explore joint ventures
+  publisher: Daily Business News (Pakistan)
+  date: 2026-12-16
+  url: https://www.dailybusinessnews.pk/pakistan-tunisia-agree-to-advance-pta-talks-explore-joint-ventures/
+  tier: 3
+  lang: en
+  excerpt: "ISLAMABAD: Pakistan and Tunisia on Wednesday agreed to strengthen bilateral trade and investment ties, accelerate negotiations on a proposed Preferential Trade Agreement (PTA) and explore joint ventures in agriculture, textiles, food processing and other sectors to expand economic cooperation."
+  note: Published 16 December 2026, by BN Web Desk; read in full. Attributes the account to 'a news release'; gives Islamabad and 'on Wednesday'; names both PM coordinators; carries the line that the Tunisian Embassy in Islamabad reaffirmed its commitment to follow up the meeting's outcomes and facilitate more frequent bilateral exchanges. Reproduces the release without independent reporting.
+- id: mettis-pakistan-tunisia-jmc-2026-12-16
+  title: Pakistan, Tunisia push for early PTA, revival of Joint Ministerial Commission
+  publisher: Mettis Global
+  date: 2026-12-16
+  url: https://mettisglobal.news/Pakistan-Tunisia-push-for-early-PTA-revival-of-Joint-Ministerial-Commission-65687
+  tier: 3
+  lang: en
+  excerpt: Pakistan and Tunisia have agreed to work towards concluding negotiations on a proposed Preferential Trade Agreement (PTA) and to hold the next session of their Joint Ministerial Commission (JMC), which last met in 2018, as early as possible.
+  note: Published 16 December 2026 at 15:26 PKT, by MG News; read in full. Attributes the account to 'a press release issued'; confirms the 2018 last JMC session, names both PM coordinators, and carries the sector lists and the Tunisian Embassy follow-up line. Gives no explicit venue or delegation head.
+- id: dailyindependent-pakistan-tunisia-pta-2026-12-16
+  title: Pakistan, Tunisia Agree to Accelerate PTA Talks, Expand Trade and Investment Cooperation
+  publisher: The Daily Independent (Pakistan)
+  date: 2026-12-16
+  url: https://www.dailyindependent.com.pk/2026/12/16/pakistan-tunisia-agree-to-accelerate-pta-talks-expand-trade-and-investment-cooperation/
+  tier: 3
+  lang: en
+  excerpt: Pakistan and Tunisia have agreed to accelerate negotiations on a proposed Preferential Trade Agreement (PTA), expand bilateral trade and explore joint investment opportunities in agriculture, textiles, food processing and other industrial sectors.
+  note: Published 16 December 2026, by webdesk, headed 'Independent report' with dateline 'Islamabad, December 16'; read in full. Names Jam Kamal Khan, Rana Ihsaan Afzal and Romina Khurshid Alam, the delegation, the sector proposals and no signature; does not name the delegation head. The article African Manager cites.
+- id: webdo-tunisie-pakistan-pta-2026-12-16
+  title: "Tunisie-Pakistan : Les négociations sur un accord commercial préférentiel relancées"
+  publisher: Webdo
+  date: 2026-12-16
+  url: https://www.webdo.tn/fr/actualite/national/tunisie-pakistan-les-negociations-sur-un-accord-commercial-preferentiel-relancees/408822
+  tier: 3
+  lang: fr
+  excerpt: La Tunisie et le Pakistan entendent donner une nouvelle impulsion à leurs relations économiques. ... Ces orientations ont été évoquées lors d’une rencontre tenue le 16 décembre à Islamabad entre le responsable pakistanais et une délégation du Groupe d’amitié parlementaire tuniso-pakistanais, en visite au Pakistan. ... Mais aucun texte n’a été signé à ce stade et les discussions techniques restent à mener.
+  note: Published Wednesday 16 December 2026 at 18:54, by Mohamed Fethi; read in full. Places the meeting on 16 December in Islamabad; names Jam Kamal Khan and Rana Ihsaan Afzal but not Romina Khurshid Alam or the delegation head; says the Joint Ministerial Commission has not met since 2018; states explicitly that no text was signed at this stage and technical discussions remain to be held. A Tunisian outlet reporting the meeting, though its account tracks the Pakistani briefing.
+- id: annaharnews-pakistan-tunisie-pta-2026-12-16
+  title: باكستان تقترح على تونس شراكة في زيت الزيتون وتطلب الفسفاط
+  publisher: Annahar News (Tunisie)
+  date: 2026-12-16
+  url: https://annaharnews.net/pakistan-tunisia-olive-oil-reexport-phosphate-talks
+  tier: 3
+  lang: ar
+  excerpt: كشف البلاغ الحكومي الباكستاني رقم 230، الصادر اليوم الأربعاء 16 ديسمبر 2026 عن وزارة التجارة وإدارة المعلومات الصحفية في إسلام آباد، عن مقترحات وتفاصيل دقيقة تخص اجتماع وزير التجارة الفيدرالي الباكستاني جام كمال خان بوفد مجموعة الصداقة البرلمانية التونسية الباكستانية برئاسة آمال المؤدب.
+  note: Published 16 December 2026, by the editorial staff; read in full. Attributes the account to Pakistani government release No. 230 issued Wednesday 16 December 2026 by the Ministry of Commerce and Press Information Department in Islamabad; names the delegation head as Amal Meddeb; says the Tunisian Embassy in Islamabad recorded its commitment to follow up; adds fintech, engineering, pharmaceuticals and food security. Its background item on a Jam Kamal Khan-Samir Abid meeting of 5 November 2026 in Istanbul on the margins of the 42nd COMCEC session, and December 2025 consultations in Tunis, was not independently checked and is not used in the record.
+- id: africanmanager-tunisie-pakistan-pta-2026-12-16
+  title: Tunisie et Islamabad négocieront au plus vite l’accord commercial préférentiel
+  publisher: African Manager
+  date: 2026-12-16
+  url: https://africanmanager.com/la-tunisie-et-le-pakistan-vont-negocier-a-meilleure-allure-laccord-commercial-preferentiel/
+  tier: 3
+  lang: fr
+  excerpt: La Tunisie et le Pakistan ont convenu d’accélérer les négociations sur un projet d’accord commercial préférentiel (ACP), de développer le commerce bilatéral et d’explorer les possibilités d’investissement conjoint dans l’agriculture, le textile, l’agroalimentaire et d’autres secteurs industriels, rapporte le journal pakistanais The Independent.
+  note: Published 16 December 2026; read in full. Relays The Daily Independent and gives no date or venue for the meeting; describes a project of preferential trade agreement (ACP), the olive oil and phosphate proposals, FoodAg, the Joint Ministerial Commission since 2018 and the Joint Business Council; names only the titles of the two PM coordinators and does not name the delegation head.
+- id: urdupoint-app-tunisia-parliamentary-delegation-2026-12-14
+  title: Pakistan, Tunisia discuss stronger parliamentary ties during delegation visit
+  publisher: Associated Press of Pakistan (APP) via UrduPoint
+  date: 2026-12-14
+  url: https://www.urdupoint.com/en/pakistan/ayaz-welcomes-tunisian-parliamentary-delegati-2311635.html
+  tier: 2
+  lang: en
+  excerpt: Speaker of National Assembly Sardar Ayaz Sadiq warmly welcomed the Tunisian parliamentary delegation, led by Ms. Amal Meddeb, Coordinator of the Tunisia-Pakistan Parliamentary Friendship Group and Member of Parliament, at Parliament House, Islamabad.
+  note: Published 14 December 2026 at 18:10, credited APP (Associated Press of Pakistan) via UrduPoint; read in full. Reports the delegation led by Amal Meddeb met National Assembly Speaker Sardar Ayaz Sadiq at Parliament House, Islamabad, with Convenor Sahibzada Sibghatullah and MNAs Huma Akhtar Chughtai and Naeema Kishwar Khan present. Used to identify the delegation leader and the start of the visit; a separate meeting from the 16 December commerce minister meeting.
+- id: dailyindependent-tunisia-pakistan-issi-2026-12-17
+  title: Tunisia, Pakistan agree to expand cooperation in trade, investment and technology
+  publisher: The Daily Independent (Pakistan)
+  date: 2026-12-17
+  url: https://www.dailyindependent.com.pk/2026/12/17/tunisia-pakistan-agree-to-expand-cooperation-in-trade-investment-and-technology/
+  tier: 3
+  lang: en
+  excerpt: "ISLAMABAD, December 17: Tunisia and Pakistan have agreed to explore new avenues of cooperation in trade, investment, agriculture, pharmaceuticals, textiles, renewable energy, tourism and modern technology, as a Tunisian parliamentary delegation visited the Institute of Strategic Studies Islamabad (ISSI) on Thursday."
+  note: Published 17 December 2026, by webdesk; read in full. Reports a separate meeting at the Institute of Strategic Studies Islamabad (ISSI) on Thursday 17 December 2026, with the delegation led by Amel Meddeb, styled Member of Parliament, Coordinator of the Tunisia-Pakistan Parliamentary Friendship Group and member of the Finance and Budget Committee. Names ISSI Director General Ambassador Moin ul Haque and Board of Governors Chairman Ambassador Khalid Mahmood, and says it was the first visit of a Tunisian parliamentary delegation to Pakistan and to ISSI. Used for the delegation leader's name spelling and role, not for the 16 December meeting.
+- id: gap-babnet-makhlouf-appeal-2026-12-16
+  title: محكمة الاستئناف بتونس تقرّ سجن سيف مخلوف 6 أشهر
+  publisher: Babnet
+  date: 2026-12-16
+  url: https://www.babnet.net/rttdetail-341712.asp
+  tier: 3
+  lang: ar
+  excerpt: قضت الدائرة الجناحية لدى محكمة الاستئناف بتونس بإقرار الحكم الابتدائي القاضي بسجن النائب السابق بالبرلمان المنحل والمحامي سيف مخلوف مدة ستة أشهر. وكانت الدائرة الجناحية بالمحكمة الابتدائية بتونس قد قضت بسجن سيف مخلوف مدة ستة أشهر، من أجل تهم تتعلق بالتهديد بما يوجب العقاب الجنائي، وذلك على خلفية شكاية تقدم بها ضده موظف عمومي.
+  note: Published Wednesday 16 December 2026 at 21:48, read in full. The earliest report found of the appellate ruling; does not mention Business News.
+- id: gap-businessnews-makhlouf-appeal-2026-12-16
+  title: La cour d'appel confirme six mois de prison contre Seïf Eddine Makhlouf
+  publisher: Business News
+  date: 2026-12-16
+  url: https://businessnews.com.tn/2026/12/16/la-cour-dappel-confirme-six-mois-de-prison-contre-seif-eddine-makhlouf/1434185/
+  tier: 3
+  lang: fr
+  excerpt: La chambre correctionnelle près la Cour d'appel de Tunis a confirmé, mercredi 16 décembre 2026, le jugement de première instance condamnant l'avocat et ancien député Seïf Eddine Makhlouf, à six mois de prison. La juridiction d'appel a ainsi confirmé la peine prononcée par la chambre correctionnelle du tribunal de première instance de Tunis. La condamnation concerne des faits de menaces, faisant suite à une plainte déposée à son encontre par un fonctionnaire public.
+  note: Published 16 December 2026 at 22:31, updated 22:31, by Sarra Hlaoui, read in full. Adds a list of other convictions and proceedings against Makhlouf as background; those are attributed to this outlet only.
+- id: gap-babnet-jaziri-warrant-2026-12-16
+  title: بطاقة إيداع بالسجن في حق صاحب إذاعة القرآن الكريم سعيد الجزيري
+  publisher: Babnet
+  date: 2026-12-16
+  url: https://www.babnet.net/rttdetail-341709.asp
+  tier: 3
+  lang: ar
+  excerpt: أصدرت الوكالة العامة لدى محكمة الاستئناف بتونس، اليوم الأربعاء، بطاقة إيداع بالسجن في حق صاحب إذاعة القرآن الكريم سعيد الجزيري، وذلك تنفيذا لحكم غيابي صادر في حقه يقضي بسجنه مدة عامين وثمانية أشهر. وكانت إحدى الدوائر الجناحية قد أصدرت حكما غيابيا بسجن سعيد الجزيري مدة 32 شهرا، وذلك على خلفية بث وتسيير إذاعة القرآن الكريم دون احترام التراتيب القانونية المنصوص عليها.
+  note: Published Wednesday 16 December 2026 at 19:31, read in full. Reports the issuing authority as the الوكالة العامة لدى محكمة الاستئناف بتونس and the sentence as 32 months.
+- id: gap-businessnews-jaziri-warrant-2026-12-16
+  title: Mandat de dépôt contre Saïd Jaziri
+  publisher: Business News
+  date: 2026-12-16
+  url: https://businessnews.com.tn/2026/12/16/mandat-de-depot-contre-said-jaziri/1434160/
+  tier: 3
+  lang: fr
+  excerpt: Un mandat de dépôt a été émis, mercredi 16 décembre 2026, à l'encontre de Saïd Jaziri, propriétaire de la radio-pirate du Saint Coran et ancien député, par le parquet général près la Cour d'appel de Tunis. Cette mesure intervient en exécution d'un jugement rendu par défaut à son encontre, le condamnant à deux ans et huit mois de prison, soit 32 mois.
+  note: Published 16 December 2026 at 20:19, by Sarra Hlaoui, read in full. Says Jaziri was arrested the previous day and recalls HAICA measures against Radio Coran since 2017. Does not repeat the outlet's 15 December four-year sentence claim.
+- id: gap-mosaiquefm-jaziri-warrant-2026-12-16
+  title: Saïd Jaziri condamné à deux ans et huit mois de prison
+  publisher: Mosaique FM
+  date: 2026-12-16
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1540658/said-jaziri-condamne-a-deux-ans-et-huit-mois-de-prison
+  tier: 3
+  lang: fr
+  excerpt: Un mandat de dépôt a été émis hier à l'encontre de Saïd Jaziri, propriétaire de Radio Coran, par le parquet général près la Cour d'appel de Tunis, en application d'un arrêt définitif le condamnant à deux ans et huit mois de prison. L'affaire concerne la gestion et la diffusion de Radio Coran, en violation des procédures et des dispositions légales en vigueur régissant le secteur de la radiodiffusion.
+  note: Published 16 December 2026 at 23:39, read on the mobile page of the same article id. Says "hier" (15 December) for the warrant date, unlike Business News and Babnet which say Wednesday 16 December; frames the sentence as an "arrêt définitif".
+- id: gap-tap-ar-tunis-march-2026-12-17
+  title: منظمات وطنية تنظم مسيرة بالعاصمة بمناسبة الذكرى السادسة عشرة للثورة التونسية
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-17
+  url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-Portal-Politic/20924121-%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D8%B8%D9%85
+  tier: 2
+  lang: ar
+  excerpt: نظم الاتحاد العام التونسي للشغل وعدد من المنظمات والجمعيات، اليوم الخميس، تجمعا بساحة محمد علي الحامي بالعاصمة، أعقبته مسيرة جابت عددا من شوارع وأنهج العاصمة في اتجاه شارع الحبيب بورقيبة، وذلك بمناسبة الذكرى السادسة عشرة...
+  note: TAP article page timed 17 December 2026 at 13:53; read as the page excerpt (the full body sits behind the page's "المزيد" link and was not retrieved). Gives no crowd figure and no security incident.
+- id: gap-mosaiquefm-tunis-march-2026-12-17
+  title: Marche de protestation de l'UGTT et de la société civile
+  publisher: Mosaique FM
+  date: 2026-12-17
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1540696/l-ugtt-organise-une-marche-nationale-a-tunis-pour-le-17-decembre
+  tier: 3
+  lang: fr
+  excerpt: L'Union générale tunisienne du travail (UGTT) a organisé, ce jeudi 17 décembre 2026, une marche dans la capitale, avec la participation de plusieurs organisations nationales et composantes de la société civile, à l'occasion du 16e anniversaire de la révolution tunisienne. ... la mobilisation a débuté à 9 heures devant le siège central de l'UGTT, sur la place Mohamed Ali Hammi, avant de se diriger vers l'avenue Habib-Bourguiba, en passant par plusieurs artères principales de la capitale.
+  note: Published 17 December 2026 at 12:44, read in full on the mobile page of the same article id (the desktop page is script-loaded). Lists ONAT, LTDH, SNJT, ATFD, FTDES and the unemployed graduates' union among participants; gives no crowd figure and reports no police cordon.
+- id: gap-businessnews-tunis-march-2026-12-17
+  title: "En images : la marche du 17 décembre dans les rues de Tunis, pour les libertés et les droits sociaux"
+  publisher: Business News
+  date: 2026-12-17
+  url: https://businessnews.com.tn/2026/12/17/en-images-debut-de-la-marche-du-17-decembre-a-tunis-pour-les-libertes-et-les-droits-sociaux/1434238/
+  tier: 3
+  lang: fr
+  excerpt: Quelque 5.000 personnes ont pris part à la manifestation organisée jeudi 17 décembre 2026 à Tunis. Dès ce matin, les manifestants ont commencé à affluer vers la place Mohamed-Ali, devant le siège de l'Union générale tunisienne du travail (UGTT). ... Un important dispositif policier bloque l'accès à la rue Habib-Bourguiba. Au niveau de la rue de Rome, un barrage de police empêche les manifestants de poursuivre leur marche et de rejoindre l'artère principale de la capitale.
+  note: By Raouf Ben Hédi; first published 12:12 and updated 13:39 on 17 December 2026, read in full. The 5,000 estimate, the police cordon at rue de Rome and the list of slogans are the outlet's own account; no police or interior ministry statement was found.
+- id: gap-businessnews-selmi-march-speech-2026-12-17
+  title: "Slaheddine Selmi : « Nous nous rassemblons pour protester et non pour célébrer ! »"
+  publisher: Business News
+  date: 2026-12-17
+  url: https://businessnews.com.tn/2026/12/17/slaheddine-selmi-nous-nous-rassemblons-pour-protester-et-non-pour-celebrer/1434341/
+  tier: 3
+  lang: fr
+  excerpt: « Nous nous rassemblons pour protester et non pour célébrer » . C'est en ces termes que Slaheddine Selmi a expliqué le sens de la mobilisation du jeudi 17 décembre 2026, dans son discours prononcé à la place Mohamed-Ali, devant le siège de la centrale syndicale. Quelque 5.000 personnes ont pris part à cette manifestation dans les rues de la capitale, scandant des slogans mêlant revendications économiques, sociales et politiques.
+  note: By Imen Nouira, published 17 December 2026 at 14:19, updated 15:04, read in full. Reports Selmi's speech at the Place Mohamed Ali rally; repeats the estimate of about 5,000 participants.
+- id: gap-realites-tunis-march-2026-12-17
+  title: "Pouvoir d'achat et libertés : forte mobilisation à Tunis"
+  publisher: Réalités Magazine
+  date: 2026-12-17
+  url: https://realites.com.tn/fr/pouvoir-dachat-et-libertes-forte-mobilisation-a-tunis/
+  tier: 3
+  lang: fr
+  excerpt: Des milliers de personnes ont manifesté ce jeudi 17 décembre 2026 à Tunis. Militants, figures politiques et citoyens sans affiliation, dont de nombreux jeunes, se sont rassemblés dès le matin place Mohamed-Ali, devant le siège de l'UGTT, avant de se diriger vers l'avenue Habib-Bourguiba. L'appel émane du cadre de coordination « Pour la Tunisie et les Tunisiens ».
+  note: By WKB, published 17 December 2026, read in full. Lists the nine organisations of the framework and the demands; reports no clash, cordon or crowd estimate beyond "des milliers".
+- id: gap-businessnews-sidi-bouzid-march-2026-12-17
+  title: "17 décembre : une marche à Sidi Bouzid sur fond de revendications politiques et sociales"
+  publisher: Business News
+  date: 2026-12-17
+  url: https://businessnews.com.tn/2026/12/17/17-decembre-une-marche-a-sidi-bouzid-sur-fond-de-revendications-politiques-et-sociales/1434338/
+  tier: 3
+  lang: fr
+  excerpt: En parallèle de la manifestation organisée jeudi 17 décembre à Tunis, une autre marche s'est tenue à Sidi Bouzid, berceau de la révolution tunisienne. ... La marche s'est également déroulée sous un important dispositif sécuritaire. Des bousculades ont été signalées entre des manifestants et des agents de police, ces derniers ayant empêché le cortège de poursuivre sa progression.
+  note: By Raouf Ben Hédi; published 17 December 2026 at 13:38, updated 14:06, read in full. Single outlet found for this Sidi Bouzid march and the reported scuffles; gives no calling body, route, crowd figure, arrest or injury.
+- id: ep-press-iaa-plenary-vote-2026-12-17
+  title: "Made in Europe: MEPs ready to start negotiations"
+  publisher: European Parliament
+  date: 2026-12-17
+  url: https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/made-in-europe-meps-ready-to-start-negotiations
+  tier: 2
+  lang: en
+  excerpt: On Thursday, plenary decided to start talks with member states on proposed 'made in Europe' rules to support European companies producing, investing, and competing in the EU. On Monday evening, Parliament's committees on the Internal Market, Industry, and International Trade adopted their mandate for negotiations with member states on the Industrial Accelerator Act, the EU's planned landmark industry protection law. ... The mandate for negotiations, adopted by the three committees, was announced in plenary on Tuesday 15 December. Since two objections were tabled – by the ECR and The Left political groups – a vote was required by the full house (Rule 72). 318 MEPs voted in favour of the negotiating mandate and 185 against, while 20 abstained. Parliament is now ready to start talks as soon as Council has adopted its position, too.
+  note: Press release ref. 20261216IPR49430, read in full on 17 December 2026. The reference prefix carries 16 December, but the text describes the Thursday 17 December plenary decision and the page was live on 17 December. The release gives the tally, the Rule 72 procedure and the two objecting groups; it does not give the exact vote time, which EP TODAY of 17 December puts at noon.
+- id: ep-today-iaa-plenary-vote-2026-12-17
+  title: "EP TODAY: Thursday 17 December 2026"
+  publisher: European Parliament
+  date: 2026-12-17
+  url: https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/
+  tier: 2
+  lang: en
+  excerpt: "Thursday 17 December 2026. Industrial Accelerator Act: vote on whether to start talks on 'made in Europe' rules. At noon, MEPs will decide whether to start negotiations with member states on the Industrial Accelerator Act. The proposed 'made in Europe' rules seek to help European manufacturing companies from energy-intensive and automotive industries, and the net-zero technology sector, to produce, invest, and compete in Europe."
+  note: Press release ref. 20261210IPR49324, read in full on 17 December 2026. Fixes the plenary vote at noon on Thursday 17 December 2026. The same agenda lists other votes and a resolution on press freedom in Tunisia; none of those is part of this record.
+- id: mlex-iaa-plenary-vote-2026-12-17
+  title: European Parliament approves Industrial Accelerator Act
+  publisher: MLex
+  date: 2026-12-17
+  url: https://www.mlex.com/mlex/trade/articles/2568421/european-parliament-approves-industrial-accelerator-act-
+  tier: 3
+  lang: en
+  excerpt: "( December 17, 2026, 11:41 GMT | Official Statement) -- MLex Summary: The European Parliament has endorsed its negotiating mandate on the Industrial Accelerator Act by 318 votes to 185, with 20 abstentions. The proposed rules would give preference to European-made and low-carbon products in public procurement and government support programs in strategic sectors, including automotive, energy-intensive industries and net-zero technologies. The plenary vote followed objections to the mandate adopted by three parliamentary committees on Monday from the right-wing ECR and The Left political groups. Parliament is now ready to begin negotiations once EU governments agree on their position."
+  note: Summary read on 17 December 2026; the full article is subscription only, the summary is public. Independent trade-press report giving the same tally as the European Parliament release and timestamped 11:41 GMT.
+- id: greens-efa-iaa-plenary-2026-12-17
+  title: "Industrial Accelerator Act: European Parliament ready to start negotiations – now it's the Council's turn"
+  publisher: Greens/EFA Group in the European Parliament
+  date: 2026-12-17
+  url: https://www.greens-efa.eu/en/article/press/european-parliament-ready-to-start-negotiations-now-its-the-councils-turn
+  tier: 4
+  lang: en
+  excerpt: Today, MEPs have just voted in favour of opening negotiations on the Industrial Accelerator Act (IAA). On Monday, the committees for Trade, for the Internal Market and for Industry had adopted their position, and with it the negotiating mandate. EU governments have not yet agreed on their position for the negotiations. ... The European Parliament is ready to start negotiations. Now it's the governments' turn.
+  note: Political group press release dated 17 December 2026, read through search-index rendering. Confirms the plenary vote took place on 17 December and that the Council had not agreed a position. Advocacy statement by a parliamentary group, not an independent record of the tally.
+- id: agenceeurope-iaa-plenary-confirm-2026-12-15
+  title: European Parliament plenary may have to confirm negotiating mandate on Industrial Accelerator Act
+  publisher: Agence Europe
+  date: 2026-12-15
+  url: https://agenceurope.eu/en/bulletin/article/14004/5/european-parliament-plenary-may-have-to-confirm-negotiating-mandate-on-industrial-accelerator-act
+  tier: 3
+  lang: en
+  excerpt: The European Parliament, meeting in plenary in Strasbourg, may be called upon on Wednesday 16 or Thursday 17 December to confirm the negotiating mandate approved on Monday 14 December by its Internal Market, Industry and International Trade committees on the Industrial Accelerator Act. ... The Member States, meanwhile, will consider new negotiating mandates on the Industrial Accelerator Act and CO2 emission standards for cars and light commercial vehicles on Thursday 17 December, rather than on 16 December as initially planned.
+  note: Europe Daily Bulletin No. 14004 dated 16 December 2026, article dateline Brussels 15/12/2026, read via search index. Reports the ECR and The Left challenges, the midnight 15 December deadline, the ECR statement by Mariateresa Vivaldini, ACEA's dissatisfaction, the four groups behind the 7 December compromise and the postponement of the Council discussion from 16 to 17 December. Superseded on the plenary outcome by the 17 December release.
+- id: agenceeurope-iaa-irish-mandate-2026-12-16
+  title: Industrial Accelerator Act - Irish Presidency of EU Council makes final adjustments to automotive section to secure mandate
+  publisher: Agence Europe
+  date: 2026-12-16
+  url: https://agenceurope.eu/en/bulletin/article/14005/6/industrial-accelerator-act-irish-presidency-of-eu-council-makes-final-adjustments-to-automotive-section-to-secure-mandate
+  tier: 3
+  lang: en
+  excerpt: The Irish Presidency of the Council of the EU has further narrowed the geographical scope of the automotive provisions of the Industrial Accelerator Act (IAA) in its new draft negotiating mandate, hoping to secure agreement from Member States on Thursday 17 December, when they discuss the issue. ... the new text, dated 16 December, states that, for the automotive provisions, a third country may be included on the lists of third countries providing products of eligible origin for motor vehicles if it is an EFTA member (Switzerland, Iceland, Norway or Liechtenstein) or was part of the single market as of 1 January 2020 (United Kingdom). ... The new Irish mandate thus excludes certain countries previously included, such as Japan and South Korea ... the new mandate leaves the geographical provisions for the rest of the regulation unchanged, thus including, for public procurement, any third country that is party to the Agreement on Government Procurement (GPA) or with which the
+    Union has concluded an agreement establishing a free trade area or a customs union, provided reciprocity is ensured. ... lowering the cost derogation for the nuclear sector from 25% to 20%.
+  note: Europe Daily Bulletin No. 14005 dated 17 December 2026, article dateline Brussels 16/12/2026, read via search index. Describes the draft mandate circulated before the 17 December Coreper I meeting, not a Council decision; no outcome of that meeting was published at research close.
+- id: council-coreper-agenda-st-17193-2026-rev-2
+  title: "Coreper I agenda, 17 December 2026 (ST 17193/26 REV 2): car CO2 standards (17099/26) and Industrial Accelerator Act (17079/26), mandates for negotiations with the European Parliament"
+  publisher: Council of the European Union
+  date: 2026-12-17
+  url: https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf
+  tier: 2
+  lang: en
+  excerpt: THURSDAY 17 DECEMBER 2026 (14:30) ... 2. Amendment of the Regulation on CO2 emission standards for cars and vans - Mandate for negotiations with the European Parliament 17099/26 ... 3. Regulation on accelerating industrial capacity and decarbonisation (Industrial Accelerator Act) - Mandate for negotiations with the European Parliament 17079/26 ... Transferred from Wednesday's meeting
+  note: Official Council agenda PDF. Direct PDF fetch returned an unsupported content type in this environment, so the header and item lines were read through the search-index rendering of ST 17193/2026 REV 2 and cross-checked against Agence Europe bulletin 14005. Shows the meeting was scheduled for Thursday 17 December 2026 at 14:30 and the two mandate items were transferred from Wednesday's meeting. The agenda records no outcome.
+- id: jawharafm-sousse-nord-money-laundering-2026-12-16
+  title: سوسة.. تفكيك وفاق دولي مختص في تبييض الأموال والرهان الإلكتروني وإيقاف 5 أشخاص
+  publisher: Jawhara FM
+  date: 2026-12-16
+  url: https://www.jawharafm.net/ar/article/%D8%B3%D9%88%D8%B3%D8%A9..-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D9%88%D9%81%D8%A7%D9%82-%D8%AF%D9%88%D9%84%D9%8A-%D9%85%D8%AE%D8%AA%D8%B5-%D9%81%D9%8A-%D8%AA%D8%A8%D9%8A%D9%8A%D8%B6-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D8%A5%D9%8A%D9%82%D8%A7%D9%81-5-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5/141/303596
+  tier: 3
+  lang: ar
+  excerpt: تمكنت فرقة الشرطة العدلية بسوسة الشمالية إثر سلسلة من الأبحاث والتحريات من الكشف عن وفاق إجرامي ذي امتدادات دولية مورّط في تبييض الأموال وتعاطي أنشطة الرهان الإلكتروني. وحسب المعطيات الأولية، فإن الشبكة تتكوّن من خمسة أطراف تنشط بين مناطق حمام سوسة وأكودة وهرڨلة إلى جانب امتدادات خارج حدود الوطن بدولة أجنبية ... كما أسفرت العمليات عن حجز مبالغ مالية في انتظار استكمال بقية الأبحاث والإجراءات القانونية اللازمة بإشراف الجهات القضائية المختصة. وتتواصل الأبحاث للكشف عن كامل ملابسات القضية وتحديد حجم الأموال المتأتية من هذه الأنشطة المشبوهة.
+  note: The original report, published Wednesday 16 December 2026 at 19:39, section مجتمع, read in full. The headline says "إيقاف 5 أشخاص" (arrest/stopping of five people) but the body says "خمسة أطراف" (five parties) and gives no detention warrant, judge, court, case number or amount; it says investigations continue under the competent judicial authorities and mentions extensions "in a foreign state" without naming it. Tier 3 established radio outlet; not an official judicial record.
+- id: assabah-sousse-nord-money-laundering-2026-12-16
+  title: سوسة.. تفكيك شبكة في الرهان الإلكتروني وتبييض الأموال
+  publisher: Assabah News
+  date: 2026-12-16
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%87%D8%A7%D8%AA/1128895-%D8%B3%D9%88%D8%B3%D8%A9-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88/
+  tier: 3
+  lang: ar
+  excerpt: أصدر قاضي التحقيق بالمحكمة الابتدائية سوسة 2 بطاقة ايداع بالسّجن في حق ثلاثة أشخاص مع إدراج مجموعة أخرى بالتفتيش وذلك على خلفية ضلوعهم في شبكة تنشط في مجال الرهان الإلكتروني وتبيض الأموال بين مدن هرقلة وأكودة وسوسة وفق ما صرّح به ل"الصباح نيوز" مصدر مسؤول. تأتي هذه العملية النوعية في إطار متابعة لتعهّد فرقة الشرطة العدلية بسوسة الشمالية بالقضية و تعقّبها لعناصر المجموعة بمن فيهم عناصر خارج حدود البلاد.
+  note: 'Published Wednesday 16 December 2026 at 20:26, by تحرير الصباح نيوز, signed "أنور", read in full. Independently written account citing a responsible source: investigating judge at the Sousse 2 Court of First Instance, detention warrant against three people, another group placed on the wanted list, network active between Hergla, Akouda and Sousse, Sousse Nord judicial police brigade handling the case and tracking members including elements outside the country. Does not give the number five, the detention date, a case number, a charge article or an amount. Tier 3.'
+- id: kapitalis-sousse-nord-money-laundering-2026-12-16
+  title: Blanchiment d’argent et de paris en ligne | Un réseau démantelé à Sousse
+  publisher: Kapitalis
+  date: 2026-12-16
+  url: https://kapitalis.com/tunisie/2026/12/16/blanchiment-dargent-et-de-paris-en-ligne-un-reseau-demantele-a-sousse/
+  tier: 3
+  lang: fr
+  excerpt: À l’issue d’une série d’investigations et de recherches, la brigade de police judiciaire de Sousse Nord est parvenue à démanteler un réseau international de blanchiment d’argent lié aux activités liées aux paris électroniques. Selon les premiers éléments rapportés par Jawhara FM ce mercredi 16 décembre 2026, le réseau est composé de cinq individus opérant principalement entre les régions de Hammam Sousse, Akouda et Hergla, avec des ramifications s’étendant à l’étranger. Les unités sécuritaires ont mené plusieurs perquisitions ciblant des locaux et des domiciles liés aux suspects, où ils ont notamment saisi d’importantes sommes d’argent. Les suspects ont été placés en détention et les investigations se poursuivent sous la supervision des autorités judiciaires compétentes.
+  note: Published 16 December 2026 (feed 22:01Z), byline Y. N., read in full. Explicitly relays Jawhara FM ("Selon les premiers éléments rapportés par Jawhara FM ce mercredi 16 décembre 2026"), so it is not an independent witness; adds the French renderings "placés en détention" and "d'importantes sommes d'argent" that the Jawhara FM body does not spell out, and no amount. Tier 3.
+- id: council-cbam-provisional-agreement-2026-12-01
+  title: "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules"
+  publisher: Council of the European Union
+  date: 2026-12-01
+  url: https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules
+  tier: 2
+  lang: en
+  excerpt: The Council and the European Parliament today reached a provisional political agreement to strengthen the carbon border adjustment mechanism (CBAM), the EU's tool to fight carbon leakage and promote global decarbonisation. ... To address this, the co-legislators agreed to extend CBAM's scope to 417 such downstream goods whose import could otherwise be used to circumvent CBAM, as of 1 January 2028. ... The provisional agreement must now be endorsed and formally adopted by both institutions. The full legal text, including the list of products covered, will be published once it has been finalised at technical level and before final formal adoption.
+  note: Council press release dated 1 December 2026 at 06:05, read in full through search-index rendering because direct fetch returned HTTP 403. The release also describes anti-circumvention rules, temporary exemptions, limited exemptions for outermost regions, and distance sales covered from 1 July 2028 with the seller responsible. The Council CBAM policy page repeats that a provisional political agreement was reached in December 2026 and still requires endorsement and formal adoption.
+- id: commission-cbam-provisional-agreement-2026-12-01
+  title: Commission welcomes political agreement on the strengthening of the CBAM
+  publisher: European Commission
+  date: 2026-12-01
+  url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634
+  tier: 2
+  lang: en
+  excerpt: The European Commission welcomes the political agreement reached last night between the European Parliament and the Council on the revision of the EU's carbon border adjustment mechanism (CBAM). ... The extension covers a targeted selection of 417 downstream products (Common Nomenclature (CN) codes), focusing on those with the highest climate impact and greatest risk of carbon leakage. ... At least 5% of the total cost must reflect the carbon emissions generated from its production. ... imports of this product must represent at least 10 % of the total of their EU market volume. ... A product is listed when the emissions associated with its production amount to at least 150 kilotons of CO2. ... The annual value of imported goods under the initial CBAM scope stood at €111 billion and is expected to increase to €265 billion.
+  note: Commission press release IP/26/2634 dated Brussels, 1 December 2026, read in full through search-index rendering and the print PDF. It states the average steel and aluminium content is almost 80 per cent, that the Commission proposed the amendment on 17 December 2025, that the European Parliament and the Council must now formally adopt the package, and that it enters into force 20 days after publication in the Official Journal. Quotes Wopke Hoekstra, Commissioner for Climate, Net Zero and Clean Growth; no canonical person record.
+- id: ep-cbam-provisional-agreement-2026-12-01
+  title: Deal to extend CBAM to downstream goods and tighten anti-circumvention rules
+  publisher: European Parliament
+  date: 2026-12-01
+  url: https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261125IPR49090/20261125IPR49090_en.pdf
+  tier: 2
+  lang: en
+  excerpt: Parliament and Council reached an agreement on extending the EU's carbon border adjustment mechanism (CBAM) to downstream products and reinforcing measures to prevent circumvention. The text, provisionally agreed by Parliament and Council negotiators early Tuesday morning, extends CBAM beyond basic materials to a list of 417 tariff lines covering steel- and aluminium-intensive downstream goods, such as screws, bolts, wire, tubes, radiators, household appliances and metal furniture, which will be covered from 1 January 2028.
+  note: European Parliament press release ref. 20261125IPR49090, timestamped 01-12-2026 05:46, read through search-index rendering of the PDF on 17 December 2026. It says steel- and aluminium-intensive, gives the examples, the pre-consumer aluminium scrap precursor rule, the annual Commission review from 2028, the anti-circumvention powers, distance sales from 1 July 2028, the price-disruption safeguard with the 62 per cent trigger over six months, and outermost-region relief. It gives no formal adoption date.
+- id: oeil-cbam-procedure-2025-0419
+  title: "Procedure file 2025/0419(COD): Carbon Border Adjustment Mechanism: extension of its scope to downstream goods and anti-circumvention measures"
+  publisher: European Parliament Legislative Observatory (OEIL)
+  date: 2026-12-17
+  url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)
+  tier: 2
+  lang: en
+  excerpt: "Status: Awaiting Parliament's position in 1st reading. ... Key events: 17/12/2025 Legislative proposal published COM(2025)0989 ... 15/09/2026 Decision by Parliament, 1st reading T10-0276/2026 ... 10/12/2026 Approval in committee of the text agreed at 1st reading interinstitutional negotiations PE798.807 ... Forecasts: 12/04/2027 Indicative plenary sitting date, 1st reading. ... Coreper letter confirming interinstitutional agreement GEDA/A/(2026)014933, 09/12/2026."
+  note: Procedure file retrieved directly on 17 December 2026; the page shows no publication date of its own, so the date given is the retrieval date. It lists the Commission proposal COM(2025)0989 of 17 December 2025, Parliament's first-reading decision of 15 September 2026, the Coreper confirmation letter dated 9 December 2026, the ENVI committee approval of the agreed text PE798.807 on 10 December 2026 and an indicative plenary date of 12 April 2027, which is a forecast and not firm. Status confirms the text is not formally adopted.
+- id: agenceeurope-cbam-417-2026-12-01
+  title: European Parliament and EU Council agree to extend CBAM to 417 additional products
+  publisher: Agence Europe
+  date: 2026-12-01
+  url: https://agenceurope.eu/en/bulletin/article/13994/4/european-parliament-and-eu-council-agree-to-extend-cbam-to-417-additional-products
+  tier: 3
+  lang: en
+  excerpt: The Council of the European Union and the European Parliament reached an agreement overnight from Monday 30 November to Tuesday 1 December on extending the scope of the Carbon Border Adjustment Mechanism (CBAM) during a second round of interinstitutional negotiations. ... The co-legislators agreed to bring an additional 417 steel- and aluminium-intensive downstream products within the scope of CBAM from 1 January 2028. Parliament had proposed 457, while the Council of the EU had proposed 400. The European Commission's original proposal covered 180 additional products. Under the agreement, the list of products will be updated annually following a Commission review, starting in 2028.
+  note: Agence Europe bulletin article 13994/4, dateline Brussels, 1 December 2026; read through search-index rendering on 17 December 2026 (the search index stamps the page 30 November 2026). Adds the negotiating positions and the overnight timing; also reports the 62 per cent over six months safeguard, distance sales from 1 July 2028 and outermost-region exemptions.
+- id: wmc-tap-macf-417-2026-12-16
+  title: "Tunisie-UE : le mécanisme carbone menace la compétitivité de 417 produits"
+  publisher: Webmanagercenter (WMC avec TAP)
+  date: 2026-12-16
+  url: https://www.webmanagercenter.com/2026/12/16/579473/tunisie-ue-le-mecanisme-carbone-menace-la-competitivite-de-417-produits
+  tier: 3
+  lang: fr
+  excerpt: L’extension du mécanisme d’ajustement carbone aux frontières (MACF) de l’Union européenne à 417 nouveaux produits finis, prévue à partir de janvier 2028, promet d’être un défi majeur pour les exportations tunisiennes, notamment dans les secteurs mécanique, électrique et automobile, a alerté l’Observatoire tunisien de l’économie (OTE). En vertu d’un accord européen conclu le 1er décembre 2026, le champ d’application du MACF sera étendu aux produits situés en aval des chaînes de production.
+  note: Published 16 December 2026, credited "WMC avec TAP", read in full directly. The text is TAP wire copy repeated almost verbatim by African Manager and in Arabic by Assabah News. It contains no quantitative Tunisian exposure figures; the sector list and qualitative risk assessment are attributed to the OTE. Says the definitive list of 417 products remains subject to European arbitrations and legislative validations, and that the European Parliament also proposed adding solar panels, a detail not verified in the EU releases read.
+- id: assabah-macf-417-2026-12-16
+  title: آلية تعديل الكربون على الحدود.. 417 منتجا إضافيا ستشملها الإجراءات الأوروبية بداية من جانفي 2028
+  publisher: Assabah News
+  date: 2026-12-16
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1128874-%D8%A2%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%B1%D8%A8%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-417-%D9%85%D9%86%D8%AA%D8%AC%D8%A7-%D8%A5/
+  tier: 3
+  lang: ar
+  excerpt: من المنتظر أن تشمل آلية تعديل الكربون على الحدود الأوروبية (MACF/CBAM)، بداية من جانفي 2028، قائمة موسعة تضم 417 منتجا إضافيا، وذلك بموجب اتفاق أوروبي تم التوصل إليه يوم 1 ديسمبر 2026، في إطار توسيع نطاق تطبيق هذه الآلية ليشمل المنتجات النهائية المصنعة باستخدام مواد أولية أو شبه مصنعة خاضعة حاليا للنظام. ووفق ما نشره المرصد التونسي للاقتصاد (مستقل)، على صفحته على شبكات التواصل الاجتماعي، مؤخرا، تشمل الآلية، في صيغتها الحالية، ستة قطاعات هي الحديد والصلب والإسمنت والألومنيوم والأسمدة والكهرباء والهيدروجين، ويقتصر تطبيقها على المنتجات الأولية وشبه النهائية.
+  note: Published Wednesday 16 December 2026 at 17:15, read in full directly; signed "(وات)" (TAP). Attributes the account to the independent OTE's social-media pages, "recently" and without a date; Webdo, a separate outlet, dates the warning to Wednesday 16 December 2026. The article is the Arabic TAP text, lists the sectors and asks about effects on mechanical and electrical industries, textile and automotive components; it gives no quantitative Tunisian exposure figures.
+- id: africanmanager-macf-417-2026-12-17
+  title: L’extension du MACF menace les exportations tunisiennes
+  publisher: African Manager
+  date: 2026-12-17
+  url: https://africanmanager.com/lextension-a-417-produits-en-2028-menace-les-exportations-tunisiennes-selon-lote/
+  tier: 3
+  lang: fr
+  excerpt: L’extension du mécanisme d’ajustement carbone aux frontières (MACF) de l’Union européenne à 417 nouveaux produits finis, prévue à partir de janvier 2028, promet d’être un défi majeur pour les exportations tunisiennes, notamment dans les secteurs mécanique, électrique et automobile, a alerté l’Observatoire tunisien de l’économie (OTE). En vertu d’un accord européen conclu le 1er décembre 2026, le champ d’application du MACF sera étendu aux produits situés en aval des chaînes de production.
+  note: Published 17 December 2026, unsigned, author page "jalel"; page H1 reads "L’extension du MACF menace les exportations tunisiennes" while the search-index title is "L'extension à 417 produits en 2028 menace les exportations tunisiennes, selon l'OTE"; read in full on 17 December 2026. Text is the TAP wire copy also carried by Webmanagercenter on 16 December 2026. It gives no quantitative Tunisian exposure figures and no link to an OTE post or report; attributes the warning and qualitative analysis to OTE.
+- id: webdo-macf-417-produits-tunisiens-2026-12-17
+  title: "Taxe carbone européenne : Quels produits tunisiens seront concernés en 2028 ?"
+  publisher: Webdo
+  date: 2026-12-17
+  url: https://www.webdo.tn/fr/actualite/national/taxe-carbone-europeenne-quels-produits-tunisiens-seront-concernes-en-2028/408855/
+  tier: 3
+  lang: fr
+  excerpt: L’Observatoire tunisien de l’économie (OTE) a alerté, mercredi 16 décembre, sur les conséquences de l’élargissement du mécanisme d’ajustement carbone aux frontières (MACF) pour les exportations tunisiennes, notamment dans les industries mécaniques, électriques et automobiles. ... L’examen du texte du compromis européen, qui compte 94 pages, permet d’identifier plus précisément les marchandises visées.
+  note: Published 17 December 2026 at 11:54 by Ramzi Haddad, read in full directly. Dates the OTE warning to Wednesday 16 December 2026. Reports that the 94-page compromise text lists motors, transformers, converters, car seats, some gearboxes, braking parts, suspensions and wheels, and insulated cables subject to steel or aluminium content, with "ex" codes only partly covered; code 854430 (wiring harnesses) is not in the list. Attributes trade figures to World Bank WITS (USD 2.64 billion of EU imports of 854430 from Tunisia in 2025 against USD 2.08 billion in 2024) and European Commission statistics (EU 73.2 per cent of Tunisian goods exports in 2025; EUR 13.4 billion imports including EUR 6 billion of machinery and appliances), and cautions they do not equal exports actually subject to CBAM. Recalls Nafti's 11 December request for European technical and financial support for Tunisian decarbonisation.
+- id: terafinances-macf-417-2026-12-17
+  title: "Taxe carbone aux frontières : 417 produits transformés visés dès 2028, les industries mécaniques et électriques tunisiennes exposées"
+  publisher: TeraFinances
+  date: 2026-12-17
+  url: https://terafinances.com/taxe-carbone-aux-frontieres-417-produits-transformes-vises-des-2028-les-industries-mecaniques-et-electriques-tunisiennes-exposees-774
+  tier: 4
+  lang: fr
+  excerpt: Le Conseil de l’Union européenne et le Parlement européen ont annoncé, le 1er décembre 2026, un accord politique provisoire sur le renforcement du MACF. ... L’Observatoire tunisien de l’économie (OTE) alerte sur les répercussions possibles de cette extension pour les exportations tunisiennes, notamment dans la mécanique, l’électrique et l’automobile. ... D’après l’Agence de promotion de l’industrie et de l’innovation (APII), les fils, câbles isolés et faisceaux réunissent 106 entreprises, dont 99 totalement exportatrices, et 74 820 emplois.
+  note: Published 17 December 2026 at 11:07, by Tera Finances; read through search-index rendering. A compilation that cites Council, Commission, APII, OTE and other sources; adds APII employment figures for cables and harnesses and certificate price figures in its own name, not as OTE data. Its claim that ENVI approved the agreement on 10 December 2026 matches OEIL; its indicative April 2027 plenary timing matches OEIL's forecast. Not used for any unique claim in the event records.

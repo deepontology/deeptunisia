@@ -206,7 +206,8 @@ time:
   # pardon, the Bargaoui release and the FTAV-Libya accord are dated 15-16
   # December, the latest dated records, so the cutoff takes the coverage date
   # 2026-12-16.
-  cutoff: "2026-12-16"
+  # Advanced to 2026-12-17 by scripts/merge-daily.ts (ticket 0144): newest merged record is dated 2026-12-17.
+  cutoff: "2026-12-17"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.

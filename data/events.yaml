@@ -15191,3 +15191,438 @@
   reasoning: "Grade B: two independent news reports (Annahar News and Babnet) on 16 December confirm the postponement to 29 December and the first-instance sentence, and Kapitalis Arabic on 15 December fixes the hearing date and details the appeal stage and the origin of the case. Kapitalis relays an Intersection statement, which is advocacy and is labelled as such; its factual account of the hearing date, the prior 4 December postponement, the 23 January first-instance sentence and Bsaies's detention is not contradicted by the other two outlets. The record is not A because no judgment text, case number, court communique or hearing minute was read. The postponement decision was made at the Tuesday 15 December hearing and reported on Wednesday 16 December, so the event date is 2026-12-15. Canonical events contain the 5 November 2026 adjournment in the Ben Sedrine–Krichi case but no event for the Bsaies–Msaddak Decree 54 case; this is a new record, not a duplicate."
   falsifiable_by: The Tunis Court of Appeal cause list or hearing minute for 15 December 2026, the first-instance judgment of 23 January 2026 or its case number, or a court communique would confirm or correct the hearing date, the 29 December adjournment, the 15-day sentences and fines, and the presence of the two defendants. A record showing the first appeal hearing was not held on 15 December or that the case was not adjourned to 29 December would refute the record.
   subcategory: trial-adjournment
+- id: ev-tunisair-bond-issue-24mdt-2026-12-16
+  date: 2026-12-16
+  title_en: Tunisair opens subscriptions to the 24-million-dinar Tunisair 2026-1 bond at 10 per cent
+  title_fr: Tunisair ouvre la souscription à l'emprunt obligataire Tunisair 2026-1 de 24 millions de dinars à 10 %
+  title_ar: الخطوط التونسية تفتح الاكتتاب في القرض السندي «Tunisair 2026-1» بقيمة 24 مليون دينار وبفائدة 10%
+  category: economic
+  summary: |-
+    On Wednesday 16 December 2026 Tunisair opened subscriptions to the bond issue named "Emprunt Obligataire Tunisair 2026-1" for 24 million dinars (MDT), without recourse to public offering (sans recours à l'appel public à l'épargne), per the information notice published on the Conseil du Marché Financier (CMF) website on 14 December 2026 and reported by TAP, African Manager, La Presse de Tunisie, Webdo, Espace Manager, Mosaique FM, ilBoursa, L'Économiste Maghrébin, Tera Finances and Webmanagercenter. The notice records that the ordinary general meeting of 10 November 2026 authorised a bond issue with a global amount of 24 million dinars over a period of 12 months and delegated the powers to the board, which met the same day and subdelegated them to Tunisair's Direction Générale.
+    The issue comprises 240,000 nominative bonds of 100 dinars nominal each, issued and redeemable at par and payable in full on subscription. The bonds carry fixed annual interest of 10% calculated on the outstanding nominal at the start of each period on a 365-day basis, paid monthly, over a total term of seven years including one grace year on principal. From the second year, principal is amortised monthly at constant instalments over six years, at 1/72 of the nominal value of each bond per month. The notice fixes full repayment on 22 December 2033, a single interest entitlement date of 22 December 2026, first interest payment on 22 January 2027, first principal repayment on 22 January 2028, an actuarial yield of 10.47%, an average life of 4.04 years and a duration of 3.24 years.
+    Subscriptions and payments are received at Tunisair's head office, Boulevard Mohamed Bouazizi, 2035 Tunis-Carthage, from 16 December 2026 until 22 December 2026 at the latest. The notice allows early closure without notice once 24 million dinars is fully subscribed, states that if subscriptions fall short of 24 million dinars the final amount equals the funds actually collected, and provides for a closure notice in the CMF official bulletin. The stated purpose is to strengthen the company's financial resources so it can meet its financial commitments. The notice describes a private placement, excludes subscriptions by OPCVM and managed accounts and transfers to them, states that the bonds carry no particular guarantee, and says Tunisair will keep the bond register and issue ownership certificates.
+    Two inconsistencies in the published information are kept open in disputes. The CMF announcement page titles the operation an "emprunt obligataire subordonné" while the notice d'information itself does not mention subordination or contain a subordination clause, which Tera Finances flags as an apparent material error. The notice's payment clause says monthly interest and principal are paid "le 11 de chaque mois" while the same notice fixes 22 December 2026, 22 January 2027, 22 January 2028 and 22 December 2033, and Tera Finances reads the 11th as an apparent error for the 22nd. The record adopts neither the "subordonné" label nor the 11th as a term.
+    For context, ilBoursa describes this as Tunisair's third bond issue in a little over a year, after an October 2025 tranche of 25.2 million dinars from a 30 million solicited and a November 2025 tranche of 100.8 million dinars from 124.8 million solicited, following the 150 million dinar programme approved by the October 2025 general meeting (tunisair-bond-2025). Webdo, L'Économiste Maghrébin and Tera Finances report Tunisair's 2024 individual accounts showing a net loss of 333.7 million dinars and negative equity of about 1.95 billion dinars, as reported figures and not terms of this issue.
+  actors: []
+  institutions:
+    - tunisair
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The issue is a subordinated bond (emprunt obligataire subordonné).
+      held_by: CMF website announcement title (14 December 2026)
+      source: cmf-tunisair-2026-1-annonce-2026-12-14
+      assessment: The CMF page title uses "subordonné", but the linked notice d'information uses no such qualification and contains no subordination clause. Tera Finances flags the page wording as an apparent material error. The record does not adopt subordination as a term.
+      status: open
+    - claim: Monthly interest and principal payments fall on the 11th of each month.
+      held_by: CMF notice d'information, page 3
+      source: cmf-notice-tunisair-2026-1-2026-12-14
+      assessment: The same notice fixes interest entitlement at 22 December 2026, first interest payment at 22 January 2027, first principal repayment at 22 January 2028 and final repayment at 22 December 2033. Tera Finances reads the 11th as an apparent material error for the 22nd. Kept open.
+      status: open
+  sources:
+    - cmf-notice-tunisair-2026-1-2026-12-14
+    - cmf-tunisair-2026-1-annonce-2026-12-14
+    - tap-tunisair-emprunt-24mdt-2026-12-16
+    - africanmanager-tunisair-emprunt-24mdt-2026-12-16
+    - lapresse-tunisair-emprunt-24mdt-2026-12-16
+    - webdo-tunisair-emprunt-24mdt-2026-12-15
+    - espacemanager-tunisair-emprunt-24mdt-2026-12-16
+    - mosaiquefm-tunisair-emprunt-24mdt-2026-12-16
+    - ilboursa-tunisair-emprunt-24mdt-2026-12-16
+    - leconomistemaghrebin-tunisair-emprunt-24mdt-2026-12-15
+    - terafinances-tunisair-emprunt-24mdt-2026-12-15
+    - webmanagercenter-tunisair-emprunt-24mdt-2026-12-16
+  basis: documented
+  reasoning: "Grade A because the event and its terms are read directly from the CMF notice d'information published on cmf.tn on 14 December 2026 and from the CMF announcement page, both tier 2 institutional records. The notice is the primary document for the bond name, 240,000 bonds of 100 dinars, 24 million dinars nominal, 10% fixed annual rate, seven-year term with one grace year, 1/72 monthly amortisation from year 2, 22 December 2033 final repayment, 16 to 22 December 2026 subscription window, no-public-offering private placement, no particular guarantee and stated purpose. TAP, tier 2, confirms the Wednesday launch, the 24 million amount and the 10% rate. Nine tier-3 outlets carry the same terms and the 16 December 2026 start, and none contradicts the notice. The record dates the event to the subscription opening on 16 December 2026 and does not set a future end date. The two textual inconsistencies in the CMF notice and page are carried in disputes rather than resolved: the
+    \"subordonné\" label on the page is absent from the notice, and the notice's \"11 de chaque mois\" wording conflicts with its 22nd dates. The notice's mention of an ordinary general meeting on 10 November 2026 is the authorisation for this issue; the canonical event ev-tunisair-agm-egm-convocation-2026-11-19 is the 19 November 2026 convocation for 15 December 2026 meetings and is not duplicated or contradicted. The existing canonical tunisair-bond-2025 event records the October 2025 approval of a 150 million dinar programme, not this 24 million dinar Tunisair 2026-1 issue. Proposed as an event rather than a contract because data/contracts.yaml's schema and kind enum cover procurement, PPP, concession, privatisation, service and construction records, while Tunisair's prior bond record is an event and the record is a dated corporate borrowing operation. Only tunisair and gov-tunis are cited as canonical ids; the CMF has no institution record and is named in prose; actors is empty
+    because the notice names no person."
+  falsifiable_by: A correction or replacement of the CMF notice d'information, the CMF official bulletin closure notice giving the final amount collected, or a Tunisair or BVMT communiqué would confirm or correct the terms, the final amount and the amount actually raised. Evidence that the subscription window, rate, bond count, nominal value, grace period, amortisation or maturity differs from the notice would correct the corresponding claim. A clarification by the CMF or Tunisair on whether the bond is subordinated and whether monthly payments fall on the 11th or the 22nd would settle the two open disputes. Evidence that the issue was not authorised by the 10 November 2026 meeting or was never opened on 16 December 2026 would falsify the record.
+  subcategory: public-enterprise-debt
+  documents:
+    - https://www.cmf.tn/sites/default/files/pdfs/emetteurs/creance/autres/notice_dinformation_eo_tunisair_2026-1_sans_ape-mehdi.pdf
+    - https://www.cmf.tn/?q=emission-dun-emprunt-obligataire-subordonn%C3%A9-sans-recours-%C3%A0-lappel-public-%C3%A0-lepargne-%C2%AB-emprunt
+- id: ev-eu-cbam-downstream-extension-2026-12-01
+  date: 2026-12-01
+  title_en: EU Council and Parliament reach a provisional agreement extending CBAM to 417 downstream goods from 1 January 2028
+  title_fr: Le Conseil de l'UE et le Parlement européen concluent un accord provisoire étendant le MACF à 417 produits en aval à partir du 1er janvier 2028
+  title_ar: مجلس الاتحاد الأوروبي والبرلمان الأوروبي يتوصلان إلى اتفاق مؤقت يقضي بتوسيع آلية تعديل الكربون على الحدود ليشمل 417 منتجا في المراحل اللاحقة بدءا من 1 جانفي 2028
+  category: economic
+  summary: >-
+    Overnight from Monday 30 November to Tuesday 1 December 2026, in a second round of interinstitutional negotiations, the European Parliament and the Council of the EU reached a provisional political agreement to strengthen the carbon border adjustment mechanism (CBAM, MACF in French; Regulation (EU) 2023/956), according to Council press release of 1 December 2026, 06:05, European Parliament press release 20261125IPR49090 of 1 December 2026, 05:46, and European Commission press release IP/26/2634 of 1 December 2026, which dates the agreement to "last night"; Agence Europe reports the overnight timing and the second negotiation round. The co-legislators agreed to extend CBAM's scope beyond raw and basic materials to 417 downstream products identified by Combined Nomenclature codes (tariff lines), mainly steel- and aluminium-intensive industrial supply-chain goods with an average steel and aluminium content of almost 80 per cent, applying from 1 January 2028. The Commission says the
+    selection rests on three criteria: embedded carbon-related cost of at least 5 per cent of the product's total cost; imports representing at least 10 per cent of the EU market volume; and production emissions of at least 150 kilotons of CO2. The Commission expects the annual value of imports covered by CBAM to rise from EUR 111 billion under the initial scope to EUR 265 billion. The releases cite screws, bolts, wire, tubes, radiators, household appliances, metal furniture, vehicle parts and industrial machinery as examples. Agence Europe reports the negotiating positions: the Commission proposed about 180 additional products, the Council 400 and Parliament 457.
+  
+    The agreement also strengthens anti-circumvention tools: pre-consumer aluminium scrap enters the scope as a precursor while post-consumer scrap stays out unless its origin is documented; the Commission may require default values and evidence where circumvention risk is high and will review the product list annually from 2028. Distance sales of covered goods are to be subject to CBAM from 1 July 2028 regardless of value, with the seller responsible, and temporary exemptions are allowed for serious and unforeseen internal-market price disruptions, with the European Parliament release and Agence Europe citing a sustained import price rise above 62 per cent over at least six months against the five-year average; the releases also provide limited exemptions for goods imported for local consumption in the EU's outermost regions.
+  
+    The text remains a provisional political agreement, not adopted law: the Council release says it must be endorsed and formally adopted by both institutions and that the full legal text, including the product list, will be published once finalised at technical level; the Commission says the package enters into force 20 days after publication in the Official Journal. The European Parliament Legislative Observatory procedure file 2025/0419(COD) records status "Awaiting Parliament's position in 1st reading", a Coreper letter confirming the interinstitutional agreement dated 9 December 2026 (GEDA/A/(2026)014933), Environment Committee approval of the agreed text PE798.807 on 10 December 2026, no formal adoption and an indicative plenary sitting date of 12 April 2027. No Official Journal publication was found on 17 December 2026. Tunisian coverage of the agreement appeared on 16-17 December 2026 (TAP carried by Webmanagercenter and in Arabic by Assabah News, and African Manager), alongside
+    a warning by the Observatoire tunisien de l'economie on the exposure of Tunisian mechanical, electrical and automotive exports; that warning is a separate candidate record and no quantitative Tunisian exposure figure is asserted here.
+  actors: []
+  institutions:
+    - european-union
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - council-cbam-provisional-agreement-2026-12-01
+    - commission-cbam-provisional-agreement-2026-12-01
+    - ep-cbam-provisional-agreement-2026-12-01
+    - oeil-cbam-procedure-2025-0419
+    - agenceeurope-cbam-417-2026-12-01
+  basis: documented
+  attributed_to: Council of the EU press release of 1 December 2026, 06:05, for the provisional political agreement, the extension to 417 downstream goods as of 1 January 2028, anti-circumvention rules, temporary and outermost-region exemptions, distance sales from 1 July 2028 and the statement that the text must be endorsed and formally adopted and the product list published later; European Parliament press release 20261125IPR49090 of 1 December 2026, 05:46, for the same core facts, the product examples, the pre-consumer scrap rule, the annual review, the 62 per cent price-disruption trigger and distance sales; European Commission press release IP/26/2634 of 1 December 2026 for the agreement reached "last night", the 417 CN codes, the three selection criteria, the almost 80 per cent average steel and aluminium content, the EUR 111 billion to EUR 265 billion import value, the 17 December 2025 proposal date and entry into force 20 days after Official Journal publication; Agence Europe
+    bulletin 13994/4 of 1 December 2026 for the overnight timing from 30 November to 1 December, the second negotiation round, the 180, 400 and 457 positions and the annual review from 2028; European Parliament Legislative Observatory procedure file 2025/0419(COD) for the status, the 9 December Coreper letter, the 10 December ENVI approval of PE798.807 and the indicative 12 April 2027 plenary date.
+  reasoning: "Grade A because the core facts are stated directly in tier-2 institutional records of all three EU institutions involved: the Council press release of 1 December 2026, the European Parliament press release 20261125IPR49090 of 1 December 2026 and Commission press release IP/26/2634 of 1 December 2026, all read in full through search-index rendering, and the European Parliament Legislative Observatory procedure file 2025/0419(COD) read directly, corroborated by Agence Europe. The agreement is a provisional political agreement, not adoption of a regulation or entry into force: the releases and OEIL show that formal adoption by Parliament and the Council, and publication in the Official Journal, were still pending on 17 December 2026, with an indicative, not firm, plenary date of 12 April 2027. The figure of 417 refers to tariff lines or CN codes, not 417 individual product models, and the releases say the full legal text and list will be published after technical finalisation.
+    This is a new event rather than a flag: no canonical event or agreement record mentions CBAM, MACF, carbon border adjustment or this extension; a canonical source note on lapresse-tunisie-ue-ambassadeurs-iaa-2026-12-11 and the canonical event ev-eu-iaa-committee-vote-2026-12-14 only mention Nafti raising CBAM with EU ambassadors on 11 December 2026, a separate statement, and are not contradicted. The event is dated 2026-12-01, the date announced by the Council and Commission and the morning after the overnight agreement; it therefore predates the 16-17 December 2026 window and current time.cutoff 2026-12-16 but was disclosed in the window by the 16-17 December Tunisian coverage and OTE warning. V31 only fails records that begin past the cutoff, so this earlier-dated record needs no cutoff move at merge; if editors prefer a later backfill pass for out-of-window acts, it can be held as a labelled backfill rather than merged with this sweep. Institutions: european-union exists in
+    data/institutions.yaml; the Council, European Parliament and Commission have no separate institution records and are named in prose. No individual named in the sources read has a canonical person record, so actors is empty; location is empty because Brussels has no Tunisian place id, consistent with the canonical IAA event."
+  falsifiable_by: The final adopted regulation or its Official Journal publication showing a different number of added tariff lines, a different application date than 1 January 2028, a different product scope or different anti-circumvention and distance-sales rules; a Council or European Parliament statement that negotiations failed, the provisional agreement was reopened or withdrawn, or formal adoption occurred under a different text; a corrected version of Council release, Commission IP/26/2634 or European Parliament release 20261125IPR49090, or of the OEIL procedure file 2025/0419(COD), showing a different status, committee vote, Coreper letter or plenary timetable; or an Official Journal act showing the extension enters into force or applies on another date.
+  subcategory: trade-policy
+- id: ev-eu-iaa-plenary-mandate-2026-12-17
+  date: 2026-12-17
+  title_en: European Parliament plenary confirms the Industrial Accelerator Act negotiating mandate by 318 votes to 185
+  title_fr: La plénière du Parlement européen confirme par 318 voix contre 185 le mandat de négociation sur l'Industrial Accelerator Act
+  title_ar: الجلسة العامة للبرلمان الأوروبي تؤكد بأغلبية 318 صوتا مقابل 185 تفويض التفاوض بشأن قانون مسرّع الصناعة
+  category: economic
+  summary: "On Thursday 17 December 2026, at noon in Strasbourg, the European Parliament plenary confirmed the negotiating mandate on the Industrial Accelerator Act (IAA) by 318 votes in favour, 185 against and 20 abstentions, according to European Parliament press release 20261216IPR49430 (17 December 2026), the European Parliament EP TODAY agenda for 17 December 2026 (which sets the vote at noon) and MLex (17 December 2026, 11:41 GMT), which gives the same tally. The vote followed the joint committee mandate of Monday 14 December 2026 adopted by the committees on Industry, Research and Energy (ITRE), the Internal Market and Consumer Protection (IMCO) and International Trade (INTA): report A10-0349/2026 carried 106 votes to 54 with 15 abstentions and the negotiating mandate 114 votes to 52 with 6 abstentions. The committee decision was announced in plenary on Tuesday 15 December; two objections were tabled, by the ECR and The Left groups, which required a vote of the full house under
+    Rule 72. The European Parliament states that it is ready to start interinstitutional negotiations as soon as the Council adopts its position. At the time of the vote the Council had not yet agreed a negotiating mandate: the Irish Presidency had circulated a revised draft IAA mandate dated 16 December 2026 and Coreper I was scheduled to meet on Thursday 17 December 2026 at 14:30 Brussels time on mandate files 17079/26 (IAA) and 17099/26 (CO2 emission standards for cars and vans) (Council document ST 17193/26 REV 2, which records the items as transferred from Wednesday's meeting). The revised Irish draft narrowed the automotive origin scope to EFTA members and the United Kingdom, excluding Japan and South Korea from the automotive list, while keeping for the rest of the regulation third countries party to the Government Procurement Agreement or linked to the EU by a free trade area or customs union, subject to reciprocity (Agence Europe, 17 December 2026, reporting 16 December). The
+    plenary confirmation is a procedural negotiating mandate, not adoption of the regulation; trilogues can begin only once the Council mandate is agreed, with the Irish Presidency handing over to Lithuania on 1 January 2027."
+  actors: []
+  institutions:
+    - european-union
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - ep-press-iaa-plenary-vote-2026-12-17
+    - ep-today-iaa-plenary-vote-2026-12-17
+    - mlex-iaa-plenary-vote-2026-12-17
+    - greens-efa-iaa-plenary-2026-12-17
+    - agenceeurope-iaa-plenary-confirm-2026-12-15
+    - agenceeurope-iaa-irish-mandate-2026-12-16
+    - council-coreper-agenda-st-17193-2026-rev-2
+  basis: documented
+  attributed_to: European Parliament press release 20261216IPR49430 (17 December 2026) for the 318-185-20 tally, the Rule 72 procedure, the ECR and The Left objections and the statement that Parliament is ready to start talks once the Council adopts its position; European Parliament EP TODAY 20261210IPR49324 (17 December 2026) for the noon vote; MLex (17 December 2026, 11:41 GMT) for the same tally; European Parliament press release 20261214IPR49384 and report A10-0349/2026, as carried in ev-eu-iaa-committee-vote-2026-12-14, for the 14 December committee vote and mandate; Agence Europe bulletin 14005 (17 December 2026) and Council document ST 17193/26 REV 2 for the revised Irish draft and the Coreper I meeting; Greens/EFA (17 December 2026) for the Council not having agreed a position.
+  reasoning: "Grade A because the core fact is a formal vote of the European Parliament recorded in its own press release 20261216IPR49430 of 17 December 2026, a tier-2 institutional record read in full, and independently reported by MLex at 11:41 GMT on 17 December 2026 with the same tally of 318 votes in favour, 185 against and 20 abstentions. The release states that the plenary decided on Thursday, that the committee mandate was announced on Tuesday 15 December, that two objections by the ECR and The Left groups required a full-house vote under Rule 72, and that Parliament is now ready to start talks once the Council has adopted its position. The EP TODAY agenda for 17 December lists the vote at noon. The Strasbourg venue and the committee provenance come from Agence Europe bulletin 14004/5 and the existing canonical event ev-eu-iaa-committee-vote-2026-12-14. This is a new event rather than a flag on the 14 December event: the canonical record's statements on the 14 December committee
+    tallies, the Rule 59 joint committee procedure, the co-rapporteurs and Tunisia's absence from the automotive perimeter remain accurate, and its forward-looking lines on a possible plenary objection and a Coreper attempt on 16 December were accurate as reporting at the time; the plenary confirmation and the transfer of the Coreper meeting to 17 December are later developments. The canonical record says Coreper was \"due to try again on Wednesday 16 December 2026, according to\" the sources it cites; that is not a false statement about those sources, so no flag is proposed. No Council outcome for 17 December was published by the close of this research at about 14:20 UTC on 17 December 2026, and this record makes no claim about whether Coreper adopted, postponed or failed to adopt the mandate; if a Council decision is later documented, it would be a separate event. The record is an event and not an agreement or declaration: it records the confirmation of Parliament's negotiating mandate
+    in ordinary legislative procedure 2026/0068(COD), and the regulation is not adopted. No MEP, ambassador or official named in the sources has a canonical person record, so actors is empty; the European Parliament and the Council have no separate institution records and the institution cited is european-union; Strasbourg has no Tunisian place id, so location is empty."
+  falsifiable_by: The official plenary minutes or vote record of 17 December 2026 showing a different tally, or showing no Rule 72 vote or a different outcome; a European Parliament correction to press release 2026IPR49430; evidence that the mandate was not confirmed or was later withdrawn; a Council decision of 17 December 2026 adopting, postponing or rejecting the IAA or car CO2 mandates, or a corrected Council document or Agence Europe report on the Coreper I meeting; evidence that the plenary vote occurred on another date or that the committee mandate was not the one announced on 15 December; or evidence that trilogues began under a different mandate.
+  subcategory: trade-policy
+- id: ev-al-soumoud-appeal-release-2026-12-16
+  date: 2026-12-16
+  title_en: Tunis appeal indictment chamber orders release of four Al-Soumoud organisers under travel and public-appearance bans
+  title_fr: La chambre d'accusation de la cour d'appel de Tunis ordonne la remise en liberté de quatre responsables d'Al-Soumoud sous interdiction de voyage et de paraître en public
+  title_ar: دائرة الاتهام بمحكمة الاستئناف بتونس تقرر الإفراج عن أربعة من مسؤولي أسطول الصمود مع تحجير السفر ومنع الظهور في الأماكن العامة
+  category: legal
+  summary: >-
+    On Wednesday 16 December 2026 the chambre d'accusation (indictment chamber) of the Tunis Court of Appeal, sitting as chamber no. 32 specialised in financial corruption cases, accepted the release requests and ordered the release of four members of the steering committee of the Al-Soumoud (Sumud) flotilla: Wael Naouar (Kapitalis and Webdo: Wael Nawar), Nabil Channoufi (Kapitalis, Mosaique FM, Business News and Directinfo: Nabil Chennoufi), Ghassan Henchiri (also written Ghassen Henchiri) and Ghassan Boughdiri (also written Mohamed Ghassan Boughdiri or Ghassen Boughdiri/Boughediri). TAP's French dispatch of 16 December at 20:00 reports that the specialised chambre d'accusation near the Tunis Court of Appeal ordered the release of four members of the comité directeur of the Flottille Soumoud. TAP's full dispatch is behind its client login, and Jawhara FM's Arabic copy of the TAP report names the four and adds that the chamber ordered precautionary measures and returned the file to the
+    investigating judge at the economic-financial judicial pole to complete the investigation. Mosaique FM, Business News, Kapitalis, Webdo, Realites Magazine, Directinfo, Espace Manager, Al Chourouk, Kapitalis Arabic, Al Jazeera Arabic and Ultra Tunisia report the same decision and names. The release was subject to a travel ban (interdiction de voyager; تحجير السفر) and a ban on appearing in public places (interdiction de paraître dans les lieux publics; منع الظهور في الأماكن العامة), reported by Kapitalis, Business News, Mosaique FM, Webdo (citing Mosaique FM), Realites Magazine, Directinfo, Espace Manager and Kapitalis Arabic; Al Chourouk's web brief mentions the public-appearance ban, and the TAP copy speaks of precautionary measures without listing them. CRLDHT, whose communiqué of 16 December was updated on 17 December, says the restrictions were reported by the press, questions whether a general public-appearance ban exceeds article 86 of the Code of Criminal Procedure, and
+    demands their lifting.
+  
+    The decision followed the investigating judge's closure of the investigation and referral of the file to the chambre d'accusation, announced on Tuesday 8 December 2026 (Business News, 10 December 2026; Ultra Tunisia). The investigation had been opened in March 2026: the public prosecutor at the economic-financial judicial pole authorised it on 6 March 2026 and assigned it to the National Guard financial-crimes brigade, according to Ultra Tunisia and Jawhara FM's TAP copy. On 16 March 2026 the investigating judge issued detention warrants against seven steering committee members: Wael Naouar, Jawaher Channa, Mohamed Amine Bennour, Nabil Channoufi, Sana Msahli, Ghassan Henchiri and Ghassan Boughdiri (Jawhara FM, Ultra Tunisia, Al Jazeera Arabic). Three were later released (Jawaher Channa, Sana Msahli and Mohamed Amine Bennour), leaving the four named above in pre-trial detention for nearly nine months (Mosaique FM, Business News, Al Jazeera Arabic, Ultra Tunisia, CRLDHT). The charges
+    as relayed are financial and accounting suspicions: falsification or forgery, possession and use of forged documents, use of forged accounting documents, books and registers, double accounting, fraud, breach of trust, money laundering, and collecting and managing donations outside legal frameworks and official banking channels (Mosaique FM, Webdo, Directinfo, Espace Manager, Al Jazeera Arabic; Jawhara FM's TAP copy lists forgery, possession and use of forged documents, fraud, breach of trust, use of forged accounting documents, registers and books, and money laundering by a gang). Kapitalis mentions only suspicions of document falsification. The four and their defence committee deny the accusations (Mosaique FM, Webdo, Directinfo, Espace Manager, Al Jazeera Arabic, CRLDHT). The Instance tunisienne Al-Soumoud said in a 10 December 2026 statement that the double-accounting charge had been dropped for some accused and maintained for others, that other charges were maintained, and that
+    the investigation had produced no evidence of suspicious transactions or personal enrichment (Business News, 10 December 2026); that is the organisation's advocacy position, not a court finding.
+  
+    The file's posture after 16 December is reported inconsistently. Jawhara FM's TAP copy says the chamber returned the file to the investigating judge to complete the investigation; Ultra Tunisia, citing defence lawyer Ghassan Gharibi on Diwan radio, says the chamber postponed examination of the file and left the four at liberty; Webdo says the decision ends the detention but does not close the proceedings. No court order, judgment text, case number or court communiqué was retrieved.
+  
+    On 17 December 2026 CRLDHT updated its communiqué and Business News reported a Flottille Soumoud communiqué saying that Ghassan Boughdiri had not in fact left prison because of a separate seven-month prison sentence imposed on 6 May 2026 after a complaint by the shipping company Maersk, confirmed on appeal on 14 August 2026 (Business News, 14 August 2026; CRLDHT). CRLDHT says the 16 December release decision does not guarantee Boughdiri's effective exit and demands his release; Business News reports the other three as released. The claim that Boughdiri remains held rests on the Flottille Soumoud communiqué and CRLDHT, not on a prison record. All four people have canonical person records; the graph cites judiciary as the only existing institution id, and names the Tunis Court of Appeal, chambre d'accusation no. 32, the economic-financial judicial pole and the National Guard brigade in prose. This is a new event, not a duplicate of the canonical detention, march, hunger-strike or
+    verdict records.
+  actors:
+    - wael-naouar
+    - nabil-channoufi
+    - ghassan-henchiri
+    - ghassan-boughdiri
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Ghassan Boughdiri remained in prison after the 16 December 2026 release order because of a separate seven-month sentence in the Maersk case.
+      held_by: Flottille Soumoud communiqué reported by Business News (17 December 2026) and CRLDHT communiqué updated 17 December 2026; the 16 December reports announced the release of all four without noting this.
+      source: businessnews-boughdiri-prison-2026-12-17
+      assessment: Open. The separate seven-month sentence imposed on 6 May 2026 and confirmed on appeal on 14 August 2026 is reported by CRLDHT and Business News and is not contradicted in the sources read. Whether it blocked Boughdiri's effective release rests on the Flottille Soumoud communiqué and CRLDHT, not on a prison record. Business News shows a 10:02 timestamp on 17 December while describing a communiqué published late that evening. The other three are reported released.
+      status: open
+    - claim: After the release decision the chambre d'accusation returned the file to the investigating judge to complete the investigation, or postponed examination of the file, and the proceedings continue.
+      held_by: Jawhara FM's TAP copy says the file was returned to the investigating judge at the economic-financial judicial pole to complete the investigation; Ultra Tunisia, citing defence lawyer Ghassan Gharibi on Diwan radio, says the chamber postponed examination of the file and left the four at liberty; Webdo says the decision ends detention but does not close the proceedings; Business News and Mosaique FM describe the closure and referral without stating what followed.
+      source: jawharafm-soumoud-release-2026-12-16
+      assessment: Open. The sources agree that the case is not finally decided and the restrictions remain, but they differ on whether the file went back to the investigating judge or stayed with the chambre d'accusation. A court record, hearing minute or court communiqué would settle it.
+      status: open
+  sources:
+    - kapitalis-soumoud-appeal-release-2026-12-16
+    - tap-fr-soumoud-release-2026-12-16
+    - jawharafm-soumoud-release-2026-12-16
+    - mosaiquefm-soumoud-release-2026-12-16
+    - businessnews-soumoud-release-2026-12-16
+    - webdo-soumoud-release-2026-12-16
+    - realites-soumoud-release-2026-12-16
+    - directinfo-soumoud-release-2026-12-16
+    - espacemanager-ar-soumoud-release-2026-12-16
+    - alchourouk-soumoud-release-2026-12-17
+    - kapitalis-ar-soumoud-release-2026-12-16
+    - aljazeera-ar-soumoud-release-2026-12-16
+    - ultratunisia-soumoud-release-2026-12-16
+    - crldht-soumoud-release-2026-12-16
+    - businessnews-boughdiri-prison-2026-12-17
+    - businessnews-boughdiri-appeal-2026-08-14
+    - businessnews-soumoud-closure-2026-12-10
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: TAP (16 December 2026, 20:00) for the specialised chambre d'accusation of the Tunis Court of Appeal ordering the release of four comité directeur members; Jawhara FM's Arabic TAP copy (16 December 2026, 18:59) for the four names, precautionary measures, return of the file to the investigating judge and the March 2026 warrants and charge list; Mosaique FM (16 December 2026, 18:19), Business News (16 December 2026, 17:27), Kapitalis (16 December 2026), Webdo (16 December 2026, 18:31), Realites Magazine (16 December 2026), Directinfo (16 December 2026), Espace Manager Arabic (16 December 2026), Al Chourouk (online brief 16 December 2026; print 17 December 2026), Kapitalis Arabic (16 December 2026) and Al Jazeera Arabic (16 December 2026) for the decision, names, chamber, restrictions and charges; Ultra Tunisia (16 December 2026) for defence lawyer Ghassan Gharibi's account on Diwan radio, the 8 December closure and referral notice, the 6 March 2026 investigation and the 16
+    March 2026 warrants; CRLDHT (communiqué of 16 December 2026, updated 17 December 2026) for the four names, the restrictions and the separate Maersk sentence of Mohamed Ghassen Boughdiri; Business News (17 December 2026) and its 14 August 2026 report for the Flottille Soumoud communiqué saying Boughdiri was not released and for the seven-month Maersk sentence confirmed on appeal; Business News (10 December 2026) for the 8 December 2026 closure and referral and the Instance tunisienne Al-Soumoud statement.
+  reasoning: "Grade B, not A: the decision, date, chamber and four names are carried by several separately written outlets beyond TAP, including Mosaique FM, Business News, Kapitalis, Webdo, Realites Magazine, Directinfo, Espace Manager and Al Jazeera Arabic, and the restrictions are reported by at least eight of them. It is not A because no court order, judgment text, case number, hearing minute or court communiqué was retrieved, TAP's full dispatch is behind its client login and the TAP copy carried by Jawhara FM is one wire origin rather than an independent witness. The decision was made on Wednesday 16 December 2026 and reported between 17:27 and 20:00 Tunis time (Business News 17:27, Al Chourouk online 17:52, Mosaique FM 18:19, Webdo 18:31, Jawhara FM 18:59, TAP 20:00); the event date is 2026-12-16. The chamber is the chambre d'accusation of the Tunis Court of Appeal specialised in financial corruption cases; Business News, Realites Magazine, Al Chourouk, Kapitalis Arabic and Babnet
+    give its number as 32, while TAP, Mosaique FM and Al Jazeera Arabic omit the number. TAP and Al Jazeera Arabic base the announcement on a judicial source and on defence lawyer Sami Ben Ghazi's Facebook post respectively; Ultra Tunisia relies on defence lawyer Ghassan Gharibi on Diwan radio. Those defence accounts are consistent with the court-focused reports of Mosaique FM, Business News, Kapitalis, Realites Magazine and Directinfo. The names vary in French transliteration: Kapitalis and Webdo write Nawar and Chennoufi, Directinfo writes Nouar, Hanchiri and Boughediri, and the Arabic reports give وائل نوار، نبيل الشنوفي، غسان الهنشيري، محمد غسان البوغديري; the actors use the canonical person ids wael-naouar, nabil-channoufi, ghassan-henchiri and ghassan-boughdiri. Kapitalis reduces the investigation to suspected document falsification, while the fuller reports list a wider set of financial and accounting suspicions; this is a difference of scope, not a contradiction, and the charges
+    remain relaying of the investigation, contested by the four and their defence. The 8 December 2026 closure and referral is reported by Business News and Ultra Tunisia; the TAP copy says the file then went back to the investigating judge, while Ultra Tunisia says the chamber postponed its examination, and Webdo says the procedure continues. Those differences are kept open in disputes. The 17 December follow-up on Boughdiri is included in the summary and disputes because it bears on whether the release took effect; it does not change the 16 December event date. The Business News 17 December article shows a 10:02 timestamp while describing a communiqué published late that evening, so its exact publication time is not relied on. The event is not a duplicate: the canonical Sumud events cover the March 2026 detention, the September march and arrests, Hammami's solidarity hunger strike, the October aftermath and verdicts, and Henchiri's hunger-strike end; none records the December closure,
+    referral or release decision. No correction flag is raised because the canonical detention event accurately states the earlier stage; the four canonical person records' taglines saying \"detained at Mornaguia\" are stale after the release decision and may be refreshed by an editor. The graph cites judiciary as the only existing institution id and gov-tunis as the place; the Tunis Court of Appeal, chambre d'accusation no. 32, the economic-financial judicial pole and the National Guard financial-crimes brigade have no canonical institution ids and are named in prose."
+  falsifiable_by: A court order, judgment, hearing minute, case number or communiqué from the chambre d'accusation of the Tunis Court of Appeal would confirm or correct the decision date, the chamber number, the four names, the restrictions and the file's next step. A prison release record or detention record would settle whether Ghassan Boughdiri remained held after 16 December 2026, whether the other three were released, and whether the separate Maersk sentence was the reason. A correction by TAP or another outlet, or a court document showing different restrictions or a different chamber, would correct the record; evidence that the chamber did not order the release or that the release was conditioned on something else would falsify it.
+  subcategory: detention-release
+- id: ev-makhlouf-appeal-threats-verdict-2026-12-16
+  date: 2026-12-16
+  title_en: Tunis appeal court upholds six-month prison sentence against Seifeddine Makhlouf for threats
+  title_fr: La cour d'appel de Tunis confirme la peine de six mois de prison contre Seifeddine Makhlouf pour menaces
+  title_ar: محكمة الاستئناف بتونس تقرّ الحكم الابتدائي بسجن سيف الدين مخلوف ستة أشهر في قضية تهديد
+  category: legal
+  summary: "On Wednesday 16 December 2026 the criminal chamber of the Tunis Court of Appeal (الدائرة الجناحية لدى محكمة الاستئناف بتونس; chambre correctionnelle près la Cour d'appel de Tunis) upheld the first-instance judgment of the criminal chamber of the Tunis Court of First Instance sentencing lawyer and former MP Seifeddine Makhlouf (سيف الدين مخلوف / سيف مخلوف; record seifeddine-makhlouf) to six months in prison over threats, following a complaint filed against him by a public official, according to Business News and Babnet on 16 December 2026. Babnet published at 21:48 and Business News at 22:31; both say the appellate chamber affirmed the first-instance six-month sentence. Business News describes the offence as \"faits de menaces\" following a complaint by a \"fonctionnaire public\"; Babnet says the charge concerned \"التهديد بما يوجب العقاب الجنائي\" on the complaint of a public official. No judgment text, case number, court communiqué or hearing minute was retrieved. Business
+    News recalls other convictions and proceedings against Makhlouf: four years for state-security offences confirmed on appeal in May 2026; one year and six months on appeal in April 2026 over remarks about a former prosecutor in Sidi Bouzid; five months in the 2021 airport case; and one year and ten months in March 2026 on a complaint by Abir Moussi. Those are the outlet's background and not part of this ruling. The event is separate from the 15 December 2026 \"conspiracy 1\" verdict and from Makhlouf's other cases; no canonical event records it."
+  actors:
+    - seifeddine-makhlouf
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - gap-babnet-makhlouf-appeal-2026-12-16
+    - gap-businessnews-makhlouf-appeal-2026-12-16
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Business News (16 December 2026, 22:31) for the Court of Appeal chamber, the date, the confirmation of the six-month sentence for threats following a public official's complaint, and the background list of other cases; Babnet (16 December 2026, 21:48) for the same appellate confirmation, the six-month first-instance sentence, the charge of punishable threats and the public-official complaint.
+  reasoning: "Grade B, not A: two separately written credible reports, in French and Arabic, on 16 December 2026 carry the same ruling, court, charge and six-month term, but no judgment text, case number, court communiqué, hearing minute or TAP item was found; Babnet (21:48) is the earlier report and Business News (22:31) the fuller one. It is not C: Babnet's Arabic account does not derive from Business News and gives the same outcome in different wording. The record uses 2026-12-16 because both sources state the ruling was delivered Wednesday 16 December 2026; Business News's background convictions are attributed to that outlet and not asserted as part of this judgment. The actor seifeddine-makhlouf, institution judiciary and location gov-tunis exist in canonical data; no canonical event mentions this threats case or any Makhlouf verdict."
+  falsifiable_by: The first-instance and appeal judgments or their case numbers, a Tunis Court of Appeal communiqué or hearing minute, or a TAP judicial report would confirm or correct the ruling date, the appellate chamber, the six-month term, the threat charge and the complainant's status. Evidence that the court acquitted, reduced, increased or postponed the case, or that the ruling was on another date, would refute or correct the record.
+  subcategory: appeal-ruling
+- id: ev-jaziri-committal-warrant-2026-12-16
+  date: 2026-12-16
+  title_en: Tunis appeal court prosecutor issues committal warrant against Said Jaziri under a 32-month default sentence
+  title_fr: Le parquet général près la cour d'appel de Tunis émet un mandat de dépôt contre Saïd Jaziri en exécution d'un jugement par défaut de 32 mois
+  title_ar: الوكالة العامة لدى محكمة الاستئناف بتونس تصدر بطاقة إيداع بالسجن في حق سعيد الجزيري تنفيذا لحكم غيابي بـ32 شهرا
+  category: legal
+  summary: On Wednesday 16 December 2026 the public prosecutor's office at the Tunis Court of Appeal (الوكالة العامة لدى محكمة الاستئناف بتونس; parquet général près la Cour d'appel de Tunis) issued a committal warrant (بطاقة إيداع بالسجن; mandat de dépôt) against Saïd Jaziri (سعيد الجزيري; record said-jaziri), owner of the unlicensed Radio Coran / Al Quran Al Karim and former MP, in execution of a default judgment sentencing him to two years and eight months (32 months) in prison, according to Business News, Babnet and Mosaique FM on 16 December 2026. Business News, Babnet and Mosaique FM say the case concerns the broadcasting and management of Radio Coran without respecting the legal procedures and rules governing broadcasting; Business News calls the station a "radio-pirate". Business News published at 20:19, Babnet at 19:31 and Mosaique FM at 23:39 on 16 December; Babnet and Business News say the warrant was issued that Wednesday, while Mosaique FM says "hier" (the day before, 15
+    December). The warrant follows Jaziri's arrest on Tuesday 15 December 2026, announced by Radio Coran and already recorded as ev-jaziri-arrest-2026-12-15; none of the 16 December reports gives the place of detention or says when he was transferred to prison. No warrant, judgment text, case number or court communiqué was retrieved. The record corroborates the 32-month sentence reported by Radio Coran via Medina FM on 15 December and does not repeat Business News's earlier 15 December claim of a four-year sentence for on-air insults and defamation.
+  actors:
+    - said-jaziri
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The committal warrant was issued on 15 December 2026 ("hier"), not 16 December 2026.
+      held_by: Mosaique FM (16 December 2026, 23:39)
+      source: gap-mosaiquefm-jaziri-warrant-2026-12-16
+      assessment: Business News (16 December 2026, 20:19) and Babnet (16 December 2026, 19:31) state the warrant was issued Wednesday 16 December 2026; Mosaique FM says "hier" in French and "أمس" in its Arabic report while publishing on 16 December. The record uses 16 December because two reports explicitly tie it to Wednesday and report it as following the 15 December arrest. A court record would settle the date.
+      status: open
+  sources:
+    - gap-babnet-jaziri-warrant-2026-12-16
+    - gap-businessnews-jaziri-warrant-2026-12-16
+    - gap-mosaiquefm-jaziri-warrant-2026-12-16
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Business News (16 December 2026, 20:19) for the committal warrant, the issuing parquet général, the date, the 32-month default judgment, the broadcasting-rule grounds and the note that Jaziri was arrested the previous day; Babnet (16 December 2026, 19:31) for the same warrant, issuing authority, date and 32-month default sentence over the management and broadcasting of Radio Coran without respect for the legal procedures; Mosaique FM (16 December 2026, 23:39) for the warrant, the Tunis Court of Appeal parquet général, the definitive two-year-eight-month sentence and the broadcasting grounds, while noting its "hier" dating.
+  reasoning: "Grade B, not A: three credible outlets, in French and Arabic, on 16 December 2026 report the committal warrant, the issuing parquet général at the Tunis Court of Appeal and the 32-month default sentence, but no warrant, judgment text, case number or court communiqué was retrieved. Business News and Babnet say the warrant was issued Wednesday 16 December; Mosaique FM says 'hier' (15 December), so the date is kept as 2026-12-16 on the two explicit reports and the discrepancy is recorded in disputes. Business News calls the measure 'en exécution d'un jugement rendu par défaut' and Babnet 'تنفيذا لحكم غيابي', while Mosaique FM calls it an 'arrêt définitif'; all three agree on 32 months. The 32-month figure matches the sentence reported by Radio Coran via Medina FM on 15 December and recorded in the canonical ev-jaziri-arrest-2026-12-15, and Business News itself now reports 32 months rather than its 15 December four-year claim. The actor said-jaziri, institution judiciary and
+    location gov-tunis exist in canonical data; this is a new 16 December act, not a duplicate of the 15 December arrest event."
+  falsifiable_by: The committal warrant, the default judgment or its case number, a Tunis Court of Appeal communiqué or a prison administration record would confirm or correct the issuing authority, the date of the warrant (15 versus 16 December), the 32-month sentence, the offence description and the detention place. Evidence that the warrant was issued on 15 December, that the sentence was different, or that the case concerned another charge would correct or refute the record.
+  subcategory: committal-warrant
+- id: ev-sousse-nord-money-laundering-network-2026-12-16
+  date: 2026-12-16
+  title_en: Sousse Nord judicial police dismantle an international money-laundering and electronic-betting network; investigating judge orders three held
+  title_fr: La police judiciaire de Sousse Nord démantèle un réseau international de blanchiment d'argent et de paris électroniques ; le juge d'instruction décerne un mandat de dépôt contre trois personnes
+  title_ar: فرقة الشرطة العدلية بسوسة الشمالية تفكك وفاقا دوليا لتبييض الأموال والرهان الإلكتروني وقاضي التحقيق يصدر بطاقة إيداع بالسجن في حق ثلاثة أشخاص
+  category: legal
+  summary: >-
+    On Wednesday 16 December 2026 Jawhara FM reported at 19:39 that the judicial police brigade of Sousse Nord (فرقة الشرطة العدلية بسوسة الشمالية), after a series of investigations and inquiries, uncovered an international criminal network with foreign extensions involved in money laundering and electronic betting (تبييض الأموال والرهان الإلكتروني). According to the preliminary data it cited, the network consisted of five parties active between Hammam Sousse, Akouda and Hergla, with extensions outside the country in a foreign state. Security units carried out a series of raids on premises and homes and seized sums of money; Jawhara FM said the investigations continue under the supervision of the competent judicial authorities to establish the full circumstances and the size of the funds. Its headline says five people were arrested (إيقاف 5 أشخاص), while its body does not mention detention warrants or name a judge, court or case number. Kapitalis reported the same account in French on 16
+    December, explicitly relaying Jawhara FM: five individuals operating mainly between Hammam Sousse, Akouda and Hergla with foreign ramifications, searches of premises and homes, significant sums of money seized, suspects placed in detention and investigations continuing under judicial supervision.
+  
+    Assabah News published an independently written report on the same day at 20:26, citing a responsible source, that the investigating judge at the Sousse 2 Court of First Instance (قاضي التحقيق بالمحكمة الابتدائية سوسة 2) issued a detention warrant (بطاقة إيداع بالسجن) against three people and placed another group on the wanted list (إدراج مجموعة أخرى بالتفتيش), over their involvement in a network active in electronic betting and money laundering between Hergla, Akouda and Sousse. It said the operation comes in follow-up to the Sousse Nord judicial police brigade taking charge of the case and tracking group members, including elements outside the country.
+  
+    The two outlets agree on the unit, the offence pair, the Sousse region and the foreign extension; they differ on the number and status of suspects (Jawhara FM's headline and Kapitalis say five arrested or placed in detention; Assabah News says detention warrants against three and another group wanted) and on whether the localities include Hammam Sousse or Sousse. No judgment, case number, prosecutor's communiqué, court record or official police statement was retrieved, and the seized amounts are not given. The event date is 2026-12-16, the date of both reports. This is a new case, not a duplicate of canonical money-laundering events or of the earlier Assabah News report of 29 November 2026 on three people arrested for illegal electronic betting with a luxury car seized.
+  actors: []
+  institutions:
+    - national-security
+    - judiciary
+  location:
+    - gov-sousse
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Five people were arrested and placed in detention in the Sousse Nord money-laundering and electronic-betting case.
+      held_by: Jawhara FM headline (16 December 2026, 19:39) says five people were arrested; Kapitalis (16 December 2026), relaying Jawhara FM, says five individuals were placed in detention; Assabah News (16 December 2026, 20:26) says the investigating judge at the Sousse 2 Court of First Instance issued a detention warrant against three people and placed another group on the wanted list.
+      source: jawharafm-sousse-nord-money-laundering-2026-12-16
+      assessment: Open. The outlets agree on a Sousse Nord judicial police operation against an electronic-betting and money-laundering network with foreign extensions, but differ on how many were detained and whether others are wanted. Jawhara FM's body says only that the network consisted of five parties; the detention wording is in its headline and in Kapitalis's relay. Assabah News gives three detention warrants and another group wanted. No court or prosecutor record was retrieved.
+      status: open
+    - claim: The network operated between Hammam Sousse, Akouda and Hergla.
+      held_by: Jawhara FM and Kapitalis say Hammam Sousse, Akouda and Hergla; Assabah News says Hergla, Akouda and Sousse.
+      source: assabah-sousse-nord-money-laundering-2026-12-16
+      assessment: Open. All three localities are in Sousse governorate; the difference may reflect Hammam Sousse versus Sousse city, and no official list of sites was published. The record names both versions and adopts neither exclusively.
+      status: open
+  sources:
+    - jawharafm-sousse-nord-money-laundering-2026-12-16
+    - assabah-sousse-nord-money-laundering-2026-12-16
+    - kapitalis-sousse-nord-money-laundering-2026-12-16
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Jawhara FM (16 December 2026, 19:39) for the Sousse Nord judicial police brigade operation, the five-party network, the Hammam Sousse, Akouda and Hergla area, the foreign extensions, the raids and cash seizures and the judicial supervision; Assabah News (16 December 2026, 20:26), citing a responsible source, for the investigating judge at the Sousse 2 Court of First Instance issuing a detention warrant against three people and placing another group on the wanted list, for the Hergla, Akouda and Sousse area and for the Sousse Nord brigade's tracking of elements outside the country; Kapitalis (16 December 2026) for relaying Jawhara FM and reporting the suspects placed in detention.
+  reasoning: "Graded B because two separately written outlets, Jawhara FM and Assabah News, report the same Sousse Nord judicial police case on 16 December 2026, with overlapping facts: the Sousse Nord judicial police brigade, a network active in electronic betting and money laundering, the Hergla/Akouda/Sousse area and foreign extensions. Jawhara FM gives the five-party figure and the cash seizures; Assabah News gives the judicial stage (investigating judge at the Sousse 2 Court of First Instance, detention warrant against three people, another group wanted) and cites a responsible source. Kapitalis relays Jawhara FM and is not an independent witness. The grade is not A because no judgment, detention warrant, case number, prosecutor's communiqué or court record was retrieved, and the sources differ on the number of people detained or wanted and on Hammam Sousse versus Sousse. The record does not adopt a suspect count, a seized amount, the identity of the foreign state or a legal outcome
+    beyond the reported detention warrants; those differences are kept in disputes. The offence descriptions (money laundering and electronic betting) are reported, not adjudicated. The actor list is empty because no suspect is named. national-security (the parent DGSN, whose Sousse Nord judicial police brigade has no canonical id) and judiciary (the Sousse 2 Court of First Instance investigating judge has no separate id) exist in canonical data; gov-sousse exists and covers Sousse, Hammam Sousse, Akouda and Hergla. No canonical event records this Sousse Nord network or a money laundering case with these localities; the earlier Assabah News case of 29 November 2026 (three people, illegal electronic betting, a luxury car seized, no money-laundering charge or foreign extension) is distinct."
+  falsifiable_by: A prosecutor's communiqué, the detention warrants or case file, a court record or a police statement from the Sousse Nord judicial police brigade or the Sousse 2 Court of First Instance would confirm or correct the unit, the date, the number of people detained or wanted, their localities, the charges, the seized amounts and the foreign extension. Evidence that no detention warrant was issued, that the case concerns only illegal electronic betting without money laundering, that the number detained is three or five rather than as reported, or that the 16 December reports concern the earlier 29 November case would correct or falsify the record.
+  subcategory: money-laundering
+- id: ev-revolution-day-march-tunis-2026-12-17
+  date: 2026-12-17
+  title_en: Thousands march in Tunis on Revolution Day against the 2027 finance law and for freedoms; Business News reports a police cordon at rue de Rome
+  title_fr: Des milliers de personnes marchent à Tunis le jour de la Révolution contre la loi de finances 2027 et pour les libertés ; Business News rapporte un barrage policier rue de Rome
+  title_ar: آلاف يتظاهرون في تونس في ذكرى الثورة ضد قانون المالية 2027 ومن أجل الحريات و«بزنس نيوز» تتحدث عن حاجز أمني بنهج روما
+  category: protest
+  summary: On Thursday 17 December 2026, the 16th anniversary of the start of the Tunisian revolution on 17 December 2010, a national march was held in Tunis at the call of the nine-organisation coordination framework "Pour la Tunisie et les Tunisiens", gathering at 09:00 at Place Mohamed Ali Hammami in front of the UGTT headquarters before moving toward Avenue Habib Bourguiba, according to TAP Arabic, Mosaique FM, Business News and Réalités Magazine. Mosaique FM, Business News and Réalités list the framework's components as the UGTT, the SNJT, the Ordre national des avocats (ONAT), the LTDH, the FTDES, the ATFD, the Organisation tunisienne des jeunes médecins, the UGET and the Union des diplômés chômeurs; FTDES, the young doctors' organisation and the unemployed graduates' union have no canonical institution ids and are named only. Business News estimates about 5,000 participants; Réalités says "des milliers"; TAP gives no figure; no organiser or police crowd estimate was published.
+    UGTT secretary-general Slaheddine Selmi spoke at the rally; Business News quotes him saying "Nous nous rassemblons pour protester et non pour célébrer !". Business News reports slogans including "Travail, liberté, dignité" and "Les prisons sont pleines et les couffins sont vides", slogans hostile to the President, calls for the departure of the political system including "Dégage !", and the presence of families of detainees demanding the release of their relatives. Mosaique FM reports slogans demanding rights and freedoms, purchasing power, social justice, employment and respect for trade-union rights; Réalités reports demands for the revolution's objectives, purchasing power, work and equitable development. Business News alone reports that a large police deployment blocked access to Avenue Habib Bourguiba at rue de Rome, preventing marchers from continuing to the main artery; TAP, Mosaique FM and Réalités describe the march heading toward Avenue Habib Bourguiba without reporting a
+    blockade or clash. No interior ministry, police or governorate statement, permit, authorisation, arrest or casualty report was found. A separate march in Sidi Bouzid on the same day is recorded separately.
+  actors:
+    - slaheddine-selmi
+  institutions:
+    - ugtt
+    - snjt
+    - onat
+    - ltdh
+    - atfd
+    - uget
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: A large police deployment blocked the Tunis march at rue de Rome and prevented marchers from reaching Avenue Habib Bourguiba.
+      held_by: Business News (17 December 2026, 12:12, updated 13:39)
+      source: gap-businessnews-tunis-march-2026-12-17
+      assessment: Business News reports "un important dispositif policier" blocking access to Avenue Habib Bourguiba and a police barrier at rue de Rome preventing the march from continuing to the main artery. TAP, Mosaique FM and Réalités describe the march heading toward Avenue Habib Bourguiba without reporting a blockade, clash or police statement. No interior ministry, police or governorate statement was found. Open.
+      status: open
+  sources:
+    - gap-tap-ar-tunis-march-2026-12-17
+    - gap-mosaiquefm-tunis-march-2026-12-17
+    - gap-businessnews-tunis-march-2026-12-17
+    - gap-businessnews-selmi-march-speech-2026-12-17
+    - gap-realites-tunis-march-2026-12-17
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: TAP Arabic (17 December 2026, 13:53) for the UGTT and other organisations' gathering at Place Mohamed Ali Hammami and the march through capital streets toward Avenue Habib Bourguiba; Mosaique FM (17 December 2026, 12:44) for the 09:00 start, the participating organisations, the route toward Avenue Habib Bourguiba and the demands for rights, freedoms, purchasing power, social justice, employment and trade-union rights; Business News (17 December 2026, 12:12 updated 13:39) for the estimate of about 5,000 participants, the framework's nine components, the slogans, the detainees' families and the report of a police cordon at rue de Rome blocking access to Avenue Habib Bourguiba; Business News (17 December 2026, 14:19) for Selmi's "protester et non célébrer" speech and the 5,000 estimate; Réalités Magazine (17 December 2026) for "des milliers" of demonstrators, the framework's nine organisations and the demands.
+  reasoning: "Grade B, not A: four credible Tunisian outlets, including the state news agency TAP, report the 17 December 2026 national march in Tunis, its gathering at Place Mohamed Ali, its route toward Avenue Habib Bourguiba and its slogans; Réalités and Business News give crowd descriptions ('des milliers'; about 5,000). No organiser communique, police or interior ministry statement, permit or video review was obtained, so it is not A. It is not C because TAP, Mosaique FM, Business News and Réalités are separately written accounts. The police cordon at rue de Rome is reported by Business News alone and is therefore kept as an attributed, disputed point rather than a settled fact. The estimate of about 5,000 is Business News's own and is not attributed to organisers or police. The actor slaheddine-selmi and the six component institution ids exist in canonical data; FTDES, the young doctors' organisation and the unemployed graduates' union have no institution ids and are named in
+    prose. The event is new: no canonical event records the 17 December 2026 march, and it is separate from the 17 October march, the 5 December Hached march, the 8 December UGTT commission statement and the 12 December four-governorate marches."
+  falsifiable_by: A communique of the coordination framework, a police, interior ministry or Tunis governorate statement, a permit or authorisation, video of the march, or an organiser or police crowd estimate would confirm or correct the date, the calling framework, the route, the crowd size and the reported police cordon at rue de Rome. Evidence that the march did not take place or was banned or dispersed, or that no cordon blocked rue de Rome, would refute or correct the record.
+  subcategory: national-march
+- id: ev-sidi-bouzid-revolution-day-march-2026-12-17
+  date: 2026-12-17
+  title_en: March in Sidi Bouzid on Revolution Day demands the fall of the regime and protests poverty and unemployment
+  title_fr: Une marche à Sidi Bouzid le jour de la Révolution demande la chute du régime et dénonce la pauvreté et le chômage
+  title_ar: مسيرة بسيدي بوزيد في ذكرى الثورة تطالب برحيل النظام وتندد بالفقر والبطالة
+  category: protest
+  summary: On Thursday 17 December 2026, alongside the national march in Tunis, a march was held in Sidi Bouzid, the town where Mohamed Bouazizi set himself on fire on 17 December 2010, according to Business News (17 December 2026, 13:38, updated 14:06). Business News reports that participants chanted political and social slogans including "À bas le coup d'État !", "Le peuple veut la chute du régime" and "Travail, liberté, dignité nationale", as well as "Citoyen opprimé, la pauvreté augmente, la faim augmente" and slogans denouncing the cost of living; unemployed graduates chanted "L'emploi est la solution, gouvernement de l'échec", and marchers called on farmers to join the protest. Business News says the march took place under a heavy security deployment, that scuffles were reported between demonstrators and police officers, and that police prevented the march from continuing its progress. No other outlet read reports this Sidi Bouzid march, its route, its size, a calling body or the
+    precise place and time of the reported scuffles; no injury, arrest or police statement was found. The national march in Tunis is a separate record.
+  actors: []
+  institutions: []
+  location:
+    - gov-sidi-bouzid
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - gap-businessnews-sidi-bouzid-march-2026-12-17
+  verification: needs-primary-source
+  attributed_to: Business News (17 December 2026, 13:38, updated 14:06), single outlet, for the Sidi Bouzid march, its slogans, the heavy security deployment, the reported scuffles and police preventing the march's progress.
+  reasoning: "Graded C because a single outlet, Business News, reports the Sidi Bouzid march; no second outlet or official statement was found in the sources read. It is not D: the report is a dated news article from an established outlet with a named byline (Raouf Ben Hédi) and specific slogans and events. It is not B because no independent account corroborates the march or the scuffles. The record uses 2026-12-17 and locates the event in Sidi Bouzid governorate (gov-sidi-bouzid); it does not name a start point, a crowd size, a calling organisation or any casualty, because Business News gives none. It is separate from the 12 December 2026 four-governorate marches and from the 17 December 2026 Tunis march; no canonical event records it."
+  falsifiable_by: A second outlet, video, organiser statement or police or governorate statement on the 17 December 2026 Sidi Bouzid march would confirm or correct its occurrence, route, slogans, security deployment and any scuffles or detentions; evidence that no march or clash took place in Sidi Bouzid that day would refute the record.
+  subcategory: regional-march
+- id: ev-tunisia-pakistan-pta-talks-2026-12-16
+  date: 2026-12-16
+  title_en: Pakistan commerce minister and Tunisian parliamentary friendship delegation agree to accelerate PTA talks and convene joint commission
+  title_fr: Le ministre pakistanais du Commerce et une délégation parlementaire tunisienne conviennent d'accélérer les négociations sur l'ACP et de convoquer la commission mixte
+  title_ar: وزير التجارة الباكستاني ووفد الصداقة البرلمانية التونسي يتفقان على تسريع مفاوضات الاتفاق التجاري التفضيلي والدعوة إلى اللجنة الوزارية المشتركة
+  category: economic
+  summary: >-
+    On Wednesday 16 December 2026, in Islamabad, Pakistan's Federal Minister for Commerce Jam Kamal Khan met a visiting delegation of the Tunisian Parliamentary Friendship Group and the two sides agreed to accelerate technical negotiations on a proposed Preferential Trade Agreement (PTA; accord commercial préférentiel, ACP), to convene the next session of the Pakistan-Tunisia Joint Ministerial Commission (JMC) at the earliest, and to reactivate the Pakistan-Tunisia Joint Business Council. The account comes from Government of Pakistan Press Information Department (PID) release PR No. 230 of 16 December 2026; it was relayed by Radio Pakistan, Daily Business News and Mettis Global, cited by Annahar News, and reported in similar terms by Business Recorder, The Daily Independent, Webdo and African Manager (the last citing The Daily Independent). The date and venue are given by the PID release and Radio Pakistan ("called on him in Islamabad"), Business Recorder and Daily Business News ("agreed
+    on Wednesday"), Webdo ("rencontre tenue le 16 décembre à Islamabad") and Annahar News; The Daily Independent carries the dateline "Islamabad, December 16". African Manager, citing The Daily Independent, gives neither a date nor a place for the meeting.
+  
+    The Tunisian delegation was headed by Amal Meddeb (also spelled Amel Meddeb), Member of Parliament and Coordinator of the Tunisia-Pakistan Parliamentary Friendship Group, according to Annahar News citing PID PR No. 230, Associated Press of Pakistan (APP) on the delegation's 14 December meeting with National Assembly Speaker Sardar Ayaz Sadiq, and The Daily Independent on its 17 December visit to the Institute of Strategic Studies Islamabad. On the Pakistani side, the meeting was attended by Coordinator to the Prime Minister on Commerce and Industries Rana Ihsaan Afzal, Coordinator to the Prime Minister on Climate Change and Environmental Coordination Romina Khurshid Alam and senior officials of the Ministry of Commerce. Jam Kamal Khan, Rana Ihsaan Afzal, Romina Khurshid Alam and the delegation members have no records in data/people.yaml and are named in prose; Amal Meddeb has the canonical person record amal-meddeb and is listed as actor. The delegation's Pakistan visit also included
+    a meeting with National Assembly Speaker Sardar Ayaz Sadiq on 14 December and a visit to the Institute of Strategic Studies Islamabad on 17 December, reported separately; neither is this event.
+  
+    On agriculture, Jam Kamal Khan invited Tunisian companies to partner with Pakistani olive growers and proposed a commercial model under which Tunisian firms would provide agricultural consultancy and technical services in Pakistan, source olive oil from Pakistani producers and use international marketing and distribution networks to expand exports. He identified opportunities for joint ventures in textiles, ceramics, dates, food processing and other agricultural and industrial sectors, and highlighted the potential for importing Tunisian phosphates for Pakistan's fertiliser industry. He encouraged Tunisian businesses to take part in Pakistan's international trade exhibitions, notably FoodAg, and called for stronger chamber-to-chamber and business-to-business engagement in agriculture, food security, textiles, engineering, financial technology and pharmaceuticals. Rana Ihsaan Afzal called the proposed PTA an important milestone and stressed resuming regular JMC meetings, which the
+    release says last met in 2018, and reactivating the Joint Business Council. Romina Khurshid Alam cited cooperation in small and medium enterprises, handicrafts, cottage industries, skills development, olive production and surgical instruments. The head of the Tunisian delegation thanked the minister, reaffirmed Tunisia's commitment to deepening economic and commercial relations and expressed hope that the talks would conclude a mutually beneficial PTA. Tunisian members acknowledged Pakistan's export potential in rice, cotton, textiles, surgical instruments, sports goods and pharmaceuticals and called for fewer trade barriers, simpler customs procedures and easier access to regional and international markets. Both sides described Tunisia as a gateway for Pakistani business to African and European markets and Pakistan as a gateway for Tunisian business to Asian, particularly Central Asian, markets. Daily Business News, Mettis Global and Annahar News also relay a line that the Tunisian
+    Embassy in Islamabad committed to follow up the meeting's outcomes and facilitate more frequent exchanges; no separate embassy statement was retrieved.
+  
+    No agreement was signed: Webdo states that no text was signed at this stage and that technical discussions remain to be held, and every account describes a proposed PTA and plans for future negotiations. No instrument, memorandum, protocol, tariff schedule, trade value, date for a next JMC session or date for a PTA round was published in the accounts read.
+  actors:
+    - amal-meddeb
+  institutions:
+    - arp-2023
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - pid-pr230-pakistan-tunisia-2026-12-16
+    - radiopakistan-jam-kamal-tunisia-trade-2026-12-16
+    - brecorder-pakistan-tunisia-pta-2026-12-16
+    - dailybusinessnews-pakistan-tunisia-pta-2026-12-16
+    - mettis-pakistan-tunisia-jmc-2026-12-16
+    - dailyindependent-pakistan-tunisia-pta-2026-12-16
+    - webdo-tunisie-pakistan-pta-2026-12-16
+    - annaharnews-pakistan-tunisie-pta-2026-12-16
+    - africanmanager-tunisie-pakistan-pta-2026-12-16
+    - urdupoint-app-tunisia-parliamentary-delegation-2026-12-14
+    - dailyindependent-tunisia-pakistan-issi-2026-12-17
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Government of Pakistan Press Information Department press release PR No. 230 of 16 December 2026, relayed by Radio Pakistan, Daily Business News and Mettis Global and cited by Annahar News; Business Recorder and The Daily Independent (16 December 2026); Webdo (16 December 2026); African Manager (16 December 2026), citing The Daily Independent; APP (14 December 2026) and The Daily Independent (17 December 2026) for the delegation head.
+  reasoning: "Grade B, not A. The meeting, its date and place, the participants and the agreement to accelerate PTA talks and convene the Joint Ministerial Commission are carried by the host government's official PID release and Radio Pakistan and by separately published reports in Pakistan (Business Recorder, Daily Business News, Mettis Global, The Daily Independent) and Tunisia (Webdo, Annahar News, African Manager) in English, French and Arabic, with APP and a second Daily Independent report identifying the delegation head. It is not A because no joint communiqué, agreed statement, instrument text, signature or Tunisian government readout was retrieved; the PID page returned a transport error and was read through its press list and search index and the outlets that reproduce it. Several Pakistani outlets carry the same release and Webdo and Annahar track the same briefing, so the number of mastheads overstates the number of independent witnesses; the grade rests on the official
+    Pakistani readout together with Tunisian press reporting and the explicit statement by Webdo that no text was signed. It is not C because the government readout is a Tier 2 source and the core facts (date, Islamabad venue, participants, no signature) are corroborated across borders rather than resting on one self-interested party's statement. The record is an event, not an agreement record, because no agreement, memorandum or legal instrument was signed or published; talks were only to be accelerated and future meetings arranged. It is not a duplicate: no canonical event in data/events.yaml mentions Pakistan or Pakistan-Tunisia relations, and no canonical agreement covers this meeting. Islamabad has no place id in data/places.yaml, so location is empty; arp-2023 is cited for the parliamentary group and amal-meddeb for its head, while Pakistan's Ministry of Commerce and the friendship group have no canonical institution ids and are named in prose."
+  falsifiable_by: A joint communiqué, PID release or Pakistani Ministry of Commerce text giving a different date, venue, delegation head or participant list; a Tunisian ARP, TAP, foreign ministry or embassy readout confirming or correcting the meeting; evidence that the meeting was held on another date or outside Islamabad; evidence that a PTA, memorandum or other instrument was signed on 16 December 2026 or that a date was set for the next JMC or PTA round; evidence that the JMC last met in a year other than 2018 or that the Joint Business Council was not reactivated; a correction by PID, Radio Pakistan, Webdo or the Pakistani outlets; or evidence that the delegation was not led by Amal Meddeb.
+  subcategory: trade-cooperation
+- id: ev-ote-cbam-export-warning-2026-12-16
+  date: 2026-12-16
+  title_en: Tunisian Observatory of the Economy warns that extending CBAM to 417 products threatens Tunisian exports
+  title_fr: L'Observatoire tunisien de l'économie alerte que l'extension du MACF à 417 produits menace les exportations tunisiennes
+  title_ar: المرصد التونسي للاقتصاد يحذر من أن توسيع آلية تعديل الكربون على الحدود إلى 417 منتجا يهدد الصادرات التونسية
+  category: economic
+  summary: "On Wednesday 16 December 2026, according to Webdo, the Observatoire tunisien de l'économie (OTE), an independent Tunisian economic observatory, warned that the European Union's extension of the carbon border adjustment mechanism (MACF/CBAM) to 417 additional finished products from January 2028 is a major challenge for Tunisian exports, particularly in the mechanical, electrical and automotive sectors. TAP wire copy carried by Webmanagercenter on 16 December 2026 and in Arabic by Assabah News on 16 December 2026, and repeated almost verbatim by African Manager on 17 December 2026, attributes to the OTE the following points: the European agreement of 1 December 2026 extends the mechanism downstream to manufactured products derived from currently covered materials; the definitive list of 417 products remains subject to European arbitrations and legislative validations; early indications mention steel derivatives (nails, cables, metal mesh), household appliances (washing
+    machines, refrigerators), vehicles and car parts, and industrial equipment (electric and diesel motors, transformers); the extension aims to close loopholes that allow circumvention by exporting manufactured goods rather than raw or semi-finished materials, with the dual aim of strengthening protection of European industry and imposing new environmental requirements on imports from third countries; for Tunisia, whose EU market is a principal outlet, it risks raising production costs and weighing on the competitiveness of national products; and Tunisian firms should anticipate these constraints, especially in measuring and declaring the carbon footprint of their products, while the capacity of the mechanical and electrical industries, textile and automotive components to meet future European requirements and preserve their EU market position is questioned. The accounts name no quantitative Tunisian exposure figure: figures in other outlets are attributed to other bodies (Webdo to
+    World Bank WITS and European Commission statistics, TeraFinances to APII) and are not repeated here. Webdo, which examined the 94-page provisional agreement text, notes that the list includes electric motors, transformers, converters, car seats, some gearboxes, braking parts, suspensions and wheels, and insulated cables subject to steel or aluminium content, with \"ex\" codes only partly covered, while code 854430 (wiring harnesses) is absent. The OTE's own post, cited by Assabah News as recently published on its social-media pages without a date, was not retrieved, and no OTE report or page on CBAM was found; the compromise still requires formal European adoption."
+  actors: []
+  institutions: []
+  location: []
+  confidence: C
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - wmc-tap-macf-417-2026-12-16
+    - assabah-macf-417-2026-12-16
+    - africanmanager-macf-417-2026-12-17
+    - webdo-macf-417-produits-tunisiens-2026-12-17
+    - terafinances-macf-417-2026-12-17
+  verification: needs-primary-source
+  attributed_to: Observatoire tunisien de l'économie (OTE), an independent Tunisian economic observatory, in a statement on its social-media pages relayed by TAP wire copy in Webmanagercenter (16 December 2026) and Assabah News in Arabic (16 December 2026, 17:15), and repeated by African Manager (17 December 2026), and as reported by Webdo (17 December 2026, 11:54, dating the warning to Wednesday 16 December 2026) and TeraFinances (17 December 2026); the product-list details from the 94-page provisional agreement text are Webdo's own reading, and the trade figures Webdo and TeraFinances give are attributed by them to the World Bank WITS, European Commission statistics and the APII, not to the OTE.
+  reasoning: "Graded C because every account of the warning descends from one origin: the OTE's own social-media statement. Assabah News explicitly attributes it to what the independent OTE published recently on its social-media pages; TAP wire copy carried by Webmanagercenter, Assabah News and African Manager reproduces the same text, so multiple mastheads are not independent witnesses; Webdo and TeraFinances report the warning without an independent document. The original OTE post was not retrieved and no OTE report, policy brief or website article on CBAM/MACF was found on economie-tunisie.org. It is not B: the only origin is the OTE's own statement, and not A: no primary post or report was read. The warning is a qualitative assessment, not a measured finding: no quantitative Tunisian exposure figures appear in the TAP, African Manager, Webmanagercenter or Assabah versions, and numbers in Webdo and TeraFinances are explicitly sourced by those outlets to the World Bank WITS, the
+    European Commission and the APII. The record is proposed as a separate event because a named Tunisian economic observatory issued a dated public warning across French and Arabic Tunisian outlets in the window about the trade impact of a concrete EU act; if editors judge a social-media warning outside the graph's event scope, it should be kept as a note attached to ev-eu-cbam-downstream-extension-2026-12-01. The OTE has no canonical institution record and is named in prose; institutions, actors and location are therefore empty. It is distinct from the Tunisian Energy Observatory and Tunisian Water Observatory, both also abbreviated OTE in canonical data. The record uses 2026-12-16, the warning date given by Webdo and the publication date of the TAP copy, noting that Assabah says the OTE posted \"recently\"; the date is equal to time.cutoff 2026-12-16 and needs no cutoff move. It is not a duplicate: no canonical event mentions CBAM, MACF or the OTE."
+  falsifiable_by: The original OTE post, an OTE report or an OTE statement showing a different publication date, different content or no such warning; evidence that the warning was issued by another organisation or that the OTE disavowed it; a TAP correction or a second independent OTE document giving quantitative Tunisian exposure figures; or a change in the European provisional agreement's 417-product scope or 1 January 2028 application date that would alter the premise of the warning.
+  subcategory: trade-policy
