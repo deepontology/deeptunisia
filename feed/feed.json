@@ -3,6 +3,46 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:db61e96869dc5dec",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Coupe intercontinentale : le PSG conserve son titre aux dépens de Mamelodi Sundowns",
+      "link": "https://africanmanager.com/coupe-intercontinentale-le-psg-conserve-son-titre-aux-depens-de-mamelodi-sundowns/",
+      "published": "2026-12-16T22:52:09Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:95db3ba19bbbcc3f",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "AMVPPC | Accès gratuit aux sites, monuments et musées ce jeudi",
+      "link": "https://kapitalis.com/tunisie/2026/12/16/amvppc-acces-gratuit-aux-sites-monuments-et-musees-ce-jeudi/",
+      "published": "2026-12-16T22:21:27Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:e86e425de7d23f45",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Blanchiment d’argent et de paris en ligne | Un réseau démantelé à Sousse",
+      "link": "https://kapitalis.com/tunisie/2026/12/16/blanchiment-dargent-et-de-paris-en-ligne-un-reseau-demantele-a-sousse/",
+      "published": "2026-12-16T22:01:13Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:20f7d02636c0a0ce",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Fondation BIAT-Ministère de l’Éducation | Le club « Athar» voit le jour à Carthage",
+      "link": "https://kapitalis.com/tunisie/2026/12/16/fondation-biat-ministere-de-leducation-le-club-athar-voit-le-jour-a-carthage/",
+      "published": "2026-12-16T21:26:37Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:bd4a085a5a59b8b8",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11960,46 +12000,6 @@
       "published": "2026-11-26T09:09:16Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b7f4591893669346",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Plusieurs points de vente directe de dattes",
-      "link": "https://africanmanager.com/kebili-des-points-de-vente-directe-des-dattes-deployes-dans-plusieurs-gouvernorats/",
-      "published": "2026-11-26T09:07:08Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1a8227ebd8947b86",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Renforcer la lutte anti-blanchiment d’argent",
-      "link": "https://africanmanager.com/renforcement-des-capacites-en-matiere-de-lutte-contre-le-blanchiment-dargent-et-le-financement-du-terrorisme/",
-      "published": "2026-11-26T09:04:58Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f131700afb921107",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des TBS remportent le Prix du Start Cup Compétition en Italie",
-      "link": "https://africanmanager.com/des-etudiants-de-tbs-remportent-le-prix-du-public-a-la-7e-edition-de-start-cup-competition-en-italie/",
-      "published": "2026-11-26T09:02:28Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:00c183c300a1fdd2",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Beaucoup reste à faire pour éliminer les violences faites aux femmes",
-      "link": "https://kapitalis.com/tunisie/2026/11/26/beaucoup-reste-a-faire-pour-eliminer-la-violence-faites-aux-femmes/",
-      "published": "2026-11-26T08:57:48Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
     }
   ]
 }
