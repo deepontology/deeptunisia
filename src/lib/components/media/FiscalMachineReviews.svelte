@@ -185,9 +185,12 @@
 		box-shadow: var(--elev-4);
 		overflow: hidden;
 	}
+	/* No backdrop-filter here: a full-viewport blur forces the browser to
+	   re-rasterize the page behind the dialog on every scroll frame, which
+	   makes scrolling inside the dialog severe jank, worst on phones. The
+	   translucent scrim alone keeps the background dimmed. */
 	.reviews-dialog::backdrop {
 		background: color-mix(in oklch, var(--surface-sunken) 72%, transparent);
-		backdrop-filter: blur(2px);
 	}
 	.reviews-dialog[open] {
 		display: flex;
