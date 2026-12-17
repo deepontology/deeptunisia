@@ -205,6 +205,7 @@
 	<meta property="og:title" content={`DeepTunisia · ${t('intro.meta.title')}`} />
 	<meta property="og:description" content={t('intro.meta.description')} />
 	<meta property="og:url" content={OG_URL} />
+	<link rel="canonical" href={OG_URL} />
 	<meta property="og:image" content={OG_IMAGE} />
 	<meta property="og:image:alt" content={t('intro.og.alt')} />
 	<meta property="og:image:width" content="1200" />

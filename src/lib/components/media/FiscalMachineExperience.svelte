@@ -19,9 +19,10 @@
 
 	interface Props {
 		investigation: InvestigationBundle;
+		pageUrl?: string;
 	}
 
-	let { investigation }: Props = $props();
+	let { investigation, pageUrl = 'https://deeptunisia.org/media/the-fiscal-machine' }: Props = $props();
 
 	const lang = $derived(app.locale === 'ar' ? 'ar' : app.locale === 'fr' ? 'fr' : 'en');
 	const meta = $derived(investigation.meta);
@@ -420,11 +421,19 @@
 </script>
 
 <svelte:head>
+	<link rel="canonical" href={pageUrl} />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="DeepTunisia" />
+	<meta property="og:title" content={`${localized(meta.title)} · DeepTunisia Media`} />
+	<meta property="og:description" content={localized(meta.subtitle)} />
+	<meta property="og:url" content={pageUrl} />
 	<meta property="og:image" content={OG_IMAGE} />
 	<meta property="og:image:alt" content={OG_ALT} />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="1200" />
 	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content={`${localized(meta.title)} · DeepTunisia Media`} />
+	<meta name="twitter:description" content={localized(meta.subtitle)} />
 	<meta name="twitter:image" content={OG_IMAGE} />
 	<meta name="twitter:image:alt" content={OG_ALT} />
 </svelte:head>

@@ -11,7 +11,7 @@
 	import Content from '$lib/ui/Content.svelte';
 	import OfficerNote from '$lib/index-study/OfficerNote.svelte';
 	import type { LiveResults } from '$lib/index-study/live';
-	import type { RuntimeInstrument, RuntimeItem, StudyRecord } from '$lib/research';
+	import { titleOf, type RuntimeInstrument, type RuntimeItem, type StudyRecord } from '$lib/research';
 	import { startProofOfWork, type BotCheck } from '$lib/pow';
 	import { channelCode, evaluateCondition, hasScoringIndex, periodOf, scoreResponse } from '../../../../../../community/research-scoring.ts';
 	import { gapAnswerKey, GAP_ANSWER_PREFIX } from '../../../../../../community/research-contract.ts';
@@ -726,7 +726,8 @@
 
 <svelte:head>
 	<title>{t('research.participate.eyebrow')} · DeepTunisia</title>
-	{#if data.study.slug === 'citizen-budget'}
+	<meta name="description" content={`${titleOf(data.study, app.locale)} · DeepTunisia research study.`} />
+	{#if data.study.slug === 'citizen-budget' || data.study.status !== 'fielding'}
 		<meta name="robots" content="noindex" />
 	{/if}
 </svelte:head>

@@ -62,9 +62,11 @@ for (const file of htmlFiles) {
 	const rel = '/' + relative(BUILD, file).replace(/\\/g, '/');
 	htmlByPath.set(rel, file);
 }
-function htmlForUrl(url: string): string | null {
+function fileForUrl(url: string): string | null {
 	const pathname = new URL(url).pathname.replace(/\/+$/, '');
 	if (!pathname) return htmlByPath.get('/index.html') ?? null;
+	const direct = join(BUILD, pathname.replace(/^\/+/, ''));
+	if (/\.[a-z0-9]+$/i.test(pathname) && existsSync(direct) && statSync(direct).isFile()) return direct;
 	for (const candidate of [`${pathname}.html`, `${pathname}/index.html`]) {
 		const file = htmlByPath.get(candidate);
 		if (file) return file;
@@ -83,13 +85,13 @@ const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const duplicateLocs = locs.filter((loc, i) => locs.indexOf(loc) !== i);
 ok('the sitemap has no duplicate URLs', duplicateLocs.length === 0, duplicateLocs.length ? sample(duplicateLocs) : `${locs.length} URLs`);
 
-const missingTargets = locs.filter((loc) => !htmlForUrl(loc));
-ok('every sitemap URL resolves to a built HTML file', missingTargets.length === 0, missingTargets.length ? sample(missingTargets) : '');
+const missingTargets = locs.filter((loc) => !fileForUrl(loc));
+ok('every sitemap URL resolves to a built file', missingTargets.length === 0, missingTargets.length ? sample(missingTargets) : '');
 
 const sitemapNoindex: string[] = [];
 for (const loc of locs) {
-	const file = htmlForUrl(loc);
-	if (!file) continue;
+	const file = fileForUrl(loc);
+	if (!file || !file.endsWith('.html')) continue;
 	if (hasNoindex(readFileSync(file, 'utf8'))) sitemapNoindex.push(loc);
 }
 ok('no sitemap URL is also noindex', sitemapNoindex.length === 0, sitemapNoindex.length ? sample(sitemapNoindex) : '');
@@ -119,6 +121,7 @@ const expectedNoindex = new Set<string>([
 	'/police-index-video-sources.html',
 	'/research/citizen-budget/prototype.html',
 	'/research/citizen-budget/participate.html',
+	'/research/democracy/participate.html',
 	'/research/democracy/withdraw.html',
 	'/research/police/withdraw.html',
 	'/research/citizen-budget/withdraw.html'
@@ -187,7 +190,7 @@ const mediaLd = [
 	...ldBlocks(join(BUILD, 'media/bot-farm/article.html')),
 	...ldBlocks(join(BUILD, 'media/chemical-century/article.html'))
 ];
-ok('both media articles carry Article JSON-LD', mediaLd.filter((ld) => ld['@type'] === 'Article').length === 2);
+ok('both media articles carry NewsArticle JSON-LD', mediaLd.filter((ld) => ld['@type'] === 'NewsArticle').length === 2);
 const eventLd = ldBlocks(join(BUILD, 'e/independence.html'));
 ok('an event record carries Event JSON-LD', eventLd.some((ld) => ld['@type'] === 'Event'));
 ok('an event record carries a BreadcrumbList', eventLd.some((ld) => ld['@type'] === 'BreadcrumbList'));
