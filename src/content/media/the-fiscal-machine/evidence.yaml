@@ -745,7 +745,7 @@ claims:
   disputed: false
 - id: D09
   text:
-    en: 'Securities portfolio share of resident banks'' Net Banking Income (2025): 43.4 percent (3,652 MD, +33.2% YoY vs net interest margin 37.7%, -14.6%) (FY 2025). Sovereign securities income overtook traditional lending margin for the first time.'
+    en: 'Total securities portfolio share of resident banks'' Net Banking Income (2025): 43.4 percent (3,652 MD, +33.2% YoY vs net interest margin 37.7%, -14.6%) (FY 2025). Securities portfolio gains overtook traditional lending margin for the first time; state bonds are part of the total securities portfolio, not the whole 43.4 percent.'
   grade: reported
   scope: measurement
   sources:

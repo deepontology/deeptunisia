@@ -51,7 +51,7 @@ const EDITIONS: Edition[] = [
 		dir: 'ltr',
 		out: 'PAPER_EN.pdf',
 		headerLeft: 'DeepTunisia Empirical Policy Working Paper',
-		headerRight: 'The Fiscal Machine · v1.2 · 16 December 2026',
+		headerRight: 'The Fiscal Machine · v1.3 · 17 December 2026',
 		footerLeft: 'The Fiscal Machine · DeepTunisia',
 		title: 'The Fiscal Machine: Empirical Policy Working Paper (English)'
 	},
@@ -61,7 +61,7 @@ const EDITIONS: Edition[] = [
 		dir: 'ltr',
 		out: 'PAPER_FR.pdf',
 		headerLeft: 'Document de travail empirique DeepTunisia',
-		headerRight: 'La Machine budgétaire · v1.2 · 16 décembre 2026',
+		headerRight: 'La Machine budgétaire · v1.3 · 17 décembre 2026',
 		footerLeft: 'La Machine budgétaire · DeepTunisia',
 		title: 'La Machine budgétaire : document de travail empirique (français)'
 	},
@@ -71,7 +71,7 @@ const EDITIONS: Edition[] = [
 		dir: 'rtl',
 		out: 'PAPER_AR.pdf',
 		headerLeft: 'ورقة عمل تجريبية في السياسات من DeepTunisia',
-		headerRight: 'الآلة المالية · النسخة 1.2 · 16 ديسمبر 2026',
+		headerRight: 'الآلة المالية · النسخة 1.3 · 17 ديسمبر 2026',
 		footerLeft: 'الآلة المالية · DeepTunisia',
 		title: 'الآلة المالية: ورقة عمل تجريبية في السياسات (العربية)'
 	}

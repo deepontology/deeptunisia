@@ -51,11 +51,11 @@ components:
             en: "Terms, cash collateral blocks, redaction gaps, and July 2026 EUR 700M Eurobond repayment"
         - file: data/bct_crowding_out.csv
           title:
-            en: "BCT monetary financing, bank sovereign crossover, credit crunch, and FX reserves"
-            fr: "Avances BCT, éviction bancaire, contraction du crédit et réserves"
-            ar: "تمويل البنك المركزي وتقاطع سندات البنوك وانكماش الائتمان والاحتياطي"
+            en: "BCT monetary financing, bank securities crossover, credit crunch, and FX reserves"
+            fr: "Avances BCT, croisement des revenus sur titres, contraction du crédit et réserves"
+            ar: "تمويل البنك المركزي وتقاطع محفظة الأوراق المالية وانكماش الائتمان والاحتياطي"
           description:
-            en: "BCT claims (10.9x), 2025 NBI securities crossover (43.4% vs 37.7%), 4-year real credit contraction, and 87-day reserves"
+            en: "BCT claims (10.9x), 2025 NBI total securities portfolio crossover (43.4% vs 37.7%), 4-year real credit contraction, and 87-day reserves"
         - file: data/community_companies.csv
           title:
             en: "Community companies audit: Decree-Law 2025-3 rules, counts, FNE funding, and state land"
