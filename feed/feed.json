@@ -3,6 +3,45 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:b1c5931c02e7f74d",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Mauvais temps en Méditerranée | La CTN avance le départ du «Tanit»",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/mauvais-temps-en-mediterranee-la-ctn-avance-le-depart-du-tanit/",
+      "published": "2026-12-17T19:08:13Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:4169a0d4e47ecfe8",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "INM – Météo | Les prévisions pour cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/inm-meteo-les-previsions-pour-cette-nuit-4/",
+      "published": "2026-12-17T18:52:42Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:al-jazeera:2eeabf2eb01ab3d1",
+      "outlet": "Al Jazeera",
+      "outletId": "al-jazeera",
+      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+      "link": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+      "published": "2026-12-17T18:28:15Z",
+      "lang": "en"
+    },
+    {
+      "id": "feed:nawaat:8f954f4f1ab01c1c",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "إحياءً لذكرى 17 ديسمبر: مظاهرة ضد القمع من أجل الكرامة",
+      "link": "https://nawaat.org/2026/12/17/%d8%a5%d8%ad%d9%8a%d8%a7%d8%a1%d9%8b-%d9%84%d8%b0%d9%83%d8%b1%d9%89-17-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%85%d8%b8%d8%a7%d9%87%d8%b1%d8%a9-%d8%b6%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%b9-%d9%85/",
+      "published": "2026-12-17T17:38:13Z",
+      "lang": "ar",
+      "author": "Mahdi Jlassi"
+    },
+    {
       "id": "feed:african-manager:59ce4d0b37e8b6dd",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11958,46 +11997,6 @@
       "title": "Siliana : Les barrages et les puits profonds assurent l’irrigation de 12 mille hectares",
       "link": "https://africanmanager.com/siliana-les-barrages-et-les-puits-profonds-assurent-lirrigation-de-12-mille-hectares/",
       "published": "2026-11-26T16:47:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:846fa3bed1e7bf86",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Bourse : Le marché boursier termine la séance de jeudi dans le vert",
-      "link": "https://africanmanager.com/bourse-le-marche-boursier-termine-la-seance-de-jeudi-dans-le-vert/",
-      "published": "2026-11-26T16:45:51Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:france24:b702466412d15dde",
-      "outlet": "France 24",
-      "outletId": "france24",
-      "title": "ACROSS AFRICA: Tunisian Photographer's Family Focus",
-      "link": "https://www.france24.com/en/across-africa-tunisian-photographer-s-family-focus-1",
-      "published": "2026-11-26T16:19:12Z",
-      "lang": "en",
-      "author": "Georja CALVIN-SMITH"
-    },
-    {
-      "id": "feed:african-manager:c76f5463d81f4097",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Démantèlement d’un réseau de trafic de personnes",
-      "link": "https://africanmanager.com/demantelement-dun-reseau-de-trafic-de-personnes/",
-      "published": "2026-11-26T16:13:48Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:04be354c1cc094b2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Quelle différence entre l’or tunisien et l’or italien ? Le président de la Chambre syndicale des bijoutiers explique",
-      "link": "https://africanmanager.com/quelle-difference-entre-lor-tunisien-et-lor-italien-le-president-de-la-chambre-syndicale-des-bijoutiers-explique/",
-      "published": "2026-11-26T14:26:07Z",
       "lang": "fr",
       "author": "African Manager"
     }
