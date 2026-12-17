@@ -29,11 +29,13 @@
 	const copy = $derived(FISCAL_REVIEWS_TEXT[lang]);
 
 	let dialogEl = $state<HTMLDialogElement | undefined>(undefined);
+	let closeNotified = false;
 
 	$effect(() => {
 		const dialog = dialogEl;
 		if (!dialog) return;
 		if (open && !dialog.open) {
+			closeNotified = false;
 			dialog.showModal();
 			const closeBtn = dialog.querySelector<HTMLElement>('[data-reviews-close]');
 			closeBtn?.focus();
@@ -42,13 +44,19 @@
 		}
 	});
 
+	function notifyClose() {
+		if (closeNotified) return;
+		closeNotified = true;
+		onclose();
+	}
+
 	function requestClose() {
 		if (dialogEl?.open) dialogEl.close();
-		else onclose();
+		else notifyClose();
 	}
 
 	function handleClose() {
-		onclose();
+		notifyClose();
 	}
 
 	function handleCancel(event: Event) {
