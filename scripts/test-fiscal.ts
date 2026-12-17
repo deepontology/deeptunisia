@@ -352,18 +352,20 @@ ok('source links in evidence cards are accent, underlined and marked external', 
 ok('ledger row toggles expose aria-expanded', experienceSrc.includes('aria-expanded={expandedLedgerRow === claim.id}'));
 ok('mobile ledger stacks id/grade above full-width claim text', /@media \(max-width: 680px\)[\s\S]*?grid-template-areas:\s*'id grade'\s*'text text'/.test(experienceSrc));
 ok('evidence explainer lives as a fifth note inside the evidence key and its separate box CSS is gone', /<li class="ek-item ek-explainer"><span class="ek-info" aria-hidden="true">i<\/span><span>\{tf\('media\.fiscal\.explainer'/.test(experienceSrc) && !/evidence-explainer/.test(experienceSrc));
-ok('correction note is a native collapsed-by-default details disclosure with summary and chevron', /<details class="correction-note">/.test(experienceSrc) && !/<details class="correction-note"[^>]*\bopen\b/.test(experienceSrc) && /<summary class="cn-summary">/.test(experienceSrc) && /class="cn-chevron" aria-hidden="true"/.test(experienceSrc));
+const correctionNoteSourceTags = experienceSrc.match(/<details class="correction-note">/g) ?? [];
+ok('exactly one native collapsed-by-default correction disclosure with summary and chevron exists in source', correctionNoteSourceTags.length === 1 && !/<details class="correction-note"[^>]*\bopen\b/.test(experienceSrc) && /<summary class="cn-summary">/.test(experienceSrc) && /class="cn-chevron" aria-hidden="true"/.test(experienceSrc) && experienceSrc.includes('{#each corrections as corr'));
 ok('correction disclosure styles hover, focus-visible, open chevron and RTL chevron', /\.cn-summary:hover .cn-title/.test(experienceSrc) && /\.cn-summary:focus-visible\s*\{[^}]*outline:\s*2px solid var\(--accent\)/.test(experienceSrc) && /\.correction-note\[open\] \.cn-chevron\s*\{[^}]*transform:\s*rotate\(90deg\)/.test(experienceSrc) && /:global\(\[dir='rtl'\]\) \.cn-chevron\s*\{[^}]*transform:\s*scaleX\(-1\)/.test(experienceSrc) && /:global\(\[dir='rtl'\]\) \.correction-note\[open\] \.cn-chevron\s*\{[^}]*transform:\s*scaleX\(-1\) rotate\(90deg\)/.test(experienceSrc));
+const correctionNoteBuiltTags = html.match(/<details\b[^>]*class="[^"]*\bcorrection-note\b[^"]*"/g) ?? [];
 const correctionStart = html.indexOf('<details class="correction-note');
 const correctionTag = correctionStart >= 0 ? (html.slice(correctionStart).match(/^<details[^>]*>/) ?? [''])[0] : '';
 const correctionOpenEnd = correctionStart >= 0 ? html.indexOf('</details>', correctionStart) : -1;
 const correctionHtml = correctionStart >= 0 && correctionOpenEnd > correctionStart ? html.slice(correctionStart, correctionOpenEnd + 10) : '';
-ok('built correction block is collapsed by default and keeps the full correction text in its summary/body', Boolean(correctionTag) && !/\bopen\b/.test(correctionTag) && correctionHtml.includes('<summary') && correctionHtml.includes('class="cn-summary') && correctionHtml.includes('class="cn-chevron') && correctionHtml.includes('Correction v1.2 (16 December 2026)') && correctionHtml.includes('With thanks to a Reddit user code named "Reddit 216" (public correction review, 16 Dec 2026)') && correctionHtml.includes('This is a public correction review credit, not a full peer review.') && correctionHtml.includes('73 claims, 34 sources, 10 disputed, 13 open gaps'));
-const correction2Start = html.indexOf('<details class="correction-note', correctionStart + 1);
-const correction2Tag = correction2Start >= 0 ? (html.slice(correction2Start).match(/^<details[^>]*>/) ?? [''])[0] : '';
-const correction2End = correction2Start >= 0 ? html.indexOf('</details>', correction2Start) : -1;
-const correction2Html = correction2Start >= 0 && correction2End > correction2Start ? html.slice(correction2Start, correction2End + 10) : '';
-ok('built v1.3 correction block is collapsed by default and states the 43.4% wording tightening with a changelog link', Boolean(correction2Tag) && !/\bopen\b/.test(correction2Tag) && correction2Html.includes('Correction v1.3 (17 December 2026)') && correction2Html.includes('43.4%') && correction2Html.includes('total securities portfolio') && correction2Html.includes('state bonds are part') && correction2Html.includes('href="/corrections"'));
+const correctionSummaryEnd = correctionStart >= 0 ? html.indexOf('</summary>', correctionStart) : -1;
+const correctionSummaryHtml = correctionStart >= 0 && correctionSummaryEnd > correctionStart ? html.slice(correctionStart, correctionSummaryEnd + 10) : '';
+const correctionBodyHtml = correctionSummaryEnd >= 0 && correctionOpenEnd > correctionSummaryEnd ? html.slice(correctionSummaryEnd + 10, correctionOpenEnd) : '';
+ok('built page has exactly one correction-note details, collapsed by default, whose summary is only the latest correction label', correctionNoteBuiltTags.length === 1 && Boolean(correctionTag) && !/\bopen\b/.test(correctionTag) && correctionSummaryHtml.includes('<summary') && correctionSummaryHtml.includes('class="cn-summary') && correctionSummaryHtml.includes('class="cn-chevron') && correctionSummaryHtml.includes('Correction v1.3 (17 December 2026)') && !correctionSummaryHtml.includes('Correction v1.2'));
+ok('built correction body contains the full correction history newest first with v1.3 wording and full v1.2 public correction record', correctionBodyHtml.includes('Correction v1.3 (17 December 2026)') && correctionBodyHtml.includes('43.4%') && correctionBodyHtml.includes('total securities portfolio') && correctionBodyHtml.includes('state bonds are part') && correctionBodyHtml.includes('href="/corrections"') && correctionBodyHtml.includes('Correction v1.2 (16 December 2026)') && correctionBodyHtml.includes('With thanks to a Reddit user code named "Reddit 216" (public correction review, 16 Dec 2026)') && correctionBodyHtml.includes('This is a public correction review credit, not a full peer review.') && correctionBodyHtml.includes('73 claims, 34 sources, 10 disputed, 13 open gaps') && correctionBodyHtml.indexOf('Correction v1.3 (17 December 2026)') < correctionBodyHtml.indexOf('Correction v1.2 (16 December 2026)'));
+ok('built page has no second correction disclosure', correctionNoteBuiltTags.length === 1 && html.indexOf('<details class="correction-note', correctionStart + 1) === -1);
 const coverStart = html.indexOf('<header class="cover-hero');
 const coverEnd = coverStart >= 0 ? html.indexOf('</header>', coverStart) : -1;
 const coverSlice = coverStart >= 0 && coverEnd > coverStart ? html.slice(coverStart, coverEnd) : '';
@@ -425,8 +427,8 @@ ok(
 );
 const pageText = text(html);
 ok(
-	'built page carries visible v1.2 correction note and key Afreximbank corrections',
-	['Correction v1.2 (16 December 2026)', '85563', '14.52%', 'Decree 2026-108', 'Law 2026-20', '5,150.7'].every((t) => pageText.includes(t))
+	'built page carries the correction history and key Afreximbank corrections',
+	['Correction v1.3 (17 December 2026)', 'Correction v1.2 (16 December 2026)', '85563', '14.52%', 'Decree 2026-108', 'Law 2026-20', '5,150.7'].every((t) => pageText.includes(t))
 );
 
 

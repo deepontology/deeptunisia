@@ -428,6 +428,10 @@
 
 	const c = $derived(lang === 'ar' ? dict.ar : lang === 'fr' ? dict.fr : dict.en);
 	const reviewCopy = $derived(FISCAL_REVIEWS_TEXT[lang]);
+	const corrections: { title: string; body: string; changelogLink?: string }[] = $derived([
+		{ title: reviewCopy.wordingTitle, body: reviewCopy.wordingBody, changelogLink: reviewCopy.changelogLink },
+		{ title: c.correctionTitle, body: c.correctionBody }
+	]);
 	const interpBySection: Record<string, string> = {
 		'sec-1': 'I1',
 		'sec-2': 'I2',
@@ -562,25 +566,21 @@
 			<p class="edition-note">{c.readNote.replace('{claims}', String(claimCount)).replace('{sources}', String(sourceCount))}</p>
 			<details class="correction-note">
 				<summary class="cn-summary">
-					<span class="cn-title">{c.correctionTitle}</span>
+					<span class="cn-title">{corrections[0].title}</span>
 					<span class="cn-chevron" aria-hidden="true">
 						<svg width="12" height="12" viewBox="0 0 16 16" focusable="false">
 							<path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
 						</svg>
 					</span>
 				</summary>
-				<p class="cn-body">{c.correctionBody}</p>
-			</details>
-			<details class="correction-note">
-				<summary class="cn-summary">
-					<span class="cn-title">{reviewCopy.wordingTitle}</span>
-					<span class="cn-chevron" aria-hidden="true">
-						<svg width="12" height="12" viewBox="0 0 16 16" focusable="false">
-							<path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
-						</svg>
-					</span>
-				</summary>
-				<p class="cn-body">{reviewCopy.wordingBody} <a class="cn-link" href="/corrections">{reviewCopy.changelogLink}</a>.</p>
+				<div class="cn-body">
+					{#each corrections as corr (corr.title)}
+						<section class="cn-entry">
+							<h3 class="cn-entry-title">{corr.title}</h3>
+							<p class="cn-entry-body">{corr.body}{#if corr.changelogLink} <a class="cn-link" href="/corrections">{corr.changelogLink}</a>.{/if}</p>
+						</section>
+					{/each}
+				</div>
 			</details>
 			<div class="evidence-key" role="note" aria-label={tf('media.fiscal.key.title')}>
 				<div class="ek-title">{tf('media.fiscal.key.title')}</div>
@@ -1330,6 +1330,24 @@
 		font-size: 13.5px;
 		line-height: 1.58;
 		color: var(--text-secondary);
+	}
+	.cn-entry + .cn-entry {
+		margin-top: 12px;
+		padding-top: 12px;
+		border-top: 1px solid var(--border-subtle);
+	}
+	.cn-entry-title {
+		margin: 0 0 6px;
+		font-family: var(--font-mono);
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		color: var(--text-primary);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-align: start;
+	}
+	.cn-entry-body {
+		margin: 0;
 	}
 	.cn-link {
 		color: var(--accent);
