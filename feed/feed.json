@@ -3,6 +3,65 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:al-jazeera:8918571b6cc6fd66",
+      "outlet": "Al Jazeera",
+      "outletId": "al-jazeera",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "published": "2026-12-17T22:40:03Z",
+      "lang": "en"
+    },
+    {
+      "id": "feed:kapitalis:ae285bece87bc2d5",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Trois dealers arrêtés à Monastir",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/trois-dealers-arretes-a-monastir/",
+      "published": "2026-12-17T22:29:42Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:c3c48fa9630e47b5",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "JCC | Nouvelle date pour la projection du film « Couscousland »",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/jcc-nouvelle-date-pour-la-projection-du-film-couscousland/",
+      "published": "2026-12-17T22:01:35Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:france24:09c6b98d9c63216b",
+      "outlet": "France 24",
+      "outletId": "france24",
+      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+      "link": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+      "published": "2026-12-17T21:24:19Z",
+      "lang": "en",
+      "author": "Georja CALVIN-SMITH"
+    },
+    {
+      "id": "feed:kapitalis:49ede50a214d190e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "L’Ambassade de France en Tunisie rend hommage à Serge Moati",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/lambassade-de-france-en-tunisie-rend-hommage-a-serge-moati/",
+      "published": "2026-12-17T21:23:36Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:25d6cf847beda9aa",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Foire du livre scientifique à la Cité des sciences de Tunis",
+      "link": "https://kapitalis.com/tunisie/2026/12/17/foire-du-livre-scientifique-a-la-cite-des-sciences-de-tunis/",
+      "published": "2026-12-17T20:49:42Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:b1c5931c02e7f74d",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11939,66 +11998,6 @@
       "published": "2026-11-26T18:55:47Z",
       "lang": "fr",
       "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:9fab97e7e4a78596",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Météo | Des pluies annoncées dans plusieurs régions cette nuit",
-      "link": "https://kapitalis.com/tunisie/2026/11/26/meteo-des-pluies-annoncees-dans-plusieurs-regions-cette-nuit/",
-      "published": "2026-11-26T18:30:10Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:african-manager:6b327937256dc8a1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "SFBT fait du surplace et Unimed porté par un courant acheteur",
-      "link": "https://africanmanager.com/597705-2/",
-      "published": "2026-11-26T17:09:30Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6c04a8c7b53b526c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sécurité routière : Trois projets innovants récompensés",
-      "link": "https://africanmanager.com/securite-routiere-trois-projets-innovants-recompenses/",
-      "published": "2026-11-26T16:52:40Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:84127f022b674a1b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Octobre 2026 : Des conditions thermiques plus chaudes que les normales et un déficit pluviométrique marqué",
-      "link": "https://africanmanager.com/octobre-2026-des-conditions-thermiques-plus-chaudes-que-les-normales-et-un-deficit-pluviometrique-marque/",
-      "published": "2026-11-26T16:49:51Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7e03a099be66df26",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie prévoit 1200 MW de nouvelles capacités pour sécuriser l’approvisionnement en électricité",
-      "link": "https://africanmanager.com/la-tunisie-prevoit-1200-mw-de-nouvelles-capacites-pour-securiser-lapprovisionnement-en-electricite/",
-      "published": "2026-11-26T16:49:37Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b1950f40bc867184",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Siliana : Les barrages et les puits profonds assurent l’irrigation de 12 mille hectares",
-      "link": "https://africanmanager.com/siliana-les-barrages-et-les-puits-profonds-assurent-lirrigation-de-12-mille-hectares/",
-      "published": "2026-11-26T16:47:13Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
