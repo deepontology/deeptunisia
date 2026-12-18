@@ -3,6 +3,96 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:d2875536a2d69699",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Mehrez Boussayene nommé président de la Commission légale de l’Acno",
+      "link": "https://kapitalis.com/tunisie/2026/12/18/mehrez-boussayene-nomme-president-de-la-commission-legale-de-lacno/",
+      "published": "2026-12-18T20:11:24Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:1915e89324fd63f1",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Affaire Hamza Belloumi et Insaf Boughdiri | Verdict de la Cour d’appel",
+      "link": "https://kapitalis.com/tunisie/2026/12/18/affaire-hamza-belloumi-et-insaf-boughdiri-verdict-de-la-cour-dappel/",
+      "published": "2026-12-18T19:15:38Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:18c309172f94005e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie Société ARAB Invest: Vers un nouvel élan de la coopération bilatérale",
+      "link": "https://africanmanager.com/tunisie-societe-arab-invest-vers-un-nouvel-elan-de-la-cooperation-bilaterale/",
+      "published": "2026-12-18T18:50:10Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b98785003952a873",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le CNOPT lance « Apothicare », pour faciliter l’accès aux services pharmaceutiques",
+      "link": "https://africanmanager.com/le-cnopt-lance-apothicare-pour-faciliter-lacces-aux-services-pharmaceutiques/",
+      "published": "2026-12-18T18:49:51Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b2df2341073390be",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le Tunindex clôture la semaine boursière sur une note baissière",
+      "link": "https://africanmanager.com/le-tunindex-cloture-la-semaine-boursiere-sur-une-note-baissiere/",
+      "published": "2026-12-18T18:46:53Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a8b3e883125df5a0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Moncef Mzabi transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE",
+      "link": "https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/",
+      "published": "2026-12-18T18:43:50Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:0cce0fbba58fe7fa",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo | Ciel partiellement voilé et baisse des températures pour cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/18/meteo-ciel-partiellement-voile-et-baisse-des-temperatures-pour-cette-nuit/",
+      "published": "2026-12-18T18:35:36Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:fa0cb357c95b2484",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le complexe culturel de Kairouan offrira un espace à 20 000 élèves.",
+      "link": "https://africanmanager.com/le-complexe-culturel-de-kairouan-offrira-un-espace-a-20-000-eleves/",
+      "published": "2026-12-18T16:23:00Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:ee8419029425fa21",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "49 MDT pour un projet d’infrastructure hydrique dans les oasis du sud",
+      "link": "https://africanmanager.com/49-mdt-pour-un-projet-dinfrastructure-hydrique-dans-les-oasis-du-sud/",
+      "published": "2026-12-18T15:28:57Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
       "id": "feed:african-manager:c931c16482dc4149",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -31,6 +121,16 @@
       "published": "2026-12-18T13:53:05Z",
       "lang": "fr",
       "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:1ad35ef97d96ebe3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’e-tourisme, voie passante vers un climat d’affaires incitatif !",
+      "link": "https://africanmanager.com/le-tourisme-voie-passante-vers-un-climat-daffaires-incitatif/",
+      "published": "2026-12-18T13:38:00Z",
+      "lang": "fr",
+      "author": "African Manager"
     },
     {
       "id": "feed:african-manager:29a9c2265a901a94",
@@ -11898,106 +11998,6 @@
       "published": "2026-11-27T11:11:33Z",
       "lang": "fr",
       "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:502fa02b53880200",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Les œuvres «tunisiennes» de Roubtzoff bientôt exposées à Cannes",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/les-oeuvres-tunisiennes-de-roubtzoff-bientot-exposees-a-cannes/",
-      "published": "2026-11-27T10:45:58Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:3d4eff0026b187b0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Participation de Chambre de Commerce et d’Industrie Tuniso Française au Business Booster Forum, le 17 décembre à Paris",
-      "link": "https://africanmanager.com/participation-de-chambre-de-commerce-et-dindustrie-tuniso-francaise-au-business-booster-forum-le-17-decembre-a-paris/",
-      "published": "2026-11-27T10:27:31Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:b5486e19e385a588",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "La crise de la Cnam menace la continuité d’approvisionnement en médicaments",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/la-crise-de-la-cnam-menace-la-continuite-dapprovisionnement-en-medicaments/",
-      "published": "2026-11-27T10:17:25Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:a16f80c605b1935e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sonelgaz International exporte des équipements en Côte d’Ivoire",
-      "link": "https://africanmanager.com/sonelgaz-international-exporte-des-equipements-en-cote-divoire/",
-      "published": "2026-11-27T10:16:35Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:a7bb32a3f95861d4",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Maroc: Le déficit budgétaire ramené à 46,7 milliards de dirhams",
-      "link": "https://africanmanager.com/maroc-le-deficit-budgetaire-ramene-a-467-milliards-de-dirhams/",
-      "published": "2026-11-27T10:07:12Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:20bf7df4fee285d6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "CNFCPP/RNE : Renforcement de la coopération dans le domaine de la formation continue",
-      "link": "https://africanmanager.com/cnfcpp-rne-renforcement-de-la-cooperation-dans-le-domaine-de-la-formation-continue/",
-      "published": "2026-11-27T10:01:42Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ba014a2ce1b076ff",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-Suisse : signature d’un avenant au programme « Takween » dédié à la formation professionnelle",
-      "link": "https://africanmanager.com/tunisie-suisse-signature-dun-avenant-au-programme-takween-dedie-a-la-formation-professionnelle/",
-      "published": "2026-11-27T09:55:50Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:837f3b28f11d37a9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Economie bleue: Vers la décarbonation des activités maritimes et de pêche",
-      "link": "https://africanmanager.com/economie-bleue-vers-la-decarbonation-des-activites-maritimes-et-de-peche/",
-      "published": "2026-11-27T09:53:07Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0e21643ac880ef4e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Lacement d’une nouvelle plateforme pour promouvoir le tourisme rural",
-      "link": "https://africanmanager.com/lacement-dune-nouvelle-plateforme-pour-promouvoir-le-tourisme-rural/",
-      "published": "2026-11-27T09:47:23Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:f9424b34d113e063",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie pour une réforme de l’architecture financière internationale et une révision des critères d’évaluation de la dette",
-      "link": "https://africanmanager.com/la-tunisie-pour-une-reforme-de-larchitecture-financiere-internationale-et-une-revision-des-criteres-devaluation-de-la-dette/",
-      "published": "2026-11-27T09:34:42Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
