@@ -3,6 +3,36 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:daa31d9d1abd349e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Pays-Bas | Tunisie : Des produits emblématiques, des savoir-faire à partager",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/pays-bas-tunisie-des-produits-emblematiques-des-savoir-faire-a-partager/",
+      "published": "2026-12-18T23:13:38Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:5d1c0037a2be5ceb",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Vaste campagne sécuritaire à Soliman | 26 individus arrêtés",
+      "link": "https://kapitalis.com/tunisie/2026/12/18/vaste-campagne-securitaire-a-soliman-26-individus-arretes/",
+      "published": "2026-12-18T22:12:34Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:e2e29c8439f83139",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Affaire de fraude immobilière | L’Ordre des avocats apporte une mise au point ferme",
+      "link": "https://kapitalis.com/tunisie/2026/12/18/affaire-de-fraude-immobiliere-lordre-des-avocats-apporte-une-mise-au-point-ferme/",
+      "published": "2026-12-18T21:49:26Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:d2875536a2d69699",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11968,36 +11998,6 @@
       "published": "2026-11-27T11:46:43Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f0588faa0608d163",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Nouvelles découvertes aux ports puniques de Carthage",
-      "link": "https://africanmanager.com/nouvelles-decouvertes-aux-ports-puniques-de-carthage/",
-      "published": "2026-11-27T11:21:04Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7be87b7ef913a088",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’IA sera la plus grande opportunité économique pour la Tunisie, selon un expert",
-      "link": "https://africanmanager.com/lia-sera-la-plus-grande-opportunite-economique-pour-la-tunisie-selon-un-expert/",
-      "published": "2026-11-27T11:20:56Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:kapitalis:b9611b405fb121f6",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Appel à candidature pour le concours international de scénario «Écrire pour l’écran»",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/appel-a-candidature-pour-le-concours-international-de-scenario-ecrire-pour-lecran/",
-      "published": "2026-11-27T11:11:33Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
     }
   ]
 }
