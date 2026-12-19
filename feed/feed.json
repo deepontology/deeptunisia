@@ -3,6 +3,46 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:0fd7467a5d926b74",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Ksar Hellal | Arrestation d’un dealer et d’un individu visé par 10 avis de recherche",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/ksar-hellal-arrestation-dun-dealer-et-dun-individu-vise-par-10-avis-de-recherche/",
+      "published": "2026-12-19T22:56:39Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:2a6b7edb3a616cf4",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La Manouba | La campagne de stérilisation et de vaccination des chiens errants se poursuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/la-manouba-la-campagne-de-sterilisation-et-de-vaccination-des-chiens-errants-se-poursuit/",
+      "published": "2026-12-19T22:32:27Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:e3b5fe056aec1192",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "L’Académie des talents méditerranéens lance un appel à candidatures pour sa 4e édition",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/lacademie-des-talents-mediterraneens-lance-un-appel-a-candidatures-pour-sa-4e-edition/",
+      "published": "2026-12-19T22:07:36Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:46831c0df2c6a321",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Hammam-Lif | Un tiktokeur arrêté pour revente présumée de stupéfiants",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/hammam-lif-un-tiktokeur-arrete-pour-revente-presumee-de-stupefiants/",
+      "published": "2026-12-19T21:11:52Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:36430ccc65567dee",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11958,46 +11998,6 @@
       "published": "2026-11-27T22:12:29Z",
       "lang": "fr",
       "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:9bfcd114faa45347",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Deux mandats de dépôt émis dans l’affaire de l’agression d’Arbi Mezni",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/deux-mandats-de-depot-emis-dans-laffaire-de-lagression-darbi-mezni/",
-      "published": "2026-11-27T20:34:40Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:692c6cc50b6c1a81",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunis | Annulation du concert de Chimène Badi au Théâtre de l’Opéra sur fond d’appels au boycott",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/tunis-annulation-du-concert-de-chimene-badi-au-theatre-de-lopera-sur-fond-dappels-au-boycott/",
-      "published": "2026-11-27T20:09:36Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:african-manager:2030a518d0efd4e0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le Tunindex a inscrit une progression notable de 4%, à 20 005,39 points",
-      "link": "https://africanmanager.com/le-tunindex-a-inscrit-une-progression-notable-de-4-a-20-00539-points/",
-      "published": "2026-11-27T20:02:53Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:843b98b34c2bc6bd",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "TLF- Tuninvest Sicar : Pas de cession",
-      "link": "https://africanmanager.com/tlf-tuninvest-sicar-pas-de-cession/",
-      "published": "2026-11-27T19:58:21Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
