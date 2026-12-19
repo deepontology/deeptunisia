@@ -1559,25 +1559,50 @@ console.log('\n  ── chronicle events lane ──');
 	/*
 	 * Clusters: clicking a badge opens its list; "Zoom in" fits the camera and
 	 * splits the cluster, which is the progressive-disclosure path from the
-	 * overview to individual events.
+	 * overview to individual events. Check every badge, not only the last one:
+	 * a badge's drawn centre can sit within a pixel of another mark's anchor or
+	 * at the plot edge, where an anchor-distance picker used to select the wrong
+	 * item or miss the badge entirely.
 	 */
-	const clusterAt = (await page.evaluate(`(() => {
-		const rects = Array.from(document.querySelectorAll('.chronicle .ev-cluster'));
-		if (!rects.length) return null;
-		const r = rects[rects.length - 1].getBoundingClientRect();
-		return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
-	})()`)) as { x: number; y: number } | null;
-	if (clusterAt) {
-		await page.mouse.click(clusterAt.x, clusterAt.y);
+	const clusterBadges = (await page.evaluate(`(() => {
+		return Array.from(document.querySelectorAll('.chronicle .ev-mark'))
+			.map((g) => {
+				const rect = g.querySelector('.ev-cluster');
+				if (!rect) return null;
+				const r = rect.getBoundingClientRect();
+				return {
+					x: r.left + r.width / 2,
+					y: r.top + r.height / 2,
+					count: Number(g.querySelector('.ev-cluster-count')?.textContent ?? 0)
+				};
+			})
+			.filter(Boolean);
+	})()`)) as { x: number; y: number; count: number }[];
+	for (const badge of clusterBadges) {
+		await page.mouse.click(badge.x, badge.y);
 		await page.waitForTimeout(400);
-		ok('clicking a cluster opens its event list', (await page.locator('.ev-pop-row').count()) > 1, `${await page.locator('.ev-pop-row').count()} rows`);
+		const rows = await page.locator('.ev-pop-row').count();
+		ok(
+			`clicking the ${badge.count}-event cluster opens its event list`,
+			rows === badge.count,
+			`${rows} rows of ${badge.count}`
+		);
+		if (rows > 0) {
+			await page.locator('.ev-pop-x').click();
+			await page.waitForTimeout(150);
+		}
+	}
+	const zoomBadge = clusterBadges[clusterBadges.length - 1];
+	if (zoomBadge) {
+		await page.mouse.click(zoomBadge.x, zoomBadge.y);
+		await page.waitForTimeout(400);
 		const clustersBefore = await page.locator('.ev-cluster').count();
 		await page.getByRole('button', { name: 'Zoom in' }).click();
 		await page.waitForTimeout(700);
 		const clustersZoomed = await page.locator('.ev-cluster').count();
 		ok(
 			'zoom-to-drill splits the cluster',
-			clustersZoomed !== clustersBefore || (await page.locator('.ev-cluster-count').first().innerText()) !== '',
+			clustersZoomed !== clustersBefore,
 			`${clustersBefore} -> ${clustersZoomed} clusters`
 		);
 		await page.getByRole('button', { name: /full range|toute la période|المدى/i }).click();

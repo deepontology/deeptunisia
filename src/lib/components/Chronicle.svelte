@@ -36,6 +36,7 @@
 	} from '$lib/model';
 	import { buildGroups, visiblePositions, type ChronRow } from '$lib/chronicle/rows';
 	import { buildEventLinks } from '$lib/chronicle/links';
+	import { CLUSTER_PX, clusterWidth, clusterX, markX, pickLane } from '$lib/chronicle/lane';
 	import {
 		YEAR_MS,
 		axisTicks as ticksFor,
@@ -361,8 +362,6 @@
 	const POINT_MID = PAD_T + 24;
 	/** Long-duration track centre, below the points so bars never occlude them. */
 	const SPAN_MID = PAD_T + LANE_H - 12;
-	/** Anchors closer than this on screen collapse into one cluster badge. */
-	const CLUSTER_PX = 14;
 	/** A rendered mark narrower than this is a point, not a span. */
 	const DOT_PX = 7;
 
@@ -515,9 +514,10 @@
 	/**
 	 * One owner for pointer picking. Marks are `pointer-events: none`, so the
 	 * lane background is the only pointer target and nothing can steal a click:
-	 * a distance rule decides what the reader meant. Span bars score zero
-	 * anywhere along their own track; points and clusters score by screen
-	 * distance; empty space clears. Keyboard focus/Enter stays per mark.
+	 * a press inside a cluster badge opens its list, and otherwise a distance
+	 * rule over the drawn positions decides what the reader meant. Span bars
+	 * score zero anywhere along their own track; points and clusters score by
+	 * screen distance; empty space clears. Keyboard focus/Enter stays per mark.
 	 */
 	const PICK_R = 24;
 
@@ -528,27 +528,7 @@
 		// Convert to SVG-local y: the lane rect starts at LANE_TOP, while the
 		// track constants (POINT_MID/SPAN_MID) are measured from the SVG origin.
 		const py = clientY - r.top + LANE_TOP;
-		let best: LaneItem | null = null;
-		let bestD = Infinity;
-		for (const it of laneItems) {
-			if (it.kind === 'span') {
-				// In its own thin band and within its body: exact hit.
-				if (py >= SPAN_MID - 7 && py <= SPAN_MID + 7 && px >= it.x0 - 4 && px <= it.x1 + 4) return it;
-				const cx = Math.max(it.x0, Math.min(px, it.x1));
-				const d = Math.hypot(px - cx, py - SPAN_MID);
-				if (d < bestD) {
-					bestD = d;
-					best = it;
-				}
-			} else {
-				const d = Math.hypot(px - it.x, py - POINT_MID);
-				if (d < bestD) {
-					bestD = d;
-					best = it;
-				}
-			}
-		}
-		return bestD <= PICK_R ? best : null;
+		return pickLane(laneItems, px, py, plotW, POINT_MID, SPAN_MID, PICK_R);
 	}
 
 	function onLaneClick(e: MouseEvent) {
@@ -1046,7 +1026,7 @@
 					{#if it.kind === 'mark'}
 						{@const e = it.event}
 						{@const isSel = eventSelected?.id === e.id}
-						{@const mx = Math.max(6, Math.min(plotW - 6, it.x))}
+						{@const mx = markX(it.x, plotW)}
 						{@const w = Math.max(0, x(e.interval.endLatest ?? e.interval.endEarliest ?? e.interval.startEarliest) - it.x)}
 						<g
 							class="ev-mark"
@@ -1107,8 +1087,8 @@
 						</g>
 					{:else if it.kind === 'cluster'}
 						{@const membersSel = it.members.some((m) => m.id === eventSelected?.id)}
-						{@const w = Math.max(18, Math.min(36, 14 + String(it.members.length).length * 7))}
-						{@const cx = Math.max(w / 2 + 6, Math.min(plotW - w / 2 - 8, it.x))}
+						{@const w = clusterWidth(it.members.length)}
+						{@const cx = clusterX(it.x, it.members.length, plotW)}
 						<g
 							class="ev-mark"
 							data-cluster
