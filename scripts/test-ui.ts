@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { BASIS_ORDER, BASIS_COLOR, BASIS_OPACITY, DASH, LAYERS, REL_KIND } from '../src/lib/model.ts';
 import { translate } from '../src/lib/i18n.ts';
 import { studyShareMessage } from '../src/lib/share.ts';
+import { CLUSTER_PX, clusterWidth, clusterX, markX, pickLane } from '../src/lib/chronicle/lane.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const NETWORK = readFileSync(join(HERE, '..', 'src', 'lib', 'components', 'NetworkView.svelte'), 'utf8');
@@ -307,11 +308,46 @@ ok(
 // v2 #2: clusters. Dense anchors collapse; ruptures and long spans are exempt.
 ok(
 	'dense anchors collapse into counted clusters',
-	CHRONICLE.includes('const CLUSTER_PX =') &&
+	CHRONICLE.includes("from '$lib/chronicle/lane'") &&
+		CHRONICLE.includes('CLUSTER_PX') &&
 		CHRONICLE.includes("kind: 'cluster'") &&
 		CHRONICLE.includes('laneItems') &&
 		CHRONICLE.includes('ev-cluster-count')
 );
+{
+	const pointMid = 54;
+	const spanMid = 90;
+	const plotW = 1321;
+	const pickR = 24;
+	const mark = { kind: 'mark' as const, x: 1080.3 };
+	const cluster = { kind: 'cluster' as const, x: 1080.93, members: new Array(4).fill(null) };
+	ok(
+		'a click inside a cluster badge opens the cluster even when a mark anchor is closer',
+		pickLane([mark, cluster], 1080, pointMid, plotW, pointMid, spanMid, pickR) === cluster,
+		`badge centre ${clusterX(cluster.x, 4, plotW).toFixed(2)}, mark at ${mark.x}`
+	);
+	const edgeCluster = { kind: 'cluster' as const, x: 1307.1, members: new Array(202).fill(null) };
+	const edgeMark = { kind: 'mark' as const, x: 1306.2 };
+	ok(
+		'an edge-clamped cluster badge is clickable at its drawn centre',
+		pickLane([edgeMark, edgeCluster], 1295, pointMid, plotW, pointMid, spanMid, pickR) === edgeCluster &&
+			clusterX(edgeCluster.x, 202, plotW) === 1295.5 &&
+			clusterWidth(202) === 35,
+		`raw ${edgeCluster.x}, drawn ${clusterX(edgeCluster.x, 202, plotW)}`
+	);
+	const span = { kind: 'span' as const, x0: 200, x1: 600 };
+	const point = { kind: 'mark' as const, x: 300 };
+	ok(
+		'a point over a long span still selects the point',
+		pickLane([span, point], 300, pointMid, plotW, pointMid, spanMid, pickR) === point,
+		`point at ${markX(point.x, plotW)}`
+	);
+	ok(
+		'empty lane space clears the selection',
+		pickLane([span, point], 100, pointMid, plotW, pointMid, spanMid, pickR) === null
+	);
+	ok('clusters collapse within the shared pixel threshold', CLUSTER_PX === 14);
+}
 ok(
 	'ruptures and long spans are outside the clustering rule',
 	CHRONICLE.includes('if (e.rupture)') && CHRONICLE.includes('if (isLongSpan(e))')
