@@ -32,12 +32,15 @@ const MB = 1024 * 1024;
  * Caps raised to 18 MB and 12.5 MB on purpose, in the same change.
  * Raised again 2026-12-17 for the 17 December sweep: 71 sources took the
  * fetched source excerpts to 0.887 MB. Cap raised to 0.95 MB on purpose.
+ * Raised again 2026-12-19 for the combined 18-19 December sweep: 87 sources
+ * and 10 events took fetched source excerpts past 0.95 MB and fetched record
+ * text past 2.25 MB. Caps raised to 1.05 MB and 2.4 MB on purpose.
  */
 const CAPS = {
 	'dataset (published)': 18,
 	'timelines (published)': 3.5,
-	'source excerpts (fetched)': 0.95,
-	'record text (fetched)': 2.25,
+	'source excerpts (fetched)': 1.05,
+	'record text (fetched)': 2.4,
 	'dataset (generated)': 12.5,
 	'search index': 1,
 	'static tree': 43
