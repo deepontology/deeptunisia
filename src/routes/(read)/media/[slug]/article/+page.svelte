@@ -21,7 +21,7 @@
 	 */
 	const articleLd = $derived({
 		'@context': 'https://schema.org',
-		'@type': 'Article',
+		'@type': 'NewsArticle',
 		headline: investigation.meta.title.en,
 		description: investigation.meta.subtitle.en,
 		datePublished: investigation.meta.published,
@@ -45,7 +45,10 @@
 </svelte:head>
 
 {#if investigation.slug === 'the-fiscal-machine'}
-	<FiscalMachineExperience {investigation} />
+	<FiscalMachineExperience
+		{investigation}
+		pageUrl={`https://deeptunisia.org/media/${investigation.slug}/article`}
+	/>
 {:else}
 	<ArticleLayout {investigation} />
 {/if}

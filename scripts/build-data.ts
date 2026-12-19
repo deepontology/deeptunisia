@@ -4283,10 +4283,17 @@ if (!FIXTURE_MODE) {
 		'/media/bot-farm/article',
 		'/media/chemical-century',
 		'/media/chemical-century/article',
+		'/media/the-fiscal-machine',
 		'/research/citizen-budget',
 		'/research/police',
 		'/research/police/participate',
-		'/research/democracy'
+		'/research/democracy',
+		/* Papers and policy reports, served as PDFs from static/. */
+		'/deeptunisia-release-paper-v1.0.0.pdf',
+		'/deeptunisia-release-paper-v1.0.pdf',
+		'/media/the-fiscal-machine/PAPER_EN.pdf',
+		'/media/the-fiscal-machine/PAPER_FR.pdf',
+		'/media/the-fiscal-machine/PAPER_AR.pdf'
 	];
 	// The day the data last changed, not the day the build ran: the sitemap then
 	// moves only when the dataset does, so a rebuild cannot dirty it.

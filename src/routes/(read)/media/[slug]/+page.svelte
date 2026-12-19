@@ -36,11 +36,32 @@
 
 	/** The bundle stores ISO dates; the rest of the site shows them in the reader's locale. */
 	const when = (iso: string) => (iso ? formatDate(new Date(iso).getTime()) : '');
+
+	/* Pinned to the English fields, matching the article route, so SSR and a
+	   locale-switched client render the same JSON-LD. */
+	const fiscalLd = $derived(
+		JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'NewsArticle',
+			headline: meta.title.en,
+			description: meta.subtitle.en,
+			datePublished: meta.published,
+			inLanguage: 'en',
+			author: { '@type': 'Organization', name: 'DeepTunisia' },
+			publisher: { '@type': 'Organization', name: 'DeepTunisia' },
+			mainEntityOfPage: 'https://deeptunisia.org/media/the-fiscal-machine',
+			image: 'https://deeptunisia.org/og/fiscal-machine-square.png',
+			keywords: (meta.tags ?? []).join(', ')
+		}).replace(/</g, '\\u003c')
+	);
 </script>
 
 <svelte:head>
 	<title>{localized(meta.title)} · Media · DeepTunisia</title>
 	<meta name="description" content={localized(meta.subtitle)} />
+	{#if meta.slug === 'the-fiscal-machine'}
+		{@html `<script type="application/ld+json">${fiscalLd}</script>`}
+	{/if}
 </svelte:head>
 
 {#if meta.slug === 'the-fiscal-machine'}
