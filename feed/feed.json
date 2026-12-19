@@ -3,6 +3,36 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:36430ccc65567dee",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "JCC 2026 | Sama de Rabab Khamis remporte le Prix Lina Ben Mhenni des droits humains",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/jcc-2026-sama-de-rabab-khamis-remporte-le-prix-lina-ben-mhenni-des-droits-humains/",
+      "published": "2026-12-19T19:26:33Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:614f56ccc21a5a89",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo en Tunisie | Les prévisions pour cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/meteo-en-tunisie-les-previsions-pour-cette-nuit-8/",
+      "published": "2026-12-19T17:33:51Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:654572b65a2073fb",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La FTAV engagée dans la transformation digitale du tourisme tunisien",
+      "link": "https://kapitalis.com/tunisie/2026/12/19/la-ftav-engagee-dans-la-transformation-digitale-du-tourisme-tunisien/",
+      "published": "2026-12-19T16:53:27Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:300e0501fc2f5953",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11968,36 +11998,6 @@
       "published": "2026-11-27T19:58:21Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:8fe35cc9d3858e9e",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Hommage au Pr. Ridha Ben Mrad | Un parcours d’excellence au service de la science et de l’innovation",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/hommage-au-pr-ridha-ben-mrad-un-parcours-dexcellence-au-service-de-la-science-et-de-linnovation/",
-      "published": "2026-11-27T19:47:15Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:8bd55d02717b4b22",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Météo en Tunisie | Pluies orageuses et vents forts attendus cette nuit",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/meteo-en-tunisie-pluies-orageuses-et-vents-forts-attendus-cette-nuit/",
-      "published": "2026-11-27T18:57:58Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:nawaat:924e217ed2428609",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "ثلاثون وفاة مؤكدة في السجن بسبب الحر، حوار مع شادي الطريفي",
-      "link": "https://nawaat.org/2026/11/27/%d8%ab%d9%84%d8%a7%d8%ab%d9%88%d9%86-%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d8%a4%d9%83%d8%af%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%ac%d9%86-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d9%84%d8%ad%d8%b1%d8%8c-%d8%ad/",
-      "published": "2026-11-27T17:38:02Z",
-      "lang": "ar",
-      "author": "Najla Ben Salah"
     }
   ]
 }
