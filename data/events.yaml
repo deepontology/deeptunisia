@@ -15626,3 +15626,477 @@
     European Commission and the APII. The record is proposed as a separate event because a named Tunisian economic observatory issued a dated public warning across French and Arabic Tunisian outlets in the window about the trade impact of a concrete EU act; if editors judge a social-media warning outside the graph's event scope, it should be kept as a note attached to ev-eu-cbam-downstream-extension-2026-12-01. The OTE has no canonical institution record and is named in prose; institutions, actors and location are therefore empty. It is distinct from the Tunisian Energy Observatory and Tunisian Water Observatory, both also abbreviated OTE in canonical data. The record uses 2026-12-16, the warning date given by Webdo and the publication date of the TAP copy, noting that Assabah says the OTE posted \"recently\"; the date is equal to time.cutoff 2026-12-16 and needs no cutoff move. It is not a duplicate: no canonical event mentions CBAM, MACF or the OTE."
   falsifiable_by: The original OTE post, an OTE report or an OTE statement showing a different publication date, different content or no such warning; evidence that the warning was issued by another organisation or that the OTE disavowed it; a TAP correction or a second independent OTE document giving quantitative Tunisian exposure figures; or a change in the European provisional agreement's 417-product scope or 1 January 2028 application date that would alter the premise of the warning.
   subcategory: trade-policy
+- id: ev-eu-resolution-tunisia-press-freedom-2026-12-17
+  date: 2026-12-17
+  title_en: European Parliament adopts resolution condemning Tunisia press-freedom crackdown and demanding release of journalists and critics
+  title_fr: Le Parlement européen adopte une résolution condamnant la répression de la liberté de la presse en Tunisie et exigeant la libération de journalistes et de critiques
+  title_ar: البرلمان الأوروبي يعتمد قراراً يدين قمع حرية الصحافة وحرية التعبير في تونس ويطالب بالإفراج عن الصحفيين والمنتقدين
+  category: political
+  summary: >-
+    On Thursday 17 December 2026 the European Parliament adopted, in plenary, resolution P10_TA(2026)0443 (procedure 2026/3030(RSP); PE799.141) on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi, by 461 votes for, 17 against and 97 abstentions, according to the European Parliament's press release 20261210IPR49336 and official adopted text; RSF, Agence Europe, Business News and Kapitalis report the same date and tally. The text was debated on Wednesday 16 December and put to a roll-call vote on Thursday 17 December under the urgency procedure (Rules 150(5) and 136(4)); the EP Open Data records place the sitting in Strasbourg. It is a non-legislative resolution (RSP), one of three human rights resolutions adopted the same day.
+  
+    The adopted recitals state that Tunisia ranks 137th in the 2026 RSF World Press Freedom Index, a further decline compared with 2025; that lawyer and commentator Sonia Dahmani was arrested on 11 May 2024, conditionally released on 27 November 2025, had a conviction upheld on appeal on 13 April 2026 and received a further two-year sentence on 25 May 2026, with her detention severely affecting her health; that journalists Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi remain in detention on charges relating to expression, financial crime and terrorism; that the Tunisian authorities increasingly use judicial proceedings and multiple charges to intimidate and discredit independent journalists; and that lawyers, journalists, bloggers, political activists and trade unionists have been prosecuted or convicted over public statements perceived as critical of the authorities, often following government complaints and under provisions including Decree-Law 2022-54 and the
+    Telecommunications Code.
+  
+    Operative paragraph 1 calls for the immediate and unconditional release of Zied el-Heni, Mourad Zghidi, Borhen Bsaies, Mohamed Yousfi and Saadia Mosbah, and for all charges and convictions against them and against Sonia Dahmani and Sihem Bensedrine to be dropped; it urges the Tunisian authorities to drop all charges and overturn the convictions against all journalists, commentators and critics prosecuted for their legitimate reporting and exercise of free expression, "including Kamel Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi". Those last three names appear in paragraph 1 through an oral amendment moved in plenary by Mounir Satouri and adopted before the final vote, per the EP Open Data vote record and Business News; the adopted PDF carries the amended paragraph. The resolution then calls on the Tunisian authorities to repeal Decree-Law 2022-54 and Article 86 of the Telecommunications Code (paragraph 2); to cease judicial harassment and intimidation of journalists, NGOs, lawyers
+    and human rights defenders and guarantee media independence and pluralism (paragraph 3); expresses its unwavering solidarity with Tunisian independent journalists, media professionals, human rights defenders and civil-society organisations (paragraph 4); calls for full respect of the International Covenant on Civil and Political Rights, particularly freedom of opinion, expression and association, the right to peaceful assembly and workers' rights (paragraph 5); and underlines that respect for the rule of law, freedom of expression and association, judicial independence and human rights should be central to the EU-Tunisia Association Agreement, calling on the European External Action Service and Member State embassies to monitor trials and detention conditions and maintain contact with detainees' families and representatives (paragraph 6).
+  
+    The remaining operative paragraphs call for the EU and Member States to raise human rights concerns systematically in political dialogues with Tunisia (paragraph 7); underline the importance of cooperation with Tunisia, making human rights the basis of strengthened EU-Tunisia relations and recognising Tunisia's strategic importance (paragraph 8); urge the Commission to strengthen its human rights-based approach in EU-funded projects in Tunisia, including identifying, mitigating and redressing risks or violations (paragraph 9); and instruct the President to forward the resolution to the Council, the Commission, the VP/HR, the African Union, the Member States and the Tunisian Government and Parliament (paragraph 10). RSF welcomed the resolution as an "emergency resolution" and quoted director general Thibaut Bruttin saying the cases of Mourad Zeghidi, Borhen Bsaies, Zied El Heni and Mohamed Yousfi illustrate the systematic use of criminal law against journalism; CPJ welcomed it while
+    stating that the four journalists remained behind bars and that Sonia Dahmani continued to face judicial proceedings.
+  actors: []
+  institutions:
+    - european-union
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The resolution was adopted on 15 December 2026.
+      held_by: Eunews (17 December 2026)
+      source: eunews-ep-resolution-2026-12-17
+      assessment: The EP adopted text P10_TA(2026)0443, EP press release 20261210IPR49336 and EP Open Data vote record MTG-PL-2026-12-17-VOT-ITM-993593 all place adoption on Thursday 17 December 2026; the Eunews article is dated 17 December 2026 and its "today (15 December)" is an internal date error. Rejected.
+      status: rejected
+      resolved_by: European Parliament adopted text P10_TA(2026)0443 and press release 20261210IPR49336 (17 December 2026)
+      resolved_at: 2026-12-18
+  sources:
+    - ep-ta-10-2026-0443-2026-12-17
+    - ep-press-release-ipr49336-2026-12-17
+    - ep-vote-record-2026-3030-2026-12-17
+    - rsf-ep-resolution-2026-12-17
+    - cpj-ep-resolution-2026-12-17
+    - businessnews-ep-resolution-2026-12-17
+    - agence-europe-ep-resolution-2026-12-17
+    - kapitalis-ep-resolution-2026-12-18
+  basis: documented
+  attributed_to: European Parliament adopted text P10_TA(2026)0443 (17 December 2026) for the resolution title, recitals A-E, all ten operative paragraphs and the amended paragraph 1; European Parliament press release 20261210IPR49336 (17 December 2026) for adoption in plenary on Thursday, the 461-17-97 tally and the summary of the Tunisia resolution; European Parliament Open Data procedure 2026/3030 and vote activity MTG-PL-2026-12-17-VOT-ITM-993593 (17 December 2026) for the 16 December debate, 17 December vote, roll-call requests, Strasbourg meeting record and Mounir Satouri's oral amendment to paragraph 1; Business News (17 December 2026) for the oral amendment adding Kamel Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi; RSF (17 December 2026) for the four journalists' detention and Thibaut Bruttin's statement; CPJ (17 December 2026) for the four journalists remaining behind bars and Sonia Dahmani facing proceedings; Agence Europe bulletin 128793 (17 December 2026) for corroboration
+    of the tally and named persons; Kapitalis (18 December 2026) for the French summary and RSF reaction. Eunews (17 December 2026) is cited only in the dispute over the date.
+  reasoning: "Grade A because the event is the European Parliament's own adopted resolution, read in full as the official PDF P10_TA(2026)0443 (PE799.141) from the EP Open Data distribution service, together with EP press release 20261210IPR49336 and the EP Open Data procedure/vote records; all core facts (date, body, procedure, tally, title, recitals, operative demands, Association Agreement wording and the amended paragraph 1) come from EP institutional records. The 461-17-97 tally is stated in the EP press release and corroborated by Agence Europe, RSF, Business News and Kapitalis. The doceo HTML/PDF pages returned 403 or empty from this host, but the official distribution PDF and JSON-LD API records were read directly. This is a new event: no European Parliament resolution or statement on Tunisia appears in data/events.yaml (the only EP events are the CBAM and Industrial Accelerator Act trade files and the EU-Tunisia Joint Parliamentary Committee session of 5 November 2026); the 27
+    November 2025 EP resolution on Tunisia mentioned by CPJ is not in the graph. The four journalists named in the title, recital B and paragraph 1 all exist in data/people.yaml. Named MEPs (Mounir Satouri, Cecilia Strada, Ilaria Salis, Tineke Strik) and Commissioner Jessika Roswall have no canonical person records, and the journalists and critics are the subjects rather than the actors of the resolution, so actors is empty. Institutions lists european-union because the European Parliament has no separate institution record; etat-tunisien is the addressee in prose only. Location is empty because Strasbourg has no Tunisian place id, consistent with ev-eu-iaa-plenary-mandate-2026-12-17. The resolution is non-legislative and does not itself order release, sanctions or suspension of aid; the record states the adopted demands, not compliance. Coverage is selective in places: Kapitalis and RSF report only the four journalists and omit Saadia Mosbah, Sonia Dahmani, Sihem Bensedrine and the
+    three names added by the oral amendment; Business News reports the amendment; Agence Europe lists Mosbah, Dahmani and Bensedrine. These are omissions, not contradictions. Eunews misdates adoption to 15 December and is recorded in disputes."
+  falsifiable_by: An official European Parliament correction or different version of P10_TA(2026)0443 showing a different title, date, vote tally, operative paragraph 1 or list of named persons; plenary minutes or roll-call records for 17 December 2026 showing a different tally or that the Satouri oral amendment was not adopted; evidence that the resolution was adopted on another date or under another procedure; or a later official withdrawal or replacement of the text. Evidence that any named person was not in detention on 17 December 2026, or that a cited source misstated the resolution, would require revising the relevant attributed clause.
+  subcategory: parliamentary-resolution
+- id: ev-phosco-dfc-gasaat-funding-2026-12-18
+  date: 2026-12-18
+  title_en: US DFC agrees up to US$5m in reimbursable project development funding for PhosCo's Gasaat phosphate project
+  title_fr: La DFC américaine accorde jusqu'à 5 millions de dollars de financement remboursable pour le projet de phosphate Gasaat de PhosCo
+  category: economic
+  summary: >-
+    On Friday 18 December 2026 PhosCo Ltd (ASX: PHO; ACN 139 255 771; ABN 82 139 255 771; Melbourne) announced a Project Development Funding Agreement with the United States International Development Finance Corporation (DFC), an agency of the US government, for up to US$5 million in reimbursable project development funding for its Gasaat phosphate project in Tunisia. The filing says the facility will fund the Preliminary Feasibility Study (PFS), the Bankable Feasibility Study (BFS) and technical work. The project remains at scoping stage: no exploitation right has been granted and the 9 November 2026 study carries a +/-35% accuracy caveat.
+  
+    The announcement followed a trading halt. On Thursday 17 December 2026 PhosCo requested an immediate halt under ASX Listing Rule 17.1 pending an announcement on a "material strategic funding agreement"; ASX Supervision issued Trading Halt and Pause in Trading notices the same day, with the halt to last until the earlier of normal trading on Monday 21 December 2026 or release of the announcement. The halt request named neither Gasaat nor DFC nor an amount; African Manager's 18 December article itself flagged the link to Gasaat as a contextual deduction. The 18 December filing, released before the 21 December deadline, confirms that the pending strategic agreement was the DFC facility for Gasaat.
+  
+    Under the Appendix terms, DFC provides up to US$5,000,000 as reimbursable project development funds under section 9621(e) of the BUILD Act, based on documented costs, disbursed at PhosCo's election and upon agreed milestones, and repayable upon a Financing Event defined as sufficient financing to enable construction, operation or implementation of Gasaat. If the Financing Event occurs within five years, DFC can seek cash or equity reimbursement; at PhosCo's election it may issue shares or pay cash equal to their value, at the lower of A$0.12 per share and a 10% discount to the six-month VWAP (floor A$0.05). If the event occurs after five years but within ten, DFC can seek cash equal to the higher of the amount disbursed or the equity-reimbursement value at the fifth anniversary. The term is eight years from the effective date, terminable by PhosCo for convenience on 30 days' notice, and DFC holds a right (not an obligation) to participate in future Gasaat financing on terms
+    substantially comparable to or better than other investors during the term and five years thereafter, subject to ASX Listing Rules, the Corporations Act, FIRB approval and EBRD's existing rights. The facility is therefore not a grant or an equity investment: it is up to US$5 million of repayable development funding plus an optional future DFC financing right.
+  
+    The same filing lists PhosCo's other Gasaat funding as an EBRD near-term option to invest A$7.5 million, a A$1.4 million investment agreed with STUDI, and an additional US$1.5 million in US government funding aimed at mobilising US investment - the 30 October 2026 State Department grant to CrossBoundary Group, which PhosCo said was awarded to CrossBoundary and not to PhosCo (see ev-phosco-crossboundary-grant-2026-10-30). US Ambassador to Tunisia Bill Bazzi is quoted on secure critical-mineral supply chains, and PhosCo Managing Director Taz Aldaoud on the next studies; Executive Director Mehdi Ben Abdallah appears with the ambassador in a photo caption at the US Embassy in Tunis. None of the three has a canonical person record, so none is listed as an actor.
+  
+    The permit predates the funding. An arrêté of the Minister of Industry, Mines and Energy Fatma Thabet épouse Chiboub dated 20 February 2025, published in JORT n° 26 of 6 March 2025 at page 548, grants the phosphate research permit "GASAAT" to HIMILCO RESOURCES PTY LTD TUNISIAN BRANCH (unique identifier 1830249B) for an initial three years from publication over 28 elementary perimeters (11,200 ha, 112 km²) in Kasserine, Kef and Siliana governorates, with a minimum works programme of 35,070,000 TND. The 9 November 2026 updated scoping study says the permit is held 100% by Himilco Pty Ltd, a wholly owned subsidiary of PhosCo, and is an exclusive exploration licence with no mining (exploitation) rights; it reports after-tax NPV10 of US$732M, after-tax IRR of 52%, pre-production capital of US$198.8M (rounded to US$199M in African Manager), 1.4 Mtpa of concentrate over a 49-year life, a 166.6 Mt resource at 20.6% P2O5 and a total funding need of about US$220M, at +/-35% accuracy and
+    without Ore Reserves. Tera Finances (9 November 2026) and La Presse (18 December 2026) corroborate the 112 km², three-governorate permit and the scoping figures.
+  
+    The US Embassy in Tunis, as relayed by Webdo and Tunisie Numérique and repeated by African Manager, describes PhosCo as the first foreign private company to solely hold a phosphate exploration permit from the Ministry of Industry, Mines and Energy. The JORT arrêté grants the permit to the Tunisian branch of Himilco Resources Pty Ltd, not directly to PhosCo Ltd, and neither the ASX filing nor the scoping study states the "first" claim; the record attributes that characterisation to the US Embassy and does not adopt it as a verified graph fact. African Manager's first article places the project in "la région de Kassat", and PhosCo calls it northern or north-western Tunisia while its scoping study says central-western Tunisia; the JORT fixes the permit across Kasserine, Kef and Siliana governorates, the location used here.
+  actors: []
+  institutions:
+    - united-states
+  location:
+    - gov-kasserine
+    - gov-kef
+    - gov-siliana
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The US government, through DFC, has granted USD 5 million to PhosCo for feasibility and engineering studies.
+      held_by: African Manager (18 December 2026) and the general coverage framing; the US Embassy in Tunis as relayed by Webdo and Tunisie Numérique
+      source: am-phosphate-coup-de-pouce-2026-12-18
+      assessment: The ASX filing says "up to US$5 million in reimbursable project development funding", maximum based on documented costs, disbursed at PhosCo's election and upon agreed milestones, and repayable only upon a Financing Event; Webdo explicitly notes it is not a conventional grant and can be repaid in cash or shares within five years. The record adopts the up-to-US$5M reimbursable description, not a USD 5 million grant.
+      status: open
+    - claim: PhosCo is the first foreign private company to solely hold a phosphate exploration permit from Tunisia's Ministry of Industry, Mines and Energy.
+      held_by: US Embassy in Tunis, as relayed by Webdo (18 December 2026) and Tunisie Numérique (18 December 2026) and repeated by African Manager (18 December 2026)
+      source: webdo-phosco-dfc-2026-12-18
+      assessment: The tier-1 JORT n° 26 arrêté of 20 February 2025 (published 6 March 2025, p. 548) grants the GASAAT phosphate research permit to HIMILCO RESOURCES PTY LTD TUNISIAN BRANCH (unique identifier 1830249B), not to PhosCo Ltd directly; the 9 November 2026 scoping study says the permit is held 100% by Himilco Pty Ltd, a wholly owned subsidiary of PhosCo. Neither the JORT text nor the ASX filings state the "first foreign private company" ordinal, and it was not checked against the mining registry. Attributed to the US Embassy, not adopted as verified.
+      status: open
+    - claim: The Gasaat project is in the region of Kassat / northern or north-western Tunisia.
+      held_by: African Manager (18 December 2026) for 'région de Kassat'; PhosCo ASX announcements for 'northern Tunisia' and 'north-western Tunisia'; La Presse (17 December 2026) for both 'centre-ouest' and 'nord-ouest tunisien'
+      source: am-phosphate-coup-de-pouce-2026-12-18
+      assessment: JORT n° 26 places the GASAAT permit in Kasserine, Kef and Siliana governorates (Kasserine is central-west; Kef and Siliana are north-west), and the scoping study says the Northern Phosphate Basin in central-western Tunisia. "Kassat" is not a governorate or delegation name in the sources; the record uses gov-kasserine, gov-kef and gov-siliana and does not adopt "Kassat".
+      status: open
+  sources:
+    - jort-026-2025-gasaat-permit
+    - phosco-asx-dfc-funding-2026-12-18
+    - phosco-asx-trading-halt-2026-12-17
+    - phosco-asx-pause-trading-2026-12-17
+    - phosco-asx-gasaat-scoping-2026-11-09
+    - phosco-asx-us-govt-1-5m-2026-10-30
+    - am-phosphate-coup-de-pouce-2026-12-18
+    - am-phosphate-gasaat-halt-2026-12-18
+    - lapresse-phosco-dfc-2026-12-18
+    - lapresse-phosco-cotation-2026-12-17
+    - webdo-phosco-dfc-2026-12-18
+    - tunisienumerique-phosco-dfc-2026-12-18
+    - smallcaps-phosco-dfc-2026-12-18
+    - terafinances-phosco-scoping-2026-11-09
+  basis: documented
+  reasoning: |-
+    Grade A because the 18 December 2026 ASX announcement PDF, the 17 December trading halt and pause notices, the 9 November 2026 scoping study PDF and the 30 October 2026 ASX filing were read directly, and the permit is read from the tier-1 JORT n° 26 (6 March 2025) PDF. No DFC press release or transaction page was found on dfc.gov; its Active Projects database is current only to 30 September 2026. The US Embassy Tunis social-media statement was not retrieved directly, so its "first foreign private company" wording is taken as relayed by Webdo, Tunisie Numérique and African Manager. The 18 December filing's Appendix supplies the facility terms, satisfying the grade-A condition of a primary ASX record.
+    No canonical event mentions PhosCo, Gasaat, DFC, CrossBoundary, an October 2026 US phosphate award or the 2025 Gasaat permit. The existing canonical us-phosphate-critical-minerals-grant-2026 (8 August 2026) is the grant-call launch and explicitly not an award, so it is not duplicated here. Canonical source am-us-phosphate-2026-10-29 (tier 3, uncited) is not redefined; the 30 October ASX filing now gives the precursor a primary record in the separate event ev-phosco-crossboundary-grant-2026-10-30. The 17 December trading halt is folded into this 18 December event rather than made a second event: it was requested solely pending the same announcement, named neither Gasaat nor DFC, and its stated condition ended when the 18 December filing was released; a separate halt record would split one transaction into two turning points. The 30 October CrossBoundary grant is separately recorded because it is an earlier US State Department award with a different beneficiary and terms.
+    No company record is proposed for PhosCo: it has no canonical institution id, it is an Australian listed issuer rather than a Tunisian corporate record, and inventing an id is forbidden; PhosCo, Himilco, DFC, the Ministry, CrossBoundary and STUDI are named in prose. Actors is empty because Bill Bazzi, Taz Aldaoud and Mehdi Ben Abdallah have no canonical person records; institutions contains only united-states, since DFC is a US agency and no Ministry or company record exists. Location uses the three governorates named in the JORT permit; no coordinates are given. Subcategory mining-energy follows existing canonical cases (no foreign-investment subcategory exists). The 2025 permit grant is not split into a separate 2025 event; it is the licence context for this funding agreement and is cited directly from the tier-1 arrêté.
+  falsifiable_by: The signed DFC-Gasaat Project Development Funding Agreement, or a DFC press release or transaction page, would confirm or correct the facility amount, reimbursable character, repayment triggers, equity formula, term and future-financing right; a DFC or PhosCo statement that the funding is a grant, loan or equity investment on different terms, or that disbursement occurred on another date, would test the terms. The US Embassy Tunis post or a ministry record would confirm or refute the "first foreign private company" characterisation. JORT n° 26, the mining registry or a later JORT act would correct the permit holder, area, governorates, term or minimum works programme; evidence of an exploitation right, or that the permit is not held through Himilco, would refute the licence description. If the 18 December announcement were not the announcement referred to in the 17 December halt request, the folded chronology would be wrong.
+  subcategory: mining-energy
+  documents:
+    - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03176322-3A709316
+    - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175883-3A709243
+    - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175878-3A709241
+    - https://www.pist.tn/jort/2025/2025F/Jo0262025.pdf
+    - https://irp.cdn-website.com/4546c840/files/uploaded/261109_PHO_ASX_Gasaat_Scoping_Study_Delivers.pdf
+- id: ev-phosco-crossboundary-grant-2026-10-30
+  date: 2026-10-30
+  title_en: US State Department awards US$1.5m grant to CrossBoundary to mobilise investment for PhosCo's Gasaat project
+  title_fr: Le Département d'État américain octroie une subvention de 1,5 million de dollars à CrossBoundary pour mobiliser des investissements autour du projet Gasaat de PhosCo
+  category: economic
+  summary: |-
+    PhosCo Ltd (ASX: PHO) announced in an ASX filing dated Friday 30 October 2026 that the US Government had awarded a US$1.5 million grant to CrossBoundary Group to help secure US investment, commercial partnerships and technical expertise for PhosCo's Gasaat phosphate project in Tunisia, with the programme aiming to attract up to US$100 million of investment. The filing says the grant was awarded by the US Department of State, through its Bureau of Near Eastern Affairs and the US Embassy in Tunis, concluding the "Safeguarding U.S. Critical Minerals Supply Chains – Tunisia" Notice of Funding Opportunity (opportunity number DFOP0019505) first announced by PhosCo on 10 August 2026. The NOFO offered up to US$1,536,511 to a third-party applicant to mobilise US private capital towards Gasaat; CrossBoundary was selected.
+    PhosCo stated explicitly that the award was made to CrossBoundary, that PhosCo is not a party to the award and will not receive funds under it, and that the company's role is as the counterparty asset for the US investment and commercial engagement facilitated by the programme. It said no investment, financing or offtake agreement resulted, that any transaction would require due diligence, negotiation and approvals, and that the programme does not constitute a commitment by any party to invest, finance or purchase product. The two-year programme covers private capital mobilisation (investor outreach, data room, due diligence), supply-chain and commercial frameworks (including long-term offtake arrangements and alignment with US standards and equipment), and downstream by-product assessment.
+    The filing is dated 30 October 2026; African Manager had reported the US embassy announcement of the project on 29 October 2026 (canonical source am-us-phosphate-2026-10-29, already defined and not redefined here). The 9 November 2026 scoping study repeats the US$1.5 million US government programme targeting up to US$100 million, and La Presse (17 December) and Webdo (18 December) note that the grant went to CrossBoundary, not directly to PhosCo. The 18 December 2026 DFC announcement lists an "additional US$1.5M in U.S. Government funding aimed at mobilising US investment" alongside the new up-to-US$5M DFC facility.
+  actors: []
+  institutions:
+    - united-states
+  location:
+    - gov-kasserine
+    - gov-kef
+    - gov-siliana
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The US critical-minerals phosphate NOFO was announced on 10 August 2026.
+      held_by: PhosCo Ltd ASX announcement (30 October 2026)
+      source: phosco-asx-us-govt-1-5m-2026-10-30
+      assessment: Canonical event us-phosphate-critical-minerals-grant-2026 is dated 8 August 2026 from Kapitalis (9 August 2026) and African Manager (8 August 2026) reporting the launch; the filing says the NOFO process was announced on 10 August 2026. No grants.gov or embassy page was read; the one-to-two-day difference is kept open and not used to change the canonical event.
+      status: open
+  sources:
+    - phosco-asx-us-govt-1-5m-2026-10-30
+    - phosco-asx-dfc-funding-2026-12-18
+    - phosco-asx-gasaat-scoping-2026-11-09
+    - lapresse-phosco-cotation-2026-12-17
+    - lapresse-phosco-dfc-2026-12-18
+    - webdo-phosco-dfc-2026-12-18
+    - terafinances-phosco-scoping-2026-11-09
+  basis: documented
+  reasoning: |-
+    Grade A because the 30 October 2026 ASX announcement PDF was read directly, through a Futunn newsfile mirror of ASX filing 3A705423; the header and footer identify PhosCo's ASX announcement and its terms are corroborated by La Presse, Webdo, Tera Finances and PhosCo's later ASX filings. The event is new: canonical data has the 8 August 2026 grant-call launch us-phosphate-critical-minerals-grant-2026, which explicitly says it is not an award, and the uncited source am-us-phosphate-2026-10-29, but no event for the 30 October award. The 3 November 2026 daily outbox recorded the 29 October item only as a research-backlog note before the primary filing was retrieved.
+    No company or institution record exists for PhosCo, CrossBoundary, DFC or the Ministry, so they are named in prose and institutions lists only united-states. Location lists the three governorates of the Gasaat permit as the project area; the award itself was a US State Department grant to a private advisory group, not a Tunisian state act, and no Tunisian state signatory appears. The date is the ASX filing date, 30 October 2026; the earlier African Manager report of the embassy announcement is dated 29 October 2026 and the one-day difference is noted in the summary and file notes. The filing's statement that the NOFO was announced on 10 August 2026 differs from the canonical grant-call date of 8 August 2026; the discrepancy is left open and not used to change that record.
+  falsifiable_by: The State Department award record for NOFO DFOP0019505 (grants.gov, SAM.gov, USAspending or the US Embassy Tunis announcement) would confirm or correct the US$1.5 million amount, the recipient CrossBoundary, the two-year term and the target of up to US$100 million; a CrossBoundary statement or contract would confirm its role and the actual award value (the NOFO ceiling was US$1,536,511). Evidence that the award went to PhosCo directly, that PhosCo receives funds, or that an investment or offtake agreement resulted would refute the filing's statements. The exact announcement date (29 versus 30 October 2026) and the NOFO launch date (10 August per the filing versus 8 August in earlier press reports) would be settled by the embassy post and the NOFO listing.
+  subcategory: mining-energy
+  documents:
+    - https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261030/732_ASX-FTP-3A705423_en-us_0.PDF
+    - https://irp.cdn-website.com/4546c840/files/uploaded/261109_PHO_ASX_Gasaat_Scoping_Study_Delivers.pdf
+- id: ev-aouina-land-title-forgery-network-2026-12-16
+  date: 2026-12-16
+  title_en: Judicial police's economic and financial research unit dismantles an El Aouina land-title forgery network; investigating judge issues six detention warrants against 14 accused
+  title_fr: La sous-direction des recherches économiques et financières de la police judiciaire démantèle un réseau de falsification de titres fonciers à El Aouina ; le juge d'instruction émet six mandats de dépôt contre 14 mis en cause
+  title_ar: الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية تفكك شبكة لتدليس عقود ملكية عقارات بالعوينة وقاضي التحقيق يصدر ست بطاقات إيداع بالسجن في حق 14 متهما
+  category: legal
+  summary: >-
+    On Wednesday 16 December 2026 the Direction générale de la sûreté nationale (DGSN), in a communiqué relayed by Mosaique FM and other outlets, announced that agents of the sous-direction des recherches économiques et financières of the judicial police (الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية) had dismantled a network specialising in the falsification of real-estate property titles, headed by a lawyer, under an investigation authorised by the public prosecutor's office at the Tunis Court of First Instance (النيابة العمومية بالمحكمة الابتدائية بتونس). According to the communiqué as relayed, the lawyer allegedly drew up a gratuitous transfer deed (acte de cession à titre gratuit; كتب تنازل دون مقابل) for a 1.2-hectare plot behind the military barracks at El Aouina, transferring ownership to another person without the owner's knowledge and with no link between the owner and the beneficiary. The beneficiary allegedly sold parcels for about TND 2 million and,
+    before his death, ceded a total of 2,700 m² to another person currently held in the case, who in turn allegedly sold parcels worth TND 720,000. The investigations also pointed to links between those involved and a network of contacts including individuals suspected of belonging to the land-registry administration (administration de la propriété foncière; إدارة الملكية العقارية), municipalities and lawyers, allegedly used to access land titles of vacant successions and foreign-owned property to facilitate appropriation and resale.
+  
+    The judicial follow-up is reported by Mosaique FM and repeated by Webmanagercenter and Tuniscope. On 7 December 2026 the public prosecutor's office at the Tunis Court of First Instance ordered the garde à vue of three people for ten days: the lawyer, a municipal employee and the beneficiary of the forged deed; judicial orders also froze the beneficiary's financial assets and suspended any transfer of ownership on the land title concerned. On receipt of the procès-verbal on Wednesday 16 December 2026, the prosecutor ordered an information judiciaire against 14 accused - three detained, five on the run and six in a state of appearance (comparution) - for forming an entente to harm persons and property, falsification and use of forged documents, corruption and bribery of a public official, and money laundering by a network exploiting the specifics of its professional and social activity. After questioning, the investigating judge issued six detention warrants that evening against the
+    lawyer, the municipal employee, the beneficiary of the forged deed and three other suspects. Directinfo, African Manager and Hakaek Online report the 14 accused and six warrants (African Manager only the DGSN communiqué section without the judicial stage); Hakaek Online alone describes the lawyer as struck off the roll of lawyers (محامٍ مشطوب من جدول المحاماة), and Nessma.net alone describes the third person placed in garde à vue on 7 December as the beneficiary of the second transfer. No source read names any suspect; the lawyer is identified only by profession. The charges are reported and not adjudicated, and Hakaek Online and Nessma.net recall the presumption of innocence.
+    On 18 December 2026 the Ordre national des avocats de Tunisie (ONAT) said the man presented as a lawyer had been removed from the roll of lawyers by disciplinary decision with immediate effect dated 9 May 2025; Mosaique FM replied that the transfer deed was drafted in 2023, when he was still practising, and that the characterisation of his status remains contested (see ev-onat-statement-aouina-case-2026-12-18).
+  actors: []
+  institutions:
+    - national-security
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The detained lawyer heading the network is struck off the roll of lawyers (محامٍ مشطوب من جدول المحاماة).
+      held_by: Hakaek Online (17 December 2026), in its headline and body, says the six detention warrants covered a lawyer struck off the bar roll, a municipal employee and four other accused; Mosaique FM (16 December 2026), Webmanagercenter (16 December 2026), Directinfo (16 December 2026), African Manager (18 December 2026), Nessma.net (17 December 2026) and Tuniscope (17 December 2026) call him a lawyer (avocat / محام) without stating his bar status. No source read names him. An 18 December 2026 ONAT letter published by Mosaique FM and reproduced by Kapitalis Anbaa Tounes says the man presented as a lawyer was removed from the roll on 9 May 2025; Mosaique FM replied that the deed was drafted in 2023 before the strike-off, when he was still practising.
+      source: hakaek-titres-fonciers-aouina-2026-12-17
+      assessment: Open as to characterisation. ONAT's letter of 18 December 2026, published by Mosaique FM and reproduced by Kapitalis Anbaa Tounes, confirms the removal from the roll by disciplinary decision with immediate effect dated 9 May 2025, but the original signed letter was not retrieved and ONAT's own site did not list it; Mosaique FM replied that the deed was drafted in 2023 before the strike-off, when he was still practising. The separate event ev-onat-statement-aouina-case-2026-12-18 records the exchange.
+      status: open
+    - claim: On 7 December 2026 the public prosecutor ordered ten-day garde à vue for the lawyer, a municipal employee and the beneficiary of the forged deed.
+      held_by: Mosaique FM Arabic and French (16 December 2026), Webmanagercenter (16 December 2026) and Tuniscope (17 December 2026) name the third person as the beneficiary of the forged contract/deed (المنتفع من العقد المدلس; le bénéficiaire de l'acte falsifié); Nessma.net (17 December 2026) names the beneficiary of the second transfer (المنتفع من التنازل الثاني).
+      source: nessma-titres-fonciers-aouina-2026-12-17
+      assessment: Open. Both versions agree the lawyer and a municipal employee were among the three placed in garde à vue on 7 December 2026; they differ on which beneficiary is meant. The DGSN relay as carried by Mosaique FM and the Webmanagercenter copy say the beneficiary of the forged deed/contract, while Nessma's "second transfer" wording is isolated. No prosecutor's record or custody order was retrieved.
+      status: open
+  sources:
+    - mosaiquefm-fr-titres-fonciers-aouina-2026-12-16
+    - mosaiquefm-ar-titres-fonciers-aouina-2026-12-16
+    - webmanagercenter-titres-fonciers-aouina-2026-12-16
+    - directinfo-titres-fonciers-aouina-2026-12-16
+    - africanmanager-titres-fonciers-aouina-2026-12-18
+    - hakaek-titres-fonciers-aouina-2026-12-17
+    - nessma-titres-fonciers-aouina-2026-12-17
+    - tuniscope-titres-fonciers-aouina-2026-12-17
+    - kapitalis-ar-onat-letter-2026-12-18
+    - mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Direction générale de la sûreté nationale (DGSN) communiqué of 16 December 2026, as quoted and relayed by Mosaique FM French (16 December 2026, 21:51), which explicitly names the communiqué, and by Mosaique FM Arabic (16 December 2026, 20:15), Webmanagercenter (16 December 2026), Directinfo (16 December 2026), African Manager (18 December 2026) and Hakaek Online (17 December 2026), for the dismantled network, the economic and financial research unit, the Tunis Court of First Instance prosecutor's authorisation, the 1.2-hectare plot behind the El Aouina military barracks, the gratuitous transfer deed, the sales of about TND 2 million and TND 720,000, the 2,700 m² transfer, the beneficiary's death and the suspected ties to the land-registry administration, municipalities and lawyers; Mosaique FM (16 December 2026) for the 7 December 2026 garde à vue of three people, the asset freeze and suspension of ownership transfer, the 16 December 2026 information judiciaire against
+    14 people (three detained, five on the run, six in state of appearance), the charge list and the six detention warrants, with Webmanagercenter and Tuniscope repeating those details and Webmanagercenter crediting Mosaique; Hakaek Online (17 December 2026) for the struck-off lawyer description; Nessma.net (17 December 2026) for the "beneficiary of the second transfer" wording.
+  reasoning: "Graded B, not A, because the DGSN communiqué itself was not read directly: no interieur.gov.tn page or DGSN Facebook post carrying the text was retrieved, and no TAP dispatch, prosecutor's communiqué, case number, information-judiciaire record or detention warrant was found. The text is relayed consistently by several outlets and by Mosaique FM, which names the DGSN communiqué, so the official institutional account supports grade B. It is not A because the outlets share one origin: Webmanagercenter explicitly credits Mosaique FM for the detention-warrant paragraph and reproduces its text, Directinfo and African Manager reproduce the DGSN communiqué without independent judicial detail, and Hakaek Online, Nessma.net and Tuniscope appear to rewrite the same material; these are not independent witnesses. The judicial-stage facts (7 December custody, 16 December information judiciaire against 14, six warrants) are carried by Mosaique FM and repeated with minor wording
+    differences, so they are reported and carry needs-primary-source. The record is an event, category legal with subcategory land-title-forgery, the same shape as the 16 December 2026 Sousse Nord money-laundering network event in the 17 December daily outbox. Date 2026-12-16 is the day the prosecutor received the procès-verbal, opened the information judiciaire and the investigating judge issued the six warrants; the 7 December 2026 garde à vue is an earlier stage kept in the summary, and African Manager's 18 December publication is a later relay. The actor list is empty because no suspect is named in any source read. national-security (the parent DGSN; the sous-direction des recherches économiques et financières has no canonical id) and judiciary (the Tunis Court of First Instance and its prosecutor and investigating judge have no separate id) exist in canonical data; gov-tunis exists and covers El Aouina; no canonical place id exists for El Aouina or the military barracks. No
+    canonical event records this network or a land-title forgery investigation at the Tunis Court of First Instance: ev-chiboub-land-verdict-2026-12-15 is a separate corruption verdict of 15 December 2026 over agricultural-land classification, and ev-moez-joudi-bte-deposit-warrants-2026-12-01 is a separate bank corruption case investigated by the National Guard financial-crimes brigade at El Aouina. The land-registry agency ONPF is a different body from the \"administration de la propriété foncière\" named in the report and is not cited."
+  falsifiable_by: The official DGSN communiqué (Interior Ministry site or DGSN official page), a TAP dispatch, the prosecutor's communiqué, the information judiciaire record or case number, the six detention warrants or a court record would confirm or correct the unit, the dates (7 and 16 December 2026), the number and status of the 14 accused, the six warrants, the areas (1.2 hectares; 2,700 m²), the amounts (about TND 2 million; TND 720,000), the charges, the location behind the El Aouina military barracks and the lawyer's bar status. Evidence that the operation or information judiciaire was opened on another date, that the number of accused or warrants differs, that the plot area or the sale amounts are different, that the lawyer is not struck off the roll, that the 7 December custody concerned a different beneficiary, or that the case is the same proceeding as a canonical land case would correct or falsify the record. Any court outcome acquitting or convicting the accused would
+    update the reported charges and presumption of innocence.
+  subcategory: land-title-forgery
+- id: ev-belloumi-boughdiri-appeal-dismissal-2026-12-18
+  date: 2026-12-18
+  title_en: Tunis appeal court quashes default conviction and upholds dismissal of journalists Hamza Belloumi and Insaf Boughdiri in Marzouki video case
+  title_fr: La cour d'appel de Tunis annule la condamnation par défaut et confirme le non-lieu en faveur des journalistes Hamza Belloumi et Insaf Boughdiri dans l'affaire de la vidéo de Moncef Marzouki
+  title_ar: محكمة الاستئناف بتونس تنقض الحكم الغيابي وتقرّ عدم سماع الدعوى في حق الصحفيين حمزة البلومي وإنصاف البوغديري في قضية الفيديو المفبرك للمنصف المرزوقي
+  category: legal
+  summary: >-
+    On Friday 18 December 2026 the criminal chamber (chambre correctionnelle; Arabic الدائرة الجناحية) of the Tunis Court of Appeal (Cour d'appel de Tunis; محكمة الاستئناف بتونس) ruled in the case against the journalists Hamza Belloumi and Insaf Boughdiri arising from a complaint by former interim president Moncef Marzouki. Business News, Tunisie Numérique, Réalités Magazine, Tunisie Telegraph, Al-Chourouk, Babnet, Hakaek Online and Espacemanager report that the chamber upheld the first-instance dismissal (non-lieu; relaxe; Arabic عدم سماع الدعوى, non-suit) in favour of both journalists and quashed the judgment rendered by default (par défaut; غيابياً) that had sentenced each of them to one year in prison and a fine. Kapitalis, in an evening item published after the other reports, attributed the announcement to a post on Belloumi's own Facebook page and said the court "annula le jugement d'un an ferme, rendu initialement par défaut"; it did not name the fine or the first-instance
+    outcome. The reports name both journalists: Belloumi was the presenter of the political programme "Al Youm Athamen" ("Le Huitième Jour", اليوم الثامن) on El Hiwar Ettounsi and Boughdiri its editor-in-chief. The case dates to May 2015, when the programme broadcast a clip attributed to Marzouki that was later found to have been manipulated; Belloumi apologised on air and the team issued a correction. Marzouki filed a complaint in 2015 (in Manouba, per Directinfo/TAP, Kapitalis and AFPC-USA).
+  
+    The 18 December ruling is the same case as the in-absentia sentence recorded in canonical ev-press-belloumi-hamza and ev-press-boughdiri-insaf (2015 manipulated-video complaint; one year in prison in the appeal), not a distinct case. Its immediate procedural antecedent is the opposition (اعتراض) filed by both journalists against the default appeal judgment: on Tuesday 21 July 2026 the summer criminal chamber of the Tunis Court of Appeal accepted the opposition, annulled the default judgment, ordered a fresh examination and set the hearing for 2 December 2026 (Business News, Mosaique FM, Kapitalis, Tunisie Telegraph). The default conviction thus ceased to be enforceable on 21 July 2026. On 18 December 2026 the chamber quashed that default judgment and upheld the first-instance dismissal. Business News, Tunisie Numérique, Réalités, Espacemanager and Tunisie Telegraph describe the dismissal as final and the case as closed; no source read says whether cassation is open.
+  
+    The default appeal judgment was rendered in the journalists' absence. Its date is reported as June 2026 by Belloumi in a statement to TAP (Directinfo, 18 July 2026) and by Tunisie Telegraph, and as "summer 2026" by Réalités and Espacemanager; the journalists disclosed it publicly on 17 July 2026 (Business News, La Presse, Webdo). No source read gives the 1 July 2026 date carried by the two canonical events. The amount of the fine in that default judgment is also reported inconsistently: the 18 December reports give 7,000 dinars each, while Business News (17 July 2026), the SNJT statement quoted by Business News (21 July 2026) and CPJ (3 September 2026) give 8,000 dinars each. The 18 December ruling annuls the default judgment as a whole, so the prison term and fine fall together per the reports; the exact amount and the exact dispositive wording await the judgment text.
+  
+    The first-instance stage is described in two incompatible ways. The 18 December reports say the criminal chamber of the Tunis Court of First Instance had ruled non-suit/dismissal (عدم سماع الدعوى; non-lieu; relaxe) and the public prosecutor appealed. In July 2026, however, Belloumi told TAP that a Manouba first-instance court had in 2024 issued a default judgment imposing a fine (Directinfo/TAP, 18 July 2026), and the SNJT statement reported by Kapitalis (18 July 2026) said that court had convicted five journalists including Belloumi and Boughdiri of fines; the OJDI (18 July 2026), La Presse (17 July 2026) and Webdo (17 July 2026) likewise relay a first-instance fine. Tunisie Telegraph (18 December 2026) explicitly notes the discrepancy between the account accompanying the December decision and Belloumi's July statement; whether these are two successive first-instance stages or conflicting descriptions of one ruling is unresolved. Business News (17 July 2026) also reported that
+    Noureddine Ben Ticha and Chahrazed Akacha were sentenced to one year and an 8,000-dinar fine in the same case, while the 18 December reports read name only Belloumi and Boughdiri; the scope of the 18 December ruling as to the other two is not established. No judgment text, case number, chamber number or charge sheet was retrieved, and none of the reports read states the formal charge.
+  actors:
+    - hamza-belloumi
+    - insaf-boughdiri
+    - moncef-marzouki
+  institutions:
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The default appeal judgment quashed on 18 December 2026 had sentenced each journalist to one year in prison and a 7,000-dinar fine.
+      held_by: Business News (18 December 2026), Tunisie Numérique French and Arabic (18 December 2026), Réalités Magazine (18 December 2026), Al-Chourouk (18 December 2026), Babnet (18 December 2026), Hakaek Online (18 December 2026), Tunisie Telegraph (18 December 2026) and Espacemanager (19 December 2026)
+      source: businessnews-belloumi-appel-2026-12-18
+      assessment: Business News (17 July 2026), the SNJT statement quoted by Business News (21 July 2026) and CPJ (3 September 2026, canonical source committee-to-protect-2026-09-03-fcdc2) give 8,000 dinars each; Directinfo/TAP (18 July 2026) and Kapitalis (18 July 2026) give no amount. No judgment text was read. The 18 December ruling annuls the default judgment as a whole on all accounts; the fine figure is left open and is not used to change the canonical events silently.
+      status: open
+    - claim: The first-instance court had ruled non-suit/dismissal (عدم سماع الدعوى; non-lieu; relaxe) in favour of Belloumi and Boughdiri before the public prosecutor appealed.
+      held_by: Business News (18 December 2026), Tunisie Numérique (18 December 2026), Réalités Magazine (18 December 2026), Al-Chourouk (18 December 2026), Babnet (18 December 2026), Hakaek Online (18 December 2026), Espacemanager (19 December 2026) and Tunisie Telegraph (18 December 2026)
+      source: directinfo-tap-belloumi-2026-07-18
+      assessment: Belloumi told TAP in July 2026 that a Manouba first-instance court had in 2024 issued a default judgment imposing a fine (Directinfo/TAP, 18 July 2026), and the SNJT statement reported by Kapitalis (18 July 2026) said that court had convicted five journalists including Belloumi and Boughdiri of fines; OJDI (18 July 2026) relays a first-instance fine. Tunisie Telegraph (18 December 2026) explicitly notes the contradiction. It may reflect an intervening opposition or two different first-instance rulings, or a reporting error; no court record was read, so the discrepancy is left open.
+      status: open
+  sources:
+    - kapitalis-belloumi-appel-2026-12-18
+    - businessnews-belloumi-appel-2026-12-18
+    - tunisienumerique-belloumi-appel-2026-12-18
+    - tunisienumerique-ar-belloumi-appel-2026-12-18
+    - realites-belloumi-appel-2026-12-18
+    - alchourouk-belloumi-appel-2026-12-18
+    - babnet-belloumi-appel-2026-12-18
+    - hakaek-belloumi-appel-2026-12-18
+    - tunisie-telegraph-belloumi-appel-2026-12-18
+    - espacemanager-belloumi-appel-2026-12-19
+    - businessnews-belloumi-opposition-2026-07-21
+    - mosaique-belloumi-opposition-2026-07-21
+    - directinfo-tap-belloumi-2026-07-18
+    - businessnews-belloumi-condamnation-2026-07-17
+    - kapitalis-snjt-belloumi-2026-07-18
+    - afpc-belloumi-2026-11-27
+    - marsad-ojdi-belloumi-2026-07-18
+    - committee-to-protect-2026-09-03-fcdc2
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Business News (18 December 2026, 12:41 Tunis) for the appellate chamber, the 18 December ruling, confirmation of the first-instance non-lieu, annulment of the default judgment with one year each and a 7,000-dinar fine, the May 2015 broadcast, the prosecutor's appeal and the opposition; Tunisie Numérique French and Arabic (Yassine Atoui, 18 December 2026) for the same outcome in relaxe wording, 7,000 dinars each and the procedural summary; Réalités Magazine (WKB, 18 December 2026) for the same outcome, the roles of both journalists, 7,000 dinars each and the July opposition; Al-Chourouk (18 December 2026, 11:08), Babnet (18 December 2026, 10:24) and Hakaek Online (18 December 2026) for the Arabic non-suit wording, quashing of the default judgment and 7,000 dinars each; Tunisie Telegraph (18 December 2026) for the June 2026 default-judgment date, the 21 July 2026 opposition and its explicit note on the conflicting first-instance accounts; Espacemanager (19 December 2026)
+    for the final characterisation and 7,000 dinars each; Kapitalis (18 December 2026, evening) for Belloumi's Facebook announcement that the one-year firm default sentence was annulled; Business News (17 July 2026), Kapitalis (18 July 2026), Directinfo with TAP (18 July 2026), OJDI (18 July 2026), AFPC-USA (27 November 2026), Mosaique FM (21 July 2026) and Business News (21 July 2026) for the prior procedural history, the 8,000-dinar fine figure and the Manouba-versus-Tunis first-instance discrepancy; Committee to Protect Journalists (3 September 2026) for the canonical 8,000-dinar figure and the status before the 2 December 2026 hearing.
+  reasoning: "Grade B, not A: the 18 December ruling, its court and chamber, the date, both names and the outcome (quashing of the default judgment and upholding of the first-instance dismissal) are carried by separately written credible reports in French and Arabic, including Business News (12:41 Tunis), Tunisie Numérique (Yassine Atoui), Réalités Magazine (WKB), Al-Chourouk, Babnet and Tunisie Telegraph, published hours before Kapitalis's evening item based on Belloumi's Facebook page; the core fact therefore does not rest on Kapitalis or the Facebook post alone. It is not A because no judgment text, case number, chamber number, court communiqué, hearing minute or direct TAP report was retrieved; the Arabic texts of Al-Chourouk, Babnet, Hakaek Online, Tunisie Numérique Arabic and Tunisie Telegraph are near-identical and appear to descend from one common copy rather than five independent witnesses, and the French accounts share a common narrative. The record is a single event because
+    all reports describe one ruling on one day; the 18 December ruling is the same case as canonical ev-press-belloumi-hamza and ev-press-boughdiri-insaf, whose \"convicted in absentia; free\" outcome clause is superseded by the 21 July 2026 opposition and this final ruling. Those canonical records are dated 2026-07-01, but no source read gives 1 July 2026: Belloumi via TAP and Tunisie Telegraph say June 2026, Réalités and Espacemanager say summer 2026, and the sentence was disclosed on 17 July 2026; that date and the fine amount (7,000 versus 8,000 dinars) are left open in disputes and flags rather than silently changed. The first-instance stage is likewise left open because December reports say dismissal while Belloumi's July account and the SNJT say a 2024 Manouba default fine; Tunisie Telegraph flags the conflict. Scope as to Noureddine Ben Ticha and Chahrazed Akacha, named by Business News on 17 July as also sentenced in the same case, is unresolved because no 18 December report
+    read names them. All cited ids were checked in canonical data: hamza-belloumi, insaf-boughdiri and moncef-marzouki in data/people.yaml; judiciary in data/institutions.yaml; gov-tunis in data/regions.yaml; committee-to-protect-2026-09-03-fcdc2 in data/sources.yaml. No canonical event records this 18 December ruling."
+  falsifiable_by: The 18 December 2026 judgment text, its case number, a Tunis Court of Appeal communiqué, hearing minute or TAP judicial report would settle the exact dispositif (non-suit, dismissal or acquittal), whether the ruling is final or open to cassation, the formal charge and the fine amount (7,000 or 8,000 dinars per person). The June/July 2026 default appeal judgment, the 2024 Manouba first-instance file and the 21 July 2026 opposition order would settle the date of the default conviction and whether the first-instance stage was a dismissal or a default fine. A court document or report naming Noureddine Ben Ticha or Chahrazed Akacha in the 18 December ruling would settle its scope. A correction by any cited outlet on the date, chamber, fine or outcome would change the corresponding clause.
+  subcategory: appeal-ruling
+- id: ev-mzabi-numidia-block-transfers-2026-12-16
+  date: 2026-12-16
+  title_en: Moncef Mzabi transfers five Bourse de Tunis blocks worth about TND 245.5 million to Numidia Finance
+  title_fr: Moncef Mzabi transfère à Numidia Finance cinq blocs cotés à la Bourse de Tunis pour environ 245,5 millions de dinars
+  category: economic
+  summary: >-
+    On Wednesday 16 December 2026 the Bourse de Tunis recorded five block trades on listed shares. BVMT's Bulletin officiel n° 8987 of that day (p. 15) lists them, and the session's Physionomie boursière gives the same aggregate of 5 blocks, 12,671,591 shares and TND 245,498,851 (96.94% of equity trading value that session): ATTIJARI BANK, 1,270,937 shares at TND 83.500 = TND 106,123,239.500 (2.54% of the bank's 50,000,000 shares); ARTES (Automobile Réseau Tunisien et Services), 10,370,627 shares at TND 9.850 = TND 102,150,675.950 (27.11% of 38,250,000 shares); UIB, 746,013 shares at TND 36.200 = TND 27,005,670.600 (2.16% of capital); POULINA GROUP HOLDING (PGH), 232,688 shares at TND 25.500 = TND 5,933,544.000; and ASTREE, 51,326 shares at TND 83.500 = TND 4,285,721.000. The exact sum of the five lines is TND 245,498,851.050 (about TND 245.50 million). Webmanagercenter's market wrap (with TAP, citing Tunisie Valeurs) reports the same five blocks and approximate values the same day, and
+    TeraFinances reports the same quantities, prices and 245.499 MTND total on 17 December. Neither the bulletin nor the session tables name the seller, buyer or intermediary.
+  
+    On 18 December 2026 African Manager (metadata 18:43 UTC) and ilBoursa (published 15:47 Tunis), in near-identical wording, reported that the five blocks were transfers by Moncef Mzabi to NUMIDIA FINANCE, described as a management company created in December 2026 to manage his wealth, as part of a wealth reorganisation. Their quantities, unit prices and issuer names match BVMT's five lines exactly; their rounded line amounts (TND 102.15m, 106.12m, 27m, 5.93m and 4.28m) sum to TND 245.48m, the total printed by African Manager, whereas the exact BVMT sum is TND 245,498,851.05. They add that for ARTES the operation does not change the indirect control exercised by Moncef Mzabi over the company. No source read reports a change of control over the other four issuers.
+  
+    BVMT's ARTES company fiche shows that at the ordinary general meeting of 24 June 2026 Moncef Mzabi directly held 11,299,565 ARTES shares (29.54% of 38,250,000), ahead of MKY Holding (9,102,292; 23.80%), MZ Holding Invest (7,113,923; 18.59%) and Abu Dhabi Fund (3,564,827; 9.32%). TeraFinances noted that the 10,370,627-share block represented 91.78% of Mzabi's direct holding and that, if it came from one seller, only Mzabi held enough to sell it; it framed an internal portfolio reorganisation to a wealth-holding vehicle as a plausible hypothesis pending threshold-crossing declarations. No BVMT director or significant-transaction declaration naming Mzabi or NUMIDIA FINANCE was found in the exchange's company publications for ARTES, ATTIJARI BANK, UIB or ASTREE as displayed on 19 December 2026. ARTES, ASTREE and NUMIDIA FINANCE have no canonical institution or company records, so the event lists in institutions only the three transferred issuers with canonical ids (Attijari Bank, UIB,
+    Poulina Group Holding) and names ARTES, ASTREE and NUMIDIA FINANCE in prose only.
+  actors:
+    - moncef-mzabi
+  institutions:
+    - attijari-bank
+    - uib
+    - poulina
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - bvmt-bull-8987-2026-12-16
+    - bvmt-physionomie-2026-12-16
+    - bvmt-artes-fiche-2026-06-24
+    - am-mzabi-numidia-2026-12-18
+    - ilboursa-mzabi-numidia-2026-12-18
+    - terafinances-blocs-2026-12-17
+    - wmc-bourse-tunis-2026-12-16
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: African Manager (18 December 2026, metadata 18:43 UTC) and ilBoursa (18 December 2026, 15:47) for attributing the five blocks to Moncef Mzabi and NUMIDIA FINANCE, for NUMIDIA FINANCE's description as a December 2026 wealth-management company and for the statement that ARTES indirect control is unchanged; BVMT Bulletin officiel n° 8987 (16 December 2026, p. 15) and Physionomie boursière (16 December 2026) for the five block trades, quantities, prices, amounts and session total; BVMT ARTES issuer fiche (AGO 24 June 2026) for the pre-transfer ARTES shareholding; TeraFinances (17 December 2026) for the 27.11% and 29.54% ratios, the 91.78% hypothetical reduction and the explicitly hypothetical characterisation; Webmanagercenter with TAP/Tunisie Valeurs (16 December 2026) for the five-block market wrap.
+  reasoning: "Grade B, not A, for the event as named: BVMT's official bulletin documents the five block trades at grade A (they match the press reports line for line), but BVMT does not name the parties, and no BVMT or CMF declaration naming Moncef Mzabi or NUMIDIA FINANCE was located. The naming and the \"no change in indirect control over ARTES\" statement rest on African Manager and ilBoursa, which carry near-identical copy four hours apart on 18 December 2026 (ilBoursa 15:47 Tunis; African Manager metadata 18:43 UTC), suggesting one relayed announcement rather than two independent witnesses; that supports reported grade B with attribution, and the record carries needs-primary-source. It is not grade C because two established financial outlets carry the account and every block detail is independently confirmed at grade A by BVMT; it would become A if the underlying declaration naming the parties is obtained or published. The five blocks are real market trades; ARTES and ASTREE have no
+    canonical institution records and NUMIDIA FINANCE has none, so only existing ids are listed in actors (moncef-mzabi) and institutions (attijari-bank, uib, poulina), with the two missing issuers and the transferee named in prose. The exact arithmetic was checked: 10,370,627 x 9.850 = 102,150,675.95; 1,270,937 x 83.500 = 106,123,239.50; 746,013 x 36.200 = 27,005,670.60; 232,688 x 25.500 = 5,933,544.00; 51,326 x 83.500 = 4,285,721.00; total 245,498,851.05 TND. The 245.48 MTND figure in the brief and African Manager is only the sum of rounded line items. Location gov-tunis is the Tunis governorate of the Bourse de Tunis; the parties' own locations are not given in the sources. Subcategory ownership-change follows the existing canonical event ev-advent-vermeg-acquisition-2026-11-02."
+  falsifiable_by: A BVMT or CMF significant-transaction or threshold-crossing declaration by Moncef Mzabi, NUMIDIA FINANCE or another counterparty covering the 16 December 2026 blocks would confirm or correct the parties, quantities, prices, total, the description of NUMIDIA FINANCE and any control statement. Evidence that one or more of the five blocks had a different seller or buyer, that the ARTES block changed Mzabi's indirect control, that NUMIDIA FINANCE was not created in December 2026 or is not a management company, or that the amounts differ from TND 245,498,851.05 would require revising the record. A retraction or correction by African Manager or ilBoursa would also test the attribution.
+  subcategory: ownership-change
+  documents:
+    - https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261216.pdf
+    - https://www.tunis-stockexchange.com/sites/default/files/pdf_export/2026/12/daily/fr/fr-physionomie-seance-2026-12-16.pdf
+    - https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/
+    - https://www.ilboursa.com/marches/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance_66453
+- id: ev-ben-yedder-phenicie-amen-bank-2026-12-18
+  date: 2026-12-18
+  title_en: Halim Ben Yedder transfers 122,223 Amen Bank shares to Phénicie pour l'Investissement in a TND 11 million block trade
+  title_fr: Halim Ben Yedder cède 122 223 actions Amen Bank à Phénicie pour l'Investissement pour 11 millions de dinars
+  category: economic
+  summary: On Friday 18 December 2026 Halim Ben Yedder and Société Phénicie pour l'Investissement each filed a signed "déclaration des opérations significatives" with the Bourse de Tunis concerning Amen Bank. Halim Ben Yedder's declaration records a cession of 122,223 Amen Bank shares at a weighted average price of TND 90.000, for TND 11,000,070.000, dated 18 December 2026 and signed at Tunis the same day; it declares him a member of the board of directors of PGI – Groupe Amen. Société Phénicie pour l'Investissement's declaration records the matching acquisition of 122,223 Amen Bank shares at TND 90.000 for TND 11,000,070.000 on the same date; it identifies the company by RNE 2011400N, seat "Tour Busines Lac 0, 1053 -Tunis", represented by gérant Houssein Mouelhi, and identifies Halim Ben Yedder as the company's majority shareholder ("Actionnaire Majoritaire") and a member of the board of PGI – Groupe Amen. BVMT's Bulletin officiel n° 8988 of 18 December 2026 (p. 15) lists the matching
+    block trade of 122,223 AMEN BANK shares at TND 90.000 = TND 11,000,070, alongside a separate 11,400-share AMEN BANK block at TND 88.000 = TND 1,003,200 the same session; the declarations and bulletin establish that the 122,223-share transfer was a block trade. African Manager (19 December 2026), ilBoursa (18 December 2026), Managers.tn (19 December 2026) and irbe7 (19 December 2026) report the same transaction and amounts; irbe7 adds that the 122,223 shares are about 0.35% of Amen Bank's 34,920,000 shares and that the price was a 3.02% discount to the TND 92.800 close. They describe the operation as a reclassification of Halim Ben Yedder's direct holding into a company he majority-owns, while noting that the declarations do not state the parties' resulting holdings, their motivations or whether control changed. The declarations spell the transferee "SOCIETE PHENICIE POUR L'INVESTISSEMENT" in the title and "PHENICIA POUR L'INVESTISSEMENT" in the linked-person box; the media render it
+    "Phénicie pour l'Investissement". Halim Ben Yedder has no canonical person record and Phénicie and PGI – Groupe Amen have no canonical institution records, so actors is empty and only amen-bank is listed in institutions; the parties are named in prose only.
+  actors: []
+  institutions:
+    - amen-bank
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - bvmt-amen-halim-2026-12-18
+    - bvmt-amen-phenicie-2026-12-18
+    - bvmt-bull-8988-2026-12-18
+    - bvmt-amen-wassim-2026-11-19
+    - am-ben-yedder-phenicie-2026-12-19
+    - ilboursa-ben-yedder-phenicie-2026-12-18
+    - managers-ben-yedder-phenicie-2026-12-19
+    - irbe7-ben-yedder-phenicie-2026-12-19
+  basis: documented
+  reasoning: "Grade A because two signed declarations dated 18 December 2026 on the Bourse de Tunis website (read directly as PDFs on 19 December 2026) state the same block of 122,223 Amen Bank shares at TND 90.000 for the exact amount TND 11,000,070 in matching cession and acquisition lines, and the exchange's Bulletin officiel n° 8988 of 18 December 2026 independently records that exact block in its Marché de blocs table. The declarations also supply the corporate identity of Phénicie (RNE 2011400N, gérant Houssein Mouelhi), Halim Ben Yedder's majority-shareholder status in it and his seat on the PGI – Groupe Amen board. The declarations do not give pre- or post-transaction holdings, percentages or control outcome; the \"reclassification\" wording is the press's reading (Managers, irbe7), not a declaration statement, and is kept attributed. The separate 11,400-share Amen Bank block at TND 88.000 in bulletin n° 8988 is not attributed to Halim Ben Yedder or Phénicie and is not folded
+    into the event. The date is the transaction and declaration date (18 December 2026); African Manager's publication is 19 December. No canonical event covers this transfer. Event ids use only canonical ids: amen-bank exists; moncef-mzabi and amel-ben-yedder are different people and neither is the actor here, so actors is empty because Halim Ben Yedder has no person record. Location gov-tunis is where the declarations were signed (\"Fait à Tunis\"). The event is a transfer within the family holding perimeter, so subcategory ownership-change follows ev-advent-vermeg-acquisition-2026-11-02; institutions lists amen-bank as issuer. No canonical person or institution record is created in this file."
+  falsifiable_by: An amended or corrected declaration, a CMF or BVMT record showing a different quantity, price, date or counterparty, or a BVMT bulletin correction would test the transaction. A shareholding disclosure or a correction showing that Halim Ben Yedder was not the majority shareholder of Phénicie at 18 December 2026, that Phénicie is not the acquirer, or that the transfer did not concern the 122,223-share block on bulletin n° 8988 would refute the linkage. Post-transaction shareholder records would establish the resulting holdings and whether control changed, which the declarations leave open; the RNE register would confirm or correct RNE 2011400N and the gérant. Evidence that the 11,400-share block, rather than the 122,223-share block, was the declared transaction would correct the record.
+  subcategory: ownership-change
+  documents:
+    - https://tunis-stockexchange.com/sites/default/files/2026-12/AMEN-Halim-ben-Yader-18.12.2026.pdf
+    - https://www.tunis-stockexchange.com/sites/default/files/2026-12/AMEN-BANK-PHENICIA-18.12.2026.pdf
+    - https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261218.pdf
+    - https://africanmanager.com/halim-ben-yedder-transfere-ses-actions-amen-bank-a-phenicie-pour-linvestissement/
+- id: ev-saied-olive-oil-measures-2026-12-18
+  date: 2026-12-18
+  title_en: Saïed orders urgent measures on olive-oil prices after receiving agriculture minister Ben Cheikh
+  title_fr: "Huile d’olive : Saïed ordonne des mesures urgentes après avoir reçu le ministre de l’Agriculture Ben Cheikh"
+  title_ar: قيس سعيد يأمر باتخاذ تدابير عاجلة بشأن أسعار زيت الزيتون إثر استقباله وزير الفلاحة عز الدين بن الشيخ
+  category: political
+  summary: |-
+    On Friday 18 December 2026 at the Carthage palace in Tunis, President Kaïs Saïed received the Minister of Agriculture, Water Resources and Fisheries, Ezzeddine Ben Cheikh, and ordered him to take urgent measures to end the difficulties of farmers affected by what the Presidency communiqué called an "unacceptable" fall in olive-oil prices, according to the communiqué as relayed by African Manager, La Presse de Tunisie, Business News, Webmanagercenter, Mosaique FM, Radio Nationale and Al Chourouk on 19 December 2026. Business News gives the communiqué's publication time as 06:14 on Saturday 19 December 2026 and dates the audience to Friday 18 December; Radio Nationale places it at the Carthage palace. No official communiqué page on carthage.tn was retrieved (see reasoning).
+    According to the relays, Saïed said prices no longer cover production costs at any stage - harvest/picking, pressing (trituration), storage and pruning (taille) - and that several farmers had given up harvesting their olives, leaving the fruit on the trees after a year of work when the season should have rewarded their efforts. He stressed the role of the Office national de l'huile (ONH), whose storage capacity had barely increased, and described that shortfall as one of the main causes of the situation, penalising small farmers in particular. He said the state had a duty to protect, support and stand by farmers to safeguard their rights and the national economy, called for innovative and effective solutions, and demanded that the offices and establishments under the Ministry of Agriculture fully regain their role in supporting and promoting the sector.
+    The communiqué relays no specific amount, price level, deadline, decree or implementing instrument: it records an order to take urgent measures, a call for innovative solutions and a demand that the ministry's bodies recover their role. African Manager and La Presse also carry a political passage in which Saïed says Tunisians remember the "assassinations, pillages and vols" committed against them, evokes "traitors and corrupts" nostalgic for colonisation and praises the martyrs of independence, justice and national dignity; the Radio Nationale and Al Chourouk versions stop at the sector passage.
+    Business News places the audience in the context of low ex-mill prices: on 16 December Hamadi Boubakri of UTAP cited 9–9.5 DT per litre in the North-West and 7–8.5 DT per litre in the Centre and the Sahel; the 23 October 2026 support package had provided 150 MDT for ONH purchases and 20 MDT in subsidised credit for small farmers; ONH was to start direct purchases at six regional centres from 9 December (100 kg minimum, five tonnes maximum per farmer); and forecasts put the 2026-27 campaign at about 300,000 tonnes against nearly 500,000 tonnes the previous year. This audience is separate from the restricted ministerial council of 23 October 2026 (ev-olive-sector-council-2026-10-23) and from the second Journée de la diplomatie tunisienne pour l'huile d'olive et les dattes held in Tunis on 18 December 2026 (see notes).
+  actors:
+    - kais-saied
+    - ezzeddine-ben-cheikh
+  institutions:
+    - presidency
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - african-manager-saied-olive-prices-2026-12-19
+    - lapresse-saied-olive-prices-2026-12-19
+    - businessnews-saied-olive-prices-2026-12-19
+    - webmanagercenter-saied-olive-prices-2026-12-19
+    - mosaiquefm-saied-olive-prices-2026-12-19
+    - radionationale-saied-olive-prices-2026-12-19
+    - alchourouk-saied-olive-prices-2026-12-19
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Presidency of the Republic communiqué of 19 December 2026 on the 18 December 2026 audience, as relayed by African Manager (19 December 2026, French), La Presse de Tunisie (19 December 2026, French), Business News (19 December 2026, French), Webmanagercenter (19 December 2026, French), Mosaique FM (19 December 2026, French), Radio Nationale (19 December 2026, Arabic) and Al Chourouk (19 December 2026, Arabic); the presidency's own text was not retrieved.
+  reasoning: "Graded B, not A, because the presidency's communiqué itself was not retrieved: carthage.tn's Arabic home and communiqués pages listed no item after 15 December 2026 when checked on 19 December 2026, the French communiqués path returned 404, and no TAP dispatch or presidency social post was found. Seven relays were read, including state radio and established French and Arabic outlets, and their wording is consistent on the date, participants, \"unacceptable\" price fall, production-cost stages, farmers renouncing the harvest, the ONH storage diagnosis and the directives. Following the precedent of ev-saied-carthage-prices-waste-2026-11-06, B grades agreement on what the communiqué says, not independent verification of its claims: all relays reproduce one origin. The fall in prices, the claim that they no longer cover costs, the renunciation of the harvest and the ONH storage diagnosis are the president's statements; no price series, ONH capacity figures or ministry report
+    were retrieved. Basis is \"reported\" and verification \"needs-primary-source\". The record is new: canonical data has ev-olive-sector-council-2026-10-23 (23 October 2026 restricted ministerial council, economic/agriculture-support, C, source african-manager-olive-council-2026-10-24) and no December 2026 olive-oil event. Actors use existing person ids kais-saied and ezzeddine-ben-cheikh; institutions lists presidency (the ministry and ONH have no institution records and are named in prose); location gov-tunis follows the Carthage-palace presidential-audience precedents. Subcategory presidential-audience is used on ev-saied-abbes-penrec-audience-2026-11-02; the alternative presidential-declaration (ev-saied-carthage-prices-waste-2026-11-06) would also fit the directive format. No amount, deadline or concrete measure is recorded because the communiqué relays none."
+  falsifiable_by: The presidency's own communiqué page, Facebook/X post or a TAP dispatch for 18-19 December 2026 would confirm or correct the exact wording, date, publication time and participants. Any official text announcing concrete measures (decree, ONH purchase price or storage programme, ministry instruction, budget line) would show implementation that this record does not assert. A relay giving a different date, attendee list or wording would correct the record, as would evidence that the audience was not at the Carthage palace. ONH capacity data, ex-mill price series or ministry figures would test the president's cost and storage diagnosis.
+  subcategory: presidential-audience
+- id: ev-jort-120-presidential-advisers-2026-12-16
+  date: 2026-12-16
+  title_en: JORT 120 publishes three presidential decrees appointing or promoting advisers to the President of the Republic
+  title_fr: Le JORT n° 120 publie trois décrets présidentiels nommant ou promouvant des conseillers auprès du Président de la République
+  title_ar: الرائد الرسمي عدد 120 ينشر ثلاثة أوامر رئاسية بتسمية مستشارين لدى رئيس الجمهورية
+  category: political
+  summary: "JORT n° 120 of Friday 18 December 2026 (French edition, 169th year, 9 Rajab 1448; PDF digital-signature timestamp 2026.12.18 16:55:38 +01:00) publishes three presidential decrees dated 16 December 2026 on the team of advisers to President Kaïs Saïed. Decree n° 2026-299 appoints Boubaker Amaidi conseiller principal auprès du Président de la République, chargé des affaires juridiques; Business News says he was previously adviser in charge of the same legal-affairs portfolio. Decree n° 2026-300 promotes Maher Ghedira to conseiller principal auprès du Président de la République, chargé des dossiers sociaux; he had already been adviser for social affairs. Decree n° 2026-301 appoints Mounir Badri conseiller auprès du Président de la République, chargé du protocole; Business News says he had been attaché at the presidency since February 2024. Business News (18 December 2026, 17:42 UTC), Réalités Magazine (18 December 2026), L'Économiste Maghrébin (19 December 2026) and Tunisie
+    Telegraph (18 December 2026) report the same three decrees and portfolios, with spelling variants (Amidi/Ghdira/El Badri; Arabic: بوبكر عميدي، ماهر غديرة، منير البادري). The JORT OCR index confirms decrees 2026-299, 2026-300 and 2026-301 on page 4 of issue 120 and the names Amaidi, Ghedira and Badri; the full gazette PDF could not be downloaded directly (see source notes). The decrees are dated 16 December, before the 17-18 December window checked in the 18 December sweep, and were published in the issue that run found still unpublished at 14:26 UTC on 18 December 2026."
+  actors:
+    - kais-saied
+  institutions:
+    - presidency
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - jort-120-2026-12-18-fr
+    - businessnews-presidential-advisers-2026-12-18
+    - realites-presidential-advisers-2026-12-18
+    - leconomiste-presidential-advisers-2026-12-19
+    - tunisie-telegraph-presidential-advisers-2026-12-18
+  basis: documented
+  reasoning: Grade A because the official JORT n° 120 OCR index on api.jort.tn returns page-4 snippets with the three decree numbers dated 16 December 2026 and the names Boubaker Amaidi, Maher Ghedira and Mounir Badri with their portfolios, and iort.tn lists issue 120 dated 2026/12/18; four press reports read the same issue and give the exact decree-to-name mapping and prior roles. The 18 December sweep checked at 14:26 UTC on 18 December and found issue 120 unpublished; the French PDF signature is 16:55:38 +01:00 (15:55:38 UTC) on 18 December, and index.jort.tn at 2026-12-19T14:03:56Z shows 120 Arabic and 120 French issues for 2026. PIST Jo120 paths returned 404 at 14:03-14:04 UTC on 19 December and jort.tn/lake.jort.tn returned Cloudflare 403, so the full signed PDF was not read directly; the details rest on the official container OCR index snippets (pages 4-5) and press transcriptions. No canonical event records these three decrees; none of Amaidi, Ghedira or Badri has a canonical person id, so
+    actors lists only President Kaïs Saïed (the decrees are presidential) and the three appointees are named in prose only. Presidency and kais-saied exist in canonical data. The event date is the decree date (16 December 2026), consistent with canonical JORT events; publication date is 18 December 2026. Other JORT 120 acts are listed in the notes.
+  falsifiable_by: The signed Arabic and French PDFs of JORT n° 120 at page 4 and the presidential decrees 2026-299, 2026-300 and 2026-301 would confirm or correct the names, spellings, decree numbers, dates, prior roles and portfolios; the Arabic edition is authoritative. Evidence that any decree bears a different number, date or appointee, that one of the appointments was not published in issue 120, or that issue 120 was published on another date would correct the record. Later decrees replacing these advisers or assigning the same portfolios would supersede the appointments.
+  subcategory: appointments
+  documents:
+    - https://jort.tn/pdf/journal-officiel/fr/2026/120/
+    - https://www.iort.tn/siteiort/
+    - https://www.pist.tn/jort/2026/2026F/Jo1202026.pdf
+    - https://businessnews.com.tn/2026/12/18/presidence-de-la-republique-kais-saied-nomme-trois-nouveaux-conseillers/1434595/
+- id: ev-onat-statement-aouina-case-2026-12-18
+  date: 2026-12-18
+  title_en: Tunisian bar association says El Aouina land-title forgery suspect was struck off the roll on 9 May 2025 and sends formal letter to Mosaique FM
+  title_fr: L'Ordre national des avocats affirme que le suspect de l'affaire des titres fonciers d'El Aouina a été radié du tableau le 9 mai 2025 et adresse une mise au point à Mosaique FM
+  title_ar: هيئة المحامين تقول إن المشتبه به في قضية تدليس عقود ملكية العقارات بالعوينة مشطوب من جدول المحامين منذ 9 ماي 2025 وتراسل موزاييك
+  category: legal
+  summary: "On Friday 18 December 2026 the Ordre national des avocats de Tunisie (ONAT / الهيئة الوطنية للمحامين بتونس) issued a formal clarification and sent a letter signed by its dean Boubaker Bethabet (بوبكر بالثابت) to the legal representative of Mosaique FM about coverage of the El Aouina property-title forgery case. The letter objects to a news item broadcast on the evening of 16 December 2026 and republished on the radio's website and social pages under the headline \"dismantling of a network forging property sale deeds led by a lawyer\", saying it summarised the investigation report (محضر الأبحاث) without naming its source and omitted that the administrative data in that report show the person concerned was removed from the roll of lawyers (المحو على اسمه من جدول المحامين) by a disciplinary decision with immediate effect dated 9 May 2025 (09 ماي 2025). ONAT says that since that date he no longer holds any lawyer status or prerogative, that as of 16 December 2026 neither the
+    public prosecutor nor the investigating judge had taken any measure concerning a practising lawyer in the case (لم تقم النيابة العمومية ولا حاكم التحقيق يوم 16 ديسمبر 2026 بأي إجراء يهم محاميا في الملف), and asks the radio to take measures to stop what it calls selective and unverified reporting, recalling earlier oral warnings and defending the profession while affirming its attachment to a free and professional press. Mosaique FM published the ONAT clarification on its Arabic site (JSON-LD datePublished 2026-12-18T18:23:00+00:00, dateModified 2026-12-19T14:01:06+00:00) and appended its own response: the accused drew up the transfer deed in 2023 and the disciplinary strike-off decision was issued in 2025, so he was practising law when he drafted the deed at issue, and drafting ownership-transfer deeds is reserved to lawyers, notaries and the land-registry conservator. Kapitalis French (18 December 2026, 21:49 UTC) reported the statement; Kapitalis Arabic Anbaa Tounes (18 December
+    2026, 19:30:56 UTC), Babnet (18 December 2026, 21:29 Tunis / 20:29 UTC) and Assarih (18 December 2026, 20:23:49 UTC) relayed it. ONAT's own website avocat.org.tn did not list the statement in its communiqués or news pages at check time on 19 December 2026 (latest communiqué dated 20 July 2026; the site identifies Boubaker Bethabet as dean for 2025-2028). The statement is attributed to ONAT; no source read names the suspect."
+  actors:
+    - boubaker-bethabet
+  institutions:
+    - onat
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The suspect in the El Aouina property-title forgery case was a practising lawyer when he drafted the transfer deed, so presenting him as a lawyer reflected the situation at the time of the alleged acts.
+      held_by: Mosaique FM (Arabic, 18 December 2026), in its appended response to ONAT
+      source: mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+      assessment: ONAT states that the disciplinary strike-off with immediate effect is dated 9 May 2025 and that the suspect no longer had lawyer status; Mosaique FM replies that the deed was drawn up in 2023 and the strike-off decision issued in 2025, so he was practising when he drafted the deed, and notes that transfer deeds are reserved to lawyers, notaries and the land-registry conservator. The two dates are not in conflict; the disagreement is over whether describing him as a lawyer was misleading and over the legal characterisation. No bar record or court file was read; kept open and attributed.
+      status: open
+  sources:
+    - kapitalis-onat-fraude-immobiliere-2026-12-18
+    - kapitalis-ar-onat-letter-2026-12-18
+    - mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+    - babnet-onat-aouina-2026-12-18
+    - assarih-onat-aouina-2026-12-18
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Ordre national des avocats de Tunisie (ONAT), letter of 18 December 2026 signed by dean Boubaker Bethabet, as reproduced in Arabic by Kapitalis Anbaa Tounes and relayed by Mosaique FM, Babnet, Assarih and Kapitalis French; the reply to ONAT is held by Mosaique FM (18 December 2026).
+  reasoning: "Grade B: the statement is an official institutional act of ONAT (canonical institution onat; signatory dean Boubaker Bethabet, canonical person boubaker-bethabet), read in full in the Arabic letter text reproduced by Kapitalis Anbaa Tounes and confirmed on the day by the addressee Mosaique FM plus Babnet, Assarih and Kapitalis French. It is not grade A because ONAT's own site (avocat.org.tn) does not host the 18 December letter (latest listed communiqué 20 July 2026, latest news 4 June 2026) and the original signed letter or scan was not retrieved; the Kapitalis reproduction preserves the original's date typo (\"16 ديسمبر 2016\", noted in parentheses as 2026). The event is distinct from the the 16 December event ev-aouina-land-title-forgery-network-2026-12-16 (the 16 December police/judicial operation): it records a separate 18 December institutional statement and Mosaique's response. It bears on that candidate's open dispute over the lawyer's bar status: ONAT confirms the
+    9 May 2025 strike-off with immediate effect and says the prosecutor and investigating judge had taken no measure against a practising lawyer as of 16 December 2026; Mosaique FM replies that the deed was drafted in 2023 before the 2025 strike-off, when he was still practising, and that deed drafting belongs to lawyers, notaries and the land-registry conservator. Both statements are kept attributed and the disagreement over characterisation is recorded as an open dispute; neither statement names the suspect or decides the criminal case. Location is gov-tunis because the case concerns El Aouina in Tunis governorate; ONAT sits in Tunis. Only canonical ids onat, boubaker-bethabet and gov-tunis are cited."
+  falsifiable_by: Retrieval of the signed ONAT letter or an ONAT-hosted communiqué of 18 December 2026 on avocat.org.tn or its official Facebook page would confirm or correct the letter's date, addressee, signatory and wording; Mosaique FM's full reply or a correction would settle its response; the disciplinary decision of 9 May 2025 or the bar-roll record would confirm the strike-off date and effect; the investigation report or the prosecutor's and investigating judge's orders would confirm or refute ONAT's statement that no measure concerned a practising lawyer as of 16 December 2026. Evidence that the suspect was still on the roll in December 2026, that the disciplinary decision bore another date, or that the letter was not sent on 18 December would correct the record.
+  subcategory: land-title-forgery
+  documents:
+    - https://kapitalis.com/anbaa-tounes/2026/12/18/%d8%a8%d8%ab-%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d9%85%d8%aa%d8%b9%d9%84%d9%82%d8%a9-%d8%a8%d9%85%d9%86%d8%b8%d9%88%d8%b1%d9%8a%d9%87%d8%a7-%d9%81%d9%8a-%d8%b5%d9%8a%d8%ba-%d9%84%d8%a7-%d8%aa%d8%b7%d8%a7/
+    - https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1540830/%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D8%B9%D9%82%D9%88%D8%AF-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D9%86-%D8%AA-%D9%88%D8%B6%D8%AD-%D9%88%D9%85%D9%88%D8%B2%D8%A7%D9%8A%D9%8A%D9%83-%D8%AA-%D8%B9%D9%82-%D8%A8
+    - https://www.babnet.net/rttdetail-341786.asp
