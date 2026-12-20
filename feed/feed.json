@@ -3,6 +3,266 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:463f00c3ae3fa574",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La production de phosphate exerce une forte pression sur les ressources en eau",
+      "link": "https://africanmanager.com/la-production-de-phosphate-exerce-une-forte-pression-sur-les-ressources-en-eau/",
+      "published": "2026-12-20T14:03:09Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:bb570670eb1a8d80",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Hongrie : 250 bourses d’études offertes aux étudiants tunisiens pour 2027-2028",
+      "link": "https://africanmanager.com/hongrie-250-bourses-detudes-offertes-aux-etudiants-tunisiens-pour-2027-2028/",
+      "published": "2026-12-20T14:01:19Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:cdab72e16f883b54",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Crabe bleu : le GIPP prévoit un plan d’accompagnement pour les pêcheurs de Radès",
+      "link": "https://africanmanager.com/crabe-bleu-le-gipp-prevoit-un-plan-daccompagnement-pour-les-pecheurs-de-rades/",
+      "published": "2026-12-20T13:59:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:4fcfba0f704ffc90",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les gouvernorats du nord et du centre placés en vigilance jaune",
+      "link": "https://africanmanager.com/les-gouvernorats-du-nord-et-du-centre-places-en-vigilance-jaune/",
+      "published": "2026-12-20T13:57:24Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:1d5246dab0e2f409",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Élèves tunisiens « portés disparus » à Londres | L’ambassade de Tunisie sort de son silence",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/eleves-tunisiens-portes-disparus-a-londres-lambassade-de-tunisie-sort-de-son-silence/",
+      "published": "2026-12-20T13:29:21Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:nawaat:4604e30e937e1681",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "Maladies rares : La double peine des patients tunisiens",
+      "link": "https://nawaat.org/2026/12/20/maladies-rares-la-double-peine-des-patients-tunisiens/",
+      "published": "2026-12-20T12:22:32Z",
+      "lang": "fr",
+      "author": "Sana Adouni"
+    },
+    {
+      "id": "feed:kapitalis:58ee0687ebf6beeb",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Des Tunisiens, de plus en plus jeunes, fuient leur pays",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/des-tunisiens-de-plus-en-plus-jeunes-fuient-leur-pays/",
+      "published": "2026-12-20T11:49:26Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:708ae4832c400acc",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Supporters algériens déchaînés à Tunis | La « fraternité » et le « bon voisinage » piétinés",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/supporters-algeriens-dechaines-a-tunis-la-fraternite-et-le-bon-voisinage-pietinees/",
+      "published": "2026-12-20T11:07:49Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:d42effb67ce649b1",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie : +8% en production d’électricité à fin octobre 26",
+      "link": "https://africanmanager.com/la-production-nationale-delectricite-en-hausse-de-8-a-fin-octobre-2026/",
+      "published": "2026-12-20T09:20:09Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:ffaabb7e58116675",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie, plateforme régionale arabe de coopération TIC",
+      "link": "https://africanmanager.com/la-tunisie-appelee-a-devenir-une-plateforme-regionale-de-cooperation-technologique-arabe/",
+      "published": "2026-12-20T09:19:29Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a1b0d8049e1fa109",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "+27 % en exportations énergétiques à fin octobre 2026",
+      "link": "https://africanmanager.com/hausse-des-exportations-energetiques-de-27-a-fin-octobre-2026/",
+      "published": "2026-12-20T09:16:01Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:2199880f092e1d1e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les infirmiers s’expatrient en masse, alerte leur association",
+      "link": "https://africanmanager.com/les-infirmiers-sexpatrient-en-masse-alerte-leur-association/",
+      "published": "2026-12-20T09:14:39Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:85c2501989e06a53",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie-Sicile : une plateforme transfrontalière pour les TPME",
+      "link": "https://africanmanager.com/tunisie-sicile-une-plateforme-transfrontaliere-daccompagnement-des-tpme/",
+      "published": "2026-12-20T09:04:09Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6a1789f84dfcb075",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "financement des projets des porteurs d’handicap",
+      "link": "https://africanmanager.com/une-serie-de-mesures-en-faveur-des-personnes-en-situation-de-handicap/",
+      "published": "2026-12-20T09:01:54Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:64a8cb623cad1778",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "40 hommes d’affaires à Gammarth les 21 et 22 décembre",
+      "link": "https://africanmanager.com/tunisie-japon-un-forum-economique-a-gammarth-les-21-et-22-decembre/",
+      "published": "2026-12-20T08:58:31Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:32e595c53e602b1c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Publics et privés en quête de solutions à Sfax",
+      "link": "https://africanmanager.com/climat-des-affaires-a-sfax-acteurs-publics-et-prives-a-la-recherche-de-solutions/",
+      "published": "2026-12-20T08:56:49Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:0dd5d07d8929bf1e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Hammamet mobilise les porteurs de projets verts",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/hammamet-mobilise-les-porteurs-de-projets-verts/",
+      "published": "2026-12-20T08:52:27Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:39ce6a45810098e2",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les Houthis appellent à l’évacuation de tous les ports saoudiens donnant sur la mer Rouge",
+      "link": "https://africanmanager.com/les-houthis-appellent-a-levacuation-de-tous-les-ports-saoudiens-donnant-sur-la-mer-rouge/",
+      "published": "2026-12-20T08:50:50Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:21fb730ae189da9b",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les troupes américaines exposées à un « risque accru » si les affrontements reprennent, prévient l’Iran",
+      "link": "https://africanmanager.com/les-troupes-americaines-exposees-a-un-risque-accru-si-les-affrontements-reprennent-previent-liran/",
+      "published": "2026-12-20T08:49:38Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b554a04c822fedf9",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les démocrates contre un plan Trump d’aide militaire à Israël",
+      "link": "https://africanmanager.com/les-democrates-contre-un-plan-trump-daide-militaire-a-israel/",
+      "published": "2026-12-20T08:48:31Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:28746b7962159bbf",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Netanyahu a fait place nette dans son bureau avant son départ",
+      "link": "https://africanmanager.com/netanyahu-a-fait-place-nette-dans-son-bureau-avant-son-depart/",
+      "published": "2026-12-20T08:47:20Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6d38c52c183fcdcf",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Netanyahou promet de poursuivre la mobilisation jusqu’à la chute du gouvernement Eisenkot",
+      "link": "https://africanmanager.com/netanyahou-promet-de-poursuivre-la-mobilisation-jusqua-la-chute-du-gouvernement-eisenkot/",
+      "published": "2026-12-20T08:46:05Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:7e9d641e34c79785",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Les potins du cardiologue | La Société de Cardiologie et les héros de la retraite",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/les-potins-du-cardiologue-la-societe-de-cardiologie-et-les-heros-de-la-retraite/",
+      "published": "2026-12-20T07:49:35Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:nawaat:b411c6d1f23d0813",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "لماذا يصاب سكان منطقة الشوايحية بمرض الليشمانيا؟",
+      "link": "https://nawaat.org/2026/12/20/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b5%d8%a7%d8%a8-%d8%b3%d9%83%d8%a7%d9%86-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d9%8a%d8%ad%d9%8a%d8%a9-%d8%a8%d9%85%d8%b1%d8%b6-%d8%a7/",
+      "published": "2026-12-20T07:29:57Z",
+      "lang": "ar",
+      "author": "Imen Hammami"
+    },
+    {
+      "id": "feed:kapitalis:be9f2b4d47dfe203",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Les Silicon Valley chinoises",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/les-silicon-valley-chinoises/",
+      "published": "2026-12-20T07:07:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:336c10c499243dd1",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Le poème du dimanche | ‘‘Une heure seule’’ de Paul Bélanger",
+      "link": "https://kapitalis.com/tunisie/2026/12/20/le-poeme-du-dimanche-une-heure-seule-de-paul-belanger/",
+      "published": "2026-12-20T06:26:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
       "id": "feed:kapitalis:0fd7467a5d926b74",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11738,266 +11998,6 @@
       "published": "2026-11-28T10:31:14Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:c3b11eaab6463e5d",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunisie | Vers de nouvelles restrictions sur les plastiques à usage unique",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/tunisie-vers-de-nouvelles-restrictions-sur-les-plastiques-a-usage-unique/",
-      "published": "2026-11-28T09:58:33Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:2450efdeb98d3c1c",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Blue Fish et Leila Ben Gacem fêtent 20 ans d’entrepreneuriat social",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/blue-fish-et-leila-ben-gacem-fetent-20-ans-dentrepreneuriat-social/",
-      "published": "2026-11-28T09:27:46Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:nawaat:71cb995855046ab9",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "POUR UNE PHILOSOPHIE DE L’HORIZON COSMIQUE",
-      "link": "https://nawaat.org/2026/11/28/pour-une-philosophie-de-lhorizon-cosmique/",
-      "published": "2026-11-28T09:00:00Z",
-      "lang": "fr",
-      "author": "Zouhaïr Ben Amor"
-    },
-    {
-      "id": "feed:kapitalis:e8c595fadd22c791",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tozeur se prépare pour son Festival des oasis",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/tozeur-se-prepare-pour-son-festival-des-oasis/",
-      "published": "2026-11-28T08:24:29Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:30b34ecb2b6d40a9",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Des financements européens en faveur de 457 PME tunisiennes",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/des-financements-europeens-en-faveur-de-457-pme-tunisiennes/",
-      "published": "2026-11-28T07:57:23Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:1da9c00db1bc6e48",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "L’Italie finance un projet de formation des jeunes tunisiens dans le tourisme",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/litalie-finance-un-projet-de-formation-des-jeunes-tunisiens-dans-le-tourisme/",
-      "published": "2026-11-28T07:34:13Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:8aa7822ed3d6e777",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’intégrité de la gouvernance au coeur d’une série de réunions d’experts",
-      "link": "https://africanmanager.com/lintegrite-de-la-gouvernance-au-coeur-dune-serie-de-reunions-dexperts/",
-      "published": "2026-11-28T07:18:17Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6d1964f492126ea3",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "granulats, ciments et maîtrise des coûts des infrastructures au programme le 2 décembre",
-      "link": "https://africanmanager.com/granulats-ciments-et-maitrise-des-couts-des-infrastructures-au-programme-le-2-decembre/",
-      "published": "2026-11-28T07:17:12Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b5b6f2be9b862a4c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Trois décrets approuvant des accords de coopération et de financement avec le Brésil, les Pays-Bas et l’Allemagne",
-      "link": "https://africanmanager.com/trois-decrets-approuvant-des-accords-de-cooperation-et-de-financement-avec-le-bresil-les-pays-bas-et-lallemagne/",
-      "published": "2026-11-28T07:12:25Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:37afcd05560d1c77",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le président Saïed appelle à conjuguer tous les efforts pour réformer l’école",
-      "link": "https://africanmanager.com/le-president-saied-appelle-a-conjuguer-tous-les-efforts-pour-reformer-lecole/",
-      "published": "2026-11-28T07:10:57Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:bb88083943057c77",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "United ATS veut faire de la Tunisie un pôle de formation aéronautique",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/united-ats-veut-faire-de-la-tunisie-un-pole-de-formation-aeronautique/",
-      "published": "2026-11-28T07:10:03Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:bb112cdffc877db3",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Enseignement supérieur : les secrétaires généraux des universités face au défi de l’IA",
-      "link": "https://africanmanager.com/enseignement-superieur-les-secretaires-generaux-des-universites-face-au-defi-de-lia/",
-      "published": "2026-11-28T07:07:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:fc920b196db84f6b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Energie solaire : La CONECT appelle l’ARP à rétablir les allégements fiscaux et douaniers",
-      "link": "https://africanmanager.com/energie-solaire-la-conect-appelle-larp-a-retablir-les-allegements-fiscaux-et-douaniers/",
-      "published": "2026-11-28T07:04:41Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:964c1f89cadd04f2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Valorisation des déchets de construction: Zouari veut une feuille de route rapide",
-      "link": "https://africanmanager.com/valorisation-des-dechets-de-construction-zouari-veut-une-feuille-de-route-rapide/",
-      "published": "2026-11-28T07:02:50Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b6156c4f90425776",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Cancer du sein : Ferjani plaide pour un dépistage dès la première ligne",
-      "link": "https://africanmanager.com/cancer-du-sein-ferjani-plaide-pour-un-depistage-des-la-premiere-ligne/",
-      "published": "2026-11-28T07:01:08Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:92c4fbf86907e208",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Poutine dévoile un nouveau sous-marin nucléaire doté d’armes hypersoniques",
-      "link": "https://africanmanager.com/poutine-devoile-un-nouveau-sous-marin-nucleaire-dote-darmes-hypersoniques/",
-      "published": "2026-11-28T06:58:45Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:714ce24b7ef57387",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les bijoutiers protestent et appellent à la révision des lois régissant les métaux précieux",
-      "link": "https://africanmanager.com/les-bijoutiers-protestent-et-appellent-a-la-revision-des-lois-regissant-les-metaux-precieux/",
-      "published": "2026-11-28T06:58:30Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a6d6bb56218856bc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Dette : S&P maintient la note de la France mais menace de la dégrader",
-      "link": "https://africanmanager.com/dette-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader/",
-      "published": "2026-11-28T06:55:14Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d55de23ef784bcd2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Yaïr Golan met en garde contre une alliance avec le Likoud",
-      "link": "https://africanmanager.com/yair-golan-met-en-garde-contre-une-alliance-avec-le-likoud/",
-      "published": "2026-11-28T06:54:05Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:800c1a3669fa8850",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Netanyahu prêt à officier comme 2ème Premier ministre en alternance avec Eisenkot",
-      "link": "https://africanmanager.com/netanyahu-pret-a-officier-comme-2eme-premier-ministre-en-alternance-avec-eisenkot/",
-      "published": "2026-11-28T06:52:36Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3512e391be4a2222",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les Gardiens de la révolution menacent leurs ennemis d’actions aériennes et maritimes",
-      "link": "https://africanmanager.com/les-gardiens-de-la-revolution-menacent-leurs-ennemis-dactions-aeriennes-et-maritimes/",
-      "published": "2026-11-28T06:51:45Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:134135272efaddb6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Israël se prépare à d’éventuelles attaques liées à l’Iran sur son sol",
-      "link": "https://africanmanager.com/israel-se-prepare-a-deventuelles-attaques-liees-a-liran-sur-son-sol/",
-      "published": "2026-11-28T06:49:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:554dfb692f8433ce",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "De Roubtzoff à Zoubeir Turki, les Tunisiennes au premier plan",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/de-roubtzoff-a-zoubeir-turki-les-tunisiennes-au-premier-plan/",
-      "published": "2026-11-28T06:27:35Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:a686035ae0c03888",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Coopération 2027-2031 | La Tunisie et l’Onu renforcent leur partenariat",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/cooperation-2027-2031-la-tunisie-et-lonu-renforcent-leur-partenariat/",
-      "published": "2026-11-27T22:45:15Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:fc7e7a2ba9635ece",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Club sportif sfaxien | Mohamed Absi victime d’un accident de la route",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/club-sportif-sfaxien-mohamed-absi-victime-dun-accident-de-la-route/",
-      "published": "2026-11-27T22:31:36Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:c25b7dce9f0bb968",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Le ministre de la Santé met à l’honneur le Dr Yassine Belghith, lauréat du TOYP 2026",
-      "link": "https://kapitalis.com/tunisie/2026/11/27/le-ministre-de-la-sante-met-a-lhonneur-le-dr-yassine-belghith-laureat-du-toyp-2026/",
-      "published": "2026-11-27T22:12:29Z",
-      "lang": "fr",
-      "author": "Yusra NY"
     }
   ]
 }
