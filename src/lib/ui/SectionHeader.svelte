@@ -41,7 +41,7 @@
 		gap: var(--s-2);
 		margin: 0 0 var(--s-2);
 		font-family: var(--font-mono);
-		font-size: 11px;
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 	}

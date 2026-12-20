@@ -381,7 +381,8 @@ const figures = $derived.by<Figure[]>(() => {
 	.why-btn::after {
 		content: '';
 		position: absolute;
-		inset: calc((10px - var(--touch)) / 2) -6px;
+		inset-block: calc((1em - var(--touch)) / 2);
+		inset-inline: 0;
 	}
 	.why-btn:hover,
 	.why-btn[aria-expanded='true'] {

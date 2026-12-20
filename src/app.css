@@ -312,7 +312,7 @@ svg {
 .archive-eyebrow {
 	display: block;
 	font-family: var(--font-mono);
-	font-size: 11px;
+	font-size: var(--t-xs);
 	font-weight: 500;
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
@@ -353,6 +353,9 @@ svg {
 [dir='rtl'] .archive-eyebrow,
 [dir='rtl'] .archive-title {
 	letter-spacing: 0;
+}
+[dir='rtl'] .archive-eyebrow {
+	font-family: 'IBM Plex Sans Arabic', var(--font-mono);
 }
 [dir='rtl'] .archive-title {
 	font-family: 'IBM Plex Sans Arabic', var(--font-display);

@@ -129,6 +129,7 @@ html[lang='ar'] .prose[data-lang='en'][data-fallback~='ar'] {
 	color: var(--text-muted);
 }
 html[lang='ar'] .kind {
+	font-family: 'IBM Plex Sans Arabic', var(--font-mono);
 	letter-spacing: 0;
 }
 
@@ -229,6 +230,10 @@ h3.grp {
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
 	color: var(--text-muted);
+}
+html[lang='ar'] h3.grp {
+	font-family: 'IBM Plex Sans Arabic', var(--font-mono);
+	letter-spacing: 0;
 }
 
 .rows,
@@ -335,6 +340,10 @@ sup.marks a:hover {
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
 	color: var(--text-muted);
+}
+html[lang='ar'] .facts dt {
+	font-family: 'IBM Plex Sans Arabic', var(--font-mono);
+	letter-spacing: 0;
 }
 
 .facts dd {
