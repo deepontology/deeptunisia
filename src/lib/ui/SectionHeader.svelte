@@ -39,9 +39,9 @@
 		display: flex;
 		align-items: baseline;
 		gap: var(--s-2);
-		margin: 0 0 var(--s-3);
+		margin: 0 0 var(--s-2);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 	}
@@ -64,12 +64,18 @@
 
 	.title {
 		margin: 0;
-		font-family: var(--font-read);
+		font-family: var(--font-display);
 		font-size: var(--step-2);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
+		font-weight: 700;
+		line-height: 1.22;
+		letter-spacing: -0.02em;
 		color: var(--text-primary);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-wrap: balance;
+	}
+	:global([dir='rtl']) .title {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
 	}
 
 	.dek {

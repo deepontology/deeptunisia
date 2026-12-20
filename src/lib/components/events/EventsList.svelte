@@ -138,12 +138,12 @@
 		background: var(--accent-muted);
 	}
 	.date {
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		color: var(--text-faint);
 		white-space: nowrap;
 	}
 	.title {
-		font-size: var(--t-sm);
+		font-size: var(--t-base);
 		line-height: var(--lh-snug);
 		color: var(--text-secondary);
 	}

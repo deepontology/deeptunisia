@@ -352,8 +352,8 @@
 		display: flex;
 		gap: var(--s-2);
 		margin-inline-start: auto;
+		flex-wrap: wrap;
 	}
-
 
 	.weights {
 		padding: var(--s-5) var(--s-6);
@@ -398,21 +398,23 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		padding: var(--s-2) var(--s-6);
+		min-height: 32px;
+		padding: var(--s-3) var(--s-6);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-faint);
 		cursor: pointer;
 		list-style: none;
+		transition: color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out);
 	}
 	.legend-wrap summary::-webkit-details-marker {
 		display: none;
 	}
 	.legend-wrap summary::before {
 		content: '▸';
-		font-size: 9px;
+		font-size: 10px;
 		transition: transform var(--dur-fast) var(--ease-out);
 	}
 	.legend-wrap[open] summary::before {
@@ -420,6 +422,7 @@
 	}
 	.legend-wrap summary:hover {
 		color: var(--text-primary);
+		background: var(--surface-hover);
 	}
 	.legend {
 		display: grid;
@@ -481,12 +484,12 @@
 		background: var(--surface-panel);
 		border-bottom: 1px solid var(--border-default);
 		font-weight: 400;
-		font-size: 10px;
+		font-size: 10.5px;
 		text-transform: uppercase;
 		letter-spacing: 0.07em;
 		color: var(--text-faint);
 		text-align: start;
-		padding: 7px 10px;
+		padding: 8px 10px;
 		white-space: nowrap;
 	}
 	thead th.sorted {
@@ -510,7 +513,7 @@
 		width: 40px;
 		text-align: end;
 		color: var(--text-faint);
-		font-size: 10.5px;
+		font-size: 11px;
 	}
 	.role-col {
 		color: var(--text-secondary);
@@ -572,7 +575,7 @@
 		opacity: 1;
 	}
 	.v {
-		font-size: 11px;
+		font-size: 11.5px;
 		color: var(--text-secondary);
 	}
 	td.comp .v {
@@ -634,21 +637,23 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		padding: var(--s-4) var(--s-6);
+		min-height: 32px;
+		padding: var(--s-3) var(--s-6);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-faint);
 		cursor: pointer;
 		list-style: none;
+		transition: color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out);
 	}
 	.sensitivity summary::-webkit-details-marker {
 		display: none;
 	}
 	.sensitivity summary::before {
 		content: '▸';
-		font-size: 9px;
+		font-size: 10px;
 		transition: transform var(--dur-fast) var(--ease-out);
 	}
 	.sensitivity[open] summary::before {
@@ -656,6 +661,7 @@
 	}
 	.sensitivity summary:hover {
 		color: var(--text-primary);
+		background: var(--surface-hover);
 	}
 	.sens {
 		padding: 0 var(--s-6) var(--s-5);
@@ -682,5 +688,34 @@
 		line-height: var(--lh-snug);
 		color: var(--text-secondary);
 		max-width: 60ch;
+	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.legend-wrap summary,
+		.sensitivity summary {
+			min-height: var(--touch, 44px);
+		}
+		input[type='range'] {
+			min-height: var(--touch, 44px);
+		}
+	}
+	@media (max-width: 680px) {
+		.toolbar {
+			gap: var(--s-4);
+			padding: var(--s-3) var(--s-5);
+		}
+		.modes {
+			margin-inline-start: 0;
+		}
+		.weights {
+			padding: var(--s-4) var(--s-5);
+		}
+		.legend-wrap summary,
+		.sensitivity summary {
+			padding-inline: var(--s-5);
+		}
+		.caveat {
+			padding: var(--s-5);
+		}
 	}
 </style>

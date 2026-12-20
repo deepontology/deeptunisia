@@ -164,11 +164,12 @@
 	{@html `<script type="application/ld+json">${DATASET_LD_JSON}</script>`}
 </svelte:head>
 
-<div class="page">
-	<header class="page-head">
-		<span class="eyebrow">{t('data.eyebrow')}</span>
-		<h1>{t('data.title')}</h1>
-		<div class="lede"><Content view="data" section="lede" /></div>
+<div class="page archive-page">
+	<div class="data-sheet">
+	<header class="archive-head">
+		<span class="archive-eyebrow">{t('data.eyebrow')}</span>
+		<h1 class="archive-title">{t('data.title')}</h1>
+		<div class="archive-lede"><Content view="data" section="lede" /></div>
 	</header>
 
 	<div class="downloads">
@@ -250,7 +251,7 @@
 		<h2>{t('data.schema.entityModel')}</h2>
 	</div>
 
-	<table class="schema">
+	<div class="table-scroll"><table class="schema">
 		<thead>
 			<tr><th>{t('data.schema.type')}</th><th>{t('data.schema.purpose')}</th><th>{t('data.schema.keyFields')}</th></tr>
 		</thead>
@@ -263,7 +264,7 @@
 				</tr>
 			{/each}
 		</tbody>
-	</table>
+	</table></div>
 
 	<div class="prose">
 		<Content view="data" section="caveats" params={caveatParams} />
@@ -271,7 +272,7 @@
 		<h2>{t('coverage.title')}</h2>
 		<p>{t('coverage.subtitle')}</p>
 
-		<table class="schema">
+		<div class="table-scroll"><table class="schema">
 			<thead>
 				<tr>
 					<th>{t('coverage.presidential')}</th>
@@ -292,10 +293,10 @@
 					</tr>
 				{/each}
 			</tbody>
-		</table>
+		</table></div>
 
 		<h2>{t('coverage.cards')}</h2>
-		<table class="schema">
+		<div class="table-scroll"><table class="schema">
 			<thead>
 				<tr>
 					<th>{t('coverage.histogram.sections')}</th>
@@ -310,7 +311,7 @@
 					</tr>
 				{/each}
 			</tbody>
-		</table>
+		</table></div>
 
 		<h2>{t('coverage.queue')}</h2>
 		<p>{t('coverage.queueNote')}</p>
@@ -336,7 +337,7 @@
 
 		<h2>{t('coverage.byKind')}</h2>
 		<p>{t('coverage.byKindNote')}</p>
-		<table class="schema">
+		<div class="table-scroll"><table class="schema">
 			<thead>
 				<tr>
 					<th>{t('about.review.claimtype')}</th>
@@ -362,11 +363,11 @@
 					</tr>
 				{/each}
 			</tbody>
-		</table>
+		</table></div>
 
 		<h2>{t('coverage.flags')}</h2>
 		<p>{t('coverage.flagsNote')}</p>
-		<table class="schema">
+		<div class="table-scroll"><table class="schema">
 			<thead>
 				<tr>
 					<th>{t('coverage.reviewed.bucket')}</th>
@@ -393,43 +394,31 @@
 					</tr>
 				{/each}
 			</tbody>
-		</table>
+		</table></div>
 		<p>{t('coverage.examinedNote')}</p>
 
 		<Content view="data" section="rebuild" />
 	</div>
+	</div>
 </div>
 
 <style>
-	.page {
-		flex: 1;
-		overflow-y: auto;
-		padding: 32px 22px 90px;
+	.data-sheet {
+		max-width: 1120px;
+		margin-inline: auto;
+		padding: 34px 24px 96px;
 	}
-	.page-head {
-		max-width: 76ch;
-	}
-	h1 {
-		font-size: 30px;
-		margin: 4px 0 12px;
-		font-family: var(--font-serif);
-	}
-	.lede {
-		margin: 0;
-		font-size: 15.5px;
-		line-height: 1.7;
-		color: var(--text-secondary);
-	}
-	.lede :global(p) {
-		margin: 0 0 12px;
-	}
-	.prose :global(h2) {
-		font-family: var(--font-serif);
+	.prose {
+		max-width: 68ch;
+		padding: 0;
 	}
 	.verification-states {
-		margin: 0 0 14px;
+		margin: 0 0 18px;
 		padding-inline-start: 22px;
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 15px;
+		line-height: 1.6;
+		color: var(--text-secondary);
 	}
 	.verification-states li {
 		margin-bottom: 6px;
@@ -437,179 +426,219 @@
 
 	.downloads {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-		gap: 10px;
-		margin: 24px 0 8px;
-		max-width: 1200px;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		column-gap: 24px;
+		margin: 0 0 22px;
 	}
+	.dl-card {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 8px;
+		min-width: 0;
+		padding-block: 14px 4px;
+		border-top: 1px solid var(--border-strong);
+	}
+	.dl-card .dl {
+		flex: none;
+		width: 100%;
+	}
+	.dl {
+		display: flex;
+		flex-direction: column;
+		gap: 5px;
+		padding: 0;
+		border: none;
+		border-radius: 0;
+		background: transparent;
+		text-decoration: none;
+	}
+	.dl:hover .dl-name {
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.22em;
+	}
+	.dl-name {
+		font-family: var(--font-display);
+		font-size: 14px;
+		font-weight: 600;
+		letter-spacing: -0.01em;
+		color: var(--accent);
+		overflow-wrap: anywhere;
+	}
+	.dl-desc {
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.5;
+		color: var(--text-secondary);
+	}
+	.dl-meta {
+		margin-top: 3px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--text-muted);
+	}
+	.dl-card :global(.btn) {
+		min-height: 32px;
+		padding: 4px 0;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--text-muted);
+	}
+	.dl-card :global(.btn):hover {
+		color: var(--accent);
+	}
+
 	.more-tables {
-		max-width: 1200px;
-		margin: 8px 0 24px;
+		margin: 10px 0 30px;
+		padding-top: 14px;
+		border-top: 1px solid var(--border-subtle);
 	}
 	.more-tables h2 {
+		margin: 0 0 10px;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		font-weight: 500;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin: 0 0 var(--s-2);
+		color: var(--text-muted);
 	}
 	.more-tables ul {
 		display: flex;
 		flex-wrap: wrap;
-		gap: var(--s-2) var(--s-5);
+		gap: 6px 18px;
 		list-style: none;
 		margin: 0;
 		padding: 0;
 	}
 	.more-tables li {
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: 12.5px;
 	}
 	.more-tables a {
 		color: var(--text-secondary);
-		text-decoration: none;
+		text-decoration: underline;
+		text-decoration-color: var(--border-default);
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.18em;
 	}
 	.more-tables a:hover {
 		color: var(--accent);
-		text-decoration: underline;
+		text-decoration-color: var(--accent);
 	}
 	.more-tables .machine {
 		display: flex;
 		flex-wrap: wrap;
-		gap: var(--s-2) var(--s-5);
-		margin: var(--s-3) 0 0;
+		gap: 6px 16px;
+		margin: 12px 0 0;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11.5px;
 	}
 	.more-tables .machine a {
-		color: var(--text-faint);
-	}
-	.dl-card {
-		display: flex;
-		flex-direction: column;
-		gap: var(--s-2);
-	}
-	.dl-card .dl {
-		flex: 1;
-	}
-	.dl-card :global(.btn) {
-		align-self: flex-start;
-	}
-	.dl {
-		display: flex;
-		flex-direction: column;
-		gap: 4px;
-		padding: 13px 15px;
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
-		background: var(--surface-raised);
+		color: var(--text-muted);
+		border: none;
 		text-decoration: none;
-		transition: border-color 0.14s, background 0.14s;
 	}
-	.dl:hover {
-		border-color: var(--accent);
-		background: var(--surface-panel);
-	}
-	.dl.primary {
-		border-left: 3px solid var(--accent);
-	}
-	.dl-name {
-		font-family: var(--font-mono);
-		font-size: 13px;
-		color: var(--accent);
-	}
-	.dl-desc {
-		font-size: 11.5px;
+	.more-tables .machine a:hover {
 		color: var(--text-secondary);
-		line-height: 1.45;
-	}
-	.dl-meta {
-		font-size: 9.5px;
-		color: var(--text-faint);
-		margin-top: 2px;
+		text-decoration: underline;
 	}
 
 	.example {
-		margin: 6px 0 18px;
+		margin: 4px 0 26px;
 		padding: 14px 16px;
-		background: var(--surface-sunken);
+		max-width: 68ch;
 		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
+		background: var(--surface-sunken);
 		overflow-x: auto;
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		line-height: 1.6;
+		font-size: 12.5px;
+		line-height: 1.55;
 		color: var(--text-secondary);
-		max-width: 900px;
 	}
 
+	.table-scroll {
+		overflow-x: auto;
+		margin: 8px 0 20px;
+		-webkit-overflow-scrolling: touch;
+	}
 	table.schema {
 		border-collapse: collapse;
-		font-size: 12px;
 		width: 100%;
-		max-width: 1100px;
-		margin: 6px 0 14px;
+		min-width: 560px;
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.45;
 	}
 	.schema th,
 	.schema td {
-		text-align: left;
+		text-align: start;
 		vertical-align: top;
-		padding: 7px 16px 7px 0;
+		padding: 9px 14px 9px 0;
 		border-bottom: 1px solid var(--border-subtle);
 	}
 	.schema th {
-		font-size: 10px;
+		font-family: var(--font-mono);
+		font-size: 10.5px;
+		font-weight: 500;
 		text-transform: uppercase;
-		letter-spacing: 0.07em;
-		color: var(--text-faint);
-		font-weight: 400;
+		letter-spacing: var(--track-caps);
+		color: var(--text-muted);
+		white-space: nowrap;
+	}
+	.schema td {
+		color: var(--text-secondary);
 	}
 	.sname {
-		font-weight: 500;
+		font-family: var(--font-display);
+		font-size: 12.5px;
+		font-weight: 600;
+		color: var(--text-primary);
 		white-space: nowrap;
 	}
 	.spurpose {
-		color: var(--text-secondary);
 		max-width: 34ch;
-		line-height: 1.5;
 	}
 	.sfields {
-		font-size: 10.5px;
-		color: var(--text-faint);
-		line-height: 1.6;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--text-muted);
+		line-height: 1.5;
+		overflow-wrap: anywhere;
 	}
 
 	.queue {
 		list-style: none;
 		padding: 0;
-		margin: 8px 0 14px;
-		max-width: 900px;
+		margin: 8px 0 16px;
 	}
 	.queue li {
 		display: flex;
 		justify-content: space-between;
 		gap: 16px;
-		padding: 5px 0;
+		padding: 7px 0;
 		border-bottom: 1px solid var(--border-subtle);
-		font-size: 12.5px;
+		font-family: var(--font-read);
+		font-size: 14px;
 	}
 	.queue .mono {
-		color: var(--text-faint);
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
 	.hist-track {
 		display: inline-block;
 		width: 80px;
-		height: 7px;
+		height: 6px;
+		margin-inline-end: 6px;
+		vertical-align: middle;
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-subtle);
-		border-radius: 999px;
+		border-radius: var(--r-xs);
 		overflow: hidden;
-		vertical-align: middle;
-		margin-inline-end: 6px;
 	}
 	.hist-fill {
 		display: block;
@@ -617,7 +646,36 @@
 		background: var(--accent);
 	}
 	.hist-pct {
-		font-size: 10.5px;
+		font-family: var(--font-mono);
+		font-size: 11px;
+		color: var(--text-muted);
 		vertical-align: middle;
+	}
+	:global([dir='rtl']) .more-tables h2,
+	:global([dir='rtl']) .schema th {
+		letter-spacing: 0;
+	}
+	@media (max-width: 900px) {
+		.downloads {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	@media (max-width: 680px) {
+		.data-sheet {
+			padding: 24px 18px 72px;
+		}
+	}
+	@media (max-width: 560px) {
+		.downloads {
+			grid-template-columns: 1fr;
+		}
+		.dl-card :global(.btn) {
+			min-height: var(--touch, 44px);
+		}
+		.more-tables a {
+			display: inline-flex;
+			align-items: center;
+			min-height: 36px;
+		}
 	}
 </style>

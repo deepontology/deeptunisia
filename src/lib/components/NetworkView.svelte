@@ -1951,7 +1951,7 @@
 			display: none;
 		}
 		.fam {
-			height: 32px;
+			height: var(--touch, 44px);
 		}
 	}
 
@@ -2751,14 +2751,15 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--s-2);
+		min-height: 28px;
 		cursor: pointer;
 		list-style: none;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-muted);
-		padding: 3px var(--s-3);
+		padding: 4px var(--s-4);
 		border: 1px solid var(--border-subtle);
 		border-radius: var(--r-sm);
 		background: transparent;
@@ -2773,14 +2774,14 @@
 		position: absolute;
 		top: calc(100% + 6px);
 		inset-inline-start: 0;
-		width: 244px;
+		width: min(260px, calc(100vw - 32px));
 		max-height: min(68vh, 460px);
 		overflow: auto;
 		padding: var(--s-3) var(--s-5) var(--s-5);
 		border-radius: var(--r-sm);
 		background: color-mix(in oklch, var(--surface-overlay) 96%, transparent);
 		border: 1px solid var(--border-default);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		color: var(--text-secondary);
 		backdrop-filter: blur(8px);
 		box-shadow: 0 8px 24px oklch(0% 0 0 / 0.28);
@@ -3015,6 +3016,30 @@
 		min-height: 0;
 	}
 
+	@media (max-width: 680px), (pointer: coarse) {
+		.legend summary,
+		.cmp-exit,
+		.offmap button,
+		.clear-focus,
+		.a11y summary,
+		.rowopen {
+			min-height: var(--touch, 44px);
+		}
+		.a11y summary {
+			line-height: var(--touch, 44px);
+		}
+	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.legend summary,
+		.cmp-exit,
+		.offmap button,
+		.clear-focus,
+		.a11y summary,
+		.rowopen {
+			min-height: var(--touch, 44px);
+		}
+	}
 	@media (prefers-reduced-motion: reduce) {
 		.box,
 		.seat,

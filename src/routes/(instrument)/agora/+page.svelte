@@ -900,6 +900,7 @@
 		padding: var(--s-7) var(--s-8);
 		background: var(--surface-raised);
 		border: 1px solid var(--border-subtle);
+		border-inline-start: 2px solid var(--accent);
 		border-radius: var(--r-lg);
 		box-shadow: var(--elev-1);
 	}
@@ -912,14 +913,17 @@
 		margin-bottom: var(--s-2);
 	}
 	.soon h1 {
-		font-family: var(--font-serif);
-		font-weight: 560;
-		line-height: var(--lh-snug);
+		font-family: var(--font-display);
+		font-weight: 600;
+		line-height: var(--lh-tight);
+		letter-spacing: -0.02em;
 	}
 	.soon p {
 		margin: var(--s-2) 0 0;
-		color: var(--text-secondary);
+		font-family: var(--font-read);
+		font-size: 15px;
 		line-height: var(--lh-normal);
+		color: var(--text-secondary);
 	}
 	header {
 		display: flex;
@@ -929,7 +933,7 @@
 		flex-wrap: wrap;
 	}
 	h1 {
-		font-size: var(--t-lg);
+		font-size: var(--t-xl);
 		margin: 0;
 	}
 	.sub,
@@ -1037,8 +1041,15 @@
 
 	.error {
 		margin: 0;
-		color: var(--basis-unsubstantiated);
+		padding: var(--s-4) var(--s-5);
+		border: 1px solid color-mix(in oklch, var(--basis-unsubstantiated) 35%, transparent);
+		border-inline-start: 2px solid var(--basis-unsubstantiated);
+		border-radius: var(--r-md);
+		background: color-mix(in oklch, var(--basis-unsubstantiated) 7%, transparent);
+		color: var(--text-primary);
 		font-size: var(--t-sm);
+		line-height: 1.5;
+		overflow-wrap: anywhere;
 	}
 	.offline {
 		margin: 0 0 var(--s-4);
@@ -1050,6 +1061,12 @@
 	@media (max-width: 900px) {
 		.agora {
 			padding: var(--s-6) var(--s-5) var(--s-10);
+		}
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.rail-collapse,
+		.rail-toggle {
+			min-height: var(--touch, 44px);
 		}
 	}
 </style>

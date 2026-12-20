@@ -166,9 +166,12 @@
 		content: ' ';
 	}
 
-	@media (max-width: 900px) {
+	@media (max-width: 680px), (pointer: coarse) {
 		.about-toggle {
-			min-height: 28px;
+			height: auto;
+			min-height: var(--touch, 44px);
+			padding-inline: var(--s-4);
+			font-size: var(--t-xs);
 		}
 	}
 </style>

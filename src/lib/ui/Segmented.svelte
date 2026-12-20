@@ -169,4 +169,12 @@
 		padding: 0 var(--s-5);
 		font-size: var(--t-xs);
 	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.s-xs button,
+		.s-sm button {
+			height: auto;
+			min-height: var(--touch, 44px);
+		}
+	}
 </style>

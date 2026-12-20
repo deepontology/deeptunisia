@@ -210,7 +210,7 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-5);
-		padding: var(--s-2) var(--s-6);
+		padding: var(--s-3) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
 		flex-wrap: wrap;
 	}
@@ -239,15 +239,17 @@
 		gap: var(--s-2);
 		border: 1px solid var(--border-default);
 		border-radius: var(--r-sm);
-		padding: 2px 9px;
-		font-size: var(--t-2xs);
+		padding: 4px 10px;
+		font-size: var(--t-xs);
 		color: var(--text-secondary);
 		background: var(--surface-raised);
 		white-space: nowrap;
+		transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 	}
 	.chip:hover {
 		color: var(--text-primary);
 		border-color: var(--border-strong);
+		background: var(--surface-hover);
 	}
 	.chip.on {
 		color: var(--accent-text);
@@ -367,6 +369,22 @@
 		}
 		.filters {
 			padding: var(--s-2) var(--s-4);
+		}
+		.records summary {
+			min-height: var(--touch, 44px);
+		}
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.chip,
+		.thread-x {
+			min-height: var(--touch, 44px);
+		}
+		.chip {
+			min-width: var(--touch, 44px);
+			justify-content: center;
+		}
+		.thread-x {
+			min-width: var(--touch, 44px);
 		}
 	}
 </style>

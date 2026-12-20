@@ -846,7 +846,7 @@
 	}
 	.era-label {
 		font-family: var(--font-mono);
-		font-size: 9px;
+		font-size: 10px;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
 	}
@@ -861,7 +861,7 @@
 	}
 	.tick-label {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: 10px;
 		fill: var(--text-faint);
 	}
 	.tick-label.major {
@@ -987,7 +987,7 @@
 	}
 	.gl-date {
 		font-family: var(--font-mono);
-		font-size: 10px;
+		font-size: 10.5px;
 		fill: var(--text-faint);
 	}
 	.gl-title {
@@ -1028,7 +1028,7 @@
 	}
 	.axis-tag {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: 10px;
 		fill: var(--text-primary);
 	}
 	.empty {
@@ -1136,5 +1136,13 @@
 		border-radius: 2px;
 		background: var(--c, var(--text-muted));
 		align-self: center;
+	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.z-btn,
+		.pop-head button,
+		.pop-row {
+			min-height: var(--touch, 44px);
+		}
 	}
 </style>

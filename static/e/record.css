@@ -67,7 +67,14 @@ html[lang='ar'] body {
 .sheet {
 	max-width: var(--measure);
 	margin-inline: auto;
-	padding: var(--s-6) var(--s-5) var(--s-11);
+	padding-block: var(--s-8) var(--s-11);
+	padding-inline: var(--s-6);
+}
+@media (max-width: 680px) {
+	.sheet {
+		padding-block: var(--s-6) var(--s-11);
+		padding-inline: var(--s-5);
+	}
 }
 
 /* ---------------------------------------------------------------------------
@@ -112,20 +119,32 @@ html[lang='ar'] .prose[data-lang='en'][data-fallback~='ar'] {
    --------------------------------------------------------------------------- */
 
 .kind {
+	display: block;
 	margin: 0 0 var(--s-3);
-	font-family: var(--font-sans);
-	font-size: var(--step--1);
+	font-family: var(--font-mono);
+	font-size: var(--t-xs);
+	font-weight: 500;
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
 	color: var(--text-muted);
 }
+html[lang='ar'] .kind {
+	letter-spacing: 0;
+}
 
 h1 {
-	margin: 0 0 var(--s-3);
+	margin: 0 0 var(--s-4);
+	font-family: var(--font-display);
 	font-size: var(--step-3);
-	line-height: var(--lh-tight);
-	letter-spacing: var(--track-tight);
-	font-weight: 600;
+	line-height: 1.06;
+	letter-spacing: -0.03em;
+	font-weight: 700;
+	text-wrap: balance;
+}
+html[lang='ar'] h1 {
+	font-family: 'IBM Plex Sans Arabic', var(--font-display);
+	letter-spacing: 0;
+	line-height: 1.18;
 }
 
 .alt {
@@ -156,17 +175,18 @@ h1 {
 
 .standing {
 	margin: var(--s-8) 0 var(--s-9);
-	padding: var(--s-5);
-	border: var(--rule);
+	padding-block: var(--s-4);
+	padding-inline: var(--s-5) var(--s-2);
+	border-block: var(--rule);
 	border-inline-start: var(--s-2) solid var(--text-primary);
-	border-radius: var(--r-sm);
-	background: color-mix(in oklab, var(--text-primary) 4%, transparent);
+	border-radius: 0;
+	background: transparent;
 }
 
 .standing .sl {
-	margin: 0 0 var(--s-2);
-	font-size: var(--step--1);
-	line-height: var(--lh-snug);
+	margin: 0 0 var(--s-3);
+	font-size: var(--step-0);
+	line-height: var(--lh-normal);
 }
 
 .standing .sl:last-child {
@@ -189,17 +209,23 @@ h2 {
 	margin: var(--s-10) 0 var(--s-4);
 	padding-top: var(--s-5);
 	border-top: var(--rule);
-	font-family: var(--font-sans);
-	font-size: var(--step-0);
-	letter-spacing: var(--track-wide);
+	font-family: var(--font-display);
+	font-size: var(--t-sm);
+	font-weight: 600;
+	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
-	color: var(--text-secondary);
+	color: var(--text-muted);
+}
+html[lang='ar'] h2 {
+	font-family: 'IBM Plex Sans Arabic', var(--font-display);
+	letter-spacing: 0;
 }
 
 h3.grp {
 	margin: var(--s-6) 0 var(--s-2);
-	font-family: var(--font-sans);
-	font-size: var(--step--1);
+	font-family: var(--font-mono);
+	font-size: var(--t-xs);
+	font-weight: 500;
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
 	color: var(--text-muted);
@@ -303,8 +329,9 @@ sup.marks a:hover {
 }
 
 .facts dt {
-	font-family: var(--font-sans);
-	font-size: var(--step--1);
+	font-family: var(--font-mono);
+	font-size: var(--t-xs);
+	font-weight: 500;
 	letter-spacing: var(--track-caps);
 	text-transform: uppercase;
 	color: var(--text-muted);
@@ -331,7 +358,8 @@ sup.marks a:hover {
 	margin: 0;
 	padding: var(--s-4) var(--s-5);
 	border: var(--rule);
-	border-radius: var(--r-sm);
+	border-inline-start: var(--s-2) solid var(--border-strong);
+	border-radius: 0;
 }
 
 .framing blockquote {
@@ -420,7 +448,7 @@ sup.marks a:hover {
 .cite {
 	margin: 0 0 var(--s-3);
 	padding: var(--s-4);
-	border-radius: var(--r-sm);
+	border-radius: var(--r-xs);
 	background: var(--surface-sunken);
 	font-family: var(--font-mono);
 	font-size: var(--step--1);

@@ -1114,4 +1114,87 @@ ok(
 console.log(`
    ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
 `);
+
+console.log('\n  ── D5: Archive frame, wire column and Instrument chrome ──\n');
+
+const readSrc = (rel: string) => readFileSync(join(HERE, '..', rel), 'utf8');
+const ARCHIVE_PAGES = [
+	'src/routes/(read)/guide/+page.svelte',
+	'src/routes/(read)/methodology/+page.svelte',
+	'src/routes/(read)/about/+page.svelte',
+	'src/routes/(read)/colophon/+page.svelte',
+	'src/routes/(read)/support/+page.svelte',
+	'src/routes/(read)/corrections/+page.svelte',
+	'src/routes/(read)/data/+page.svelte'
+];
+const ARCHIVE_FRAME = readSrc('src/app.css');
+const FEED_SRC = readSrc('src/lib/components/Feed.svelte');
+const BUTTON_SRC = readSrc('src/lib/ui/Button.svelte');
+const SEGMENTED_SRC = readSrc('src/lib/ui/Segmented.svelte');
+const ABOUT_VIEW_SRC = readSrc('src/lib/shell/AboutView.svelte');
+const RESEARCH_HUB = readSrc('src/routes/(read)/research/+page.svelte');
+const AGORA_PAGE = readSrc('src/routes/(instrument)/agora/+page.svelte');
+const INVESTIGATE_PAGE = readSrc('src/routes/(instrument)/investigate/+page.svelte');
+const NOW_SRC = readSrc('src/lib/components/Now.svelte');
+const RECORD_CSS = readSrc('static/e/record.css');
+
+ok(
+	'the shared Archive frame pairs an OpenMono title with a Libron lede at one measure',
+	/\.archive-sheet\s*\{[^}]*max-width:\s*var\(--measure\)/.test(ARCHIVE_FRAME) &&
+		/\.archive-title\s*\{[^}]*font-family:\s*var\(--font-display\)/.test(ARCHIVE_FRAME) &&
+		/\.archive-lede\s*\{[^}]*font-family:\s*var\(--font-read\)/.test(ARCHIVE_FRAME) &&
+		/\.archive-head\s*\{[^}]*border-bottom:\s*1px solid var\(--border-default\)/.test(ARCHIVE_FRAME)
+);
+ok(
+	'every remaining reading route adopts the shared Archive frame',
+	ARCHIVE_PAGES.every((p) => {
+		const s = readSrc(p);
+		return (
+			s.includes('archive-page') &&
+			(s.includes('archive-sheet') || s.includes('data-sheet')) &&
+			s.includes('archive-head') &&
+			s.includes('archive-title')
+		);
+	}),
+	`${ARCHIVE_PAGES.length} pages`
+);
+ok(
+	'the Feed reads as one Libron wire column with mono chrome and 44px phone controls',
+	/\.notice\s*\{[^}]*font-family:\s*var\(--font-read\)/.test(FEED_SRC) &&
+		/\.title\s*\{[^}]*font-family:\s*var\(--font-read\)/.test(FEED_SRC) &&
+		/\.items[^{]*\{[^}]*max-width:\s*860px/.test(FEED_SRC) &&
+		/\.outlets button,[\s\S]*?min-height:\s*var\(--touch, 44px\)/.test(FEED_SRC)
+);
+ok(
+	'shared Button, Segmented and AboutView controls share the phone touch floor',
+	[BUTTON_SRC, SEGMENTED_SRC, ABOUT_VIEW_SRC].every(
+		(s) => /@media \(max-width: 680px\), \(pointer: coarse\)/.test(s) && s.includes('min-height: var(--touch, 44px)')
+	)
+);
+ok(
+	'Instrument views raise their own chrome and labels without turning prose register',
+	/\.legend-wrap summary\s*\{[^}]*min-height:\s*32px/.test(readSrc('src/lib/components/Rankings.svelte')) &&
+		/\.toolbar\s*\{[^}]*position:\s*sticky/.test(INVESTIGATE_PAGE) &&
+		/header h2\s*\{[^}]*font-family:\s*var\(--font-display\)/.test(NOW_SRC) &&
+		/\.fam\s*\{[^}]*height:\s*var\(--touch, 44px\)/.test(NETWORK) &&
+		/\.plate-tabs button,[\s\S]*?min-height:\s*var\(--touch, 44px\)/.test(readSrc('src/lib/components/Atlas.svelte'))
+);
+ok(
+	'event and Agora states are quiet inset notices with touch-sized chips and controls',
+	/\.chip\s*\{[^}]*padding:\s*4px 10px/.test(EVENTS_PAGE) &&
+		/\.chip,\s*\n\s*\.thread-x\s*\{\s*\n\s*min-height:\s*var\(--touch, 44px\)/.test(EVENTS_PAGE) &&
+		/\.error\s*\{[^}]*border-inline-start:\s*2px solid var\(--basis-unsubstantiated\)/.test(AGORA_PAGE) &&
+		/\.soon\s*\{[^}]*border-inline-start:\s*2px solid var\(--accent\)/.test(AGORA_PAGE)
+);
+ok(
+	'Research hub and record pages keep plate grounds and the reading face tokenized',
+	!/background:\s*#000/.test(RESEARCH_HUB) &&
+		/\.card-visual\s*\{[^}]*background:\s*var\(--plate-bg\)/.test(RESEARCH_HUB) &&
+		!/#[0-9a-fA-F]{3,8}\b/.test(RECORD_CSS) &&
+		!/font-size:\s*[0-9.]+px/.test(RECORD_CSS)
+);
+
+console.log(`
+   ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
+`);
 if (failures) process.exit(1);

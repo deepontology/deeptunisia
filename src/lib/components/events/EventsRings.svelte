@@ -1013,7 +1013,7 @@
 	.axis {
 		position: relative;
 		height: 16px;
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		color: var(--text-faint);
 	}
 	.axis span {
@@ -1045,7 +1045,7 @@
 	}
 	.readout {
 		margin: 0;
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		color: var(--text-muted);
 	}
 	.readout b {
@@ -1453,12 +1453,12 @@
 		background: var(--accent-muted);
 	}
 	.date {
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		color: var(--text-faint);
 		white-space: nowrap;
 	}
 	.title {
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		line-height: var(--lh-snug);
 		color: var(--text-secondary);
 	}
@@ -1471,5 +1471,16 @@
 		height: 6px;
 		transform: rotate(45deg);
 		background: var(--rupture);
+	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.lens-btn,
+		.grow,
+		.who {
+			min-height: var(--touch, 44px);
+		}
+		.row {
+			min-height: var(--touch, 44px);
+		}
 	}
 </style>

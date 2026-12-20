@@ -91,4 +91,10 @@
 		outline: 2px solid var(--accent);
 		outline-offset: 1px;
 	}
+	@media (max-width: 680px), (pointer: coarse) {
+		button {
+			min-height: var(--touch, 44px);
+			padding-inline: var(--s-5);
+		}
+	}
 </style>
