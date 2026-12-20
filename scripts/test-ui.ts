@@ -1088,6 +1088,29 @@ ok(
 		!FISCAL_EXPERIENCE.includes('/media/the-fiscal-machine/fonts/openmono.css') &&
 		!FISCAL_EXPERIENCE.includes('Noto Kufi Arabic')
 );
+const LANDING_HTML = readFileSync(join(HERE, '..', 'landing', 'index.html'), 'utf8');
+ok(
+	'landing pairs its OpenMono masthead and titles with Libron reading prose and a plain-language strapline',
+	/--font-read:\s*'Libron'/.test(LANDING_HTML) &&
+		/\.slide-lede\s*\{[^}]*font-family:\s*var\(--font-read\)/.test(LANDING_HTML) &&
+		/\.sec-copy\s*\{[^}]*font-family:\s*var\(--font-read\)/.test(LANDING_HTML) &&
+		/class="masthead-strap"[^>]*data-i18n="doc\.desc"/.test(LANDING_HTML) &&
+		LANDING_HTML.includes('An open, source-backed public record of the people, institutions and networks that shape Tunisia, 1956 to 2026.')
+);
+ok(
+	'landing feature deck is reader-driven with no timed advance or progress clock',
+	!LANDING_HTML.includes('SLIDE_MS') &&
+		!LANDING_HTML.includes('deck-pause') &&
+		!LANDING_HTML.includes('tickDeck') &&
+		LANDING_HTML.includes('id="deck-next"') &&
+		LANDING_HTML.includes('id="deck-prev"')
+);
+ok(
+	'landing and Fiscal Machine bring phone controls to the 44px touch floor',
+	/\.topbar \.seg button,[\s\S]*?min-height:\s*44px/.test(LANDING_HTML) &&
+		/\.c-btn,\s*\n\s*\.c-btn\.solid\s*\{\s*\n\s*min-height:\s*var\(--touch, 44px\);/.test(FISCAL_EXPERIENCE) &&
+		/\.pill-row button\s*\{\s*min-height:\s*var\(--touch, 44px\);\s*\}/.test(FISCAL_EXPERIENCE)
+);
 console.log(`
    ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
 `);

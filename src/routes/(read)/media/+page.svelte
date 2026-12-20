@@ -35,9 +35,10 @@
 	</header>
 
 	<div class="grid">
-		{#each investigations as inv (inv.slug)}
+		{#each investigations as inv, i (inv.slug)}
 			{@const conf = isConfidence(inv.overall_confidence) ? inv.overall_confidence : null}
 			<a class="card" href="/media/{inv.slug}">
+				<span class="card-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
 				<div class="card-head">
 					{#if inv.series}
 						<span class="series">{t('media.series.prefix')}: {localized(inv.series.title)} · #{inv.series.position}</span>
@@ -85,95 +86,115 @@
 		min-height: 0;
 		overflow-y: auto;
 	}
+	/* Archive register index: one editorial list, hairline rows, OpenMono
+	   display and Libron prose. No boxed cards; the numbered row is the shape. */
 	.page-head {
-		max-width: 76ch;
+		max-width: 1120px;
 		margin-inline: auto;
-		padding: var(--s-8) var(--s-6) var(--s-3);
+		padding: 34px 24px 24px;
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.page-head h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-serif);
-		font-size: var(--t-4xl);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		margin: 8px 0 14px;
+		font-family: var(--font-display);
+		font-size: clamp(34px, 4.4vw, 50px);
+		font-weight: 700;
+		letter-spacing: -0.035em;
+		line-height: 1.05;
 		color: var(--text-primary);
 	}
 	.page-head .lede {
-		font-size: var(--t-lg);
-		line-height: 1.6;
+		font-family: var(--font-read);
+		font-size: clamp(16px, 1.25vw, 18.5px);
+		line-height: 1.55;
 		color: var(--text-secondary);
+		max-width: 54ch;
 	}
 
 	.grid {
-		max-width: 76ch;
+		max-width: 1120px;
 		margin-inline: auto;
-		padding: var(--s-3) var(--s-6) var(--s-12);
-		display: grid;
-		gap: var(--s-5);
+		padding: 0 24px 80px;
+		border-top: 1px solid var(--border-default);
 	}
 
 	.card {
+		position: relative;
 		display: block;
-		padding: var(--s-5) var(--s-6);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-raised);
+		padding-block: 26px 24px;
+		padding-inline: 0;
+		padding-inline-start: 54px;
+		border: none;
+		border-bottom: 1px solid var(--border-subtle);
+		border-radius: 0;
+		background: transparent;
 		text-decoration: none;
 		color: inherit;
-		transition:
-			border-color var(--dur-fast) var(--ease-out),
-			box-shadow var(--dur-fast) var(--ease-out);
+		transition: border-color var(--dur-fast) var(--ease-out);
 	}
 	.card:hover {
-		border-color: var(--accent);
-		box-shadow: var(--elev-1);
+		border-bottom-color: var(--accent);
+	}
+	.card-num {
+		position: absolute;
+		inset-inline-start: 0;
+		top: 31px;
+		font-family: var(--font-mono);
+		font-size: 11px;
+		font-weight: 600;
+		letter-spacing: 0.06em;
+		color: var(--text-muted);
 	}
 
 	.card-head .series {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		letter-spacing: var(--track-wide);
+		font-size: 11px;
+		letter-spacing: 0.07em;
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.card-head h2 {
-		font-family: var(--font-serif);
-		font-size: var(--t-2xl);
-		font-weight: 400;
+		font-family: var(--font-display);
+		font-size: clamp(22px, 2.1vw, 27px);
+		font-weight: 700;
+		letter-spacing: -0.025em;
 		color: var(--text-primary);
-		margin: var(--s-2) 0 var(--s-2);
+		margin: 6px 0 8px;
 		line-height: 1.2;
 	}
+	.card:hover .card-head h2 { color: var(--accent); }
 	.card-head .subtitle {
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 16.5px;
 		color: var(--text-secondary);
-		line-height: 1.5;
+		line-height: 1.55;
 		margin: 0;
+		max-width: 62ch;
 	}
 
 	.card-meta {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: var(--s-3);
-		margin-top: var(--s-4);
+		gap: 6px 12px;
+		margin-top: 14px;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: 12px;
 		color: var(--text-muted);
 	}
 
 	.evidence-bar {
-		width: 32px;
-		height: 4px;
+		width: 28px;
+		height: 3px;
 		border-radius: 2px;
 		background: var(--c);
-		opacity: 0.7;
+		opacity: 0.8;
 	}
 
 	.readtime {
@@ -183,22 +204,36 @@
 	.tags {
 		display: flex;
 		flex-wrap: wrap;
-		gap: var(--s-2);
-		margin-top: var(--s-3);
+		gap: 6px;
+		margin-top: 12px;
 	}
 	.tag {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		padding: 1px 6px;
+		font-size: 11px;
+		padding: 2px 7px;
 		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-full);
+		border-radius: var(--r-xs);
 		color: var(--text-muted);
 	}
 
 	.date {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
-		margin-top: var(--s-3);
+		font-size: 11.5px;
+		color: var(--text-muted);
+		margin-top: 10px;
+	}
+	:global([dir='rtl']) .card-head .series,
+	:global([dir='rtl']) .card-meta,
+	:global([dir='rtl']) .tag,
+	:global([dir='rtl']) .date {
+		letter-spacing: 0;
+	}
+	@media (max-width: 680px) {
+		.page-head { padding: 22px 18px 18px; }
+		.grid { padding: 0 18px 64px; }
+		.card { padding-block: 22px 20px; padding-inline: 0; padding-inline-start: 36px; }
+		.card-num { top: 27px; }
+		.card-head .series { font-size: 10.5px; }
+		.card-head .subtitle { font-size: 15.5px; }
 	}
 </style>
