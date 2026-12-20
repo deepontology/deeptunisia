@@ -162,11 +162,13 @@
 			</div>
 			<!-- The reading surface states the editorial state too: a draft read in
 			     full must not look like a published investigation. -->
-			<EditorialState
-				status={investigation.status}
-				state={investigation.editorial_state}
-				reviewer={investigation.reviewer}
-			/>
+			<div class="state-row">
+				<EditorialState
+					status={investigation.status}
+					state={investigation.editorial_state}
+					reviewer={investigation.reviewer}
+				/>
+			</div>
 		</header>
 
 		{#if introGroup}
@@ -373,7 +375,7 @@
 	}
 	.series {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--accent);
@@ -381,16 +383,17 @@
 		margin-bottom: var(--s-4);
 	}
 	.article-header h1 {
-		font-family: var(--font-serif);
-		font-size: clamp(30px, 4.5vw, 46px);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
-		line-height: 1.1;
+		font-family: var(--font-display);
+		font-size: clamp(28px, 4vw, 44px);
+		font-weight: 700;
+		letter-spacing: -0.03em;
+		line-height: 1.08;
 		color: var(--text-primary);
 		margin: 0 0 var(--s-4);
 	}
 	.dek {
-		font-size: var(--t-md);
+		font-family: var(--font-read);
+		font-size: var(--step-0);
 		line-height: 1.6;
 		color: var(--text-secondary);
 		max-width: 56ch;
@@ -401,11 +404,16 @@
 		justify-content: center;
 		gap: var(--s-3);
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
-		color: var(--text-faint);
+		font-size: var(--t-sm);
+		color: var(--text-muted);
 	}
 	.meta-line .sep {
 		opacity: 0.5;
+	}
+	.state-row {
+		margin-top: var(--s-4);
+		display: flex;
+		justify-content: center;
 	}
 	.intro-box {
 		width: 100%;
@@ -413,7 +421,7 @@
 		margin-bottom: var(--s-10);
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
+		border-radius: var(--r-xs);
 		overflow: hidden;
 	}
 	.intro-details {
@@ -437,7 +445,7 @@
 		border-bottom: 1px solid transparent;
 		cursor: pointer;
 		text-align: start;
-		border-radius: var(--r-lg);
+		border-radius: var(--r-xs);
 	}
 	.intro-box.open .intro-toggle {
 		border-bottom-color: var(--border-subtle);
@@ -467,7 +475,8 @@
 		color: var(--text-primary);
 	}
 	.intro-toggle-sub {
-		font-size: var(--t-2xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
 		color: var(--text-muted);
 		white-space: nowrap;
 		overflow: hidden;
@@ -482,14 +491,14 @@
 	}
 	.intro-toggle-hint {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		font-weight: 600;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
 		color: var(--accent);
 		border: 1px solid color-mix(in oklch, var(--accent) 35%, transparent);
 		background: color-mix(in oklch, var(--accent) 10%, transparent);
-		border-radius: var(--r-full);
+		border-radius: var(--r-xs);
 		padding: 2px 8px;
 	}
 	.intro-toggle-icon {
@@ -523,7 +532,8 @@
 		margin: var(--s-5) 0 var(--s-3);
 	}
 	.intro-text {
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 14.5px;
 		line-height: 1.7;
 		color: var(--text-secondary);
 		margin: 0 0 var(--s-3);
@@ -531,7 +541,8 @@
 	.intro-list {
 		margin: 0 0 var(--s-4);
 		padding-inline-start: var(--s-6);
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 14.5px;
 		line-height: 1.65;
 		color: var(--text-secondary);
 	}
@@ -559,16 +570,16 @@
 	}
 	.profile-label {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-wide);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.narrative {
 		width: 100%;
 		max-width: 660px;
-		font-family: var(--font-serif);
-		font-size: 16px;
+		font-family: var(--font-read);
+		font-size: var(--step-0);
 		line-height: 1.75;
 		color: var(--text-secondary);
 	}
@@ -583,7 +594,7 @@
 	}
 	.section-kicker {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		font-weight: 600;
 		letter-spacing: var(--track-caps);
 		color: var(--accent);
@@ -625,7 +636,7 @@
 	}
 	.missing-ref {
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		color: var(--basis-unsubstantiated);
 		background: var(--surface-sunken);
 		padding: 0 4px;
@@ -649,18 +660,18 @@
 	}
 	.ledger-title {
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		font-weight: 600;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin: 0 0 var(--s-4);
 	}
 	.ledger-scroll {
 		overflow-x: auto;
 		-webkit-overflow-scrolling: touch;
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
 	}
 	.ledger table {
 		width: 100%;
@@ -677,7 +688,7 @@
 	}
 	.ledger th {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		font-weight: 600;
 		letter-spacing: var(--track-wide);
 		text-transform: uppercase;
@@ -688,8 +699,9 @@
 		z-index: 1;
 	}
 	.ledger td {
+		font-family: var(--font-read);
 		color: var(--text-secondary);
-		font-size: var(--t-xs);
+		font-size: 14px;
 		line-height: var(--lh-snug);
 		max-width: 32ch;
 		white-space: normal;
@@ -703,7 +715,7 @@
 		color: var(--text-primary);
 		background: var(--surface-base);
 		position: sticky;
-		left: 0;
+		inset-inline-start: 0;
 	}
 
 	.sidebar {

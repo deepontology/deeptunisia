@@ -222,7 +222,7 @@
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-muted);
@@ -345,11 +345,11 @@
 	.prose .b-count {
 		margin-inline-start: auto;
 		padding-inline-start: var(--s-4);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		line-height: var(--lh-snug);
 		text-align: end;
 		white-space: nowrap;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 
 	/* Inside the reading column, in the reading face. */
@@ -368,10 +368,10 @@
 	}
 	.weights th {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		text-transform: uppercase;
 		letter-spacing: var(--track-caps);
-		color: var(--text-faint);
+		color: var(--text-muted);
 		font-weight: 400;
 	}
 	:global([dir='rtl']) .weights th {

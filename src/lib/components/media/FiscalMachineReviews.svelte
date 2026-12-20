@@ -179,7 +179,7 @@
 		margin: auto;
 		padding: 0;
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
+		border-radius: var(--r-xs);
 		background: var(--surface-raised);
 		color: var(--text-secondary);
 		box-shadow: var(--elev-4);

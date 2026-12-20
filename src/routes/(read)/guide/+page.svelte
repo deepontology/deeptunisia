@@ -122,7 +122,7 @@
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-muted);
@@ -275,10 +275,10 @@
 	.views th {
 		text-align: start;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		padding: var(--s-3) var(--s-4);
 		border-bottom: 1px solid var(--border-strong);
 	}

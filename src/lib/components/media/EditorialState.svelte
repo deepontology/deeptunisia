@@ -85,17 +85,18 @@
 		display: inline-flex;
 		flex-wrap: wrap;
 		align-items: baseline;
-		gap: var(--s-3);
-		margin: var(--s-3) 0 0;
+		gap: var(--s-2) var(--s-4);
+		margin: 0;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
-		color: var(--text-muted);
+		font-size: 12px;
+		line-height: 1.5;
+		color: var(--text-secondary);
 	}
 	.note {
 		color: var(--text-secondary);
 	}
 	.reviewer {
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.reviewer-trigger {
 		display: inline-flex;

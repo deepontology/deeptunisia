@@ -45,12 +45,14 @@
 					<h2>{localized(inv.title)}</h2>
 					<p class="subtitle">{localized(inv.subtitle)}</p>
 					<!-- The state is part of the listing, not a detail for the page behind it. -->
-					<EditorialState
-						status={inv.status}
-						state={inv.editorial_state}
-						reviewer={inv.reviewer}
-						size="xs"
-					/>
+					<div class="state-row">
+						<EditorialState
+							status={inv.status}
+							state={inv.editorial_state}
+							reviewer={inv.reviewer}
+							size="xs"
+						/>
+					</div>
 				</div>
 				<div class="card-meta">
 					<span
@@ -86,98 +88,118 @@
 		overflow-y: auto;
 	}
 	.page-head {
-		max-width: 76ch;
+		max-width: var(--measure);
 		margin-inline: auto;
-		padding: var(--s-8) var(--s-6) var(--s-3);
+		padding: var(--s-9) var(--s-6) var(--s-5);
+		border-bottom: 2px solid var(--border-strong);
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
+	}
+	:global([dir='rtl']) .page-head .eyebrow {
+		letter-spacing: 0;
 	}
 	.page-head h1 {
 		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-serif);
-		font-size: var(--t-4xl);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		font-family: var(--font-display);
+		font-size: var(--step-4);
+		font-weight: 700;
+		letter-spacing: -0.03em;
+		line-height: 1.08;
 		color: var(--text-primary);
 	}
 	.page-head .lede {
-		font-size: var(--t-lg);
-		line-height: 1.6;
+		font-family: var(--font-read);
+		font-size: var(--step-1);
+		line-height: var(--lh-relaxed);
 		color: var(--text-secondary);
 	}
 
 	.grid {
-		max-width: 76ch;
+		max-width: var(--measure);
 		margin-inline: auto;
-		padding: var(--s-3) var(--s-6) var(--s-12);
+		padding: var(--s-2) var(--s-6) var(--s-12);
 		display: grid;
-		gap: var(--s-5);
+		gap: 0;
 	}
 
 	.card {
 		display: block;
-		padding: var(--s-5) var(--s-6);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-raised);
+		padding: var(--s-7) var(--s-4);
+		margin-inline: calc(-1 * var(--s-4));
+		border: 0;
+		border-bottom: 1px solid var(--border-default);
+		border-radius: var(--r-xs);
+		background: transparent;
 		text-decoration: none;
 		color: inherit;
 		transition:
-			border-color var(--dur-fast) var(--ease-out),
-			box-shadow var(--dur-fast) var(--ease-out);
+			background var(--dur-fast) var(--ease-out),
+			border-color var(--dur-fast) var(--ease-out);
 	}
 	.card:hover {
-		border-color: var(--accent);
-		box-shadow: var(--elev-1);
+		background: var(--surface-hover);
+		border-bottom-color: var(--accent);
+	}
+	.card:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
 	}
 
 	.card-head .series {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-wide);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--accent);
+	}
+	:global([dir='rtl']) .card-head .series {
+		letter-spacing: 0;
 	}
 	.card-head h2 {
-		font-family: var(--font-serif);
-		font-size: var(--t-2xl);
-		font-weight: 400;
+		font-family: var(--font-read);
+		font-size: var(--step-2);
+		font-weight: 500;
 		color: var(--text-primary);
-		margin: var(--s-2) 0 var(--s-2);
-		line-height: 1.2;
+		margin: var(--s-2) 0 var(--s-3);
+		line-height: 1.22;
 	}
 	.card-head .subtitle {
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: var(--step-0);
 		color: var(--text-secondary);
-		line-height: 1.5;
+		line-height: var(--lh-normal);
 		margin: 0;
+	}
+	.state-row {
+		margin-top: var(--s-4);
 	}
 
 	.card-meta {
 		display: flex;
 		align-items: center;
-		gap: var(--s-3);
-		margin-top: var(--s-4);
+		flex-wrap: wrap;
+		gap: var(--s-2) var(--s-3);
+		margin-top: var(--s-5);
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		color: var(--text-muted);
 	}
 
 	.evidence-bar {
 		width: 32px;
 		height: 4px;
-		border-radius: 2px;
+		border-radius: var(--r-xs);
 		background: var(--c);
-		opacity: 0.7;
 	}
 
 	.readtime {
 		margin-inline-start: auto;
+		white-space: nowrap;
 	}
 
 	.tags {
@@ -188,16 +210,16 @@
 	}
 	.tag {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		padding: 1px 6px;
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-full);
+		font-size: var(--t-sm);
+		padding: 1px 7px;
+		border: 1px solid var(--border-default);
+		border-radius: var(--r-xs);
 		color: var(--text-muted);
 	}
 
 	.date {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		color: var(--text-faint);
 		margin-top: var(--s-3);
 	}

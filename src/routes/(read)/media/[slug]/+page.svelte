@@ -60,11 +60,13 @@
 		</div>
 		<!-- Draft state and reviewer, read from the bundle: the route states what
 		     the editorial record states, including a reviewer that is absent. -->
-		<EditorialState
-			status={investigation.status}
-			state={investigation.editorial_state}
-			reviewer={investigation.reviewer}
-		/>
+		<div class="state-row">
+			<EditorialState
+				status={investigation.status}
+				state={investigation.editorial_state}
+				reviewer={investigation.reviewer}
+			/>
+		</div>
 	</header>
 
 	<div class="content">
@@ -148,28 +150,30 @@
 		overflow-y: auto;
 	}
 	.page-head {
-		max-width: 76ch;
+		max-width: var(--measure);
 		margin-inline: auto;
-		padding: var(--s-8) var(--s-6) var(--s-3);
+		padding: var(--s-9) var(--s-6) var(--s-5);
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--accent);
 	}
 	.page-head h1 {
 		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-serif);
-		font-size: var(--t-4xl);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		font-family: var(--font-display);
+		font-size: var(--step-4);
+		font-weight: 700;
+		letter-spacing: -0.03em;
+		line-height: 1.08;
 		color: var(--text-primary);
 	}
 	.page-head .dek {
-		font-size: var(--t-lg);
-		line-height: 1.6;
+		font-family: var(--font-read);
+		font-size: var(--step-1);
+		line-height: var(--lh-relaxed);
 		color: var(--text-secondary);
 	}
 	.meta-line {
@@ -177,12 +181,15 @@
 		gap: var(--s-3);
 		margin-top: var(--s-3);
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		color: var(--text-muted);
+	}
+	.state-row {
+		margin-top: var(--s-4);
 	}
 
 	.content {
-		max-width: 76ch;
+		max-width: var(--measure);
 		margin-inline: auto;
 		padding: var(--s-3) var(--s-6) var(--s-12);
 	}
@@ -192,48 +199,49 @@
 		padding: var(--s-5) var(--s-6);
 		background: var(--accent);
 		color: var(--accent-text);
-		border-radius: var(--r-lg);
+		border-radius: var(--r-xs);
 		text-decoration: none;
 		text-align: center;
-		margin-bottom: var(--s-5);
+		margin-bottom: var(--s-6);
 		transition: opacity var(--dur-fast) var(--ease-out);
 	}
 	.primary-cta:hover {
-		opacity: 0.9;
+		opacity: 0.92;
 	}
 	.cta-label {
 		display: block;
+		font-family: var(--font-display);
 		font-size: var(--t-lg);
-		font-weight: 560;
+		font-weight: 700;
 	}
 	.cta-meta {
 		display: block;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 		margin-top: var(--s-2);
-		opacity: 0.8;
+		opacity: 0.88;
 	}
 
 	.evidence-profile {
-		padding: var(--s-4) var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
-		margin-bottom: var(--s-5);
+		padding: var(--s-4) 0;
+		border-top: 1px solid var(--border-strong);
+		border-bottom: 1px solid var(--border-default);
+		margin-bottom: var(--s-6);
 	}
 	.ep-title {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin-bottom: var(--s-2);
 	}
 	.ep-stats {
 		font-family: var(--font-mono);
-		font-size: var(--t-sm);
+		font-size: var(--t-base);
 		color: var(--text-secondary);
 		display: flex;
+		flex-wrap: wrap;
 		gap: var(--s-3);
 	}
 
@@ -248,55 +256,59 @@
 		flex-direction: column;
 		padding: var(--s-4);
 		border: 1px solid var(--border-default);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
 		text-decoration: none;
 		color: inherit;
 		transition:
 			border-color var(--dur-fast) var(--ease-out),
-			box-shadow var(--dur-fast) var(--ease-out);
+			background var(--dur-fast) var(--ease-out);
 	}
 	.view-card:hover {
 		border-color: var(--accent);
-		box-shadow: var(--elev-1);
+		background: var(--surface-hover);
 	}
 	.view-icon {
 		font-size: var(--t-xl);
 		margin-bottom: var(--s-2);
 	}
 	.view-label {
-		font-weight: 560;
+		font-family: var(--font-display);
+		font-size: var(--t-base);
+		font-weight: 700;
 		color: var(--text-primary);
 	}
 	.view-desc {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
 		color: var(--text-muted);
 		margin-top: var(--s-1);
+		line-height: 1.45;
 	}
 
 	.research-details {
-		padding: var(--s-4) var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
+		padding: var(--s-5) 0;
+		border-top: 1px solid var(--border-strong);
+		border-bottom: 1px solid var(--border-default);
 	}
 	.rd-title {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin-bottom: var(--s-3);
 	}
 	dl {
 		display: grid;
 		grid-template-columns: auto 1fr;
-		gap: var(--s-2) var(--s-4);
-		font-size: var(--t-sm);
+		gap: var(--s-2) var(--s-5);
+		font-family: var(--font-read);
+		font-size: 14.5px;
 	}
 	dt {
 		color: var(--text-muted);
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-sm);
 	}
 	dd {
 		color: var(--text-secondary);

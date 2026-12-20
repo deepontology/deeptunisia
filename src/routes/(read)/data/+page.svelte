@@ -410,13 +410,16 @@
 		max-width: 76ch;
 	}
 	h1 {
-		font-size: 30px;
-		margin: 4px 0 12px;
-		font-family: var(--font-serif);
+		font-size: var(--step-3);
+		margin: 6px 0 12px;
+		font-family: var(--font-display);
+		font-weight: 700;
+		letter-spacing: -0.025em;
 	}
 	.lede {
 		margin: 0;
-		font-size: 15.5px;
+		font-family: var(--font-read);
+		font-size: var(--step-0);
 		line-height: 1.7;
 		color: var(--text-secondary);
 	}
@@ -424,12 +427,14 @@
 		margin: 0 0 12px;
 	}
 	.prose :global(h2) {
-		font-family: var(--font-serif);
+		font-family: var(--font-display);
+		font-size: var(--step-1);
 	}
 	.verification-states {
 		margin: 0 0 14px;
 		padding-inline-start: 22px;
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 15px;
 	}
 	.verification-states li {
 		margin-bottom: 6px;
@@ -448,11 +453,11 @@
 	}
 	.more-tables h2 {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		font-weight: 500;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin: 0 0 var(--s-2);
 	}
 	.more-tables ul {
@@ -465,7 +470,7 @@
 	}
 	.more-tables li {
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: var(--t-base);
 	}
 	.more-tables a {
 		color: var(--text-secondary);
@@ -481,10 +486,10 @@
 		gap: var(--s-2) var(--s-5);
 		margin: var(--s-3) 0 0;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 	}
 	.more-tables .machine a {
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.dl-card {
 		display: flex;
@@ -500,10 +505,10 @@
 	.dl {
 		display: flex;
 		flex-direction: column;
-		gap: 4px;
-		padding: 13px 15px;
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
+		gap: 5px;
+		padding: 14px 16px;
+		border: 1px solid var(--border-default);
+		border-radius: var(--r-xs);
 		background: var(--surface-raised);
 		text-decoration: none;
 		transition: border-color 0.14s, background 0.14s;
@@ -513,21 +518,23 @@
 		background: var(--surface-panel);
 	}
 	.dl.primary {
-		border-left: 3px solid var(--accent);
+		border-inline-start: 3px solid var(--accent);
 	}
 	.dl-name {
 		font-family: var(--font-mono);
-		font-size: 13px;
+		font-size: 13.5px;
+		font-weight: 700;
 		color: var(--accent);
 	}
 	.dl-desc {
-		font-size: 11.5px;
+		font-family: var(--font-read);
+		font-size: 14px;
 		color: var(--text-secondary);
 		line-height: 1.45;
 	}
 	.dl-meta {
-		font-size: 9.5px;
-		color: var(--text-faint);
+		font-size: var(--t-sm);
+		color: var(--text-muted);
 		margin-top: 2px;
 	}
 
@@ -536,10 +543,10 @@
 		padding: 14px 16px;
 		background: var(--surface-sunken);
 		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
 		overflow-x: auto;
 		font-family: var(--font-mono);
-		font-size: 11.5px;
+		font-size: 12.5px;
 		line-height: 1.6;
 		color: var(--text-secondary);
 		max-width: 900px;
@@ -547,27 +554,30 @@
 
 	table.schema {
 		border-collapse: collapse;
-		font-size: 12px;
+		font-family: var(--font-read);
+		font-size: 14px;
 		width: 100%;
 		max-width: 1100px;
 		margin: 6px 0 14px;
 	}
 	.schema th,
 	.schema td {
-		text-align: left;
+		text-align: start;
 		vertical-align: top;
-		padding: 7px 16px 7px 0;
+		padding-block: 8px;
+		padding-inline: 0 16px;
 		border-bottom: 1px solid var(--border-subtle);
 	}
 	.schema th {
-		font-size: 10px;
+		font-family: var(--font-mono);
+		font-size: 11px;
 		text-transform: uppercase;
 		letter-spacing: 0.07em;
-		color: var(--text-faint);
-		font-weight: 400;
+		color: var(--text-muted);
+		font-weight: 600;
 	}
 	.sname {
-		font-weight: 500;
+		font-weight: 600;
 		white-space: nowrap;
 	}
 	.spurpose {
@@ -576,9 +586,9 @@
 		line-height: 1.5;
 	}
 	.sfields {
-		font-size: 10.5px;
-		color: var(--text-faint);
-		line-height: 1.6;
+		font-size: 12px;
+		color: var(--text-muted);
+		line-height: 1.55;
 	}
 
 	.queue {
@@ -591,12 +601,14 @@
 		display: flex;
 		justify-content: space-between;
 		gap: 16px;
-		padding: 5px 0;
+		padding: 6px 0;
 		border-bottom: 1px solid var(--border-subtle);
-		font-size: 12.5px;
+		font-family: var(--font-read);
+		font-size: 14.5px;
 	}
 	.queue .mono {
-		color: var(--text-faint);
+		color: var(--text-muted);
+		font-size: 12px;
 		white-space: nowrap;
 	}
 
@@ -617,7 +629,7 @@
 		background: var(--accent);
 	}
 	.hist-pct {
-		font-size: 10.5px;
+		font-size: var(--t-sm);
 		vertical-align: middle;
 	}
 </style>

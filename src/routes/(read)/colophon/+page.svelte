@@ -43,7 +43,7 @@
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--accent);
@@ -59,7 +59,7 @@
 	.page-head :global(.lede p) {
 		margin: 0;
 		font-family: var(--font-read);
-		font-size: var(--t-lg);
+		font-size: var(--step-1);
 		line-height: 1.65;
 		color: var(--text-secondary);
 	}

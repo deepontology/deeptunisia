@@ -389,7 +389,7 @@
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--text-muted);
@@ -544,10 +544,10 @@
 	.review th,
 	.funders th {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		text-transform: uppercase;
 		letter-spacing: var(--track-caps);
-		color: var(--text-faint);
+		color: var(--text-muted);
 		font-weight: 400;
 	}
 	:global([dir='rtl']) .review th,
@@ -586,8 +586,8 @@
 	/* Coverage table. A zero here is the finding, so it carries the same tint the
 	   page gives every other number that counts against the project. */
 	.coverage td.missing {
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: var(--t-xs);
+		color: var(--text-muted);
 		line-height: var(--lh-normal);
 	}
 	.coverage tr.zero td {
@@ -647,8 +647,8 @@
 		color: var(--text-faint);
 	}
 	.unmeasured .k {
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: var(--t-xs);
+		color: var(--text-muted);
 		line-height: var(--lh-tight);
 	}
 </style>

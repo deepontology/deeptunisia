@@ -83,13 +83,13 @@
 
 <style>
 	.expansion {
-		margin: var(--s-2) 0 var(--s-6);
-		padding: var(--s-4) var(--s-5) var(--s-5);
+		margin: var(--s-3) 0 var(--s-6);
+		padding: var(--s-5) var(--s-6) var(--s-6);
 		background: var(--surface-raised);
-		border: 1px solid var(--border-default);
-		border-inline-start: 2px solid var(--border-strong);
-		border-radius: var(--r-md);
-		box-shadow: var(--elev-1);
+		border: 1px solid var(--border-subtle);
+		border-inline-start: 3px solid var(--border-strong);
+		border-radius: var(--r-xs);
+		box-shadow: none;
 		animation: rise-in var(--dur-normal) var(--ease-out);
 	}
 
@@ -97,26 +97,26 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		margin-bottom: var(--s-3);
+		margin-bottom: var(--s-4);
 	}
 
 	.id {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11.5px;
 		font-weight: 600;
 		letter-spacing: var(--track-wide);
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 
 	/* The grade is a chip, not a badge: it names the standing of the claim. */
 	.grade {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		font-weight: 600;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
-		padding: 1px 7px;
-		border-radius: var(--r-full);
+		padding: 2px 8px;
+		border-radius: var(--r-xs);
 		border: 1px solid;
 	}
 	.documented {
@@ -142,13 +142,13 @@
 
 	.negative {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		border: 1px dashed var(--border-default);
-		border-radius: var(--r-full);
-		padding: 1px 7px;
+		border-radius: var(--r-xs);
+		padding: 2px 8px;
 	}
 
 	.close {
@@ -158,8 +158,8 @@
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		font-size: var(--t-sm);
-		color: var(--text-faint);
+		font-size: 14px;
+		color: var(--text-muted);
 		padding: var(--s-1) var(--s-2);
 		border-radius: var(--r-xs);
 		transition:
@@ -172,19 +172,19 @@
 	}
 
 	.claim-text {
-		font-family: var(--font-serif);
-		font-size: var(--t-sm);
+		font-family: var(--font-read);
+		font-size: 15px;
 		line-height: 1.65;
 		color: var(--text-primary);
-		margin: 0 0 var(--s-3);
+		margin: 0 0 var(--s-4);
 	}
 
 	.label {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin-bottom: var(--s-2);
 	}
 
@@ -196,8 +196,9 @@
 	.source {
 		display: flex;
 		align-items: baseline;
-		gap: var(--s-2);
-		font-size: var(--t-xs);
+		gap: var(--s-3);
+		font-family: var(--font-read);
+		font-size: 14px;
 		line-height: 1.55;
 		padding: var(--s-2) 0;
 		border-bottom: 1px solid var(--border-subtle);
@@ -208,10 +209,11 @@
 
 	.source-id {
 		font-family: var(--font-mono);
+		font-size: 11.5px;
 		font-weight: 600;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		flex-shrink: 0;
-		min-width: 30px;
+		min-width: 34px;
 	}
 
 	.source-cite {
@@ -243,8 +245,8 @@
 
 	.tier {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 11px;
+		color: var(--text-muted);
 		flex-shrink: 0;
 	}
 
@@ -254,10 +256,12 @@
 		padding: var(--s-4);
 		background: color-mix(in oklch, var(--basis-reported) 7%, transparent);
 		border: 1px solid color-mix(in oklch, var(--basis-reported) 25%, transparent);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
 	}
 	.dispute-desc {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.58;
 		color: var(--text-secondary);
 		margin: 0 0 var(--s-2);
 	}
@@ -265,7 +269,9 @@
 		display: flex;
 		align-items: baseline;
 		gap: var(--s-2);
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.55;
 		color: var(--text-muted);
 		margin-top: var(--s-1);
 	}
@@ -280,9 +286,11 @@
 		color: var(--text-secondary);
 	}
 	.adopted {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.55;
 		color: var(--text-secondary);
-		margin-top: var(--s-2);
+		margin-top: var(--s-3);
 		padding-top: var(--s-2);
 		border-top: 1px solid color-mix(in oklch, var(--basis-reported) 20%, transparent);
 	}

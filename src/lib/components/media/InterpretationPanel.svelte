@@ -55,7 +55,7 @@
 	.label {
 		display: block;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		font-weight: 600;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
@@ -66,33 +66,34 @@
 		letter-spacing: 0;
 	}
 	.statement {
-		font-family: var(--font-serif);
-		font-size: var(--t-sm);
-		line-height: 1.7;
+		font-family: var(--font-read);
+		font-size: 15.5px;
+		line-height: 1.68;
 		color: var(--text-primary);
-		margin: 0 0 var(--s-3);
+		margin: 0 0 var(--s-4);
 	}
 	.fields {
 		margin: 0;
 		padding-top: var(--s-3);
 		border-top: 1px solid var(--border-subtle);
 		display: grid;
-		gap: var(--s-2);
+		gap: var(--s-3);
 	}
 	.field dt {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin-bottom: 1px;
+		color: var(--text-muted);
+		margin-bottom: 2px;
 	}
 	:global([dir='rtl']) .field dt {
 		letter-spacing: 0;
 	}
 	.field dd {
 		margin: 0;
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 14px;
 		line-height: 1.6;
 		color: var(--text-secondary);
 	}
