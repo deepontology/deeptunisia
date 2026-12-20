@@ -310,6 +310,40 @@ ok(
 		(keyHtml.match(/class="[^"]*\bek-item\b[^"]*"/g) ?? []).length === 5,
 	keyText.slice(0, 180)
 );
+ok(
+	'evidence key is a native disclosure whose summary maps every grade letter to its word',
+	html.includes('<details class="evidence-key') &&
+		html.includes('<summary class="ek-summary') &&
+		['Documented (Grade A)', 'Reported (Grade B)', 'Unsubstantiated (Grade C)', 'Disputed'].every((part) => keyText.includes(part))
+);
+ok(
+	'cover offers one filled primary action, two accent links and three quiet other-format links',
+	(() => {
+		const start = html.indexOf('class="cover-actions');
+		const cover = start >= 0 ? html.slice(start, html.indexOf('</header>', start)) : '';
+		return (
+			(cover.match(/class="[^"]*\bc-btn\b[^"]*\bsolid\b/g) ?? []).length === 1 &&
+			(cover.match(/class="[^"]*\bc-btn\b[^"]*\baccent\b/g) ?? []).length === 2 &&
+			(cover.match(/class="[^"]*\bc-btn\b[^"]*\bquiet\b/g) ?? []).length === 3
+		);
+	})()
+);
+const experienceBuildSrc = readFileSync(
+	join(ROOT, 'src', 'lib', 'components', 'media', 'FiscalMachineExperience.svelte'),
+	'utf8'
+);
+ok(
+	'built page numbers all eleven sections and the contents rail numbers them with CSS counters',
+	(html.match(/class="sec-num\b/g) ?? []).length === 11 &&
+		experienceBuildSrc.includes('counter-reset: toc') &&
+		experienceBuildSrc.includes('content: counter(toc, decimal-leading-zero)')
+);
+ok(
+	'long ledger and prose tokens wrap instead of forcing horizontal overflow on phones',
+	/\.l-t\s*\{[^}]*overflow-wrap:\s*anywhere;/.test(experienceBuildSrc) &&
+		/\.sec-p\s*\{[^}]*overflow-wrap:\s*anywhere;/.test(experienceBuildSrc) &&
+		/\.paper-tbl td\s*\{[^}]*overflow-wrap:\s*anywhere;/.test(experienceBuildSrc)
+);
 ok('separate evidence explainer box is removed from the built page', !/class="[^"]*\bevidence-explainer\b/.test(html));
 ok(
 	'ledger filters use the unified grade vocabulary',
