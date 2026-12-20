@@ -184,6 +184,92 @@ ok(
 		)
 );
 
+// Caching on the published exports. /dataset.json is 18 MB and Workers Assets
+// reports CF-Cache-Status: MISS for it, but that header is a fetch-time guess
+// (Workers Assets labels HIT only when the KV read finishes in 100 ms or less),
+// not a real cache miss. The response still carries the header below, and must
+// keep it with CORS so a browser reuses its copy for an hour.
+const datasetBlock = bySelector.get('/dataset.json');
+const datasetCache = datasetBlock?.headers.get('cache-control') ?? '';
+ok('/dataset.json keeps its public one-hour cache', datasetCache === 'public, max-age=3600', datasetCache || '(missing)');
+ok(
+	'every CORS block is publicly cacheable for a positive max-age',
+	blocks
+		.filter((b) => b.headers.has('access-control-allow-origin'))
+		.every((b) => /^public, max-age=[1-9]\d*$/.test(b.headers.get('cache-control') ?? ''))
+);
+
+console.log('\n  ── redirects: static/_redirects ──\n');
+
+interface RedirectRule {
+	source: string;
+	destination: string;
+	code: string;
+}
+
+/** Parse _redirects: `[source] [destination] [code?]`, `#` comments. A rule
+ *  with no code defaults to 302, the platform's default. */
+function parseRedirects(text: string): RedirectRule[] {
+	const rules: RedirectRule[] = [];
+	for (const raw of text.split(/\r?\n/)) {
+		const line = raw.trim();
+		if (!line || line.startsWith('#')) continue;
+		const [source, destination, code = '302'] = line.split(/\s+/);
+		if (!source || !destination) continue;
+		rules.push({ source, destination, code });
+	}
+	return rules;
+}
+
+const EXPECTED_REDIRECTS: Array<[string, string, string]> = [
+	['/share/entity/*', '/e/:splat', '301'],
+	['/research/citizen-budget/prototype', '/research/citizen-budget/participate', '301'],
+	['/numbers.json', '/media/the-fiscal-machine/numbers.json', '301'],
+	['/media/the-fiscal-machine/article', '/media/the-fiscal-machine', '301'],
+	['/press-kit', '/media/the-fiscal-machine', '301'],
+	['/data-dictionary', '/data', '301']
+];
+
+/** Problems with a _redirects text: an expected rule missing or altered, a
+ *  destination that would swallow the incoming query string, or a duplicate
+ *  source. Empty means the file carries the reviewed aliases. */
+function redirectProblems(text: string): string[] {
+	const problems: string[] = [];
+	const rules = parseRedirects(text);
+	const bySource = new Map<string, RedirectRule>();
+	for (const rule of rules) {
+		if (bySource.has(rule.source)) problems.push(`duplicate source ${rule.source}`);
+		bySource.set(rule.source, rule);
+		if (rule.destination.includes('?') || rule.destination.includes('#')) {
+			problems.push(`${rule.source} destination carries a query or fragment: ${rule.destination}`);
+		}
+	}
+	for (const [source, destination, code] of EXPECTED_REDIRECTS) {
+		const rule = bySource.get(source);
+		if (!rule) problems.push(`missing ${source}`);
+		else if (rule.destination !== destination || rule.code !== code) {
+			problems.push(`${source} -> ${rule.destination} ${rule.code}, expected ${destination} ${code}`);
+		}
+	}
+	return problems;
+}
+
+const redirectText = readFileSync(join(ROOT, 'static', '_redirects'), 'utf8');
+const redirectIssues = redirectProblems(redirectText);
+ok(
+	'the alias redirects are 301 and keep the platform query-string behaviour',
+	redirectIssues.length === 0,
+	redirectIssues.join('; ') || `${EXPECTED_REDIRECTS.length} rules checked`
+);
+ok(
+	'fixture: removing the /numbers.json redirect is rejected',
+	redirectProblems(redirectText.replace(/^\/numbers\.json .*$/m, '')).length > 0
+);
+ok(
+	'fixture: removing the /press-kit redirect is rejected',
+	redirectProblems(redirectText.replace(/^\/press-kit .*$/m, '')).length > 0
+);
+
 console.log(`
   ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
 `);

@@ -11,3 +11,16 @@
 # working, and the query string (?src=instagram and the rest) is preserved by
 # the platform, so an old link still records the channel it came from.
 /research/citizen-budget/prototype /research/citizen-budget/participate 301
+
+# The Fiscal Machine shipped its numbers file beside the investigation rather
+# than at the site root, and as one long-read page rather than a separate
+# article view. Links already handed out answer 301 to the page that exists,
+# and the platform preserves the query string as it does above.
+/numbers.json /media/the-fiscal-machine/numbers.json 301
+/media/the-fiscal-machine/article /media/the-fiscal-machine 301
+
+# No press kit or data dictionary page exists yet. Crawler probes for them are
+# sent to the closest pages that do: the investigation with its papers and
+# dataset, and the data page with the schema fields and downloads.
+/press-kit /media/the-fiscal-machine 301
+/data-dictionary /data 301
