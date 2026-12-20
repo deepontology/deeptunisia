@@ -217,7 +217,7 @@ svg {
 /* Long-form reading. Used on the document pages, never inside the instrument
    views, which have their own denser typography. */
 .prose {
-	max-width: 66ch;
+	max-width: var(--measure);
 	font-family: var(--font-read);
 	font-size: var(--step-0);
 	line-height: var(--lh-relaxed);
@@ -234,24 +234,26 @@ svg {
 .prose p {
 	margin: 0 0 1.15em;
 }
+/* Archive headings are set in the reading face, not the display mono: a
+   journal heading carries hierarchy by weight and space, and mono stays
+   reserved for labels, numbers and data. The numbered section markers the
+   documents themselves carry (``01 / THE INDEX`` in the text) remain. */
 .prose h2 {
-	font-family: var(--font-display);
+	font-family: var(--font-read);
 	font-size: var(--step-2);
 	font-weight: 700;
 	color: var(--text-primary);
-	margin: 2.4em 0 0.65em;
-	padding-top: 0.9em;
-	border-top: 1px solid var(--border-subtle);
-	letter-spacing: -0.02em;
-	font-feature-settings: 'calt' 1, 'cv01' 1;
+	margin: 2.6em 0 0.7em;
+	letter-spacing: -0.01em;
+	font-feature-settings: normal;
 }
 .prose h3 {
-	font-family: var(--font-display);
+	font-family: var(--font-read);
 	font-size: var(--step-1);
-	font-weight: 600;
+	font-weight: 700;
 	color: var(--text-primary);
-	margin: 1.8em 0 0.45em;
-	font-feature-settings: 'calt' 1, 'cv01' 1;
+	margin: 2em 0 0.5em;
+	font-feature-settings: normal;
 }
 [dir='rtl'] .prose h2,
 [dir='rtl'] .prose h3 {
@@ -276,10 +278,9 @@ svg {
 .prose code {
 	font-family: var(--font-mono);
 	font-size: 0.88em;
-	background: var(--surface-sunken);
-	border: 1px solid var(--border-subtle);
-	border-radius: var(--r-xs);
-	padding: 0.08em 0.34em;
+	color: var(--text-primary);
+	/* No box around a figure inside a sentence: the mono voice alone marks
+	   the number as data, without interrupting the line it sits in. */
 }
 .prose a {
 	color: var(--accent);

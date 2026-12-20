@@ -1080,6 +1080,19 @@ ok(
 		/\.prose h3\s*\{[^}]*font-size:\s*var\(--step-1\);/.test(APP_CSS) &&
 		!/html,\s*\r?\nbody\s*\{[^}]*cv11/.test(APP_CSS)
 );
+const FISCAL_INLINE_CODE = FISCAL_EXPERIENCE.match(/\.sec-p :global\(code\),[\s\S]*?\n\t\}/)?.[0] ?? '';
+ok(
+	'Archive headings are set in the reading face and prose figures carry no box',
+	/\.prose h2\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-weight:\s*700;/.test(APP_CSS) &&
+		/\.prose h3\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(APP_CSS) &&
+		/--step-0:\s*clamp\(17px/.test(TOKENS_CSS) &&
+		/\.cover-title\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(FISCAL_EXPERIENCE) &&
+		/\.sec-h2\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(FISCAL_EXPERIENCE) &&
+		FISCAL_INLINE_CODE.length > 0 &&
+		!FISCAL_INLINE_CODE.includes('background:') &&
+		!FISCAL_INLINE_CODE.includes('border:') &&
+		!FISCAL_INLINE_CODE.includes('padding:')
+);
 ok(
 	'FiscalMachineExperience sets prose in --font-read at --step-0 and <= 56ch without duplicate OpenMono or Noto Kufi',
 	/\.sec-p\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*var\(--step-0\);[^}]*max-width:\s*56ch;[^}]*color:\s*var\(--text-secondary\);/.test(

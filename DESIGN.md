@@ -12,7 +12,7 @@ This document is binding. New interface work follows it. Work that cannot follow
 
 Used by the landing page, `/research`, `/guide`, `/methodology`, `/about` and the media investigations.
 
-- Set in Libron (Arabic falls through to IBM Plex Sans Arabic) for long-form prose at a measure of 60 to 68 characters, paired with OpenMono for display titles, numbered sections, figures, and chrome.
+- Set in Libron (Arabic falls through to IBM Plex Sans Arabic) for long-form prose and for Archive headings, at a measure of 60 to 64 characters. OpenMono is reserved for what is actually data or label: figures, claim chips, table headers, numbered section markers, and chrome. A number inside a sentence keeps the mono voice but wears no box.
 - Sections are numbered and titled in the same order everywhere: `01 / THE INDEX`.
 - Artwork appears as plates with `FIG.` captions. A plate is ink in both themes.
 - On wide screens a scroll ruler runs beside the prose.
@@ -41,7 +41,7 @@ Colour, rules, the accent, spacing, the basis language and the state language. A
 
 These are the rules. Everything below is how they are carried out.
 
-1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon` and the media investigations. It pairs Libron reading prose (60 to 68 character measure) with OpenMono display titles, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
+1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon` and the media investigations. It sets prose and headings in Libron (60 to 64 character measure, 17px on a phone rising to 19px on desktop), reserving OpenMono for numbered sections (`01 / THE INDEX`), data, figures and chrome, with artwork plates carrying `FIG.` captions. Hierarchy in the Archive comes from weight and whitespace first; a hairline rule separates sections, it does not frame every block. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
 2. **Paper first.** Surfaces are paper in light and ink in dark. Artwork plates are always ink.
 3. **One accent.** There is exactly one accent, the reader-owned accent in `tokens.css`. Era colours and layer colours are data colours, not chrome, and they do not follow the reader's choice.
 4. **Words over codes.** Every label is a word a newcomer understands. An abbreviation appears only next to the full word it shortens.

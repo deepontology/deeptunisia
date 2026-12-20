@@ -545,12 +545,14 @@
 	--t-4xl: 36px;
 
 	/* Fluid steps for reading pages: 1.2 at a 390px viewport, 1.25 at 1440px, with
-	   --step-0 at 16px on a phone. The middle term of each clamp is the straight
-	   line between those two widths, so no two steps ever cross. The --t-* scale
+	   --step-0 at 17px on a phone and 19px on desktop. Reading prose sits one
+	   notch larger than the instrument floor so a long article never reads at
+	   dashboard size. The middle term of each clamp is the straight line
+	   between those two widths, so no two steps ever cross. The --t-* scale
 	   above is the instrument panel's and stays fixed; these are the ones that
 	   size a column of prose. */
-	--step--1: clamp(13.33px, calc(12.93px + 0.1019vw), 14.4px);
-	--step-0: clamp(16px, calc(15.26px + 0.1905vw), 18px);
+	--step--1: clamp(14px, calc(13.57px + 0.1104vw), 15.2px);
+	--step-0: clamp(17px, calc(16.24px + 0.1947vw), 19px);
 	--step-1: clamp(19.2px, calc(17.97px + 0.3143vw), 22.5px);
 	--step-2: clamp(23.04px, calc(21.15px + 0.4848vw), 28.13px);
 	--step-3: clamp(27.65px, calc(24.86px + 0.7152vw), 35.16px);
@@ -558,7 +560,7 @@
 	--step-5: clamp(39.81px, calc(34.19px + 1.44vw), 54.93px);
 
 	/* Longest line a reading column runs to before the measure wraps. */
-	--measure: 68ch;
+	--measure: 64ch;
 
 	/* Artwork plates are always ink, in both themes and every palette: a plate
 	   frames the artwork as made, so its ground never follows the reader's theme.

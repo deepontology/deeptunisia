@@ -41,7 +41,7 @@
 		gap: var(--s-2);
 		margin: 0 0 var(--s-3);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-sm);
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 	}
@@ -59,14 +59,14 @@
 		opacity: var(--dim);
 	}
 	.word {
-		color: var(--text-muted);
+		color: var(--text-secondary);
 	}
 
 	.title {
 		margin: 0;
 		font-family: var(--font-read);
 		font-size: var(--step-2);
-		font-weight: 500;
+		font-weight: 700;
 		line-height: var(--lh-snug);
 		letter-spacing: var(--track-tight);
 		color: var(--text-primary);
