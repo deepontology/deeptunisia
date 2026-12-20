@@ -3,6 +3,56 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:1f0107328eef1fe3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’US Ben Guerdane seule en tête, l’Etoile du Sahel et le Stade Tunisien se neutralisent",
+      "link": "https://africanmanager.com/lus-ben-guerdane-seule-en-tete-letoile-du-sahel-et-le-stade-tunisien-se-neutralisent/",
+      "published": "2026-12-20T19:17:21Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:3fd876288a4d9406",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Tunisie voit fondre les royalties sur le gaz algérien",
+      "link": "https://africanmanager.com/la-tunisie-voit-fondre-les-royalties-sur-le-gaz-algerien/",
+      "published": "2026-12-20T17:03:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:db33a75122e97e7c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie-emploi : L’égalité prise en défaut !",
+      "link": "https://africanmanager.com/tunisie-emploi-legalite-prise-en-defaut/",
+      "published": "2026-12-20T17:02:39Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:73de5d081b89c8d3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Iran : Un « expert de haut niveau » tué dans l’explosion de sa voiture. Un assassinat ciblé !",
+      "link": "https://africanmanager.com/iran-un-expert-de-haut-niveau-tue-dans-lexplosion-de-sa-voiture-un-assassinat-cible/",
+      "published": "2026-12-20T17:00:18Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:fd27b0be43f121da",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Une feuille de route pour décongestionner le Grand Tunis",
+      "link": "https://africanmanager.com/une-feuille-de-route-pour-decongestionner-le-grand-tunis/",
+      "published": "2026-12-20T17:00:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:african-manager:463f00c3ae3fa574",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11948,56 +11998,6 @@
       "published": "2026-11-28T11:50:53Z",
       "lang": "fr",
       "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:b2fb9da5beb388bc",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Réforme des entreprises publiques en Tunisie | Droits sociaux, gouvernance et performance",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/reforme-des-entreprises-publiques-en-tunisie-droits-sociaux-gouvernance-et-performance/",
-      "published": "2026-11-28T11:01:44Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:8373ddc44423f797",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie étudie les opportunités d’approvisionnement en Afrique",
-      "link": "https://africanmanager.com/zlecafla-tunisie-examine-le-3-decembre-les-opportunites-de-diversification-de-ses-sources-dapprovisionnement-en-produits-africains/",
-      "published": "2026-11-28T10:50:15Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3f19e7a278255a76",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le GIPP étudie l’exploitation du quota de crevette rouge",
-      "link": "https://africanmanager.com/peche-le-gipp-examine-les-modalites-dexploitation-du-quota-de-crevette-rouge/",
-      "published": "2026-11-28T10:48:26Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:6f3634b030265fc6",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Une plateforme numérique pour promouvoir le tourisme rural en Tunisie",
-      "link": "https://kapitalis.com/tunisie/2026/11/28/une-plateforme-numerique-pour-promouvoir-le-tourisme-rural-en-tunisie/",
-      "published": "2026-11-28T10:31:36Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:54e66f0659c3f7bf",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunis-Rome : opportunités et outils économiques",
-      "link": "https://africanmanager.com/tunisie-italie-webinaire-sur-les-opportunites-et-les-outils-pour-renforcer-les-relations-economiques/",
-      "published": "2026-11-28T10:31:14Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
