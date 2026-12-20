@@ -16100,3 +16100,181 @@
     - https://kapitalis.com/anbaa-tounes/2026/12/18/%d8%a8%d8%ab-%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d9%85%d8%aa%d8%b9%d9%84%d9%82%d8%a9-%d8%a8%d9%85%d9%86%d8%b8%d9%88%d8%b1%d9%8a%d9%87%d8%a7-%d9%81%d9%8a-%d8%b5%d9%8a%d8%ba-%d9%84%d8%a7-%d8%aa%d8%b7%d8%a7/
     - https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1540830/%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D8%B9%D9%82%D9%88%D8%AF-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D9%86-%D8%AA-%D9%88%D8%B6%D8%AD-%D9%88%D9%85%D9%88%D8%B2%D8%A7%D9%8A%D9%8A%D9%83-%D8%AA-%D8%B9%D9%82-%D8%A8
     - https://www.babnet.net/rttdetail-341786.asp
+- id: ev-tunisia-pupils-missing-london-2026-12-20
+  date: 2026-12-20
+  title_en: Tunisian embassy in London announces return of a group of pupils from the school trip as eight of twelve reported missing are still sought
+  title_fr: L'ambassade de Tunisie à Londres annonce le retour d'un groupe d'élèves du voyage scolaire alors que huit des douze élèves signalés disparus sont toujours recherchés
+  title_ar: سفارة تونس بلندن تعلن توجه مجموعة من تلاميذ الرحلة المدرسية إلى تونس بينما لا يزال ثمانية من أصل اثني عشر تلميذا مفقودين قيد البحث
+  category: security
+  summary: >-
+    Twelve Tunisian pupils on a school trip to London were reported missing to the Metropolitan Police at around 10:00 on Tuesday 15 December 2026, the Met Police said in a statement quoted by the Daily Mail (18 December) and AFP (19 December). The pupils, aged 13 to 17 according to the Met Police and the Daily Mail, had arrived in the United Kingdom on Sunday 13 December for an educational visit expected to last a week, with three accompanying teachers. They had been staying at the Dolphin Hotel in the Paddington area of west London, which the Daily Mail says was booked through an agency specialising in school trips. According to the Daily Mail, the pupils left the hotel before breakfast on Tuesday, apparently on Monday night, and teachers raised the alarm when they did not appear for breakfast; the Met Police did not specify when they left. The Met Police said four of the twelve were located later the same day and that specialist officers were carrying out urgent enquiries with partner
+    agencies and neighbouring forces to locate the remaining eight, and were working to establish the circumstances. The Daily Mail reported that the four had turned up at the Home Office immigration and support centre in Croydon, south London, and were understood to have claimed asylum; the Home Office declined to comment, and the Met Police did not confirm the asylum account, saying only that officers were trying to establish the circumstances. No official record or statement confirming an asylum application was retrieved.
+  
+    On Saturday 19 December the Paris-based Committee for the Respect of Freedoms and Human Rights in Tunisia (CRLDHT, Comité pour le respect des libertés et des droits de l'Homme en Tunisie) said the pupils had arrived in London on Sunday 13 December and were due to return that weekend. It expressed solidarity with the families, urged protection for the four located and the finding of the eight still missing, called the absence of any official Tunisian statement on their fate "inacceptable" and "une déclaration publique" missing, and asked what place Tunisia gives its youth; AFP quoted the same statement on 19 December. Afrik.com reported on the evening of 19 December that no public statement by the Tunisian authorities had been found, that the human rights observer Mostafa Abdelkebir had criticised the silence of the foreign ministry, and that Arabic-language press noted the education ministry had not spoken either. L'Économiste Maghrébin similarly recorded no public reaction or
+    official approach to London.
+  
+    On Sunday 20 December 2026 the Embassy of the Republic of Tunisia in the United Kingdom published a communiqué saying it was following the situation of a group of Tunisian pupils on a school trip to the United Kingdom with the greatest attention, in close coordination with the competent British authorities, to clarify all the circumstances and ensure the pupils' safety. It said the trip fell within educational and cultural exchange programmes organised for decades by institutions, educational bodies and specialised associations, and that the group included Tunisian pupils aged 12 to 17. The embassy said that as soon as it was informed it made the necessary contacts with the British authorities, and that it had received instructions from the Ministry of Foreign Affairs, Migration and Tunisians Abroad to give the file the utmost care, intensify efforts and coordinate with the competent British authorities so as to guarantee the pupils' safety and their return home in the best
+    conditions. It added that a group of pupils participating in the trip would travel to Tunisia that day, while monitoring of the situation of the other pupils would continue in coordination with the competent British authorities, that it would stay in contact with the parents, and that the safety of Tunisian pupils remained its absolute priority. The communiqué did not state how many pupils were returning, did not say whether they were the four located on 15 December, did not give the number of pupils still sought, and did not mention Croydon, asylum or the police investigation; Business News explicitly notes the missing numbers and identity. As of the 19-20 December reports read, eight pupils were still sought; no source read reports them found. No Metropolitan Police press page, Home Office statement, TAP dispatch or separate Foreign Ministry statement was retrieved.
+  actors: []
+  institutions:
+    - etat-tunisien
+    - united-kingdom
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Four of the twelve pupils presented themselves at the Home Office immigration and support centre in Croydon, south London, and claimed asylum.
+      held_by: Daily Mail (18 December 2026), relayed by Business News (18 December 2026), La Presse de Tunisie (19 December 2026), Tuniscope (19 December 2026), Kapitalis (20 December 2026) and, citing The Sun, Diwan FM (20 December 2026)
+      source: dailymail-eleves-londres-2026-12-18
+      assessment: The Metropolitan Police statement confirms only that four of the twelve were located later on 15 December; it does not confirm where they were found or any asylum request, and says officers were working to establish the full circumstances. The Home Office declined to comment. AFP, Webdo and Afrik.com state expressly that police did not confirm the asylum account. The claim remains attributed to the Daily Mail's own information and no official immigration record was retrieved.
+      status: open
+    - claim: The group of pupils returning to Tunisia on 20 December 2026 consists of the four pupils located on 15 December.
+      held_by: Kapitalis (20 December 2026) in its introduction and relay headline
+      source: kapitalis-eleves-londres-ambassade-2026-12-20
+      assessment: The embassy communiqué says only that a group of pupils participating in the trip would travel to Tunisia that day and that monitoring of the others continues, without giving a number or identity. Business News and Webdo say the communiqué does not specify the number or whether those returning are exclusively the pupils reported missing. Left open.
+      status: open
+  sources:
+    - embassy-tunisia-uk-eleves-londres-2026-12-20
+    - diwanfm-eleves-londres-2026-12-20
+    - kapitalis-ar-eleves-londres-2026-12-20
+    - kapitalis-eleves-londres-ambassade-2026-12-20
+    - businessnews-eleves-londres-ambassade-2026-12-20
+    - lapresse-eleves-londres-ambassade-2026-12-20
+    - webdo-eleves-londres-2026-12-20
+    - dailymail-eleves-londres-2026-12-18
+    - businessnews-eleves-londres-disparition-2026-12-18
+    - afp-eleves-londres-2026-12-19
+    - afrik-eleves-londres-2026-12-19
+    - kapitalis-eleves-londres-crldht-2026-12-20
+    - leconomistemaghrebin-eleves-londres-2026-12-19
+    - lapresse-eleves-londres-disparition-2026-12-19
+    - tuniscope-eleves-londres-2026-12-19
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Metropolitan Police statement of 15 December 2026 as quoted by the Daily Mail (18 December 2026) and AFP (19 December 2026) for the report time, the number of twelve pupils, the age range 13 to 17, the Paddington stay, the four located the same day and the eight still sought; Daily Mail (18 December 2026) alone for the Dolphin Hotel name, the arrival on Sunday 13 December, the three teachers, the Monday night departure, the Croydon Home Office centre and the asylum claim, and for Chris Philp's claims about earlier cases and parents; Embassy of the Republic of Tunisia in the United Kingdom, communiqué of 20 December 2026, for the embassy's coordination with British authorities, the age range 12 to 17, the educational-exchange programme framing, the instructions from the Ministry of Foreign Affairs, Migration and Tunisians Abroad, the group returning to Tunisia that day and the continued monitoring of the others; CRLDHT statement of 19 December 2026 as relayed by Kapitalis
+    and quoted by AFP for the criticism of official silence, the arrival and scheduled return dates and the socio-economic context figures; Afrik.com (19 December 2026) and L'Économiste Maghrébin (19 December 2026) for the absence of public Tunisian reaction before 20 December and Mostafa Abdelkebir's criticism; Webdo (20 December 2026) and Business News (20 December 2026) for the police not having confirmed the asylum account and the communiqué not stating the size or identity of the returning group.
+  reasoning: "Grade B. The core facts are carried by a Metropolitan Police statement quoted by two independent outlets, the Daily Mail and AFP, and the embassy's own communiqué of 20 December was read in full in its Arabic text through two matching reproductions (Diwan FM, which embeds the Facebook permalink, and Kapitalis Anbaa Tounes), so the institutional act is documented. It is not grade A because the Met Police statement itself was retrieved only as quoted in the press and not from a Metropolitan Police or UK government page; the Home Office declined to comment; the Croydon asylum element rests solely on the Daily Mail's \"understood to have\" and was not confirmed by police or the Home Office; and the official Facebook post could not be fetched directly (HTTP 400). The event is one consolidated record dated 20 December 2026, the date of the embassy communiqué and announced return; the 15 December disappearance and police report, the 18 December Daily Mail revelation and the 19
+    December CRLDHT statement are stages of the same incident and are not recorded as separate events. The embassy communiqué and the Met Police statement disagree on the age range (12 to 17 against 13 to 17), and the communiqué leaves the number returning unspecified; the record keeps both ranges attributed. No existing event or note covers this incident. Canonical ids were checked: etat-tunisien and united-kingdom exist in data/institutions.yaml (the latter as a foreign-state record); crldht exists in data/institutions.yaml and is named in prose as a commentator; there is no canonical institution id for the Tunisian foreign ministry or the embassy in London and no region or place id for London, Paddington or Croydon, so location is left empty following other foreign events such as ev-tunisia-pakistan-pta-talks-2026-12-16. No pupils, teachers, embassy staff or British officials are named in the sources read; Chris Philp and Mostafa Abdelkebir have no person records and are named in
+    prose only."
+  falsifiable_by: A Metropolitan Police press release, incident record or public appeal would settle the exact report time, the ages of the pupils, the number missing and where the four were located; a Home Office, UK Visas and Immigration or Croydon centre record or statement would settle whether the four applied for asylum; the embassy's Facebook post and any later TAP, Foreign Ministry or embassy statement would settle the size and identity of the group that returned on 20 December 2026; a later police or embassy update would settle whether and when the eight still sought were found and returned; school, agency or visa records would establish who organised and supervised the trip. A correction by the Daily Mail, or official evidence that the Croydon asylum account is wrong, would change the dispute.
+  subcategory: migration
+  documents:
+    - https://www.facebook.com/permalink.php?story_fbid=pfbid0Lyr2WUKLJKoeUm7swxanWX9C5877DbMZdWYpie9VAHEZKAQGRWF5j11aSUvHram1l&id=100063679865896
+- id: ev-onem-conjoncture-energetique-octobre-2026-2026-12-16
+  date: 2026-12-16
+  title_en: "ONEM October 2026 energy report: electricity output up 8%, record 5,089 MW peak and energy trade deficit of 12,978 MDT"
+  title_fr: "Conjoncture énergétique d'octobre 2026 (ONEM) : production d'électricité en hausse de 8 %, pointe record de 5 089 MW et déficit commercial énergétique de 12 978 MDT"
+  title_ar: "تقرير الظرفية الطاقية لأكتوبر 2026: ارتفاع إنتاج الكهرباء بنسبة 8% وذروة قياسية بـ 5089 ميغاواط وعجز الميزان التجاري الطاقي بـ 12978 مليون دينار"
+  category: economic
+  summary: >-
+    The Observatoire National de l'Energie et des Mines (ONEM), in the Direction Générale des Stratégies et de Veille of the Ministry of Industry, Mines and Energy, published its monthly "Conjoncture énergétique - octobre 2026" report on 16 December 2026 (39-page PDF, linked from the ministry publications page as "Conjoncture énergétique à fin octobre 2026"). The report covers the first ten months of 2026 and marks the October 2026 data provisional. Tunisian outlets relayed it on 20 December 2026.
+  
+    Electricity: national production reached 18,936 GWh at end-October 2026, up 8% from 17,489 GWh at end-October 2025, including renewable autoproduction. STEG produced 17,326 GWh (+4%), 91% of national output. The report puts renewables at 9% of production; its mix chart gives solar 7.80%, wind 0.6% and hydro 0.07%, against natural gas 91% and fuel and gasoil 0.3%. Solar IPP output rose from 60 to 523 GWh (the report prints +772%, on a widened perimeter that includes concession plants since December 2025), solar self-production rose 46% from 622 to 910 GWh, and STEG wind output fell 50% from 224 to 111 GWh. Purchases from Sonelgaz (Algeria) and Gecol (Libya) rose 6% to 2,331 GWh and covered 11% of local market needs; supply available to the local market rose 8% to 21,293 GWh. Peak demand rose 5% to 5,089 MW from 4,837 MW, which the report calls a new national record. About 557 MW of residential rooftop photovoltaic capacity and 150 MW on medium and high voltage in industry, tertiary
+    and agriculture were installed by end-October 2026. Electricity sales rose 3% to 14,859 GWh: high voltage 1,092 GWh (-3%), medium voltage 6,110 GWh (+2%) and low voltage 7,658 GWh (+5%); industry accounted for 56% of high and medium voltage demand.
+  
+    Energy trade: exports rose 27% in value to 2,602 MDT from 2,049 MDT and imports rose 40% to 15,581 MDT from 11,121 MDT. The energy trade balance deficit widened 43% to 12,978 MDT from 9,072 MDT, counting the Algerian gas transit redevance as a resource; the import coverage rate was 17%. The report states that this balance is built from the data of energy importing and exporting companies, not from customs declarations. TeraFinances, from INS customs data at current prices, reported an energy and lubricants trade deficit of 12,026.1 MDT for the same ten months.
+  
+    Primary energy and fuels: resources fell 3% to 2,774 ktep-pci while demand rose 7% to 8,697 ktep, leaving a deficit of 5,923 ktep (+12%) with the redevance counted; the energy independence rate fell to 32% from 35% (26% from 27% without the redevance). Petroleum product demand rose 9% to 4,254 ktep, with essences +18% to 927 ktep (unleaded +17%, premium +39%), gasoil +10% to 1,897 ktep, jet +13% and coke +5%, while LPG fell 2%; road fuels rose 12% and represented 66% of petroleum demand. Natural gas demand rose 4% to 4,307 ktep-pci, with electricity generation taking 74%. National dry commercial gas production rose 1% to 955 ktep-pci, but total gas resources fell 7% to 1,505 ktep-pci as the transit redevance dropped 17% to 551 ktep-pci and Algerian gas purchases rose 3% to 2,470 ktep-pci. Crude oil production was 996 kt (-1%), or 25.9 thousand barrels per day against 26.1 a year earlier. The report's price table gives a Brent monthly average of 124.8 USD/bbl in October 2026 against
+    64.7 USD/bbl in October 2025 (its narrative says 125 against 65, up 60 USD/bbl). Imports of ordinary gasoil cost 3,304 MDT (+60%) on 977 kt against 978 kt, and unleaded petrol imports cost 2,485 MDT (+60%).
+  actors: []
+  institutions:
+    - steg
+  location:
+    - region-tunisia
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - onem-conjoncture-energetique-octobre-2026-12-16
+    - africanmanager-onem-electricite-octobre-2026-12-20
+    - africanmanager-onem-exportations-octobre-2026-12-20
+    - businessnews-onem-deficit-octobre-2026-12-20
+    - lapresse-onem-electricite-octobre-2026-12-20
+    - lapresse-onem-gaz-octobre-2026-12-20
+    - lapresse-onem-carburants-octobre-2026-12-20
+    - tunisienumerique-onem-autoproduction-octobre-2026-12-20
+    - tunisienumerique-onem-gasoil-octobre-2026-12-20
+    - nessma-onem-independance-octobre-2026-12-20
+    - terafinances-ins-energie-octobre-2026-11-12
+  basis: documented
+  attributed_to: "Observations are the report's own: Observatoire National de l'Energie et des Mines (ONEM), Direction Générale des Stratégies et de Veille, Ministère de l'Industrie, des Mines et de l'Energie, \"Conjoncture énergétique - octobre 2026\", published 16 December 2026; relayed on 20 December 2026 by African Manager, La Presse de Tunisie, Business News, Tunisie Numérique and Nessma TV."
+  reasoning: "Grade A: the primary record is the ONEM report PDF itself (39 pages, tier 2), retrieved from the ministry publications page and read with pdftotext on 20 December 2026; it gives the publication date of 16 December 2026 and all headline figures. Outlets reporting on 20 December match the PDF, but the African Manager and La Presse electricity items carry the same text and are one copy family, and Tunisie Numérique's French and English autoproduction items are one origin; they evidence circulation rather than independent corroboration, and the grade rests on the primary document. The event date is the report publication date, 16 December 2026, not the 20 December press coverage. Grep of canonical data found no ONEM event, no energy conjuncture report event and no earlier monthly ONEM bulletin recorded; the one analogous report-release event is the World Bank Tunisia Economic Monitor of 22 September 2026. Canonical data contain steg in data/institutions.yaml and region-tunisia
+    in data/regions.yaml, but no record for ONEM, the Industry, Mines and Energy ministry, Sonelgaz, Gecol, the CPG or the OTE; those are named in prose only. The 76% phosphate groundwater figure in La Presse on 20 December is from the OTE magazine, not from this report, and is kept in notes. The report's own internal rounding of renewables to 9% while its mix components total about 8.5%, and the 444 million cubic metre STEG overdrawal dated end-September in table footnotes and end-October in body text, are recorded in notes."
+  falsifiable_by: A corrected or reissued October 2026 ONEM bulletin, or the next ONEM monthly report revising the provisional October 2026 data, would change the figures. An ONEM methodology note or a ministry statement on the redevance accounting would clarify the scope of the energy trade balance; the customs-based national statistics institute series (energy deficit 12,026.1 MDT at end-October 2026) measures a different balance and does not by itself refute ONEM's company-based figures. The first OTE magazine issue would confirm or correct the phosphate groundwater figures, which are outside this report.
+  subcategory: energy
+  documents:
+    - https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__octobre_2026.pdf
+- id: ev-disability-employment-measures-2026-12-18
+  date: 2026-12-18
+  title_en: Employment minister Chaoued announces disability employment and training measures effective 1 January 2027
+  title_fr: Le ministre de l'Emploi Riadh Chaoued annonce des mesures pour l'emploi et la formation des personnes en situation de handicap à compter du 1er janvier 2027
+  title_ar: وزير التشغيل رياض شوّد يعلن إجراءات لفائدة الأشخاص ذوي الإعاقة في التشغيل والتكوين المهني بداية من غرة جانفي 2027
+  category: economic
+  summary: >-
+    On Friday 18 December 2026, at a national forum on the inclusion of persons with disabilities in Tunis, Employment and Vocational Training Minister Riadh Chaoued announced a series of measures for persons with disabilities to take effect on 1 January 2027, according to a ministry communiqué published on Saturday 19 December 2026 on the ministry's Facebook page and reported by TAP, African Manager, La Presse de Tunisie, Webmanagercenter Arabic, Directinfo and Tuniscope. TAP's dispatch is datelined Tunis, 19 December 2026, 15:53. The forum was the "Forum national de l'inclusion professionnelle et économique des personnes en situation de handicap", organised by HandiSuccess International in partnership with the Ministry of Employment and Vocational Training and ANETI under the minister's patronage at the Hôtel Paris Concorde, Les Berges du Lac 1, Tunis, per La Presse (Mohamed Salem Kechiche) and the organiser's event page; Arabic accounts call it the national forum for the integration
+    (إدماج) of persons with disabilities. No communiqué page or official text was found on the ministry's website.
+  
+    The measures reported are: (1) financing of all project-holder dossiers of persons with disabilities approved by the regional commissions that could not obtain loans because available credits were exhausted, with the possibility of requesting financing to extend their projects; (2) a new programme of operating credits and working capital for small enterprises, with priority treatment for persons with disabilities (La Presse, Kechiche, alone reports five million dinars from the state budget for interest-free loans and a new credit line at the Banque tunisienne de solidarité, BTS); (3) removal of the school-level condition for the "contrats de préparation à la vie professionnelle" (عقود الإعداد للحياة المهنية; Directinfo, from Mosaique FM, calls them CIVP); (4) free registration, catering and accommodation in centres of the Agence tunisienne de la formation professionnelle (ATFP); (5) priority access to centres whose admission is subject to competitive examination (La Presse, Kechiche,
+    describes a priority at admission and exemption from the selection exam); (6) launch of an initiative "Centre de formation professionnelle inclusif" (inclusive vocational training centre); (7) a pilot programme of complementary training in crafts in partnership with the Office national de l'artisanat (Arabic: الديوان الوطني للصناعات التقليدية), with Directinfo reporting a framework agreement to be signed that Friday; (8) spaces for the products of persons with disabilities at major events organised by the ministry and its structures; and (9) an integrated training and qualification programme for economic enterprises wishing to recruit persons with disabilities (Directinfo adds that it includes complementary training, job preparation and insertion indicators). Directinfo also reports that new training specialties adapted to their needs would be studied.
+  
+    Najeh Cherif of HandiSuccess called at the forum for turning law 2016-41 (cited as loi n°41 de 2016) into concrete jobs and sustainable recruitment; Riadh Chaoued described inclusion as a matter of social justice and civic dignity, neither a favour nor a one-off initiative, per La Presse and Directinfo. Directinfo quotes Borouia Akrebi, secretary general of the Organisation tunisienne de défense des droits des personnes handicapées, questioning the effectiveness of the laws in force and calling for a rights-based approach. Directinfo (18 December, citing Mosaique FM) says the CIVP school-level condition removal takes effect "from next week" and concerns all jobseekers including persons with disabilities, while the other accounts put the announced set at 1 January 2027; La Presse (Kechiche) calls that measure the removal of the education-level condition for a "contrat de travail à vie". No decree, order or other implementing text and no JORT publication of these measures was found.
+  actors:
+    - riadh-chaoued
+  institutions: []
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - tap-disability-measures-2026-12-19
+    - africanmanager-disability-measures-2026-12-20
+    - lapresse-disability-measures-2026-12-19
+    - lapresse-disability-forum-5md-2026-12-19
+    - webmanagercenter-ar-disability-measures-2026-12-19
+    - directinfo-disability-measures-2026-12-18
+    - tuniscope-disability-measures-2026-12-19
+    - handisuccess-forum-inclusion-2026-12-18
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Riadh Chaoued, ministre de l'Emploi et de la Formation professionnelle, announcing the measures at the forum of 18 December 2026, as reported in the ministry communiqué of 19 December 2026 via TAP (19 December 2026, 15:53), African Manager (20 December 2026), La Presse de Tunisie (two pieces, 19 December 2026, the second by Mohamed Salem Kechiche), Webmanagercenter Arabic (19 December 2026), Directinfo (18 December 2026, citing Mosaique FM) and Tuniscope (19 December 2026); the five million dinars, the BTS credit line, exemption from the selection exam and the "contrat de travail à vie" wording solely to La Presse (Kechiche, 19 December 2026); the forum venue, organiser and programme to the HandiSuccess International event page and La Presse (Kechiche).
+  reasoning: "Grade B, not A: the announcement is carried by TAP (state news agency), French and Arabic accounts and two La Presse pieces, but the ministry's own text was not retrieved. The communiqué was published on the ministry's Facebook page, which requires login; the Arabic actualités page of emploi.gov.tn listed 15 December 2026 as its newest item on 20 December 2026, its French news page and home page showed no forum item, and social.gov.tn carried none; the TAP body is behind a subscriber login and only its lead was read. No JORT text, decree, arrêté or budget document gives effect to the measures. The outlets read largely relay the same ministry communiqué, so they are not independent witnesses; only La Presse (Kechiche) adds original detail (five million dinars, the BTS line, exemption from the selection exam), and that detail is attributed and left single-source. The date is fixed at Friday 18 December 2026 by TAP's \"vendredi\", La Presse, African Manager, Webmanagercenter
+    Arabic and the organiser's page; the ministry communiqué was published on Saturday 19 December and TAP's dispatch is 19 December 15:53. The record is a single event because every account describes one announcement at one forum. It is separate from canonical ev-tunisia-switzerland-takween-extension-2026-11-26 (a different instrument) and from ev-labour-regularisation-100000-workers-2026-12-04 (social affairs ministry, 4 December). Canonical ids checked: riadh-chaoued is in data/people.yaml (and p-employment-chaoued in data/positions.yaml); gov-tunis is in data/regions.yaml. The employment ministry, ATFP, the Office national de l'artisanat, the BTS, ANETI and HandiSuccess International have no institution records, so institutions is empty and they are named in prose only. The canonical id onat is the Ordre national des avocats de Tunisie, not the Office national de l'artisanat, and is not cited. Najeh Cherif, Borouia Akrebi, Raja Touil and Dorra Miled have no person records;
+    mohamed-kechiche in data/people.yaml is a different person (Mohamed Rachid Kechiche) and is not cited. No canonical event records this announcement."
+  falsifiable_by: The ministry's Facebook communiqué of 19 December 2026, an official communiqué on emploi.gov.tn or a JORT decree or arrêté would confirm or correct the list of measures, the effective date and the details. A ministry or BTS document would confirm or correct the five million dinars and the BTS credit line, the exemption from the selection exam (as against priority access), and the timing and scope of the CIVP school-level condition removal (next week for all jobseekers, as Directinfo says, or 1 January 2027). An instrument or budget line showing different measures, amounts or dates, or evidence that the forum was not held on 18 December 2026 or that the measures remained proposals, would change the record. A signed ANETI-ONAT convention would establish what was actually concluded for the crafts pilot.
+  subcategory: employment
+- id: ev-rne-associations-regularisation-2026-12-19
+  date: 2026-12-19
+  title_en: National Business Register gives associations six months, 1 January to 30 June 2027, to regularise without late penalties
+  title_fr: Le Registre national des entreprises accorde aux associations six mois, du 1er janvier au 30 juin 2027, pour régulariser leur situation sans pénalités de retard
+  title_ar: السجل الوطني للمؤسسات يدعو الجمعيات إلى تسوية وضعيتها القانونية دون غرامات تأخير من 1 جانفي إلى 30 جوان 2027
+  category: economic
+  summary: >-
+    On Saturday 19 December 2026 the Registre national des entreprises (RNE) issued a communiqué calling on all associations, all categories, and associative networks to regularise their legal situation and benefit from the exceptional waiver of late penalties owed to the register, under article 84 of the 2027 finance law (law n° 2026-22 of 10 December 2026). TAP's dispatch is datelined Tunis, 19 December 2026, 11:54, and relays of the communiqué appeared the same day in Directinfo ("Di avec TAP"), L'Economiste Maghrébin (Dorsaf Selmi, 10:45), Tuniscope Arabic and other outlets. The RNE website (home.registre-entreprises.tn), checked on 20 December 2026, listed no 19 December communiqué on its Actualités, Communiqués or Publications pages or in its posts feed; its latest posts were two guides dated 15 December 2026 on the beneficial-owner declaration, one for companies and one for associations.
+  
+    The measure is applicable for six months, from 1 January to 30 June 2027, TAP and the relays report. The operations covered, per L'Economiste Maghrébin and Tuniscope Arabic, are: registration of associations not yet registered in the register; updating their data, information and acts; filing general assembly minutes, activity reports and financial statements; and the declaration of beneficial owner for all associations. All operations must be carried out exclusively online through the RNE electronic platform by the association's legal representative, using the citizen digital identity (Mobile ID) or the enterprise digital identity (DIGIGO). L'Economiste Maghrébin and Tuniscope Arabic say an explanatory guide on the beneficial-owner declaration is available on the RNE website, and that associations may contact the RNE through the contacts published on its site or at its offices across the country.
+  
+    The legal basis, read directly in the gazette (JORT n° 118 of 11 December 2026, page 2972, Arabic text): article 84, headed "طرح استثنائي لغرامات التأخير المتعلقة بالسجل الوطني للمؤسسات", exceptionally waives late penalties under article 51 of law 2018-52 of 29 October 2018 for persons registered or subject to registration under that law, and persons registered under law 1995-44 on the commercial register as amended, whose registration or contract-registration deadlines fell due by 31 December 2026 without completion, provided they complete registration or update their data, information and contracts, including filing financial statements and declaring the beneficial owner, within six months starting from the first day of the month following the law's publication in the JORT. The article does not cover the principal duties owed and does not provide for reimbursement of late penalties paid before its entry into force. The TAP communiqué is addressed to associations, while article 84
+    is not limited to them and covers all persons registered or subject to registration under law 2018-52. L'Economiste Maghrébin gives the law as promulgated on 10 December 2026; the gazette gives law 2026-22 dated 10 December 2026, published in JORT n° 118 on 11 December 2026, the date recorded in canonical event ev-plf-2027-promulgation-2026-12-11.
+  actors: []
+  institutions: []
+  location:
+    - gov-tunis
+  confidence: B
+  causes:
+    - ev-plf-2027-promulgation-2026-12-11
+  consequences: []
+  sources:
+    - tap-rne-associations-2026-12-19
+    - directinfo-tap-rne-associations-2026-12-19
+    - leconomiste-rne-associations-2026-12-19
+    - tuniscope-ar-rne-associations-2026-12-19
+    - jort-118-2026-finance-law
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Registre national des entreprises (RNE), communiqué of 19 December 2026, as carried by TAP (19 December 2026, 11:54), Directinfo (Di avec TAP, 19 December 2026), L'Economiste Maghrébin (Dorsaf Selmi, 19 December 2026, 10:45) and Tuniscope Arabic (19 December 2026); the legal basis is article 84 of law 2026-22 of 10 December 2026 read in JORT n° 118 of 11 December 2026 (canonical source jort-118-2026-finance-law).
+  reasoning: "Grade B, not A: RNE's own communiqué was not retrieved. The RNE website (home.registre-entreprises.tn) was checked on 20 December 2026: its Actualités, Communiqués and Publications pages and its WordPress posts returned latest items dated 15 December 2026 (the two beneficial-owner declaration guides), with nothing for 19 December; the RNE Facebook page is not readable without login. TAP carries the call at 11:54 on 19 December but its article body is behind a subscriber login; Directinfo reproduces TAP, and L'Economiste Maghrébin and Tuniscope Arabic relay the same RNE communiqué, so the outlets are not independent witnesses. The gazette text (JORT n° 118, page 2972, downloaded from the canonical source URL and read with pdftotext on 20 December 2026) is primary evidence for article 84, its scope, the conditions and the six-month window starting on the first day of the month after publication (1 January to 30 June 2027), and it is consistent with the TAP date and period; it
+    does not itself record the 19 December call. The event records that implementing call, with the law as cause. No institution record exists for the RNE and no person is named, so actors and institutions are empty and the RNE is named in prose only; gov-tunis is in data/regions.yaml. Canonical event ev-plf-2027-promulgation-2026-12-11 and canonical source jort-118-2026-finance-law exist and were checked; no canonical event records the RNE call. No number of associations concerned and no penalty amount is given by any source read."
+  falsifiable_by: The RNE's own communiqué on its website or Facebook page, a full TAP dispatch, or an RNE publication would confirm or correct the date of 19 December 2026, the addressee, the period of 1 January to 30 June 2027 and the list of operations. A gazette correction or the Arabic JORT text of article 84 at page 2972 would confirm or correct the legal scope and conditions; evidence that associations are not among the persons subject to registration under law 2018-52, or that the waiver does not cover one of the listed operations, would correct the record. A later RNE notice extending or closing the window, or a ministry clarification, would supersede it.
+  subcategory: business-registry
