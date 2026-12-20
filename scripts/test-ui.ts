@@ -1064,6 +1064,9 @@ ok(
 console.log('\n  ── D4: Archive reading typography stays proportional and legible ──\n');
 
 const FISCAL_EXPERIENCE = readFileSync(join(SRC, 'lib', 'components', 'media', 'FiscalMachineExperience.svelte'), 'utf8');
+const CLAIM_EXPANSION = readFileSync(join(SRC, 'lib', 'components', 'media', 'ClaimExpansion.svelte'), 'utf8');
+const INTERP_PANEL = readFileSync(join(SRC, 'lib', 'components', 'media', 'InterpretationPanel.svelte'), 'utf8');
+const LANDING_HTML = readFileSync(join(HERE, '..', 'landing', 'index.html'), 'utf8');
 
 ok(
 	'tokens pair Libron reading prose with OpenMono display and mono',
@@ -1072,6 +1075,13 @@ ok(
 		/--font-display:\s*'OpenMono'/.test(TOKENS_CSS) &&
 		/--font-mono:\s*'OpenMono'/.test(TOKENS_CSS) &&
 		/\.research-type\s*\{[^}]*'Libron'/.test(TOKENS_CSS)
+);
+ok(
+	'editorial palettes set archival brass accents and AA-safe --text-faint floors',
+	/\[data-palette='eclipse'\]:not\(\[data-custom-accent\]\)\s*\{[^}]*--accent:\s*oklch\(81%\s+0\.12\s+78\)/.test(TOKENS_CSS) &&
+		/\[data-palette='paper'\]:not\(\[data-custom-accent\]\)\s*\{[^}]*--accent:\s*oklch\(44%\s+0\.112\s+68\)/.test(TOKENS_CSS) &&
+		/\[data-palette='eclipse'\][\s\S]*?--text-faint:\s*oklch\(63\.5%/.test(TOKENS_CSS) &&
+		/\[data-palette='paper'\][\s\S]*?--text-faint:\s*oklch\(47%/.test(TOKENS_CSS)
 );
 ok(
 	'app prose uses fluid --step-0 reading size with scaled headings and without leaking Inter cv11/ss01 onto body',
@@ -1087,6 +1097,19 @@ ok(
 	) &&
 		!FISCAL_EXPERIENCE.includes('/media/the-fiscal-machine/fonts/openmono.css') &&
 		!FISCAL_EXPERIENCE.includes('Noto Kufi Arabic')
+);
+ok(
+	'ClaimExpansion and InterpretationPanel set reader prose in --font-read at >= 15px',
+	/\.claim-text\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*15px;/.test(CLAIM_EXPANSION) &&
+		/\.source\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*14px;/.test(CLAIM_EXPANSION) &&
+		/\.statement\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-size:\s*15\.5px;/.test(INTERP_PANEL)
+);
+ok(
+	'landing page pairs Libron reading body with OpenMono display and archival brass mark',
+	/--font-read:\s*'Libron'/.test(LANDING_HTML) &&
+		/--font-body:\s*var\(--font-read\)/.test(LANDING_HTML) &&
+		/--mark:\s*#ebb761/.test(LANDING_HTML) &&
+		/--mark:\s*#7a4400/.test(LANDING_HTML)
 );
 console.log(`
    ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}

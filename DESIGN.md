@@ -41,9 +41,9 @@ Colour, rules, the accent, spacing, the basis language and the state language. A
 
 These are the rules. Everything below is how they are carried out.
 
-1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon` and the media investigations. It pairs Libron reading prose (60 to 68 character measure) with OpenMono display titles, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
-2. **Paper first.** Surfaces are paper in light and ink in dark. Artwork plates are always ink.
-3. **One accent.** There is exactly one accent, the reader-owned accent in `tokens.css`. Era colours and layer colours are data colours, not chrome, and they do not follow the reader's choice.
+1. **Two registers, one system.** The Archive register is for reading: the landing page (`landing/index.html`), research, `/guide`, `/methodology`, `/about`, `/colophon`, `/support`, `/corrections`, `/data`, `/media`, and the media investigations. It pairs Libron reading prose (60 to 68 character measure, Arabic falling through to IBM Plex Sans Arabic) with OpenMono display titles, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
+2. **Paper first.** Surfaces are warm archival newsprint in light (`paper`) and archival charcoal in dark (`eclipse`). Artwork plates are always ink.
+3. **One accent.** There is exactly one accent, the reader-owned accent in `tokens.css`. Default editorial palettes (`eclipse` and `paper`) ship with archival brass/bronze; `daylight` uses pure black-and-white contrast. Era colours and layer colours are data colours, not chrome, and they do not follow the reader's choice.
 4. **Words over codes.** Every label is a word a newcomer understands. An abbreviation appears only next to the full word it shortens.
 5. **Content before chrome.** On a 390×844 phone, chrome at rest is 100px or less.
 6. **Labels never leave the screen.** On phone, labels sit in sticky headers, not in side gutters.
@@ -91,7 +91,7 @@ Rows and columns are laid out by layer, never by basis, so moving the floor make
 
 **What a palette may not touch.** The layer and basis lightness, chroma and hues, the bridge colour, and the accent geometry. A theme is one complete look, chosen by the reader; what a claim is and what it rests on is not a look.
 
-**Light and dark.** Both are first class and both are supported. Surfaces invert between them; chroma does not simply carry over. Check the change in both.
+**Light and dark.** Both are first class and both are supported. Surfaces invert between them; chroma does not simply carry over. All body and metadata text levels, including `--text-faint`, maintain at least 4.5:1 WCAG AA contrast against the surfaces they sit on in both themes. Check the change in both.
 
 ---
 
