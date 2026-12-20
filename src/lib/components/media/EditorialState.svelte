@@ -88,14 +88,15 @@
 		gap: var(--s-3);
 		margin: var(--s-3) 0 0;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
-		color: var(--text-muted);
+		font-size: var(--t-sm);
+		line-height: 1.5;
+		color: var(--text-secondary);
 	}
 	.note {
 		color: var(--text-secondary);
 	}
 	.reviewer {
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.reviewer-trigger {
 		display: inline-flex;

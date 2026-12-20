@@ -50,50 +50,51 @@
 		margin: var(--s-5) 0 var(--s-6);
 	}
 	.body {
-		padding: var(--s-4) var(--s-5) var(--s-5);
+		padding: var(--s-5) var(--s-5) var(--s-5);
 	}
 	.label {
 		display: block;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 10.5px;
 		font-weight: 600;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--accent);
-		margin-bottom: var(--s-2);
+		margin-bottom: var(--s-3);
 	}
 	:global([dir='rtl']) .label {
 		letter-spacing: 0;
 	}
 	.statement {
 		font-family: var(--font-serif);
-		font-size: var(--t-sm);
-		line-height: 1.7;
+		font-size: 15.5px;
+		line-height: 1.62;
 		color: var(--text-primary);
-		margin: 0 0 var(--s-3);
+		margin: 0 0 var(--s-4);
 	}
 	.fields {
 		margin: 0;
-		padding-top: var(--s-3);
+		padding-top: var(--s-4);
 		border-top: 1px solid var(--border-subtle);
 		display: grid;
-		gap: var(--s-2);
+		gap: var(--s-3);
 	}
 	.field dt {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 10.5px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin-bottom: 1px;
+		color: var(--text-muted);
+		margin-bottom: 2px;
 	}
 	:global([dir='rtl']) .field dt {
 		letter-spacing: 0;
 	}
 	.field dd {
 		margin: 0;
-		font-size: var(--t-xs);
-		line-height: 1.6;
+		font-family: var(--font-serif);
+		font-size: 13.5px;
+		line-height: 1.58;
 		color: var(--text-secondary);
 	}
 </style>

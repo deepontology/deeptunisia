@@ -89,14 +89,14 @@
 		align-items: center;
 		gap: 4px;
 		font-family: var(--font-mono);
-		font-size: 10.5px;
+		font-size: 11px;
 		font-weight: 600;
 		letter-spacing: 0.02em;
-		line-height: 1.6;
-		padding: 0 5px 0 4px;
-		border-radius: 3px;
+		line-height: 1.65;
+		padding: 0 6px 0 5px;
+		border-radius: var(--r-xs);
 		border: 1px solid var(--border-default);
-		background: var(--surface-sunken);
+		background: var(--surface-raised);
 		color: var(--text-muted);
 		transition:
 			border-color var(--dur-fast) var(--ease-out),
@@ -107,12 +107,12 @@
 
 	/* The basis dot — the only colour at rest. */
 	.dot {
-		width: 5px;
-		height: 5px;
+		width: 6px;
+		height: 6px;
 		border-radius: 50%;
 		background: var(--c);
 		flex-shrink: 0;
-		opacity: 0.75;
+		opacity: 0.85;
 		transition: opacity var(--dur-fast) var(--ease-out);
 	}
 
