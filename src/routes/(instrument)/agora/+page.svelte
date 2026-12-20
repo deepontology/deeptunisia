@@ -918,6 +918,10 @@
 		line-height: var(--lh-tight);
 		letter-spacing: -0.02em;
 	}
+	:global([dir='rtl']) .soon h1 {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
+	}
 	.soon p {
 		margin: var(--s-2) 0 0;
 		font-family: var(--font-read);

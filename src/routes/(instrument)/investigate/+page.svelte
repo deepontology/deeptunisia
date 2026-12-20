@@ -491,6 +491,10 @@
 		margin-bottom: var(--s-4);
 		letter-spacing: -0.015em;
 	}
+	:global([dir='rtl']) .results h2 {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
+	}
 	.results h3 {
 		font-size: var(--t-xs);
 		font-family: var(--font-mono);

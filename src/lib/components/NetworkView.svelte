@@ -3030,16 +3030,6 @@
 		}
 	}
 
-	@media (max-width: 680px), (pointer: coarse) {
-		.legend summary,
-		.cmp-exit,
-		.offmap button,
-		.clear-focus,
-		.a11y summary,
-		.rowopen {
-			min-height: var(--touch, 44px);
-		}
-	}
 	@media (prefers-reduced-motion: reduce) {
 		.box,
 		.seat,
