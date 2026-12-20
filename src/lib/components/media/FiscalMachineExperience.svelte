@@ -1109,7 +1109,6 @@
 		padding: 8px 12px;
 		border-bottom: 1px solid var(--border-subtle);
 		border-inline-start: 2px solid transparent;
-		color: var(--text-muted);
 		font-family: var(--font-read);
 		font-size: 15px;
 		line-height: 1.45;
