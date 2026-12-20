@@ -1085,6 +1085,7 @@ ok(
 	'Archive headings are set in the reading face and prose figures carry no box',
 	/\.prose h2\s*\{[^}]*font-family:\s*var\(--font-read\);[^}]*font-weight:\s*700;/.test(APP_CSS) &&
 		/\.prose h3\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(APP_CSS) &&
+		/\[dir='rtl'\] \.prose h2,\s*\[dir='rtl'\] \.prose h3\s*\{[^}]*var\(--font-read\)/.test(APP_CSS) &&
 		/--step-0:\s*clamp\(17px/.test(TOKENS_CSS) &&
 		/\.cover-title\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(FISCAL_EXPERIENCE) &&
 		/\.sec-h2\s*\{[^}]*font-family:\s*var\(--font-read\);/.test(FISCAL_EXPERIENCE) &&

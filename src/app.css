@@ -257,7 +257,7 @@ svg {
 }
 [dir='rtl'] .prose h2,
 [dir='rtl'] .prose h3 {
-	font-family: 'IBM Plex Sans Arabic', var(--font-display);
+	font-family: 'IBM Plex Sans Arabic', var(--font-read);
 	letter-spacing: 0;
 }
 .prose ul,
