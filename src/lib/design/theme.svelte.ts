@@ -199,12 +199,12 @@ function applyAccent(hue: number, custom = false) {
 
 /** The page background of each theme, for the browser bar. Mirror of `bars` in app.html. */
 const THEME_COLOR: Record<ThemeId, string> = {
-	paper: '#f5f2eb',
+	paper: '#f6f3ec',
 	porcelain: '#fafcfe',
 	daylight: '#ffffff',
 	midnight: '#05080c',
 	ember: '#0b0503',
-	eclipse: '#080808'
+	eclipse: '#0e0d0c'
 };
 
 /**

@@ -130,9 +130,9 @@
 
 	/* Text */
 	--text-primary: var(--n-50);
-	--text-secondary: var(--n-300);
-	--text-muted: var(--n-400);
-	--text-faint: var(--n-500);
+	--text-secondary: var(--n-200);
+	--text-muted: var(--n-300);
+	--text-faint: var(--n-400);
 	--text-inverted: var(--n-950);
 
 	/* Accent — the single brand colour. Ochre by default, matching the political
@@ -220,9 +220,9 @@
 	--border-strong: oklch(0% 0 0 / 0.2);
 
 	--text-primary: var(--n-900);
-	--text-secondary: var(--n-600);
-	--text-muted: var(--n-500);
-	--text-faint: var(--n-400);
+	--text-secondary: var(--n-700);
+	--text-muted: var(--n-600);
+	--text-faint: var(--n-500);
 	--text-inverted: var(--n-0);
 
 	/* The light theme sits 15° warmer than the dark one at every hue — the same
@@ -289,29 +289,29 @@
 
 /* --- light --- */
 
-/* Paper — warm archival newsprint, charcoal ink, crisp hairline rules. The system-light default. */
+/* Paper — warm archival newsprint, charcoal ink, deep brass links, crisp hairline rules. The system-light default. */
 [data-palette='paper'] {
 	--n-hue: 78;
 	--n-chroma: 1.45;
-	--n-0: oklch(96.4% 0.008 84);
-	--n-25: oklch(94.2% 0.009 84);
-	--n-50: oklch(91.5% 0.01 84);
+	--n-0: oklch(96.4% 0.009 84);
+	--n-25: oklch(94.2% 0.01 84);
+	--n-50: oklch(91.5% 0.011 84);
 
-	--text-primary: oklch(18% 0.006 75);
-	--text-secondary: oklch(34% 0.006 75);
-	--text-muted: oklch(46% 0.006 75);
-	--text-faint: oklch(56% 0.005 75);
+	--text-primary: oklch(17% 0.007 75);
+	--text-secondary: oklch(31% 0.007 75);
+	--text-muted: oklch(41.5% 0.007 75);
+	--text-faint: oklch(47% 0.006 75);
 
-	--border-subtle: oklch(18% 0.006 75 / 0.11);
-	--border-default: oklch(18% 0.006 75 / 0.2);
-	--border-strong: oklch(18% 0.006 75 / 0.36);
+	--border-subtle: oklch(17% 0.007 75 / 0.12);
+	--border-default: oklch(17% 0.007 75 / 0.21);
+	--border-strong: oklch(17% 0.007 75 / 0.36);
 }
 [data-palette='paper']:not([data-custom-accent]) {
-	--accent: oklch(18% 0.006 75);
-	--accent-hover: oklch(28% 0.006 75);
-	--accent-muted: oklch(18% 0.006 75 / 0.1);
-	--accent-border: oklch(18% 0.006 75 / 0.34);
-	--accent-text: oklch(96.4% 0.008 84);
+	--accent: oklch(44% 0.112 68);
+	--accent-hover: oklch(36% 0.105 66);
+	--accent-muted: oklch(44% 0.112 68 / 0.11);
+	--accent-border: oklch(44% 0.112 68 / 0.42);
+	--accent-text: oklch(97.5% 0.006 84);
 }
 
 /* Porcelain — cool blue-white, airy. */
@@ -332,7 +332,7 @@
 	--text-primary: oklch(0% 0 0);
 	--text-secondary: oklch(26% 0 0);
 	--text-muted: oklch(40% 0 0);
-	--text-faint: oklch(52% 0 0);
+	--text-faint: oklch(46% 0 0);
 
 	--border-subtle: oklch(0% 0 0 / 0.14);
 	--border-default: oklch(0% 0 0 / 0.26);
@@ -363,31 +363,31 @@
 	--n-chroma: 1.9;
 }
 
-/* Eclipse — full B&W editorial dark: true ink black under pure white type, crisp hairline rules. The system-dark default. */
+/* Eclipse — archival charcoal editorial dark: warm off-white type, single brass accent, crisp hairline rules. The system-dark default. */
 [data-palette='eclipse'] {
-	--n-hue: 0;
-	--n-chroma: 0;
-	--n-800: oklch(21% 0 0);
-	--n-850: oklch(16.5% 0 0);
-	--n-900: oklch(14% 0 0);
-	--n-950: oklch(13% 0 0);
-	--n-1000: oklch(0% 0 0);
+	--n-hue: 75;
+	--n-chroma: 0.35;
+	--n-800: oklch(24.5% 0.003 75);
+	--n-850: oklch(21.5% 0.003 75);
+	--n-900: oklch(18.5% 0.003 75);
+	--n-950: oklch(16% 0.003 75);
+	--n-1000: oklch(12.5% 0.002 75);
 
-	--text-primary: oklch(98.5% 0 0);
-	--text-secondary: oklch(80% 0 0);
-	--text-muted: oklch(65% 0 0);
-	--text-faint: oklch(52% 0 0);
+	--text-primary: oklch(95.5% 0.004 82);
+	--text-secondary: oklch(84% 0.004 82);
+	--text-muted: oklch(72% 0.004 80);
+	--text-faint: oklch(63.5% 0.003 80);
 
 	--border-subtle: oklch(100% 0 0 / 0.11);
 	--border-default: oklch(100% 0 0 / 0.2);
-	--border-strong: oklch(100% 0 0 / 0.36);
+	--border-strong: oklch(100% 0 0 / 0.34);
 }
 [data-palette='eclipse']:not([data-custom-accent]) {
-	--accent: oklch(98.5% 0 0);
-	--accent-hover: oklch(88% 0 0);
-	--accent-muted: oklch(100% 0 0 / 0.12);
-	--accent-border: oklch(100% 0 0 / 0.36);
-	--accent-text: oklch(8% 0 0);
+	--accent: oklch(81% 0.12 78);
+	--accent-hover: oklch(87% 0.115 80);
+	--accent-muted: oklch(81% 0.12 78 / 0.14);
+	--accent-border: oklch(81% 0.12 78 / 0.42);
+	--accent-text: oklch(13% 0.01 75);
 }
 
 /* ---------------------------------------------------------------------------

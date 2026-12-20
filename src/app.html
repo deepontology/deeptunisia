@@ -12,8 +12,8 @@
 		/>
 		<meta name="color-scheme" content="dark light" />
 		<!-- The browser bar follows the device until the reader picks a theme; the script below and theme.svelte.ts then set both to that theme. -->
-		<meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)" />
-		<meta name="theme-color" content="#080808" media="(prefers-color-scheme: dark)" />
+		<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#0e0d0c" media="(prefers-color-scheme: dark)" />
 		<script>
 			// Resolve theme AND language before first paint. Without this the app renders
 			// dark and left-to-right, then flips — the single most noticeable defect a
@@ -63,7 +63,7 @@
 				document.documentElement.dataset.palette = pick || (sysDark ? 'eclipse' : 'paper');
 				if (pick) {
 					/* Browser-bar colours, one per palette: the page background. Mirror of THEME_COLOR in theme.svelte.ts. */
-					var bars = { paper: '#f5f2eb', porcelain: '#fafcfe', daylight: '#ffffff', midnight: '#05080c', ember: '#0b0503', eclipse: '#080808' };
+					var bars = { paper: '#f6f3ec', porcelain: '#fafcfe', daylight: '#ffffff', midnight: '#05080c', ember: '#0b0503', eclipse: '#0e0d0c' };
 					var tcs = document.querySelectorAll('meta[name="theme-color"]');
 					for (var i = 0; i < tcs.length; i++) tcs[i].setAttribute('content', bars[pick]);
 				}
