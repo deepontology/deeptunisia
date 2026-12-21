@@ -32,6 +32,7 @@
 		<meta property="og:title" content="DeepTunisia: a public record of power" />
 		<meta property="og:description" content="An open, source-backed public record of the people, institutions and networks that shape Tunisia, 1956 to 2026." />
 		<meta property="og:type" content="website" />
+		<meta property="og:url" content={`https://deeptunisia.org${page.url.pathname === '/' ? '/' : page.url.pathname.replace(/\/$/, '')}`} />
 		<meta property="og:image" content="https://deeptunisia.org/og/default.png" />
 		<meta property="og:image:alt" content="DeepTunisia: the circle and dot mark beside the name and the line Power, institutions and evidence, 1956 to 2026." />
 		<meta property="og:image:width" content="1200" />

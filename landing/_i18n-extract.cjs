@@ -123,7 +123,7 @@ const SELECTORS = [
   const bodyHTML = await page.evaluate(() => {
     ['#stratumbody', '#dialsvg', '#dots', '#words', '#units', '#diallive', '#budgetleft', '#refusal']
       .forEach((s) => { const n = document.querySelector(s); if (n) n.innerHTML = ''; });
-    document.querySelectorAll('[data-count]').forEach((n) => (n.textContent = '0'));
+    document.querySelectorAll('[data-count]').forEach((n) => (n.textContent = n.getAttribute('data-count') || n.textContent));
     document.querySelectorAll('.rv, .curtain, .era-band').forEach((n) => n.classList.remove('in', 'on'));
     document.querySelectorAll('[style*="transition-delay"]').forEach((n) => (n.style.transitionDelay = ''));
     /* the dial leaves lane <line>/<text> siblings on the svg too */

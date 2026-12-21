@@ -275,6 +275,115 @@ function withRegion(html: string, name: string, body: string): string {
 	return html.slice(0, a + open.length) + inner + html.slice(b);
 }
 
+/* ---------------------------------------------------------------------------
+   HERO COUNTERS AND STRUCTURED DATA. The six ledger totals are derived from
+   the built stats (src/generated/stats.json) at every build, never typed into
+   the HTML. They are written into both the data-count attribute and the
+   element text, so a reader or crawler without JavaScript sees the real
+   counts in the initial HTML. `npm run stats:write` also refreshes the source
+   copy so the checked-in file does not drift.
+   --------------------------------------------------------------------------- */
+const STATS = join(ROOT, 'src', 'generated', 'stats.json');
+const LEDGER_COUNTERS = [
+	{ cls: 'fact-v', labelCls: 'fact-l', key: 'ledger.1', stat: 'people' },
+	{ cls: 'fact-v', labelCls: 'fact-l', key: 'ledger.2', stat: 'positions' },
+	{ cls: 'tot-v', labelCls: 'tot-k', key: 'ledger.3', stat: 'institutions' },
+	{ cls: 'tot-v', labelCls: 'tot-k', key: 'ledger.4', stat: 'relationships' },
+	{ cls: 'fact-v', labelCls: 'fact-l', key: 'ledger.5', stat: 'sources' },
+	{ cls: 'tot-v', labelCls: 'tot-k', key: 'ledger.6', stat: 'events' }
+] as const;
+
+function loadStats(): Record<string, string> {
+	if (!existsSync(STATS)) fail('src/generated/stats.json is missing — run `npm run data` first');
+	const stats = JSON.parse(readFileSync(STATS, 'utf8')) as Record<string, string>;
+	for (const { stat } of LEDGER_COUNTERS) {
+		const value = Number(stats[stat]);
+		if (!Number.isInteger(value) || value <= 0) fail(`stats.json ${stat} is not a positive integer ("${stats[stat]}")`);
+	}
+	return stats;
+}
+
+function withFreshCounts(html: string, stats: Record<string, string>): string {
+	let out = html;
+	for (const { cls, labelCls, key, stat } of LEDGER_COUNTERS) {
+		const re = new RegExp(
+			`(<div class="${cls}" data-count=")\\d+(">)\\d+(<\\/div><div class="${labelCls}" data-i18n="${key.replace('.', '\\.')}">)`,
+			'g'
+		);
+		let seen = 0;
+		out = out.replace(re, (_match, before: string, mid: string, after: string) => {
+			seen++;
+			return `${before}${stats[stat]}${mid}${stats[stat]}${after}`;
+		});
+		if (seen !== 1) fail(`expected one ${key} counter in landing/index.html, found ${seen}`);
+	}
+	const og = /(<meta property="og:description" content=")\d+ people\. \d+ offices held\. \d+ relationships, each graded\. \d+ sources\./;
+	if (!og.test(out)) fail('landing/index.html og:description does not start with the four ledger totals');
+	out = out.replace(
+		og,
+		`$1${stats.people} people. ${stats.positions} offices held. ${stats.relationships} relationships, each graded. ${stats.sources} sources.`
+	);
+	return out;
+}
+
+function withStructuredData(html: string): string {
+	const SITE = 'https://deeptunisia.org';
+	const blocks = [
+		{
+			'@context': 'https://schema.org',
+			'@type': 'WebSite',
+			name: 'DeepTunisia',
+			alternateName: 'Deep Tunisia',
+			url: `${SITE}/`,
+			description:
+				'An open, source-backed public record of the people, institutions and networks that shape Tunisia, 1956 to 2026.',
+			inLanguage: ['en', 'fr', 'ar'],
+			publisher: { '@type': 'Organization', name: 'DeepTunisia', url: `${SITE}/` }
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Dataset',
+			name: 'DeepTunisia knowledge graph',
+			description:
+				'An open, source-backed graph of political, military, security and economic power in Tunisia, 1956 to 2026, with an epistemic basis on every claim.',
+			url: `${SITE}/data`,
+			license: 'https://creativecommons.org/licenses/by/4.0/',
+			creator: { '@type': 'Organization', name: 'DeepTunisia' },
+			temporalCoverage: '1956/2026',
+			spatialCoverage: { '@type': 'Place', name: 'Tunisia' },
+			isAccessibleForFree: true,
+			distribution: [
+				'dataset.json',
+				'positions.csv',
+				'relationships.csv',
+				'sources.csv',
+				'events.json',
+				'institutions.json',
+				'records-index.json'
+			].map((name) => ({
+				'@type': 'DataDownload',
+				name,
+				contentUrl: `${SITE}/${name}`,
+				encodingFormat: name.endsWith('.csv') ? 'text/csv' : 'application/json'
+			}))
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Organization',
+			name: 'DeepTunisia',
+			url: `${SITE}/`,
+			description:
+				'An open, source-backed atlas of political, military, security and economic power in Tunisia, 1956 to 2026.'
+		}
+	];
+	const json = JSON.stringify(blocks).replace(/</g, '\\u003c');
+	if (html.includes('application/ld+json')) fail('landing/index.html already contains JSON-LD; expected build-landing.ts to own it');
+	const close = html.indexOf('</head>');
+	if (close === -1) fail('landing/index.html has no </head>');
+	return `${html.slice(0, close)}<script type="application/ld+json">${json}</script>\n${html.slice(close)}`;
+}
+
+const stats = loadStats();
 const visuals = computeVisuals();
 // Stable hash tied to the visuals themselves (derived from dataset.json), not the
 // file's timestamp — otherwise every `npm run data` would invalidate the landing
@@ -285,6 +394,7 @@ const visuals = computeVisuals();
 const datasetHash = createHash('sha256').update(JSON.stringify(visuals)).digest('hex').slice(0, 16);
 let fresh = withFreshVisuals(html, visuals);
 fresh = withFreshHash(fresh, datasetHash);
+fresh = withFreshCounts(fresh, stats);
 /* The index card's plate is gated on the file being there. static/ is the
    source of every served asset, so the answer is the same before and after a
    build: the source and the built page cannot disagree. */
@@ -307,6 +417,7 @@ html = fresh;
 checkFloorNote(html, visuals);
 checkDatasetHash(html, datasetHash);
 checkClaims();
+html = withStructuredData(html);
 
 /*
  * The page is authored to be opened straight off disk, so it reaches its fonts

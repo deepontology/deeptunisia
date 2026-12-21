@@ -125,7 +125,10 @@ ok(
 );
 ok(
 	'existing preview owners are unchanged',
-	ownsPreviewTags('/share/relationship/abc') && ownsPreviewTags('/research/police') && ownsPreviewTags('/introduction/')
+	ownsPreviewTags('/share/relationship/abc') &&
+		ownsPreviewTags('/research/police') &&
+		ownsPreviewTags('/research/citizen-budget') &&
+		ownsPreviewTags('/introduction/')
 );
 
 /* The Fiscal Machine card is a 1200x1200 square so Facebook's centered square
