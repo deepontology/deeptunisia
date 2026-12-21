@@ -68,6 +68,10 @@
 /_app/immutable/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Workers Assets reads static assets from Workers KV with a one-year edge cache,
+# but fills CF-Cache-Status by timing that read: HIT only when it finishes in
+# 100 ms or less. An 18 MB file reads MISS either way, so /dataset.json's MISS
+# is the header's heuristic, not a missing cache entry. Keep the hour and CORS.
 /dataset.json
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
