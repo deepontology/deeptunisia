@@ -12,8 +12,9 @@ This document is binding. New interface work follows it. Work that cannot follow
 
 Used by the landing page, `/research`, `/guide`, `/methodology`, `/about` and the media investigations.
 
-- Set in Libron (Arabic falls through to IBM Plex Sans Arabic) for long-form prose at a measure of 60 to 68 characters, paired with OpenMono for display titles, numbered sections, figures, and chrome.
-- Sections are numbered and titled in the same order everywhere: `01 / THE INDEX`.
+- Set in Libron (Arabic falls through to IBM Plex Sans Arabic) for long-form prose at a measure of 60 to 68 characters, paired with OpenMono for display titles, numbered sections, figures, and chrome. OpenMono never sets a sentence: it speaks for the institution in mastheads, titles, kickers, figures, labels, data and controls, while Libron carries the reader's voice in landing ledes, explanatory copy, article prose, claim cards, interpretation notes and source citations.
+- Sections are numbered and titled in the same order everywhere: `01 / THE INDEX`. The Fiscal Machine numbers its contents rail and section headings, and its plain-English summary sits as an accent-ruled standfirst in primary ink.
+- Evidence apparatus is editorial, not a control panel. On the Fiscal Machine, the cover keeps one primary filled action, accent secondary links and quiet other-format links; the evidence key is a hairline disclosure whose summary already maps each grade letter to its word (`Documented (Grade A)`, `Reported (Grade B)`, `Unsubstantiated (Grade C)`, `Disputed`) with the full definitions one click away; the correction history stays one collapsed native disclosure on a quiet ruled line.
 - Artwork appears as plates with `FIG.` captions. A plate is ink in both themes.
 - On wide screens a scroll ruler runs beside the prose.
 - Generous vertical space, one column, no panels stacked beside the text.
@@ -41,7 +42,7 @@ Colour, rules, the accent, spacing, the basis language and the state language. A
 
 These are the rules. Everything below is how they are carried out.
 
-1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon` and the media investigations. It pairs Libron reading prose (60 to 68 character measure) with OpenMono display titles, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
+1. **Two registers, one system.** The Archive register is for reading: the landing page, research, `/guide`, `/methodology`, `/about`, `/colophon`, the media index and the media investigations. It pairs Libron reading prose (60 to 68 character measure) with OpenMono display titles, numbered sections (`01 / THE INDEX`), artwork plates with `FIG.` captions, and crisp ink rules. The landing page's ledes, evidence copy, basis descriptions and footer prose use Libron while its masthead, titles, facts, plates and rail stay OpenMono. The Instrument register is for the views: Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate. It pairs OpenMono chrome and labels with tight proportional text where dense plots require horizontal packing. Both share colours, rules, the accent, spacing and the basis language.
 2. **Paper first.** Surfaces are paper in light and ink in dark. Artwork plates are always ink.
 3. **One accent.** There is exactly one accent, the reader-owned accent in `tokens.css`. Era colours and layer colours are data colours, not chrome, and they do not follow the reader's choice.
 4. **Words over codes.** Every label is a word a newcomer understands. An abbreviation appears only next to the full word it shortens.
@@ -107,7 +108,7 @@ At rest means with no keyboard, no sheet open, no tour and no search overlay. Tr
 
 ## 6. Touch
 
-Anything a thumb is expected to hit on a phone is at least `--touch` (the same floor as `--tap`) on both axes. Controls that read as controls get the full target even when the visible mark is smaller; the hit area is the target. Drag handles, close buttons and time controls are the usual offenders. On wide screens a pointer may be smaller than `--tap`, because a mouse is not a thumb.
+Anything a thumb is expected to hit on a phone is at least `--touch` (the same floor as `--tap`) on both axes. Controls that read as controls get the full target even when the visible mark is smaller; the hit area is the target. Drag handles, close buttons, time controls, cover actions, figure pills, contents rows, ledger controls and file links are the usual offenders. On wide screens a pointer may be smaller than `--tap`, because a mouse is not a thumb.
 
 ---
 
@@ -119,7 +120,7 @@ The interface ships in Arabic. Layout uses logical properties throughout: `margi
 
 ## 8. Motion
 
-Motion shows a state change: something entered, moved, changed hands or closed. It does not decorate, it does not loop, and it does not play while nothing has changed. Durations and easings come from `--dur-*` and `--ease-*`, one easing per intent, and under `prefers-reduced-motion` they collapse. Motion that carries meaning must also be available without it, as text.
+Motion shows a state change: something entered, moved, changed hands or closed. It does not decorate, it does not loop, and it does not play while nothing has changed. The landing featured deck therefore advances only when the reader picks a tab or arrow; nothing rotates on a timer. Durations and easings come from `--dur-*` and `--ease-*`, one easing per intent, and under `prefers-reduced-motion` they collapse. Motion that carries meaning must also be available without it, as text.
 
 ---
 

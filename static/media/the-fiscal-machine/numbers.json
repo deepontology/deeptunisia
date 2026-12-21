@@ -1,7 +1,7 @@
 {
   "title": "Tunisia Finance Law 2027 Investigation (Law No. 2026-22): Subsidies, the IMF Exit, Inflation, and Productivity",
-  "compiled_date": "2026-12-16",
-  "revision": "1.2",
+  "compiled_date": "2026-12-17",
+  "revision": "1.3",
   "plf_2027_stage": "enacted-law-2026-22-jort-118-general-entry-2027-01-01",
   "currency_note": "MD = millions of nominal Tunisian dinars (TND) unless otherwise specified.",
   "grade_definitions": {
@@ -810,16 +810,16 @@
       "id": "D09",
       "lane": "D",
       "category": "crowding_out",
-      "label": "Securities portfolio share of resident banks' Net Banking Income (2025)",
+      "label": "Total securities portfolio share of resident banks' Net Banking Income (2025)",
       "value": 43.4,
-      "unit": "percent (3,652 MD, +33.2% YoY vs net interest margin 37.7%, -14.6%)",
+      "unit": "percent (3,652 MD, +33.2% YoY vs net interest margin 37.7%, -14.6%; state bonds are part of the total securities portfolio)",
       "period": "FY 2025",
       "source": "BCT 15th Annual Banking Supervision Report (via ilBoursa, 4 Dec 2026)",
       "source_ref": "FY 2025 Banking Supervision Report (pub. 4 Nov 2026)",
       "url": "https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129",
       "grade": "B",
       "status": "verified",
-      "notes": "Sovereign securities income overtook traditional lending margin for the first time."
+      "notes": "Total securities portfolio gains (state bonds are part of the portfolio, not the whole 43.4%) overtook traditional lending margin for the first time."
     },
     {
       "id": "D10",
@@ -1112,5 +1112,5 @@
   "claims_count": 73,
   "disputed_claims": 10,
   "open_data_gaps": 13,
-  "revision_note": "v1.2 (2026-12-16): With thanks to a Reddit user (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). Updated Afreximbank records to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement, clarified Business News 10%-11.5% (Grade C) vs 14.52%/11.24%, updated JORT No. 118 page citations (pp. 2950-2976; Art. 7/12 p. 2951; Arts. 21-22 p. 2953; Art. 54 pp. 2963-2964; Arts. 56-62 pp. 2964-2965; Art. 66 p. 2966; Art. 100 p. 2976), replaced Table IX-1 with BCT Portal PL130200, separated USGS Grade A phosphate rock from Grade B/C WMC commercial series, retained Grade B for AfDB 2026 SOE debt, clarified IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18%/24.54% BCT cash+deposits vs deposits-only, Grade B splits (134.9 MD, NPLs, 2,589 MD, state farms), ONEM 2,011 ktep rounding, and dataset metadata counts."
+  "revision_note": "v1.3 (2026-12-17): Tightened the 2025 bank-income crossover wording across the site, dataset metadata, paper markdown and PDFs after a public review by Mohamed El Masmoudi (Finance & Economy Creator): 43.4% is the share of the total securities portfolio in Net Banking Income, of which state bonds are part, not a sovereign-only share. Added the public reviews popup with two reviews in chronological order, Reddit 216 (16 Dec 2026) and Mohamed El Masmoudi (Dec 2026); public reviews, not a full peer review. v1.2 (2026-12-16): With thanks to a Reddit user code named \"Reddit 216\" (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). Updated Afreximbank records to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement, clarified Business News 10%-11.5% (Grade C) vs 14.52%/11.24%, updated JORT No. 118 page citations (pp. 2950-2976; Art. 7/12 p. 2951; Arts. 21-22 p. 2953; Art. 54 pp. 2963-2964; Arts. 56-62 pp. 2964-2965; Art. 66 p. 2966; Art. 100 p. 2976), replaced Table IX-1 with BCT Portal PL130200, separated USGS Grade A phosphate rock from Grade B/C WMC commercial series, retained Grade B for AfDB 2026 SOE debt, clarified IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18%/24.54% BCT cash+deposits vs deposits-only, Grade B splits (134.9 MD, NPLs, 2,589 MD, state farms), ONEM 2,011 ktep rounding, and dataset metadata counts."
 }

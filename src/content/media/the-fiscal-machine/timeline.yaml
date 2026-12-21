@@ -123,8 +123,8 @@ events:
     date: "2025-12-31"
     end_date: null
     description:
-      en: "Historic banking crossover: resident banks earn 43.4% of Net Banking Income from sovereign securities (3,652 MD, +33.2%), overtaking net interest margin (37.7%, 3,170 MD, -14.6%)."
-      ar: "تقاطع بنكي تاريخي في 2025: عائدات الأوراق السيادية (43.4%، 3,652 مليون دينار) تتجاوز هامش الإقراض التقليدي (37.7%، 3,170 مليون دينار)."
+      en: "Historic banking crossover: resident banks' total securities portfolio gains reach 43.4% of Net Banking Income (3,652 MD, +33.2%; state bonds are part of the portfolio), overtaking net interest margin (37.7%, 3,170 MD, -14.6%)."
+      ar: "تقاطع بنكي تاريخي في 2025: صافي أرباح محفظة الأوراق المالية الكل تبلغ 43.4% من الناتج البنكي الصافي (3,652 مليون دينار، +33.2%؛ وسندات الدولة جزء منها) وتتجاوز هامش الإقراض التقليدي (37.7%، 3,170 مليون دينار)."
     source: S18
     entity: bct-central-bank
     type: milestone

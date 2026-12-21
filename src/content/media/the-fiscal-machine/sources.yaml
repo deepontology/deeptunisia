@@ -181,7 +181,7 @@ sources:
 
   - id: S18
     citation:
-      en: "BCT 15th Annual Banking Supervision Report (FY 2025, published 4 Nov 2026) via ilBoursa reporting: 4 Dec 2026 NBI crossover 43.4% vs 37.7% and private NPLs 20.8% (https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129); 15.1% Jun 2026 headline NPLs (https://www.ilboursa.com/marches/secteur-bancaire-solvabilite-a-15-2-et-croissance-des-credits-limitee-a-1-3-a-fin-juin_63964)"
+      en: "BCT 15th Annual Banking Supervision Report (FY 2025, published 4 Nov 2026) via ilBoursa reporting: 4 Dec 2026 NBI total securities portfolio crossover 43.4% vs 37.7% (state bonds part of the portfolio) and private NPLs 20.8% (https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129); 15.1% Jun 2026 headline NPLs (https://www.ilboursa.com/marches/secteur-bancaire-solvabilite-a-15-2-et-croissance-des-credits-limitee-a-1-3-a-fin-juin_63964)"
       ar: "التقرير السنوي الـ 15 للرقابة البنكية للبنك المركزي التونسي (سنة 2025) وتقارير موقع البورصة حول تقاطع الناتج البنكي الصافي والقروض المصنفة"
     url: "https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129"
     tier: 3

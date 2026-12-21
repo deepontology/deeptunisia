@@ -169,158 +169,184 @@
 		overflow-y: auto;
 	}
 	.page-head {
-		max-width: 76ch;
+		max-width: 860px;
 		margin-inline: auto;
-		padding: var(--s-8) var(--s-6) var(--s-3);
+		padding: 34px 24px 22px;
+		border-bottom: 1px solid var(--border-default);
 	}
 	.page-head .eyebrow {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.page-head h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-serif);
-		font-size: var(--t-4xl);
-		font-weight: 400;
-		letter-spacing: var(--track-tight);
+		margin: 10px 0 14px;
+		font-family: var(--font-display);
+		font-size: clamp(32px, 4.2vw, 48px);
+		font-weight: 700;
+		letter-spacing: -0.03em;
+		line-height: 1.06;
 		color: var(--text-primary);
 	}
 	.page-head .dek {
-		font-size: var(--t-lg);
-		line-height: 1.6;
+		font-family: var(--font-read);
+		font-size: clamp(16px, 1.2vw, 18.5px);
+		line-height: 1.55;
 		color: var(--text-secondary);
+		max-width: 56ch;
 	}
 	.meta-line {
 		display: flex;
-		gap: var(--s-3);
-		margin-top: var(--s-3);
+		flex-wrap: wrap;
+		gap: 6px 12px;
+		margin-top: 12px;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: 12px;
 		color: var(--text-muted);
 	}
 
 	.content {
-		max-width: 76ch;
+		max-width: 860px;
 		margin-inline: auto;
-		padding: var(--s-3) var(--s-6) var(--s-12);
+		padding: 24px 24px 80px;
 	}
 
 	.primary-cta {
 		display: block;
-		padding: var(--s-5) var(--s-6);
-		background: var(--accent);
-		color: var(--accent-text);
-		border-radius: var(--r-lg);
+		min-height: var(--touch, 44px);
+		padding: 18px 24px;
+		background: var(--text-primary);
+		color: var(--surface-base);
+		border: 1px solid var(--text-primary);
+		border-radius: var(--r-xs);
 		text-decoration: none;
 		text-align: center;
-		margin-bottom: var(--s-5);
-		transition: opacity var(--dur-fast) var(--ease-out);
+		margin-bottom: 22px;
+		transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 	}
 	.primary-cta:hover {
-		opacity: 0.9;
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--accent-text);
 	}
 	.cta-label {
 		display: block;
-		font-size: var(--t-lg);
-		font-weight: 560;
+		font-family: var(--font-display);
+		font-size: 17px;
+		font-weight: 700;
+		letter-spacing: -0.01em;
 	}
 	.cta-meta {
 		display: block;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
-		margin-top: var(--s-2);
-		opacity: 0.8;
+		font-size: 12px;
+		margin-top: 5px;
+		opacity: 0.85;
 	}
 
 	.evidence-profile {
-		padding: var(--s-4) var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
-		margin-bottom: var(--s-5);
+		padding: 12px 0;
+		border-top: 1px solid var(--border-subtle);
+		border-bottom: 1px solid var(--border-subtle);
+		border-radius: 0;
+		background: transparent;
+		margin-bottom: 24px;
 	}
 	.ep-title {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 10.5px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin-bottom: var(--s-2);
+		color: var(--text-muted);
+		margin-bottom: 6px;
 	}
 	.ep-stats {
 		font-family: var(--font-mono);
-		font-size: var(--t-sm);
+		font-size: 12.5px;
 		color: var(--text-secondary);
 		display: flex;
-		gap: var(--s-3);
+		flex-wrap: wrap;
+		gap: 6px 10px;
 	}
 
 	.views-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-		gap: var(--s-3);
-		margin-bottom: var(--s-6);
+		grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+		gap: 0 24px;
+		margin-bottom: 28px;
 	}
 	.view-card {
 		display: flex;
 		flex-direction: column;
-		padding: var(--s-4);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-md);
+		justify-content: center;
+		min-height: var(--touch, 44px);
+		padding: 13px 0;
+		border: none;
+		border-top: 1px solid var(--border-subtle);
+		border-radius: 0;
 		text-decoration: none;
 		color: inherit;
-		transition:
-			border-color var(--dur-fast) var(--ease-out),
-			box-shadow var(--dur-fast) var(--ease-out);
+		transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 	}
+	.views-grid .view-card:last-child { border-bottom: 1px solid var(--border-subtle); }
 	.view-card:hover {
-		border-color: var(--accent);
-		box-shadow: var(--elev-1);
+		border-top-color: var(--accent);
+		color: var(--accent);
 	}
 	.view-icon {
-		font-size: var(--t-xl);
-		margin-bottom: var(--s-2);
+		display: none;
 	}
 	.view-label {
-		font-weight: 560;
-		color: var(--text-primary);
+		font-family: var(--font-mono);
+		font-size: 13px;
+		font-weight: 600;
+		color: inherit;
 	}
 	.view-desc {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
 		color: var(--text-muted);
-		margin-top: var(--s-1);
+		margin-top: 3px;
 	}
 
 	.research-details {
-		padding: var(--s-4) var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
+		padding: 18px 0 0;
+		border: none;
+		border-top: 1px solid var(--border-default);
+		border-radius: 0;
+		background: transparent;
 	}
 	.rd-title {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 10.5px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin-bottom: var(--s-3);
+		color: var(--text-muted);
+		margin-bottom: 10px;
 	}
 	dl {
 		display: grid;
 		grid-template-columns: auto 1fr;
-		gap: var(--s-2) var(--s-4);
-		font-size: var(--t-sm);
+		gap: 8px 18px;
+		font-size: 14.5px;
 	}
 	dt {
 		color: var(--text-muted);
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
+		font-size: 11.5px;
+		padding-top: 2px;
 	}
 	dd {
+		font-family: var(--font-read);
 		color: var(--text-secondary);
+		line-height: 1.5;
 		margin: 0;
+	}
+	@media (max-width: 680px) {
+		.page-head { padding: 24px 18px 18px; }
+		.content { padding: 20px 18px 64px; }
+		.primary-cta { padding: 16px 18px; }
 	}
 </style>

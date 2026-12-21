@@ -1,0 +1,1462 @@
+# daily-2026-12-18: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-17T13:44:28Z (the newest feed item of the 2026-12-17
+#   run, merged as PR #228 / 841c5ce) to 2026-12-18T13:53:05Z (the newest item
+#   after this run's npm run feed in full mode). 46 items were screened:
+#   African Manager 30, Kapitalis 12, Al Jazeera 2, France 24 1, Nawaat 1. The
+#   window was frozen to the run's window.tsv and window.json before the first
+#   data run, because npm run data reloads feed/feed.json from origin/feed.
+# Sources used: npm run feed in full mode at 2026-12-18 15:01 local. Pass 1
+#   skipped Kapitalis and Al Jazeera on robots.txt connect timeouts; pass 2
+#   fetched Kapitalis and Al Jazeera with 0 new from Al Jazeera. The window
+#   counts come from item timestamps, never from the fetch's new column.
+# Previous run: the 2026-12-17 sweep is merged on main at 841c5ce (PR #228)
+#   and deployed. Its 11 events and 71 sources are canonical and not repeated
+#   here. At sweep time origin/main was 344 events, 3,684 sources defined
+#   (3,508 cited, 176 backing no claim) and cutoff 2026-12-17.
+# Research fanned out to four children in one wave with the dt-research brief,
+#   one narrow topic each: ep-resolution, phosco, land-titles and gap.
+#   Gap wrote zero records; the other three's cited sources and events are
+#   folded below. All four files remain outbox material.
+# Cutoff: the sweep read through 2026-12-18. The latest proposed event dates
+#   are 2026-12-18 (the PhosCo DFC event); a merge pass would advance
+#   time.cutoff from 2026-12-17 to 2026-12-18 with the pinned defaults in
+#   scripts/parameters.ts and scripts/test-parameters.ts. The 30 October 2026
+#   CrossBoundary grant event is a backfill disclosed in the window.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: ep-ta-10-2026-0443-2026-12-17
+    title: European Parliament resolution of 17 December 2026 on the crackdown on press freedom and
+      freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni,
+      Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi (2026/3030(RSP))
+    publisher: European Parliament
+    date: "2026-12-17"
+    url: https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0443_en.pdf
+    tier: 2
+    lang: en
+    excerpt: Calls for the immediate and unconditional release of Zied el-Heni, Mourad Zghidi, Borhen
+      Bsaies, Mohamed Yousfi and Saadia Mosbah, and for all charges and convictions against them and
+      Sonia Dahmani and Sihem Bensedrine to be dropped; urges the Tunisian authorities to drop all
+      charges and overturn the convictions against all journalists, commentators and critics
+      prosecuted for their legitimate reporting and exercise of free expression, including Kamel
+      Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi; Calls on the Tunisian authorities to repeal
+      Decree-Law 2022-54 and Article 86 of the Telecommunications Code; Calls on the Tunisian
+      authorities to cease judicial harassment and intimidation of journalists, NGOs, lawyers and
+      human rights defenders (HRDs), and guarantee media independence and pluralism; ... Underlines
+      that respect for the rule of law, freedom of expression and association, judicial independence
+      and human rights should be central to the EU-Tunisia Association Agreement.
+    note: "Read in full on 18 December 2026 from the 2-page official distribution PDF (P10_TA(2026)0443,
+      PE799.141); English and French versions at
+      https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0443_en.pdf and
+      .../TA-10-2026-0443_fr.pdf. The corresponding doceo pages
+      (europarl.europa.eu/doceo/document/TA-10-2026-0443_EN.html and .pdf) returned CloudFront 403
+      or empty from this host. Procedure 2026/3030(RSP); adopted text after the oral amendment to
+      paragraph 1 moved by Mounir Satouri and adopted on 17 December 2026 (paragraph 1 as printed
+      includes Kamel Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi). French title: \"Répression de
+      la liberté de la presse et de la liberté d'expression en Tunisie, et notamment les cas de
+      Sonia Dahmani, Zied El Heni, Mourad Zeghidi, Borhen Bsaies et Mohamed Yousfi\"."
+  - id: ep-press-release-ipr49336-2026-12-17
+    title: Human rights violations in Tunisia, the West Bank and Afghanistan
+    publisher: European Parliament
+    date: "2026-12-17"
+    url: https://www.europarl.europa.eu/news/en/press-room/20261210IPR49336/human-rights-violations-in-tunisia-the-west-bank-and-afghanistan
+    tier: 2
+    lang: en
+    excerpt: On Thursday, Parliament adopted three resolutions on the human rights situations in
+      Tunisia, the West Bank and Afghanistan. The crackdown on press freedom and freedom of
+      expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi,
+      Borhen Bsaies and Mohamed Yousfi ... It draws particular attention to the cases of Zied
+      el-Heni, Mourad Zghidi, Borhen Bsaies, Mohamed Yousfi, and Saadia Mosbah and calls for their
+      release. Legal proceedings against journalists and critics must be dropped, including those
+      against Sonia Dahmani and Sihem Bensedrine. Legal provisions used to curb public expression
+      must be changed, MEPs demand, including those used against Kamel Jendoubi, Noureddine Ben
+      Ticha, and Riadh Chaïbi. ... The resolution was adopted by 461 votes for, 17 against with 97
+      abstentions.
+    note: 'Press release ref. 20261210IPR49336, published 17 December 2026 13:52 UTC, read in full on 18
+      December 2026 in English and in French (/news/fr/press-room/20261210IPR49336/). Gives the vote
+      tally and highlights; page subheading: "EU-Tunisia cooperation must be conditional on concrete
+      guarantees regarding human rights, media pluralism and fundamental freedoms". French version
+      uses "Zied el-Heni, Mourad Zghidi, Borhen Bsaies, Mohamed Yousfi et Saadia Mosbah" and "Sonia
+      Dahmani et Sihem Bensedrine".'
+  - id: ep-vote-record-2026-3030-2026-12-17
+    title: "2026/3030(RSP) - The crackdown on press freedom and freedom of expression in Tunisia,
+      particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and
+      Mohamed Yousfi: plenary vote record MTG-PL-2026-12-17-VOT-ITM-993593"
+    publisher: European Parliament (Open Data Portal)
+    date: "2026-12-17"
+    url: https://data.europarl.europa.eu/api/v2/events/MTG-PL-2026-12-17-VOT-ITM-993593
+    tier: 2
+    lang: en
+    excerpt: "Mounir Satouri had moved an oral amendment to paragraph 1, which now read as follows:
+      'Calls for the immediate and unconditional release of Zied el-Heni, Mourad Zghidi, Borhen
+      Bsaies, Mohamed Yousfi and Saadia Mosbah, and for all charges and convictions against them and
+      Sonia Dahmani and Sihem Bensedrine to be dropped; urges the Tunisian authorities to drop all
+      charges and overturn the convictions against all journalists, commentators and critics
+      prosecuted for their legitimate reporting and exercise of free expression, including Kamel
+      Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi;'"
+    note: JSON-LD API record read directly on 18 December 2026; activity date 2026-12-17, recorded in
+      PV-10-2026-12-17-VOT-ITM-002; roll-call requests recorded for the final vote (Renew) and for
+      §§ 1 and 4 (ECR). Procedure record https://data.europarl.europa.eu/api/v2/procedures/2026-3030
+      records the 16 December 2026 debate, the 17 December 2026 plenary vote and adopted text
+      TA-10-2026-0443; meeting record
+      https://data.europarl.europa.eu/api/v2/meetings/MTG-PL-2026-12-17 places the sitting in
+      Strasbourg (FRA_SXB). The vote record does not itself carry the final vote numbers; those are
+      in the EP press release.
+  - id: rsf-ep-resolution-2026-12-17
+    title: "Tunisia: RSF welcomes European Parliament resolution condemning crackdown on journalists and
+      calling for release of Zied El Heni, Mourad Zeghidi, Borhen Bsaies and Mohamed Yousfi"
+    publisher: Reporters Without Borders (RSF)
+    date: "2026-12-17"
+    url: https://rsf.org/en/tunisia-rsf-welcomes-european-parliament-resolution-condemning-crackdown-journalists-and-calling
+    tier: 3
+    lang: en
+    excerpt: The European Parliament adopted an emergency resolution in a plenary session expressing
+      concern over the crackdown on press freedom and freedom of expression in Tunisia. The
+      resolution calls for the immediate, unconditional release of journalists Zied El Heni, Mourad
+      Zeghidi, Borhen Bsaies and Mohamed Yousfi. ... On Thursday, 17 December, MEPs adopted a
+      resolution by an overwhelming majority (461 in favour, 17 against, 97 abstentions) in a
+      plenary session condemning the crackdown on press freedom and freedom of expression in
+      Tunisia. ... "RSF has alerted European institutions to the escalating crackdown and growing
+      criminalisation of journalism in Tunisia and welcomes the European Parliament's support."
+      Thibaut Bruttin, RSF Director general.
+    note: Published 17.12.2026, read in full in English and French
+      (/fr/tunisie-rsf-salue-la-r%C3%A9solution-du-parlement-europ%C3%A9en-qui-condamne-la-r%C3%A9pression-des-journalistes).
+      Advocacy statement; confirms the vote and the four journalists' detention, quotes director
+      general Thibaut Bruttin, cites Tunisia's 137th place in the 2026 RSF World Press Freedom Index
+      and the systematic circumvention of Decree-Law 115 of 2011. It addresses only the four
+      journalists and does not mention Saadia Mosbah, Sonia Dahmani, Sihem Bensedrine or the three
+      names added by the oral amendment.
+  - id: cpj-ep-resolution-2026-12-17
+    title: CPJ welcomes European Parliament resolution on worsening press freedom in Tunisia
+    publisher: Committee to Protect Journalists
+    date: "2026-12-17"
+    url: https://cpj.org/2026/12/cpj-welcomes-european-parliament-resolution-on-worsening-press-freedom-in-tunisia/
+    tier: 3
+    lang: en
+    excerpt: Paris, December 17, 2026 - The Committee to Protect Journalists welcomes the European
+      Parliament's adoption of an Urgency Resolution on deteriorating press freedom in Tunisia and
+      calls on the European Union to use its political leverage to secure the release of imprisoned
+      journalists. ... Journalists Zied el-Heni, Mourad Zghidi, Borhen Bsaies, and Mohamed Yousfi
+      remain behind bars. Political commentator and lawyer Sonia Dahmani continues to face judicial
+      proceedings and the threat of imprisonment. ... CPJ urges the European Commission and the
+      European External Action Service to increase political pressure on the Tunisian authorities to
+      secure the release of all journalists imprisoned for their work or expression, drop the
+      charges against them, and end the use of Decree-Law 54 and other repressive legislation used
+      to silence independent voices.
+    note: Statement dated 17 December 2026, 6:18 AM EST, read in full on 18 December 2026; Arabic
+      version also published. Advocacy organisation; confirms that the four journalists remained
+      behind bars and that Sonia Dahmani faced proceedings. Recalls the European Parliament's 27
+      November 2025 resolution calling for Dahmani's release.
+  - id: businessnews-ep-resolution-2026-12-17
+    title: Le Parlement européen vote en urgence une résolution pour la libération d'El-Heni, Zeghidi,
+      Bssais et Yousfi
+    publisher: Business News
+    date: "2026-12-17"
+    url: https://businessnews.com.tn/2026/12/17/le-parlement-europeen-vote-en-urgence-une-resolution-pour-la-liberation-del-heni-zeghidi-bssais-et-yousfi/1434416/
+    tier: 3
+    lang: fr
+    excerpt: Le Parlement européen a adopté, jeudi 17 décembre 2026, une résolution urgente dénonçant la
+      dégradation de la liberté de la presse et de la liberté d'expression en Tunisie. Le texte a
+      recueilli 461 voix pour, 17 contre et 97 abstentions. ... Le Parlement européen réclame
+      notamment la libération immédiate et inconditionnelle de Zied El-Heni, Mourad Zeghidi, Borhen
+      Bssais, Mohamed Yousfi et Saadia Mosbah. ... Les eurodéputés réclament également la
+      modification des dispositions législatives utilisées pour restreindre la liberté d'expression
+      et demandent l'annulation des condamnations prononcées à l'encontre de Kamel Jendoubi,
+      Noureddine Ben Ticha et Riadh Chaïbi. Ces trois noms ont été ajoutés au texte à la suite d'un
+      amendement oral présenté en séance plénière, qui a été adopté par les eurodéputés avant le
+      vote final sur la résolution.
+    note: Published 17 December 2026 20:51, updated 21:02, by Raouf Ben Hédi, read in full on 18
+      December 2026. Reports the oral amendment and the three names added to paragraph 1; spells the
+      journalist "Borhen Bssais" (canonical person id borhen-bsaies). Also reports CPJ's statement.
+  - id: agence-europe-ep-resolution-2026-12-17
+    title: European Parliament condemns continuing deterioration of press freedom in Tunisia
+    publisher: Agence Europe
+    date: "2026-12-17"
+    url: https://agenceurope.eu/en/bulletin/article/128793/6
+    tier: 3
+    lang: en
+    excerpt: 17/12/2026 (Agence Europe) – On Thursday 17 December, the European Parliament adopted, by
+      461 votes to 17 with 97 abstentions, a resolution condemning violations of press freedom in
+      Tunisia, where the authorities are stepping up arrests and prosecutions of critical voices,
+      notably under a decree-law on cybercrime. MEPs call for the "immediate and unconditional
+      release" of journalists Zied el-Heni, Mourad Zghidi, Borhen Bsaies, Mohamed Yousfi and
+      activist Saadia Mosbah and for the charges against them, as well as lawyer Sonia Dahmani ...
+      and Sihem Bensedrine ..., to be dropped. ... It also asks the European Commission to make
+      funding for projects in the country conditional on strict respect for human rights.
+    note: Bulletin 128793/6 dated 17 December 2026, read through the search-index rendering on 18
+      December 2026 (the bulletin page is paywalled/partially rendered). Corroborates the tally and
+      the named persons, including Saadia Mosbah, Sonia Dahmani and Sihem Bensedrine.
+  - id: kapitalis-ep-resolution-2026-12-18
+    title: Le Parlement européen « s'inquiète de la répression de la presse » en Tunisie
+    publisher: Kapitalis
+    date: "2026-12-18"
+    url: https://kapitalis.com/tunisie/2026/12/18/le-parlement-europeen-sinquiete-de-la-repression-de-la-presse-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: Dans une résolution d'urgence adoptée en session plénière, le Parlement européen s'inquiète
+      de la répression de la liberté de la presse et de la liberté d'expression en Tunisie et
+      appelle à la libération immédiate et inconditionnelle des journalistes Zied El Heni, Mourad
+      Zeghidi, Borhen Bsaies et Mohamed Yousfi. ... La résolution a été adoptée, le jeudi 17
+      décembre 2026, à une très large majorité (461 pour, 17 contre, 97 abstentions). ... appelle
+      également les autorités tunisiennes à « abroger le décret-loi n° 54 et l'article 86 du Code
+      des télécommunications » ... « le respect de l'État de droit, de la liberté d'expression, de
+      la liberté d'association, de l'indépendance du pouvoir judiciaire et des droits de l'homme
+      doivent être au cœur de l'accord d'association entre l'Union européenne et la Tunisie. » ...
+      RSF ... « se félicite du soutien du Parlement européen » ... Thibaut Bruttin.
+    note: Seed article, published 18 December 2026, signed I. B., read in full. It summarises paragraphs
+      1-3 and 6 and quotes RSF and director general Thibaut Bruttin; links the doceo
+      TA-10-2026-0443_EN.pdf page. It reports the call for release of the four journalists and omits
+      Saadia Mosbah, Sonia Dahmani, Sihem Bensedrine and the three names added by the oral
+      amendment; it also shortens Decree-Law 2022-54 to "décret-loi n° 54".
+  - id: eunews-ep-resolution-2026-12-17
+    title: Strasbourg, European Parliament condemns human rights violations in Tunisia, Afghanistan, and
+      the West Bank
+    publisher: Eunews
+    date: "2026-12-17"
+    url: https://www.eunews.it/en/2026/12/17/strasbourg-european-parliament-condemns-human-rights-violations-in-tunisia-afghanistan-and-the-west-bank/
+    tier: 3
+    lang: en
+    excerpt: Three different countries, but all linked by human rights violations which the European
+      Parliament has decided to address through three resolutions adopted today (15 December),
+      during the plenary session in Strasbourg. ... The resolution was adopted with 461 votes in
+      favour, 17 against and 97 abstentions. ... highlighting the cases of the four journalists Zied
+      el-Heni, Mourad Zghidi, Borhen Bsaies, and Mohamed Yousfi, and the activist Saadia Mosbah. The
+      five are currently in detention, and the European Parliament has called for their release.
+    note: Published 17 December 2026 17:24 UTC, by Iolanda Cuomo (English version by Withub), read in
+      full. Carries the correct tally and names but internally misdates the adoption to "today (15
+      December)"; the article date and all European Parliament records give 17 December 2026. Its
+      statement that all five named persons were in detention is not independently confirmed for
+      Saadia Mosbah in this run and is not adopted in the event summary.
+  - id: jort-026-2025-gasaat-permit
+    title: Journal officiel de la République tunisienne n° 26 du 6 mars 2025 - Arrêté du 20 février 2025
+      portant institution du permis de recherche « GASAAT » (phosphate)
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2025-03-06"
+    url: https://www.pist.tn/jort/2025/2025F/Jo0262025.pdf
+    tier: 1
+    lang: fr
+    excerpt: Arrêté de la ministre de l'industrie, des mines et de l'énergie du 20 février 2025, portant
+      institution d'un permis de recherche de substances minérales du 5ème groupe (Phosphate) dit
+      permis "GASAAT" dans les gouvernorats du Kasserine, du Kef et de Siliana. ... Est accordé un
+      permis de recherche de substances minérales du 5ème groupe (phosphate) dit permis "GASAAT"
+      située dans les gouvernorats du Kasserine du Kef et de Siliana au profit de la société
+      "HIMILCO RESOURCES PTY LTD TUNISIAN BRANCH" titulaire de l'identifiant unique n°1830249B. ...
+      accordé pour une période initiale de trois années à compter de la date de publication du
+      présent arrêté au Journal Officiel de la République Tunisienne. ... vingt-huit (28) périmètres
+      élémentaires soit 11200 hectares ... programme minimum des travaux de recherche ... coût total
+      estimé à Trente-cinq millions soixante-dix mille dinars (35 070 000 TND).
+    note: French edition, 168th year, n° 26, Thursday 6 March 2025, 10-page PDF read directly from
+      pist.tn on 18 December 2026; the arrêté is at page 548, signed at Tunis on 20 February 2025 by
+      Fatma Thabet épouse Chiboub. The application was filed on 29 August 2024; the advisory mining
+      committee gave a favourable opinion on 20 November 2024 and the defence ministry gave its
+      non-objection on 28 January 2025. The text grants a research (exploration) permit, not an
+      exploitation concession, and contains no "first foreign private company" wording. The edition
+      is headed "TRADUCTION FRANÇAISE POUR INFORMATION"; the Arabic edition was not read. The PDF
+      carries the Imprimerie Officielle digital signature dated 6 March 2025 13:08 +01:00.
+  - id: phosco-asx-dfc-funding-2026-12-18
+    title: US Government Awards PhosCo US$5M Project Development Funding
+    publisher: "PhosCo Ltd (ASX: PHO), via Australian Securities Exchange (ASX)"
+    date: "2026-12-18"
+    url: https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03176322-3A709316
+    tier: 1
+    lang: en
+    excerpt: "PhosCo Ltd (ASX: PHO 'PhosCo' or the 'Company') is pleased to announce that it has entered
+      into a Project Development Funding Agreement with the United States International Development
+      Finance Corporation (DFC), an agency of the U.S. Government, to support the advancement of its
+      flagship Gasaat Phosphate Project in Tunisia. Under the Funding Agreement, DFC will provide up
+      to US$5 million in reimbursable project development funding to support the completion of key
+      feasibility studies and technical work. ... The DFC funding will support key Gasaat
+      feasibility and engineering activities, including the Preliminary Feasibility Study (PFS) and
+      Bankable Feasibility Study (BFS)."
+    note: "5-page ASX announcement PDF, document key 2924-03176322-3A709316, read directly on 18
+      December 2026; ASX API timestamp 2026-12-17T22:54:01Z (18 December 2026, 09:54 AEDT). Headed
+      18 December 2026. Appendix \"Key terms of the Project Development Funding Agreement\":
+      recipient PhosCo Limited (ACN 139 255 771); funder DFC; facility reimbursable project
+      development funds under Section 9621(e) of the BUILD Act; maximum DFC contribution up to
+      US$5,000,000 based on documented costs; use of funds PFS and BFS; disbursement at PhosCo's
+      election and upon agreed milestones; repayable upon a \"Financing Event\" (sufficient
+      financing to enable construction, operation or implementation of Gasaat); if within five years
+      DFC can request cash or equity reimbursement, at PhosCo's election to issue shares or pay cash
+      equal to the value of the shares; equity issue price lower of A$0.12 per share and a 10%
+      discount to the six-month VWAP with a floor of A$0.05; cash after five years (within ten)
+      equal to the higher of the amount disbursed or the equity-reimbursement value at the fifth
+      anniversary; term eight years from the effective date, PhosCo may terminate for convenience on
+      30 days' notice; DFC right (not obligation) to participate in future project
+      financing/investment on terms substantially comparable to or better than other investors
+      during the term and five years after, subject to ASX Listing Rules, the Corporations Act, FIRB
+      approval and EBRD's existing rights. Also lists EBRD near-term option A$7.5M, A$1.4M STUDI
+      investment and \"an additional US$1.5M in U.S. Government funding aimed at mobilising US
+      investment\". Quotes US Ambassador to Tunisia Bill Bazzi and Managing Director Taz Aldaoud;
+      names Executive Director Mehdi Ben Abdallah in a photo caption. Does not mention the Ministry
+      of Industry, Mines and Energy, the exploration permit or any \"first foreign company\" claim."
+  - id: phosco-asx-trading-halt-2026-12-17
+    title: "PhosCo Ltd (ASX: PHO) – Trading Halt"
+    publisher: ASX Supervision / PhosCo Ltd
+    date: "2026-12-17"
+    url: https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175883-3A709243
+    tier: 1
+    lang: en
+    excerpt: "Market Announcement 17 December 2026. PhosCo Ltd (ASX: PHO) – Trading Halt. Trading in the
+      securities of PhosCo Ltd ('PHO') will be halted at the request of PHO, pending the release of
+      an announcement by PHO. Unless ASX decides otherwise, the securities will remain in trading
+      halt until the earlier of: the commencement of normal trading on Monday, 21 December 2026; or
+      the release of the announcement to the market. ... REQUEST FOR TRADING HALT ... The trading
+      halt is requested pending an announcement by the Company to the market regarding a material
+      strategic funding agreement (stated purpose)."
+    note: 2-page ASX market announcement PDF, document key 2924-03175883-3A709243, read directly on 18
+      December 2026; ASX API timestamp 2026-12-17T01:11:22Z (12:11 AEDT 17 December 2026).
+      Reproduces the ASX Supervision notice dated 17 December 2026 and the company's letter signed
+      by Company Secretary Stefan Ross, requesting an immediate halt under ASX Listing Rule 17.1 and
+      stating the company expects to make the announcement before normal trading on Monday 21
+      December 2026. The request does not name Gasaat, DFC, an amount or any counterparty.
+  - id: phosco-asx-pause-trading-2026-12-17
+    title: "Pause in Trading - PHOSCO LTD (Security Code: PHO)"
+    publisher: ASX Supervision
+    date: "2026-12-17"
+    url: https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175878-3A709241
+    tier: 1
+    lang: en
+    excerpt: "Market Announcement 17/12/2026. PHOSCO LTD. Security Code: PHO. Pause in Trading. Trading
+      in the securities of the entity will be temporarily paused pending a further announcement. ASX
+      Supervision 17/12/2026."
+    note: 1-page ASX market notice PDF, document key 2924-03175878-3A709241, read directly on 18
+      December 2026; ASX API timestamp 2026-12-17T00:51:52Z (11:51 AEDT 17 December 2026). Short
+      notice only; names no project or reason.
+  - id: phosco-asx-gasaat-scoping-2026-11-09
+    title: Gasaat Scoping Study Delivers Outstanding Results
+    publisher: "PhosCo Ltd (ASX: PHO)"
+    date: "2026-11-09"
+    url: https://irp.cdn-website.com/4546c840/files/uploaded/261109_PHO_ASX_Gasaat_Scoping_Study_Delivers.pdf
+    tier: 1
+    lang: en
+    excerpt: "ASX Announcement 9 November 2026. Gasaat Scoping Study Delivers Outstanding results lay
+      the foundation for a northern Tunisia fertiliser hub amid growing global demand. Financial
+      highlights: Strong financial returns, with after-tax NPV10 of US$732M (all figures are on a
+      100% basis); After-tax IRR of 52% and payback of 20 months from commercial production; ...
+      Development capital US$199M to deliver 1.4Mtpa of high-quality concentrate. ... The permit for
+      the project was granted on 6 March 2025 for a 3-year term (with extensions available) and is
+      held 100% by Himilco Pty Ltd (Himilco), a wholly owned subsidiary of PhosCo (JORT No 26
+      06/03/2025)."
+    note: 'Company-hosted ASX announcement PDF dated 9 November 2026, read directly on 18 December 2026.
+      Uncertainty statement: scoping study at +/-35% accuracy, no Ore Reserve, production targets
+      not certain; funding need about US$220M; pre-production capital US$198.8M; 1.4Mtpa concentrate
+      over 49 years; global Mineral Resource 166.6Mt @ 20.6% P2O5; project covers about 112 km2
+      across nine phosphate prospects; exploration permit granted 6 March 2025 for a three-year term
+      with extensions available; held 100% by Himilco Pty Ltd; "exclusive exploration licence; no
+      mining (exploitation) rights have been granted"; says company and licence in good standing
+      with the Ministry of Industry, Mines and Energy; non-binding MoU with the parliament
+      representative of the Jedelienne Delegation, Kasserine. Lists the US$1.5M US government
+      funding programme targeting up to US$100M investment, EBRD A$7.5M equity option and STUDI
+      A$1.4M investment. Also hosted via ASX announcement code 3A706093.'
+  - id: phosco-asx-us-govt-1-5m-2026-10-30
+    title: US Government provides US$1.5m to help advance Gasaat phosphate project
+    publisher: "PhosCo Ltd (ASX: PHO)"
+    date: "2026-10-30"
+    url: https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261030/732_ASX-FTP-3A705423_en-us_0.PDF
+    tier: 1
+    lang: en
+    excerpt: ASX Announcement 30 October 2026. GASAAT PHOSPHATE PROJECT, TUNISIA. US Government provides
+      US$1.5m to help advance Gasaat phosphate project. The US Government has awarded a US$1.5M
+      grant to consultants CrossBoundary Group, which will assist PhosCo with securing US
+      investment, commercial partnerships and technical expertise for PhosCo's Gasaat project; This
+      process will aim to attract investment of up to US$100M. ... The grant was announced by the
+      U.S. Government on its official channels and concludes the Notice of Funding Opportunity
+      (NOFO) process announced on 10 August 2026. ... The award has been made by the U.S. Department
+      of State to CrossBoundary. PhosCo is not a party to the award and will not receive funds under
+      it.
+    note: "4-page ASX announcement PDF read on 18 December 2026 from a Futunn newsfile mirror of ASX
+      filing code 3A705423; the header and footer identify it as PhosCo Ltd's ASX announcement dated
+      30 October 2026. Details: US Department of State, through the Bureau of Near Eastern Affairs
+      and the US Embassy in Tunis, concluded the \"Safeguarding U.S. Critical Minerals Supply Chains
+      – Tunisia\" NOFO (Opportunity Number DFOP0019505), first announced by PhosCo on 10 August
+      2026; up to US$1,536,511 for a third-party applicant; CrossBoundary selected; two-year
+      programme; PhosCo not a party and receives no funds, its role is as counterparty asset; no
+      commitment to invest, finance or purchase, and no investment, financing or offtake agreement
+      resulted; programme lines: private capital mobilisation, supply-chain and commercial
+      frameworks, downstream by-product assessment. References the US Embassy Tunis official
+      Facebook/LinkedIn channels."
+  - id: am-phosphate-coup-de-pouce-2026-12-18
+    title: "Phosphate: un coup de pouce américain de 5 M$ pour la Tunisie"
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/phosphate-un-coup-de-pouce-americain-de-5-m-pour-la-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: Le gouvernement américain, par l’intermédiaire de la Société américaine de financement du
+      développement international (DFC), a accordé un soutien de 5 millions de dollars à la société
+      « PhosCo » pour le développement d’un projet de phosphate dans la région de Kassat, en
+      Tunisie. « PhosCo » est la première entreprise privée étrangère à détenir une licence
+      d’exploration de phosphate, délivrée par le ministère tunisien de l’Industrie, des Mines et de
+      l’Énergie. Le financement fourni par la DFC contribuera à la réalisation des études de
+      faisabilité et des études d’ingénierie de base nécessaires à la mise en œuvre du projet.
+    note: Seed article 1, bylined "Par Africanmanager", published 18 December 2026 and read in full on
+      18 December 2026. Calls the support "soutien" of 5 million dollars, not "subvention"; places
+      the project in "la région de Kassat"; calls PhosCo "la première entreprise privée étrangère"
+      to hold a phosphate exploration licence from the Ministry; frames critical minerals
+      (agriculture, semiconductors, defence, energy storage) and the Trump administration's
+      commitment. Does not name the DFC facility terms, repayment, the ASX ticker or the permit
+      governorates.
+  - id: am-phosphate-gasaat-halt-2026-12-18
+    title: Du nouveau pour le phosphate de Gasaat ?
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/du-nouveau-pour-le-phosphate-de-gasaat/
+    tier: 3
+    lang: fr
+    excerpt: La société minière australienne PhosCo a demandé la suspension temporaire de ses actions ce
+      jeudi 17 décembre 2026. La mesure précède l’annonce d’un accord de financement stratégique.
+      ... Le mot Gasaat ne figure pas dans le formulaire réglementaire de la Bourse. ... PhosCo est
+      une société mono-actif. Son unique projet, son seul actif au monde, est le projet de phosphate
+      de Gasaat en Tunisie. ... La société a publié une étude de périmètre actualisée en novembre
+      2026. Celle-ci estimait la valeur actuelle nette du projet à 732 millions de dollars
+      américains. Le coût d’investissement initial était chiffré à 199 millions de dollars. ... Le
+      gouvernement américain a octroyé une subvention de 1,5 million de dollars en octobre 2026.
+      L’objectif est de connecter le projet aux investisseurs américains. La société travaille par
+      ailleurs pour attirer jusqu’à 100 millions de dollars d’investissements privés.
+    note: Seed article 2, bylined "Par African Manager" (author jalel), published 18 December 2026 and
+      read in full on 18 December 2026. Explicitly labels the link between the trading halt and
+      Gasaat a contextual deduction, not a literal reading of the ASX halt form. Gives the updated
+      scoping study NPV US$732M, initial capex US$199M (rounded from the filing's US$198.8M), the
+      October 2026 US$1.5M grant and the up-to-US$100M private investment target. Says trading will
+      resume once the full announcement is released.
+  - id: lapresse-phosco-dfc-2026-12-18
+    title: "Phosphate : les États-Unis accordent jusqu’à 5 millions de dollars à PhosCo pour développer
+      le projet Gasaat en Tunisie"
+    publisher: La Presse de Tunisie
+    date: "2026-12-18"
+    url: https://lapresse.tn/2026/12/18/phosphate-les-etats-unis-accordent-jusqua-5-millions-de-dollars-a-phosco-pour-developper-le-projet-gasaat-en-tunisie
+    tier: 3
+    lang: fr
+    excerpt: Les États-Unis apportent un soutien financier pouvant atteindre 5 millions de dollars à la
+      société australienne PhosCo pour faire avancer son projet d’exploration et de développement de
+      phosphate Gasaat, en Tunisie. ... Selon les informations communiquées par PhosCo dans son
+      annonce à la Bourse australienne (ASX), le financement de la DFC peut atteindre 5 millions de
+      dollars et prend la forme d’une enveloppe remboursable destinée au développement du projet.
+      ... Situé dans le gouvernorat de Kasserine, dans le bassin phosphatier du Nord tunisien, le
+      projet Gasaat ... Le permis d’exploration, détenu à 100 % par la société australienne à
+      travers sa filiale Himilco, couvre une superficie d’environ 112 km² et englobe notamment
+      l’ancien projet de Chaketma.
+    note: "By R. I, published 18 December 2026 14:32 local, read in full on 18 December 2026. Adds:
+      166.6 million tonnes resource at 20.6% P2O5; nine prospects; about 210 km south-west of Tunis
+      and 35 km from the nearest rail station; 1.4Mtpa over 49 years; exploration permit only, no
+      mining right; the October 2026 US$1.5M State Department grant to CrossBoundary, not directly
+      to PhosCo; STUDI cooperation. Attributes funding terms to the ASX announcement and the US
+      Embassy. Names Kasserine governorate; does not mention Kef or Siliana."
+  - id: lapresse-phosco-cotation-2026-12-17
+    title: "PhosCo suspend sa cotation en Bourse : un accord stratégique attendu autour de ses ambitions
+      en Tunisie ?"
+    publisher: La Presse de Tunisie
+    date: "2026-12-17"
+    url: https://lapresse.tn/2026/12/17/phosco-suspend-sa-cotation-en-bourse-un-accord-strategique-attendu-autour-de-ses-ambitions-en-tunisie
+    tier: 3
+    lang: fr
+    excerpt: La société minière australienne PhosCo a demandé, jeudi 17 décembre, la suspension
+      temporaire de la cotation de ses titres à l’Australian Securities Exchange (ASX), dans
+      l’attente d’une annonce portant sur un “accord stratégique de financement important”. ...
+      Aucun élément officiel ne permet toutefois, à ce stade, d’établir un lien direct entre
+      l’accord attendu et ce projet tunisien. ... Dans une étude de cadrage actualisée publiée le 9
+      novembre dernier, PhosCo évalue à environ 220 millions de dollars américains les besoins de
+      financement nécessaires à son développement. ... Le 30 octobre, PhosCo a annoncé l’attribution
+      d’une subvention américaine d’environ 1,5 million de dollars au cabinet de conseil
+      CrossBoundary Group.
+    note: By Meriem Khdimallah, published 17 December 2026, read in full on 18 December 2026. Correctly
+      notes no official link at that stage between the pending announcement and Gasaat, and gives
+      the halt end at normal trading Monday 21 December 2026. Says the funding need is about
+      US$220M, initial capex about US$198.8M, 1.4Mtpa over 49 years, +/-35% accuracy, and that the
+      30 October grant went to CrossBoundary, not directly to PhosCo, aiming to mobilise up to
+      US$100M. Says "centre-ouest de la Tunisie" and later "nord-ouest tunisien". Mentions the 7
+      October STUDI MoU and a potential A$1.4M investment.
+  - id: webdo-phosco-dfc-2026-12-18
+    title: "Phosphate : Les États-Unis débloquent 5 millions de dollars pour PhosCo en Tunisie"
+    publisher: Webdo
+    date: "2026-12-18"
+    url: https://webdo.tn/fr/actualite/national/phosphate-les-etats-unis-debloquent-5-millions-de-dollars-pour-phosco-en-tunisie/408874
+    tier: 3
+    lang: fr
+    excerpt: La société australienne PhosCo bénéficiera d’un financement pouvant atteindre 5 millions de
+      dollars de la Société américaine de financement du développement international (DFC) pour
+      réaliser les études de faisabilité et d’ingénierie de son projet phosphatier de Gasaat. Cet
+      accord intervient après une première opération américaine de 1,5 million de dollars destinée à
+      mobiliser des investisseurs autour du même projet. ... Il ne s’agit toutefois pas d’une
+      subvention classique. Le financement accordé par la DFC est remboursable, selon les modalités
+      prévues dans l’accord. ... PhosCo est présentée par l’ambassade américaine comme la première
+      entreprise privée étrangère à détenir seule un permis d’exploration de phosphate délivré par
+      le ministère tunisien de l’Industrie, des Mines et de l’Énergie.
+    note: By Mohamed Fethi, published 18 December 2026 09:34, read in full on 18 December 2026. Explains
+      reimbursement in cash or shares within five years, distinguishes the 30 October US$1.5M grant
+      to CrossBoundary from the new DFC facility, gives US$220M total funding need and US$198.8M
+      initial capex from the 9 November study, and attributes the "first foreign private company"
+      statement to the US Embassy. Notes the 17 December trading suspension request.
+  - id: tunisienumerique-phosco-dfc-2026-12-18
+    title: "Tunisie : un soutien américain de 5 millions de dollars pour le projet de phosphate de Gasaat"
+    publisher: Tunisie Numérique
+    date: "2026-12-18"
+    url: https://www.tunisienumerique.com/tunisie-un-soutien-americain-de-5-millions-de-dollars-pour-le-projet-de-phosphate-de-gasaat/
+    tier: 3
+    lang: fr
+    excerpt: Le gouvernement américain, par l’intermédiaire de la Société américaine de financement du
+      développement international (DFC), a accordé un soutien financier de 5 millions de dollars à
+      la société PhosCo pour développer le projet de phosphate de Gasaat, en Tunisie. PhosCo est la
+      première entreprise privée étrangère à détenir, à titre exclusif, un permis d’exploration du
+      phosphate délivré par le ministère tunisien de l’Industrie, des Mines et de l’Énergie.
+    note: By Mohsen Tiss, published 18 December 2026 (schema datePublished 2026-12-18T05:32:20Z), read
+      in full on 18 December 2026. Repeats the embassy framing and detail (agriculture,
+      semiconductors, defence, energy storage). Does not state the repayment terms or the permit
+      governorates. Sister English item at news-tunisia.tunisienumerique.com (same author/date)
+      carries the same text and is not counted as an independent origin.
+  - id: smallcaps-phosco-dfc-2026-12-18
+    title: PhosCo Wins US Government Funding for Gasaat Phosphate Project in Tunisia
+    publisher: Small Caps (Australia)
+    date: "2026-12-18"
+    url: https://smallcaps.com.au/article/phosco-wins-us-government-funding-for-gasaat-phosphate-project-in-tunisia
+    tier: 3
+    lang: en
+    excerpt: "PhosCo Limited (ASX: PHO) has signed an agreement for up to A$7.8 million (US$5m) in US
+      government funding to support the development of its flagship Gasaat phosphate project in
+      Tunisia. The US International Development Finance Corporation (DFC) will provide reimbursable
+      funding for engineering and technical work, including a pre-feasibility study and bankable
+      feasibility study. ... If that occurs within five years, PhosCo can settle an equity
+      reimbursement request by issuing shares or paying their equivalent value in cash."
+    note: By Nik Hill, published 18 December 2026 (datePublished 2026-12-18T02:11:20Z), read in full on
+      18 December 2026. Converts US$5M to A$7.8M, describes the eight-year facility, equity price
+      formula (A$0.12 or 10% discount with A$0.05 floor), cash after five years, EBRD A$7.5M option,
+      STUDI A$1.4M and the additional US$1.5M US government funding. Independent Australian market
+      report; no contradiction with the ASX filing.
+  - id: terafinances-phosco-scoping-2026-11-09
+    title: Phosphate de Gasaat - PhosCo évalue à 220 millions de dollars le financement nécessaire au
+      projet minier
+    publisher: Tera Finances
+    date: "2026-11-09"
+    url: https://terafinances.com/phosphate-de-gasaat-phosco-evalue-a-220-millions-de-dollars-le-financement-necessaire-au-projet-minier-611
+    tier: 3
+    lang: fr
+    excerpt: Le permis de recherche est détenu par la filiale tunisienne de Himilco Resources, contrôlée
+      par PhosCo. Accordé pour une durée initiale de trois ans par un arrêté du 20 février 2025
+      publié au JORT le 6 mars, il couvre environ 112 km² dans les gouvernorats de Kasserine, du Kef
+      et de Siliana. PhosCo précise dans l’étude qu’aucun droit d’exploitation n’a été accordé et
+      qu’une demande de concession minière doit encore être déposée et approuvée.
+    note: Published 9 November 2026 11:00, read in full on 18 December 2026. Corroborates the JORT
+      permit date and three governorates, 112 km², 1.4Mtpa over 49 years, US$198.8M pre-production
+      capital, about US$220M total funding need, after-tax NPV10 US$732M (from US$657M in 2022), IRR
+      52%, +/-35% accuracy, and says no DFC funding for Gasaat had been confirmed in the
+      announcements consulted as of 9 November 2026. Also notes the 30 October US$1.5M grant to
+      CrossBoundary and the up-to-US$100M target.
+  - id: mosaiquefm-fr-titres-fonciers-aouina-2026-12-16
+    title: Un réseau de falsification de titres fonciers démantelé
+    publisher: Mosaique FM
+    date: "2026-12-16"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1540646/un-reseau-de-falsification-de-titres-fonciers-demantele
+    tier: 3
+    lang: fr
+    excerpt: "Les agents de la sous-direction des recherches économiques et financières de la police
+      judiciaire ont démantelé un réseau spécialisé dans la falsification de titres de propriété
+      immobilière, dirigé par un avocat, selon un communiqué de la Direction générale de la sûreté
+      nationale. L’enquête, ouverte sur autorisation du ministère public près le tribunal de
+      première instance de Tunis, a révélé que l’avocat aurait établi un acte de cession à titre
+      gratuit portant sur un terrain de 1,2 hectare, situé derrière la caserne militaire de
+      l’Aouina. ... Ce dernier aurait ensuite vendu plusieurs parcelles pour un montant avoisinant
+      les deux millions de dinars. Avant son décès, il aurait également cédé une superficie totale
+      de 2 700 m² à une autre personne, actuellement détenue dans le cadre de cette affaire.
+      Celle-ci aurait, à son tour, vendu plusieurs parcelles pour une valeur de 720 000 dinars. ...
+      Le 7 décembre, le ministère public avait ordonné le placement en garde à vue de trois
+      personnes pour une durée de dix jours : l’avocat, une employée municipale et le bénéficiaire
+      de l’acte falsifié. ... À la réception du procès-verbal, ce mercredi 16 décembre 2026, le
+      ministère public a ordonné l’ouverture d’une information judiciaire contre 14 personnes :
+      trois détenues, cinq en fuite et six en état de comparution. ... Après leur interrogatoire, le
+      juge d’instruction chargé de l’affaire a émis, dans la soirée de mercredi, six mandats de
+      dépôt à l’encontre de l’avocat, de l’employée municipale, du bénéficiaire de l’acte falsifié
+      et de trois autres suspects."
+    note: Published Wednesday 16 December 2026 at 21:51, read through the search-index rendering on 18
+      December 2026 because a direct fetch returned no body. It is the only copy read that
+      explicitly attributes the operation and first six paragraphs to "un communiqué de la Direction
+      générale de la sûreté nationale" (DGSN). It then carries the judicial stage (7 December garde
+      à vue; 16 December information judiciaire against 14 with three detained, five on the run and
+      six in state of appearance; six detention warrants that evening). It names no suspect. Tier 3
+      established radio/online outlet; not a judicial record.
+  - id: mosaiquefm-ar-titres-fonciers-aouina-2026-12-16
+    title: تفكيك شبكة لتدليس عقود ملكية عقارات يتزعمها محام
+    publisher: Mosaique FM
+    date: "2026-12-16"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1540638/%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D9%84%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D8%B9%D9%82%D9%88%D8%AF-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%8A%D8%AA%D8%B2%D8%B9%D9%85%D9%87%D8%A7-%D9%85%D8%AD%D8%A7%D9%85%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: تمكن أعوان الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية، بناء على بحث
+      عدلي بإذن من النيابة العمومية بالمحكمة الابتدائية بتونس من تفكيك شبكة لتدليس عقود ملكية عقارات
+      يتزعمها محام. وبينت الأبحاث المجراة تعمد المحامي تحرير كتب تنازل دون مقابل عن عقار يمسح 1.2
+      هكتار كائن خلف الثكنة العسكرية بالعوينة من مالكته لفائدة شخص آخر دون علمها ودون أن تربطها
+      بالمعني أيّ علاقة، ليتولى هذا الأخير بيع أجزاء من قطعة الأرض بقيمة قاربت مليوني دينار. كما قام
+      الشخص، قبل وفاته، بالتنازل عن ما جملته 2700 متر مربع لفائدة شخص محتفظ به على ذمة القضية الذي
+      تولى لاحقا بيع أجزاء منها بقيمة 720 ألف دينار. ... وقد أذنت النيابة العمومية بالمحكمة
+      الابتدائية بتونس بتاريخ 7 ديسمبر الجاري بالاحتفاظ بثلاثة أطراف وهم المحامي وموظفة بإحدى
+      البلديات إضافة إلى المنتفع من العقد المدلس لمدة 10 أيام. ... وبورود المحضر اليوم الاربعاء 16
+      ديسمبر 2026 أذنت النيابة العمومية ... بفتح بحث تحقيقي ضد 14 متهما منهم ثلاثة محتفظ بهم ...
+      وخمسة متهمين بحالة فرار وستة متهمين بحالة تقديم ... وإثر استنطاق المتهمين أصدر قاضي التحقيق
+      المتعهد مساء اليوم الاربعاء 6 بطاقات إيداع بالسجن في حق المحامي والموظفة بالبلدية والمنتفع
+      بالعقد المدلس وثلاثة متهمين آخرين.
+    note: Published Wednesday 16 December 2026 at 20:15, read through the search-index rendering on 18
+      December 2026 because a direct fetch returned an empty body. Its text is reproduced verbatim
+      by Webmanagercenter (below), which credits Mosaique for the six detention warrants. It gives
+      the same DGSN facts as the French copy without explicitly naming the DGSN communiqué, and
+      carries the full judicial-stage wording and charge list. Tier 3.
+  - id: webmanagercenter-titres-fonciers-aouina-2026-12-16
+    title: "يتزعمها محامي وموظفون: الاطاحة بشبكة لتدليس عقود العقارات..وهذه التفاصيل.."
+    publisher: Webmanagercenter (المصدر تونس)
+    date: "2026-12-16"
+    url: https://ar.webmanagercenter.com/2026/12/16/432105/%d9%8a%d8%aa%d8%b2%d8%b9%d9%85%d9%87%d8%a7-%d9%85%d8%ad%d8%a7%d9%85%d9%8a-%d9%88%d9%85%d9%88%d8%b8%d9%81%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%b7%d8%a7%d8%ad%d8%a9-%d8%a8%d8%b4%d8%a8%d9%83%d8%a9-%d9%84/
+    tier: 3
+    lang: ar
+    excerpt: تمكن أعوان الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية، بناء على بحث
+      عدلي بإذن من النيابة العمومية بالمحكمة الابتدائية بتونس من تفكيك شبكة لتدليس عقود ملكية عقارات
+      يتزعمها محام. ... وقد أذنت النيابة العمومية بالمحكمة الابتدائية بتونس بتاريخ 7 ديسمبر الجاري
+      بالاحتفاظ بثلاثة أطراف وهم المحامي وموظفة بإحدى البلديات إضافة إلى المنتفع من العقد المدلس
+      لمدة 10 أيام. ... وبورود المحضر اليوم الاربعاء 16 ديسمبر 2026 أذنت النيابة العمومية بالمحكمة
+      الابتدائية بتونس بفتح بحث تحقيقي ضد 14 متهما منهم ثلاثة محتفظ بهم ... وخمسة متهمين بحالة فرار
+      وستة متهمين بحالة تقديم من أجل "تكوين وفاق قصد الاعتداء على الأشخاص والأملاك والتدليس ومسك
+      واستعمال مدلس وجرائم ارتشاء وارتشاء موظف عمومي وغسل الأموال من قبل وفاق باستغلال خصائص النشاط
+      المهني والاجتماعي". وإثر استنطاق المتهمين أصدر قاضي التحقيق المتعهد مساء اليوم الاربعاء 6
+      بطاقات إيداع بالسجن في حق المحامي والموظفة بالبلدية والمنتفع بالعقد المدلس وثلاثة متهمين آخرين
+      وفق ما أوردته إذاعة موزاييك.
+    note: Published 16 December 2026, by hejer krimi, read in full on 18 December 2026. It reproduces
+      the Mosaique FM Arabic text and explicitly credits Mosaique FM for the detention-warrant
+      paragraph, so it is a relay of the same origin, not an independent witness. Tier 3.
+  - id: directinfo-titres-fonciers-aouina-2026-12-16
+    title: "Tunisie : un réseau de falsification de titres fonciers dirigé par un avocat démantelé"
+    publisher: Directinfo
+    date: "2026-12-16"
+    url: https://directinfo.webmanagercenter.com/2026/12/16/tunisie-un-reseau-de-falsification-de-titres-fonciers-dirige-par-un-avocat-demantele
+    tier: 3
+    lang: fr
+    excerpt: Une affaire de falsification de contrats de propriété immobilière, impliquant un réseau
+      présumé dirigé par un avocat, a été démantelée par les agents de la sous-direction des
+      recherches économiques et financières de la police judiciaire, sur autorisation du parquet
+      près le tribunal de première instance de Tunis. ... Au total, 14 personnes sont poursuivies
+      pour plusieurs chefs d'accusation, notamment la constitution d'une entente criminelle, le faux
+      et usage de faux, la corruption et le blanchiment d'argent. À l'issue des interrogatoires, le
+      juge d'instruction a émis six mandats de dépôt à l'encontre de l'avocat, d'une employée
+      municipale, du bénéficiaire du faux contrat et de trois autres suspects.
+    note: Published 16 December 2026, read in full on 18 December 2026. Condensed French version of the
+      DGSN communiqué facts plus the 14 accused and six detention warrants; omits the 7 December
+      custody, the three/five/six status breakdown, the 2,700 m² parcel's "before his death" detail
+      and the charge list's bribery/public-official wording. Tier 3.
+  - id: africanmanager-titres-fonciers-aouina-2026-12-18
+    title: Un réseau de falsification de titres fonciers démantelé
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/un-reseau-de-falsification-de-titres-fonciers-demantele/
+    tier: 3
+    lang: fr
+    excerpt: Les agents de la sous-direction des recherches économiques et financières de la police
+      judiciaire ont démantelé un réseau spécialisé dans la falsification de titres de propriété
+      immobilière, dirigé par un avocat, selon un communiqué de la Direction générale de la sûreté
+      nationale. L’enquête, ouverte sur autorisation du ministère public près le tribunal de
+      première instance de Tunis, a révélé que l’avocat aurait établi un acte de cession à titre
+      gratuit portant sur un terrain de 1,2 hectare, situé derrière la caserne militaire de
+      l’Aouina. ... Ce dernier aurait ensuite vendu plusieurs parcelles pour un montant avoisinant
+      les deux millions de dinars. Avant son décès, il aurait également cédé une superficie totale
+      de 2 700 m² à une autre personne, actuellement détenue dans le cadre de cette affaire.
+      Celle-ci aurait, à son tour, vendu plusieurs parcelles pour une valeur de 720 000 dinars. ...
+      Les investigations ont également mis en évidence l’existence de liens entre les personnes
+      impliquées et un réseau de relations comprenant des individus soupçonnés d’appartenir à
+      l’administration de la propriété foncière, à des municipalités ainsi que des avocats.
+    note: "The seed article, published 18 December 2026 and read in full on 18 December 2026. It
+      reproduces the DGSN communiqué section (identical to the first six paragraphs of Mosaique FM
+      French and Directinfo) and stops there: it carries no date of custody or information
+      judiciaire, no accused count, no detention warrants and no charge list. Its publication date
+      is two days after the 16 December communiqué relay. Tier 3."
+  - id: hakaek-titres-fonciers-aouina-2026-12-17
+    title: "يتزعمها محامٍ مشطوب من جدول المحاماة: تفاصيل الإطاحة بشبكة لتدليس ملكية العقارات"
+    publisher: Hakaek Online
+    date: "2026-12-17"
+    url: https://hakaekonline.com/%D9%8A%D8%AA%D8%B2%D8%B9%D9%85%D9%87%D8%A7-%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D9%85%D8%B4%D8%B7%D9%88%D8%A8-%D9%85%D9%86-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B4%D8%A8%D9%83%D8%A9-%D9%84%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA/
+    tier: 3
+    lang: ar
+    excerpt: اطاح اعوان الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية من تفكيك شبكة يُشتبه
+      في تورطها في تدليس عقود ملكية عقارات والاستيلاء على أراضٍ بمنطقة العوينة، وذلك بإذن من النيابة
+      العمومية بالمحكمة الابتدائية بتونس. وكشفت الأبحاث عن شبهة تدليس عقد تنازل عن عقار تبلغ مساحته
+      1.2 هكتار، يقع خلف الثكنة العسكرية بالعوينة، دون علم مالكته، قبل أن يتم بيع أجزاء منه بمبالغ
+      قاربت مليوني دينار كما شملت القضية عقاراً إضافياً تبلغ مساحته 2700 متر مربع، تم التفويت في
+      أجزاء منه بقيمة 720 ألف دينار. ... وبعد فتح بحث تحقيقي ضد 14 متهماً، أصدر قاضي التحقيق يوم
+      الأربعاء 16 ديسمبر 2026 ست بطاقات إيداع بالسجن، شملت محامياً مشطوبا من جدول المحاماة وموظفة
+      بإحدى البلديات وأربعة متهمين آخرين.
+    note: Published 17 December 2026, read in full on 18 December 2026. Its headline and body say the
+      lawyer is struck off the roll of lawyers (محامٍ مشطوب من جدول المحاماة); that detail is not in
+      the DGSN relay or any other outlet read and is kept as an open dispute. It describes the 2,700
+      m² parcel as an additional property without mentioning the beneficiary's death, and states the
+      presumption of innocence. It cites no court, prosecutor or police document by name. Tier 3.
+  - id: nessma-titres-fonciers-aouina-2026-12-17
+    title: يتزعمها محامٍ وتضم موظفين عموميين.. الإطاحة بشبكة لتدليس عقود ملكية عقارات بالعوينة
+    publisher: Nessma.net
+    date: "2026-12-17"
+    url: https://nessma.net/%d9%8a%d8%aa%d8%b2%d8%b9%d9%85%d9%87%d8%a7-%d9%85%d8%ad%d8%a7%d9%85%d9%8d-%d8%a7%d9%84%d8%a5/
+    tier: 3
+    lang: ar
+    excerpt: أطاحت وحدات الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية بشبكة إجرامية
+      خطيرة متخصصة في الاستيلاء على العقارات عبر تدليس وثائق الملكية، وذلك تحت إشراف النيابة
+      العمومية بالمحكمة الابتدائية بتونس. وأسفرت التطورات القضائية الأخيرة عن فتح تحقيق واسع شمل 14
+      مشتبهاً به، انتهى بإصدار قاضي التحقيق مساء الأربعاء 16 ديسمبر 2026 لست بطاقات إيداع بالسجن ...
+      واستغل المنتفع بالعقد المدلس هذه الوثيقة لتفويت أجزاء من الأرض، محققاً عائدات مالية ناهزت
+      مليوني دينار. وقبل وفاته، قام الشخص ذاته بالتنازل عن مساحة إضافية تقدر بـ 2700 متر مربع لفائدة
+      أحد المتهمين المحتفظ بهم حالياً، والذي تولى بدوره بيع أجزاء منها مقابل 720 ألف دينار. ... كانت
+      النيابة العمومية قد اتخذت إجراءات استباقية بتاريخ 7 ديسمبر 2026، قضت بالاحتفاظ بثلاثة عناصر
+      رئيسية لمدة 10 أيام (المحامي، وموظفة بلدية، والمنتفع من التنازل الثاني) ... أحيل الملف على
+      أنظار التحقيق ضد 14 متهماً يتوزعون بين 3 موقوفين، و5 عناصر في حالة فرار، و6 آخرين بحالة تقديم.
+    note: Published 17 December 2026 at 14:43, by هيئة تحرير نسمة.نت, read in full on 18 December 2026.
+      Rewritten consolidated account; confirms 7 December custody of three, 16 December information
+      judiciaire against 14 (3 held, 5 fugitive, 6 presented) and six detention warrants. It says
+      the 7 December custody covered "المنتفع من التنازل الثاني" (beneficiary of the second
+      transfer) where Mosaique FM and Webmanagercenter say "المنتفع من العقد المدلس" (beneficiary of
+      the forged contract); kept as a dispute. It does not say the lawyer is struck off. Tier 3.
+  - id: tuniscope-titres-fonciers-aouina-2026-12-17
+    title: تزعمها محامٍ.. تفكيك شبكة للاستيلاء على عقارات بالعوينة
+    publisher: Tuniscope
+    date: "2026-12-17"
+    url: https://www.tuniscope.com/ar/article/446976/arabe/actu-arabe/%D8%AA%D8%B2%D8%B9%D9%85%D9%87%D8%A7-%D9%85%D8%AD%D8%A7%D9%85-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%84%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D9%8A%D9%86%D8%A9-131909
+    tier: 4
+    lang: ar
+    excerpt: تمكّن أعوان الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية، بإذن من
+      النيابة العمومية بالمحكمة الابتدائية بتونس، من تفكيك شبكة مختصة في تدليس عقود ملكية العقارات
+      يتزعمها محام، وقد أذنت النيابة يوم الأربعاء 16 ديسمبر 2026 بفتح بحث تحقيقي ضد 14 متهماً،
+      ليُصدر قاضي التحقيق المتعهد مساء اليوم ذاته 6 بطاقات إيداع بالسجن. ... كما تنازل قبل وفاته عن
+      2700 متر مربع لفائدة شخص محتفظ به باع أجزاء منها لاحقاً بقيمة 720 ألف دينار. ... شمل البحث
+      التحقيقي 14 متهماً (3 محتفظ بهم، 5 بحالة فرار، و6 بحالة تقديم) ... وصدر في شأن 6 متهمين، من
+      بينهم المحامي والموظفة والمنتفع، بطاقات إيداع بالسجن مساء الأربعاء 16 ديسمبر 2026.
+    note: Published 17 December 2026, read in full on 18 December 2026. A consolidated summary that
+      repeats the DGSN facts and the judicial stage (7 December custody of three including the
+      lawyer, a municipal employee and the beneficiary of the forged contract; 16 December 14
+      accused; six warrants). It does not name the lawyer or mention the bar status. Tier 4 per
+      canonical Tuniscope tier convention; not an independent origin for the operation facts.
+  - id: am-khelifi-pharmacies-cnam-2026-12-18
+    title: "Khelifi: Les problèmes des pharmacies privées ne se limitent pas à la « CNAM »"
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/khelifi-les-problemes-des-pharmacies-privees-ne-se-limitent-pas-a-la-cnam/
+    tier: 3
+    lang: fr
+    excerpt: Aymen Khelifi, secrétaire général du syndicat des propriétaires de pharmacies privées, a
+      affirmé que les officines ne sont plus en mesure de supporter les retards de paiement de la
+      Caisse Nationale d'Assurance Maladie (CNAM), qui peuvent atteindre six mois. Il a appelé au
+      règlement intégral de ces arriérés.
+    note: "Read in full on 18 December 2026. Interview on Acharaa Ettounsi (La Rue Tunisienne) on Friday
+      18 December 2026. The article calls Khelifi secretary-general; the canonical 7 December 2026
+      SPOT motion record names Mohamed Salah Keddachi secretary-general and Khelifi deputy
+      secretary-general, so the title is kept as attributed. Khelifi says the red armband protest
+      took place 15-17 December and announces new actions: pharmacy signs switched off for one hour
+      over three days from January, then a rally in front of the Health Ministry and a march to the
+      Social Affairs Ministry. He also cites CNAM payment delays up to six months, municipal taxes
+      on advertising signs and a demand to apply the 12 February 2000 joint order on veterinary
+      pharmaceutical supply."
+events:
+  - id: ev-eu-resolution-tunisia-press-freedom-2026-12-17
+    date: "2026-12-17"
+    title_en: European Parliament adopts resolution condemning Tunisia press-freedom crackdown and
+      demanding release of journalists and critics
+    title_fr: Le Parlement européen adopte une résolution condamnant la répression de la liberté de la
+      presse en Tunisie et exigeant la libération de journalistes et de critiques
+    title_ar: البرلمان الأوروبي يعتمد قراراً يدين قمع حرية الصحافة وحرية التعبير في تونس ويطالب بالإفراج
+      عن الصحفيين والمنتقدين
+    category: political
+    subcategory: parliamentary-resolution
+    location: []
+    actors: []
+    institutions:
+      - european-union
+    causes: []
+    consequences: []
+    summary: >-
+      On Thursday 17 December 2026 the European Parliament adopted, in plenary, resolution
+      P10_TA(2026)0443 (procedure 2026/3030(RSP); PE799.141) on the crackdown on press freedom and
+      freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni,
+      Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi, by 461 votes for, 17 against and 97
+      abstentions, according to the European Parliament's press release 20261210IPR49336 and
+      official adopted text; RSF, Agence Europe, Business News and Kapitalis report the same date
+      and tally. The text was debated on Wednesday 16 December and put to a roll-call vote on
+      Thursday 17 December under the urgency procedure (Rules 150(5) and 136(4)); the EP Open Data
+      records place the sitting in Strasbourg. It is a non-legislative resolution (RSP), one of
+      three human rights resolutions adopted the same day.
+
+      The adopted recitals state that Tunisia ranks 137th in the 2026 RSF World Press Freedom Index,
+      a further decline compared with 2025; that lawyer and commentator Sonia Dahmani was arrested
+      on 11 May 2024, conditionally released on 27 November 2025, had a conviction upheld on appeal
+      on 13 April 2026 and received a further two-year sentence on 25 May 2026, with her detention
+      severely affecting her health; that journalists Zied el-Heni, Mourad Zghidi, Borhen Bsaies and
+      Mohamed Yousfi remain in detention on charges relating to expression, financial crime and
+      terrorism; that the Tunisian authorities increasingly use judicial proceedings and multiple
+      charges to intimidate and discredit independent journalists; and that lawyers, journalists,
+      bloggers, political activists and trade unionists have been prosecuted or convicted over
+      public statements perceived as critical of the authorities, often following government
+      complaints and under provisions including Decree-Law 2022-54 and the Telecommunications Code.
+
+      Operative paragraph 1 calls for the immediate and unconditional release of Zied el-Heni,
+      Mourad Zghidi, Borhen Bsaies, Mohamed Yousfi and Saadia Mosbah, and for all charges and
+      convictions against them and against Sonia Dahmani and Sihem Bensedrine to be dropped; it
+      urges the Tunisian authorities to drop all charges and overturn the convictions against all
+      journalists, commentators and critics prosecuted for their legitimate reporting and exercise
+      of free expression, "including Kamel Jendoubi, Noureddine Ben Ticha and Riadh Chaïbi". Those
+      last three names appear in paragraph 1 through an oral amendment moved in plenary by Mounir
+      Satouri and adopted before the final vote, per the EP Open Data vote record and Business News;
+      the adopted PDF carries the amended paragraph. The resolution then calls on the Tunisian
+      authorities to repeal Decree-Law 2022-54 and Article 86 of the Telecommunications Code
+      (paragraph 2); to cease judicial harassment and intimidation of journalists, NGOs, lawyers and
+      human rights defenders and guarantee media independence and pluralism (paragraph 3); expresses
+      its unwavering solidarity with Tunisian independent journalists, media professionals, human
+      rights defenders and civil-society organisations (paragraph 4); calls for full respect of the
+      International Covenant on Civil and Political Rights, particularly freedom of opinion,
+      expression and association, the right to peaceful assembly and workers' rights (paragraph 5);
+      and underlines that respect for the rule of law, freedom of expression and association,
+      judicial independence and human rights should be central to the EU-Tunisia Association
+      Agreement, calling on the European External Action Service and Member State embassies to
+      monitor trials and detention conditions and maintain contact with detainees' families and
+      representatives (paragraph 6).
+
+      The remaining operative paragraphs call for the EU and Member States to raise human rights
+      concerns systematically in political dialogues with Tunisia (paragraph 7); underline the
+      importance of cooperation with Tunisia, making human rights the basis of strengthened
+      EU-Tunisia relations and recognising Tunisia's strategic importance (paragraph 8); urge the
+      Commission to strengthen its human rights-based approach in EU-funded projects in Tunisia,
+      including identifying, mitigating and redressing risks or violations (paragraph 9); and
+      instruct the President to forward the resolution to the Council, the Commission, the VP/HR,
+      the African Union, the Member States and the Tunisian Government and Parliament (paragraph
+      10). RSF welcomed the resolution as an "emergency resolution" and quoted director general
+      Thibaut Bruttin saying the cases of Mourad Zeghidi, Borhen Bsaies, Zied El Heni and Mohamed
+      Yousfi illustrate the systematic use of criminal law against journalism; CPJ welcomed it while
+      stating that the four journalists remained behind bars and that Sonia Dahmani continued to
+      face judicial proceedings.
+    confidence: A
+    basis: documented
+    attributed_to: European Parliament adopted text P10_TA(2026)0443 (17 December 2026) for the
+      resolution title, recitals A-E, all ten operative paragraphs and the amended paragraph 1;
+      European Parliament press release 20261210IPR49336 (17 December 2026) for adoption in plenary
+      on Thursday, the 461-17-97 tally and the summary of the Tunisia resolution; European
+      Parliament Open Data procedure 2026/3030 and vote activity MTG-PL-2026-12-17-VOT-ITM-993593
+      (17 December 2026) for the 16 December debate, 17 December vote, roll-call requests,
+      Strasbourg meeting record and Mounir Satouri's oral amendment to paragraph 1; Business News
+      (17 December 2026) for the oral amendment adding Kamel Jendoubi, Noureddine Ben Ticha and
+      Riadh Chaïbi; RSF (17 December 2026) for the four journalists' detention and Thibaut Bruttin's
+      statement; CPJ (17 December 2026) for the four journalists remaining behind bars and Sonia
+      Dahmani facing proceedings; Agence Europe bulletin 128793 (17 December 2026) for corroboration
+      of the tally and named persons; Kapitalis (18 December 2026) for the French summary and RSF
+      reaction. Eunews (17 December 2026) is cited only in the dispute over the date.
+    reasoning: "Grade A because the event is the European Parliament's own adopted resolution, read in
+      full as the official PDF P10_TA(2026)0443 (PE799.141) from the EP Open Data distribution
+      service, together with EP press release 20261210IPR49336 and the EP Open Data procedure/vote
+      records; all core facts (date, body, procedure, tally, title, recitals, operative demands,
+      Association Agreement wording and the amended paragraph 1) come from EP institutional records.
+      The 461-17-97 tally is stated in the EP press release and corroborated by Agence Europe, RSF,
+      Business News and Kapitalis. The doceo HTML/PDF pages returned 403 or empty from this host,
+      but the official distribution PDF and JSON-LD API records were read directly. This is a new
+      event: no European Parliament resolution or statement on Tunisia appears in data/events.yaml
+      (the only EP events are the CBAM and Industrial Accelerator Act trade files and the EU-Tunisia
+      Joint Parliamentary Committee session of 5 November 2026); the 27 November 2025 EP resolution
+      on Tunisia mentioned by CPJ is not in the graph. The four journalists named in the title,
+      recital B and paragraph 1 all exist in data/people.yaml. Named MEPs (Mounir Satouri, Cecilia
+      Strada, Ilaria Salis, Tineke Strik) and Commissioner Jessika Roswall have no canonical person
+      records, and the journalists and critics are the subjects rather than the actors of the
+      resolution, so actors is empty. Institutions lists european-union because the European
+      Parliament has no separate institution record; etat-tunisien is the addressee in prose only.
+      Location is empty because Strasbourg has no Tunisian place id, consistent with
+      ev-eu-iaa-plenary-mandate-2026-12-17. The resolution is non-legislative and does not itself
+      order release, sanctions or suspension of aid; the record states the adopted demands, not
+      compliance. Coverage is selective in places: Kapitalis and RSF report only the four
+      journalists and omit Saadia Mosbah, Sonia Dahmani, Sihem Bensedrine and the three names added
+      by the oral amendment; Business News reports the amendment; Agence Europe lists Mosbah,
+      Dahmani and Bensedrine. These are omissions, not contradictions. Eunews misdates adoption to
+      15 December and is recorded in disputes."
+    falsifiable_by: An official European Parliament correction or different version of P10_TA(2026)0443
+      showing a different title, date, vote tally, operative paragraph 1 or list of named persons;
+      plenary minutes or roll-call records for 17 December 2026 showing a different tally or that
+      the Satouri oral amendment was not adopted; evidence that the resolution was adopted on
+      another date or under another procedure; or a later official withdrawal or replacement of the
+      text. Evidence that any named person was not in detention on 17 December 2026, or that a cited
+      source misstated the resolution, would require revising the relevant attributed clause.
+    disputes:
+      - claim: The resolution was adopted on 15 December 2026.
+        held_by: Eunews (17 December 2026)
+        source: eunews-ep-resolution-2026-12-17
+        assessment: The EP adopted text P10_TA(2026)0443, EP press release 20261210IPR49336 and EP Open Data
+          vote record MTG-PL-2026-12-17-VOT-ITM-993593 all place adoption on Thursday 17 December
+          2026; the Eunews article is dated 17 December 2026 and its "today (15 December)" is an
+          internal date error. Rejected.
+        status: rejected
+        resolved_by: European Parliament adopted text P10_TA(2026)0443 and press release 20261210IPR49336
+          (17 December 2026)
+        resolved_at: 2026-12-18
+    sources:
+      - ep-ta-10-2026-0443-2026-12-17
+      - ep-press-release-ipr49336-2026-12-17
+      - ep-vote-record-2026-3030-2026-12-17
+      - rsf-ep-resolution-2026-12-17
+      - cpj-ep-resolution-2026-12-17
+      - businessnews-ep-resolution-2026-12-17
+      - agence-europe-ep-resolution-2026-12-17
+      - kapitalis-ep-resolution-2026-12-18
+  - id: ev-phosco-dfc-gasaat-funding-2026-12-18
+    date: "2026-12-18"
+    title_en: US DFC agrees up to US$5m in reimbursable project development funding for PhosCo's Gasaat
+      phosphate project
+    title_fr: La DFC américaine accorde jusqu'à 5 millions de dollars de financement remboursable pour
+      le projet de phosphate Gasaat de PhosCo
+    category: economic
+    subcategory: mining-energy
+    location:
+      - gov-kasserine
+      - gov-kef
+      - gov-siliana
+    actors: []
+    institutions:
+      - united-states
+    causes: []
+    consequences: []
+    documents:
+      - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03176322-3A709316
+      - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175883-3A709243
+      - https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175878-3A709241
+      - https://www.pist.tn/jort/2025/2025F/Jo0262025.pdf
+      - https://irp.cdn-website.com/4546c840/files/uploaded/261109_PHO_ASX_Gasaat_Scoping_Study_Delivers.pdf
+    summary: >-
+      On Friday 18 December 2026 PhosCo Ltd (ASX: PHO; ACN 139 255 771; ABN 82 139 255 771;
+      Melbourne) announced a Project Development Funding Agreement with the United States
+      International Development Finance Corporation (DFC), an agency of the US government, for up to
+      US$5 million in reimbursable project development funding for its Gasaat phosphate project in
+      Tunisia. The filing says the facility will fund the Preliminary Feasibility Study (PFS), the
+      Bankable Feasibility Study (BFS) and technical work. The project remains at scoping stage: no
+      exploitation right has been granted and the 9 November 2026 study carries a +/-35% accuracy
+      caveat.
+
+      The announcement followed a trading halt. On Thursday 17 December 2026 PhosCo requested an
+      immediate halt under ASX Listing Rule 17.1 pending an announcement on a "material strategic
+      funding agreement"; ASX Supervision issued Trading Halt and Pause in Trading notices the same
+      day, with the halt to last until the earlier of normal trading on Monday 21 December 2026 or
+      release of the announcement. The halt request named neither Gasaat nor DFC nor an amount;
+      African Manager's 18 December article itself flagged the link to Gasaat as a contextual
+      deduction. The 18 December filing, released before the 21 December deadline, confirms that the
+      pending strategic agreement was the DFC facility for Gasaat.
+
+      Under the Appendix terms, DFC provides up to US$5,000,000 as reimbursable project development
+      funds under section 9621(e) of the BUILD Act, based on documented costs, disbursed at PhosCo's
+      election and upon agreed milestones, and repayable upon a Financing Event defined as
+      sufficient financing to enable construction, operation or implementation of Gasaat. If the
+      Financing Event occurs within five years, DFC can seek cash or equity reimbursement; at
+      PhosCo's election it may issue shares or pay cash equal to their value, at the lower of A$0.12
+      per share and a 10% discount to the six-month VWAP (floor A$0.05). If the event occurs after
+      five years but within ten, DFC can seek cash equal to the higher of the amount disbursed or
+      the equity-reimbursement value at the fifth anniversary. The term is eight years from the
+      effective date, terminable by PhosCo for convenience on 30 days' notice, and DFC holds a right
+      (not an obligation) to participate in future Gasaat financing on terms substantially
+      comparable to or better than other investors during the term and five years thereafter,
+      subject to ASX Listing Rules, the Corporations Act, FIRB approval and EBRD's existing rights.
+      The facility is therefore not a grant or an equity investment: it is up to US$5 million of
+      repayable development funding plus an optional future DFC financing right.
+
+      The same filing lists PhosCo's other Gasaat funding as an EBRD near-term option to invest
+      A$7.5 million, a A$1.4 million investment agreed with STUDI, and an additional US$1.5 million
+      in US government funding aimed at mobilising US investment - the 30 October 2026 State
+      Department grant to CrossBoundary Group, which PhosCo said was awarded to CrossBoundary and
+      not to PhosCo (see ev-phosco-crossboundary-grant-2026-10-30). US Ambassador to Tunisia Bill
+      Bazzi is quoted on secure critical-mineral supply chains, and PhosCo Managing Director Taz
+      Aldaoud on the next studies; Executive Director Mehdi Ben Abdallah appears with the ambassador
+      in a photo caption at the US Embassy in Tunis. None of the three has a canonical person
+      record, so none is listed as an actor.
+
+      The permit predates the funding. An arrêté of the Minister of Industry, Mines and Energy Fatma
+      Thabet épouse Chiboub dated 20 February 2025, published in JORT n° 26 of 6 March 2025 at page
+      548, grants the phosphate research permit "GASAAT" to HIMILCO RESOURCES PTY LTD TUNISIAN
+      BRANCH (unique identifier 1830249B) for an initial three years from publication over 28
+      elementary perimeters (11,200 ha, 112 km²) in Kasserine, Kef and Siliana governorates, with a
+      minimum works programme of 35,070,000 TND. The 9 November 2026 updated scoping study says the
+      permit is held 100% by Himilco Pty Ltd, a wholly owned subsidiary of PhosCo, and is an
+      exclusive exploration licence with no mining (exploitation) rights; it reports after-tax NPV10
+      of US$732M, after-tax IRR of 52%, pre-production capital of US$198.8M (rounded to US$199M in
+      African Manager), 1.4 Mtpa of concentrate over a 49-year life, a 166.6 Mt resource at 20.6%
+      P2O5 and a total funding need of about US$220M, at +/-35% accuracy and without Ore Reserves.
+      Tera Finances (9 November 2026) and La Presse (18 December 2026) corroborate the 112 km²,
+      three-governorate permit and the scoping figures.
+
+      The US Embassy in Tunis, as relayed by Webdo and Tunisie Numérique and repeated by African
+      Manager, describes PhosCo as the first foreign private company to solely hold a phosphate
+      exploration permit from the Ministry of Industry, Mines and Energy. The JORT arrêté grants the
+      permit to the Tunisian branch of Himilco Resources Pty Ltd, not directly to PhosCo Ltd, and
+      neither the ASX filing nor the scoping study states the "first" claim; the record attributes
+      that characterisation to the US Embassy and does not adopt it as a verified graph fact.
+      African Manager's first article places the project in "la région de Kassat", and PhosCo calls
+      it northern or north-western Tunisia while its scoping study says central-western Tunisia; the
+      JORT fixes the permit across Kasserine, Kef and Siliana governorates, the location used here.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      Grade A because the 18 December 2026 ASX announcement PDF, the 17 December trading halt and
+      pause notices, the 9 November 2026 scoping study PDF and the 30 October 2026 ASX filing were
+      read directly, and the permit is read from the tier-1 JORT n° 26 (6 March 2025) PDF. No DFC
+      press release or transaction page was found on dfc.gov; its Active Projects database is
+      current only to 30 September 2026. The US Embassy Tunis social-media statement was not
+      retrieved directly, so its "first foreign private company" wording is taken as relayed by
+      Webdo, Tunisie Numérique and African Manager. The 18 December filing's Appendix supplies the
+      facility terms, satisfying the grade-A condition of a primary ASX record.
+
+      No canonical event mentions PhosCo, Gasaat, DFC, CrossBoundary, an October 2026 US phosphate
+      award or the 2025 Gasaat permit. The existing canonical
+      us-phosphate-critical-minerals-grant-2026 (8 August 2026) is the grant-call launch and
+      explicitly not an award, so it is not duplicated here. Canonical source
+      am-us-phosphate-2026-10-29 (tier 3, uncited) is not redefined; the 30 October ASX filing now
+      gives the precursor a primary record in the separate event
+      ev-phosco-crossboundary-grant-2026-10-30. The 17 December trading halt is folded into this 18
+      December event rather than made a second event: it was requested solely pending the same
+      announcement, named neither Gasaat nor DFC, and its stated condition ended when the 18
+      December filing was released; a separate halt record would split one transaction into two
+      turning points. The 30 October CrossBoundary grant is separately recorded because it is an
+      earlier US State Department award with a different beneficiary and terms.
+
+      No company record is proposed for PhosCo: it has no canonical institution id, it is an
+      Australian listed issuer rather than a Tunisian corporate record, and inventing an id is
+      forbidden; PhosCo, Himilco, DFC, the Ministry, CrossBoundary and STUDI are named in prose.
+      Actors is empty because Bill Bazzi, Taz Aldaoud and Mehdi Ben Abdallah have no canonical
+      person records; institutions contains only united-states, since DFC is a US agency and no
+      Ministry or company record exists. Location uses the three governorates named in the JORT
+      permit; no coordinates are given. Subcategory mining-energy follows existing canonical cases
+      (no foreign-investment subcategory exists). The 2025 permit grant is not split into a separate
+      2025 event; it is the licence context for this funding agreement and is cited directly from
+      the tier-1 arrêté.
+    falsifiable_by: The signed DFC-Gasaat Project Development Funding Agreement, or a DFC press release
+      or transaction page, would confirm or correct the facility amount, reimbursable character,
+      repayment triggers, equity formula, term and future-financing right; a DFC or PhosCo statement
+      that the funding is a grant, loan or equity investment on different terms, or that
+      disbursement occurred on another date, would test the terms. The US Embassy Tunis post or a
+      ministry record would confirm or refute the "first foreign private company" characterisation.
+      JORT n° 26, the mining registry or a later JORT act would correct the permit holder, area,
+      governorates, term or minimum works programme; evidence of an exploitation right, or that the
+      permit is not held through Himilco, would refute the licence description. If the 18 December
+      announcement were not the announcement referred to in the 17 December halt request, the folded
+      chronology would be wrong.
+    disputes:
+      - claim: The US government, through DFC, has granted USD 5 million to PhosCo for feasibility and
+          engineering studies.
+        held_by: African Manager (18 December 2026) and the general coverage framing; the US Embassy in
+          Tunis as relayed by Webdo and Tunisie Numérique
+        source: am-phosphate-coup-de-pouce-2026-12-18
+        assessment: The ASX filing says "up to US$5 million in reimbursable project development funding",
+          maximum based on documented costs, disbursed at PhosCo's election and upon agreed
+          milestones, and repayable only upon a Financing Event; Webdo explicitly notes it is not a
+          conventional grant and can be repaid in cash or shares within five years. The record
+          adopts the up-to-US$5M reimbursable description, not a USD 5 million grant.
+        status: open
+      - claim: PhosCo is the first foreign private company to solely hold a phosphate exploration permit
+          from Tunisia's Ministry of Industry, Mines and Energy.
+        held_by: US Embassy in Tunis, as relayed by Webdo (18 December 2026) and Tunisie Numérique (18
+          December 2026) and repeated by African Manager (18 December 2026)
+        source: webdo-phosco-dfc-2026-12-18
+        assessment: The tier-1 JORT n° 26 arrêté of 20 February 2025 (published 6 March 2025, p. 548) grants
+          the GASAAT phosphate research permit to HIMILCO RESOURCES PTY LTD TUNISIAN BRANCH (unique
+          identifier 1830249B), not to PhosCo Ltd directly; the 9 November 2026 scoping study says
+          the permit is held 100% by Himilco Pty Ltd, a wholly owned subsidiary of PhosCo. Neither
+          the JORT text nor the ASX filings state the "first foreign private company" ordinal, and
+          it was not checked against the mining registry. Attributed to the US Embassy, not adopted
+          as verified.
+        status: open
+      - claim: The Gasaat project is in the region of Kassat / northern or north-western Tunisia.
+        held_by: African Manager (18 December 2026) for 'région de Kassat'; PhosCo ASX announcements for
+          'northern Tunisia' and 'north-western Tunisia'; La Presse (17 December 2026) for both
+          'centre-ouest' and 'nord-ouest tunisien'
+        source: am-phosphate-coup-de-pouce-2026-12-18
+        assessment: JORT n° 26 places the GASAAT permit in Kasserine, Kef and Siliana governorates
+          (Kasserine is central-west; Kef and Siliana are north-west), and the scoping study says
+          the Northern Phosphate Basin in central-western Tunisia. "Kassat" is not a governorate or
+          delegation name in the sources; the record uses gov-kasserine, gov-kef and gov-siliana and
+          does not adopt "Kassat".
+        status: open
+    sources:
+      - jort-026-2025-gasaat-permit
+      - phosco-asx-dfc-funding-2026-12-18
+      - phosco-asx-trading-halt-2026-12-17
+      - phosco-asx-pause-trading-2026-12-17
+      - phosco-asx-gasaat-scoping-2026-11-09
+      - phosco-asx-us-govt-1-5m-2026-10-30
+      - am-phosphate-coup-de-pouce-2026-12-18
+      - am-phosphate-gasaat-halt-2026-12-18
+      - lapresse-phosco-dfc-2026-12-18
+      - lapresse-phosco-cotation-2026-12-17
+      - webdo-phosco-dfc-2026-12-18
+      - tunisienumerique-phosco-dfc-2026-12-18
+      - smallcaps-phosco-dfc-2026-12-18
+      - terafinances-phosco-scoping-2026-11-09
+  - id: ev-phosco-crossboundary-grant-2026-10-30
+    date: "2026-10-30"
+    title_en: US State Department awards US$1.5m grant to CrossBoundary to mobilise investment for
+      PhosCo's Gasaat project
+    title_fr: Le Département d'État américain octroie une subvention de 1,5 million de dollars à
+      CrossBoundary pour mobiliser des investissements autour du projet Gasaat de PhosCo
+    category: economic
+    subcategory: mining-energy
+    location:
+      - gov-kasserine
+      - gov-kef
+      - gov-siliana
+    actors: []
+    institutions:
+      - united-states
+    causes: []
+    consequences: []
+    documents:
+      - https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261030/732_ASX-FTP-3A705423_en-us_0.PDF
+      - https://irp.cdn-website.com/4546c840/files/uploaded/261109_PHO_ASX_Gasaat_Scoping_Study_Delivers.pdf
+    summary: >-
+      PhosCo Ltd (ASX: PHO) announced in an ASX filing dated Friday 30 October 2026 that the US
+      Government had awarded a US$1.5 million grant to CrossBoundary Group to help secure US
+      investment, commercial partnerships and technical expertise for PhosCo's Gasaat phosphate
+      project in Tunisia, with the programme aiming to attract up to US$100 million of investment.
+      The filing says the grant was awarded by the US Department of State, through its Bureau of
+      Near Eastern Affairs and the US Embassy in Tunis, concluding the "Safeguarding U.S. Critical
+      Minerals Supply Chains – Tunisia" Notice of Funding Opportunity (opportunity number
+      DFOP0019505) first announced by PhosCo on 10 August 2026. The NOFO offered up to US$1,536,511
+      to a third-party applicant to mobilise US private capital towards Gasaat; CrossBoundary was
+      selected.
+
+      PhosCo stated explicitly that the award was made to CrossBoundary, that PhosCo is not a party
+      to the award and will not receive funds under it, and that the company's role is as the
+      counterparty asset for the US investment and commercial engagement facilitated by the
+      programme. It said no investment, financing or offtake agreement resulted, that any
+      transaction would require due diligence, negotiation and approvals, and that the programme
+      does not constitute a commitment by any party to invest, finance or purchase product. The
+      two-year programme covers private capital mobilisation (investor outreach, data room, due
+      diligence), supply-chain and commercial frameworks (including long-term offtake arrangements
+      and alignment with US standards and equipment), and downstream by-product assessment.
+
+      The filing is dated 30 October 2026; African Manager had reported the US embassy announcement
+      of the project on 29 October 2026 (canonical source am-us-phosphate-2026-10-29, already
+      defined and not redefined here). The 9 November 2026 scoping study repeats the US$1.5 million
+      US government programme targeting up to US$100 million, and La Presse (17 December) and Webdo
+      (18 December) note that the grant went to CrossBoundary, not directly to PhosCo. The 18
+      December 2026 DFC announcement lists an "additional US$1.5M in U.S. Government funding aimed
+      at mobilising US investment" alongside the new up-to-US$5M DFC facility.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      Grade A because the 30 October 2026 ASX announcement PDF was read directly, through a Futunn
+      newsfile mirror of ASX filing 3A705423; the header and footer identify PhosCo's ASX
+      announcement and its terms are corroborated by La Presse, Webdo, Tera Finances and PhosCo's
+      later ASX filings. The event is new: canonical data has the 8 August 2026 grant-call launch
+      us-phosphate-critical-minerals-grant-2026, which explicitly says it is not an award, and the
+      uncited source am-us-phosphate-2026-10-29, but no event for the 30 October award. The 3
+      November 2026 daily outbox recorded the 29 October item only as a research-backlog note before
+      the primary filing was retrieved.
+
+      No company or institution record exists for PhosCo, CrossBoundary, DFC or the Ministry, so
+      they are named in prose and institutions lists only united-states. Location lists the three
+      governorates of the Gasaat permit as the project area; the award itself was a US State
+      Department grant to a private advisory group, not a Tunisian state act, and no Tunisian state
+      signatory appears. The date is the ASX filing date, 30 October 2026; the earlier African
+      Manager report of the embassy announcement is dated 29 October 2026 and the one-day difference
+      is noted in the summary and file notes. The filing's statement that the NOFO was announced on
+      10 August 2026 differs from the canonical grant-call date of 8 August 2026; the discrepancy is
+      left open and not used to change that record.
+    falsifiable_by: The State Department award record for NOFO DFOP0019505 (grants.gov, SAM.gov,
+      USAspending or the US Embassy Tunis announcement) would confirm or correct the US$1.5 million
+      amount, the recipient CrossBoundary, the two-year term and the target of up to US$100 million;
+      a CrossBoundary statement or contract would confirm its role and the actual award value (the
+      NOFO ceiling was US$1,536,511). Evidence that the award went to PhosCo directly, that PhosCo
+      receives funds, or that an investment or offtake agreement resulted would refute the filing's
+      statements. The exact announcement date (29 versus 30 October 2026) and the NOFO launch date
+      (10 August per the filing versus 8 August in earlier press reports) would be settled by the
+      embassy post and the NOFO listing.
+    disputes:
+      - claim: The US critical-minerals phosphate NOFO was announced on 10 August 2026.
+        held_by: PhosCo Ltd ASX announcement (30 October 2026)
+        source: phosco-asx-us-govt-1-5m-2026-10-30
+        assessment: Canonical event us-phosphate-critical-minerals-grant-2026 is dated 8 August 2026 from
+          Kapitalis (9 August 2026) and African Manager (8 August 2026) reporting the launch; the
+          filing says the NOFO process was announced on 10 August 2026. No grants.gov or embassy
+          page was read; the one-to-two-day difference is kept open and not used to change the
+          canonical event.
+        status: open
+    sources:
+      - phosco-asx-us-govt-1-5m-2026-10-30
+      - phosco-asx-dfc-funding-2026-12-18
+      - phosco-asx-gasaat-scoping-2026-11-09
+      - lapresse-phosco-cotation-2026-12-17
+      - lapresse-phosco-dfc-2026-12-18
+      - webdo-phosco-dfc-2026-12-18
+      - terafinances-phosco-scoping-2026-11-09
+  - id: ev-aouina-land-title-forgery-network-2026-12-16
+    date: "2026-12-16"
+    title_en: Judicial police's economic and financial research unit dismantles an El Aouina land-title
+      forgery network; investigating judge issues six detention warrants against 14 accused
+    title_fr: La sous-direction des recherches économiques et financières de la police judiciaire
+      démantèle un réseau de falsification de titres fonciers à El Aouina ; le juge d'instruction
+      émet six mandats de dépôt contre 14 mis en cause
+    title_ar: الإدارة الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية تفكك شبكة لتدليس عقود
+      ملكية عقارات بالعوينة وقاضي التحقيق يصدر ست بطاقات إيداع بالسجن في حق 14 متهما
+    category: legal
+    subcategory: land-title-forgery
+    location:
+      - gov-tunis
+    actors: []
+    institutions:
+      - national-security
+      - judiciary
+    causes: []
+    consequences: []
+    summary: >-
+      On Wednesday 16 December 2026 the Direction générale de la sûreté nationale (DGSN), in a
+      communiqué relayed by Mosaique FM and other outlets, announced that agents of the
+      sous-direction des recherches économiques et financières of the judicial police (الإدارة
+      الفرعية للأبحاث الاقتصادية والمالية بإدارة الشرطة العدلية) had dismantled a network
+      specialising in the falsification of real-estate property titles, headed by a lawyer, under an
+      investigation authorised by the public prosecutor's office at the Tunis Court of First
+      Instance (النيابة العمومية بالمحكمة الابتدائية بتونس). According to the communiqué as relayed,
+      the lawyer allegedly drew up a gratuitous transfer deed (acte de cession à titre gratuit; كتب
+      تنازل دون مقابل) for a 1.2-hectare plot behind the military barracks at El Aouina,
+      transferring ownership to another person without the owner's knowledge and with no link
+      between the owner and the beneficiary. The beneficiary allegedly sold parcels for about TND 2
+      million and, before his death, ceded a total of 2,700 m² to another person currently held in
+      the case, who in turn allegedly sold parcels worth TND 720,000. The investigations also
+      pointed to links between those involved and a network of contacts including individuals
+      suspected of belonging to the land-registry administration (administration de la propriété
+      foncière; إدارة الملكية العقارية), municipalities and lawyers, allegedly used to access land
+      titles of vacant successions and foreign-owned property to facilitate appropriation and
+      resale.
+
+      The judicial follow-up is reported by Mosaique FM and repeated by Webmanagercenter and
+      Tuniscope. On 7 December 2026 the public prosecutor's office at the Tunis Court of First
+      Instance ordered the garde à vue of three people for ten days: the lawyer, a municipal
+      employee and the beneficiary of the forged deed; judicial orders also froze the beneficiary's
+      financial assets and suspended any transfer of ownership on the land title concerned. On
+      receipt of the procès-verbal on Wednesday 16 December 2026, the prosecutor ordered an
+      information judiciaire against 14 accused - three detained, five on the run and six in a state
+      of appearance (comparution) - for forming an entente to harm persons and property,
+      falsification and use of forged documents, corruption and bribery of a public official, and
+      money laundering by a network exploiting the specifics of its professional and social
+      activity. After questioning, the investigating judge issued six detention warrants that
+      evening against the lawyer, the municipal employee, the beneficiary of the forged deed and
+      three other suspects. Directinfo, African Manager and Hakaek Online report the 14 accused and
+      six warrants (African Manager only the DGSN communiqué section without the judicial stage);
+      Hakaek Online alone describes the lawyer as struck off the roll of lawyers (محامٍ مشطوب من
+      جدول المحاماة), and Nessma.net alone describes the third person placed in garde à vue on 7
+      December as the beneficiary of the second transfer. No source read names any suspect; the
+      lawyer is identified only by profession. The charges are reported and not adjudicated, and
+      Hakaek Online and Nessma.net recall the presumption of innocence.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: Direction générale de la sûreté nationale (DGSN) communiqué of 16 December 2026, as
+      quoted and relayed by Mosaique FM French (16 December 2026, 21:51), which explicitly names the
+      communiqué, and by Mosaique FM Arabic (16 December 2026, 20:15), Webmanagercenter (16 December
+      2026), Directinfo (16 December 2026), African Manager (18 December 2026) and Hakaek Online (17
+      December 2026), for the dismantled network, the economic and financial research unit, the
+      Tunis Court of First Instance prosecutor's authorisation, the 1.2-hectare plot behind the El
+      Aouina military barracks, the gratuitous transfer deed, the sales of about TND 2 million and
+      TND 720,000, the 2,700 m² transfer, the beneficiary's death and the suspected ties to the
+      land-registry administration, municipalities and lawyers; Mosaique FM (16 December 2026) for
+      the 7 December 2026 garde à vue of three people, the asset freeze and suspension of ownership
+      transfer, the 16 December 2026 information judiciaire against 14 people (three detained, five
+      on the run, six in state of appearance), the charge list and the six detention warrants, with
+      Webmanagercenter and Tuniscope repeating those details and Webmanagercenter crediting
+      Mosaique; Hakaek Online (17 December 2026) for the struck-off lawyer description; Nessma.net
+      (17 December 2026) for the "beneficiary of the second transfer" wording.
+    reasoning: "Graded B, not A, because the DGSN communiqué itself was not read directly: no
+      interieur.gov.tn page or DGSN Facebook post carrying the text was retrieved, and no TAP
+      dispatch, prosecutor's communiqué, case number, information-judiciaire record or detention
+      warrant was found. The text is relayed consistently by several outlets and by Mosaique FM,
+      which names the DGSN communiqué, so the official institutional account supports grade B. It is
+      not A because the outlets share one origin: Webmanagercenter explicitly credits Mosaique FM
+      for the detention-warrant paragraph and reproduces its text, Directinfo and African Manager
+      reproduce the DGSN communiqué without independent judicial detail, and Hakaek Online,
+      Nessma.net and Tuniscope appear to rewrite the same material; these are not independent
+      witnesses. The judicial-stage facts (7 December custody, 16 December information judiciaire
+      against 14, six warrants) are carried by Mosaique FM and repeated with minor wording
+      differences, so they are reported and carry needs-primary-source. The record is an event,
+      category legal with subcategory land-title-forgery, the same shape as the 16 December 2026
+      Sousse Nord money-laundering network event in the 17 December daily outbox. Date 2026-12-16 is
+      the day the prosecutor received the procès-verbal, opened the information judiciaire and the
+      investigating judge issued the six warrants; the 7 December 2026 garde à vue is an earlier
+      stage kept in the summary, and African Manager's 18 December publication is a later relay. The
+      actor list is empty because no suspect is named in any source read. national-security (the
+      parent DGSN; the sous-direction des recherches économiques et financières has no canonical id)
+      and judiciary (the Tunis Court of First Instance and its prosecutor and investigating judge
+      have no separate id) exist in canonical data; gov-tunis exists and covers El Aouina; no
+      canonical place id exists for El Aouina or the military barracks. No canonical event records
+      this network or a land-title forgery investigation at the Tunis Court of First Instance:
+      ev-chiboub-land-verdict-2026-12-15 is a separate corruption verdict of 15 December 2026 over
+      agricultural-land classification, and ev-moez-joudi-bte-deposit-warrants-2026-12-01 is a
+      separate bank corruption case investigated by the National Guard financial-crimes brigade at
+      El Aouina. The land-registry agency ONPF is a different body from the \"administration de la
+      propriété foncière\" named in the report and is not cited."
+    falsifiable_by: The official DGSN communiqué (Interior Ministry site or DGSN official page), a TAP
+      dispatch, the prosecutor's communiqué, the information judiciaire record or case number, the
+      six detention warrants or a court record would confirm or correct the unit, the dates (7 and
+      16 December 2026), the number and status of the 14 accused, the six warrants, the areas (1.2
+      hectares; 2,700 m²), the amounts (about TND 2 million; TND 720,000), the charges, the location
+      behind the El Aouina military barracks and the lawyer's bar status. Evidence that the
+      operation or information judiciaire was opened on another date, that the number of accused or
+      warrants differs, that the plot area or the sale amounts are different, that the lawyer is not
+      struck off the roll, that the 7 December custody concerned a different beneficiary, or that
+      the case is the same proceeding as a canonical land case would correct or falsify the record.
+      Any court outcome acquitting or convicting the accused would update the reported charges and
+      presumption of innocence.
+    disputes:
+      - claim: The detained lawyer heading the network is struck off the roll of lawyers (محامٍ مشطوب من
+          جدول المحاماة).
+        held_by: Hakaek Online (17 December 2026), in its headline and body, says the six detention warrants
+          covered a lawyer struck off the bar roll, a municipal employee and four other accused;
+          Mosaique FM (16 December 2026), Webmanagercenter (16 December 2026), Directinfo (16
+          December 2026), African Manager (18 December 2026), Nessma.net (17 December 2026) and
+          Tuniscope (17 December 2026) call him a lawyer (avocat / محام) without stating his bar
+          status. No source read names him.
+        source: hakaek-titres-fonciers-aouina-2026-12-17
+        assessment: Open. Single-outlet detail not corroborated by the DGSN communiqué relay or any other
+          outlet read; no bar-association record was retrieved. The record does not adopt the
+          struck-off status and describes him only as a lawyer, as reported.
+        status: open
+      - claim: On 7 December 2026 the public prosecutor ordered ten-day garde à vue for the lawyer, a
+          municipal employee and the beneficiary of the forged deed.
+        held_by: Mosaique FM Arabic and French (16 December 2026), Webmanagercenter (16 December 2026) and
+          Tuniscope (17 December 2026) name the third person as the beneficiary of the forged
+          contract/deed (المنتفع من العقد المدلس; le bénéficiaire de l'acte falsifié); Nessma.net
+          (17 December 2026) names the beneficiary of the second transfer (المنتفع من التنازل
+          الثاني).
+        source: nessma-titres-fonciers-aouina-2026-12-17
+        assessment: Open. Both versions agree the lawyer and a municipal employee were among the three
+          placed in garde à vue on 7 December 2026; they differ on which beneficiary is meant. The
+          DGSN relay as carried by Mosaique FM and the Webmanagercenter copy say the beneficiary of
+          the forged deed/contract, while Nessma's "second transfer" wording is isolated. No
+          prosecutor's record or custody order was retrieved.
+        status: open
+    sources:
+      - mosaiquefm-fr-titres-fonciers-aouina-2026-12-16
+      - mosaiquefm-ar-titres-fonciers-aouina-2026-12-16
+      - webmanagercenter-titres-fonciers-aouina-2026-12-16
+      - directinfo-titres-fonciers-aouina-2026-12-16
+      - africanmanager-titres-fonciers-aouina-2026-12-18
+      - hakaek-titres-fonciers-aouina-2026-12-17
+      - nessma-titres-fonciers-aouina-2026-12-17
+      - tuniscope-titres-fonciers-aouina-2026-12-17
+flags:
+  - kind: flag
+    id: ev-spot-motion-2026-12-07
+    note: "FOLLOW-UP, single outlet. The canonical record says the announced actions had not taken place
+      by the 8 December cutoff. African Manager (18 December 2026), relaying Aymen Khelifi on
+      Acharaa Ettounsi the same day, says the red armband protest took place in pharmacies on 15, 16
+      and 17 December 2026 and announces further steps: pharmacy signs switched off for one hour
+      over three days from January 2027, then a rally in front of the Health Ministry and a march to
+      the Social Affairs Ministry. Khelifi is called secretary-general in this article while the 7
+      December record names Mohamed Salah Keddachi secretary-general and Khelifi deputy
+      secretary-general. No union communique for the new calendar was retrieved, so the January
+      dates are an announced intention; check the union's own statement before editing the record."
+    sources:
+      - am-khelifi-pharmacies-cnam-2026-12-18
+notes:
+  - "Window and state file. 46 feed items dated after 2026-12-17T13:44:28Z (the newest item of the
+    2026-12-17 sweep, merged on main as PR #228 / 841c5ce and deployed) through
+    2026-12-18T13:53:05Z, the newest item after npm run feed in full mode (exit 0; pass 1 skipped
+    Kapitalis and Al Jazeera on robots.txt connect timeouts, pass 2 got Kapitalis 12 in window and
+    Al Jazeera 0 new): African Manager 30, Kapitalis 12, Al Jazeera 2, France 24 1, Nawaat 1. The
+    window was frozen to the run's window.tsv and window.json before the first data run, because npm
+    run data reloads feed/feed.json from origin/feed. The inherited .opencode/state/last-run.json
+    was the stale 2026-12-02 file again; it is rewritten at the end of the run with the 46 window
+    ids."
+  - "Previous run. The 2026-12-17 sweep is merged on main at 841c5ce (merge of PR #228; batch commit
+    3768c0b) and deployed; its 11 events and 71 sources are canonical and not repeated. The previous
+    candidate file was read before folding. At sweep time origin/main was 344 events, 3,508 sources
+    cited (3,684 defined, 176 backing no claim) and cutoff 2026-12-17."
+  - "Research fan-out. Four research children in one wave, role research, isolation shared, model
+    opencode-go/deepseek-v4.1-flash variant max, one narrow topic each: ep-resolution, phosco,
+    land-titles and gap. Each read the dt-research brief and wrote only its own
+    data/contrib/research-<slug>.yaml. The gap child wrote zero records (its official-site
+    findings are in the notes below and in research-gap.yaml); the other three returned four
+    events with 31 sources, all folded below. Their research files remain uncommitted outbox
+    material."
+  - "European Parliament resolution. ev-eu-resolution-tunisia-press-freedom-2026-12-17
+    (political/parliamentary-resolution, 17 December 2026, A, documented, 9 sources including one
+    disputed source): European Parliament resolution P10_TA(2026)0443 (procedure 2026/3030(RSP)) on
+    the crackdown on press freedom and freedom of expression in Tunisia, adopted in plenary by 461
+    votes for, 17 against and 97 abstentions; calls for the release of Zied El Heni, Mourad Zeghidi,
+    Borhen Bsaies, Mohamed Yousfi and Saadia Mosbah, dropping charges against them, Sonia Dahmani
+    and Sihem Bensedrine and overturning convictions against journalists and critics including Kamel
+    Jendoubi, Noureddine Ben Ticha and Riadh Chaibi (the last three added by an oral amendment);
+    calls for repeal of Decree-Law 2022-54 and article 86 of the Telecommunications Code, an end to
+    judicial harassment, and human rights at the centre of the EU-Tunisia Association Agreement. Not
+    a binding act and no sanctions; RSF and CPJ welcomed it. Eunews's 15 December date is a rejected
+    dispute."
+  - "PhosCo Gasaat phosphate. Two A events (economic/mining-energy, 14 sources):
+    ev-phosco-dfc-gasaat-funding-2026-12-18 records PhosCo Ltd (ASX: PHO) announcing on 18 December
+    2026 a Project Development Funding Agreement with the US International Development Finance
+    Corporation for up to USD 5 million in reimbursable project development funding for the Gasaat
+    phosphate project (PFS, BFS and technical work), following the 17 December ASX trading halt
+    pending a material strategic funding agreement. The Gasaat permit is held by Himilco Resources
+    Pty Ltd Tunisian Branch under JORT 26 of 6 March 2025 (Kasserine, Kef and Siliana; 11,200 ha;
+    35.07 MDT minimum works); the November 2026 scoping study carries a +/-35% caveat and no
+    exploitation right is granted. The facility is repayable, not a grant or equity: DFC can seek
+    cash or discounted PhosCo shares on a Financing Event within five years.
+    ev-phosco-crossboundary-grant-2026-10-30 records the earlier USD 1.5 million US State Department
+    grant to CrossBoundary to mobilise investment for Gasaat, a backfill disclosed in the window;
+    editors may hold it for a later pass. The US embassy's 'first foreign private company' licence
+    claim is attributed and absent from the JORT and ASX texts."
+  - "El Aouina land-title forgery network. ev-aouina-land-title-forgery-network-2026-12-16
+    (legal/land-title-forgery, 16 December 2026, B, reported, needs-primary-source, 8 sources): DGSN
+    communique relayed by Mosaique FM and other outlets reports the judicial police's economic and
+    financial research unit dismantled a lawyer-led network forging property titles, including a
+    gratuitous transfer deed for a 1.2-hectare plot behind the El Aouina military barracks; parcels
+    sold for about TND 2 million and parcels worth TND 720,000; links to the land-registry
+    administration, municipalities and lawyers. On 7 December three people were placed in garde a
+    vue; on 16 December the prosecutor opened an information judiciaire against 14 accused (three
+    detained, five on the run, six in state of appearance) and the investigating judge issued six
+    detention warrants. No suspect is named; the DGSN communique itself was not retrieved. Hakaek
+    Online alone says the lawyer is struck off the bar roll; a mosaiquenews.com Blogspot 'billions'
+    headline is unsupported and not cited."
+  - "Official gap scan (research-gap.yaml, zero records). JORT issue 120 had not been published
+    at 14:26 UTC (15:26 Tunis) on Friday 18 December 2026: index.jort.tn generated at 14:26:20Z
+    lists 119 Arabic and 119 French 2026 issues, iort.tn latest is issue 119 of 15 December, PIST
+    Jo1202026.pdf paths return 404 and jort.tn returns the Cloudflare challenge. No presidency,
+    Prime Ministry, ARP, BCT or ministry decree, appointment, decision or communique dated 17-18
+    December was found; ISIE latest items are 16 December (Sidi Boubaker 1 recall vote remains 17
+    January 2027; new Masrata local by-election call for 28 March 2027). EU Council Coreper I did
+    not adopt IAA or car CO2 negotiating mandates on 17 or 18 December: ST 17193/3/26 REV 3 added a
+    Friday 18 December continuation, Huerriyet Daily News reported the 18 December talks were called
+    off and the item is not on the 21 December provisional agenda. No trilogue can start while the
+    Council has no mandate."
+  - "Pharmacy union follow-up (flag, single outlet). African Manager 18 December relays Aymen
+    Khelifi (the article calls him secretary-general; the canonical 7 December record names Mohamed
+    Salah Keddachi secretary-general and Khelifi deputy secretary-general) saying the red armband
+    protest took place 15-17 December and announcing new actions: pharmacy signs switched off one
+    hour over three days from January, then a rally at the Health Ministry and a march to the Social
+    Affairs Ministry. He cites CNAM payment delays up to six months and municipal advertising-sign
+    taxes. The flag asks editors to update ev-spot-motion-2026-12-07 once the union publishes its
+    own calendar; no union communique was found."
+  - "Diplomacy and infrastructure notes. Tunisia-Jordan foreign ministers call on Thursday 17
+    December 2026 (Nafti to Safadi), readout via the official TunisieDiplo page and TAP, routine.
+    Monastir Habib Bourguiba airport runway renovation announced by TAV Tunisie on 17 December:
+    runway closed 1-15 February 2027, flights transferred to Enfidha-Hamammet, works 21 MDT; La
+    Presse gives the total programme as 32 MDT and three phases from 24 December, while African
+    Manager and Tunisie Tribune give 40 MDT; no TAV/OACA institution record and no ministry text,
+    note only. Second edition of the Journee de la diplomatie pour les dattes et l'huile d'olive at
+    the Diplomatic Academy on 18 December with Nafti, Ben Cheikh and Samir Obeid; SPA and La Presse
+    confirm the figures quoted (2.1 million ha of olive groves, 303,000 t average production,
+    413,000 t olive oil exports up 47.4% in volume and 39% in value in 2025-26), a promotion
+    ceremony, note only. Olive oil price crisis pieces and the 100,000 t packaged-by-2030 target are
+    sector statements with no new instrument."
+  - "Local and sector notes. Moknine industrial wastewater treatment plant 98% complete, ONAS, about
+    64 MDT, land dispute resolved at the Monastir governorate. ATCT pan-Canadian recruitment mission
+    for early-childhood staff (applications to 31 January 2027; interviews Tunis 15-16 April 2027;
+    entries 2028-2029). OECT-TARAT partnership convention on accounting and finance research and
+    training. Menzel Temime about 30 butchers protest the municipal abattoir's year-long closure.
+    Korba red-meat promotion days (22 butchers, 20% price cut). Manouba agricultural census at 10%.
+    Chinese medical mission at Sidi Bouzid hospital. First national e-tourism forum in Tunis
+    (Tourism Minister Sofiene Tekaya, ONTT director-general Mohamed Mehdi Haloui). Three dealers
+    arrested in Monastir (Kapitalis 17 December). Mauvais temps: CTN advances the Tanit departure.
+    Gabes new bus station in service repeats a 17 December note."
+  - "Culture, world and dropped items. Serge Moati homage at the French embassy, scientific book
+    fair at the Cite des sciences, new date for Couscousland at the JCC, Tunisia-Italy cinema
+    cooperation, Bayt al-Hikma history piece, INM weather, Kebili desert festivals and the L'eau en
+    plein desert feature: notes or dropped. US Congress Epstein files, Liberman West Bank outposts,
+    Israel-Syria, Iran-USA, Trump/Rubio/Vance, UK Lords reform, France LFI, Italy Vannacci, Morocco
+    BAD, Algeria retail, oil prices and all sport/weather/opinion items dropped."
+  - March anniversary coverage, no change. Nawaat (17 December, photo report), Al Jazeera (17
+    December, 'We want life') and France 24 (17 December, video) cover the same 17 December Tunis
+    march already recorded in canonical ev-revolution-day-march-tunis-2026-12-17; the 09:00
+    gathering in front of the UGTT headquarters at Place Mohamed Ali Hammami, the route toward
+    Avenue Habib Bourguiba and the 5,000 estimate match. Al Jazeera adds that at least 15 political
+    parties backed the call and quotes Zied Dabbar and others; France 24 says thousands. No
+    contradiction and no new record; the Sidi Bouzid march remains the separate canonical C event.
+  - Outbox gate and validation. The daily file has 37 candidates (32 sources, 4 events and 1 flag),
+    plus its notes; a direct schema and reference check with EventSchema and SourceSchema finds 0
+    errors, every cited id resolves and no event or source id collides with canonical data. The
+    verification worklist is a worklist of 149 flags, not candidates; the contradiction worklist has
+    1,657 overlapping-tenure candidates; the outbox gate reports both as rejected by design.

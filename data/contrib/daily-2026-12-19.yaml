@@ -1,0 +1,2510 @@
+# daily-2026-12-19: daily dataset sweep (full mode), consolidated outbox
+#
+# Window swept: 2026-12-18T13:53:05Z (the newest feed item of the 2026-12-18
+#   run, the 18 December sweep, at gate 1 and unmerged) to 2026-12-19T12:30:32Z (the
+#   newest item after this run's npm run feed in full mode). 37 items were
+#   screened: African Manager 25, Kapitalis 12. The window was frozen to the
+#   run's window.tsv and window.json before the first data run, because npm
+#   run data reloads feed/feed.json from origin/feed.
+# Sources used: npm run feed in full mode at 2026-12-19 15:01 local (14:01
+#   UTC), pass 1 exit 0, 1200 items loaded from origin/feed@617828e, +28 new
+#   (African Manager 17, Kapitalis 6, Inkyfada 5, Nawaat 0), no outlet skipped.
+# Previous run: the 2026-12-18 sweep is at gate 1 in the 18 December sweep (4 events,
+#   1 flag, 13 notes) and is not merged; its candidate file was read before
+#   folding and its events are not repeated here. The 2026-12-17 sweep is
+#   merged on main at 841c5ce (PR #228) and deployed. At sweep time
+#   origin/main was 344 events, 3,508 sources cited (3,684 defined, 176
+#   backing no claim) and cutoff 2026-12-17.
+# Research fanned out to four children in one wave with the dt-research brief,
+#   one narrow topic each: belloumi, block-trades, saied-olive and gap.
+# Cutoff: the sweep read through 2026-12-19. The latest proposed event dates
+#   are 2026-12-18; if the 18 December sweep has already merged, time.cutoff is 2026-12-18 and
+#   needs no further move for this batch. If the 18 December sweep is not merged, a merge pass
+#   for this batch would advance time.cutoff from 2026-12-17 to 2026-12-18
+#   with the pinned defaults in scripts/parameters.ts and
+#   scripts/test-parameters.ts.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: kapitalis-belloumi-appel-2026-12-18
+    title: "Affaire Belloumi et Boughdiri | Verdict de la Cour d'appel"
+    publisher: Kapitalis
+    date: "2026-12-18"
+    url: https://kapitalis.com/tunisie/2026/12/18/affaire-hamza-belloumi-et-insaf-boughdiri-verdict-de-la-cour-dappel/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre correctionnelle de la Cour d'appel de Tunis a rendu son
+      verdict, ce vendredi 18 décembre 2026, dans l'affaire visant les
+      journalistes Hamza Belloumi et Insaf Boughdiri. C'est ce qu'annonce
+      Hamza Belloumi lui même ce soir sur sa page Facebook, en précisant que la
+      Cour d'appel a décidé d'annuler le jugement d'un an ferme, rendu
+      intialement par défaut. Cette décision met un point final à ce chapitre
+      judiciaire engagé à la suite d'une plainte déposée par l'ancien président
+      de la République par intérim, Moncef Marzouki.
+    note: >-
+      Seed, signed Y. N., dated 18 December 2026 (search index timestamp
+      2026-12-18T19:15:38Z; page shows 18 December, updated 19 December), read
+      in full. Very brief. Attributes the verdict solely to Belloumi's own
+      Facebook page that evening; does not name the first-instance outcome, the
+      fine amount, the chamber number or the case number. Says the one-year
+      firm sentence rendered by default was annulled and the case closed.
+
+  - id: businessnews-belloumi-appel-2026-12-18
+    title: "Affaire Moncef Marzouki : Hamza Belloumi et Insaf Boughdiri blanchis en appel"
+    publisher: Business News
+    date: "2026-12-18"
+    url: https://businessnews.com.tn/2026/12/18/affaire-moncef-marzouki-hamza-belloumi-et-insaf-boughdiri-blanchis-en-appel/1434501/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre correctionnelle près la Cour d'appel de Tunis a confirmé, ce
+      vendredi 18 décembre 2026, le non-lieu prononcé en première instance en
+      faveur du journaliste et animateur Hamza Belloumi et de la journaliste
+      Insaf Boughdiri, ancienne rédactrice en chef de son émission politique
+      « Al Youm Ethamen », diffusée sur la chaîne Al Hiwar Ettounsi. La
+      juridiction a ainsi annulé le jugement rendu par défaut qui avait
+      condamné les deux journalistes à un an de prison chacun, assorti d'une
+      amende de 7.000 dinars. ... Après plusieurs années de procédure, le
+      Tribunal de première instance de Tunis avait prononcé un non-lieu en
+      faveur des deux journalistes. Le ministère public avait toutefois
+      interjeté appel de cette décision ... La Cour d'appel avait ensuite rendu,
+      en leur absence, un jugement les condamnant à un an de prison chacun,
+      assorti d'une amende de 7.000 dinars. Les deux journalistes avaient alors
+      formé opposition à cette décision afin d'obtenir le réexamen de leur
+      affaire.
+    note: >-
+      By Nadya Jennene, published 18 December 2026 at 12:41 Tunis time (11:41
+      UTC), read in full. The fullest same-morning account: appellate chamber,
+      confirmation of the first-instance non-lieu, annulment of the default
+      judgment (one year each, 7,000-dinar fine), May 2015 broadcast on Al
+      Hiwar Ettounsi, first-instance non-lieu, public prosecutor's appeal,
+      default appeal conviction and the journalists' opposition. Published
+      about eight hours before Kapitalis's evening Facebook-based item, so it
+      is not derived from it.
+
+  - id: tunisienumerique-belloumi-appel-2026-12-18
+    title: "Affaire Moncef Marzouki : Hamza Belloumi et Insaf Boughdiri relaxés en appel"
+    publisher: Tunisie Numérique
+    date: "2026-12-18"
+    url: https://www.tunisienumerique.com/affaire-moncef-marzouki-hamza-belloumi-et-insaf-boughdiri-relaxes-en-appel/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre correctionnelle de la cour d'appel de Tunis a confirmé le
+      jugement de première instance prononçant la relaxe du journaliste Hamza
+      Belloumi et de la journaliste Insaf Boughdiri, annulant ainsi leur
+      condamnation par défaut à un an de prison chacun, assortie d'une amende
+      de 7 000 dinars. ... La chambre correctionnelle du tribunal de première
+      instance de Tunis avait initialement prononcé la relaxe des deux
+      journalistes. Le ministère public avait toutefois interjeté appel de ce
+      jugement, portant le dossier devant la chambre correctionnelle de la cour
+      d'appel de Tunis. Cette dernière avait alors infirmé, par défaut, le
+      jugement de première instance et condamné chacun des deux journalistes à
+      un an de prison et à une amende de 7 000 dinars.
+    note: >-
+      By Yassine Atoui, datePublished 2026-12-18T10:08:22Z, read in full. Same
+      author and text family as the Arabic and English sister editions of
+      Tunisie Numérique, so the three language editions count as one origin,
+      not three independent witnesses. Gives 7,000 dinars, first-instance
+      relaxe, prosecutor's appeal, default conviction and annulment.
+
+  - id: tunisienumerique-ar-belloumi-appel-2026-12-18
+    title: "قضية المنصف المرزوقي: عدم سماع الدعوى في حق حمزة البلومي وإنصاف البوغديري"
+    publisher: Tunisie Numérique (Arabic)
+    date: "2026-12-18"
+    url: https://ar.tunisienumerique.com/%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%B2%D9%88%D9%82%D9%8A-%D8%B9%D8%AF%D9%85-%D8%B3%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D9%89-%D9%81/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجناحية لدى محكمة الاستئناف بتونس بإقرار الحكم الابتدائي
+      القاضي بعدم سماع الدعوى في حق الإعلامي حمزة البلومي والصحفية إنصاف
+      البوغديري، ونقض الحكم الغيابي القاضي بسجن كل واحد منهما لمدة عام مع خطية
+      مالية قدرها 7 آلاف دينار. ... وكانت الدائرة الجناحية بالمحكمة الابتدائية
+      بتونس قد قضت في مرحلة أولى بعدم سماع الدعوى في حق البلومي والبوغديري.
+      وتولت النيابة العمومية استئناف الحكم الابتدائي ... التي قضت غيابياً بنقض
+      الحكم الابتدائي وإدانة الإعلاميين وسجن كل واحد منهما لمدة عام مع خطية
+      مالية قدرها 7 آلاف دينار.
+    note: >-
+      By Yassine Atoui, 18 December 2026 (search index 10:16 UTC); read through
+      the search-index rendering. Same author and origin as the French edition;
+      explicitly gives 7,000 dinars each.
+
+  - id: realites-belloumi-appel-2026-12-18
+    title: "Non-lieu pour Hamza Belloumi et Insaf Boughdiri"
+    publisher: Réalités Magazine
+    date: "2026-12-18"
+    url: https://realites.com.tn/fr/non-lieu-pour-hamza-belloumi-et-insaf-boughdiri/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre correctionnelle de la Cour d'appel de Tunis a annulé, ce
+      vendredi 18 décembre, le jugement par défaut rendu à l'encontre de
+      l'animateur Hamza Belloumi et la journaliste Insaf Boughdiri, confirmant
+      ainsi le non-lieu prononcé en première instance. Cette décision met un
+      terme à une longue procédure judiciaire engagée à la suite d'une plainte
+      déposée par l'ancien président de la République, Moncef Marzouki. ...
+      Si le tribunal de première instance avait initialement prononcé un
+      non-lieu, l'appel interjeté par le ministère public avait conduit la Cour
+      d'appel à condamner par défaut les deux journalistes, à l'été 2026, à un
+      an de prison ferme et à une amende de 7 000 dinars chacun. C'est à
+      l'issue de l'opposition formée par la défense en juillet dernier que la
+      cour a finalement réexaminé le dossier et confirmé définitivement leur
+      acquittement.
+    note: >-
+      By WKB, 18 December 2026 (search index 19:22 UTC), read in full.
+      Separately worded French account. Gives the May 2015 broadcast, Belloumi
+      as presenter and Boughdiri as editor-in-chief, 7,000 dinars each, the
+      summer 2026 default conviction, the July opposition and the final
+      acquittal.
+
+  - id: alchourouk-belloumi-appel-2026-12-18
+    title: "عدم سماع الدعوى في حق الاعلامي حمزة البلومي"
+    publisher: Al-Chourouk (جريدة الشروق التونسية)
+    date: "2026-12-18"
+    url: https://www.alchourouk.com/article/%D8%B9%D8%AF%D9%85-%D8%B3%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D9%89-%D9%81%D9%8A-%D8%AD%D9%82-%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D8%AD%D9%85%D8%B2%D8%A9-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D9%85%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجناحية لدى محكمة الاستئناف بتونس باقرار الحكم الابتدائي
+      القاضي بعدم سماع الدعوى في حق الاعلامي حمزة البلومي ونقض الحكم الغيابي
+      القاضي بسجنه مدة عام واحد مع الخطية المالية، وكانت الدائرة الجناحية
+      بالمحكمة الابتدائية بتونس قضت بعدم سماع الدعوى في حق حمزة البلومي
+      والصحفية إنصاف البوغديري على خلفية شكاية كان تقدم بها ضدهما الرئيس السابق
+      المنصف المرزوقي، وتولت النيابة العمومية استئناف الحكم الابتدائي ... حيث
+      قضت غيابيا بنقض الحكم الابتدائي والقضاء مجددا بادانة البلومي والبوغديري
+      وسجن كل واحد منهما مدة عام واحد مع خطية مالية في حدود 7000 دينار، ليتولى
+      حمزة البلومي وانصاف البوغديري الاعتراض على الحكم الغيابي، ومثل الاعلاميان
+      امام هيئة الدائرة الجناحية لدى محكمة الاستئناف بتونس واثر المفاوضة قضت
+      بنقض الحكم الغيابي واقرار الحكم الابتدائي القاضي بعدم سماع الدعوى في
+      حقهما.
+    note: >-
+      Published 11:08 Tunis time on 18 December 2026, read in full. Headline
+      names only Belloumi but the body covers both journalists. The Arabic
+      wording is close to Babnet, Hakaek Online and Tunisie Numérique Arabic
+      (one common copy family, not four independent witnesses). Gives 7,000
+      dinars each, quashing of the default judgment and confirmation of the
+      first-instance non-suit for both.
+
+  - id: babnet-belloumi-appel-2026-12-18
+    title: "محكمة الاستئناف تقرّ عدم سماع الدعوى في حق حمزة البلومي وإنصاف البوغديري"
+    publisher: Babnet
+    date: "2026-12-18"
+    url: https://www.babnet.net/rttdetail-341748.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجناحية لدى محكمة الاستئناف بتونس بإقرار الحكم الابتدائي
+      القاضي بعدم سماع الدعوى في حق الإعلامي حمزة البلومي، ونقض الحكم الغيابي
+      القاضي بسجنه مدة عام واحد مع خطية مالية. وكانت الدائرة الجناحية
+      بالمحكمة الابتدائية بتونس قضت بعدم سماع الدعوى في حق حمزة البلومي
+      والصحفية إنصاف البوغديري ... وتولت النيابة العمومية استئناف الحكم
+      الابتدائي ... التي قضت غيابياً بنقض الحكم الابتدائي والقضاء مجدداً
+      بإدانة البلومي والبوغديري، وسجن كل واحد منهما مدة عام واحد مع خطية مالية
+      قدرها 7000 دينار. وتولى الإعلاميان الاعتراض على الحكم الغيابي، ومثلا
+      أمام هيئة الدائرة الجناحية بمحكمة الاستئناف بتونس، التي قضت إثر المفاوضة
+      بنقض الحكم الغيابي وإقرار الحكم الابتدائي القاضي بعدم سماع الدعوى في
+      حقهما.
+    note: >-
+      Published Friday 18 December 2026 at 10:24 Tunis time. Read through the
+      search-index rendering because the direct page returned mojibake. Text is
+      near-identical to Al-Chourouk's 11:08 item; names both journalists and
+      7,000 dinars; treated as the same copy family.
+
+  - id: hakaek-belloumi-appel-2026-12-18
+    title: "عدم سماع في حق حمزة البلومي وانصاف البوغديري"
+    publisher: Hakaek Online (حقائق أونلاين)
+    date: "2026-12-18"
+    url: https://hakaekonline.com/%d8%b9%d8%af%d9%85-%d8%b3%d9%85%d8%a7%d8%b9-%d9%81%d9%8a-%d8%ad%d9%82-%d8%ad%d9%85%d8%b2%d8%a9-%d8%a7%d9%84%d8%a8%d9%84%d9%88%d9%85%d9%8a-%d9%88%d8%a7%d9%86%d8%b5%d8%a7%d9%81-%d8%a7%d9%84%d9%8a%d9%88%d8%ba%d8%af%d9%8a%d8%b1%d9%8a/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت الدائرة الجناحية بمحكمة الاستئناف بتونس، اليوم الجمعة 18 ديسمبر 2026،
+      بإقرار الحكم الابتدائي القاضي بعدم سماع الدعوى في حق الإعلامي حمزة البلومي
+      والصحفية إنصاف البوغديري، مع نقض الحكم الغيابي السابق الذي كان قد قضى
+      بسجنهما لمدة عام واحد، إلى جانب خطية مالية قدرها 7 آلاف دينار لكل منهما.
+      وتعود أطوار القضية إلى شكاية تقدم بها الرئيس الأسبق المنصف المرزوقي ضد
+      الإعلاميين المذكورين، حيث كانت المحكمة الابتدائية بتونس قد أصدرت في مرحلة
+      أولى حكماً بعدم سماع الدعوى. وبعد استئناف النيابة العمومية للحكم، أصدرت
+      محكمة الاستئناف حكماً غيابياً قضى بنقض الحكم الابتدائي، مع تسليط عقوبة
+      بالسجن لمدة سنة وخطية مالية على كل واحد منهما. ولاحقاً، تقدم حمزة البلومي
+      وإنصاف البوغديري باعتراض على الحكم الغيابي، ومثلا أمام هيئة الدائرة
+      الجناحية بمحكمة الاستئناف، التي قررت إثر المفاوضة نقض الحكم الغيابي
+      والإبقاء على الحكم الابتدائي القاضي بعدم سماع الدعوى في حقهما.
+    note: >-
+      Published 18 December 2026 (search index 10:41 UTC); read through the
+      search-index rendering because a direct fetch timed out. Adds the explicit
+      "each" to the 7,000-dinar fine. Wording otherwise close to Al-Chourouk
+      and Babnet; a relay of the same copy family, not an independent witness.
+
+  - id: tunisie-telegraph-belloumi-appel-2026-12-18
+    title: "قضية المنصف المرزوقي: نقض الحكم الغيابي بالسجن وإقرار عدم سماع الدعوى في حق البوغديري والبلومي"
+    publisher: Tunisie Telegraph
+    date: "2026-12-18"
+    url: https://tunisie-telegraph.com/2026/12/%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%B2%D9%88%D9%82%D9%8A-%D9%86%D9%82%D8%B6-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أقرت الدائرة الجناحية لدى محكمة الاستئناف بتونس، اليوم الجمعة 18 ديسمبر
+      2026، الحكم الابتدائي القاضي بعدم سماع الدعوى في حق الإعلامي حمزة البلومي
+      والصحفية إنصاف البوغديري، كما قضت بنقض الحكم الاستئنافي الغيابي السابق
+      الصادر ضدهما بالسجن والخطية المالية. ... بينما تشير معطيات مرافقة لقرار
+      اليوم إلى صدور حكم أولي عن الدائرة الجناحية بالمحكمة الابتدائية بتونس قضى
+      بعدم سماع الدعوى، كان البلومي قد أوضح في تصريحات سابقة خلال شهر جويلية
+      2026 أن حكما ابتدائيا غيابيا صدر سنة 2024 عن المحكمة الابتدائية بمنوبة
+      واقتصر على خطية مالية قبل أن تستأنفه النيابة العمومية. ... أصدرت في جوان
+      2026 حكما غيابيا قضى بنقض الحكم الابتدائي وإدانة كل من البلومي والبوغديري
+      بالسجن مدة عام واحد مع خطية مالية قدرها 7000 دينار لكل منهما. وفي 21
+      جويلية 2026، قبلت الدائرة الجناحية الصيفية بمحكمة الاستئناف بتونس
+      الاعتراض ... وصولا إلى جلسة 18 ديسمبر 2026 التي انتهت بنقض الحكم الغيابي
+      وإقرار عدم سماع الدعوى في حقهما.
+    note: >-
+      Published 18 December 2026 (search-index rendering; full text read through
+      the index). Explicitly flags the discrepancy over the first-instance
+      ruling: data accompanying the 18 December decision says a Tunis
+      first-instance criminal chamber ordered non-suit, while Belloumi said in
+      July 2026 that a 2024 in-absentia judgment of the Manouba first-instance
+      court imposed only a fine. Dates the default appeal judgment to June 2026
+      and the opposition hearing to 21 July 2026; gives 7,000 dinars each.
+
+  - id: espacemanager-belloumi-appel-2026-12-19
+    title: "Affaire Marzouki: Hamza Belloumi et Insaf Boughdiri définitivement blanchis"
+    publisher: Espacemanager
+    date: "2026-12-19"
+    url: https://espacemanager.com/affaire-marzouki-hamza-belloumi-et-insaf-boughdiri-definitivement-blanchis/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre correctionnelle de la Cour d'appel de Tunis a confirmé,
+      vendredi 18 décembre 2026, le non-lieu en faveur de l'animateur Hamza
+      Belloumi et de la journaliste Insaf Boughdiri, mettant ainsi fin aux
+      poursuites judiciaires engagées contre eux à la suite d'une plainte
+      déposée par l'ancien président de la République, Moncef Marzouki. La
+      juridiction a annulé le jugement rendu par défaut à l'encontre des deux
+      journalistes et confirmé la décision de non-lieu prononcée en première
+      instance. ... l'appel du ministère public avait abouti, à l'été 2026, à
+      une condamnation par défaut des deux journalistes à un an de prison ferme
+      et à une amende de 7 000 dinars chacun. À la suite de l'opposition
+      introduite par leur défense en juillet dernier, la Cour d'appel a procédé
+      à un nouvel examen du dossier et finalement confirmé le non-lieu.
+    note: >-
+      Published 19 December 2026 09:51 UTC (search index), read through the
+      search-index rendering; a direct fetch timed out. Corroborates the final
+      characterisation and 7,000 dinars each; published the next day and may
+      draw on the same 18 December court reporting.
+
+  - id: businessnews-belloumi-opposition-2026-07-21
+    title: "Affaire Marzouki : Hamza Belloumi et Insaf Boughdiri obtiennent un nouveau procès en appel"
+    publisher: Business News
+    date: "2026-07-21"
+    url: https://businessnews.com.tn/2026/07/21/affaire-marzouki-hamza-belloumi-et-insaf-boughdiri-obtiennent-un-nouveau-proces-en-appel/1411192/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La condamnation à un an de prison prononcée par défaut contre les
+      journalistes Hamza Belloumi et Insaf Boughdiri ne produira pas ses
+      effets. Réunie mardi 21 juillet 2026, la chambre correctionnelle estivale
+      de la Cour d'appel de Tunis a accepté l'opposition formée par les deux
+      journalistes, annulant ainsi le jugement rendu en leur absence et
+      ordonnant un nouvel examen de l'affaire. La juridiction a fixé une
+      nouvelle audience au 2 décembre 2026, date à laquelle le dossier sera
+      réexaminé sur le fond. ... Le 18 juillet dernier, le Syndicat national des
+      journalistes tunisiens (SNJT) avait dénoncé la condamnation en appel des
+      deux journalistes à un an de prison et 8.000 dinars d'amende ...
+    note: >-
+      By Sarra Hlaoui, published 21 July 2026 19:50 Tunis, read in full. Also
+      reports SNJT's 18 July statement with the 8,000-dinar fine. Confirms the
+      same case and that the default conviction ceased to be enforceable on 21
+      July 2026; links the 18 December ruling to the July 2026 default
+      sentence.
+
+  - id: mosaique-belloumi-opposition-2026-07-21
+    title: "Belloumi et Boughdiri devant la chambre correctionnelle, le 2 décembre"
+    publisher: Mosaique FM
+    date: "2026-07-21"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1524687/belloumi-et-boughdiri-devant-la-chambre-correctionnelle-le-2-decembre
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'animateur Hamza Belloumi et la journaliste Insaf Boughdiri ont comparu,
+      ce mardi 21 juillet 2026, devant la chambre correctionnelle d'été de la
+      Cour d'appel de Tunis afin de faire opposition au jugement les condamnant
+      à un an de prison et à une amende. La Cour a accepté leur opposition,
+      annulant ainsi le jugement et a renvoyé l'affaire devant la chambre
+      correctionnelle. Le procès a été fixé au 2 décembre 2026. Cette procédure
+      fait suite à une plainte déposée par l'ancien président Moncef Marzouki,
+      après la diffusion, dans l'émission « Le Huitième Jour », d'une séquence
+      vidéo le concernant.
+    note: >-
+      Published 21 July 2026 18:36, read through the search-index rendering.
+      The Arabic sister item of the same day (mosaiquefm.net/ar/.../1524685)
+      carries the same facts. Confirms the opposition was accepted, the default
+      judgment annulled, the case referred and the hearing set for 2 December
+      2026.
+
+  - id: directinfo-tap-belloumi-2026-07-18
+    title: "Affaire Hamza Belloumi et Insaf Boughdiri : la Cour d'appel examine l'opposition mardi prochain"
+    publisher: Directinfo (with TAP)
+    date: "2026-07-18"
+    url: https://directinfo.webmanagercenter.com/2026/07/18/affaire-hamza-belloumi-et-insaf-boughdiri-la-cour-dappel-examine-lopposition-mardi-prochain/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une audience est prévue mardi 21 juillet devant la Cour d'appel de Tunis
+      pour examiner l'opposition introduite par la défense du journaliste Hamza
+      Belloumi et de la rédactrice en chef de l'émission Le Huitième Jour (Al
+      Youm Athamen) sur la chaîne El Hiwar Ettounsi, Insaf Boughdiri, contre un
+      jugement rendu par défaut les condamnant à une peine d'un an de prison et
+      à une amende ... Dans une déclaration à l'agence TAP, le journaliste a
+      précisé avoir appris la semaine dernière qu'un tribunal de première
+      instance de la Manouba avait prononcé en 2024 un jugement par défaut les
+      condamnant à une amende dans une affaire intentée en 2015 par l'ancien
+      président de la République, Moncef Marzouki. Selon lui, le parquet a fait
+      appel de cette décision, conduisant la Cour d'appel à prononcer, en juin
+      2026, une peine d'un an d'emprisonnement assortie d'une amende à
+      l'encontre des deux prévenus.
+    note: >-
+      By "Di avec TAP", published 18 July 2026, read in full. Key account of
+      Belloumi's statement to TAP: 2024 Manouba first-instance default fine,
+      June 2026 appeal default sentence of one year plus a fine, no
+      notification, and the investigating judge's earlier view of the facts as
+      a professional error. Dates the appeal default judgment to June 2026
+      rather than 1 July 2026.
+
+  - id: businessnews-belloumi-condamnation-2026-07-17
+    title: "Affaire de la vidéo de Moncef Marzouki : Hamza Belloumi et Insaf Boughdiri condamnés à un an de prison"
+    publisher: Business News
+    date: "2026-07-17"
+    url: https://businessnews.com.tn/2026/07/17/affaire-de-la-video-de-moncef-marzouki-hamza-belloumi-et-insaf-boughdiri-condamnes-a-un-an-de-prison/1410583/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le journaliste Hamza Belloumi a annoncé, vendredi 17 juillet 2026, avoir
+      été condamné, aux côtés de la journaliste Insaf Boughdiri, ancienne
+      rédactrice en chef de l'émission politique Le Huitième Jour (Al Yawm
+      Athamen), dans le cadre d'une affaire remontant à douze ans. Selon le
+      journaliste, un jugement par défaut en première instance leur a infligé
+      une amende, tandis qu'un jugement par défaut en appel a prononcé à leur
+      encontre une peine d'un an de prison. Nous apprenons également que la
+      peine est assortie d'une amende de 8.000 dinars. ... Dans la même affaire,
+      Noureddine Ben Ticha et Chahrazed Akacha ont eux aussi été condamnés à un
+      an de prison et à une amende de 8.000 dinars.
+    note: >-
+      By Sarra Hlaoui, published 17 July 2026 18:14, updated 19:22; read
+      through the search-index rendering. First public disclosure of the
+      sentence. Gives 8,000 dinars (unlike the 7,000 in the December reports)
+      and says Noureddine Ben Ticha and Chahrazed Akacha were also sentenced in
+      the same case. Also reports a search warrant and Marzouki's Facebook
+      reaction.
+
+  - id: kapitalis-snjt-belloumi-2026-07-18
+    title: "Le SNJT solidaire avec Insaf Boughdiri et Hamza Belloumi"
+    publisher: Kapitalis
+    date: "2026-07-18"
+    url: https://kapitalis.com/tunisie/2026/07/18/le-snjt-solidaire-avec-insaf-boughdiri-et-hamza-belloumi/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Syndicat national des journalistes tunisiens (SNJT) a exprimé sa
+      totale solidarité avec les journalistes Hamza Belloumi et Insaf
+      Boughdiri, suite à leur condamnation par contumace à un an de prison
+      ferme. ... Moncef Marzouki avait intenté une action en justice en 2015
+      auprès du Tribunal de première instance de Manouba. Après des années de
+      procédures, ce tribunal avait d'abord rendu un jugement par contumace
+      condamnant cinq journalistes, dont Hamza Belloumi et Insaf Boughdiri, à
+      des amendes financières. ... un arrêt d'appel, rendu lui aussi par
+      contumace, alourdissant la peine à un an de prison ferme avec amende,
+      assorti d'un mandat de recherche à leur encontre.
+    note: >-
+      Signed Y. N., 18 July 2026, read in full. Reports the SNJT statement and
+      its account of a first-instance default fine against five journalists
+      and an appeal default sentence with search warrant; hearing set for 21
+      July. This is the main source of the discrepancy with the December
+      "first-instance non-lieu" account.
+
+  - id: afpc-belloumi-2026-11-27
+    title: "Tunis court grants two journalists a new hearing over a video they corrected a decade ago"
+    publisher: Association of Foreign Press Correspondents in the United States (AFPC-USA), PressFreedom.org
+    date: "2026-11-27"
+    url: https://pressfreedom.org/press-freedom-reports/tunisia-hamza-belloumi-insaf-boughdiri-marzouki-video
+    tier: 3
+    lang: en
+    excerpt: >-
+      More than a decade after a Tunisian television program aired a
+      manipulated clip of former President Moncef Marzouki, its presenter and
+      former editor learned that a court had sentenced each of them to a year
+      in prison. On July 21, 2026, Hamza Belloumi and Insaf Boughdiri appeared
+      before the Tunis Court of Appeal to contest the ruling, which it had
+      issued in their absence. The judges granted them a new hearing. As of
+      November 27, the next date publicly announced for the case was December
+      2. ... Marzouki filed a complaint in 2015 in Manouba, near Tunis. ...
+      The Committee to Protect Journalists reported that each also faced an
+      8,000-dinar fine. ... Business News reported that the court accepted the
+      journalists' formal objection, set aside the judgment issued in their
+      absence and ordered a fresh examination of the case.
+    note: >-
+      Press-freedom report dated 27 November 2026 (search index 03:58 UTC),
+      read in full. Independently synthesises the case from SNJT, Business
+      News, Mosaique FM, Tunisie Numérique, CPJ and a 2015 Tuniscope interview;
+      repeats the 8,000-dinar fine attributed to CPJ and the 2015 Manouba
+      filing. Not a witness to the 18 December ruling.
+
+  - id: marsad-ojdi-belloumi-2026-07-18
+    title: "Hamza Belloumi et Insaf Boughdiri condamnés à une peine de prison et à une amende"
+    publisher: Observatoire du journalisme et du droit à l'information (OJDI)
+    date: "2026-07-18"
+    url: https://marsad.sahafa.tn/fr/hamza-belloumi-et-insaf-boughdiri-condamnes-a-une-peine-de-prison-et-a-une-amende/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'animateur télévisé Hamza Belloumi et Insaf Boughediri, ancienne
+      rédactrice en chef de son émission politique « Al Youm Athamen » (« Le
+      Huitième Jour »), ont été condamnés par contumace dans une affaire
+      remontant à près de 12 ans et engagée par l'ancien président de la
+      République Moncef Marzouki. Selon une publication de Hamza Belloumi sur
+      sa page Facebook, un premier jugement rendu en première instance a
+      prononcé une amende financière, tandis qu'un jugement en appel l'a
+      condamné à une peine d'un an de prison assortie d'une amende.
+    note: >-
+      Dated 18 July 2026, read in full. Relays Belloumi's Facebook account:
+      first-instance fine, appeal one year plus a fine, opposition filed, no
+      defence in either phase. Consistent with the Manouba 2024 default-fine
+      account.
+
+  - id: bvmt-bull-8987-2026-12-16
+    title: "Bulletin Officiel N° 8987 - mercredi 16 décembre 2026 (Bourse de Tunis), page 15, Marché de blocs"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-16"
+    url: https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261216.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      MARCHE DE BLOCS - Code ISIN / Mnemo / Valeurs / Quantité / Cours / Volume:
+      TN0001600154 TJARI ATTIJARI BANK 1 270 937 83,500 106 123 239,500;
+      TN0003000452 AST ASTREE 51 326 83,500 4 285 721,000;
+      TN0003900107 UIB UIB 746 013 36,200 27 005 670,600;
+      TN0005700018 PGH POULINA GP HOLDING 232 688 25,500 5 933 544,000;
+      TN0007300015 ARTES ARTES 10 370 627 9,850 102 150 675,950.
+    note: >-
+      Official exchange bulletin PDF downloaded from tunis-stockexchange.com and
+      read with pdftotext on 19 December 2026. Page 15 is headed "mercredi 16
+      décembre 2026" and lists exactly these five block trades. It does not name
+      the seller, buyer or intermediary. The five lines sum to 12,671,591 shares
+      and TND 245,498,851.05 (the bulletin prints each line to three decimals).
+      It is the primary record of the block trades and prices but not of the
+      parties.
+
+  - id: bvmt-physionomie-2026-12-16
+    title: "Physionomie Boursière 2026 - Séance du 16/12/2026 (Bourse de Tunis)"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-16"
+    url: https://www.tunis-stockexchange.com/sites/default/files/pdf_export/2026/12/daily/fr/fr-physionomie-seance-2026-12-16.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Marché Principal : Marché de Blocs - 5 opérations, 12 671 591 titres,
+      245 498 851 TND, soit 96,94 % des capitaux échangés sur les titres de
+      capital de la cote. Séance du 16/12/2026.
+    note: >-
+      Official exchange session PDF downloaded and read with pdftotext on 19
+      December 2026. Page 1 summary table and page 6 compartment table give the
+      aggregate block-trade count (5), quantity (12,671,591) and value
+      (245,498,851 TND), matching the five lines of Bulletin officiel n° 8987;
+      page 9 lists the five block lines individually. Confirms the total is
+      about 245.50 MTND, not 245.48 MTND (the latter is the sum of African
+      Manager's rounded line items).
+
+  - id: bvmt-bull-8988-2026-12-18
+    title: "Bulletin Officiel N° 8988 - vendredi 18 décembre 2026 (Bourse de Tunis), page 15, Marché de blocs"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-18"
+    url: https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261218.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      MARCHE DE BLOCS - TN0003400058 AB AMEN BANK 11 400 88,000 1 003 200,000;
+      TN0003400058 AB AMEN BANK 122 223 90,000 11 000 070,000.
+    note: >-
+      Official exchange bulletin PDF downloaded and read with pdftotext on 19
+      December 2026. Page 15, headed "vendredi 18 décembre 2026", lists two
+      AMEN BANK block trades: 11,400 shares at 88.000 TND (TND 1,003,200) and
+      122,223 shares at 90.000 TND (TND 11,000,070). The second line matches the
+      two declarations of Halim Ben Yedder and Société Phénicie pour
+      l'Investissement dated 18/12/2026. The bulletin does not name the parties;
+      the first 11,400-share block is a distinct trade and no declaration read
+      ties it to Halim Ben Yedder or Phénicie.
+
+  - id: bvmt-artes-fiche-2026-06-24
+    title: "ARTES - Fiche société, Principaux actionnaires (AGO du 24/06/2026)"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-06-24"
+    url: https://www.tunis-stockexchange.com/informations-artes
+    tier: 2
+    lang: fr
+    excerpt: >-
+      4. Principaux actionnaires : AGO-24/06/2026 - MZ HOLDING INVEST 7 113 923
+      actions (18,59 %); MKY HOLDING 9 102 292 (23,8 %); M. Moncef MZABI
+      11 299 565 (29,54 %); ABU DHABI FUND 3 564 827 (9,32 %); Autres
+      actionnaires détenant moins que 5 % du capital 7 169 393 (18,75 %); Total
+      38 250 000 (100). Capital social 38 250 000 TND.
+    note: >-
+      Exchange issuer fiche read on 19 December 2026. Reference date is the
+      ordinary general meeting of 24 June 2026; the page is live/undated.
+      Confirms ARTES has 38,250,000 shares and that Moncef Mzabi directly held
+      11,299,565 shares (29.54%) before the 16 December block. The board list on
+      the same page includes M. Mzoughi Mzabi, MZ Holding Invest (represented by
+      M. Mohamed Omrane Mza) and Société MKY Holding (represented by M. Tirad
+      Labben); no Numidia Finance appears.
+
+  - id: bvmt-amen-halim-2026-12-18
+    title: "Déclaration des opérations significatives - Halim BEN YEDDER, AMEN BANK, 18/12/2026"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-18"
+    url: https://tunis-stockexchange.com/sites/default/files/2026-12/AMEN-Halim-ben-Yader-18.12.2026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Déclaration des opérations significatives réalisées par les personnes
+      exerçant des responsabilités dirigeantes et les personnes qui leur sont
+      liées. 1. Dénomination sociale de la société émettrice : AMEN BANK.
+      2. Identification du déclarant : Halim BEN YEDDER. Personne liée :
+      Membre du Conseil d'Administration de la société PGI – Groupe AMEN.
+      3. Déclaration de l'opération : 18/12/2026 - Cession - Actions -
+      122 223 - 90,000 - 11 000 070,000 TND. Fait à Tunis le 18/12/2026.
+    note: >-
+      Signed one-page declaration PDF downloaded from the exchange site and read
+      with pdftotext on 19 December 2026. The filename spells the surname
+      "Yader"; the declaration body says "Halim BEN YEDDER". It records a
+      cession of 122,223 Amen Bank shares at a weighted average price of
+      90.000 TND for TND 11,000,070. It does not state Halim Ben Yedder's
+      holdings before or after the transaction, nor whether control changed. The
+      related page on the exchange site is
+      tunis-stockexchange.com/en/amen-bank-reporting-of-significant-transactions-by-m-halim-ben-yedder-18-12-26.
+
+  - id: bvmt-amen-phenicie-2026-12-18
+    title: "Déclaration des opérations significatives - SOCIETE PHENICIE POUR L'INVESTISSEMENT, AMEN BANK, 18/12/2026"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-12-18"
+    url: https://www.tunis-stockexchange.com/sites/default/files/2026-12/AMEN-BANK-PHENICIA-18.12.2026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      1. Dénomination sociale de la société émettrice : AMEN BANK.
+      2. Identification du déclarant : SOCIETE PHENICIE POUR L'INVESTISSEMENT,
+      siège Tour Busines Lac 0, 1053 -Tunis; RNE : 2011400N; représentée par
+      M. Houssein MOUELHI en qualité de Gérant. Personne liée : M. Halim BEN
+      YEDDER, Actionnaire Majoritaire de la société PHENICIA POUR
+      L'INVESTISSEMENT et Membre du Conseil d'Administration de la société
+      PGI – Groupe AMEN. 3. Déclaration de l'opération : 18/12/2026 -
+      Acquisition - Actions - 122 223 - 90,000 - 11 000 070,000 TND. Fait à
+      Tunis le 18/12/2026.
+    note: >-
+      Signed one-page declaration PDF downloaded from the exchange site and read
+      with pdftotext on 19 December 2026. The title/declarant spells the company
+      "SOCIETE PHENICIE POUR L'INVESTISSEMENT"; the linked-person box spells it
+      "PHENICIA POUR L'INVESTISSEMENT" (an internal spelling variant), and the
+      address reads "Tour Busines Lac 0, 1053 -Tunis". It records an acquisition
+      of 122,223 Amen Bank shares at 90.000 TND for TND 11,000,070, matching the
+      Halim Ben Yedder cession line for line. It does not state post-transaction
+      holdings or control. The related page is
+      tunis-stockexchange.com/en/amen-bank-reporting-of-significant-transactions-by-la-societe-phenicie-pour-l-18-12-26.
+
+  - id: bvmt-amen-wassim-2026-11-19
+    title: "Déclaration des opérations significatives - M. Wassim BEN YEDDER, AMEN BANK, 19/11/2026"
+    publisher: Bourse des Valeurs Mobilières de Tunis (BVMT)
+    date: "2026-11-19"
+    url: https://tunis-stockexchange.com/sites/default/files/2026-11/AMEN-Bank-wassim-ben-Yader-19.11.2026.pdf
+    tier: 2
+    lang: fr
+    excerpt: >-
+      1. Dénomination sociale de la société émettrice : AMEN BANK.
+      2. Identification du déclarant : M. Wassim BEN YEDDER, Membre du Conseil
+      d'Administration de PGI Holding. 3. Déclaration de l'opération :
+      17/11/2026 - Cession - Actions - 200 000 - 88,625 - 17 725 000,000 TND.
+      Fait à Tunis le 19/11/2026.
+    note: >-
+      Signed declaration PDF downloaded and read with pdftotext on 19 December
+      2026. Included only as context for the prior family transfer cited by
+      irbe7 (Wassim Ben Yedder to COFIMED); it is a separate 17 November 2026
+      transaction and is not merged into the 18 December 2026 event. No
+      canonical event or entity record covers this transaction either.
+
+  - id: am-mzabi-numidia-2026-12-18
+    title: "Moncef Mzabi transfère plusieurs participations détenues en Bourse à « Numidia Finance »"
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a enregistré, le mercredi 16 décembre 2026, plusieurs
+      opérations de transfert de participations détenues par M. Moncef MZABI au
+      profit de NUMIDIA FINANCE, société de gestion créée en décembre 2026 en
+      vue d'assurer la gestion de son patrimoine. Réalisées sous forme de
+      transactions de bloc sur la Bourse de Tunis, ces opérations portent sur
+      les participations suivantes : ARTES : 10 370 627 actions au prix unitaire
+      de 9,850 dinars, pour un montant de 102,15 millions de dinars. -
+      ATTIJARI BANK : 1 270 937 actions au prix unitaire de 83,500 dinars, pour
+      un montant de 106,12 millions de dinars. - UIB : 746 013 actions au prix
+      unitaire de 36,200 dinars, pour un montant de 27 millions de dinars. -
+      PGH : 232 688 actions au prix unitaire de 25,500 dinars, pour un montant
+      de 5,93 millions de dinars. - ASTREE : 51 326 actions au prix unitaire de
+      83,500 dinars, pour un montant de 4,28 millions de dinars. Ces opérations
+      s'inscrivent dans le cadre d'une réorganisation patrimoniale. S'agissant
+      de la participation dans ARTES, cette opération n'entraîne aucune
+      modification du contrôle indirect exercé par M. Moncef MZABI sur la
+      société.
+    note: >-
+      Seed article, bylined African Manager (author jalel), published 18
+      December 2026 (page metadata datePublished 2026-12-18T18:43:50+00:00,
+      dateModified 2026-12-19T12:00:41+00:00) and read in full on 19 December
+      2026. It gives five blocks matching BVMT Bulletin officiel n° 8987 line
+      for line; its rounded line items sum to 245.48 MTND whereas the exact
+      total is 245,498,851.05 TND (about 245.50 MTND). It gives no RNE, share
+      capital, registered address or contact for NUMIDIA FINANCE and does not
+      link to a declaration; its wording reads like a relayed press release.
+      It states that the ARTES transfer does not change Mzabi's indirect
+      control over ARTES but gives no basis or resulting stake; it says nothing
+      about control over the other four issuers.
+
+  - id: ilboursa-mzabi-numidia-2026-12-18
+    title: "Moncef MZABI transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE"
+    publisher: ilBoursa
+    date: "2026-12-18"
+    url: https://www.ilboursa.com/marches/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance_66453
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a enregistré, le mercredi 16 décembre 2026, plusieurs
+      opérations de transfert de participations détenues par M. Moncef MZABI au
+      profit de NUMIDIA FINANCE, société de gestion créée en décembre 2026 en
+      vue d'assurer la gestion de son patrimoine. Réalisées sous forme de
+      transactions de bloc sur la Bourse de Tunis, ces opérations portent sur
+      les participations suivantes : ARTES : 10.370.627 actions au prix unitaire
+      de 9,850 dinars, pour un montant de 102,1 millions de dinars. - ATTIJARI
+      BANK : 1.270.937 actions au prix unitaire de 83,500 dinars, pour un
+      montant de 106,1 millions de dinars. - UIB : 746.013 actions au prix
+      unitaire de 36,200 dinars, pour un montant de 27 millions de dinars. - PGH
+      : 232.688 actions au prix unitaire de 25,500 dinars, pour un montant de
+      5,9 millions de dinars. - ASTREE : 51.326 actions au prix unitaire de
+      83,500 dinars, pour un montant de 4,3 millions de dinars. Ces opérations
+      d'un montant total de 245 millions de dinars, s'inscrivent dans le cadre
+      d'une réorganisation patrimoniale. S'agissant de la participation dans
+      ARTES, cette opération n'entraîne aucune modification du contrôle indirect
+      exercé par M. Moncef MZABI sur la société. Publié le 18/12/26 15:47.
+    note: >-
+      Read through the search-index rendering on 19 December 2026 (direct
+      request returned HTTP 403). Published 18 December 2026 at 15:47, in
+      essentially the same words as African Manager (published 18 December
+      2026, page metadata 18:43 UTC), with amounts rounded to one decimal
+      (245 million total). It adds no named source or declaration link, so the
+      two items appear to relay a common announcement rather than independently
+      confirm the names. The listed quantities, prices and issuers match BVMT
+      Bulletin officiel n° 8987 exactly.
+
+  - id: terafinances-blocs-2026-12-17
+    title: "Bourse de Tunis : près de 274 millions de dinars de transactions de blocs en deux séances, 27,11 % du capital d'ARTES changent de mains"
+    publisher: TeraFinances
+    date: "2026-12-17"
+    url: https://terafinances.com/bourse-de-tunis-pres-de-274-md-transactions-de-blocs-27-11-du-capital-dartes-777
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a enregistré, durant les deux séances des 15 et 16
+      décembre 2026, huit transactions de blocs sur les titres de capital de la
+      cote, pour un montant cumulé de 273,754 millions de dinars. ... La séance
+      du mercredi 16 décembre a pris une tout autre dimension, avec cinq
+      transactions de blocs totalisant 245,499 millions de dinars. ... ARTES :
+      10 370 627 actions, sur les 38 250 000 titres composant le capital social,
+      au prix unitaire de 9,850 dinars, soit 27,11 % du capital. ... Moncef
+      Mzabi détenait directement 11 299 565 actions ARTES, représentant 29,54 %
+      du capital social. ... Le bloc échangé représente, à lui seul, 91,78 % de
+      sa participation directe dans ARTES. Une telle cession ramènerait sa
+      détention directe à 928 938 actions, soit 2,43 % du capital social. ...
+      L'hypothèse d'une restructuration interne du portefeuille de
+      participations de Moncef Mzabi, à travers notamment un transfert de titres
+      au profit d'une structure de détention patrimoniale, paraît ainsi
+      plausible. Cette hypothèse reste toutefois à confirmer, en attendant la
+      publication des éventuelles déclarations de franchissement de seuils.
+    note: >-
+      Published 17 December 2026 at 21:38, by Tera Finances; read through the
+      search-index rendering on 19 December 2026 (direct request returned HTTP
+      403). Confirms the five 16 December blocks (Attijari Bank 1,270,937 at
+      83.500 = 106.123 MTND; ARTES 10,370,627 at 9.850 = 102.151 MTND; UIB
+      746,013 at 36.200 = 27.006 MTND; PGH 232,688 at 25.500 = 5.934 MTND;
+      Astrée 51,326 at 83.500 = 4.286 MTND) and the 245.499 MTND total. Its
+      Mzabi attribution is framed expressly as a hypothesis pending threshold
+      declarations; the direct holdings are from the 24 June 2026 AGO. It also
+      notes the 15 December session had a separate 340,000-share PGH block at
+      29.500 (TND 10.030m).
+
+  - id: wmc-bourse-tunis-2026-12-16
+    title: "Bourse de Tunis : le Tunindex recule de 0,08 % malgré 253 MD d'échanges"
+    publisher: Webmanagercenter (WMC avec TAP)
+    date: "2026-12-16"
+    url: https://www.webmanagercenter.com/2026/12/16/579478/bourse-de-tunis-le-tunindex-recule-de-008-malgre-253-md-dechanges
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le marché boursier a terminé la séance de ce mercredi, sur une note
+      baissière (-0,08 %), à 19 428,81 points, dans un volume soutenu de 253,3
+      MD, selon l'analyse de l'intermédiaire en bourse "Tunisie Valeurs". Les
+      échanges ont été animés par la réalisation de cinq transactions de blocs
+      portant sur les titres ATTIJARI BANK (une transaction de 106,1 MD), ARTES
+      (une transaction de 102,2 MD), UIB (une transaction de 27 MD), POULINA
+      GROUP HOLDING (une transaction de 5,9 MD) et ASTREE (une transaction de
+      4,3 MD).
+    note: >-
+      Published 16 December 2026, by WMC avec TAP, based on Tunisie Valeurs
+      analysis; read through the search-index rendering on 19 December 2026.
+      Corroborates the five block trades and approximate values; it does not
+      name sellers or buyers.
+
+  - id: am-ben-yedder-phenicie-2026-12-19
+    title: "Halim Ben Yedder transfère ses actions Amen Bank à PHENICIE pour l'investissement"
+    publisher: African Manager
+    date: "2026-12-19"
+    url: https://africanmanager.com/halim-ben-yedder-transfere-ses-actions-amen-bank-a-phenicie-pour-linvestissement/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a enregistré, le vendredi 18 décembre 2026, une
+      opération de transfert de participations détenues par M. Halim Ben Yedder
+      au profit de la société PHENICIE pour l'investissement, société créée en
+      décembre 2026 dans le cadre de la gestion de son patrimoine. Réalisée sous
+      forme de transaction de bloc sur la Bourse de Tunis, cette opération a
+      porté sur 122 223 actions Amen Bank, au prix unitaire de 90 dinars, pour
+      un montant global de 11 millions de dinars. ... En sa qualité de membre du
+      Conseil d'administration de PGI – Groupe Amen, M. Halim Ben Yedder est
+      soumis aux obligations de déclaration des opérations significatives
+      portant sur les titres de la société, conformément à la réglementation
+      applicable aux personnes exerçant des responsabilités dirigeantes ainsi
+      qu'aux personnes qui leur sont étroitement liées.
+    note: >-
+      Seed article, published 19 December 2026, bylined African Manager (author
+      jalel), read in full on 19 December 2026. Confirms the block-trade form,
+      date, 122,223 shares, TND 90 unit price, TND 11 million total, Phénicie's
+      creation in December 2026 for wealth management and Halim Ben Yedder's
+      seat on the board of PGI – Groupe Amen. It does not give post-transaction
+      holdings or say whether control changed.
+
+  - id: ilboursa-ben-yedder-phenicie-2026-12-18
+    title: "Halim Ben Yedder transfère ses actions Amen Bank au profit de PHENICIE pour l'investissement"
+    publisher: ilBoursa
+    date: "2026-12-18"
+    url: https://www.ilboursa.com/marches/halim-ben-yedder-transfere-ses-actions-amen-bank-au-profit-de-phenicie-pour-linvestissement_66457
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Bourse de Tunis a enregistré, aujourd'hui vendredi 18 décembre 2026,
+      une opération de transfert de participations détenues par M. Halim Ben
+      Yedder au profit de la société PHENICIE pour l'investissement, société
+      créée en décembre 2026 dans le cadre de la gestion de son patrimoine.
+      Réalisée sous forme de transaction de bloc sur la Bourse de Tunis, cette
+      opération a porté sur 122.223 actions Amen Bank, au prix unitaire de 90
+      dinars, soit un montant global de 11 millions de dinars. ... M. Halim Ben
+      Yedder est soumis aux obligations de déclaration des opérations
+      significatives ... Publié le 18/12/26 17:57.
+    note: >-
+      Read through the search-index rendering on 19 December 2026 (direct
+      request returned HTTP 403). Published 18 December 2026 at 17:57; a second
+      posting exists at _66461 stamped 18:04 with the same text. It reports the
+      same facts as the BVMT declarations and African Manager; no additional
+      holdings or control information.
+
+  - id: managers-ben-yedder-phenicie-2026-12-19
+    title: "Amen Bank: Halim Ben Yedder cède 122 223 actions à la Société Phénicie pour l'Investissement"
+    publisher: Managers.tn
+    date: "2026-12-19"
+    url: https://managers.tn/2026/12/19/amen-bank-halim-ben-yedder-cede-122-223-actions-a-la-societe-phenicie-pour-linvestissement/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Dans le cadre d'une opération déclarée à la Bourse de Tunis le 18 décembre
+      2026, Halim Ben Yedder vient de céder 122 223 actions de la banque à la
+      Société Phénicie pour l'Investissement, pour un montant total de 11
+      millions de dinars. La transaction a été réalisée au prix de 90 dinars
+      l'action, soit une valeur globale de 11 000 070 dinars. Elle a fait
+      l'objet de deux déclarations à la Bourse de Tunis, l'une pour la cession
+      des titres par Halim Ben Yedder et l'autre pour leur acquisition par la
+      société. ... Halim Ben Yedder est lui-même l'actionnaire majoritaire de la
+      Société Phénicie pour l'Investissement. Il siège également au conseil
+      d'administration de PGI-Groupe Amen. Représentée par son gérant Houssein
+      Mouelhi, la société devient ainsi détentrice du bloc de 122 223 actions.
+    note: >-
+      Published 19 December 2026; read through the search-index rendering on 19
+      December 2026 (direct request timed out). Confirms the two declarations,
+      the exact TND 11,000,070 total and the direct-to-indirect characterisation:
+      the buyer Phénicie is majority-owned by Halim Ben Yedder and represented
+      by gérant Houssein Mouelhi. Does not state post-transaction ownership
+      percentages or control outcome.
+
+  - id: irbe7-ben-yedder-phenicie-2026-12-19
+    title: "Amen Bank : Halim Ben Yedder reclasse 11 millions de dinars d'actions"
+    publisher: irbe7
+    date: "2026-12-19"
+    url: https://irbe7.com/actualites/articles/amen-bank-halim-ben-yedder-reclasse-11-millions-de-dinars-dactions/irb7-5559dc84-ffa2-4661-b5d9-dfa1cacbce20
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Halim Ben Yedder a déclaré avoir cédé, vendredi 18 décembre 2026, pour 11
+      millions de dinars d'actions Amen Bank. Le même jour, Phénicie pour
+      l'Investissement, une société dont il est l'actionnaire majoritaire, a
+      déclaré avoir acquis le même nombre de titres au même prix. ... La
+      transaction, réalisée sur le marché des blocs de la Bourse de Tunis, a
+      porté sur 122 223 actions, représentant environ 0,35 % du capital d'Amen
+      Bank, au prix unitaire de 90,000 dinars, pour un montant global de
+      11 000 070 dinars. ... Une seconde transaction de bloc, distincte de
+      l'opération déclarée par Halim Ben Yedder, a porté le même jour sur 11 400
+      actions Amen Bank à 88,000 dinars l'unité. ... Les deux déclarations ne
+      précisent toutefois ni les motivations de l'opération ni les participations
+      respectives des deux parties dans le capital d'Amen Bank à l'issue de la
+      transaction.
+    note: >-
+      By Anis Habibi, published 19 December 2026 at 11:15; read through the
+      search-index rendering on 19 December 2026. Adds: the 90.000 price is a
+      3.02% discount to the 92.800 closing price; Amen Bank has 34,920,000
+      shares; top three shareholders per the BVMT fiche updated at the AGO of 30
+      April 2026 are COMAR 28.76%, PGI Holding 20.39% and Ennakl Automobiles
+      7.93%; Houssein Mouelhi is a former deputy chief executive of Amen Bank;
+      Wassim Ben Yedder transferred 200,000 Amen Bank shares at 88.625 on 17
+      November 2026 to COFIMED and an earlier EDHIA pour l'Investissement
+      acquisition is cited, for 492,993 shares (about 1.41% of capital, over TND
+      37 million) across three family members since November 2025. These are
+      context, not part of the 18 December event.
+
+  - id: african-manager-saied-olive-prices-2026-12-19
+    title: "Saïed juge inacceptables les prix d’huile d’olive"
+    publisher: African Manager
+    date: "2026-12-19"
+    url: https://africanmanager.com/filiere-oleicole-le-president-saied-exige-des-mesures-urgentes-en-faveur-des-agriculteurs/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de la République, Kais Saïed, a reçu, vendredi, 18 décembre
+      courant, au palais de Carthage, le ministre de l’agriculture, des
+      ressources hydrauliques et de la pêche, Ezzeddine Ben Cheikh. Il lui a
+      ordonné de prendre des mesures urgentes pour mettre fin aux difficultés
+      des agriculteurs touchés par une baisse « inacceptable » des prix de
+      l’huile d’olive, indique un communiqué de la présidence de la République.
+      Tout en soulignant que ces prix ne couvrent plus les coûts de production,
+      toutes étapes confondues, le chef de l’Etat a relevé que plusieurs
+      agriculteurs ont renoncé à leur récolte alors que la saison devait
+      récompenser leurs efforts. S’adressant au ministre, le président Saïed a
+      insisté sur le rôle de l’Office national de l’huile (ONH) dont la capacité
+      de stockage n’a que faiblement progressé. Il y voit une des principales
+      causes de cette situation qui pénalise surtout les petits agriculteurs.
+      ... le chef de l’Etat a réclamé des solutions innovantes et efficaces. Il
+      a exigé aussi que les offices et établissements sous tutelle du ministère
+      retrouvent pleinement leur rôle dans la promotion du secteur.
+    note: "Seed article, published 19 December 2026, bylined 'Par African Manager' (author page jalel), read in full directly on 19 December 2026. Page H1 is 'Saïed juge inacceptables les prix d’huile d’olive'; the feed URL slug is the longer 'filiere-oleicole-le-president-saied-exige-des-mesures-urgentes-en-faveur-des-agriculteurs'. Relays the presidency communiqué and carries the full political passage (the people remembers 'les assassinats, ni les pillages, ni les vols commis à son encontre'; 'traîtres et corrompus'; colonisation as virtue and national sovereignty as vice; martyrs of independence, justice and national dignity). Gives no amount, deadline or implementing instrument."
+
+  - id: lapresse-saied-olive-prices-2026-12-19
+    title: "Huile d’olive : Kaïs Saïed appelle à des mesures urgentes pour soutenir les agriculteurs"
+    publisher: La Presse de Tunisie
+    date: "2026-12-19"
+    url: https://www.lapresse.tn/2026/12/19/huile-dolive-kais-saied-appelle-a-des-mesures-urgentes-pour-soutenir-les-agriculteurs/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de la République, Kaïs Saïed, a appelé à prendre des mesures
+      urgentes pour remédier aux difficultés rencontrées par les agriculteurs
+      tunisiens, confrontés à une baisse jugée « inacceptable » des prix de
+      l’huile d’olive. Cette demande a été formulée lors de sa rencontre,
+      vendredi 18 décembre, au palais de Carthage, avec le ministre de
+      l’Agriculture, des Ressources hydrauliques et de la Pêche, Ezzeddine Ben
+      Cheikh. Selon un communiqué de la présidence de la République, le chef de
+      l’État a souligné que les prix actuels de l’huile d’olive ne permettent
+      plus aux producteurs de couvrir leurs coûts de production, toutes étapes
+      confondues. ... Kaïs Saïed a notamment mis l’accent sur le rôle de
+      l’Office national de l’huile (ONH), estimant que la faible progression de
+      ses capacités de stockage constitue l’une des principales causes des
+      difficultés actuelles. ... Il a également insisté sur la nécessité de
+      permettre aux offices et aux établissements relevant du ministère de
+      l’Agriculture de retrouver pleinement leur rôle dans le développement et
+      la promotion du secteur.
+    note: "Published 19 December 2026 (page clock 15:02), bylined 'La Presse' (author page insaf), read in full directly. Relays the presidency communiqué; carries a section on the political passage ('les assassinats, ni les pillages, ni les vols commis à son encontre', 'avec l’aide de Dieu', criticism of those who consider colonisation a virtue and national sovereignty a vice, and the martyrs of independence, justice and national dignity) and links the companion 19 December diplomacy-day article."
+
+  - id: businessnews-saied-olive-prices-2026-12-19
+    title: "Huile d’olive : Kaïs Saïed découvre l’urgence d’une filière à la dérive et somme le gouvernement d’agir"
+    publisher: Business News
+    date: "2026-12-19"
+    url: https://businessnews.com.tn/2026/12/19/huile-dolive-kais-saied-decouvre-lurgence-dune-filiere-a-la-derive-et-somme-le-gouvernement-dagir/1434635/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le chef de l’État a reçu, vendredi 18 décembre 2026, au palais de
+      Carthage, le ministre de l’Agriculture, Ezzeddine Ben Cheikh. À cette
+      occasion, il lui a donné ses instructions pour prendre des mesures
+      immédiates face aux difficultés rencontrées par les agriculteurs, après
+      ce qu’il a qualifié de recul « inacceptable » des prix de l’huile
+      d’olive. Selon le communiqué de la présidence de la République publié à
+      6h14 samedi 19 décembre 2026, les prix actuels ne couvrent plus les coûts
+      de production, depuis la récolte jusqu’au stockage, en passant par la
+      trituration et la taille des oliviers. Une situation qui a conduit
+      plusieurs exploitants à renoncer à cueillir leurs olives... Le 16
+      décembre, Hamadi Boubakri, membre du bureau exécutif national de l’Union
+      tunisienne de l’agriculture et de la pêche (Utap), chargé des grandes
+      cultures, avait alerté sur la faiblesse des prix proposés par les
+      huileries aux agriculteurs pour l’achat de leur production. Selon les
+      chiffres qu’il avait avancés, les offres oscillaient entre 9 et 9,5
+      dinars le litre dans le Nord-Ouest, contre 7 à 8,5 dinars dans le Centre
+      et le Sahel.
+    note: "Published 19 December 2026 at 10h45, updated 10h54, bylined N.J, read in full on 19 December 2026 (marked subscriber-only but full text rendered). The only source read giving the communiqué publication time (06:14 on Saturday 19 December 2026). Adds context: UTAP's Hamadi Boubakri on 16 December; the 23 October 2026 support package (150 MDT mobilised through public and private banks for ONH purchases and 20 MDT in subsidised credit for small farmers); ONH direct purchases from 9 December in six regional centres, with a minimum of 100 kg and a maximum of 5 tonnes per farmer; forecasts of about 300,000 tonnes of olive oil in 2026-27 against nearly 500,000 tonnes the previous campaign; and former UTAP president Leith Ben Becher's 18 December comments on structural imbalances. Ends by asking what concrete measures will follow, which the communiqué does not state."
+
+  - id: webmanagercenter-saied-olive-prices-2026-12-19
+    title: "Filière oléicole : Kais Saïed exige des mesures urgentes en faveur des agriculteurs"
+    publisher: Webmanagercenter (WMC)
+    date: "2026-12-19"
+    url: https://www.webmanagercenter.com/2026/12/19/579617/filiere-oleicole-kais-saied-exige-des-mesures-urgentes-en-faveur-des-agriculteurs/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de la République, Kais Saïed, a reçu, vendredi, 18 décembre
+      courant, au palais de Carthage, le ministre de l’agriculture, des
+      ressources hydrauliques et de la pêche, Ezzeddine Ben Cheikh. Il lui a
+      ordonné de prendre des mesures urgentes pour mettre fin aux difficultés
+      des agriculteurs touchés par une baisse “inacceptable” des prix de
+      l’huile d’olive, indique un communiqué de la présidence de la République.
+      ... S’adressant au ministre, le président Saïed a insisté sur le rôle de
+      l’Office national de l’huile (ONH) dont la capacité de stockage n’a que
+      faiblement progressé. Il y voit une des principales causes de cette
+      situation qui pénalise surtout les petits agriculteurs. ... Il a exigé
+      aussi que les offices et établissements sous tutelle du ministère
+      retrouvent pleinement leur rôle dans la promotion du secteur.
+    note: "Published 19 December 2026 (search-index timestamp 06:34Z), read through the search-index rendering on 19 December 2026. Relays the presidency communiqué with the same wording as African Manager and Le Temps News and ends at the offices/establishments passage."
+
+  - id: mosaiquefm-saied-olive-prices-2026-12-19
+    title: "Kaïs Saïed ordonne des mesures urgentes pour soutenir les agriculteurs"
+    publisher: Mosaique FM
+    date: "2026-12-19"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1540870/kais-saied-ordonne-des-mesures-urgentes-pour-soutenir-les-agriculteurs
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de la République, Kaïs Saïed, a reçu hier, vendredi 18
+      décembre 2026, le ministre de l’Agriculture, des Ressources hydrauliques
+      et de la Pêche maritime, Ezzeddine Ben Cheikh. À cette occasion, il a
+      donné ses instructions en vue de prendre des mesures urgentes pour mettre
+      fin aux difficultés rencontrées par les agriculteurs, à la suite de la
+      baisse jugée inacceptable des prix de l’huile d’olive, qui ne couvrent
+      désormais plus les coûts de production, notamment ceux liés à la récolte,
+      à la trituration, au stockage et à la taille des oliviers. ... Le chef de
+      l’État a notamment insisté sur le rôle dévolu à l’Office national de
+      l’huile (ONH), dont les capacités de stockage n’ont enregistré qu’une
+      faible progression. Il a estimé que cette insuffisance constitue l’une des
+      principales causes de la situation actuelle, qui affecte particulièrement
+      les petits agriculteurs.
+    note: "Published 19 December 2026 at 10:12, read through the search-index rendering on 19 December 2026 (direct fetch returned only page metadata/'Mots-clés'). Dates the audience 'hier, vendredi 18 décembre 2026' and gives the French wording of the four cost stages (récolte, trituration, stockage, taille). An Arabic Mosaique FM version exists (article 1540862) with the same text and is not separately cited."
+
+  - id: radionationale-saied-olive-prices-2026-12-19
+    title: "رئيس الجمهورية يُسدي تعليماته باتخاذ تدابير عاجلة لفائدة الفلاحين بعد تراجع أسعار زيت الزيتون"
+    publisher: Radio Nationale (Radionationale.tn)
+    date: "2026-12-19"
+    url: https://www.radionationale.tn/article/6b262ff5da2f5e5f98e27a41/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B3%D8%AF%D9%8A-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA%D9%87-%D8%A8%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AD%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+    tier: 3
+    lang: ar
+    excerpt: >-
+      استقبل رئيس الجمهوريّة قيس سعيّد أمس الجمعة بقصر قرطاج وزير الفلاحة
+      والموارد المائية والصيد البحري عز الدين بن الشيخ، مسديا إليه تعليماته
+      باتخاذ تدابير عاجلة لوضع حدّ للصعوبات التي يواجهها الفلاحون بعد التراجع
+      غير المقبول في أسعار زيت الزيتون، وبات لا يغطي كلفة الإنتاج بمختلف
+      مراحلها، من جني وعصر وتخزين وتقليم. وقد أدّى هذا الوضع وفق بلاغ صادر عن
+      رئاسة الجمهورية إلى عزوف عدد من الفلاحين عن جني محاصيلهم فبقيت الثمار على
+      رؤوس أشجارها بعد سنة كاملة من العمل والبذل والعناية والمتابعة، في انتظار
+      موسم كان يفترض أن يجني فيه الفلاحون ثمار جهودهم. وشدّد رئيس الجمهورية خاصة
+      على الدّور الموكول للدّيوان الوطني للزيت الذي لم تتطوّر قدرته على التّخزين
+      إلّا بنسبة ضعيفة وهو من الأسباب الأساسية التي أدّت إلى هذا الوضع الذي تضرّر
+      منه خاصة صغار الفلاحين.
+    note: "State radio, published 19 December 2026 at 08:14, full text read through the search-index rendering on 19 December 2026 (direct fetch returned only page navigation). Relays the presidency communiqué ('بلاغ صادر عن رئاسة الجمهورية'), places the audience at Carthage palace, specifies the cost stages (harvest, pressing, storage, pruning) and ends with the offices/establishments passage; it does not carry the political coda."
+
+  - id: alchourouk-saied-olive-prices-2026-12-19
+    title: "رئيس الجمهوريّة يأمر باتخاذ تدابير عاجلة لحماية الفلاحين"
+    publisher: Al Chourouk
+    date: "2026-12-19"
+    url: https://www.alchourouk.com/article/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D9%91%D8%A9-%D9%8A%D8%A3%D9%85%D8%B1-%D8%A8%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AD%D9%8A%D9%86
+    tier: 3
+    lang: ar
+    excerpt: >-
+      استقبل رئيس الجمهوريّة قيس سعيّد أمس الجمعة 18 ديسمبر 2026 عزالدين بن
+      الشيخ وزير الفلاحة والموارد المائية والصيد البحري، وأسدى تعليماته باتخاذ
+      تدابير عاجلة لوضع حدّ للصعوبات التي يواجهها الفلاحون بعد التراجع غير
+      المقبول في أسعار زيت الزيتون، وبات لا يغطي كلفة الإنتاج بمختلف مراحلها من
+      جني وعصر وتخزين وتقليم. وقد أدّى هذا الوضع إلى عزوف عدد من الفلاحين عن جني
+      محاصيلهم فبقيت الثمار على رؤوس أشجارها بعد سنة كاملة من العمل والبذل
+      والعناية والمتابعة، في انتظار موسم كان يفترض أن يجني فيه الفلاحون ثمار
+      جهودهم. وشدّد رئيس الدّولة خاصة على الدّور الموكول للدّيوان الوطني للزيت
+      الذي لم تتطوّر قدرته على التّخزين إلّا بنسبة ضعيفة وهو من الأسباب الأساسية
+      التي أدّت إلى هذا الوضع الذي تضرّر منه خاصة صغار الفلاحين.
+    note: "Published 19 December 2026 at 07:30, read through the search-index rendering on 19 December 2026. Full Arabic text matching Radio Nationale; dates the audience explicitly to Friday 18 December 2026 and stops at the offices/establishments passage without the political coda."
+
+  - id: africanmanager-abid-olive-2026-12-18
+    title: "Huile d’olive: le pari tunisien des 100 000 tonnes conditionnées d’ici 2030"
+    publisher: African Manager
+    date: "2026-12-18"
+    url: https://africanmanager.com/huile-dolive-le-pari-tunisien-des-100-000-tonnes-conditionnees-dici-2030/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre du Commerce et du Développement des exportations, Samir Abid,
+      a déclaré, ce vendredi 18 décembre 2026, que la nouvelle campagne oléicole
+      2026-2027 revêt une importance particulière. ... Lors de la « Journée de la
+      diplomatie tunisienne dédiée à l’huile d’olive et aux dattes », organisée
+      au siège de l’Académie diplomatique ... la campagne d’exportation 2025-2026
+      a enregistré des résultats positifs, marqués par une hausse de 47 % des
+      exportations et de 39 % des revenus. Par ailleurs, les exportations
+      d’huile d’olive conditionnée sont passées d’environ 42 000 tonnes à 65 000
+      tonnes, soit une augmentation de 53,7 %, avec une couverture de plus de 90
+      marchés à l’exportation. Selon Abid, le marché européen a absorbé plus de
+      la moitié des exportations, contre environ un quart pour l’Amérique du
+      Nord et 3,5 % pour le marché africain.
+    note: "Published 18 December 2026, bylined 'Par Africanmanager' (author page nadia), read in full on 19 December 2026. Reports Trade Minister Samir Abid at the 18 December diplomacy day; the lead and tag name Samir Abid but one body paragraph says 'M. Obeid' (apparent copy slip). Gives the 47% volume and 39% revenue rises, packaged exports from about 42,000 to 65,000 tonnes (+53.7%), more than 90 markets, EU over half, North America about a quarter, Africa 3.5%, and a 15% rise in date quantities; the lead as published is used in notes."
+
+  - id: africanmanager-nafti-olive-exports-2026-12-19
+    title: "L’Huile d’olive tunisienne renforce sa présence international"
+    publisher: African Manager
+    date: "2026-12-19"
+    url: https://africanmanager.com/la-tunisie-oeuvre-a-diversifier-ses-marches-et-renforcer-sa-presence-a-linternational/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie entend renforcer l’accès de son huile d’olive aux marchés
+      internationaux, notamment européen, en engageant des discussions avec
+      l’Union européenne pour relever les quotas d’exportation actuels et
+      prévoir de nouveaux volumes dédiés à l’huile d’olive conditionnée, a
+      déclaré, vendredi, le ministre des Affaires étrangères, de la Migration et
+      des Tunisiens à l’étranger, Mohamed Ali Nafti. ... le ministre a souligné
+      que la révision du protocole agricole avec l’Union européenne s’inscrit
+      dans les démarches de la diplomatie économique tunisienne... Dans le même
+      contexte, la Tunisie œuvre à la révision du protocole agricole annexé à
+      l’accord de partenariat avec le Royaume-Uni, dans l’objectif de parvenir à
+      une libéralisation totale des exportations tunisiennes d’huile d’olive
+      vers le marché britannique. Elle s’emploie aussi à conclure des accords
+      commerciaux préférentiels avec plusieurs pays, dont l’Inde et l’Indonésie,
+      outre des blocs économiques tels que le Mercosur et l’Union économique
+      eurasiatique...
+    note: "Published 19 December 2026, bylined 'Par African Manager' (author page jalel), read in full on 19 December 2026 (title as published, without the final 'e' of 'internationale'). Reports Nafti's opening speech at the Journée de la diplomatie tunisienne en faveur de l'huile d'olive et des dattes at the Diplomatic Academy on Friday 18 December 2026. Says Tunisia is engaging discussions with the EU and working to revise the UK protocol; gives no quota figure, volume requested or timetable. Also names target markets Jordan, Egypt, Kenya, South Korea, China and Brazil and opportunities in Scandinavian and African markets."
+
+  - id: lapresse-diplomatie-olive-dattes-2026-12-19
+    title: "Exportation d’huile d’olive, de dattes et de produits dérivés Renforcer le positionnement de la Tunisie à l’international"
+    publisher: La Presse de Tunisie
+    date: "2026-12-19"
+    url: https://www.lapresse.tn/2026/12/19/exportation-dhuile-dolive-de-dattes-et-de-produits-derives-renforcer-le-positionnement-de-la-tunisie-a-linternational/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre des Affaires étrangères, de la Migration et des Tunisiens à
+      l’étranger, Mohamed Ali Nafti, a présidé, hier au siège de l’Académie
+      diplomatique internationale de Tunis, « la Journée de la diplomatie
+      tunisienne pour l’huile d’olive et les dattes », organisée par le
+      département, en présence des ministres du Commerce et du Développement des
+      exportations, Samir Abid, et de l’Agriculture, des Ressources hydriques et
+      de la Pêche, Ezzeddine Ben Cheikh, ainsi qu’un parterre d’ambassadeurs...
+      Samir Abid, ministre du Commerce et du Développement des exportations, a,
+      quant à lui, déclaré que la Tunisie ambitionne d’exporter 100 mille tonnes
+      d’huile d’olive conditionnée à l’horizon 2030. ... La Tunisie, a-t-il
+      déclaré, ambitionne d’atteindre 100 mille tonnes d’exportations d’huile
+      d’olive conditionnée à l’horizon 2030, parallèlement à la création d’un
+      Observatoire national de l’huile d’olive...
+    note: "Published 19 December 2026, bylined Nizar Hajbi, read through the search-index rendering on 19 December 2026. Reports the 18 December event: Nafti on raising EU quotas and new packaged-oil volumes, revising the EU and UK agricultural protocols (full liberalisation sought for the UK), preferential deals with India, Indonesia, Mercosur and the EAEU, and opening Jordan, Egypt, Kenya, South Korea, China and Brazil; Abid on the 100,000-tonne packaged target by 2030, a national olive-oil observatory and a unified commercial identity."
+
+  - id: radionationale-diplomatie-olive-dattes-2026-12-18
+    title: "وزير الخارجية يؤكد العمل على تحسين شروط نفاذ الصادرات التونسية الى الأسواق الدولية"
+    publisher: Radio Nationale (Radionationale.tn)
+    date: "2026-12-18"
+    url: https://www.radionationale.tn/article/6b251a33da2f5e5f9846db17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%B4%D8%B1%D9%88%D8%B7-%D9%86%D9%81%D8%A7%D8%B0-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أكد وزير الشؤون الخارجية و الهجرة والتونسيين بالخارج محمد علي النفطي
+      اليوم الجمعة 18 ديسمبر 2026، العمل على تحسين شروط نفاذ الصادرات التونسية
+      الى الأسواق الدولية ومعالجة العوائق التجارية والفنية التي يمكن أن تحد من
+      قدرتها التنافسية. وأضاف خلال كلمة ألقاها على هامش تظاهرة «يوم الديبلوماسية
+      التونسية من أجل زيت الزيتون والتمور»، أن الوزارة بصدد التهيؤ لفتح مباحثات
+      مع الاتحاد الأروبي من أجل تعديل البروتوكول الفلاحي بهدف الترفيع في الحصص
+      الحالية وفتح حصص جديدة خاصة بزيت الزيتون المعلب. وأشار في ذات السياق إلى
+      العمل على إبرام اتفاقيات تجارية تفاضلية مع عدد من الدول الأخرى على غرار
+      الهند وأندونيسيا وعدد من التجمعات الاقتصادية على غرار الاتحاد الاقتصادي
+      الأوراسي والميركوسور. ... من جهته اعتبر وزير الفلاحة والموارد المائية
+      والصيد البحري عز الدين بن الشيخ انه رغم المؤشرات الإيجابية، التي حققها كل
+      من زيت الزيتون و التمور فان المنظومتين تواجهان تحديات متزايدة في مقدمتها
+      تداعيات التغيرات المناخية. ... مشيرا إلى أن صادرات زيتون المعلب بلغت 65
+      ألف طن خلال السنة الأخيرة ما يعادل 15,7 بالمائة من الكميات ومؤكدا على
+      ضرورة تطوير التعليب.
+    note: "State radio, published 18 December 2026 at 12:30, full text read through the search-index rendering on 19 December 2026 (direct fetch returned only navigation). Gives the Arabic wording 'preparing to open talks' (بصدد التهيؤ لفتح مباحثات) with the EU to amend the agricultural protocol, raise current quotas and open new quotas for packaged olive oil. Also attributes to Ben Cheikh the figure of 65,000 tonnes of packaged exports last year, 15.7% of quantities."
+
+  - id: lapresse-zayani-olive-exports-2026-12-19
+    title: "Huile d’olive tunisienne : 85,6 % des exportations partent encore en vrac"
+    publisher: La Presse de Tunisie
+    date: "2026-12-19"
+    url: https://www.lapresse.tn/2026/12/19/huile-dolive-tunisienne-856-des-exportations-partent-encore-en-vrac/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’objectif d’exporter 100 000 tonnes d’huile d’olive conditionnée par an à
+      l’horizon 2030 manque d’ambition au regard du potentiel de la Tunisie.
+      C’est le constat dressé par l’expert en politique agricole, Faouzi Zayani...
+      Selon les chiffres avancés, 85,6 % des exportations tunisiennes sont
+      réalisées en vrac, contre seulement 14,4 % sous forme conditionnée. ...
+      Parmi les principaux freins au développement des exportations d’huile
+      d’olive conditionnée, Faouzi Zayani a cité les difficultés d’accès des
+      agriculteurs au financement et aux capacités de stockage, ainsi que les
+      insuffisances du système d’assurance agricole. ... Il a notamment estimé
+      que l’absence d’un rôle suffisamment actif de l’Office national de l’huile
+      (ONH) sur les marchés internationaux avait laissé davantage de place aux
+      initiatives privées... Il a également plaidé pour la création d’une agence
+      nationale de l’exportation...
+    note: "Published 19 December 2026, read in full directly on 19 December 2026. Reports agricultural-policy specialist Faouzi Zayani. African Manager published a 19 December piece with the same interview (title seen through its African News Feed mirror: 'La Tunisie est à même d'exporter davantage que 10O 000 tonnes d'huile d'olive emballée par an'); its original URL was not retrieved, so La Presse is cited for the figures and proposals. Zayani cites 85.6% bulk / 14.4% packaged, 42,000 to 65,000 tonnes over the last two campaigns, and proposes a national export agency and packaging-industry investment. These are his figures, which differ slightly from the 85.5%/14.5% ten-month ONAGRI split cited by Webdo (17 December 2026) and Ben Cheikh's 15.7% share on 18 December."
+
+  - id: kapitalis-pays-bas-olive-dattes-2026-12-19
+    title: "Pays-Bas | Tunisie : Des produits emblématiques, des savoir-faire à partager"
+    publisher: Kapitalis
+    date: "2026-12-19"
+    url: https://kapitalis.com/tunisie/2026/12/19/pays-bas-tunisie-des-produits-emblematiques-des-savoir-faire-a-partager/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      À l’occasion de la Journée diplomatique dédiée à l’huile d’olive et aux
+      dattes tunisiennes, l’Ambassadeure des Pays-Bas, Dewi van de Weerd, s’est
+      rendue à l’Académie diplomatique internationale de Tunis. Une rencontre
+      placée sous le signe du dialogue économique et du savoir-faire, visant à
+      renforcer les passerelles entre entrepreneurs tunisiens et partenaires
+      néerlandais. ... Du soutien à l’entrepreneuriat, à l’innovation et à
+      l’accès aux marchés, aux formations en matière de promotion commerciale et
+      de diplomatie économique proposées chaque année dans le cadre du programme
+      Shiraka, les Pays-Bas contribuent depuis plusieurs années au développement
+      de ces complémentarités.
+    note: "Published 19 December 2026 (feed timestamp 2026-12-18T23:13:38Z), signed 'Communiqué', read through the search-index rendering on 19 December 2026. Diplomatic-attendance note; Dutch ambassador Dewi van de Weerd has no canonical person record."
+
+  - id: jort-120-2026-12-18-fr
+    title: Journal officiel de la République tunisienne n° 120 du 18 décembre 2026, édition française
+    publisher: Imprimerie Officielle de la République Tunisienne
+    date: "2026-12-18"
+    url: https://jort.tn/pdf/journal-officiel/fr/2026/120/
+    tier: 1
+    lang: fr
+    excerpt: >-
+      OCR-index snippets (api.jort.tn, issue 120): "Date : 2026.12.18 16:55:38 +01'00'"; "Par
+      décret n° 2026-299 du 16 décembre 2026 ... Monsieur Boubaker Amaidi, est nommé conseiller
+      principal auprès du Président de la République, chargé des affaires juridiques."; "Par
+      décret n° 2026-300 du 16 décembre 2026 ... Monsieur Maher Ghedira, est nommé conseiller
+      principal auprès du Président de la République, chargé des dossiers sociaux."; "Par décret
+      n° 2026-301 du 16 décembre 2026 ... Monsieur Mounir Badri, est nommé conseiller auprès du
+      Président de la République, chargé du protocole."; "Par décret n° 2026-302 du 15 décembre
+      2026 ... Madame Malek Najar, inspecteur en chef des ... est nommée directrice générale de
+      l'Institut national Mongi Ben Hmida de neurologie."
+    note: >-
+      French edition, 169th year, n° 120, Friday 18 December 2026 / 9 Rajab 1448 (PDF signature
+      2026.12.18 16:55:38 +01:00). iort.tn homepage listed "رائد عدد : 120 بتاريخ 2026/12/18" at
+      14:04 UTC on 19 December 2026; index.jort.tn (generated_at 2026-12-19T14:03:56.262Z)
+      counted 120 Arabic and 120 French issue PDFs for 2026. The full PDF could not be downloaded
+      directly: jort.tn, lake.jort.tn and ocr.jort.tn returned the Cloudflare challenge (403) and
+      https://www.pist.tn/jort/2026/2026F/Jo1202026.pdf (and the Arabic Jo1202026.pdf) returned
+      404 at 14:03-14:04 UTC on 19 December. Text fragments were read from the official JORT OCR
+      search index at https://api.jort.tn/search (collection journal-officiel, language fr, year
+      2026, issue 120, pages 1-19) and cross-checked with press transcriptions. Page 4 carries
+      decrees 2026-299, 2026-300 and 2026-301; page 9 carries decree 2026-302. Other issue-120
+      acts are listed in the notes.
+
+  - id: businessnews-presidential-advisers-2026-12-18
+    title: "Présidence de la République : Kaïs Saïed nomme trois nouveaux conseillers"
+    publisher: Business News
+    date: "2026-12-18"
+    url: https://businessnews.com.tn/2026/12/18/presidence-de-la-republique-kais-saied-nomme-trois-nouveaux-conseillers/1434595/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Trois nouvelles nominations ont été décidées à la présidence de la République. Publiés dans
+      le Journal officiel de la République tunisienne (JORT) du vendredi 18 décembre 2026, trois
+      décrets présidentiels datés du 16 décembre font évoluer les fonctions de Boubaker Amaidi,
+      Maher Ghedira et Mounir Badri au sein de l'entourage de Kaïs Saïed. Boubaker Amaidi est
+      ainsi nommé conseiller principal auprès du président de la République, chargé des affaires
+      juridiques, en vertu du décret n° 2026-299. ... Maher Ghedira est, pour sa part, promu
+      conseiller principal auprès du chef de l'État, chargé des dossiers sociaux, conformément au
+      décret n° 2026-300. ... Enfin, Mounir Badri est nommé conseiller auprès du président de la
+      République, chargé du protocole, en vertu du décret n° 2026-301. Il avait précédemment été
+      nommé attaché à la présidence en février 2024.
+    note: >-
+      By Sarra Hlaoui, published 18 December 2026; metadata datePublished 2026-12-18T17:42:28Z,
+      dateModified 2026-12-18T17:45:33Z. The page carries an "Article réservé aux abonnés" label;
+      the quoted body was read in the page's search/curl rendering on 19 December 2026. Gives the
+      decree-to-name mapping 2026-299 Amaidi, 2026-300 Ghedira, 2026-301 Badri and the prior roles
+      (Amaidi previously adviser for the same legal portfolio; Ghedira previously adviser for
+      social affairs; Badri attaché at the presidency since February 2024).
+
+  - id: realites-presidential-advisers-2026-12-18
+    title: "Présidence de la République : trois nouvelles nominations"
+    publisher: Réalités Magazine
+    date: "2026-12-18"
+    url: https://realites.com.tn/fr/presidence-de-la-republique-trois-nouvelles-nominations/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      En vertu de trois décrets présidentiels datés du 16 décembre 2026, de nouvelles nominations
+      ont été effectuées au sein du cabinet de la Présidence de la République. Ainsi, Boubaker
+      Amidi a été nommé premier conseiller auprès du président de la République, chargé des
+      affaires juridiques, en vertu du décret n° 299. De son côté, Maher Ghdira rejoint l'équipe
+      présidentielle en qualité de premier conseiller chargé des dossiers sociaux, conformément
+      au décret n° 300. Enfin, le décret n° 301 porte nomination de Mounir El Badri au poste de
+      conseiller auprès du président de la République, chargé des services du protocole. Les
+      nominations ont été publiées dans le Journal officiel de la République tunisienne daté du
+      18 décembre.
+    note: >-
+      By WKB, 18 December 2026, read on 19 December 2026. Spelling variants Amidi/Ghdira/El Badri;
+      confirms decrees 299, 300 and 301 dated 16 December and publication in the JORT of 18
+      December 2026.
+
+  - id: leconomiste-presidential-advisers-2026-12-19
+    title: Trois nouveaux conseillers nommés à la présidence de la République
+    publisher: L'Économiste Maghrébin
+    date: "2026-12-19"
+    url: https://www.leconomistemaghrebin.com/2026/12/19/trois-nouveaux-conseillers-nommes-a-la-presidence-de-la-republique/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Trois nouvelles nominations ont été annoncées à la présidence de la République tunisienne, à
+      la faveur de décrets publiés au Journal officiel de la République tunisienne (JORT) du
+      vendredi 18 décembre 2026. En vertu du décret n° 299 de 2026, daté du 16 décembre, Boubaker
+      Amidi a été nommé premier conseiller auprès du président de la République, chargé des
+      affaires juridiques. Le décret n° 300 de 2026 porte nomination de Maher Ghdira en qualité de
+      premier conseiller auprès du chef de l'État, chargé des dossiers sociaux. Enfin, Mounir El
+      Badri a été nommé conseiller auprès du président de la République, chargé des services du
+      protocole, conformément au décret n° 301 de 2026.
+    note: >-
+      By Dorsaf Selmi, published 19 December 2026 at 8:51 AM, read on 19 December 2026.
+      Corroborates the three decrees, dates and portfolios.
+
+  - id: tunisie-telegraph-presidential-advisers-2026-12-18
+    title: ثلاثة مستشارين جدد في قصر قرطاج.. ماذا نعرف عن مساراتهم المهنية؟
+    publisher: Tunisie Telegraph
+    date: "2026-12-18"
+    url: https://tunisie-telegraph.com/2026/12/%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%D9%86-%D8%AC%D8%AF%D8%AF-%D9%81%D9%8A-%D9%82%D8%B5%D8%B1-%D9%82%D8%B1%D8%B7%D8%A7%D8%AC-%D9%85%D8%A7%D8%B0%D8%A7-%D9%86%D8%B9%D8%B1%D9%81-%D8%B9%D9%86/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      صدر بالرائد الرسمي للجمهورية التونسية بتاريخ 18 ديسمبر 2026 ثلاثة أوامر رئاسية تتعلق
+      بتسمية مستشارين لدى رئيس الجمهورية، وهم بوبكر عميدي المكلف بالشؤون القانونية، وماهر غديرة
+      المكلف بالملفات الاجتماعية، ومنير البادري المكلف بمصالح التشريفات. بمقتضى الأمر عدد 299 لسنة
+      2026، تمت تسمية بوبكر عميدي مستشاراً أول لدى رئيس الجمهورية مكلفاً بالشؤون القانونية. ...
+      بمقتضى الأمر عدد 300 لسنة 2026، تمت تسمية ماهر غديرة مستشاراً أول لدى رئيس الجمهورية مكلفاً
+      بالملفات الاجتماعية. ... بمقتضى الأمر عدد 301 لسنة 2026، تمت تسمية منير البادري مستشاراً لدى
+      رئيس الجمهورية مكلفاً بمصالح التشريفات.
+    note: >-
+      Published 18 December 2026, read through the search rendering on 19 December 2026. Gives the
+      Arabic names and confirms the three instruments are dated 16 December 2026 and published in
+      the JORT of 18 December 2026 (calls them أوامر رئاسية; the French edition uses décrets).
+      Notes Badri was appointed attaché at the presidency by decree 2024-116 of 12 February 2024.
+
+  - id: kapitalis-onat-fraude-immobiliere-2026-12-18
+    title: "Affaire de fraude immobilière | L'Ordre des avocats apporte une mise au point ferme"
+    publisher: Kapitalis
+    date: "2026-12-18"
+    url: https://kapitalis.com/tunisie/2026/12/18/affaire-de-fraude-immobiliere-lordre-des-avocats-apporte-une-mise-au-point-ferme/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Ordre national des avocats de Tunisie (Onat) a publié, ce vendredi 18 décembre 2026, une
+      mise au point appelant à la rigueur et au respect de la déontologie journalistique à la
+      suite de la diffusion, avant hier d'une information présentant un suspect impliqué dans une
+      affaire de fraude immobilière comme étant un « avocat ». ... l'Onat affirme que les données
+      administratives consignées dans le procès-verbal d'enquête confirment que l'individu
+      concerné a été radié du tableau des avocats en vertu d'une décision disciplinaire à
+      exécution immédiate datant du 9 mai 2025. ... à date du 16 décembre 2026, ni le ministère
+      public ni le juge d'instruction n'ont engagé de procédure judiciaire à l'encontre d'un
+      avocat en exercice dans cette affaire.
+    note: >-
+      By Y. N., published 18 December 2026; metadata datePublished 2026-12-18T21:49:26Z,
+      dateModified 2026-12-18T21:58:19Z; read in full on 19 December 2026. Says ONAT published the
+      mise au point on Friday 18 December and criticises an unnamed private radio station for
+      repeated lapses.
+
+  - id: kapitalis-ar-onat-letter-2026-12-18
+    title: "بث اخبار متعلقة بمنظوريها في صيغ لا تطابق الحقيقة، عمادة المحامين تراسل موزاييك"
+    publisher: Kapitalis (Anbaa Tounes)
+    date: "2026-12-18"
+    url: https://kapitalis.com/anbaa-tounes/2026/12/18/%d8%a8%d8%ab-%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d9%85%d8%aa%d8%b9%d9%84%d9%82%d8%a9-%d8%a8%d9%85%d9%86%d8%b8%d9%88%d8%b1%d9%8a%d9%87%d8%a7-%d9%81%d9%8a-%d8%b5%d9%8a%d8%ba-%d9%84%d8%a7-%d8%aa%d8%b7%d8%a7/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      في ما يلي نشر المراسلة التي وجّهتها عمادة المحامين اليوم 18 ديسمبر 2026 إلى إذاعة موزاييك
+      ... من عميد الهيئة الوطنية للمحامين بتونس إلى الممثل القانوني لإذاعة موزاييك إف إم ... والحال
+      ان محضر الأبحاث يحتوي معطيات ادارية مثبتة تفيد ان المعني بالبحث قد تم المحو على اسمه من جدول
+      المحامين بموجب قرار تأديبي مكسي بالنفاذ العاجل منذ 09 ماي 2025 ومنذ التاريخ زالت عنه صفة
+      المحامي، ولم تقم النيابة العمومية ولا حاكم التحقيق يوم 16 ديسمبر 2026 باي اجراء يهم محاميا في
+      الملف. ... والسلام. العميد بوبكر بالثابت
+    note: >-
+      Published 18 December 2026 (WP API date_gmt 2026-12-18T19:30:56Z, modified 19:31:46Z; page
+      shows 20:30 Tunis), read in full on 19 December 2026. Reproduces the full Arabic letter
+      addressed to the legal representative of Mosaique FM and signed by dean Boubaker Bethabet.
+      The publisher notes the original letter contains the typo "16 ديسمبر 2016" where 2026 is
+      meant ("هكذا وردت في النص الأصلي بدلاً من 2026"). The letter also says the radio item was
+      broadcast on the evening of 16 December and republished under the same headline without
+      naming its source, and recalls earlier oral warnings.
+
+  - id: mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+    title: "شبكة تدليس عقود عقارات: هيئة المحامين تُوضح.. وموزاييك تُعقّب"
+    publisher: Mosaique FM
+    date: "2026-12-18"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1540830/%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D8%B9%D9%82%D9%88%D8%AF-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D9%86-%D8%AA-%D9%88%D8%B6%D8%AD-%D9%88%D9%85%D9%88%D8%B2%D8%A7%D9%8A%D9%8A%D9%83-%D8%AA-%D8%B9%D9%82-%D8%A8
+    tier: 3
+    lang: ar
+    excerpt: >-
+      إثر نشر خبر يتعلق بـ''تفكيك شبكة تعمد تدليس عقود بيع عقارات يتزعمها محامي ..''، ورد توضيح
+      من الهيئة الوطنية للمحامين يؤكد أن الشخص المتهم قد تم شطبه من جدول المحامين بموجب قرار
+      تأديبي عاجل النفاذ منذ 09 ماي 2025. وأوضحت الهيئة أن المتهم في القضية زالت عنه صفة المحامي
+      منذ ذلك التاريخ و لا يمكن بالتالي ان تعتبره النيابة العمومية ولا حاكم التحقيق يوم نشر الخبر
+      حاملا لصفة محامي في هذا الملف. ودعا توضيح الهيئة للكف عن تشويه مهنة المحاماة. ... تعقيب
+      موزاييك .. وتجدر الإشارة إلى أن المتهم قام بالأفعال المنسوبة إليه من تحرير عقد التنازل بخصوص
+      العقار المذكور عام 2023 وقرار التشطيب عليه صدر عام 2025 أي أنه كان مباشرا للمحاماة زمن
+      تحريره العقد موضوع القضية ... علما أن تحرير العقود الناقلة للملكية من اختصاص المحامين وعدول
+      الاشهاد وحافظ الملكية العقارية فقط.
+    note: >-
+      Published 18 December 2026; JSON-LD datePublished 2026-12-18T18:23:00+00:00, dateModified
+      2026-12-19T14:01:06+00:00; read through the page's embedded JSON on 19 December 2026. The
+      page carries ONAT's clarification and an appended "تعقيب موزاييك" (Mosaique's response)
+      saying the alleged deed was drafted in 2023 and the strike-off decision came in 2025, so he
+      was practising law when he drafted the deed, and that ownership-transfer deeds are reserved
+      to lawyers, notaries and the land-registry conservator. Article id 1540830.
+
+  - id: babnet-onat-aouina-2026-12-18
+    title: "هيئة المحامين تنتقد إذاعة خاصة بسبب خبر حول شبكة لتدليس عقود بيع يتزعمها محام"
+    publisher: Babnet
+    date: "2026-12-18"
+    url: https://www.babnet.net/rttdetail-341786.asp
+    tier: 3
+    lang: ar
+    excerpt: >-
+      عبّرت الهيئة الوطنية للمحامين بتونس عن رفضها لما وصفته بـ«المنهج الانتقائي لبث الأخبار حول
+      قضايا تتعلق بمحامين وفي صيغ لا تطابق حقيقة الوقائع»، وذلك في مراسلة وجهتها إلى إحدى الإذاعات
+      الخاصة ونشرت نصها الجمعة 18 ديسمبر. ... واعتبرت هيئة المحامين أن تقديم الخبر دون الإشارة إلى
+      أن المحامي المعني سبق أن تم شطبه من جدول المحاماة بموجب قرار تأديبي صدر في ماي 2025، من
+      شأنه أن يقدم معطيات غير مكتملة للرأي العام ويسيء إلى العمل الصحفي ومهنة المحاماة.
+    note: >-
+      Published Friday 18 December 2026 at 21:29; metadata datePublished
+      2026-12-18T21:29:11+01:00 (= 20:29 UTC), read on 19 December 2026. Summarises the ONAT
+      letter to a private radio station without naming the station or the addressee; confirms the
+      May 2025 disciplinary strike-off.
+
+  - id: assarih-onat-aouina-2026-12-18
+    title: "'محام' يتزّعم شبكة تدليس وثائق عقارات..هيئة المحامين ترّد وتوضح"
+    publisher: Assarih
+    date: "2026-12-18"
+    url: https://assarih.com/%d9%85%d8%ad%d8%a7%d9%85-%d9%8a%d8%aa%d8%b2%d9%91%d8%b9%d9%85-%d8%b4%d8%a8%d9%83%d8%a9-%d8%aa%d8%af%d9%84%d9%8a%d8%b3-%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%87/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      على إثر نشر خبر يتعلق بتفكيك شبكة تمارس تدليس عقود بيع عقارات يتزعمها 'محام'، أصدرت الهيئة
+      الوطنية للمحامين توضيحًا أكدت فيه أن الشخص المتهم تم شطبه من جدول المحامين بموجب قرار تأديبي
+      عاجل النفاذ منذ 9 ماي 2025. وأوضحت الهيئة أن صفة المحامي زالت عن المعني منذ ذلك التاريخ،
+      وبالتالي لا يمكن للنيابة العمومية ولا لحاكم التحقيق اعتباره حاملا لصفة محامي في هذا الملف
+      يوم نشر الخبر، ودعا التوضيح إلى الكف عن تشويه مهنة المحاماة.
+    note: >-
+      Published 18 December 2026; metadata datePublished 2026-12-18T20:23:49+00:00; by محمد
+      المحسن; read on 19 December 2026. Relays ONAT's clarification with the strike-off date 9
+      May 2025 and the sentence on the prosecutor and investigating judge.
+
+events:
+  - id: ev-belloumi-boughdiri-appeal-dismissal-2026-12-18
+    date: "2026-12-18"
+    title_en: "Tunis appeal court quashes default conviction and upholds dismissal of journalists Hamza Belloumi and Insaf Boughdiri in Marzouki video case"
+    title_fr: "La cour d'appel de Tunis annule la condamnation par défaut et confirme le non-lieu en faveur des journalistes Hamza Belloumi et Insaf Boughdiri dans l'affaire de la vidéo de Moncef Marzouki"
+    title_ar: "محكمة الاستئناف بتونس تنقض الحكم الغيابي وتقرّ عدم سماع الدعوى في حق الصحفيين حمزة البلومي وإنصاف البوغديري في قضية الفيديو المفبرك للمنصف المرزوقي"
+    category: legal
+    subcategory: appeal-ruling
+    location:
+      - gov-tunis
+    actors:
+      - hamza-belloumi
+      - insaf-boughdiri
+      - moncef-marzouki
+    institutions:
+      - judiciary
+    causes: []
+    consequences: []
+    summary: >-
+      On Friday 18 December 2026 the criminal chamber (chambre correctionnelle;
+      Arabic الدائرة الجناحية) of the Tunis Court of Appeal (Cour d'appel de
+      Tunis; محكمة الاستئناف بتونس) ruled in the case against the journalists
+      Hamza Belloumi and Insaf Boughdiri arising from a complaint by former
+      interim president Moncef Marzouki. Business News, Tunisie Numérique,
+      Réalités Magazine, Tunisie Telegraph, Al-Chourouk, Babnet, Hakaek Online
+      and Espacemanager report that the chamber upheld the first-instance
+      dismissal (non-lieu; relaxe; Arabic عدم سماع الدعوى, non-suit) in favour
+      of both journalists and quashed the judgment rendered by default (par
+      défaut; غيابياً) that had sentenced each of them to one year in prison and
+      a fine. Kapitalis, in an evening item published after the other reports,
+      attributed the announcement to a post on Belloumi's own Facebook page and
+      said the court "annula le jugement d'un an ferme, rendu initialement par
+      défaut"; it did not name the fine or the first-instance outcome. The
+      reports name both journalists: Belloumi was the presenter of the
+      political programme "Al Youm Athamen" ("Le Huitième Jour", اليوم الثامن)
+      on El Hiwar Ettounsi and Boughdiri its editor-in-chief. The case dates to
+      May 2015, when the programme broadcast a clip attributed to Marzouki that
+      was later found to have been manipulated; Belloumi apologised on air and
+      the team issued a correction. Marzouki filed a complaint in 2015 (in
+      Manouba, per Directinfo/TAP, Kapitalis and AFPC-USA).
+
+      The 18 December ruling is the same case as the in-absentia sentence
+      recorded in canonical ev-press-belloumi-hamza and
+      ev-press-boughdiri-insaf (2015 manipulated-video complaint; one year in
+      prison in the appeal), not a distinct case. Its immediate procedural
+      antecedent is the opposition (اعتراض) filed by both journalists against
+      the default appeal judgment: on Tuesday 21 July 2026 the summer criminal
+      chamber of the Tunis Court of Appeal accepted the opposition, annulled
+      the default judgment, ordered a fresh examination and set the hearing for
+      2 December 2026 (Business News, Mosaique FM, Kapitalis, Tunisie
+      Telegraph). The default conviction thus ceased to be enforceable on 21
+      July 2026. On 18 December 2026 the chamber quashed that default judgment
+      and upheld the first-instance dismissal. Business News, Tunisie Numérique,
+      Réalités, Espacemanager and Tunisie Telegraph describe the dismissal as
+      final and the case as closed; no source read says whether cassation is
+      open.
+
+      The default appeal judgment was rendered in the journalists' absence. Its
+      date is reported as June 2026 by Belloumi in a statement to TAP
+      (Directinfo, 18 July 2026) and by Tunisie Telegraph, and as "summer 2026"
+      by Réalités and Espacemanager; the journalists disclosed it publicly on
+      17 July 2026 (Business News, La Presse, Webdo). No source read gives the
+      1 July 2026 date carried by the two canonical events. The amount of the
+      fine in that default judgment is also reported inconsistently: the 18
+      December reports give 7,000 dinars each, while Business News (17 July
+      2026), the SNJT statement quoted by Business News (21 July 2026) and CPJ
+      (3 September 2026) give 8,000 dinars each. The 18 December ruling annuls
+      the default judgment as a whole, so the prison term and fine fall
+      together per the reports; the exact amount and the exact dispositive
+      wording await the judgment text.
+
+      The first-instance stage is described in two incompatible ways. The 18
+      December reports say the criminal chamber of the Tunis Court of First
+      Instance had ruled non-suit/dismissal (عدم سماع الدعوى; non-lieu;
+      relaxe) and the public prosecutor appealed. In July 2026, however,
+      Belloumi told TAP that a Manouba first-instance court had in 2024 issued
+      a default judgment imposing a fine (Directinfo/TAP, 18 July 2026), and
+      the SNJT statement reported by Kapitalis (18 July 2026) said that court
+      had convicted five journalists including Belloumi and Boughdiri of fines;
+      the OJDI (18 July 2026), La Presse (17 July 2026) and Webdo (17 July
+      2026) likewise relay a first-instance fine. Tunisie Telegraph (18
+      December 2026) explicitly notes the discrepancy between the account
+      accompanying the December decision and Belloumi's July statement; whether
+      these are two successive first-instance stages or conflicting
+      descriptions of one ruling is unresolved. Business News (17 July 2026)
+      also reported that Noureddine Ben Ticha and Chahrazed Akacha were
+      sentenced to one year and an 8,000-dinar fine in the same case, while
+      the 18 December reports read name only Belloumi and Boughdiri; the scope
+      of the 18 December ruling as to the other two is not established. No
+      judgment text, case number, chamber number or charge sheet was retrieved,
+      and none of the reports read states the formal charge.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Business News (18 December 2026, 12:41 Tunis) for the appellate chamber,
+      the 18 December ruling, confirmation of the first-instance non-lieu,
+      annulment of the default judgment with one year each and a 7,000-dinar
+      fine, the May 2015 broadcast, the prosecutor's appeal and the opposition;
+      Tunisie Numérique French and Arabic (Yassine Atoui, 18 December 2026) for
+      the same outcome in relaxe wording, 7,000 dinars each and the procedural
+      summary; Réalités Magazine (WKB, 18 December 2026) for the same outcome,
+      the roles of both journalists, 7,000 dinars each and the July opposition;
+      Al-Chourouk (18 December 2026, 11:08), Babnet (18 December 2026, 10:24)
+      and Hakaek Online (18 December 2026) for the Arabic non-suit wording,
+      quashing of the default judgment and 7,000 dinars each; Tunisie Telegraph
+      (18 December 2026) for the June 2026 default-judgment date, the 21 July
+      2026 opposition and its explicit note on the conflicting first-instance
+      accounts; Espacemanager (19 December 2026) for the final characterisation
+      and 7,000 dinars each; Kapitalis (18 December 2026, evening) for
+      Belloumi's Facebook announcement that the one-year firm default sentence
+      was annulled; Business News (17 July 2026), Kapitalis (18 July 2026),
+      Directinfo with TAP (18 July 2026), OJDI (18 July 2026), AFPC-USA (27
+      November 2026), Mosaique FM (21 July 2026) and Business News (21 July
+      2026) for the prior procedural history, the 8,000-dinar fine figure and
+      the Manouba-versus-Tunis first-instance discrepancy; Committee to Protect
+      Journalists (3 September 2026) for the canonical 8,000-dinar figure and
+      the status before the 2 December 2026 hearing.
+    reasoning: >-
+      Grade B, not A: the 18 December ruling, its court and chamber, the date,
+      both names and the outcome (quashing of the default judgment and
+      upholding of the first-instance dismissal) are carried by separately
+      written credible reports in French and Arabic, including Business News
+      (12:41 Tunis), Tunisie Numérique (Yassine Atoui), Réalités Magazine
+      (WKB), Al-Chourouk, Babnet and Tunisie Telegraph, published hours before
+      Kapitalis's evening item based on Belloumi's Facebook page; the core fact
+      therefore does not rest on Kapitalis or the Facebook post alone. It is
+      not A because no judgment text, case number, chamber number, court
+      communiqué, hearing minute or direct TAP report was retrieved; the Arabic
+      texts of Al-Chourouk, Babnet, Hakaek Online, Tunisie Numérique Arabic and
+      Tunisie Telegraph are near-identical and appear to descend from one
+      common copy rather than five independent witnesses, and the French
+      accounts share a common narrative. The record is a single event because
+      all reports describe one ruling on one day; the 18 December ruling is
+      the same case as canonical ev-press-belloumi-hamza and
+      ev-press-boughdiri-insaf, whose "convicted in absentia; free" outcome
+      clause is superseded by the 21 July 2026 opposition and this final
+      ruling. Those canonical records are dated 2026-07-01, but no source read
+      gives 1 July 2026: Belloumi via TAP and Tunisie Telegraph say June 2026,
+      Réalités and Espacemanager say summer 2026, and the sentence was
+      disclosed on 17 July 2026; that date and the fine amount (7,000 versus
+      8,000 dinars) are left open in disputes and flags rather than silently
+      changed. The first-instance stage is likewise left open because December
+      reports say dismissal while Belloumi's July account and the SNJT say a
+      2024 Manouba default fine; Tunisie Telegraph flags the conflict. Scope
+      as to Noureddine Ben Ticha and Chahrazed Akacha, named by Business News
+      on 17 July as also sentenced in the same case, is unresolved because no
+      18 December report read names them. All cited ids were checked in
+      canonical data: hamza-belloumi, insaf-boughdiri and moncef-marzouki in
+      data/people.yaml; judiciary in data/institutions.yaml; gov-tunis in
+      data/regions.yaml; committee-to-protect-2026-09-03-fcdc2 in
+      data/sources.yaml. No canonical event records this 18 December ruling.
+    falsifiable_by: >-
+      The 18 December 2026 judgment text, its case number, a Tunis Court of
+      Appeal communiqué, hearing minute or TAP judicial report would settle the
+      exact dispositif (non-suit, dismissal or acquittal), whether the ruling
+      is final or open to cassation, the formal charge and the fine amount
+      (7,000 or 8,000 dinars per person). The June/July 2026 default appeal
+      judgment, the 2024 Manouba first-instance file and the 21 July 2026
+      opposition order would settle the date of the default conviction and
+      whether the first-instance stage was a dismissal or a default fine. A
+      court document or report naming Noureddine Ben Ticha or Chahrazed Akacha
+      in the 18 December ruling would settle its scope. A correction by any
+      cited outlet on the date, chamber, fine or outcome would change the
+      corresponding clause.
+    disputes:
+      - claim: >-
+          The default appeal judgment quashed on 18 December 2026 had sentenced
+          each journalist to one year in prison and a 7,000-dinar fine.
+        held_by: >-
+          Business News (18 December 2026), Tunisie Numérique French and Arabic
+          (18 December 2026), Réalités Magazine (18 December 2026), Al-Chourouk
+          (18 December 2026), Babnet (18 December 2026), Hakaek Online (18
+          December 2026), Tunisie Telegraph (18 December 2026) and Espacemanager
+          (19 December 2026)
+        source: businessnews-belloumi-appel-2026-12-18
+        assessment: >-
+          Business News (17 July 2026), the SNJT statement quoted by Business
+          News (21 July 2026) and CPJ (3 September 2026, canonical source
+          committee-to-protect-2026-09-03-fcdc2) give 8,000 dinars each;
+          Directinfo/TAP (18 July 2026) and Kapitalis (18 July 2026) give no
+          amount. No judgment text was read. The 18 December ruling annuls the
+          default judgment as a whole on all accounts; the fine figure is left
+          open and is not used to change the canonical events silently.
+        status: open
+      - claim: >-
+          The first-instance court had ruled non-suit/dismissal (عدم سماع
+          الدعوى; non-lieu; relaxe) in favour of Belloumi and Boughdiri before
+          the public prosecutor appealed.
+        held_by: >-
+          Business News (18 December 2026), Tunisie Numérique (18 December
+          2026), Réalités Magazine (18 December 2026), Al-Chourouk (18 December
+          2026), Babnet (18 December 2026), Hakaek Online (18 December 2026),
+          Espacemanager (19 December 2026) and Tunisie Telegraph (18 December
+          2026)
+        source: directinfo-tap-belloumi-2026-07-18
+        assessment: >-
+          Belloumi told TAP in July 2026 that a Manouba first-instance court
+          had in 2024 issued a default judgment imposing a fine (Directinfo/TAP,
+          18 July 2026), and the SNJT statement reported by Kapitalis (18 July
+          2026) said that court had convicted five journalists including
+          Belloumi and Boughdiri of fines; OJDI (18 July 2026) relays a
+          first-instance fine. Tunisie Telegraph (18 December 2026) explicitly
+          notes the contradiction. It may reflect an intervening opposition or
+          two different first-instance rulings, or a reporting error; no court
+          record was read, so the discrepancy is left open.
+        status: open
+    sources:
+      - kapitalis-belloumi-appel-2026-12-18
+      - businessnews-belloumi-appel-2026-12-18
+      - tunisienumerique-belloumi-appel-2026-12-18
+      - tunisienumerique-ar-belloumi-appel-2026-12-18
+      - realites-belloumi-appel-2026-12-18
+      - alchourouk-belloumi-appel-2026-12-18
+      - babnet-belloumi-appel-2026-12-18
+      - hakaek-belloumi-appel-2026-12-18
+      - tunisie-telegraph-belloumi-appel-2026-12-18
+      - espacemanager-belloumi-appel-2026-12-19
+      - businessnews-belloumi-opposition-2026-07-21
+      - mosaique-belloumi-opposition-2026-07-21
+      - directinfo-tap-belloumi-2026-07-18
+      - businessnews-belloumi-condamnation-2026-07-17
+      - kapitalis-snjt-belloumi-2026-07-18
+      - afpc-belloumi-2026-11-27
+      - marsad-ojdi-belloumi-2026-07-18
+      - committee-to-protect-2026-09-03-fcdc2
+
+  - id: ev-mzabi-numidia-block-transfers-2026-12-16
+    date: "2026-12-16"
+    title_en: "Moncef Mzabi transfers five Bourse de Tunis blocks worth about TND 245.5 million to Numidia Finance"
+    title_fr: "Moncef Mzabi transfère à Numidia Finance cinq blocs cotés à la Bourse de Tunis pour environ 245,5 millions de dinars"
+    category: economic
+    subcategory: ownership-change
+    location:
+      - gov-tunis
+    actors:
+      - moncef-mzabi
+    institutions:
+      - attijari-bank
+      - uib
+      - poulina
+    causes: []
+    consequences: []
+    documents:
+      - https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261216.pdf
+      - https://www.tunis-stockexchange.com/sites/default/files/pdf_export/2026/12/daily/fr/fr-physionomie-seance-2026-12-16.pdf
+      - https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/
+      - https://www.ilboursa.com/marches/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance_66453
+    summary: >-
+      On Wednesday 16 December 2026 the Bourse de Tunis recorded five block
+      trades on listed shares. BVMT's Bulletin officiel n° 8987 of that day (p.
+      15) lists them, and the session's Physionomie boursière gives the same
+      aggregate of 5 blocks, 12,671,591 shares and TND 245,498,851 (96.94% of
+      equity trading value that session): ATTIJARI BANK, 1,270,937 shares at
+      TND 83.500 = TND 106,123,239.500 (2.54% of the bank's 50,000,000 shares);
+      ARTES (Automobile Réseau Tunisien et Services), 10,370,627 shares at TND
+      9.850 = TND 102,150,675.950 (27.11% of 38,250,000 shares); UIB, 746,013
+      shares at TND 36.200 = TND 27,005,670.600 (2.16% of capital); POULINA
+      GROUP HOLDING (PGH), 232,688 shares at TND 25.500 = TND 5,933,544.000;
+      and ASTREE, 51,326 shares at TND 83.500 = TND 4,285,721.000. The exact sum
+      of the five lines is TND 245,498,851.050 (about TND 245.50 million).
+      Webmanagercenter's market wrap (with TAP, citing Tunisie Valeurs) reports
+      the same five blocks and approximate values the same day, and
+      TeraFinances reports the same quantities, prices and 245.499 MTND total
+      on 17 December. Neither the bulletin nor the session tables name the
+      seller, buyer or intermediary.
+
+      On 18 December 2026 African Manager (metadata 18:43 UTC) and ilBoursa
+      (published 15:47 Tunis), in near-identical wording, reported that the
+      five blocks were transfers by Moncef Mzabi to NUMIDIA FINANCE, described
+      as a management company created in December 2026 to manage his wealth, as
+      part of a wealth reorganisation. Their quantities, unit prices and issuer
+      names match BVMT's five lines exactly; their rounded line amounts (TND
+      102.15m, 106.12m, 27m, 5.93m and 4.28m) sum to TND 245.48m, the total
+      printed by African Manager, whereas the exact BVMT sum is TND
+      245,498,851.05. They
+      add that for ARTES the operation does not change the indirect control
+      exercised by Moncef Mzabi over the company. No source read reports a
+      change of control over the other four issuers.
+
+      BVMT's ARTES company fiche shows that at the ordinary general meeting of
+      24 June 2026 Moncef Mzabi directly held 11,299,565 ARTES shares (29.54% of
+      38,250,000), ahead of MKY Holding (9,102,292; 23.80%), MZ Holding Invest
+      (7,113,923; 18.59%) and Abu Dhabi Fund (3,564,827; 9.32%). TeraFinances
+      noted that the 10,370,627-share block represented 91.78% of Mzabi's
+      direct holding and that, if it came from one seller, only Mzabi held
+      enough to sell it; it framed an internal portfolio reorganisation to a
+      wealth-holding vehicle as a plausible hypothesis pending threshold-crossing
+      declarations. No BVMT director or significant-transaction declaration
+      naming Mzabi or NUMIDIA FINANCE was found in the exchange's company
+      publications for ARTES, ATTIJARI BANK, UIB or ASTREE as displayed on 19
+      December 2026. ARTES, ASTREE and NUMIDIA FINANCE have no canonical
+      institution or company records, so the event lists in institutions only
+      the three transferred issuers with canonical ids (Attijari Bank, UIB,
+      Poulina Group Holding) and names ARTES, ASTREE and NUMIDIA FINANCE in
+      prose only.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      African Manager (18 December 2026, metadata 18:43 UTC) and ilBoursa
+      (18 December 2026, 15:47) for attributing the five blocks to Moncef Mzabi
+      and NUMIDIA FINANCE, for NUMIDIA FINANCE's description as a December 2026
+      wealth-management company and for the statement that ARTES indirect
+      control is unchanged; BVMT
+      Bulletin officiel n° 8987 (16 December 2026, p. 15) and Physionomie
+      boursière (16 December 2026) for the five block trades, quantities,
+      prices, amounts and session total; BVMT ARTES issuer fiche (AGO 24 June
+      2026) for the pre-transfer ARTES shareholding; TeraFinances (17 December
+      2026) for the 27.11% and 29.54% ratios, the 91.78% hypothetical reduction
+      and the explicitly hypothetical characterisation; Webmanagercenter with
+      TAP/Tunisie Valeurs (16 December 2026) for the five-block market wrap.
+    reasoning: >-
+      Grade B, not A, for the event as named: BVMT's official bulletin documents
+      the five block trades at grade A (they match the press reports line for
+      line), but BVMT does not name the parties, and no BVMT or CMF declaration
+      naming Moncef Mzabi or NUMIDIA FINANCE was located. The naming and the
+      "no change in indirect control over ARTES" statement rest on African
+      Manager and ilBoursa, which carry near-identical copy four hours apart on
+      18 December 2026 (ilBoursa 15:47 Tunis; African Manager metadata 18:43
+      UTC), suggesting one relayed announcement rather than two independent
+      witnesses; that supports reported grade B with attribution, and the
+      record carries needs-primary-source. It is not grade
+      C because two established financial outlets carry the account and every
+      block detail is independently confirmed at grade A by BVMT; it would
+      become A if the underlying declaration naming the parties is obtained or
+      published. The five blocks are real market trades; ARTES and ASTREE have
+      no canonical institution records and NUMIDIA FINANCE has none, so only
+      existing ids are listed in actors (moncef-mzabi) and institutions
+      (attijari-bank, uib, poulina), with the two missing issuers and the
+      transferee named in prose. The exact arithmetic was checked: 10,370,627 x
+      9.850 = 102,150,675.95; 1,270,937 x 83.500 = 106,123,239.50; 746,013 x
+      36.200 = 27,005,670.60; 232,688 x 25.500 = 5,933,544.00; 51,326 x 83.500 =
+      4,285,721.00; total 245,498,851.05 TND. The 245.48 MTND figure in the
+      brief and African Manager is only the sum of rounded line items.
+      Location gov-tunis is the Tunis governorate of the Bourse de Tunis; the
+      parties' own locations are not given in the sources. Subcategory
+      ownership-change follows the existing canonical event
+      ev-advent-vermeg-acquisition-2026-11-02.
+    falsifiable_by: >-
+      A BVMT or CMF significant-transaction or threshold-crossing declaration by
+      Moncef Mzabi, NUMIDIA FINANCE or another counterparty covering the 16
+      December 2026 blocks would confirm or correct the parties, quantities,
+      prices, total, the description of NUMIDIA FINANCE and any control
+      statement. Evidence that one or more of the five blocks had a different
+      seller or buyer, that the ARTES block changed Mzabi's indirect control,
+      that NUMIDIA FINANCE was not created in December 2026 or is not a
+      management company, or that the amounts differ from TND 245,498,851.05
+      would require revising the record. A retraction or correction by African
+      Manager or ilBoursa would also test the attribution.
+    disputes: []
+    sources:
+      - bvmt-bull-8987-2026-12-16
+      - bvmt-physionomie-2026-12-16
+      - bvmt-artes-fiche-2026-06-24
+      - am-mzabi-numidia-2026-12-18
+      - ilboursa-mzabi-numidia-2026-12-18
+      - terafinances-blocs-2026-12-17
+      - wmc-bourse-tunis-2026-12-16
+
+  - id: ev-ben-yedder-phenicie-amen-bank-2026-12-18
+    date: "2026-12-18"
+    title_en: "Halim Ben Yedder transfers 122,223 Amen Bank shares to Phénicie pour l'Investissement in a TND 11 million block trade"
+    title_fr: "Halim Ben Yedder cède 122 223 actions Amen Bank à Phénicie pour l'Investissement pour 11 millions de dinars"
+    category: economic
+    subcategory: ownership-change
+    location:
+      - gov-tunis
+    actors: []
+    institutions:
+      - amen-bank
+    causes: []
+    consequences: []
+    documents:
+      - https://tunis-stockexchange.com/sites/default/files/2026-12/AMEN-Halim-ben-Yader-18.12.2026.pdf
+      - https://www.tunis-stockexchange.com/sites/default/files/2026-12/AMEN-BANK-PHENICIA-18.12.2026.pdf
+      - https://www.tunis-stockexchange.com/sites/default/files/2026-12/Bull20261218.pdf
+      - https://africanmanager.com/halim-ben-yedder-transfere-ses-actions-amen-bank-a-phenicie-pour-linvestissement/
+    summary: >-
+      On Friday 18 December 2026 Halim Ben Yedder and Société Phénicie pour
+      l'Investissement each filed a signed "déclaration des opérations
+      significatives" with the Bourse de Tunis concerning Amen Bank. Halim Ben
+      Yedder's declaration records a cession of 122,223 Amen Bank shares at a
+      weighted average price of TND 90.000, for TND 11,000,070.000, dated 18
+      December 2026 and signed at Tunis the same day; it declares him a member
+      of the board of directors of PGI – Groupe Amen. Société Phénicie pour
+      l'Investissement's declaration records the matching acquisition of
+      122,223 Amen Bank shares at TND 90.000 for TND 11,000,070.000 on the same
+      date; it identifies the company by RNE 2011400N, seat "Tour Busines Lac
+      0, 1053 -Tunis", represented by gérant Houssein Mouelhi, and identifies
+      Halim Ben Yedder as the company's majority shareholder ("Actionnaire
+      Majoritaire") and a member of the board of PGI – Groupe Amen.
+      BVMT's Bulletin officiel n° 8988 of 18 December 2026 (p. 15) lists the
+      matching block trade of 122,223 AMEN BANK shares at TND 90.000 = TND
+      11,000,070, alongside a separate 11,400-share AMEN BANK block at TND
+      88.000 = TND 1,003,200 the same session; the declarations and bulletin
+      establish that the 122,223-share transfer was a block trade. African
+      Manager (19 December 2026), ilBoursa (18 December 2026), Managers.tn (19
+      December 2026) and irbe7 (19 December 2026) report the same transaction
+      and amounts; irbe7 adds that the 122,223 shares are about 0.35% of Amen
+      Bank's 34,920,000 shares and that the price was a 3.02% discount to the
+      TND 92.800 close. They describe the operation as a reclassification of
+      Halim Ben Yedder's direct holding into a company he majority-owns, while
+      noting that the declarations do not state the parties' resulting holdings,
+      their motivations or whether control changed. The declarations spell the
+      transferee "SOCIETE PHENICIE POUR L'INVESTISSEMENT" in the title and
+      "PHENICIA POUR L'INVESTISSEMENT" in the linked-person box; the media
+      render it "Phénicie pour l'Investissement". Halim Ben Yedder has no
+      canonical person record and Phénicie and PGI – Groupe Amen have no
+      canonical institution records, so actors is empty and only amen-bank is
+      listed in institutions; the parties are named in prose only.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      Grade A because two signed declarations dated 18 December 2026 on the
+      Bourse de Tunis website (read directly as PDFs on 19 December 2026) state
+      the same block of 122,223 Amen Bank shares at TND 90.000 for the exact
+      amount TND 11,000,070 in matching cession and acquisition lines, and the
+      exchange's Bulletin officiel n° 8988 of 18 December 2026 independently
+      records that exact block in its Marché de blocs table. The declarations
+      also supply the corporate identity of Phénicie (RNE 2011400N, gérant
+      Houssein Mouelhi), Halim Ben Yedder's majority-shareholder status in it
+      and his seat on the PGI – Groupe Amen board. The declarations do not give
+      pre- or post-transaction holdings, percentages or control outcome; the
+      "reclassification" wording is the press's reading (Managers, irbe7), not
+      a declaration statement, and is kept attributed. The separate 11,400-share
+      Amen Bank block at TND 88.000 in bulletin n° 8988 is not attributed to
+      Halim Ben Yedder or Phénicie and is not folded into the event. The date is
+      the transaction and declaration date (18 December 2026); African Manager's
+      publication is 19 December. No canonical event covers this transfer.
+      Event ids use only canonical ids: amen-bank exists; moncef-mzabi and
+      amel-ben-yedder are different people and neither is the actor here, so
+      actors is empty because Halim Ben Yedder has no person record. Location
+      gov-tunis is where the declarations were signed ("Fait à Tunis"). The
+      event is a transfer within the family holding perimeter, so subcategory
+      ownership-change follows ev-advent-vermeg-acquisition-2026-11-02;
+      institutions lists amen-bank as issuer. No canonical person or institution
+      record is created in this file.
+    falsifiable_by: >-
+      An amended or corrected declaration, a CMF or BVMT record showing a
+      different quantity, price, date or counterparty, or a BVMT bulletin
+      correction would test the transaction. A shareholding disclosure or a
+      correction showing that Halim Ben Yedder was not the majority shareholder
+      of Phénicie at 18 December 2026, that Phénicie is not the acquirer, or
+      that the transfer did not concern the 122,223-share block on bulletin
+      n° 8988 would refute the linkage. Post-transaction shareholder records
+      would establish the resulting holdings and whether control changed, which
+      the declarations leave open; the RNE register would confirm or correct
+      RNE 2011400N and the gérant. Evidence that the 11,400-share block, rather
+      than the 122,223-share block, was the declared transaction would correct
+      the record.
+    disputes: []
+    sources:
+      - bvmt-amen-halim-2026-12-18
+      - bvmt-amen-phenicie-2026-12-18
+      - bvmt-bull-8988-2026-12-18
+      - bvmt-amen-wassim-2026-11-19
+      - am-ben-yedder-phenicie-2026-12-19
+      - ilboursa-ben-yedder-phenicie-2026-12-18
+      - managers-ben-yedder-phenicie-2026-12-19
+      - irbe7-ben-yedder-phenicie-2026-12-19
+
+  - id: ev-saied-olive-oil-measures-2026-12-18
+    date: "2026-12-18"
+    title_en: "Saïed orders urgent measures on olive-oil prices after receiving agriculture minister Ben Cheikh"
+    title_fr: "Huile d’olive : Saïed ordonne des mesures urgentes après avoir reçu le ministre de l’Agriculture Ben Cheikh"
+    title_ar: "قيس سعيد يأمر باتخاذ تدابير عاجلة بشأن أسعار زيت الزيتون إثر استقباله وزير الفلاحة عز الدين بن الشيخ"
+    category: political
+    subcategory: presidential-audience
+    location:
+      - gov-tunis
+    actors:
+      - kais-saied
+      - ezzeddine-ben-cheikh
+    institutions:
+      - presidency
+    causes: []
+    consequences: []
+    summary: >-
+      On Friday 18 December 2026 at the Carthage palace in Tunis, President Kaïs
+      Saïed received the Minister of Agriculture, Water Resources and Fisheries,
+      Ezzeddine Ben Cheikh, and ordered him to take urgent measures to end the
+      difficulties of farmers affected by what the Presidency communiqué called
+      an "unacceptable" fall in olive-oil prices, according to the communiqué as
+      relayed by African Manager, La Presse de Tunisie, Business News,
+      Webmanagercenter, Mosaique FM, Radio Nationale and Al Chourouk on 19
+      December 2026. Business News gives the communiqué's publication time as
+      06:14 on Saturday 19 December 2026 and dates the audience to Friday 18
+      December; Radio Nationale places it at the Carthage palace. No official
+      communiqué page on carthage.tn was retrieved (see reasoning).
+
+      According to the relays, Saïed said prices no longer cover production
+      costs at any stage - harvest/picking, pressing (trituration), storage and
+      pruning (taille) - and that several farmers had given up harvesting their
+      olives, leaving the fruit on the trees after a year of work when the
+      season should have rewarded their efforts. He stressed the role of the
+      Office national de l'huile (ONH), whose storage capacity had barely
+      increased, and described that shortfall as one of the main causes of the
+      situation, penalising small farmers in particular. He said the state had
+      a duty to protect, support and stand by farmers to safeguard their rights
+      and the national economy, called for innovative and effective solutions,
+      and demanded that the offices and establishments under the Ministry of
+      Agriculture fully regain their role in supporting and promoting the
+      sector.
+
+      The communiqué relays no specific amount, price level, deadline, decree
+      or implementing instrument: it records an order to take urgent measures,
+      a call for innovative solutions and a demand that the ministry's bodies
+      recover their role. African Manager and La Presse also carry a political
+      passage in which Saïed says Tunisians remember the "assassinations,
+      pillages and vols" committed against them, evokes "traitors and corrupts"
+      nostalgic for colonisation and praises the martyrs of independence,
+      justice and national dignity; the Radio Nationale and Al Chourouk
+      versions stop at the sector passage.
+
+      Business News places the audience in the context of low ex-mill prices:
+      on 16 December Hamadi Boubakri of UTAP cited 9–9.5 DT per litre in the
+      North-West and 7–8.5 DT per litre in the Centre and the Sahel; the 23
+      October 2026 support package had provided 150 MDT for ONH purchases and
+      20 MDT in subsidised credit for small farmers; ONH was to start direct
+      purchases at six regional centres from 9 December (100 kg minimum, five
+      tonnes maximum per farmer); and forecasts put the 2026-27 campaign at
+      about 300,000 tonnes against nearly 500,000 tonnes the previous year.
+      This audience is separate from the restricted ministerial council of 23
+      October 2026 (ev-olive-sector-council-2026-10-23) and from the second
+      Journée de la diplomatie tunisienne pour l'huile d'olive et les dattes
+      held in Tunis on 18 December 2026 (see notes).
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Presidency of the Republic communiqué of 19 December 2026 on the 18
+      December 2026 audience, as relayed by African Manager (19 December 2026,
+      French), La Presse de Tunisie (19 December 2026, French), Business News
+      (19 December 2026, French), Webmanagercenter (19 December 2026, French),
+      Mosaique FM (19 December 2026, French), Radio Nationale (19 December
+      2026, Arabic) and Al Chourouk (19 December 2026, Arabic); the presidency's
+      own text was not retrieved.
+    reasoning: >-
+      Graded B, not A, because the presidency's communiqué itself was not
+      retrieved: carthage.tn's Arabic home and communiqués pages listed no item
+      after 15 December 2026 when checked on 19 December 2026, the French
+      communiqués path returned 404, and no TAP dispatch or presidency social
+      post was found. Seven relays were read, including state radio and
+      established French and Arabic outlets, and their wording is consistent
+      on the date, participants, "unacceptable" price fall, production-cost
+      stages, farmers renouncing the harvest, the ONH storage diagnosis and the
+      directives. Following the precedent of ev-saied-carthage-prices-waste-2026-11-06,
+      B grades agreement on what the communiqué says, not independent
+      verification of its claims: all relays reproduce one origin. The fall in
+      prices, the claim that they no longer cover costs, the renunciation of
+      the harvest and the ONH storage diagnosis are the president's statements;
+      no price series, ONH capacity figures or ministry report were retrieved.
+      Basis is "reported" and verification "needs-primary-source". The record
+      is new: canonical data has ev-olive-sector-council-2026-10-23 (23 October
+      2026 restricted ministerial council, economic/agriculture-support, C,
+      source african-manager-olive-council-2026-10-24) and no December 2026
+      olive-oil event. Actors use existing person ids kais-saied and
+      ezzeddine-ben-cheikh; institutions lists presidency (the ministry and ONH
+      have no institution records and are named in prose); location gov-tunis
+      follows the Carthage-palace presidential-audience precedents. Subcategory
+      presidential-audience is used on ev-saied-abbes-penrec-audience-2026-11-02;
+      the alternative presidential-declaration (ev-saied-carthage-prices-waste-2026-11-06)
+      would also fit the directive format. No amount, deadline or concrete
+      measure is recorded because the communiqué relays none.
+    falsifiable_by: >-
+      The presidency's own communiqué page, Facebook/X post or a TAP dispatch
+      for 18-19 December 2026 would confirm or correct the exact wording, date,
+      publication time and participants. Any official text announcing concrete
+      measures (decree, ONH purchase price or storage programme, ministry
+      instruction, budget line) would show implementation that this record does
+      not assert. A relay giving a different date, attendee list or wording
+      would correct the record, as would evidence that the audience was not at
+      the Carthage palace. ONH capacity data, ex-mill price series or ministry
+      figures would test the president's cost and storage diagnosis.
+    sources:
+      - african-manager-saied-olive-prices-2026-12-19
+      - lapresse-saied-olive-prices-2026-12-19
+      - businessnews-saied-olive-prices-2026-12-19
+      - webmanagercenter-saied-olive-prices-2026-12-19
+      - mosaiquefm-saied-olive-prices-2026-12-19
+      - radionationale-saied-olive-prices-2026-12-19
+      - alchourouk-saied-olive-prices-2026-12-19
+
+  - id: ev-jort-120-presidential-advisers-2026-12-16
+    date: "2026-12-16"
+    title_en: JORT 120 publishes three presidential decrees appointing or promoting advisers to the President of the Republic
+    title_fr: Le JORT n° 120 publie trois décrets présidentiels nommant ou promouvant des conseillers auprès du Président de la République
+    title_ar: الرائد الرسمي عدد 120 ينشر ثلاثة أوامر رئاسية بتسمية مستشارين لدى رئيس الجمهورية
+    category: political
+    subcategory: appointments
+    location: []
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+    causes: []
+    consequences: []
+    documents:
+      - https://jort.tn/pdf/journal-officiel/fr/2026/120/
+      - https://www.iort.tn/siteiort/
+      - https://www.pist.tn/jort/2026/2026F/Jo1202026.pdf
+      - https://businessnews.com.tn/2026/12/18/presidence-de-la-republique-kais-saied-nomme-trois-nouveaux-conseillers/1434595/
+    summary: >-
+      JORT n° 120 of Friday 18 December 2026 (French edition, 169th year, 9 Rajab 1448; PDF
+      digital-signature timestamp 2026.12.18 16:55:38 +01:00) publishes three presidential
+      decrees dated 16 December 2026 on the team of advisers to President Kaïs Saïed. Decree n°
+      2026-299 appoints Boubaker Amaidi conseiller principal auprès du Président de la République,
+      chargé des affaires juridiques; Business News says he was previously adviser in charge of
+      the same legal-affairs portfolio. Decree n° 2026-300 promotes Maher Ghedira to conseiller
+      principal auprès du Président de la République, chargé des dossiers sociaux; he had already
+      been adviser for social affairs. Decree n° 2026-301 appoints Mounir Badri conseiller auprès
+      du Président de la République, chargé du protocole; Business News says he had been attaché
+      at the presidency since February 2024. Business News (18 December 2026, 17:42 UTC),
+      Réalités Magazine (18 December 2026), L'Économiste Maghrébin (19 December 2026) and
+      Tunisie Telegraph (18 December 2026) report the same three decrees and portfolios, with
+      spelling variants (Amidi/Ghdira/El Badri; Arabic: بوبكر عميدي، ماهر غديرة، منير البادري).
+      The JORT OCR index confirms decrees 2026-299, 2026-300 and 2026-301 on page 4 of issue 120
+      and the names Amaidi, Ghedira and Badri; the full gazette PDF could not be downloaded
+      directly (see source notes). The decrees are dated 16 December, before the 17-18 December
+      window checked in the 18 December sweep, and were published in the issue that run found still
+      unpublished at 14:26 UTC on 18 December 2026.
+    confidence: A
+    basis: documented
+    reasoning: >-
+      Grade A because the official JORT n° 120 OCR index on api.jort.tn returns page-4 snippets
+      with the three decree numbers dated 16 December 2026 and the names Boubaker Amaidi, Maher
+      Ghedira and Mounir Badri with their portfolios, and iort.tn lists issue 120 dated
+      2026/12/18; four press reports read the same issue and give the exact decree-to-name
+      mapping and prior roles. The 18 December sweep checked at 14:26 UTC on 18 December and found issue 120
+      unpublished; the French PDF signature is 16:55:38 +01:00 (15:55:38 UTC) on 18 December,
+      and index.jort.tn at 2026-12-19T14:03:56Z shows 120 Arabic and 120 French issues for 2026.
+      PIST Jo120 paths returned 404 at 14:03-14:04 UTC on 19 December and jort.tn/lake.jort.tn
+      returned Cloudflare 403, so the full signed PDF was not read directly; the details rest on
+      the official container OCR index snippets (pages 4-5) and press transcriptions. No
+      canonical event records these three decrees; none of Amaidi, Ghedira or Badri has a
+      canonical person id, so actors lists only President Kaïs Saïed (the decrees are
+      presidential) and the three appointees are named in prose only. Presidency and kais-saied
+      exist in canonical data. The event date is the decree date (16 December 2026), consistent
+      with canonical JORT events; publication date is 18 December 2026. Other JORT 120 acts are
+      listed in the notes.
+    falsifiable_by: >-
+      The signed Arabic and French PDFs of JORT n° 120 at page 4 and the presidential decrees
+      2026-299, 2026-300 and 2026-301 would confirm or correct the names, spellings, decree
+      numbers, dates, prior roles and portfolios; the Arabic edition is authoritative. Evidence
+      that any decree bears a different number, date or appointee, that one of the appointments
+      was not published in issue 120, or that issue 120 was published on another date would
+      correct the record. Later decrees replacing these advisers or assigning the same
+      portfolios would supersede the appointments.
+    sources:
+      - jort-120-2026-12-18-fr
+      - businessnews-presidential-advisers-2026-12-18
+      - realites-presidential-advisers-2026-12-18
+      - leconomiste-presidential-advisers-2026-12-19
+      - tunisie-telegraph-presidential-advisers-2026-12-18
+
+  - id: ev-onat-statement-aouina-case-2026-12-18
+    date: "2026-12-18"
+    title_en: Tunisian bar association says El Aouina land-title forgery suspect was struck off the roll on 9 May 2025 and sends formal letter to Mosaique FM
+    title_fr: L'Ordre national des avocats affirme que le suspect de l'affaire des titres fonciers d'El Aouina a été radié du tableau le 9 mai 2025 et adresse une mise au point à Mosaique FM
+    title_ar: هيئة المحامين تقول إن المشتبه به في قضية تدليس عقود ملكية العقارات بالعوينة مشطوب من جدول المحامين منذ 9 ماي 2025 وتراسل موزاييك
+    category: legal
+    subcategory: land-title-forgery
+    location:
+      - gov-tunis
+    actors:
+      - boubaker-bethabet
+    institutions:
+      - onat
+    causes: []
+    consequences: []
+    documents:
+      - https://kapitalis.com/anbaa-tounes/2026/12/18/%d8%a8%d8%ab-%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d9%85%d8%aa%d8%b9%d9%84%d9%82%d8%a9-%d8%a8%d9%85%d9%86%d8%b8%d9%88%d8%b1%d9%8a%d9%87%d8%a7-%d9%81%d9%8a-%d8%b5%d9%8a%d8%ba-%d9%84%d8%a7-%d8%aa%d8%b7%d8%a7/
+      - https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1540830/%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%AF%D9%84%D9%8A%D8%B3-%D8%B9%D9%82%D9%88%D8%AF-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D9%86-%D8%AA-%D9%88%D8%B6%D8%AD-%D9%88%D9%85%D9%88%D8%B2%D8%A7%D9%8A%D9%8A%D9%83-%D8%AA-%D8%B9%D9%82-%D8%A8
+      - https://www.babnet.net/rttdetail-341786.asp
+    summary: >-
+      On Friday 18 December 2026 the Ordre national des avocats de Tunisie (ONAT / الهيئة
+      الوطنية للمحامين بتونس) issued a formal clarification and sent a letter signed by its dean
+      Boubaker Bethabet (بوبكر بالثابت) to the legal representative of Mosaique FM about
+      coverage of the El Aouina property-title forgery case. The letter objects to a news item
+      broadcast on the evening of 16 December 2026 and republished on the radio's website and
+      social pages under the headline "dismantling of a network forging property sale deeds led
+      by a lawyer", saying it summarised the investigation report (محضر الأبحاث) without naming
+      its source and omitted that the administrative data in that report show the person
+      concerned was removed from the roll of lawyers (المحو على اسمه من جدول المحامين) by a
+      disciplinary decision with immediate effect dated 9 May 2025 (09 ماي 2025). ONAT says that
+      since that date he no longer holds any lawyer status or prerogative, that as of 16
+      December 2026 neither the public prosecutor nor the investigating judge had taken any
+      measure concerning a practising lawyer in the case (لم تقم النيابة العمومية ولا حاكم
+      التحقيق يوم 16 ديسمبر 2026 بأي إجراء يهم محاميا في الملف), and asks the radio to take
+      measures to stop what it calls selective and unverified reporting, recalling earlier oral
+      warnings and defending the profession while affirming its attachment to a free and
+      professional press. Mosaique FM published the ONAT clarification on its Arabic site
+      (JSON-LD datePublished 2026-12-18T18:23:00+00:00, dateModified
+      2026-12-19T14:01:06+00:00) and appended its own response: the accused drew up the transfer
+      deed in 2023 and the disciplinary strike-off decision was issued in 2025, so he was
+      practising law when he drafted the deed at issue, and drafting ownership-transfer deeds
+      is reserved to lawyers, notaries and the land-registry conservator. Kapitalis French (18
+      December 2026, 21:49 UTC) reported the statement; Kapitalis Arabic Anbaa Tounes (18
+      December 2026, 19:30:56 UTC), Babnet (18 December 2026, 21:29 Tunis / 20:29 UTC) and
+      Assarih (18 December 2026, 20:23:49 UTC) relayed it. ONAT's own website avocat.org.tn did
+      not list the statement in its communiqués or news pages at check time on 19 December 2026
+      (latest communiqué dated 20 July 2026; the site identifies Boubaker Bethabet as dean for
+      2025-2028). The statement is attributed to ONAT; no source read names the suspect.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Ordre national des avocats de Tunisie (ONAT), letter of 18 December 2026 signed by dean
+      Boubaker Bethabet, as reproduced in Arabic by Kapitalis Anbaa Tounes and relayed by
+      Mosaique FM, Babnet, Assarih and Kapitalis French; the reply to ONAT is held by Mosaique
+      FM (18 December 2026).
+    reasoning: >-
+      Grade B: the statement is an official institutional act of ONAT (canonical institution
+      onat; signatory dean Boubaker Bethabet, canonical person boubaker-bethabet), read in full
+      in the Arabic letter text reproduced by Kapitalis Anbaa Tounes and confirmed on the day by
+      the addressee Mosaique FM plus Babnet, Assarih and Kapitalis French. It is not grade A
+      because ONAT's own site (avocat.org.tn) does not host the 18 December letter (latest
+      listed communiqué 20 July 2026, latest news 4 June 2026) and the original signed letter or
+      scan was not retrieved; the Kapitalis reproduction preserves the original's date typo
+      ("16 ديسمبر 2016", noted in parentheses as 2026). The event is distinct from the pending
+      the 16 December event ev-aouina-land-title-forgery-network-2026-12-16 (the 16 December
+      police/judicial operation): it records a separate 18 December institutional statement and
+      Mosaique's response. It bears on that candidate's open dispute over the lawyer's bar
+      status: ONAT confirms the 9 May 2025 strike-off with immediate effect and says the
+      prosecutor and investigating judge had taken no measure against a practising lawyer as of
+      16 December 2026; Mosaique FM replies that the deed was drafted in 2023 before the 2025
+      strike-off, when he was still practising, and that deed drafting belongs to lawyers,
+      notaries and the land-registry conservator. Both statements are kept attributed and the
+      disagreement over characterisation is recorded as an open dispute; neither statement
+      names the suspect or decides the criminal case. Location is gov-tunis because the case
+      concerns El Aouina in Tunis governorate; ONAT sits in Tunis. Only canonical ids onat,
+      boubaker-bethabet and gov-tunis are cited.
+    falsifiable_by: >-
+      Retrieval of the signed ONAT letter or an ONAT-hosted communiqué of 18 December 2026 on
+      avocat.org.tn or its official Facebook page would confirm or correct the letter's date,
+      addressee, signatory and wording; Mosaique FM's full reply or a correction would settle
+      its response; the disciplinary decision of 9 May 2025 or the bar-roll record would confirm
+      the strike-off date and effect; the investigation report or the prosecutor's and
+      investigating judge's orders would confirm or refute ONAT's statement that no measure
+      concerned a practising lawyer as of 16 December 2026. Evidence that the suspect was still
+      on the roll in December 2026, that the disciplinary decision bore another date, or that
+      the letter was not sent on 18 December would correct the record.
+    disputes:
+      - claim: The suspect in the El Aouina property-title forgery case was a practising lawyer when he drafted the transfer deed, so presenting him as a lawyer reflected the situation at the time of the alleged acts.
+        held_by: Mosaique FM (Arabic, 18 December 2026), in its appended response to ONAT
+        source: mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+        assessment: >-
+          ONAT states that the disciplinary strike-off with immediate effect is dated 9 May 2025
+          and that the suspect no longer had lawyer status; Mosaique FM replies that the deed was
+          drawn up in 2023 and the strike-off decision issued in 2025, so he was practising when
+          he drafted the deed, and notes that transfer deeds are reserved to lawyers, notaries
+          and the land-registry conservator. The two dates are not in conflict; the disagreement
+          is over whether describing him as a lawyer was misleading and over the legal
+          characterisation. No bar record or court file was read; kept open and attributed.
+        status: open
+    sources:
+      - kapitalis-onat-fraude-immobiliere-2026-12-18
+      - kapitalis-ar-onat-letter-2026-12-18
+      - mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+      - babnet-onat-aouina-2026-12-18
+      - assarih-onat-aouina-2026-12-18
+
+flags:
+  - kind: flag
+    id: ev-aouina-land-title-forgery-network-2026-12-16
+    note: "CORRECTION, multi-outlet (ONAT letter of 18 December 2026, signed by dean
+      Boubaker Bethabet and sent to Mosaique FM; full Arabic text reproduced by
+      Kapitalis Anbaa Tounes at 19:30 UTC on 18 December, confirmed by Mosaique FM,
+      Babnet, Assarih and Kapitalis French). The pending 2026-12-18 candidate
+      ev-aouina-land-title-forgery-network-2026-12-16 (the 18 December sweep, at gate 1, not yet
+      canonical) describes a lawyer-led network and notes that Hakaek Online alone said
+      the lawyer was struck off the bar roll. ONAT says the man presented as an
+      'avocat' was removed from the Tunisian bar roll by a disciplinary decision with
+      immediate effect dated 9 May 2025, that he no longer holds lawyer status or
+      prerogative, and that as of 16 December 2026 neither the public prosecutor nor
+      the investigating judge had taken any measure concerning a practising lawyer in
+      the case. Mosaique FM appended a response saying the transfer deed was drafted in
+      2023 and the strike-off came in 2025, so he was practising when he drafted it,
+      and that transfer deeds are reserved to lawyers, notaries and the land-registry
+      conservator. If the 16 December event is imported, call the suspect a former lawyer
+      struck off on 9 May 2025 (practising when the 2023 deed was drafted, per
+      Mosaique), resolve the struck-off claim, and link the separate event
+      ev-onat-statement-aouina-case-2026-12-18. ONAT's own site avocat.org.tn does not
+      list the 18 December letter; the signed original was not retrieved."
+    sources:
+      - kapitalis-onat-fraude-immobiliere-2026-12-18
+      - kapitalis-ar-onat-letter-2026-12-18
+      - mosaiquefm-ar-onat-titres-fonciers-2026-12-18
+      - babnet-onat-aouina-2026-12-18
+      - assarih-onat-aouina-2026-12-18
+
+  - kind: flag
+    id: ev-press-belloumi-hamza
+    note: >-
+      NEW COVERAGE, correction proposed. The 18 December 2026 verdict reported
+      by Business News, Tunisie Numérique, Réalités, Al-Chourouk, Babnet,
+      Hakaek Online, Tunisie Telegraph, Espacemanager and Kapitalis is the
+      outcome of the same case recorded here, not a distinct case. The clause
+      "Outcome and later rulings, as far as the sources say: convicted in
+      absentia; free" is superseded: on 21 July 2026 the Tunis Court of Appeal
+      accepted the opposition and annulled the default judgment (Business News,
+      Mosaique FM, Kapitalis; CPJ already noted the next hearing was 2 December
+      2026), and on 18 December 2026 the criminal chamber upheld the
+      first-instance dismissal/non-suit and quashed the default judgment. A new
+      event ev-belloumi-boughdiri-appeal-dismissal-2026-12-18 is proposed for
+      the final ruling. Two further clauses need review: (1) the date
+      2026-07-01 has no support in any source read; Belloumi told TAP the
+      default appeal judgment was in June 2026 (Directinfo/TAP, 18 July 2026),
+      Tunisie Telegraph says June 2026, Réalités and Espacemanager say summer
+      2026, and the sentence was made public on 17 July 2026; (2) the
+      8,000-dinar fine comes from CPJ (3 September 2026) and Business News (17
+      and 21 July 2026, the latter quoting SNJT), while the 18 December
+      outlets report 7,000 dinars each. Do not replace the amount silently;
+      record it as an open dispute until the judgment text is obtained. The
+      actor hamza-belloumi exists; the institutions list is empty, while
+      judiciary exists and this was a Tunis Court of Appeal ruling. Proposed
+      replacement for the outcome clause: "Convicted in absentia in the appeal
+      in June 2026; the default judgment was set aside on opposition on 21 July
+      2026, and on 18 December 2026 the Tunis Court of Appeal upheld the
+      first-instance dismissal/non-suit and quashed the default judgment."
+    sources:
+      - kapitalis-belloumi-appel-2026-12-18
+      - businessnews-belloumi-appel-2026-12-18
+      - tunisienumerique-belloumi-appel-2026-12-18
+      - realites-belloumi-appel-2026-12-18
+      - alchourouk-belloumi-appel-2026-12-18
+      - babnet-belloumi-appel-2026-12-18
+      - hakaek-belloumi-appel-2026-12-18
+      - tunisie-telegraph-belloumi-appel-2026-12-18
+      - businessnews-belloumi-opposition-2026-07-21
+      - mosaique-belloumi-opposition-2026-07-21
+      - directinfo-tap-belloumi-2026-07-18
+      - businessnews-belloumi-condamnation-2026-07-17
+      - committee-to-protect-2026-09-03-fcdc2
+
+  - kind: flag
+    id: ev-press-boughdiri-insaf
+    note: >-
+      NEW COVERAGE, correction proposed. The 18 December 2026 verdict reported
+      by Business News, Tunisie Numérique, Réalités, Al-Chourouk, Babnet,
+      Hakaek Online, Tunisie Telegraph, Espacemanager and Kapitalis is the
+      outcome of the same case recorded here, not a distinct case. The clause
+      "Outcome and later rulings, as far as the sources say: convicted in
+      absentia; free" is superseded: on 21 July 2026 the Tunis Court of Appeal
+      accepted the opposition and annulled the default judgment (Business News,
+      Mosaique FM, Kapitalis; CPJ already noted the next hearing was 2 December
+      2026), and on 18 December 2026 the criminal chamber upheld the
+      first-instance dismissal/non-suit and quashed the default judgment. A new
+      event ev-belloumi-boughdiri-appeal-dismissal-2026-12-18 is proposed for
+      the final ruling. Two further clauses need review: (1) the date
+      2026-07-01 has no support in any source read; Belloumi told TAP the
+      default appeal judgment was in June 2026 (Directinfo/TAP, 18 July 2026),
+      Tunisie Telegraph says June 2026, Réalités and Espacemanager say summer
+      2026, and the sentence was made public on 17 July 2026; (2) the
+      8,000-dinar fine comes from CPJ (3 September 2026) and Business News (17
+      and 21 July 2026, the latter quoting SNJT), while the 18 December
+      outlets report 7,000 dinars each. Do not replace the amount silently;
+      record it as an open dispute until the judgment text is obtained. The
+      actor insaf-boughdiri exists; the record describes her only as a
+      journalist between 2026-07-01 and 2026-07-01, while December reports
+      identify her as former editor-in-chief of Al Youm Athamen on El Hiwar
+      Ettounsi. The institutions list is empty, while judiciary exists and
+      this was a Tunis Court of Appeal ruling. Proposed replacement for the
+      outcome clause: "Convicted in absentia in the appeal in June 2026; the
+      default judgment was set aside on opposition on 21 July 2026, and on 18
+      December 2026 the Tunis Court of Appeal upheld the first-instance
+      dismissal/non-suit and quashed the default judgment."
+    sources:
+      - kapitalis-belloumi-appel-2026-12-18
+      - businessnews-belloumi-appel-2026-12-18
+      - tunisienumerique-belloumi-appel-2026-12-18
+      - realites-belloumi-appel-2026-12-18
+      - alchourouk-belloumi-appel-2026-12-18
+      - babnet-belloumi-appel-2026-12-18
+      - hakaek-belloumi-appel-2026-12-18
+      - tunisie-telegraph-belloumi-appel-2026-12-18
+      - businessnews-belloumi-opposition-2026-07-21
+      - mosaique-belloumi-opposition-2026-07-21
+      - directinfo-tap-belloumi-2026-07-18
+      - businessnews-belloumi-condamnation-2026-07-17
+      - committee-to-protect-2026-09-03-fcdc2
+
+notes:
+  - "Window and state file. 37 feed items dated after 2026-12-18T13:53:05Z (the newest
+    item of the 2026-12-18 sweep, the 18 December sweep, at gate 1 and unmerged) through
+    2026-12-19T12:30:32Z, the newest item after npm run feed in full mode (pass 1 exit
+    0, 1200 items loaded from origin/feed@617828e, +28 new: African Manager 17,
+    Kapitalis 6, Inkyfada 5, Nawaat 0; no outlet skipped): African Manager 25,
+    Kapitalis 12. The window was frozen to the run's window.tsv and window.json before
+    the first data run, because npm run data reloads feed/feed.json from origin/feed.
+    The inherited .opencode/state/last-run.json was the stale 2026-12-02 file again; it
+    is rewritten at the end of the run with the 37 window ids."
+  - "Previous run. The 2026-12-18 sweep is at gate 1 in the 18 December sweep (4 events, 1 flag,
+    13 notes: European Parliament resolution of 17 December, PhosCo DFC USD 5m agreement,
+    PhosCo CrossBoundary backfill, El Aouina land-title forgery network, pharmacy union
+    flag) and is not merged. Its candidate file was read before folding; none of its
+    events is repeated. The 2026-12-17 sweep is merged on main at 841c5ce (merge of
+    PR #228; batch commit 3768c0b) and deployed. At sweep time origin/main was 344
+    events, 3,508 sources cited (3,684 defined, 176 backing no claim) and cutoff
+    2026-12-17."
+  - "Research fan-out. Four research children in one wave, role research, isolation
+    shared, target model opencode-go/deepseek-v4.1-flash variant max, one narrow topic
+    each: belloumi, block-trades, saied-olive and gap. Each read the dt-research brief
+    and wrote only its own data/contrib/research-<slug>.yaml. Belloumi returned
+    1 event, 17 sources, 2 flags; block-trades 2 events, 15 sources; saied-olive 1
+    event, 13 sources; gap 2 events, 10 sources. Their files remain uncommitted outbox
+    material."
+  - "Belloumi and Boughdiri appeal verdict. ev-belloumi-boughdiri-appeal-dismissal-2026-12-18
+    (legal/appeal-ruling, 18 December 2026, B, reported, needs-primary-source, 18
+    sources including canonical CPJ committee-to-protect-2026-09-03-fcdc2; 17 new
+    sources): the criminal chamber of the Tunis Court of Appeal on Friday 18 December
+    2026 quashed the default judgment that had sentenced journalists Hamza Belloumi and
+    Insaf Boughdiri to one year in prison and a fine each, and upheld the first-instance
+    non-suit/dismissal (non-lieu, relaxe, عدم سماع الدعوى) in the case from a 2015
+    complaint by former interim president Moncef Marzouki over a manipulated video on
+    Al Youm Athamen (El Hiwar Ettounsi, May 2015). Business News (12:41 Tunis), Tunisie
+    Numérique French and Arabic (one origin), Réalités Magazine, Tunisie Telegraph,
+    Al-Chourouk, Babnet, Hakaek Online and Espacemanager report the outcome; the
+    Arabic texts form one copy family and Kapitalis's evening item rests on Belloumi's
+    Facebook page. The 21 July 2026 appeal chamber had already accepted the journalists'
+    opposition, annulled the default judgment, ordered a fresh examination and set the
+    hearing for 2 December 2026. This is the same case as canonical
+    ev-press-belloumi-hamza and ev-press-boughdiri-insaf, not a distinct case; two
+    flags propose correcting their superseded outcome clause ('convicted in absentia;
+    free') and record that the 2026-07-01 date and the 8,000-dinar fine (against 7,000
+    in December reports) are unsupported or disputed. First-instance history conflicts
+    (December reports say dismissal; Belloumi in July said a 2024 Manouba default fine)
+    and whether Noureddine Ben Ticha and Chahrazed Akacha were covered stay open. No
+    judgment text, case number, chamber number or TAP dispatch was retrieved."
+  - "Bourse de Tunis block transfers. ev-mzabi-numidia-block-transfers-2026-12-16
+    (economic/ownership-change, 16 December 2026, B, reported, needs-primary-source, 7
+    sources): BVMT Bulletin officiel n° 8987 of 16 December 2026 (p. 15) and the
+    session Physionomie boursière document five block trades totalling exactly TND
+    245,498,851.05 (about 245.50 MTND): ARTES 10,370,627 shares at 9.850 = TND
+    102,150,675.95; Attijari Bank 1,270,937 at 83.500 = TND 106,123,239.50; UIB 746,013
+    at 36.200 = TND 27,005,670.60; Poulina Group Holding 232,688 at 25.500 = TND
+    5,933,544; Astrée 51,326 at 83.500 = TND 4,285,721. African Manager (18 December,
+    18:43 UTC) and ilBoursa (18 December, 15:47 Tunis), in near-identical copy, report
+    the five blocks were transferred by Moncef Mzabi to NUMIDIA FINANCE, a wealth
+    management company created in December 2026, and say the ARTES operation does not
+    change Mzabi's indirect control; no nominative BVMT or CMF declaration naming Mzabi
+    or Numidia was found, so the attribution stays B and needs a primary source. BVMT's
+    ARTES fiche shows Mzabi directly held 11,299,565 ARTES shares (29.54%) at the AGO of
+    24 June 2026; TeraFinances (17 December) framed a wealth-reorganisation hypothesis.
+    ARTES, ASTRÉE, NUMIDIA FINANCE and Halim Ben Yedder have no canonical records and
+    are named in prose only; moncef-mzabi, attijari-bank, uib, poulina and gov-tunis are
+    canonical ids. ev-ben-yedder-phenicie-amen-bank-2026-12-18
+    (economic/ownership-change, 18 December 2026, A, documented, 8 sources): two
+    signed BVMT 'déclaration des opérations significatives' of 18 December 2026
+    (Halim Ben Yedder cession; Société Phénicie pour l'Investissement acquisition, RNE
+    2011400N, gérant Houssein Mouelhi, Halim Ben Yedder majority shareholder of Phénicie
+    and member of the PGI - Groupe Amen board) and Bulletin officiel n° 8988 of 18
+    December 2026 (p. 15) record a block transfer of 122,223 Amen Bank shares at
+    90.000 TND = TND 11,000,070. The same session has a separate 11,400-share Amen Bank
+    block at 88.000 TND not attributed to them. The declarations state neither
+    resulting holdings nor whether control changed; ilBoursa, Managers.tn and irbe7
+    report it and irbe7 puts the block at about 0.35% of Amen Bank's 34,920,000 shares
+    (92.800 close, 3.02% discount). Actors is empty because Halim Ben Yedder has no
+    person record; institutions lists amen-bank only."
+  - "Saied olive-oil measures. ev-saied-olive-oil-measures-2026-12-18
+    (political/presidential-audience, 18 December 2026, B, reported,
+    needs-primary-source, 7 sources): on Friday 18 December 2026 at the Carthage palace,
+    President Kais Saied received Agriculture Minister Ezzeddine Ben Cheikh and ordered
+    urgent measures after what the presidency communique called an 'unacceptable' fall
+    in olive-oil prices, saying prices no longer cover production costs at harvest,
+    pressing, storage and pruning and that several farmers had given up harvesting; he
+    stressed the Office national de l'huile's storage capacity had barely grown as one
+    of the main causes and demanded offices under the ministry regain their role.
+    Business News gives the communique publication time as 06:14 on Saturday 19
+    December 2026; African Manager, La Presse, Business News, Webmanagercenter,
+    Mosaique FM, Radio Nationale and Al-Chourouk relay it. No amount, price level,
+    deadline, decree or concrete measure appears in the relays; the political coda
+    ('assassinats, pillages, vols', 'traitres et corrompus', colonisation) appears in
+    African Manager and La Presse only. carthage.tn had no item after 15 December and
+    no TAP dispatch was found, so the presidency text itself was not retrieved.
+    Business News context: UTAP's Hamadi Boubakri on 16 December cited 9-9.5 DT/litre in
+    the North-West and 7-8.5 DT/litre in the Centre and Sahel; the 23 October package
+    provided 150 MDT for ONH purchases and 20 MDT in subsidised credit; ONH direct
+    purchases from six centres began 9 December; the 2026-27 forecast is about 300,000
+    tonnes against nearly 500,000 the previous campaign. This is distinct from canonical
+    ev-olive-sector-council-2026-10-23."
+  - "JORT issue 120 and presidential advisers. ev-jort-120-presidential-advisers-2026-12-16
+    (political/appointments, decree date 16 December 2026, published 18 December 2026,
+    A, documented, 5 sources): issue 120 appeared after the 18 December sweep's 14:26 UTC check
+    on 18 December (French PDF signature timestamp 2026.12.18 16:55:38 +01:00; iort.tn
+    lists issue 120 dated 2026/12/18; index.jort.tn at 14:03:56 UTC on 19 December
+    counts 120 Arabic and 120 French issues). It publishes presidential decrees dated 16
+    December: 2026-299 Boubaker Amaidi, conseiller principal chargé des affaires
+    juridiques; 2026-300 Maher Ghedira, conseiller principal chargé des dossiers
+    sociaux; 2026-301 Mounir Badri, conseiller chargé du protocole. Business News
+    (17:42 UTC 18 December), Réalités, L'Économiste Maghrébin and Tunisie Telegraph
+    report the same; the official api.jort.tn OCR index carries the decree numbers and
+    names. The full signed PDF could not be downloaded (jort.tn/lake/ocr returned
+    Cloudflare 403; PIST Jo120 paths 404 on 19 December); the Arabic edition is
+    authoritative. No issue 121 exists (next regular issue Tuesday 22 December). Other
+    JORT 120 acts (decree 2026-302 of 15 December naming Malek Najar DG of the Institut
+    national Mongi Ben Hmida de neurologie; arrêtés of 10-18 December at justice,
+    foreign affairs, acting industry, agriculture, youth and sports, communication
+    technologies and religious affairs) are routine; the only 18 December dated
+    instruments are the foreign-affairs, acting industry and agriculture arrêtés; no
+    act dated 17 or 19 December was found."
+  - "ONAT statement on the land-title fraud case. ev-onat-statement-aouina-case-2026-12-18
+    (legal/land-title-forgery, 18 December 2026, B, reported, needs-primary-source, 5
+    sources): ONAT's letter of 18 December 2026 to Mosaique FM, signed by dean Boubaker
+    Bethabet (full Arabic text reproduced by Kapitalis Anbaa Tounes 19:30 UTC), says
+    the suspect presented as an 'avocat' in the El Aouina property-title forgery case
+    was removed from the bar roll by a disciplinary decision with immediate effect
+    dated 9 May 2025 and that as of 16 December 2026 neither the public prosecutor nor
+    the investigating judge had taken any measure concerning a practising lawyer in the
+    case; it also asks the radio to stop what it calls selective reporting. Mosaique FM
+    published the clarification and appended its response: the transfer deed was
+    drafted in 2023 and the strike-off came in 2025, so he was practising when he
+    drafted it, and transfer deeds are reserved to lawyers, notaries and the
+    land-registry conservator. Babnet, Assarih and Kapitalis French relayed it; ONAT's
+    own site avocat.org.tn does not list the letter (latest communiqué 20 July 2026).
+    The open dispute over characterisation is recorded on the event; the separate flag
+    on the 16 December event ev-aouina-land-title-forgery-network-2026-12-16 asks the
+    editor to update its suspect description and resolve the struck-off claim."
+  - "Official gap scan (notes, no other records). The 18 December sweep's open official questions
+    are updated: JORT 120 was published on the evening of 18 December with the three
+    presidential adviser decrees above; the ONAT letter has multi-outlet coverage and a
+    separate event; Mehrez Boussayene's appointment as president of the ANOC/ACNO Legal
+    Commission (CNOT announcement 18 December, relayed by TAP via Nessma,
+    Webmanagercenter, Kapitalis, Mondenews, Réalités and Tunisie Numérique) is note
+    only because neither Boussayene nor CNOT nor ANOC has a canonical record and ANOC's
+    own site has no appointment item (it still lists Michael Chambers as Legal
+    Commission chair). EU Council: no IAA or car/van CO2 negotiating mandate was
+    adopted as of 14:10 UTC on 19 December; ST 17193/3/26 REV 3 scheduled both items on
+    17 December and an 18 December continuation but not the 21 December 11:45 Coreper I
+    session; Agence Europe 14007 reports failure on 18 December and a last-chance
+    meeting on 21 December (24 states opposed to the Paris-Rome-Berlin proposal), and
+    Eunews and Anadolu report postponement with no confirmed new date; ST 17193 REV 4,
+    REV 5 and ADD 1 return 404. ISIE posted two routine notices for the Sidi Boubaker 1
+    recall vote (voter list 19 December, campaign accreditation 18 December; vote 17
+    January 2027); BCT indicators updated to 18 December with no new decision; Interior
+    only a traffic notice for the 19 December Rades match; carthage.tn newest item 15
+    December, pm.gov.tn 16 December, arp.tn 16 December, justice.gov.tn 16 December,
+    finances.gov.tn 14 December, agriculture API 10 December, tourisme 16 December
+    (forum 18-19 December), social 15 December, culture November, defense 11 December,
+    education 13 December, mes 7-9 December, oaca none; no other Presidency, PM, ARP,
+    BCT, ministry or OACA act dated 17-19 December was found."
+  - "Related Diplomacy Day statements (notes, sources only). The second Journee de la
+    diplomatie tunisienne pour l'huile d'olive et les dattes was held on Friday 18
+    December 2026 at the International Diplomatic Academy in Tunis, chaired by Foreign
+    Minister Mohamed Ali Nafti with Trade Minister Samir Abid and Agriculture Minister
+    Ezzeddine Ben Cheikh (the 18 December sweep already logged the day as a note). Nafti said
+    Tunisia is preparing or engaging talks with the EU to amend the agricultural
+    protocol, raise current quotas and open new volumes for packaged olive oil, and is
+    revising the UK agricultural protocol for full liberalisation, with preferential
+    deals sought with India, Indonesia, Mercosur and the Eurasian Economic Union and
+    target markets Jordan, Egypt, Kenya, South Korea, China and Brazil (Radio Nationale
+    18 December Arabic; African Manager and La Presse 19 December). Abid reported
+    2025-26 olive-oil exports up 47% in volume and 39% in revenue, packaged exports at
+    65,000 tonnes from about 42,000 (+53.7%) across more than 90 markets, and restated
+    the 100,000-tonne packaged target for 2030, a national observatory and a unified
+    commercial identity. Ben Cheikh cited climate challenges and put packaged exports at
+    65,000 tonnes, 15.7% of quantities. Policy specialist Faouzi Zayani said the target
+    is not ambitious enough, citing 85.6% bulk against 14.4% packaged, weak financing,
+    storage and agricultural insurance, and proposed a national export agency (La
+    Presse 19 December). Dutch ambassador Dewi van de Weerd attended (Kapitalis 19
+    December). The packaged-share figures differ by speaker/period (14.4%, 14.5%,
+    15.7%) and are not reconciled; no quota number, volume or timetable was announced.
+    Notes only, no separate event proposed."
+  - "EU-Tunisia analysis (African Manager, 18 December 2026). Analysis piece on Foreign
+    Minister Mohamed Ali Nafti's 11 December meeting with EU ambassadors and the EU
+    Industrial Accelerator Act: three European Parliament committees adopted their
+    negotiating position on 14 December, opening the automotive regime only to the
+    United Kingdom and Japanese and South Korean components, with no door for other
+    countries; the Council has not set its position. It cites INS trade figures to end
+    November 2026 (seven in ten dinars of exports to the EU; 39,844.3 MDT of imports
+    from the EU, 45% of the total), the MFF 2028-2034 south-neighbourhood pillar of
+    EUR 42.9bn shared with the Middle East and Gulf, CBAM from 1 January 2026 and
+    certificates from February 2027, ELMED, and the 2023 Talent Partnership. No new
+    event: it overlaps canonical ev-eu-iaa-committee-vote-2026-12-14,
+    ev-eu-iaa-plenary-mandate-2026-12-17 and ev-eu-cbam-downstream-extension-2026-12-01;
+    note only."
+  - "Sector and local notes. Agil Energy new headquarters at Perle du Lac, about 55 MDT
+    (African Manager 18 December, citing an SNDP head-office union Facebook post of 14
+    December; the company announcement could not be consulted; 2023 accounts show
+    26.8 MTND profit, negative net cash and 912 MTND client receivables): note, single
+    union relay. EBRD 49 MEUR hydric infrastructure project in the southern oases
+    (Gabes, Kebili, Tozeur, Gafsa; works from February 2027; three deep wells, 372 ha
+    irrigation, 272 ha drainage; technical assistance; 100 young entrepreneurs), per
+    project director Abdelkader Ben Slimane on Mosaique FM: note. CNOPT launches the
+    Apothicare app (18 December); ARAB Invest DG Abdullah Ben Saleh Bakhraibah meets
+    Economy Minister Samir Abdelhafidh in Tunis (18 December); Environment Minister
+    Habib Abid visits Korba, Nabeul, on the sebkha and tomato-factory pollution (18
+    December); seminar on solidarity economy law 30 of 2020 and missing implementing
+    texts (18 December); African Medicines Agency delegation visits the national
+    medicines agency 14-18 December; 12 Tunisian rural-tourism micro, small and medium
+    firms at the first national digital tourism forum 18-19 December (repeats the 18 December
+    note); Soliman security campaign, 26 arrests (Kapitalis 18 December, citing Jawhara
+    FM); World Bank study on the GDP cost of domestic violence (3.7%). Notes only."
+  - "Dropped items. Kairouan cultural complex; weather; Tunindex weekly close; sport
+    (Algerian supporters at Rades); world items (Gaza, Iran, Ukraine, Trump/Kim, US
+    warning to African states); Kapitalis opinion and analysis pieces (AI, Russia in
+    Africa, Iran, militarisation of civilian ships in the Mediterranean, Tunisia
+    without a clear vision)."
+  - "Outbox gate and validation. The daily file has 64 candidates (55 sources, 6 events
+    and 3 flags), plus its notes; a direct schema and reference check with EventSchema
+    and SourceSchema finds 0 errors, every cited id resolves and no event or source id
+    collides with canonical data. The verification worklist is a worklist of 149 flags,
+    not candidates; the contradiction worklist has 1,657 overlapping-tenure candidates;
+    the outbox gate reports both as rejected by design."

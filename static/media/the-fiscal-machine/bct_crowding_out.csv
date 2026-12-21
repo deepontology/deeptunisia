@@ -5,7 +5,7 @@ A16_CUM,Cumulative BCT derogation ceilings (2024-2027),2024-2027,34800.0,≈ $11
 D07_2019,Commercial bank claims on Central Gov (% assets),Dec 2019,11436.6,9.04%,Pre-crowding-out baseline,A,BCT Bulletin 236 Tables II-1-A & II-2-A
 D07_2025,Commercial bank claims on Central Gov (% assets),Dec 2025,35050.2,18.81%,Peak sovereign asset share,A,BCT Bulletin 236 Tables II-1-A & II-2-A
 D07_2026,Commercial bank claims on Central Gov (% assets),Aug 2026,35935.2,18.34% (25.18% incl cash+BCT deposits; 24.54% deposits-only),BTA/BTC outstanding 38230 MD at 9.052% avg yield,A,BCT Bulletin 236 Tables II-1-A & II-2-A
-D09_SEC,Resident banks NBI from securities portfolio,FY 2025,3652.0,43.4% of NBI (+33.2% YoY),Overtook traditional lending margin for first time,B,BCT 15th Banking Supervision Report
+D09_SEC,Resident banks NBI from total securities portfolio,FY 2025,3652.0,43.4% of NBI (+33.2% YoY; state bonds part),Overtook traditional lending margin for first time,B,BCT 15th Banking Supervision Report
 D09_NIM,Resident banks NBI from net interest margin,FY 2025,3170.0,37.7% of NBI (-14.6% YoY),Private MLT investment loans -0.5% vs SOE loans +7.5%,B,BCT 15th Banking Supervision Report
 D08_2022,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2022,,-0.33%,Deflated by INS CPI (year 1 of contraction),derived,BCT Bulletin 236 pp. 15 & 64
 D08_2023,Real banking-system credit growth (BCT Claims on the Economy aggregate; not BCT lending to businesses),FY 2023,,-6.23%,Deflated by INS CPI (year 2 of contraction),derived,BCT Bulletin 236 pp. 15 & 64

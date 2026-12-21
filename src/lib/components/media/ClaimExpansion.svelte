@@ -84,12 +84,12 @@
 <style>
 	.expansion {
 		margin: var(--s-2) 0 var(--s-6);
-		padding: var(--s-4) var(--s-5) var(--s-5);
+		padding: var(--s-5) var(--s-5) var(--s-5);
 		background: var(--surface-raised);
 		border: 1px solid var(--border-default);
-		border-inline-start: 2px solid var(--border-strong);
-		border-radius: var(--r-md);
-		box-shadow: var(--elev-1);
+		border-inline-start: 2px solid var(--accent);
+		border-radius: var(--r-xs);
+		box-shadow: none;
 		animation: rise-in var(--dur-normal) var(--ease-out);
 	}
 
@@ -102,21 +102,21 @@
 
 	.id {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11.5px;
 		font-weight: 600;
 		letter-spacing: var(--track-wide);
-		color: var(--text-faint);
+		color: var(--accent);
 	}
 
 	/* The grade is a chip, not a badge: it names the standing of the claim. */
 	.grade {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		font-weight: 600;
 		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		padding: 1px 7px;
-		border-radius: var(--r-full);
+		letter-spacing: 0.03em;
+		padding: 2px 8px;
+		border-radius: var(--r-xs);
 		border: 1px solid;
 	}
 	.documented {
@@ -142,13 +142,13 @@
 
 	.negative {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		color: var(--text-faint);
+		letter-spacing: 0.03em;
+		color: var(--text-muted);
 		border: 1px dashed var(--border-default);
-		border-radius: var(--r-full);
-		padding: 1px 7px;
+		border-radius: var(--r-xs);
+		padding: 2px 8px;
 	}
 
 	.close {
@@ -173,19 +173,25 @@
 
 	.claim-text {
 		font-family: var(--font-serif);
-		font-size: var(--t-sm);
-		line-height: 1.65;
+		font-size: 15px;
+		line-height: 1.6;
 		color: var(--text-primary);
-		margin: 0 0 var(--s-3);
+		margin: 0 0 var(--s-4);
 	}
 
 	.label {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 10.5px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		margin-bottom: var(--s-2);
+	}
+	:global([dir='rtl']) .label,
+	:global([dir='rtl']) .id,
+	:global([dir='rtl']) .grade,
+	:global([dir='rtl']) .negative {
+		letter-spacing: 0;
 	}
 
 	.sources {
@@ -197,9 +203,10 @@
 		display: flex;
 		align-items: baseline;
 		gap: var(--s-2);
-		font-size: var(--t-xs);
-		line-height: 1.55;
-		padding: var(--s-2) 0;
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.52;
+		padding: var(--s-3) 0;
 		border-bottom: 1px solid var(--border-subtle);
 	}
 	.source:last-child {
@@ -208,8 +215,9 @@
 
 	.source-id {
 		font-family: var(--font-mono);
+		font-size: 11.5px;
 		font-weight: 600;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		flex-shrink: 0;
 		min-width: 30px;
 	}
@@ -243,8 +251,8 @@
 
 	.tier {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 11px;
+		color: var(--text-muted);
 		flex-shrink: 0;
 	}
 
@@ -254,10 +262,12 @@
 		padding: var(--s-4);
 		background: color-mix(in oklch, var(--basis-reported) 7%, transparent);
 		border: 1px solid color-mix(in oklch, var(--basis-reported) 25%, transparent);
-		border-radius: var(--r-md);
+		border-radius: var(--r-xs);
 	}
 	.dispute-desc {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.55;
 		color: var(--text-secondary);
 		margin: 0 0 var(--s-2);
 	}
@@ -265,9 +275,11 @@
 		display: flex;
 		align-items: baseline;
 		gap: var(--s-2);
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.5;
 		color: var(--text-muted);
-		margin-top: var(--s-1);
+		margin-top: var(--s-2);
 	}
 	.pos-dot {
 		width: 4px;
@@ -280,7 +292,9 @@
 		color: var(--text-secondary);
 	}
 	.adopted {
-		font-size: var(--t-xs);
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.55;
 		color: var(--text-secondary);
 		margin-top: var(--s-2);
 		padding-top: var(--s-2);

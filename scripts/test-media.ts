@@ -633,7 +633,7 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 		const flat = stripBidi(raw).replace(/\s+/g, ' ');
 		const flatNoFurniture = stripBidi(raw)
 			.replace(/The Fiscal Machine · DeepTunisia\s*\d+\s*\/\s*\d+/g, ' ')
-			.replace(/DeepTunisia Empirical Policy Working Paper\s*The Fiscal Machine · v1\.2 · 16 December 2026/g, ' ')
+			.replace(/DeepTunisia Empirical Policy Working Paper\s*The Fiscal Machine · v1\.3 · 17 December 2026/g, ' ')
 			.replace(/\s+/g, ' ');
 		const comp = compact(raw);
 
@@ -675,25 +675,34 @@ console.log('\n  ── media: Fiscal Machine PDF Appendix C ──\n');
 			edition.note.filter((part) => !md.includes(part)).join(' | ')
 		);
 		ok(
-			`${edition.id} markdown records the anonymous Reddit public correction review without claiming full peer review`,
-			/(a Reddit user|un utilisateur de Reddit|مستخدم ريديت)/.test(md) &&
+			`${edition.id} markdown records the Reddit 216 public correction review without claiming full peer review`,
+			/(a Reddit user code named "Reddit 216"|un utilisateur de Reddit sous le nom de code « Reddit 216 »|مستخدم ريديت يحمل الاسم الرمزي «Reddit 216»)/.test(md) &&
 				/(public correction review|relecture publique de correction|مراجعة تصحيح علنية)/.test(md) &&
 				/(not a full peer review|non comme un examen par les pairs complet|لا كمراجعة أقران كاملة)/.test(md) &&
 				!/No reviewer recorded|Aucun relecteur enregistré|keanu/i.test(md),
 			md.slice(md.indexOf('Verification') >= 0 ? md.indexOf('Verification') : Math.max(0, md.indexOf('Méthode') >= 0 ? md.indexOf('Méthode') : md.indexOf('منهجية')), 180)
 		);
 		ok(
-			`${edition.id} PDF carries the corrected citations, JORT pagination, PL130200 and anonymous Reddit credit`,
+			`${edition.id} PDF carries the corrected citations, JORT pagination, PL130200 and Reddit 216 credit`,
 			raw.includes('85563') &&
 				flat.includes('PL130200') &&
 				!flat.includes('2962') &&
 				!flat.includes('No reviewer recorded') &&
 				!flat.includes('Aucun relecteur enregistré') &&
 				(edition.id === 'EN'
-					? flatNoFurniture.includes('With thanks to a Reddit') && flatNoFurniture.includes('public correction review, 16 Dec 2026') && flat.includes('not a full peer review')
+					? flatNoFurniture.includes('With thanks to a Reddit user code named "Reddit 216"') && flatNoFurniture.includes('public correction review, 16 Dec 2026') && flat.includes('not a full peer review')
 					: edition.id === 'FR'
-						? flat.includes('Avec nos remerciements à un utilisateur de Reddit (relecture publique de correction, 16 déc. 2026)') && flat.includes('non comme un examen par les pairs complet')
-						: comp.includes('ريديت') && comp.includes('تصحيح')),
+						? flat.includes('Avec nos remerciements à un utilisateur de Reddit sous le nom de code « Reddit 216 » (relecture publique de correction, 16 déc. 2026)') && flat.includes('non comme un examen par les pairs complet')
+						: comp.includes('ريديت') && comp.includes('تصحيح') && comp.includes('Reddit')),
+			`${raw.length} chars`
+		);
+		ok(
+			`${edition.id} PDF tightens the 43.4% wording to the total securities portfolio with state bonds as part`,
+			edition.id === 'EN'
+				? flat.includes('total securities portfolio') && flat.includes('state bonds are part of the portfolio') && !flat.includes('sovereign securities portfolio')
+				: edition.id === 'FR'
+					? flat.includes('portefeuille-titres total') && flat.includes("les obligations de l'État font partie du portefeuille") && !flat.includes('portefeuille de titres souverains')
+					: comp.includes(compact('محفظة الأوراق المالية الكل')) && comp.includes(compact('وسندات الدولة جزء منها')),
 			`${raw.length} chars`
 		);
 

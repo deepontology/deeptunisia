@@ -28,7 +28,7 @@
 <link rel="canonical" href="https://deeptunisia.org/">
 <meta name="color-scheme" content="dark light">
 <meta property="og:title" content="Deep Tunisia: a public record of power">
-<meta property="og:description" content="2516 people. 3055 offices held. 2551 relationships, each graded. 3613 sources. Seventy years of Tunisian power, drawn to scale and open to challenge.">
+<meta property="og:description" content="2516 people. 3055 offices held. 2551 relationships, each graded. 3857 sources. Seventy years of Tunisian power, drawn to scale and open to challenge.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepTunisia">
 <meta property="og:url" content="https://deeptunisia.org/">
@@ -76,6 +76,10 @@
 :root {
   --font-mono: 'OpenMono', 'JetBrains Mono', ui-monospace, monospace;
   --font-body: 'OpenMono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+  /* OpenMono is the institution's voice (masthead, titles, figures, labels,
+     data); Libron is the reader's voice (ledes, explanatory prose, captions).
+     Arabic falls through to IBM Plex Sans Arabic in both stacks. */
+  --font-read: 'Libron', 'IBM Plex Sans Arabic', Georgia, serif;
 
   --layer-security:  oklch(68% 0.105 32);
   --layer-political: oklch(68% 0.105 85);
@@ -96,9 +100,9 @@
   --plate-bg:    #090909;
   --plate-panel: #111111;
   --plate-ink:   #f7f7f5;
-  --plate-soft:  #c6c6c2;
-  --plate-muted: #8a8a86;
-  --plate-rule:  rgba(255, 255, 255, 0.14);
+  --plate-soft:  #d2d2ce;
+  --plate-muted: #a3a39f;
+  --plate-rule:  rgba(255, 255, 255, 0.16);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-io:  cubic-bezier(0.65, 0, 0.35, 1);
@@ -242,7 +246,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .topbar {
   background: var(--bg-bar);
   border-bottom: 1px solid var(--rule-mid);
-  font-size: 11px;
+  font-size: 11.5px;
 }
 html[data-palette='daylight'] .topbar {
   color: #ffffff;
@@ -307,7 +311,7 @@ html[data-palette='daylight'] .nav-links a:hover { color: #ffffff; }
 html[data-palette='daylight'] .topbar .seg { border-color: rgba(255, 255, 255, 0.35); }
 .seg button {
   padding: 0.28rem 0.52rem;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--ink-muted);
   transition: background 140ms ease, color 140ms ease;
@@ -325,7 +329,7 @@ html[data-palette='daylight'] .topbar .seg button[aria-checked='true'] {
 .ed-btn {
   padding: 0.28rem 0.65rem;
   border: 1px solid var(--rule-mid);
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -345,7 +349,7 @@ html[data-palette='daylight'] .topbar .ed-btn {
   padding: 0.34rem 0.85rem;
   background: var(--mark-bg);
   color: var(--mark-ink);
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -402,13 +406,24 @@ html[data-palette='daylight'] .topbar .enter {
 .masthead-motto {
   text-align: center;
   margin-top: clamp(0.75rem, 1.6vw, 1.1rem);
-  font-size: clamp(10.5px, 1.1vw, 12px);
+  font-size: clamp(11px, 1.1vw, 12.5px);
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-muted);
 }
 [dir='rtl'] .masthead-motto { letter-spacing: 0.02em; }
+.masthead-strap {
+  text-align: center;
+  margin: clamp(0.55rem, 1.3vw, 0.85rem) auto 0;
+  max-width: 54ch;
+  font-family: var(--font-read);
+  font-size: clamp(15.5px, 1.25vw, 17.5px);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-wrap: balance;
+}
+[dir='rtl'] .masthead-strap { letter-spacing: 0; }
 
 /* ==========================================================================
    5 · SEARCH & ERA JUMP RAIL (FLAT, UNBOXED, AIRY)
@@ -438,7 +453,7 @@ html[data-palette='daylight'] .topbar .enter {
   border-bottom-color: var(--rule-strong);
 }
 .search-label {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -449,7 +464,8 @@ html[data-palette='daylight'] .topbar .enter {
   width: 100%;
   border: 0;
   background: transparent;
-  font-size: 13px;
+  font-size: 14px;
+  font-family: var(--font-read);
   color: var(--ink);
   outline: none;
 }
@@ -471,10 +487,10 @@ html[data-palette='daylight'] .topbar .enter {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.45rem 0.95rem;
-  font-size: 11px;
+  font-size: 11.5px;
 }
 .era-jumps-lbl {
-  font-size: 10px;
+  font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -557,9 +573,9 @@ html[data-palette='daylight'] .topbar .enter {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem 0.85rem;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--mark);
 }
@@ -571,6 +587,7 @@ html[data-palette='daylight'] .topbar .enter {
   font-weight: 500;
 }
 .slide-title {
+  font-family: var(--font-body);
   font-size: clamp(1.85rem, 3.6vw, 3.05rem);
   font-weight: 700;
   line-height: 1.08;
@@ -579,10 +596,12 @@ html[data-palette='daylight'] .topbar .enter {
 }
 [dir='rtl'] .slide-title { letter-spacing: 0; line-height: 1.24; }
 .slide-lede {
-  font-size: clamp(13.5px, 1.15vw, 15px);
-  line-height: 1.72;
+  font-family: var(--font-read);
+  font-size: clamp(16.5px, 1.25vw, 18.5px);
+  line-height: 1.58;
   color: var(--ink-soft);
   max-width: 54ch;
+  text-wrap: pretty;
 }
 
 /* Open hairline figures — NO heavy boxed cards */
@@ -594,6 +613,7 @@ html[data-palette='daylight'] .topbar .enter {
   border-top: 1px solid var(--rule);
 }
 .fact-v {
+  font-family: var(--font-body);
   font-size: clamp(1.25rem, 2.2vw, 1.65rem);
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -603,8 +623,8 @@ html[data-palette='daylight'] .topbar .enter {
 }
 .fact-l {
   margin-top: 0.25rem;
-  font-size: 10.5px;
-  line-height: 1.38;
+  font-size: 11.5px;
+  line-height: 1.42;
   color: var(--ink-muted);
 }
 
@@ -619,10 +639,11 @@ html[data-palette='daylight'] .topbar .enter {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
+  min-height: 44px;
   padding: 0.72rem 1.35rem;
   background: var(--mark-bg);
   color: var(--mark-ink);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -634,7 +655,8 @@ html[data-palette='daylight'] .topbar .enter {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-size: 11.5px;
+  min-height: 44px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -668,9 +690,9 @@ html[data-palette='daylight'] .topbar .enter {
   gap: 1rem;
   padding-bottom: 0.65rem;
   border-bottom: 1px solid var(--plate-rule);
-  font-size: 10px;
+  font-size: 10.5px;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--plate-muted);
   direction: ltr;
@@ -681,8 +703,17 @@ html[data-palette='daylight'] .topbar .enter {
   gap: 1rem;
   padding-top: 0.65rem;
   border-top: 1px solid var(--plate-rule);
-  font-size: 10px;
+  font-size: 10.5px;
   color: var(--plate-muted);
+}
+.plate-foot span:first-child {
+  font-family: var(--font-read);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.plate-foot span:last-child {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .plate-img {
   width: 100%;
@@ -837,14 +868,15 @@ html[data-palette='daylight'] .topbar .enter {
 }
 
 .sec-eyebrow {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--mark);
 }
 .sec-h2 {
   margin-top: 0.65rem;
+  font-family: var(--font-body);
   font-size: clamp(1.5rem, 2.7vw, 2.25rem);
   font-weight: 700;
   line-height: 1.14;
@@ -854,10 +886,12 @@ html[data-palette='daylight'] .topbar .enter {
 [dir='rtl'] .sec-h2 { letter-spacing: 0; line-height: 1.3; }
 .sec-copy {
   margin-top: 1rem;
-  font-size: 13.5px;
-  line-height: 1.72;
+  font-family: var(--font-read);
+  font-size: 16px;
+  line-height: 1.66;
   color: var(--ink-soft);
-  max-width: 56ch;
+  max-width: 58ch;
+  text-wrap: pretty;
 }
 
 /* Four Epistemic Bases — clean hairline rows, zero boxes */
@@ -867,11 +901,14 @@ html[data-palette='daylight'] .topbar .enter {
 }
 .basis-row {
   display: grid;
-  grid-template-columns: 138px 1fr;
+  grid-template-columns: 146px 1fr;
   gap: 1.5rem;
-  padding-block: 1.05rem;
+  padding-block: 1.1rem;
   border-bottom: 1px solid var(--rule);
   align-items: center;
+}
+@media (max-width: 520px) {
+  .basis-row { grid-template-columns: 1fr; gap: 0.45rem; }
 }
 .basis-stroke-col {
   display: flex;
@@ -879,20 +916,21 @@ html[data-palette='daylight'] .topbar .enter {
   gap: 0.35rem;
 }
 .basis-name {
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink);
 }
 .basis-desc {
-  font-size: 12.5px;
+  font-family: var(--font-read);
+  font-size: 14.5px;
   color: var(--ink-soft);
   line-height: 1.55;
 }
 .basis-count {
-  margin-top: 0.25rem;
-  font-size: 11px;
+  margin-top: 0.3rem;
+  font-size: 11.5px;
   color: var(--ink-muted);
 }
 
@@ -905,12 +943,13 @@ html[data-palette='daylight'] .topbar .enter {
   display: grid;
   grid-template-columns: minmax(92px, auto) 1fr;
   gap: 1.25rem;
-  padding-block: 0.95rem;
+  padding-block: 1rem;
   border-bottom: 1px solid var(--rule);
   align-items: baseline;
 }
 .deficit-row .v {
-  font-size: 17px;
+  font-family: var(--font-body);
+  font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -919,11 +958,12 @@ html[data-palette='daylight'] .topbar .enter {
   unicode-bidi: isolate;
 }
 .deficit-row .d {
-  font-size: 12.5px;
+  font-family: var(--font-read);
+  font-size: 14.5px;
   line-height: 1.55;
   color: var(--ink-soft);
 }
-.deficit-row .d b { color: var(--ink); font-weight: 600; }
+.deficit-row .d b { color: var(--ink); font-weight: 700; }
 
 /* Build Counts Strip (quiet horizontal totals) */
 .totals-strip {
@@ -935,15 +975,16 @@ html[data-palette='daylight'] .topbar .enter {
   gap: 1.25rem;
 }
 .tot-v {
-  font-size: 20px;
+  font-family: var(--font-body);
+  font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
 .tot-k {
   margin-top: 0.2rem;
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
+  font-size: 11px;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--ink-muted);
 }
@@ -964,13 +1005,14 @@ html[data-palette='daylight'] .topbar .enter {
   margin-bottom: clamp(2rem, 4vw, 3rem);
 }
 .sec-head .eyebrow {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--mark);
 }
 .sec-title {
+  font-family: var(--font-body);
   font-size: clamp(1.6rem, 3vw, 2.4rem);
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -1030,21 +1072,23 @@ html[data-theme="light"] .card-link .plate {
   background: currentColor;
 }
 .card-title {
-  font-size: 18px;
+  font-family: var(--font-body);
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
 .card-status {
-  font-size: 13px;
-  line-height: 1.62;
+  font-family: var(--font-read);
+  font-size: 15px;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 .card-cta {
   margin-top: auto;
   padding-top: 0.6rem;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1073,14 +1117,15 @@ html[data-theme="light"] .card-link .plate {
   .plate-intro { grid-template-columns: 1fr; }
 }
 .plate-eyebrow {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--plate-muted);
 }
 .plate-h2 {
   margin-top: 0.6rem;
+  font-family: var(--font-body);
   font-size: clamp(1.65rem, 3.2vw, 2.55rem);
   font-weight: 700;
   line-height: 1.1;
@@ -1088,9 +1133,11 @@ html[data-theme="light"] .card-link .plate {
   color: var(--plate-ink);
 }
 .plate-lead {
-  font-size: 13.5px;
-  line-height: 1.7;
+  font-family: var(--font-read);
+  font-size: 16px;
+  line-height: 1.65;
   color: var(--plate-soft);
+  max-width: 58ch;
 }
 
 .dial-frame {
@@ -1118,7 +1165,7 @@ html[data-theme="light"] .card-link .plate {
 }
 .dialsteps button {
   padding: 0.45rem 0.9rem;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--plate-muted);
@@ -1164,8 +1211,9 @@ html[data-theme="light"] .card-link .plate {
 
 .dial-caption {
   margin-top: 1.35rem;
-  font-size: 12.5px;
-  line-height: 1.68;
+  font-family: var(--font-read);
+  font-size: 14.5px;
+  line-height: 1.62;
   color: var(--plate-muted);
   max-width: 78ch;
 }
@@ -1196,27 +1244,29 @@ html[data-theme="light"] .card-link .plate {
   gap: 0.7rem;
 }
 .dir-num {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--mark);
 }
 .dir-title {
-  font-size: 19px;
+  font-family: var(--font-body);
+  font-size: 21px;
   font-weight: 700;
   line-height: 1.22;
   letter-spacing: -0.02em;
 }
 .dir-copy {
-  font-size: 13px;
-  line-height: 1.68;
+  font-family: var(--font-read);
+  font-size: 15.5px;
+  line-height: 1.62;
   color: var(--ink-soft);
 }
 .dir-link {
   margin-top: auto;
   padding-top: 0.5rem;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1242,16 +1292,17 @@ html[data-theme="light"] .card-link .plate {
   .foot-grid { grid-template-columns: 1fr; gap: 2rem; }
 }
 .foot-col h3 {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--mark);
   margin-bottom: 0.85rem;
 }
 .foot-col p, .foot-col li {
-  font-size: 12.5px;
-  line-height: 1.68;
+  font-family: var(--font-read);
+  font-size: 14px;
+  line-height: 1.62;
   color: var(--ink-soft);
 }
 .foot-col ul {
@@ -1275,7 +1326,7 @@ html[data-theme="light"] .card-link .plate {
   justify-content: space-between;
   gap: 0.75rem 1.5rem;
   padding-top: 1.4rem;
-  font-size: 11px;
+  font-size: 11.5px;
   color: var(--ink-muted);
 }
 
@@ -1296,6 +1347,20 @@ html[data-theme="light"] .card-link .plate {
 #stratumsvg .axlabel { fill: var(--plate-muted); font-size: 10px; }
 #stratumsvg .ruplabel { fill: var(--plate-soft); font-size: 9.5px; }
 #stratumsvg .scrub { stroke: var(--bridge); stroke-width: 1.25; }
+
+@media (max-width: 640px), (pointer: coarse) {
+  .topbar .seg button,
+  .topbar .ed-btn,
+  .topbar .enter,
+  .search-go {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .rail-nav button { min-height: 44px; }
+  .dialsteps { flex-wrap: wrap; }
+  .dialsteps button { min-height: 44px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .slide, .slide .hero-plate {
@@ -1365,6 +1430,7 @@ html[data-theme="light"] .card-link .plate {
       <h1 class="masthead-title" data-i18n="mast.title">DEEP TUNISIA</h1>
     </div>
     <p class="masthead-motto" data-i18n="mast.motto">WHERE MEMORY FADES, POWER ESCAPES</p>
+    <p class="masthead-strap" data-i18n="doc.desc">An open, source-backed public record of the people, institutions and networks that shape Tunisia, 1956 to 2026.</p>
   </div>
 </header>
 
@@ -1543,7 +1609,7 @@ html[data-theme="light"] .card-link .plate {
             <div class="slide-facts rv-line rv-4">
               <div><div class="fact-v" data-count="2516">2516</div><div class="fact-l" data-i18n="ledger.1">People</div></div>
               <div><div class="fact-v" data-count="3055">3055</div><div class="fact-l" data-i18n="ledger.2">Offices held</div></div>
-              <div><div class="fact-v" data-count="3613">3613</div><div class="fact-l" data-i18n="ledger.5">Sources</div></div>
+              <div><div class="fact-v" data-count="3857">3857</div><div class="fact-l" data-i18n="ledger.5">Sources</div></div>
             </div>
             <div class="slide-cta rv-line rv-4">
               <a class="btn-primary" href="/chronicle" data-i18n="hero.s4.cta1">Open the Chronicle</a>
@@ -1569,37 +1635,27 @@ html[data-theme="light"] .card-link .plate {
       </div>
     </div>
 
-    <!-- Full-width live progress bar -->
-    <div class="deck-progress-bar" aria-hidden="true">
-      <div class="deck-progress-fill" id="deck-prog-global"></div>
-    </div>
-
-    <!-- Deck Index Rail -->
+    <!-- Deck Index Rail: reader-driven, no timed advance -->
     <div class="deck-rail">
       <div class="wrap deck-rail-grid" role="tablist" aria-label="Featured dispatches">
         <button type="button" class="rail-tab" role="tab" aria-selected="true" data-goto="0">
-          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.1.n">01 · Investigation</span>
           <span class="rail-t" data-i18n="rail.1.t">The Fiscal Machine</span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="1">
-          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.2.n">02 · Live study</span>
           <span class="rail-t" data-i18n="rail.2.t">Citizen Budget 2027</span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="2">
-          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.3.n">03 · Monthly index</span>
           <span class="rail-t" data-i18n="rail.3.t">Police Satisfaction</span>
         </button>
         <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="3">
-          <span class="rail-track" aria-hidden="true"><span class="rail-prog"></span></span>
           <span class="rail-n" data-i18n="rail.4.n">04 · The Atlas</span>
           <span class="rail-t" data-i18n="rail.4.t">70-Year Power Graph</span>
         </button>
         <div class="rail-nav">
           <span class="rail-counter" id="deck-counter" aria-live="polite">01 &mdash; 04</span>
-          <button type="button" id="deck-pause" aria-label="Pause slideshow" aria-pressed="false">&#9208;</button>
           <button type="button" id="deck-prev" aria-label="Previous slide">&larr;</button>
           <button type="button" id="deck-next" aria-label="Next slide">&rarr;</button>
         </div>
@@ -1626,7 +1682,7 @@ html[data-theme="light"] .card-link .plate {
             </div>
             <div>
               <p class="basis-desc" data-i18n="evidence.18">An official record, decree, or gazette entry states it directly.</p>
-              <p class="basis-count" data-i18n="evidence.19">2434 claims · solid line</p>
+              <p class="basis-count" data-i18n="evidence.19">2443 claims · solid line</p>
             </div>
           </div>
 
@@ -1637,7 +1693,7 @@ html[data-theme="light"] .card-link .plate {
             </div>
             <div>
               <p class="basis-desc" data-i18n="evidence.21">Credible publications report it, with explicit attribution.</p>
-              <p class="basis-count" data-i18n="evidence.22">3390 claims · dashed</p>
+              <p class="basis-count" data-i18n="evidence.22">3404 claims · dashed</p>
             </div>
           </div>
 
@@ -1648,7 +1704,7 @@ html[data-theme="light"] .card-link .plate {
             </div>
             <div>
               <p class="basis-desc" data-i18n="evidence.24">Reasoned from documented structure; must state what would refute it.</p>
-              <p class="basis-count" data-i18n="evidence.25">110 claims · dotted</p>
+              <p class="basis-count" data-i18n="evidence.25">112 claims · dotted</p>
             </div>
           </div>
 
@@ -1675,20 +1731,20 @@ html[data-theme="light"] .card-link .plate {
 
         <div class="deficit-table">
           <div class="deficit-row">
-            <span class="v">93 / 8956</span>
+            <span class="v">93 / 8981</span>
             <span class="d" data-i18n-html="limits.5">records carry an <b>editorial review note</b>. A note is not an independent check; independent checks stand at zero.</span>
           </div>
           <div class="deficit-row">
-            <span class="v">492</span>
+            <span class="v">508</span>
             <span class="d" data-i18n-html="limits.6">records <b>awaiting a primary source</b>. Currently resting on secondary reporting, listed individually on the evidence page.</span>
           </div>
           <div class="deficit-row">
-            <span class="v">93</span>
+            <span class="v">105</span>
             <span class="d" data-i18n-html="limits.8"><b>unresolved source contradictions</b>. When outlets disagree, both accounts stay on the record with attribution.</span>
           </div>
           <div class="deficit-row">
             <span class="v">12</span>
-            <span class="d" data-i18n-html="limits.9"><b>human-translated entries</b> of 8,596 translatable strings. The interface is trilingual; dataset prose is mostly not yet human-translated.</span>
+            <span class="d" data-i18n-html="limits.9"><b>human-translated entries</b> of 8,621 translatable strings. The interface is trilingual; dataset prose is mostly not yet human-translated.</span>
           </div>
           <div class="deficit-row">
             <span class="v">127 · 49</span>
@@ -1699,7 +1755,7 @@ html[data-theme="light"] .card-link .plate {
         <div class="totals-strip">
           <div><div class="tot-v" data-count="320">320</div><div class="tot-k" data-i18n="ledger.3">Institutions</div></div>
           <div><div class="tot-v" data-count="2551">2551</div><div class="tot-k" data-i18n="ledger.4">Relationships</div></div>
-          <div><div class="tot-v" data-count="333">333</div><div class="tot-k" data-i18n="ledger.6">Events</div></div>
+          <div><div class="tot-v" data-count="358">358</div><div class="tot-k" data-i18n="ledger.6">Events</div></div>
         </div>
       </div>
     </div>
@@ -1803,7 +1859,7 @@ html[data-theme="light"] .card-link .plate {
           <span class="dir-num">03 / SUPPORT</span>
           <h3 class="dir-title" data-i18n="dir.3.title">Built to survive its authors</h3>
           <p class="dir-copy" data-i18n="dir.3.copy">
-            Roughly 23.2 MB of plain-text, downloadable public data with no accounts, no trackers, and no paywall. See the five verification priorities and how the project was built.
+            Roughly 24.0 MB of plain-text, downloadable public data with no accounts, no trackers, and no paywall. See the five verification priorities and how the project was built.
           </p>
           <a class="dir-link" href="/support" data-i18n="dir.3.link">Verification priorities &amp; support &rarr;</a>
         </article>
@@ -1866,7 +1922,6 @@ html[data-theme="light"] .card-link .plate {
   var NODES = [["ben-ali","Zine El Abidine Ben Ali","security",162],["bourguiba","Habib Bourguiba","political",162],["youssef-chahed","Youssef Chahed","political",63],["kais-saied","Kais Saied","political",50],["habib-essid","Habib Essid","political",43],["moncef-marzouki","Moncef Marzouki","political",19],["mohamed-ennaceur","Mohamed Ennaceur","political",16],["fouad-mebazaa","Fouad Mebazaa","political",13],["beji-caid-essebsi","Beji Caid Essebsi","political",11],["rached-ghannouchi","Rached Ghannouchi","political",8],["selma-elloumi","Selma Elloumi Rekik","economic",7],["ahmed-nejib-chebbi","Ahmed Néjib Chebbi","political",6],["atika-chebil","Atika Chebil","political",6],["marouane-mabrouk","Marouane Mabrouk","economic",6],["samir-dilou","Samir Dilou","judicial",6],["elyes-fakhfakh","Elyes Fakhfakh","political",5],["hichem-mechichi","Hichem Mechichi","political",5],["naoufel-saied","Naoufel Saied","political",5],["noureddine-bhiri","Noureddine Bhiri","political",5],["ridha-charfeddine","Ridha Charfeddine","political",5],["abdelwahab-ben-ayed","Abdelwahab Ben Ayed","economic",4],["adnane-hajji","Adnane Hajji","political",4],["ali-laarayedh","Ali Laarayedh","political",4],["aroua-ben-abbas","Aroua Ben Abbas","political",4],["bechir-khelifi","Béchir Khélifi","political",4],["emna-ben-hamid","Emna Ben Hamid","political",4],["faouzi-elloumi","Faouzi Elloumi","economic",4],["faycal-tebbini","Fayçal Tebbini","political",4],["ghazi-chaouachi","Ghazi Chaouachi","political",4],["hafedh-zouari","Hafedh Zouari","political",4],["hassouna-nasfi","Hassouna Nasfi","political",4],["hayet-omri","Hayet Omri","political",4],["ibtihej-ben-hlel","Ibtihej Ben Hlel","political",4],["imed-khemiri","Imed Khemiri","political",4],["issam-chebbi","Issam Chebbi","political",4],["jamila-jouini","Jamila Jouini","political",4],["jamila-ksiksi","Jamila Ksiksi","political",4],["kacem-bousnina","Kacem Bousnina","political",4],["khaled-yahyaoui","Khaled Salah Yahyaoui","security",4],["mahbouba-ben-dhifallah","Mahbouba Ben Dhifallah","political",4],["maher-madhioub","Maher Madhioub","political",4],["mohamed-hamdi","Mohamed Hamdi","political",4],["mustapha-ben-ahmed","Mustapha Ben Ahmed","political",4],["nabil-karoui","Nabil Karoui","media",4],["nesrine-laamari","Nesrine Laamari","political",4],["noomane-el-euch","Noomane El Euch","political",4]];
   var EDGES = [["faouzi-elloumi","selma-elloumi","documented"],["kais-saied","hichem-mechichi","documented"],["kais-saied","rached-ghannouchi","reported"],["nabil-karoui","kais-saied","documented"],["khaled-yahyaoui","kais-saied","reported"],["beji-caid-essebsi","selma-elloumi","documented"],["youssef-chahed","selma-elloumi","documented"],["abdelwahab-ben-ayed","ben-ali","reported"],["naoufel-saied","kais-saied","reported"],["naoufel-saied","kais-saied","reported"],["issam-chebbi","ahmed-nejib-chebbi","reported"],["mohamed-ennaceur","beji-caid-essebsi","reported"],["ben-ali","bourguiba","documented"],["bourguiba","ben-ali","reported"],["fouad-mebazaa","ben-ali","reported"],["moncef-marzouki","fouad-mebazaa","reported"],["beji-caid-essebsi","moncef-marzouki","reported"],["kais-saied","mohamed-ennaceur","reported"],["beji-caid-essebsi","youssef-chahed","inferred"],["moncef-marzouki","ali-laarayedh","reported"],["moncef-marzouki","rached-ghannouchi","reported"],["moncef-marzouki","rached-ghannouchi","reported"],["moncef-marzouki","beji-caid-essebsi","reported"],["fouad-mebazaa","beji-caid-essebsi","reported"],["fouad-mebazaa","mohamed-ennaceur","reported"],["fouad-mebazaa","hichem-mechichi","reported"],["bourguiba","mohamed-ennaceur","reported"],["bourguiba","mohamed-ennaceur","reported"],["mohamed-ennaceur","youssef-chahed","reported"],["bourguiba","fouad-mebazaa","documented"],["bourguiba","kacem-bousnina","documented"],["bourguiba","mohamed-ennaceur","documented"],["bourguiba","kacem-bousnina","documented"],["bourguiba","kacem-bousnina","documented"]];
   var SVGNS = 'http://www.w3.org/2000/svg';
-  var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function el(name, attrs) {
     var n = document.createElementNS(SVGNS, name);
     for (var k in attrs) if (attrs[k] !== undefined && attrs[k] !== null) n.setAttribute(k, attrs[k]);
@@ -1981,13 +2036,13 @@ html[data-theme="light"] .card-link .plate {
   "evidence.lead": "Chaque fiche repose sur l'une de quatre bases et s'affiche différemment partout. Effacer une rumeur répandue empêche de montrer pourquoi elle est fausse ; la garder étiquetée et masquée par défaut permet à la carte d'y répondre par les sources.",
   "evidence.17": "Documenté",
   "evidence.18": "Un acte officiel, un décret ou une parution au JORT l'énonce directement.",
-  "evidence.19": "2434 affirmations · trait plein",
+  "evidence.19": "2443 affirmations · trait plein",
   "evidence.20": "Rapporté",
   "evidence.21": "Des publications crédibles le rapportent avec attribution explicite.",
-  "evidence.22": "3390 affirmations · tirets",
+  "evidence.22": "3404 affirmations · tirets",
   "evidence.23": "Déduit",
   "evidence.24": "Raisonné à partir d'une structure documentée ; doit énoncer ce qui le réfuterait.",
-  "evidence.25": "110 affirmations · pointillé",
+  "evidence.25": "112 affirmations · pointillé",
   "evidence.26": "Non étayé",
   "evidence.27": "Circule sans preuve fiable. Consigné, attribué et masqué par défaut.",
   "evidence.28": "15 affirmations · points et tirets",
@@ -1998,7 +2053,7 @@ html[data-theme="light"] .card-link .plate {
   "limits.6": "fiches <b>attendent une source primaire</b>. Elles reposent aujourd'hui sur une presse secondaire et sont listées une à une sur la page Preuves.",
   "limits.7": "<strong>127 lacunes de succession</strong> et <strong>49 mandats qui se chevauchent</strong>, dérivés automatiquement des intervalles de mandats.",
   "limits.8": "<b>contradictions de sources non résolues</b>. Quand des médias divergent, les deux versions restent consignées avec attribution.",
-  "limits.9": "<b>entrées traduites par des humains</b> sur 8 596 chaînes traduisibles. L'interface est trilingue ; la prose du jeu de données reste majoritairement à traduire.",
+  "limits.9": "<b>entrées traduites par des humains</b> sur 8 621 chaînes traduisibles. L'interface est trilingue ; la prose du jeu de données reste majoritairement à traduire.",
   "dial.eyebrow": "Planche d'enquête · Tranche réelle du graphe",
   "evidence.30": "Relevez le seuil. Regardez la carte se dissoudre.",
   "evidence.31": "Voici une tranche réelle du graphe publié : les 46 personnes les plus connectées disposées par couche institutionnelle. Relevez le niveau de preuve exigé et les liens fragiles disparaissent sans déplacer un seul nœud.",
@@ -2016,7 +2071,7 @@ html[data-theme="light"] .card-link .plate {
   "dir.2.copy": "Une discussion ancrée aux fiches, portée par douze mots BIP-39 locaux sans e-mail ni mot de passe. Le budget de publication et le délai de retenue sont spécifiés, pas encore mis en œuvre.",
   "dir.2.link": "Ouvrir l'Agora →",
   "dir.3.title": "Conçu pour survivre à ses auteurs",
-  "dir.3.copy": "Environ 23,2 Mo de données publiques en texte brut téléchargeables, sans compte, sans traceur ni paywall. Consultez les cinq priorités de vérification et la fabrication du projet.",
+  "dir.3.copy": "Environ 24,0 Mo de données publiques en texte brut téléchargeables, sans compte, sans traceur ni paywall. Consultez les cinq priorités de vérification et la fabrication du projet.",
   "dir.3.link": "Priorités de vérification et soutien →",
   "foot.1": "Ce que c'est",
   "foot.2": "Un registre public open source et sourcé du pouvoir politique, institutionnel, sécuritaire et économique en Tunisie, de 1956 à 2026. Le site est une fenêtre ; le graphe de connaissance est le produit, téléchargeable en entier.",
@@ -2148,13 +2203,13 @@ html[data-theme="light"] .card-link .plate {
   "evidence.lead": "يحمل كل سجل واحداً من أربعة أسس إثبات ويظهر بشكل مميّز في كل مكان. حذف الشائعات المنتشرة يُخفي سبب خطئها؛ أمّا الإبقاء عليها موسومةً ومخفيةً افتراضياً فيتيح للخريطة الردّ عليها بالمصادر.",
   "evidence.17": "موثّق",
   "evidence.18": "ينصّ عليه سجل رسمي أو مرسوم أو عدد من الرائد الرسمي مباشرةً.",
-  "evidence.19": "2434 ادعاءً · خط متّصل",
+  "evidence.19": "2443 ادعاءً · خط متّصل",
   "evidence.20": "منقول صحفياً",
   "evidence.21": "تنقله منشورات موثوقة مع إسناد صريح للمصدر.",
-  "evidence.22": "3390 ادعاءً · خط متقطّع",
+  "evidence.22": "3404 ادعاءً · خط متقطّع",
   "evidence.23": "مُستنتَج",
   "evidence.24": "مبنيّ بالاستدلال على بنية موثّقة ويجب أن يذكر ما يدحضه.",
-  "evidence.25": "110 ادعاءً · خط منقّط",
+  "evidence.25": "112 ادعاءً · خط منقّط",
   "evidence.26": "غير مُسنَد",
   "evidence.27": "يتداول بلا دليل موثوق. يُسجَّل ويُنسَب ويُخفى افتراضياً.",
   "evidence.28": "15 ادعاءً · شرطة ونقطة",
@@ -2165,7 +2220,7 @@ html[data-theme="light"] .card-link .plate {
   "limits.6": "سجلاً <b>ينتظر مصدراً أولياً</b>. تستند حالياً إلى تقارير ثانوية وتُعرض واحداً تلو الآخر في صفحة الأدلة.",
   "limits.7": "<strong>127 فجوة في التعاقب</strong> و<strong>49 من الفترات المتداخلة</strong> مستخرجة آلياً من فترات المناصب.",
   "limits.8": "<b>تناقضاً غير محلول بين المصادر</b>. عندما تختلف المصادر يُحتفَظ بالروايتين مع نسبتهما.",
-  "limits.9": "<b>مدخلات مترجمة بشرياً</b> من أصل 8٬596 سلسلة قابلة للترجمة. الواجهة ثلاثية اللغات، أمّا نصوص البيانات فما تزال بغالبها بانتظار الترجمة البشرية.",
+  "limits.9": "<b>مدخلات مترجمة بشرياً</b> من أصل 8٬621 سلسلة قابلة للترجمة. الواجهة ثلاثية اللغات، أمّا نصوص البيانات فما تزال بغالبها بانتظار الترجمة البشرية.",
   "dial.eyebrow": "لوحة استقصائية · شريحة حقيقية من الرسم البياني",
   "evidence.30": "ارفع عتبة الدليل. راقب الخريطة تتفكّك.",
   "evidence.31": "هذه شريحة حقيقية من الرسم البياني المنشور: أكثر 46 شخصاً ارتباطاً موزّعين على مسارات مؤسساتية ثابتة. ارفع عتبة الدليل فتنسحب الادعاءات الأضعف من دون أن تتحرّك عقدة واحدة.",
@@ -2183,7 +2238,7 @@ html[data-theme="light"] .card-link .plate {
   "dir.2.copy": "نقاش مربوط مباشرة بالسجلات عبر مفاتيح محلية من اثنتي عشرة كلمة BIP-39 بلا بريد إلكتروني أو كلمة مرور. حدود النشر ومهلة الاحتجاز موصّفة في التصميم وليست مفعّلة بعد.",
   "dir.2.link": "افتح الأغورا ←",
   "dir.3.title": "بُني ليبقى بعد مؤلفيه",
-  "dir.3.copy": "نحو 23٫2 ميغابايت من البيانات النصية المفتوحة القابلة للتنزيل بلا حسابات ولا متتبّعات ولا جدار دفع. اطّلع على أولويات التحقّق الخمس وكيفية بناء المشروع.",
+  "dir.3.copy": "نحو 24٫0 ميغابايت من البيانات النصية المفتوحة القابلة للتنزيل بلا حسابات ولا متتبّعات ولا جدار دفع. اطّلع على أولويات التحقّق الخمس وكيفية بناء المشروع.",
   "dir.3.link": "أولويات التحقّق والدعم ←",
   "foot.1": "ما هو المشروع",
   "foot.2": "سجل عمومي مفتوح المصدر ومسنود بالمصادر للسلطة السياسية والمؤسساتية والأمنية والاقتصادية في تونس من 1956 إلى 2026. الموقع نافذة؛ الرسم البياني المعرفي هو المنتج ويمكن تنزيله بالكامل.",
@@ -2331,29 +2386,13 @@ html[data-theme="light"] .card-link .plate {
   }
 
   /* =======================================================================
-     HERO SHOWCASE SLIDESHOW (FRAME-SYNCED PROGRESS, ZERO HEIGHT SHIFT)
+     HERO SHOWCASE DECK: READER-DRIVEN (NO TIMED ADVANCE, ZERO HEIGHT SHIFT)
+     DESIGN.md §8: motion shows a state change, never loops while nobody acts.
      ======================================================================= */
-  var deck = document.getElementById('hero-deck');
   var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
   var railTabs = Array.prototype.slice.call(document.querySelectorAll('.rail-tab'));
-  var globalProg = document.getElementById('deck-prog-global');
   var counterEl = document.getElementById('deck-counter');
-  var pauseBtn = document.getElementById('deck-pause');
-  var SLIDE_MS = 7500;
   var curSlide = 0;
-  var elapsed = 0;
-  var lastTick = 0;
-  var manualPaused = false;
-  var hoverPaused = false;
-
-  function renderProgress(pct) {
-    var s = 'scaleX(' + Math.max(0, Math.min(1, pct / 100)).toFixed(4) + ')';
-    if (globalProg) globalProg.style.transform = s;
-    railTabs.forEach(function (t, i) {
-      var bar = t.querySelector('.rail-prog');
-      if (bar) bar.style.transform = (i === curSlide) ? s : 'scaleX(0)';
-    });
-  }
 
   function goSlide(idx) {
     idx = (idx + slides.length) % slides.length;
@@ -2363,23 +2402,6 @@ html[data-theme="light"] .card-link .plate {
     slides[curSlide].classList.add('active');
     railTabs[curSlide].setAttribute('aria-selected', 'true');
     if (counterEl) counterEl.textContent = '0' + (curSlide + 1) + ' \u2014 0' + slides.length;
-    elapsed = 0;
-    renderProgress(0);
-  }
-
-  function tickDeck(now) {
-    if (!lastTick) lastTick = now;
-    var dt = Math.min(now - lastTick, 250);
-    lastTick = now;
-    if (!REDUCED && !manualPaused && !hoverPaused && !document.hidden) {
-      elapsed += dt;
-      if (elapsed >= SLIDE_MS) {
-        goSlide(curSlide + 1);
-      } else {
-        renderProgress((elapsed / SLIDE_MS) * 100);
-      }
-    }
-    requestAnimationFrame(tickDeck);
   }
 
   railTabs.forEach(function (t) {
@@ -2389,18 +2411,6 @@ html[data-theme="light"] .card-link .plate {
   var nextBtn = document.getElementById('deck-next');
   if (prevBtn) prevBtn.addEventListener('click', function () { goSlide(curSlide - 1); });
   if (nextBtn) nextBtn.addEventListener('click', function () { goSlide(curSlide + 1); });
-  if (pauseBtn) {
-    pauseBtn.addEventListener('click', function () {
-      manualPaused = !manualPaused;
-      pauseBtn.setAttribute('aria-pressed', String(manualPaused));
-      pauseBtn.innerHTML = manualPaused ? '&#9654;' : '&#9208;';
-    });
-  }
-  if (deck) {
-    deck.addEventListener('mouseenter', function () { hoverPaused = true; });
-    deck.addEventListener('mouseleave', function () { hoverPaused = false; });
-  }
-  if (!REDUCED) requestAnimationFrame(tickDeck);
 
   /* Keyboard shortcut: '/' focuses the landing search input */
   window.addEventListener('keydown', function (e) {

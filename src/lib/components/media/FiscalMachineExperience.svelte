@@ -12,9 +12,11 @@
 		type LedgerFilter
 	} from '$lib/media/fiscal-evidence';
 	import { FISCAL_PAPER_EN, FISCAL_PAPER_FR, FISCAL_PAPER_AR, type PaperSection } from '$lib/media/fiscal-machine-paper';
+	import { FISCAL_REVIEWS_TEXT } from '$lib/media/fiscal-reviews';
 	import ClaimIndicator from './ClaimIndicator.svelte';
 	import ClaimExpansion from './ClaimExpansion.svelte';
 	import EditorialState from './EditorialState.svelte';
+	import FiscalMachineReviews from './FiscalMachineReviews.svelte';
 	import InterpretationPanel from './InterpretationPanel.svelte';
 
 	interface Props {
@@ -43,6 +45,8 @@
 	let scrollPct = $state<number>(0);
 	let expandedInlineClaim = $state<string | null>(null);
 	let mobileTocOpen = $state(false);
+	let reviewsOpen = $state(false);
+	let reviewsTrigger = $state<HTMLElement | null>(null);
 
 	function findClaim(id: string) {
 		return evidence.claims.find((c) => c.id === id);
@@ -198,6 +202,21 @@
 		mobileTocOpen = false;
 		void tick().then(() => jumpTo(id));
 	}
+	/** Section index in the Archive register's numbered-heading style. */
+	const pad2 = (n: number) => String(n).padStart(2, '0');
+
+	function openReviews(trigger?: HTMLElement) {
+		reviewsTrigger =
+			trigger ??
+			(typeof document !== 'undefined' && document.activeElement instanceof HTMLElement ? document.activeElement : null);
+		reviewsOpen = true;
+	}
+	function closeReviews() {
+		reviewsOpen = false;
+		const trigger = reviewsTrigger;
+		reviewsTrigger = null;
+		void tick().then(() => trigger?.focus());
+	}
 
 	/** Safe inline formatter for bold, italic, and monospace code in paper prose/tables. */
 	interface InlineSeg {
@@ -241,14 +260,14 @@
 
 	const dict = {
 		en: {
-			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118 · V1.2',
+			kicker: 'EMPIRICAL POLICY PAPER · LAW NO. 2026-22 · JORT NO. 118 · V1.3',
 			readNote: 'Full interactive edition (9 sections, {claims} graded claims, {sources} primary sources, 20 reconciled contradictions, 13 open data gaps).',
 			correctionTitle: 'Correction v1.2 (16 December 2026)',
-			correctionBody: 'With thanks to a Reddit user (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). We updated the Afreximbank record to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn across 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement while keeping 2022/2024 deposit and fixed-rate terms at Grade B, clarified that Business News 10%-11.5% (Grade C) covers 2022-2024 combined whereas 2024 alone carries a 14.52% simple first-year net cost (2022 alone 11.24%), and distinguished Decree No. 2026-108 (authorizing BCT) from Law No. 2026-20 (ratifying Amendment 2, annexes unpublished). This v1.2 edition also updates JORT No. 118 page locators (pp. 2950-2976; Art. 54 pp. 2963-2964; Art. 66 p. 2966; Arts. 56-62 pp. 2964-2965; Arts. 21-22 p. 2953), replaces BCT Table IX-1 with BCT Portal PL130200, separates USGS Grade A phosphate rock from Grade B/C WMC commercial series, retains Grade B for AfDB 2026 SOE debt, clarifies IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18% cash-plus-BCT-deposits (24.54% deposits-only), Grade B labels for 134.9 MD / NPLs / state farms, ONEM 2,011 ktep rounding, chart series (Figures 1-4), and dataset metadata (73 claims, 34 sources, 10 disputed, 13 open gaps).',
+			correctionBody: 'With thanks to a Reddit user code named "Reddit 216" (public correction review, 16 Dec 2026) who pointed us to Assembly Finance Committee Report No. 85563, our initial review had followed the three facilities under the BCT-signed master contract (USD 1.7B) and missed the separate standalone April 2023 USD 500M loan signed directly by the Republic of Tunisia / Ministry of Finance (Law No. 2023-1). We updated the Afreximbank record to four facilities totaling USD 2.20B committed (USD 1.70B / 5,150.7 MDT drawn across 2022-2024; 0 MDT in 2025), scoped BCT External Debt Report 2024 pp. 21-22 strictly to the 2024 1,588.6 MDT disbursement while keeping 2022/2024 deposit and fixed-rate terms at Grade B, clarified that Business News 10%-11.5% (Grade C) covers 2022-2024 combined whereas 2024 alone carries a 14.52% simple first-year net cost (2022 alone 11.24%), and distinguished Decree No. 2026-108 (authorizing BCT) from Law No. 2026-20 (ratifying Amendment 2, annexes unpublished). The v1.2 edition also updated JORT No. 118 page locators (pp. 2950-2976; Art. 54 pp. 2963-2964; Art. 66 p. 2966; Arts. 56-62 pp. 2964-2965; Arts. 21-22 p. 2953), replaces BCT Table IX-1 with BCT Portal PL130200, separates USGS Grade A phosphate rock from Grade B/C WMC commercial series, retains Grade B for AfDB 2026 SOE debt, clarifies IPC-IG 2018 (UNICEF fn. 25), coupon-inclusive bond totals, 25.18% cash-plus-BCT-deposits (24.54% deposits-only), Grade B labels for 134.9 MD / NPLs / state farms, ONEM 2,011 ktep rounding, chart series (Figures 1-4), and dataset metadata (73 claims, 34 sources, 10 disputed, 13 open gaps). This is a public correction review credit, not a full peer review.',
 			heroStats: [
 				{ k: 'TAX SHARE (LAW 2026-22)', v: '91.38%', s: '49.60B / 54.28B TND' },
 				{ k: 'GROSS TREASURY NEEDS', v: '28.12B TND', s: '≈ $9.50B · 9.80B BCT Art. 12' },
-				{ k: '2025 BANK CROSSOVER', v: '43.4% vs 37.7%', s: 'Securities overtook lending' },
+				{ k: '2025 BANK CROSSOVER', v: '43.4% vs 37.7%', s: 'Securities portfolio gains overtook lending' },
 				{ k: 'NET FX RESERVES', v: '87 Days', s: '22.89B TND (3 Dec 2026)' }
 			],
 			tocTitle: 'CONTENTS',
@@ -263,7 +282,7 @@
 				'sec-1': 'Over 91% of Tunisia’s 2027 budget revenue comes from taxes because state oil, gas, phosphate, and SOE revenues have shrunk for 15 years. Even with taxes at record share, the Treasury still faces a 28.12B TND borrowing and financing requirement.',
 				'sec-2': 'Official 5.6% inflation hides a sharp split: price-controlled food barely moved (+0.25%), but it is only 5.2% of the basket. Free-market food rose 38 times faster (+9.6%), eroding minimum-wage food purchasing power by 23.5% since 2015.',
 				'sec-3': 'Both sides of Tunisia’s subsidy debate are right because they divide by different things: the richest 30% capture 42.6% of subsidy dinars, yet subsidies equal 16.5% of the poorest families’ income. Cutting them without cash transfers first would push poverty up +2.6 points.',
-				'sec-4': 'Tunisia avoided default without the IMF thanks to 15.97B TND in diaspora remittances and tourism, but migrated its financing strain onto local banks and the Central Bank. In 2025, banks earned more from sovereign securities (43.4%) than lending margins (37.7%), while FX reserves fell to 87 days.',
+				'sec-4': 'Tunisia avoided default without the IMF thanks to 15.97B TND in diaspora remittances and tourism, but migrated its financing strain onto local banks and the Central Bank. In 2025, banks earned more from their total securities portfolio (43.4% of Net Banking Income, with state bonds part of it) than from lending margins (37.7%), while FX reserves fell to 87 days.',
 				'sec-5': 'Phosphate output is less than half its 2010 level and energy independence fell from 80.5% to 32%, turning energy into an -11.39B TND nine-month trade deficit. Community companies remain tiny (0.045% of firms; 5 filed accounts) and cannot fill a 28B TND fiscal gap.',
 				'sec-6': 'Rebuilding physical production takes 3 to 5 years, while FX reserves are already below 90 days. Escaping the loop requires sequencing cash-first protection before gasoline reform, transparent debt reporting, and releasing domestic credit back to productive firms.'
 			} as Record<string, string>,
@@ -281,7 +300,7 @@
 			fig3CapDinars: 'Measured as share of total subsidy dinars, the top 3 deciles capture 42.61% vs 19.09% for the bottom 3 (gasoline gap: 202x-212x).',
 			fig3CapIncome: 'Measured as share of household disposable income, subsidies equal 16.47% for D1 vs 3.42% for D10 (+2.6 pp poverty if cut uncompensated).',
 			fig4Title: 'Figure 4: 2025 Commercial-Bank Crossover & Four Afreximbank Facilities ($2.20B)',
-			fig4Sec: 'Securities Portfolio Gains: 43.4% (3,652 MD, +33.2%)',
+			fig4Sec: 'Total Securities Portfolio Gains: 43.4% of NBI (3,652 MD, +33.2%; state bonds part)',
 			fig4Lend: 'Lending Net Interest Margin: 37.7% (3,170 MD, -14.6%)',
 			fig4Redacted: 'Financial annex unpublished (Decree 2026-108 authorizing BCT & Law 2026-20 ratifying)',
 			fig4Causal: 'Causal boundary: observed bank sovereign exposure doubled (9.04% -> 18.34%) alongside 4 years of real credit contraction; 9.05% zero-risk Treasury yields provide a plausible balance-sheet mechanism, though aggregate series alone do not isolate credit supply from demand.',
@@ -297,14 +316,14 @@
 			]
 		},
 		fr: {
-			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118 · V1.2',
+			kicker: 'DOCUMENT DE POLITIQUE EMPIRIQUE · LOI N° 2026-22 · JORT N° 118 · V1.3',
 			readNote: 'Édition interactive intégrale (9 sections, {claims} faits gradués, {sources} sources primaires, 20 contradictions réconciliées, 13 lacunes de données).',
 			correctionTitle: 'Correction v1.2 (16 décembre 2026)',
-			correctionBody: 'Avec nos remerciements à un utilisateur de Reddit (relecture publique de correction, 16 déc. 2026) qui nous a signalé le rapport de la commission des finances de l\'ARP n° 85563, notre examen initial avait suivi les trois facilités relevant du contrat-cadre signé par la BCT (1,70 Md$) et omis le prêt autonome distinct d\'avril 2023 de 500 M$ signé directement par la République tunisienne / ministère des Finances (Loi n° 2023-1). Nous avons mis à jour le bilan Afreximbank à quatre facilités totalisant 2,20 Md$ engagés (1,70 Md$ / 5 150,7 MDT tirés sur 2022-2024 ; 0 MDT en 2025), restreint le Rapport de la BCT sur la dette extérieure 2024 pp. 21-22 au seul décaissement de 1 588,6 MDT en 2024 tout en maintenant les dépôts et taux fixes 2022/2024 au grade B, précisé que l\'estimation de 10 %-11,5 % (grade C) couvre 2022-2024 combinés contre 14,52 % sur 2024 seule (11,24 % sur 2022 seule), et distingué le décret n° 2026-108 (autorisant la BCT) de la loi n° 2026-20 (ratifiant l\'avenant n° 2, annexes non publiées). Cette édition v1.2 actualise également les pages du JORT n° 118 (pp. 2950-2976 ; art. 54 pp. 2963-2964 ; art. 66 p. 2966 ; arts. 56-62 pp. 2964-2965 ; arts. 21-22 p. 2953), cite le portail BCT PL130200, sépare les séries phosphate USGS (Grade A) et WMC (B/C), maintient la BAD en Grade B, précise IPC-IG 2018 (UNICEF note 25), les coupons obligataires, 25,18 % / 24,54 %, l\'arrondi ONEM 2 011 ktep, les séries graphiques (Figures 1-4) et les métadonnées du jeu de données (73 affirmations, 34 sources, 10 contestées, 13 lacunes ouvertes).',
+			correctionBody: 'Avec nos remerciements à un utilisateur de Reddit sous le nom de code « Reddit 216 » (relecture publique de correction, 16 déc. 2026) qui nous a signalé le rapport de la commission des finances de l\'ARP n° 85563, notre examen initial avait suivi les trois facilités relevant du contrat-cadre signé par la BCT (1,70 Md$) et omis le prêt autonome distinct d\'avril 2023 de 500 M$ signé directement par la République tunisienne / ministère des Finances (Loi n° 2023-1). Nous avons mis à jour le bilan Afreximbank à quatre facilités totalisant 2,20 Md$ engagés (1,70 Md$ / 5 150,7 MDT tirés sur 2022-2024 ; 0 MDT en 2025), restreint le Rapport de la BCT sur la dette extérieure 2024 pp. 21-22 au seul décaissement de 1 588,6 MDT en 2024 tout en maintenant les dépôts et taux fixes 2022/2024 au grade B, précisé que l\'estimation de 10 %-11,5 % (grade C) couvre 2022-2024 combinés contre 14,52 % sur 2024 seule (11,24 % sur 2022 seule), et distingué le décret n° 2026-108 (autorisant la BCT) de la loi n° 2026-20 (ratifiant l\'avenant n° 2, annexes non publiées). L\'édition v1.2 a également actualisé les pages du JORT n° 118 (pp. 2950-2976 ; art. 54 pp. 2963-2964 ; art. 66 p. 2966 ; arts. 56-62 pp. 2964-2965 ; arts. 21-22 p. 2953), cite le portail BCT PL130200, sépare les séries phosphate USGS (Grade A) et WMC (B/C), maintient la BAD en Grade B, précise IPC-IG 2018 (UNICEF note 25), les coupons obligataires, 25,18 % / 24,54 %, l\'arrondi ONEM 2 011 ktep, les séries graphiques (Figures 1-4) et les métadonnées du jeu de données (73 affirmations, 34 sources, 10 contestées, 13 lacunes ouvertes). Il s\'agit d\'un crédit de relecture publique de correction, et non d\'un examen par les pairs complet.',
 			heroStats: [
 				{ k: 'PART FISCALE (LOI 2026-22)', v: '91,38 %', s: '49,60 / 54,28 Md TND' },
 				{ k: 'BESOINS TRÉSOR 2027', v: '28,12 Md TND', s: '≈ 9,50 Md$ · BCT 9,80 Md' },
-				{ k: 'CROISEMENT BANCAIRE 2025', v: '43,4 % vs 37,7 %', s: 'Titres devant le crédit' },
+				{ k: 'CROISEMENT BANCAIRE 2025', v: '43,4 % vs 37,7 %', s: 'Gains portefeuille-titres devant le crédit' },
 				{ k: 'RÉSERVES NETTES BCT', v: '87 Jours', s: '22,89 Md TND (3 déc 2026)' }
 			],
 			tocTitle: 'SOMMAIRE',
@@ -319,7 +338,7 @@
 				'sec-1': 'Plus de 91 % des recettes budgétaires 2027 proviennent de l’impôt car les revenus du pétrole, du gaz, du phosphate et des entreprises publiques reculent depuis 15 ans. Malgré cette pression fiscale record, le Trésor doit encore mobiliser 28,12 Md TND.',
 				'sec-2': 'L’inflation globale de 5,6 % masque un clivage net : l’alimentation administrée bouge à peine (+0,25 %), mais ne pèse que 5,2 % du panier. L’alimentation libre augmente 38 fois plus vite (+9,6 %), amputant de 23,5 % le pouvoir d’achat alimentaire du SMIG depuis 2015.',
 				'sec-3': 'Les deux camps du débat sur les subventions ont raison car ils divisent par deux dénominateurs opposés : les 30 % les plus aisés captent 42,6 % des dinars, mais les subventions représentent 16,5 % du revenu des ménages les plus pauvres. Les couper sans transferts préalables ajoute +2,6 pts de pauvreté.',
-				'sec-4': 'La Tunisie a évité le défaut sans le FMI grâce à 15,97 Md TND de transferts de la diaspora et de tourisme, mais la contrainte s’est déplacée vers les banques locales et la BCT. En 2025, les revenus sur titres (43,4 %) ont dépassé la marge de crédit (37,7 %), tandis que les réserves tombent à 87 jours.',
+				'sec-4': 'La Tunisie a évité le défaut sans le FMI grâce à 15,97 Md TND de transferts de la diaspora et de tourisme, mais la contrainte s’est déplacée vers les banques locales et la BCT. En 2025, les gains nets sur le portefeuille-titres total (43,4 % du produit net bancaire, dont les obligations de l\'État font partie) ont dépassé la marge de crédit (37,7 %), tandis que les réserves tombent à 87 jours.',
 				'sec-5': 'Le phosphate reste sous la moitié de son niveau de 2010 et l’indépendance énergétique a chuté de 80,5 % à 32 %, creusant un déficit énergétique de -11,39 Md TND sur 9 mois. Les sociétés communautaires (0,045 % des entreprises ; 5 bilans déposés) ne peuvent combler un besoin de 28 Md TND.',
 				'sec-6': 'Reconstruire la production physique prend 3 à 5 ans alors que les réserves sont déjà sous 90 jours. Sortir de la boucle exige des transferts monétaires avant la réforme de l’essence, la transparence de la dette et le retour du crédit aux entreprises productives.'
 			} as Record<string, string>,
@@ -337,7 +356,7 @@
 			fig3CapDinars: 'En part des dinars de subvention, les 30 % les plus aisés captent 42,61 % contre 19,09 % pour les 30 % les plus pauvres (écart essence : 202x-212x).',
 			fig3CapIncome: 'En part du revenu disponible, les subventions pèsent 16,47 % pour D1 contre 3,42 % pour D10 (+2,6 pts de pauvreté sans compensation).',
 			fig4Title: 'Figure 4 : Croisement bancaire 2025 et quatre facilités Afreximbank (2,20 Md$)',
-			fig4Sec: 'Gains portefeuille-titres : 43,4 % (3 652 MD, +33,2 %)',
+			fig4Sec: 'Gains nets du portefeuille-titres total : 43,4 % du PNB (3 652 MD, +33,2 % ; les obligations de l\'État en font partie)',
 			fig4Lend: 'Marge nette sur crédits : 37,7 % (3 170 MD, -14,6 %)',
 			fig4Redacted: 'Annexe financière non publiée (Décret 2026-108 autorisant la BCT et Loi 2026-20 ratifiant)',
 			fig4Causal: 'Limite causale : l’exposition souveraine bancaire a doublé (9,04 % -> 18,34 %) pendant 4 ans de recul du crédit réel ; les rendements souverains à 9,05 % offrent un mécanisme plausible sans isoler à eux seuls offre et demande.',
@@ -353,14 +372,14 @@
 			]
 		},
 		ar: {
-			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118 · النسخة 1.2',
+			kicker: 'ورقة سياسات تجريبية · القانون عدد 22 لسنة 2026 · الرائد الرسمي 118 · النسخة 1.3',
 			readNote: 'النسخة التفاعلية الكاملة (9 أقسام، {claims} معطى مصنفا، {sources} مصدرا أوليا، 20 تناقضا مسوى، و13 فجوة بيانات).',
 			correctionTitle: 'تصحيح النسخة 1.2 (16 ديسمبر 2026)',
-			correctionBody: 'مع الشكر لمستخدم ريديت (مراجعة تصحيح علنية، 16 ديسمبر 2026) الذي لفت انتباهنا إلى تقرير لجنة المالية بمجلس نواب الشعب عدد 85563، فقد تتبعت مراجعتنا الأولية التسهيلات الثلاثة المندرجة تحت العقد الإطاري الموقع من البنك المركزي التونسي (1.70 مليار دولار) وأغفلت القرض المنفصل المستقل المؤرخ في أفريل 2023 بقيمة 500 مليون دولار الموقع مباشرة من الجمهورية التونسية / وزارة المالية (القانون عدد 2023-1). وقد حدثنا سجل أفريكسيمبنك إلى أربعة تسهيلات بقيمة متعاقد عليها تبلغ 2.20 مليار دولار (سُحب منها 1.70 مليار دولار / 5,150.7 مليون دينار بين 2022 و2024 و0 م.د في 2025)، وحصرنا استشهاد تقرير البنك المركزي حول الدين الخارجي 2024 ص 21-22 في صرف 1,588.6 م.د لسنة 2024 مع إبقاء الودائع والفوائد الثابتة لسنتي 2022 و2024 في الدرجة B، وتوضيح أن 10%-11.5% (الدرجة C) تشمل 2022-2024 معا مقابل 14.52% على 2024 وحده (11.24% على 2022 وحده)، والتمييز بين الأمر 2026-108 والقانون 2026-20. كما تحدث هذه النسخة صفحات الرائد الرسمي 118 (صص. 2950-2976؛ الفصل 54 صص. 2963-2964؛ الفصل 66 ص. 2966؛ الفصول 56-62 صص. 2964-2965؛ الفصول 21-22 ص. 2953)، وتعتمد بوابة PL130200، وتفصل سلاسل الفوسفات (USGS مقابل WMC)، وتبقي تقرير البنك الإفريقي بالدرجة B، وتوضح إحالة IPC-IG 2018 وتقريب 2,011 ktep والرسوم البيانية (الأشكال 1-4) وبيانات وصفية للمجموعة (73 ادعاء، 34 مصدرا، 10 متنازع عليها، 13 فجوة مفتوحة).',
+			correctionBody: 'مع الشكر لمستخدم ريديت يحمل الاسم الرمزي «Reddit 216» (مراجعة تصحيح علنية، 16 ديسمبر 2026) الذي لفت انتباهنا إلى تقرير لجنة المالية بمجلس نواب الشعب عدد 85563، فقد تتبعت مراجعتنا الأولية التسهيلات الثلاثة المندرجة تحت العقد الإطاري الموقع من البنك المركزي التونسي (1.70 مليار دولار) وأغفلت القرض المنفصل المستقل المؤرخ في أفريل 2023 بقيمة 500 مليون دولار الموقع مباشرة من الجمهورية التونسية / وزارة المالية (القانون عدد 2023-1). وقد حدثنا سجل أفريكسيمبنك إلى أربعة تسهيلات بقيمة متعاقد عليها تبلغ 2.20 مليار دولار (سُحب منها 1.70 مليار دولار / 5,150.7 مليون دينار بين 2022 و2024 و0 م.د في 2025)، وحصرنا استشهاد تقرير البنك المركزي حول الدين الخارجي 2024 ص 21-22 في صرف 1,588.6 م.د لسنة 2024 مع إبقاء الودائع والفوائد الثابتة لسنتي 2022 و2024 في الدرجة B، وتوضيح أن 10%-11.5% (الدرجة C) تشمل 2022-2024 معا مقابل 14.52% على 2024 وحده (11.24% على 2022 وحده)، والتمييز بين الأمر 2026-108 والقانون 2026-20. كما حدّثت نسخة v1.2 صفحات الرائد الرسمي 118 (صص. 2950-2976؛ الفصل 54 صص. 2963-2964؛ الفصل 66 ص. 2966؛ الفصول 56-62 صص. 2964-2965؛ الفصول 21-22 ص. 2953)، وتعتمد بوابة PL130200، وتفصل سلاسل الفوسفات (USGS مقابل WMC)، وتبقي تقرير البنك الإفريقي بالدرجة B، وتوضح إحالة IPC-IG 2018 وتقريب 2,011 ktep والرسوم البيانية (الأشكال 1-4) وبيانات وصفية للمجموعة (73 ادعاء، 34 مصدرا، 10 متنازع عليها، 13 فجوة مفتوحة). وهذا اعتماد لمراجعة تصحيح علنية وليس مراجعة أقران كاملة.',
 			heroStats: [
 				{ k: 'حصة الجباية (قانون 2026-22)', v: '91.38%', s: '49.60 / 54.28 مليار دينار' },
 				{ k: 'حاجيات الخزينة 2027', v: '28.12B TND', s: '≈ $9.50B · سقف المركزي 9.80' },
-				{ k: 'تقاطع البنوك 2025', v: '43.4% vs 37.7%', s: 'السندات تجاوزت الإقراض' },
+				{ k: 'تقاطع البنوك 2025', v: '43.4% vs 37.7%', s: 'أرباح محفظة الأوراق تجاوزت الإقراض' },
 				{ k: 'صافي احتياطي العملة', v: '87 يوما', s: '22.89 مليار دينار (3 ديسمبر)' }
 			],
 			tocTitle: 'الفهرس',
@@ -375,7 +394,7 @@
 				'sec-1': 'أكثر من 91% من موارد ميزانية 2027 تأتي من الجباية لأن مداخيل النفط والغاز والفوسفات والمؤسسات العمومية تراجعت طوال 15 سنة. ومع ذلك لا تزال الخزينة بحاجة إلى تعبئة 28.12 مليار دينار.',
 				'sec-2': 'يخفي التضخم العام (5.6%) انقساما حادا: الغذاء المؤطر لم يرتفع سوى +0.25% لكنه لا يمثل غير 5.2% من السلة، بينما ارتفع الغذاء الحر أسرع بـ 38 مرة (+9.6%) ما قلص القدرة الشرائية الغذائية للأجر الأدنى بـ 23.5% منذ 2015.',
 				'sec-3': 'كلا طرفي الجدل حول الدعم محقان لأنهما يستعملان مقامين مختلفين: الـ 30% الأغنى تحوز 42.6% من دنانير الدعم، لكنه يمثل 16.5% من دخل الأفقر. رفعه دون تحويلات نقدية مسبقة يرفع الفقر +2.6 نقطة.',
-				'sec-4': 'تجنبت تونس التعثر دون صندوق النقد بفضل 15.97 مليار دينار من التحويلات والسياحة، لكنها رحلت الضغط نحو البنوك والبنك المركزي. في 2025 فاقت عائدات البنوك من السندات (43.4%) هامش الإقراض (37.7%) وهبط الاحتياطي إلى 87 يوما.',
+				'sec-4': 'تجنبت تونس التعثر دون صندوق النقد بفضل 15.97 مليار دينار من التحويلات والسياحة، لكنها رحلت الضغط نحو البنوك والبنك المركزي. في 2025 فاق صافي أرباح البنوك من محفظة الأوراق المالية الكل (43.4% من الناتج البنكي الصافي، وسندات الدولة جزء منها) هامش الإقراض (37.7%) وهبط الاحتياطي إلى 87 يوما.',
 				'sec-5': 'تراجع الفوسفات لأقل من نصف مستوى 2010 وهبطت الاستقلالية الطاقية من 80.5% إلى 32% بعجز طاقي بلغ -11.39 مليار دينار في 9 أشهر. أما الشركات الأهلية (0.045% من المؤسسات و5 موازنات مودعة) فلا يمكنها سد فجوة بـ 28 مليارا.',
 				'sec-6': 'إعادة بناء الإنتاج المادي تتطلب 3 إلى 5 سنوات بينما هبط الاحتياطي دون 90 يوما. الخروج من الحلقة يتطلب تحويلات نقدية مسبقة قبل إصلاح البنزين، وشفافية الديون، وإعادة توجيه الائتمان نحو المؤسسات المنتجة.'
 			} as Record<string, string>,
@@ -393,7 +412,7 @@
 			fig3CapDinars: 'بمقياس الحصة من دنانير الدعم، تحوز الـ 30% الأغنى 42.61% مقابل 19.09% للأفقر (وفجوة البنزين 202-212 ضعفا).',
 			fig3CapIncome: 'بمقياس الحصة من الدخل المتاح، يمثل الدعم 16.47% للعشر الأفقر مقابل 3.42% للأغنى (+2.6 نقطة فقر عند الرفع دون تعويض).',
 			fig4Title: 'الشكل 4: تقاطع البنوك التجارية 2025 وتسهيلات أفريكسيمبنك الأربعة (2.20 مليار دولار)',
-			fig4Sec: 'عائدات محفظة الأوراق المالية: 43.4% (3,652 م.د، +33.2%)',
+			fig4Sec: 'صافي أرباح محفظة الأوراق المالية الكل: 43.4% من الناتج البنكي الصافي (3,652 م.د، +33.2%؛ وسندات الدولة جزء منها)',
 			fig4Lend: 'هامش الفائدة على الإقراض: 37.7% (3,170 م.د، -14.6%)',
 			fig4Redacted: 'الملحق المالي غير منشور (الأمر 2026-108 المرخص للبنك المركزي والقانون 2026-20 المصادق)',
 			fig4Causal: 'حدود السببية: تضاعف انكشاف البنوك السيادي (9.04% -> 18.34%) بالتوازي مع 4 سنوات انكماش ائتماني حقيقي؛ ويوفر عائد 9.05% آلية مرجحة دون أن تفصل السلاسل الكلية وحدها بين العرض والطلب.',
@@ -411,6 +430,11 @@
 	} as const;
 
 	const c = $derived(lang === 'ar' ? dict.ar : lang === 'fr' ? dict.fr : dict.en);
+	const reviewCopy = $derived(FISCAL_REVIEWS_TEXT[lang]);
+	const corrections: { title: string; body: string; changelogLink?: string }[] = $derived([
+		{ title: reviewCopy.wordingTitle, body: reviewCopy.wordingBody, changelogLink: reviewCopy.changelogLink },
+		{ title: c.correctionTitle, body: c.correctionBody }
+	]);
 	const interpBySection: Record<string, string> = {
 		'sec-1': 'I1',
 		'sec-2': 'I2',
@@ -438,7 +462,7 @@
 	<meta name="twitter:image:alt" content={OG_ALT} />
 </svelte:head>
 
-<div class="paper-shell" bind:this={shellEl}>
+<div class="paper-shell" class:reviews-open={reviewsOpen} bind:this={shellEl}>
 	<div class="top-progress" style="width: {scrollPct}%"></div>
 
 	<!-- REFINED FULL-WIDTH EDITORIAL COVER HERO -->
@@ -455,15 +479,20 @@
 				<EditorialState
 					status={investigation.status}
 					state={investigation.editorial_state}
-					reviewer={investigation.reviewer}
+					reviewer={reviewCopy.reviewerCredit}
+					reviewsOpen={reviewsOpen}
+					reviewsLabel={reviewCopy.triggerLabel}
+					onreviews={openReviews}
 				/>
 				<div class="cover-actions">
 					<a class="c-btn solid" href="/media/the-fiscal-machine/PAPER_EN.pdf" target="_blank" rel="noopener">{c.pdfEn}</a>
-					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_FR.pdf" target="_blank" rel="noopener">{c.pdfFr}</a>
-					<a class="c-btn" href="/media/the-fiscal-machine/PAPER_AR.pdf" target="_blank" rel="noopener">{c.pdfAr}</a>
-					<a class="c-btn mono" href="/media/the-fiscal-machine/numbers.json" target="_blank" rel="noopener">{c.json}</a>
 					<a class="c-btn accent" href="#sec-sources" onclick={(e) => { e.preventDefault(); jumpTo('sec-sources'); }}>{tf('media.fiscal.sources.title', { sources: sourceCount })}</a>
 					<a class="c-btn accent" href="/research/citizen-budget">{c.budget}</a>
+					<span class="cover-files">
+						<a class="c-btn quiet" href="/media/the-fiscal-machine/PAPER_FR.pdf" target="_blank" rel="noopener">{c.pdfFr}</a>
+						<a class="c-btn quiet" href="/media/the-fiscal-machine/PAPER_AR.pdf" target="_blank" rel="noopener">{c.pdfAr}</a>
+						<a class="c-btn quiet mono" href="/media/the-fiscal-machine/numbers.json" target="_blank" rel="noopener">{c.json}</a>
+					</span>
 				</div>
 			</div>
 
@@ -550,17 +579,37 @@
 			<p class="edition-note">{c.readNote.replace('{claims}', String(claimCount)).replace('{sources}', String(sourceCount))}</p>
 			<details class="correction-note">
 				<summary class="cn-summary">
-					<span class="cn-title">{c.correctionTitle}</span>
+					<span class="cn-title">{corrections[0].title}</span>
 					<span class="cn-chevron" aria-hidden="true">
 						<svg width="12" height="12" viewBox="0 0 16 16" focusable="false">
 							<path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
 						</svg>
 					</span>
 				</summary>
-				<p class="cn-body">{c.correctionBody}</p>
+				<div class="cn-body">
+					{#each corrections as corr (corr.title)}
+						<section class="cn-entry">
+							<h3 class="cn-entry-title">{corr.title}</h3>
+							<p class="cn-entry-body">{corr.body}{#if corr.changelogLink} <a class="cn-link" href="/corrections">{corr.changelogLink}</a>.{/if}</p>
+						</section>
+					{/each}
+				</div>
 			</details>
-			<div class="evidence-key" role="note" aria-label={tf('media.fiscal.key.title')}>
-				<div class="ek-title">{tf('media.fiscal.key.title')}</div>
+			<details class="evidence-key">
+				<summary class="ek-summary">
+					<span class="ek-title">{tf('media.fiscal.key.title')}</span>
+					<span class="ek-legend">
+						<span class="ek-chip"><span class="ek-dot documented" aria-hidden="true"></span>{tf('media.fiscal.grade.A')}</span>
+						<span class="ek-chip"><span class="ek-dot reported" aria-hidden="true"></span>{tf('media.fiscal.grade.B')}</span>
+						<span class="ek-chip"><span class="ek-dot unsubstantiated" aria-hidden="true"></span>{tf('media.fiscal.grade.C')}</span>
+						<span class="ek-chip"><span class="ek-bang" aria-hidden="true">!</span>{tf('media.claim.disputed')}</span>
+					</span>
+					<span class="ek-chevron" aria-hidden="true">
+						<svg width="12" height="12" viewBox="0 0 16 16" focusable="false">
+							<path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+						</svg>
+					</span>
+				</summary>
 				<ul class="ek-list">
 					<li class="ek-item"><span class="ek-dot documented" aria-hidden="true"></span><span>{tf('media.fiscal.key.documented')}</span></li>
 					<li class="ek-item"><span class="ek-dot reported" aria-hidden="true"></span><span>{tf('media.fiscal.key.reported')}</span></li>
@@ -568,11 +617,11 @@
 					<li class="ek-item"><span class="ek-bang" aria-hidden="true">!</span><span>{tf('media.fiscal.key.disputed')}</span></li>
 					<li class="ek-item ek-explainer"><span class="ek-info" aria-hidden="true">i</span><span>{tf('media.fiscal.explainer', { claims: claimCount, sources: sourceCount })}</span></li>
 				</ul>
-			</div>
+			</details>
 
-			{#each paperSections as sec (sec.id)}
+			{#each paperSections as sec, si (sec.id)}
 				<section class="paper-sec" id={sec.id}>
-					<h2 class="sec-h2">{sec.title}</h2>
+					<h2 class="sec-h2"><span class="sec-num" aria-hidden="true">{pad2(si + 1)}</span>{sec.title}</h2>
 
 					{#if c.takeaways[sec.id]}
 						<div class="takeaway-box">
@@ -832,7 +881,7 @@
 
 			<!-- INTERACTIVE FORENSIC EVIDENCE LEDGER -->
 			<section class="paper-sec" id="sec-ledger">
-				<h2 class="sec-h2">{c.ledgerTitle}</h2>
+				<h2 class="sec-h2"><span class="sec-num" aria-hidden="true">{pad2(paperSections.length + 1)}</span>{c.ledgerTitle}</h2>
 				<p class="sec-p muted">{c.ledgerSub.replace('{claims}', String(claimCount))}</p>
 				<p class="ledger-top-link">
 					<a
@@ -886,7 +935,7 @@
 
 			<!-- FLAT PRIMARY-SOURCE APPENDIX -->
 			<section class="paper-sec" id="sec-sources">
-				<h2 class="sec-h2">{tf('media.fiscal.sources.title', { sources: sourceCount })}</h2>
+				<h2 class="sec-h2"><span class="sec-num" aria-hidden="true">{pad2(paperSections.length + 2)}</span>{tf('media.fiscal.sources.title', { sources: sourceCount })}</h2>
 				<p class="sec-p muted">{tf('media.fiscal.sources.sub', { sources: sourceCount, claims: claimCount })}</p>
 				<ol class="source-list">
 					{#each sources.sources as s (s.id)}
@@ -916,6 +965,14 @@
 	</div>
 </div>
 
+<FiscalMachineReviews
+	open={reviewsOpen}
+	{lang}
+	correctionTitle={c.correctionTitle}
+	correctionBody={c.correctionBody}
+	onclose={closeReviews}
+/>
+
 {#snippet inlineText(raw: string)}
 	{#each parseInlineText(raw) as seg}
 		{#if seg.t === 'strong'}<strong>{seg.v}</strong>
@@ -937,6 +994,11 @@
 		font-family: var(--font-read);
 		font-size: var(--step-0);
 	}
+	/* The paper column is its own scroll container; lock it while the reviews
+	   dialog is modal so the background cannot scroll behind the popup. */
+	.paper-shell.reviews-open {
+		overflow: hidden;
+	}
 	:global([dir='rtl']) .paper-shell {
 		font-family: 'IBM Plex Sans Arabic', var(--font-read), sans-serif;
 	}
@@ -951,17 +1013,17 @@
 	.paper-layout {
 		max-width: 1180px;
 		margin: 0 auto;
-		padding: 36px 24px 84px;
+		padding: 32px 24px 84px;
 		display: grid;
-		grid-template-columns: 230px minmax(0, 1fr);
+		grid-template-columns: 236px minmax(0, 1fr);
 		gap: 48px;
 		align-items: start;
 	}
 	@media (max-width: 980px) {
 		.paper-layout {
 			grid-template-columns: 1fr;
-			gap: 20px;
-			padding: 22px 18px 72px;
+			gap: 18px;
+			padding: 20px 18px 72px;
 		}
 		.toc-rail { display: none; }
 	}
@@ -985,62 +1047,82 @@
 		color: var(--text-faint);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .toc-kicker { letter-spacing: 0; }
 	.toc-nav {
 		display: flex;
 		flex-direction: column;
-		gap: 2px;
+		gap: 1px;
+		counter-reset: toc;
 	}
 	.toc-item {
+		display: flex;
+		align-items: baseline;
+		gap: 9px;
 		border: none;
 		background: transparent;
 		text-align: start;
 		font-family: var(--font-read);
-		font-size: 13px;
-		line-height: 1.42;
+		font-size: 13.5px;
+		line-height: 1.45;
 		color: var(--text-muted);
 		padding: 5px 8px;
 		border-inline-start: 2px solid transparent;
 		cursor: pointer;
+		counter-increment: toc;
+	}
+	.toc-item::before {
+		content: counter(toc, decimal-leading-zero);
+		flex: 0 0 auto;
+		font-family: var(--font-mono);
+		font-size: 10px;
+		font-weight: 500;
+		letter-spacing: 0.04em;
+		color: var(--text-faint);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.toc-item:hover { color: var(--text-primary); }
+	.toc-item:hover::before { color: var(--text-muted); }
 	.toc-item.active {
 		color: var(--text-primary);
 		font-weight: 700;
 		border-inline-start-color: var(--accent);
 	}
+	.toc-item.active::before { color: var(--accent); }
 	.toc-files {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 6px;
+		gap: 4px 12px;
 		padding-top: 14px;
 		border-top: 1px solid var(--border-subtle);
 	}
 	.toc-files a {
 		font-family: var(--font-mono);
-		font-size: 11px;
-		padding: 4px 8px;
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-xs);
+		font-size: 11.5px;
+		padding: 4px 0;
+		border: none;
 		color: var(--text-muted);
-		text-decoration: none;
+		text-decoration: underline;
+		text-decoration-color: var(--border-default);
+		text-underline-offset: 0.22em;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.toc-files a:hover {
-		border-color: var(--accent);
 		color: var(--text-primary);
+		text-decoration-color: var(--accent);
 	}
 	.toc-files a.accent {
-		border-color: var(--accent);
 		color: var(--accent);
+		text-decoration-color: var(--accent-border);
 	}
 
 	/* Compact in-flow contents control for phones and narrow tablets. Keeps the
 	   reading-first column and adds no fixed chrome. */
 	.mobile-toc {
 		display: none;
-		margin: 0 0 22px;
-		border: 1px solid var(--border-subtle);
-		background: var(--surface-panel);
+		margin: 0 0 20px;
+		border-top: 1px solid var(--border-default);
+		border-bottom: 1px solid var(--border-default);
+		background: transparent;
 	}
 	@media (max-width: 980px) {
 		.mobile-toc { display: block; }
@@ -1051,15 +1133,16 @@
 		align-items: center;
 		justify-content: space-between;
 		gap: 12px;
-		padding: 8px 12px;
+		padding: 8px 2px;
 		cursor: pointer;
 		list-style: none;
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		letter-spacing: 0.1em;
+		font-size: 12px;
+		letter-spacing: 0.08em;
 		color: var(--text-muted);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .mobile-toc summary { letter-spacing: 0; }
 	.mobile-toc summary::-webkit-details-marker { display: none; }
 	.mobile-toc summary::after { content: '▾'; font-size: 12px; }
 	.mobile-toc[open] summary::after { content: '▴'; }
@@ -1072,13 +1155,13 @@
 		display: flex;
 		align-items: center;
 		min-height: var(--touch, 44px);
-		padding: 8px 12px;
+		padding: 8px 2px;
 		border-bottom: 1px solid var(--border-subtle);
 		border-inline-start: 2px solid transparent;
 		color: var(--text-muted);
 		font-family: var(--font-read);
-		font-size: 13.5px;
-		line-height: 1.38;
+		font-size: 14px;
+		line-height: 1.4;
 		text-decoration: none;
 	}
 	.mobile-toc nav a:last-child { border-bottom: none; }
@@ -1098,35 +1181,35 @@
 	.cover-inner {
 		max-width: 1180px;
 		margin: 0 auto;
-		padding: 42px 24px 0;
+		padding: 38px 24px 0;
 	}
 	@media (max-width: 980px) {
 		.cover-inner {
-			padding: 28px 18px 0;
+			padding: 24px 18px 0;
 		}
 	}
 	.cover-kicker-row {
 		display: flex;
 		flex-wrap: wrap;
-		align-items: center;
-		gap: 12px;
-		margin-bottom: 14px;
+		align-items: baseline;
+		gap: 4px 14px;
+		margin-bottom: 12px;
 	}
 	.cover-date {
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		color: var(--text-faint);
+		font-size: 12px;
+		color: var(--text-muted);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.cover-title {
 		font-family: var(--font-display);
-		font-size: clamp(32px, 4.6vw, 54px);
-		line-height: 1.06;
-		letter-spacing: -0.03em;
+		font-size: clamp(34px, 4.6vw, 56px);
+		line-height: 1.04;
+		letter-spacing: -0.035em;
 		font-weight: 700;
 		color: var(--text-primary);
-		margin: 0 0 14px;
-		max-width: 24ch;
+		margin: 0 0 16px;
+		max-width: 22ch;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	:global([dir='rtl']) .cover-title {
@@ -1137,52 +1220,101 @@
 	}
 	.cover-dek {
 		font-family: var(--font-read);
-		font-size: clamp(16px, 1.3vw, 19px);
-		line-height: 1.58;
+		font-size: clamp(17px, 1.35vw, 20px);
+		line-height: 1.55;
 		color: var(--text-secondary);
-		max-width: 62ch;
-		margin: 0 0 22px;
+		max-width: 58ch;
+		margin: 0 0 24px;
+		text-wrap: pretty;
 	}
 	:global([dir='rtl']) .cover-dek {
 		font-family: 'IBM Plex Sans Arabic', sans-serif;
 	}
 	.cover-meta-row {
 		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		justify-content: space-between;
+		flex-direction: column;
+		align-items: flex-start;
 		gap: 14px;
-		margin-bottom: 28px;
+		margin-bottom: 24px;
 	}
 	.cover-actions {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 7px;
+		align-items: center;
+		gap: 4px 18px;
+	}
+	.cover-files {
+		display: inline-flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 2px 14px;
 	}
 	.c-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 36px;
+		padding: 6px 2px;
 		font-family: var(--font-mono);
-		font-size: 12px;
+		font-size: 12.5px;
 		font-weight: 500;
-		padding: 6px 12px;
+		border: 1px solid transparent;
 		border-radius: var(--r-xs);
-		border: 1px solid var(--border-default);
 		background: transparent;
 		color: var(--text-secondary);
 		text-decoration: none;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.c-btn:hover {
-		border-color: var(--accent);
 		color: var(--text-primary);
 	}
 	.c-btn.solid {
-		background: var(--surface-base);
-		color: var(--text-primary);
+		background: var(--text-primary);
+		color: var(--surface-base);
 		border-color: var(--text-primary);
-		font-weight: 600;
+		font-weight: 700;
+		padding: 8px 16px;
+		min-height: 40px;
+	}
+	.c-btn.solid:hover {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--accent-text);
 	}
 	.c-btn.mono { font-family: var(--font-mono); font-size: 12px; }
-	.c-btn.accent { border-color: var(--accent); color: var(--accent); }
+	.c-btn.accent {
+		border: none;
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-decoration-color: var(--accent-border);
+		text-underline-offset: 0.24em;
+		font-weight: 600;
+	}
+	.c-btn.accent:hover {
+		color: var(--accent);
+		text-decoration-thickness: 2px;
+		text-decoration-color: var(--accent);
+	}
+	.c-btn.quiet {
+		border: none;
+		color: var(--text-muted);
+		font-size: 12px;
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-decoration-color: var(--border-default);
+		text-underline-offset: 0.24em;
+	}
+	.c-btn.quiet:hover {
+		color: var(--text-primary);
+		text-decoration-color: var(--accent);
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.c-btn,
+		.c-btn.solid {
+			min-height: var(--touch, 44px);
+		}
+	}
 
 	/* Open broadsheet hairline stat strip */
 	.cover-stats {
@@ -1191,10 +1323,10 @@
 		border-top: 1px solid var(--border-default);
 	}
 	.cs-cell {
-		padding: 15px 18px 18px;
+		padding: 14px 18px 18px;
 		display: flex;
 		flex-direction: column;
-		gap: 4px;
+		gap: 3px;
 		border-inline-start: 1px solid var(--border-subtle);
 	}
 	.cs-cell:first-child {
@@ -1206,7 +1338,7 @@
 			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 		.cs-cell {
-			padding: 12px 14px 14px;
+			padding: 12px 12px 14px;
 		}
 		.cs-cell:nth-child(odd) {
 			padding-inline-start: 0;
@@ -1218,21 +1350,25 @@
 	}
 	.cs-k {
 		font-family: var(--font-mono);
-		font-size: 10.5px;
-		letter-spacing: 0.08em;
-		color: var(--text-faint);
+		font-size: 11px;
+		line-height: 1.35;
+		letter-spacing: 0.05em;
+		color: var(--text-muted);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .cs-k { letter-spacing: 0; }
 	.cs-v {
 		font-family: var(--font-mono);
-		font-size: clamp(16px, 4.1vw, 21px);
+		font-size: clamp(18px, 4.1vw, 23px);
 		font-weight: 600;
+		letter-spacing: -0.01em;
 		color: var(--text-primary);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.cs-s {
 		font-family: var(--font-read);
-		font-size: 12.5px;
+		font-size: 13px;
+		line-height: 1.4;
 		color: var(--text-muted);
 	}
 	.edition-note {
@@ -1241,15 +1377,15 @@
 		line-height: 1.55;
 		color: var(--text-muted);
 		max-width: 56ch;
-		margin: 0 0 18px;
-		padding-bottom: 14px;
-		border-bottom: 1px solid var(--border-subtle);
+		margin: 0 0 14px;
 	}
 	.correction-note {
 		max-width: 56ch;
 		margin: 0 0 18px;
-		border-inline-start: 3px solid var(--basis-reported);
-		background: color-mix(in oklch, var(--basis-reported) 8%, var(--surface-panel));
+		border: none;
+		border-top: 1px solid var(--border-subtle);
+		border-bottom: 1px solid var(--border-subtle);
+		background: transparent;
 	}
 	.cn-summary {
 		display: flex;
@@ -1257,10 +1393,10 @@
 		justify-content: space-between;
 		gap: 10px;
 		min-height: var(--touch, 44px);
-		padding: 9px 15px;
+		padding: 8px 0;
 		cursor: pointer;
 		list-style: none;
-		border-radius: 2px;
+		border-radius: 0;
 	}
 	.cn-summary::-webkit-details-marker { display: none; }
 	.cn-summary:hover .cn-title,
@@ -1268,13 +1404,14 @@
 	.cn-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 	.cn-title {
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		font-weight: 700;
-		letter-spacing: 0.05em;
-		color: var(--text-primary);
+		font-size: 12px;
+		font-weight: 600;
+		letter-spacing: 0.03em;
+		color: var(--text-secondary);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 		text-align: start;
 	}
+	:global([dir='rtl']) .cn-title { letter-spacing: 0; }
 	.cn-chevron {
 		flex-shrink: 0;
 		display: inline-flex;
@@ -1289,32 +1426,112 @@
 	:global([dir='rtl']) .correction-note[open] .cn-chevron { transform: scaleX(-1) rotate(90deg); }
 	.cn-body {
 		margin: 0;
-		padding: 0 15px 12px;
+		padding: 0 0 14px;
 		font-family: var(--font-read);
-		font-size: 13.5px;
-		line-height: 1.58;
+		font-size: 14px;
+		line-height: 1.6;
 		color: var(--text-secondary);
 	}
-	.evidence-key {
-		max-width: 56ch;
-		margin: 0 0 28px;
-		padding: 14px 16px;
-		border: 1px solid var(--border-subtle);
-		background: var(--surface-base);
+	.cn-entry + .cn-entry {
+		margin-top: 12px;
+		padding-top: 12px;
+		border-top: 1px solid var(--border-subtle);
 	}
+	.cn-entry-title {
+		margin: 0 0 6px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		color: var(--text-primary);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-align: start;
+	}
+	:global([dir='rtl']) .cn-entry-title { letter-spacing: 0; }
+	.cn-entry-body {
+		margin: 0;
+	}
+	.cn-link {
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.16em;
+	}
+	.cn-link:hover,
+	.cn-link:focus-visible {
+		text-decoration-thickness: 2px;
+	}
+
+	/* Evidence key: the summary already maps each grade letter to its word, and
+	   the full definitions stay one disclosure away. */
+	.evidence-key {
+		max-width: 100%;
+		margin: 0 0 28px;
+		padding: 0;
+		border: none;
+		border-top: 1px solid var(--border-subtle);
+		border-bottom: 1px solid var(--border-subtle);
+		background: transparent;
+	}
+	.ek-summary {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 6px 16px;
+		min-height: var(--touch, 44px);
+		padding: 9px 0;
+		cursor: pointer;
+		list-style: none;
+	}
+	.ek-summary::-webkit-details-marker { display: none; }
+	.ek-summary:hover .ek-chevron { color: var(--accent); }
+	.ek-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 	.ek-title {
+		flex: 0 0 auto;
 		font-family: var(--font-mono);
 		font-size: 11px;
+		font-weight: 600;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--text-faint);
-		margin-bottom: 8px;
+		color: var(--text-muted);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .ek-title { letter-spacing: 0; }
+	.ek-legend {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 16px;
+		flex: 1 1 280px;
+	}
+	.ek-chip {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		font-family: var(--font-read);
+		font-size: 13.5px;
+		line-height: 1.35;
+		color: var(--text-secondary);
+		white-space: nowrap;
+	}
+	.ek-chip .ek-dot { margin-top: 0; }
+	.ek-chip .ek-bang { margin-top: 0; }
+	.ek-chevron {
+		flex-shrink: 0;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: var(--text-muted);
+		transition: transform 160ms ease, color 160ms ease;
+	}
+	.ek-chevron svg { display: block; }
+	.evidence-key[open] .ek-chevron { transform: rotate(90deg); }
+	:global([dir='rtl']) .ek-chevron { transform: scaleX(-1); }
+	:global([dir='rtl']) .evidence-key[open] .ek-chevron { transform: scaleX(-1) rotate(90deg); }
 	.ek-list {
 		list-style: none;
 		margin: 0;
-		padding: 0;
+		padding: 12px 0 14px;
 		display: flex;
 		flex-direction: column;
 		gap: 7px;
@@ -1390,41 +1607,54 @@
 
 	/* Paper Sections */
 	.paper-sec {
-		padding-bottom: 42px;
-		margin-bottom: 42px;
+		padding-bottom: 46px;
+		margin-bottom: 46px;
 		border-bottom: 1px solid var(--border-subtle);
 	}
 	.paper-sec:last-child { border-bottom: none; }
 	.sec-h2 {
 		font-family: var(--font-display);
-		font-size: clamp(21px, 2.2vw, 27px);
-		line-height: 1.24;
+		font-size: clamp(23px, 2.3vw, 29px);
+		line-height: 1.22;
 		letter-spacing: -0.02em;
 		font-weight: 700;
 		color: var(--text-primary);
 		max-width: 44ch;
-		margin: 0 0 18px;
+		margin: 0 0 20px;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	.sec-num {
+		display: block;
+		margin-bottom: 7px;
+		font-family: var(--font-mono);
+		font-size: 11px;
+		font-weight: 600;
+		letter-spacing: 0.1em;
+		color: var(--accent);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+	}
+	:global([dir='rtl']) .sec-num { letter-spacing: 0; }
 	.sec-h3 {
 		font-family: var(--font-read);
-		font-size: 20px;
+		font-size: 21px;
 		line-height: 1.32;
 		font-weight: 700;
 		letter-spacing: normal;
 		max-width: 56ch;
-		margin: 30px 0 12px;
+		margin: 34px 0 12px;
 		color: var(--text-primary);
 		font-feature-settings: normal;
 	}
 	.sec-p {
 		font-family: var(--font-read);
 		font-size: var(--step-0);
-		line-height: 1.72;
+		line-height: 1.74;
 		max-width: 56ch;
-		margin: 0 0 18px;
+		margin: 0 0 20px;
 		color: var(--text-secondary);
 		font-feature-settings: normal;
+		text-wrap: pretty;
+		overflow-wrap: anywhere;
 	}
 	.sec-p :global(strong),
 	.sec-list :global(strong),
@@ -1462,64 +1692,70 @@
 		background: var(--surface-raised);
 		color: var(--text-primary);
 		unicode-bidi: isolate;
+		overflow-wrap: anywhere;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.sec-list {
 		font-family: var(--font-read);
 		font-size: var(--step-0);
-		line-height: 1.7;
+		line-height: 1.72;
 		max-width: 56ch;
 		padding-inline-start: 22px;
-		margin: 0 0 20px;
+		margin: 0 0 22px;
 		color: var(--text-secondary);
+		overflow-wrap: anywhere;
 	}
-	.sec-list li { margin-bottom: 9px; }
+	.sec-list li { margin-bottom: 10px; }
+	.sec-list li::marker { color: var(--text-muted); }
 	.sec-quote {
 		font-family: var(--font-read);
 		font-size: var(--step-0);
 		line-height: 1.7;
 		max-width: 54ch;
-		margin: 22px 0;
-		padding: 12px 18px;
+		margin: 24px 0;
+		padding: 14px 18px;
 		border-inline-start: 2px solid var(--accent);
 		background: var(--surface-panel);
 		color: var(--text-secondary);
 		font-style: italic;
 	}
 
-	/* Restrained Editorial Lead Note (replaces repetitive boxed callout cards) */
+	/* Plain-English standfirst: the one paragraph a general reader should not
+	   miss, kept unboxed and led by the reading face in primary ink. */
 	.takeaway-box {
 		max-width: 56ch;
-		margin: 0 0 24px;
+		margin: 0 0 26px;
 		padding-block: 2px;
 		padding-inline-start: 16px;
 		padding-inline-end: 0;
 		border: none;
-		border-inline-start: 2px solid var(--border-strong);
+		border-inline-start: 2px solid var(--accent);
 		background: transparent;
 	}
 	.tk-lbl {
 		display: block;
 		font-family: var(--font-mono);
-		font-size: 10.5px;
+		font-size: 11px;
+		font-weight: 600;
 		letter-spacing: 0.1em;
 		color: var(--text-muted);
-		margin-bottom: 4px;
+		margin-bottom: 5px;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .tk-lbl { letter-spacing: 0; }
 	.takeaway-box p {
 		margin: 0;
 		font-family: var(--font-read);
-		font-size: 16px;
-		line-height: 1.62;
-		color: var(--text-secondary);
+		font-size: 17px;
+		line-height: 1.6;
+		color: var(--text-primary);
 	}
 
 	/* Print-Journal Tables */
 	.tbl-wrap {
 		width: 100%;
 		overflow-x: auto;
-		margin: 22px 0 28px;
+		margin: 24px 0 30px;
 		border-top: 1.5px solid var(--text-primary);
 		border-bottom: 1.5px solid var(--text-primary);
 	}
@@ -1527,34 +1763,41 @@
 		width: 100%;
 		border-collapse: collapse;
 		font-family: var(--font-read);
-		font-size: 13.5px;
+		font-size: 14px;
 		line-height: 1.5;
 		color: var(--text-secondary);
 	}
 	.paper-tbl th {
 		text-align: start;
 		font-family: var(--font-mono);
-		font-size: 11px;
+		font-size: 11.5px;
 		font-weight: 600;
 		color: var(--text-muted);
-		padding: 9px 10px;
+		padding: 10px 12px;
 		border-bottom: 1px solid var(--border-subtle);
 		background: var(--surface-panel);
 		font-feature-settings: 'calt' 1, 'cv01' 1;
+		letter-spacing: 0.02em;
 	}
+	:global([dir='rtl']) .paper-tbl th { letter-spacing: 0; }
 	.paper-tbl td {
-		padding: 9px 10px;
+		padding: 10px 12px;
 		border-bottom: 1px solid var(--border-subtle);
 		vertical-align: top;
+		overflow-wrap: anywhere;
 	}
 	.paper-tbl tr:last-child td { border-bottom: none; }
 
 	/* Whisper-Quiet Interactive Figures */
 	.ed-fig {
-		margin: 26px 0 32px;
+		margin: 26px 0 34px;
 		padding: 18px 20px;
 		border: 1px solid var(--border-subtle);
+		border-top: 2px solid var(--border-strong);
 		background: var(--surface-panel);
+	}
+	@media (max-width: 680px) {
+		.ed-fig { padding: 14px 12px; }
 	}
 	.fig-head-row {
 		display: flex;
@@ -1566,17 +1809,18 @@
 	}
 	.fig-cap-top {
 		font-family: var(--font-mono);
-		font-size: 12px;
+		font-size: 12.5px;
 		font-weight: 600;
-		letter-spacing: 0.03em;
+		letter-spacing: 0.02em;
 		color: var(--text-primary);
 		margin-bottom: 12px;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	:global([dir='rtl']) .fig-cap-top { letter-spacing: 0; }
 	.fig-note {
 		margin-top: 12px;
 		font-family: var(--font-read);
-		font-size: 13.5px;
+		font-size: 14px;
 		line-height: 1.55;
 		color: var(--text-muted);
 	}
@@ -1587,12 +1831,13 @@
 	.pill-row {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 5px;
+		gap: 6px;
 	}
 	.pill-row button {
+		min-height: 32px;
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		padding: 5px 10px;
+		font-size: 12px;
+		padding: 6px 11px;
 		border: 1px solid var(--border-subtle);
 		border-radius: var(--r-xs);
 		background: var(--surface-raised);
@@ -1600,11 +1845,15 @@
 		cursor: pointer;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
+	.pill-row button:hover { color: var(--text-primary); border-color: var(--border-strong); }
 	.pill-row button.on {
 		background: var(--accent);
 		color: var(--accent-text);
 		border-color: var(--accent);
 		font-weight: 600;
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.pill-row button { min-height: var(--touch, 44px); }
 	}
 
 	/* Sec 1 Calibrated Board */
@@ -1620,10 +1869,13 @@
 		justify-content: space-between;
 		align-items: center;
 		gap: 8px;
-		font-size: 13.5px;
+		font-family: var(--font-read);
+		font-size: 14.5px;
 		color: var(--text-primary);
 	}
-	.sc-sub { color: var(--text-muted); font-size: 13px; }
+	.sc-row label { font-family: var(--font-read); }
+	.sc-row label strong { font-family: var(--font-mono); font-size: 13px; }
+	.sc-sub { color: var(--text-muted); font-family: var(--font-read); font-size: 14px; }
 	input[type='range'] { width: 100%; accent-color: var(--accent); }
 	.cb-board {
 		border: 1px solid var(--border-subtle);
@@ -1660,7 +1912,8 @@
 		justify-content: space-between;
 		align-items: baseline;
 		gap: 8px;
-		font-size: 12.5px;
+		font-family: var(--font-read);
+		font-size: 13.5px;
 		color: var(--text-primary);
 	}
 	.cb-lbl { display: inline-flex; align-items: center; gap: 6px; }
@@ -1671,7 +1924,7 @@
 		background: repeating-linear-gradient(135deg, var(--text-faint) 0 2px, transparent 2px 4px);
 		box-shadow: inset 0 0 0 1px var(--border-subtle);
 	}
-	.cb-num { font-family: var(--font-mono); font-size: 12.5px; font-feature-settings: 'calt' 1, 'cv01' 1; }
+	.cb-num { font-family: var(--font-mono); font-size: 13px; font-feature-settings: 'calt' 1, 'cv01' 1; }
 	.cb-bars {
 		position: relative;
 		height: 14px;
@@ -1691,9 +1944,9 @@
 	.readout-strip {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 12px;
+		gap: 6px 14px;
 		font-family: var(--font-mono);
-		font-size: 12px;
+		font-size: 12.5px;
 		margin-bottom: 8px;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
@@ -1702,7 +1955,7 @@
 	.c-grn { color: var(--basis-documented); }
 	.c-mut { color: var(--text-muted); }
 	.chart-svg { width: 100%; height: auto; display: block; }
-	.ax { font-family: var(--font-mono); font-size: 10px; fill: var(--text-faint); }
+	.ax { font-family: var(--font-mono); font-size: 11px; fill: var(--text-muted); }
 	.hit { cursor: pointer; }
 
 	/* Sec 3 Flipper */
@@ -1720,7 +1973,11 @@
 	.dec-bar { width: 72%; transition: height 0.4s ease, background 0.25s ease; }
 	.dec-bar.rich { background: var(--basis-unsubstantiated); }
 	.dec-bar.poor { background: var(--basis-documented); }
-	.dec-n, .dec-l { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); }
+	.dec-n, .dec-l { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+	@media (max-width: 680px) {
+		.dec-stage { gap: 4px; }
+		.dec-n, .dec-l { font-size: 10px; }
+	}
 
 	/* Sec 4 Grid */
 	.s4-grid {
@@ -1731,7 +1988,7 @@
 	}
 	@media (max-width: 680px) { .s4-grid { grid-template-columns: 1fr; } }
 	.s4-pane { display: flex; flex-direction: column; gap: 10px; }
-	.s4-leg { display: flex; flex-direction: column; gap: 3px; font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); }
+	.s4-leg { display: flex; flex-direction: column; gap: 3px; font-family: var(--font-read); font-size: 13px; line-height: 1.45; color: var(--text-muted); }
 	.vault-track { height: 30px; display: flex; font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; }
 	.v-lock { background: var(--basis-unsubstantiated); color: #fff; display: flex; align-items: center; justify-content: center; }
 	.v-net { background: var(--basis-documented); color: #fff; display: flex; align-items: center; justify-content: center; }
@@ -1759,32 +2016,37 @@
 		gap: 10px;
 		justify-content: space-between;
 		align-items: center;
-		margin-bottom: 12px;
+		margin-bottom: 14px;
 	}
 	.ledger-q {
 		flex: 1;
 		min-width: 220px;
-		padding: 8px 12px;
-		border: 1px solid var(--border-subtle);
+		min-height: 40px;
+		padding: 9px 12px;
+		border: 1px solid var(--border-default);
+		border-radius: var(--r-xs);
 		background: var(--surface-panel);
 		color: var(--text-primary);
 		font-family: var(--font-read);
-		font-size: 14px;
+		font-size: 15px;
 	}
-	.ledger-top-link { margin: 0 0 12px; }
+	.ledger-q:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+	.ledger-top-link { margin: 0 0 14px; }
 	.ledger-sources-link {
 		font-family: var(--font-mono);
-		font-size: 12px;
+		font-size: 12.5px;
 		color: var(--accent);
 		text-decoration: underline;
 		text-decoration-thickness: 1px;
-		text-underline-offset: 0.16em;
+		text-decoration-color: var(--accent-border);
+		text-underline-offset: 0.18em;
 		border-bottom: none;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
 	.ledger-sources-link:hover,
 	.ledger-sources-link:focus-visible {
 		text-decoration-thickness: 2px;
+		text-decoration-color: var(--accent);
 		background: color-mix(in oklch, var(--accent) 10%, transparent);
 	}
 	.ledger-box {
@@ -1798,21 +2060,31 @@
 		border: none;
 		background: transparent;
 		text-align: start;
-		padding: 10px 8px;
+		padding: 12px 8px;
 		display: grid;
 		grid-template-columns: 52px 176px minmax(0, 1fr);
-		gap: 10px;
+		gap: 12px;
 		cursor: pointer;
 		color: var(--text-primary);
 	}
 	.l-btn:hover { background: var(--surface-panel); }
-	.l-id { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--accent); font-feature-settings: 'calt' 1, 'cv01' 1; }
-	.l-g { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); }
+	.l-id { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; color: var(--accent); font-feature-settings: 'calt' 1, 'cv01' 1; }
+	.l-g { font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); }
 	.l-g[data-g='documented'] { color: var(--basis-documented); }
 	.l-g[data-g='reported'] { color: var(--basis-reported); }
 	.l-g[data-g='unsubstantiated'] { color: var(--basis-unsubstantiated); }
-	.l-t { font-family: var(--font-read); font-size: 14.5px; line-height: 1.52; color: var(--text-secondary); }
-	.l-exp { padding: 0 8px 14px; }
+	.l-t {
+		min-width: 0;
+		font-family: var(--font-read);
+		font-size: 15px;
+		line-height: 1.54;
+		color: var(--text-secondary);
+		overflow-wrap: anywhere;
+	}
+	.l-exp { padding: 0 8px 16px; }
+	@media (max-width: 680px), (pointer: coarse) {
+		.ledger-q { min-height: var(--touch, 44px); }
+	}
 
 	/* Phone ledger rows stack to full width instead of holding the three-column
 	   desktop grid that squeezed the claim text into ~180px. */
@@ -1839,7 +2111,7 @@
 		border-top: 1.5px solid var(--text-primary);
 	}
 	.source-item {
-		padding: 12px 0;
+		padding: 14px 0;
 		border-bottom: 1px solid var(--border-subtle);
 		display: flex;
 		flex-direction: column;
@@ -1851,26 +2123,28 @@
 		align-items: baseline;
 		gap: 5px 12px;
 		font-family: var(--font-mono);
-		font-size: 11.5px;
-		color: var(--text-faint);
+		font-size: 12px;
+		color: var(--text-muted);
 	}
 	.source-id { color: var(--accent); font-weight: 600; }
 	.source-tier { color: var(--text-muted); }
-	.source-date { color: var(--text-faint); }
+	.source-date { color: var(--text-muted); }
 	.source-link {
 		font-family: var(--font-read);
-		font-size: 15px;
+		font-size: 15.5px;
 		line-height: 1.55;
 		color: var(--accent);
 		text-decoration: underline;
 		text-decoration-thickness: 1px;
-		text-underline-offset: 0.16em;
+		text-decoration-color: var(--accent-border);
+		text-underline-offset: 0.18em;
 		border-bottom: none;
 		word-break: break-word;
 	}
 	.source-link:hover,
 	.source-link:focus-visible {
 		text-decoration-thickness: 2px;
+		text-decoration-color: var(--accent);
 		background: color-mix(in oklch, var(--accent) 10%, transparent);
 	}
 	.source-link .ext-mark {
@@ -1882,26 +2156,37 @@
 	}
 	.source-cite {
 		font-family: var(--font-read);
-		font-size: 15px;
+		font-size: 15.5px;
 		line-height: 1.55;
 		color: var(--text-secondary);
 	}
 
 	.subview-row {
-		margin-top: 22px;
+		margin-top: 24px;
 		display: flex;
 		flex-wrap: wrap;
-		gap: 10px;
+		gap: 4px 18px;
 	}
 	.subview-row a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 36px;
 		font-family: var(--font-mono);
-		font-size: 12px;
+		font-size: 12.5px;
 		color: var(--accent);
-		text-decoration: none;
-		padding: 6px 12px;
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-xs);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-decoration-color: var(--accent-border);
+		text-underline-offset: 0.18em;
+		padding: 6px 0;
+		border: none;
 		font-feature-settings: 'calt' 1, 'cv01' 1;
 	}
-	.subview-row a:hover { border-color: var(--accent); }
+	.subview-row a:hover {
+		text-decoration-thickness: 2px;
+		text-decoration-color: var(--accent);
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.subview-row a { min-height: var(--touch, 44px); }
+	}
 </style>

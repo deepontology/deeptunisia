@@ -30,14 +30,22 @@ const MB = 1024 * 1024;
  * Raised again 2026-12-16 for the 16 December sweep: 42 sources and 11 events
  * took the published dataset past 17 MB and the generated dataset past 12 MB.
  * Caps raised to 18 MB and 12.5 MB on purpose, in the same change.
+ * Raised again 2026-12-17 for the 17 December sweep: 71 sources took the
+ * fetched source excerpts to 0.887 MB. Cap raised to 0.95 MB on purpose.
+ * Raised again 2026-12-19 for the combined 18-19 December sweep: 87 sources
+ * and 10 events took fetched source excerpts past 0.95 MB and fetched record
+ * text past 2.25 MB. Caps raised to 1.05 MB and 2.4 MB on purpose.
+ * Raised again 2026-12-20 for the 20 December sweep: 86 sources and 4 events
+ * took the generated dataset to 12.6 MB and the search index to 1.004 MB.
+ * Caps raised to 13 MB and 1.05 MB on purpose, in the same change.
  */
 const CAPS = {
 	'dataset (published)': 18,
 	'timelines (published)': 3.5,
-	'source excerpts (fetched)': 0.85,
-	'record text (fetched)': 2.25,
-	'dataset (generated)': 12.5,
-	'search index': 1,
+	'source excerpts (fetched)': 1.05,
+	'record text (fetched)': 2.4,
+	'dataset (generated)': 13,
+	'search index': 1.05,
 	'static tree': 43
 };
 

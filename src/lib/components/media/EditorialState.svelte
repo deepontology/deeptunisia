@@ -24,9 +24,24 @@
 		/** The recorded reviewer, or null when the record names none. */
 		reviewer?: string | null;
 		size?: 'xs' | 'sm';
+		/**
+		 * Optional review-popup wiring for investigations that publish reviews.
+		 * Omitted everywhere else, so the ordinary reviewer line is unchanged.
+		 */
+		reviewsOpen?: boolean;
+		reviewsLabel?: string;
+		onreviews?: (trigger?: HTMLElement) => void;
 	}
 
-	let { status, state, reviewer = null, size = 'sm' }: Props = $props();
+	let {
+		status,
+		state,
+		reviewer = null,
+		size = 'sm',
+		reviewsOpen = false,
+		reviewsLabel = '',
+		onreviews = undefined
+	}: Props = $props();
 </script>
 
 <div class="editorial-state">
@@ -36,7 +51,23 @@
 	{/if}
 	<span class="reviewer">
 		{#if reviewer}
-			{localized(state.reviewer_label)}: {reviewer}
+			{#if onreviews}
+				<button
+					type="button"
+					class="reviewer-trigger"
+					aria-haspopup="dialog"
+					aria-expanded={reviewsOpen}
+					aria-controls="fiscal-reviews-dialog"
+					onclick={(event) => onreviews?.(event.currentTarget as HTMLElement)}
+				>
+					<span class="reviewer-credit">{localized(state.reviewer_label)}: {reviewer}</span>
+					{#if reviewsLabel}
+						<span class="reviewer-cta">{reviewsLabel} <span aria-hidden="true">›</span></span>
+					{/if}
+				</button>
+			{:else}
+				{localized(state.reviewer_label)}: {reviewer}
+			{/if}
 		{:else}
 			{localized(state.no_reviewer)}
 		{/if}
@@ -57,13 +88,46 @@
 		gap: var(--s-3);
 		margin: var(--s-3) 0 0;
 		font-family: var(--font-mono);
-		font-size: var(--t-xs);
-		color: var(--text-muted);
+		font-size: var(--t-sm);
+		line-height: 1.5;
+		color: var(--text-secondary);
 	}
 	.note {
 		color: var(--text-secondary);
 	}
 	.reviewer {
-		color: var(--text-faint);
+		color: var(--text-muted);
+	}
+	.reviewer-trigger {
+		display: inline-flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: var(--s-2) var(--s-4);
+		margin: 0;
+		padding: 0;
+		border: none;
+		background: transparent;
+		font: inherit;
+		color: inherit;
+		text-align: start;
+		cursor: pointer;
+	}
+	.reviewer-trigger:hover .reviewer-credit,
+	.reviewer-trigger:hover .reviewer-cta {
+		color: var(--text-primary);
+	}
+	.reviewer-trigger:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+	.reviewer-cta {
+		color: var(--accent);
+		font-family: var(--font-mono);
+		white-space: nowrap;
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.reviewer-trigger {
+			min-height: var(--touch, 44px);
+		}
 	}
 </style>
