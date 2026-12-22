@@ -16278,3 +16278,248 @@
     does not itself record the 19 December call. The event records that implementing call, with the law as cause. No institution record exists for the RNE and no person is named, so actors and institutions are empty and the RNE is named in prose only; gov-tunis is in data/regions.yaml. Canonical event ev-plf-2027-promulgation-2026-12-11 and canonical source jort-118-2026-finance-law exist and were checked; no canonical event records the RNE call. No number of associations concerned and no penalty amount is given by any source read."
   falsifiable_by: The RNE's own communiqué on its website or Facebook page, a full TAP dispatch, or an RNE publication would confirm or correct the date of 19 December 2026, the addressee, the period of 1 January to 30 June 2027 and the list of operations. A gazette correction or the Arabic JORT text of article 84 at page 2972 would confirm or correct the legal scope and conditions; evidence that associations are not among the persons subject to registration under law 2018-52, or that the waiver does not cover one of the listed operations, would correct the record. A later RNE notice extending or closing the window, or a ministry clarification, would supersede it.
   subcategory: business-registry
+- id: ev-tunisia-japan-economic-forum-gammarth-2026-12-21
+  date: 2026-12-21
+  title_en: Tunisian-Japanese Economic Forum opens at Gammarth with more than 40 Japanese business leaders and no instrument signed
+  title_fr: Le Forum économique tuniso-japonais s'ouvre à Gammarth avec plus de 40 hommes d'affaires japonais, sans instrument signé
+  category: economic
+  summary: >-
+    On Monday 21 December 2026 the Tunisian-Japanese Economic Forum opened at Gammarth, at the Mövenpick Hotel Gammarth in the Tunis governorate, and was scheduled to run over two days, 21 and 22 December, according to IlBoursa, the Tunisian Automotive Association event page, the Foreign Ministry communiqué carried by Kapitalis and African Manager, and African Manager's opening report. The organisers were the Ministry of Economy and Planning and FIPA-Tunisia, in collaboration with the Japanese embassy in Tunisia, JETRO and the Tunisia-Japan Chamber of Commerce and Industry (CCITJ). The forum follows the August 2025 visit to Japan of head of government Sara Zaafarani and coincides with the 70th anniversary of diplomatic relations. More than 40 Japanese business leaders and company executives attended, from electronics and electrical industries, automotive components, clean energy, information and communication technologies, artificial intelligence and banking, alongside Tunisian
+    operators; IlBoursa calls it the first edition of the forum.
+  
+    The opening was presided by Minister of Economy and Planning Samir Abdelhafidh and Japanese Parliamentary Vice-Minister for Foreign Affairs Koki Ozora. UTICA president Samir Majoul spoke, CCITJ president Nacef Belkhiria spoke on the sidelines, and IlBoursa reports a presentation by Hirofumi Miyake, deputy director-general for international trade policy at Japan's Ministry of Economy, Trade and Industry. None of Ozora, Majoul, Belkhiria or Miyake has a canonical person record, and the ministry, FIPA-Tunisia, the Japanese embassy, JETRO, the CCITJ and METI have no canonical institution record; they are named in prose only.
+  
+    Abdelhafidh said Tunisia hosts 23 companies with Japanese participation, representing about 1,160 million dinars of foreign direct investment stock (about 61.052 billion yen) and about 16,700 jobs, with electrical and electronic industries accounting for about 66 per cent of the Japanese investment stock and 77 per cent of the jobs. He said the figures understate the potential, cited the planned Enfidha deep-water port, the extension of Tunis-Carthage airport and new highway corridors, and named automotive components, wiring, electronic components, mechatronics, aeronautics, advanced manufacturing, agro-industry, pharmaceuticals, renewable energy, digital technologies and artificial intelligence as target sectors. He announced the forthcoming signature of a bilateral investment agreement between Tunisia and Japan, which he said would give operators visibility and support reciprocal investment. IlBoursa reports him saying the text is advanced but some procedures remain before
+    signature.
+  
+    Ozora stressed Tunisia's geostrategic position between Europe, the Middle East and Africa, its skilled human capital and industrial fabric, and green energy and digital start-ups. IlBoursa reports him saying an agreement in principle had been reached on the investment agreement and only final procedures remained before signature, and urging both governments to accelerate; it also reports him putting the number of Japanese companies in Tunisia at about 70 with nearly 16,000 jobs, while Miyake put the number at 31, up from 19 over ten years, with nearly 16,000 jobs. Miyake named Yazaki, Sumitomo Electric Industries, Sumitomo Riko, YKK and Yamai Electric, and cited Eolias (Toyota Tsusho) solar plants at Tozeur and Sidi Bouzid totalling 100 MW, Marubeni's 130 MW solar project at Gabès and Hitachi Energy's 770 million euro equipment contract on the Elmed interconnection, according to IlBoursa. Majoul described a shift from simple cooperation to a business partnership and co-development,
+    invoked the Kaizen method, and cited unexploited export potential of 82 million dollars for Tunisia in premium olive oil and electrical components and 99 million dollars for Japan in vehicles and integrated circuits, according to African Manager. Belkhiria said Japanese investment had moved from low-cost labour towards value added, research and technology, and called for faster permits, less bureaucracy and more digitalisation, citing JETRO assessments, according to La Presse.
+  
+    The same day Ozora met Secretary of State to the Foreign Minister Mohamed Ben Ayed at the foreign ministry, in the presence of the Japanese ambassador and representatives of the Japanese foreign affairs, economy, trade and industry ministries, according to a Foreign Ministry communiqué reproduced by African Manager, Kapitalis and La Presse. The two sides stressed using the forum to boost private-sector partnerships and following up its conclusions through concrete projects, without announcing an instrument.
+  
+    No memorandum of understanding, agreement, investment pledge or business council was reported as signed or created at the forum. The bilateral investment agreement discussed at the forum had reached an agreement in principle in April 2026, after formal negotiations that began in June 2025, and remained unsigned, according to the Japanese Foreign Ministry and African Manager. The second day, 22 December, was scheduled for B2B meetings according to African Manager, and La Presse reported plans for two plenaries, three workshops on advanced industry, digital and artificial intelligence, and green energy, and a visit to the M'ghira aeronautics park; no report of the 22 December sessions was found in this sweep.
+  actors:
+    - samir-abdelhafidh
+  institutions:
+    - etat-tunisien
+    - japan
+    - utica
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - tap-fr-tunisie-japon-forum-agenda-2026-12-21
+    - african-manager-tunisie-japon-agenda-2026-12-21
+    - african-manager-abdelhafidh-23-entreprises-2026-12-21
+    - ilboursa-forum-tuniso-japonais-2026-12-21
+    - lapresse-belkhiria-forum-tuniso-japonais-2026-12-21
+    - kapitalis-tunisie-japon-ben-ayed-ozora-2026-12-21
+    - african-manager-tunisie-japon-volonte-commune-2026-12-21
+    - taa-forum-tuniso-japonais-2026
+    - nessma-tunis-hosts-japanese-tunisian-forum-2026-12-20
+    - arabnews-japan-ozora-visit-2026-12-19
+    - mofa-japan-tunisia-investment-agreement-2026-04-10
+    - african-manager-traite-investissement-2026-04-11
+    - lapresse-defi-investissements-2026-12-21
+  date_end: 2026-12-22
+  verification: needs-primary-source
+  reasoning: "Grade B because the opening of the forum on 21 December 2026 at Gammarth and the main speakers are reported by several credible outlets: TAP (tier 2, headline and lede read from a search snippet), African Manager (three reports on 21 December), IlBoursa (detailed opening report), La Presse de Tunisie (report quoting the CCITJ president and an editorial on the opening), Nessma TV and the TAA event page, with Arab News Japan citing Japan's Foreign Ministry for Ozora's visit from 20 to 22 December. The Japanese Foreign Ministry and African Manager's April 2026 reports confirm that the bilateral investment agreement had reached an agreement in principle before the forum and was still awaiting signature, so the forum is not a signing event. No official forum communiqué, organisers' programme, Japanese embassy, JETRO or MOFA readout of the forum, or TAP full body was retrieved; the opening-day detail and figures come from Tunisian outlets, and the Ben Ayed-Ozora communiqué is one
+    government source carried by three outlets. Grade A is therefore not supported. No signed instrument, memorandum, investment pledge or business council creation is reported by any source read, and the summary states this explicitly. Discrepancies: the 20 December TAP preview carried by African Manager and La Presse named \"Samir Abid\" as economy minister, while the opening reports name Samir Abdelhafidh; canonical positions record Samir Abid as commerce minister and Samir Abdelhafidh as economy minister. Company counts differ: 23 per Abdelhafidh, about 70 per Ozora as reported by IlBoursa, and 31 per Miyake as reported by IlBoursa. IlBoursa dates technical work on the investment text from 2023, while MOFA and African Manager say formal negotiations began in June 2025. IlBoursa also calls the meeting the \"first edition\" of the forum, which no other source read confirms. Actors, institutions and location use only existing canonical ids; Gammarth has no canonical place record, so the
+    location is the Tunis governorate (gov-tunis)."
+  falsifiable_by: An official programme or communiqué placing the forum on different dates or at another venue; evidence that the forum did not open on 21 December 2026 or that the 22 December B2B day did not take place; evidence that an instrument (memorandum, investment agreement, investment pledge or business council) was signed or created at the forum; a Japanese Foreign Ministry, embassy, JETRO or METI readout, or a TAP full text, giving different speakers, figures or outcomes; a corrected figure for the number of Japanese companies in Tunisia or jobs; evidence that Samir Abdelhafidh did not preside over the opening or that Samir Abid did; or a correction of the investment-agreement timeline (formal negotiations from 2025 versus 2023).
+  subcategory: investment
+- id: ev-young-doctors-strike-2026-12-21
+  date: 2026-12-21
+  title_en: Organisation tunisienne des jeunes médecins holds two-day national strike of residents, interns and medical students
+  title_fr: L'Organisation tunisienne des jeunes médecins tient une grève nationale de deux jours des résidents, internes et étudiants en médecine
+  title_ar: المنظمة التونسية للأطباء الشبان تنفذ إضرابا وطنيا لمدة يومين يشمل المقيمين والداخليين وطلبة الطب
+  category: protest
+  summary: "The Organisation tunisienne des jeunes médecins (OTJM, Arabic المنظمة التونسية للأطباء الشبان), described by Anadolu Agency as an independent union (نقابة مستقلة), held a two-day national strike on Monday 21 and Tuesday 22 December 2026. The strike was announced in a préavis published on the evening of Tuesday 8 December 2026 on the organisation's official page and reported by L'Economiste Maghrébin on 9 December; the modalities were published in a communiqué on Sunday 20 December, carried by Al Chourouk, Mosaique FM (with TAP), Nessma and other outlets. It was reported as under way from the morning of Monday 21 December by Kapitalis, African Manager, Webdo, L'Economiste Maghrébin, Nessma, Business News, Radio Express FM and Anadolu. The strike covers all hospital activities of resident and intern physicians in departments and university hospitals and the total suspension of academic activities, courses and internships, for medical students in all faculties. Emergency
+    department physicians and those on on-call shifts from 10:00 are exempt to ensure minimum continuity of the public health service, and those working emergencies or on-call shifts are asked to wear a red armband (brassard rouge, الشارة الحمراء) as a sign of participation. The action is nationwide, across public hospitals, university hospital centres and medical faculties; no specific hospital or region is named in the coverage, and no participation or strike-rate figure was published in the sources read. The UGTT national executive bureau saluted the movement and congratulated the young doctors \"pour la réussite de leur grève\" without a figure, and the FTDES gave unreserved support, both in statements issued on 21 December and reported by Business News; neither called the strike. The demands reported by Kapitalis, L'Economiste Maghrébin, Business News, Anadolu and Radio Express FM are: immediate and full application of the 15 May 2025 agreement (evaluation and homologation of
+    internship sites, right of appeal against non-homologation decisions, activation of academic appeal commissions and adoption of the training portfolio); an end to unilateral Health Ministry interventions in academic management and in the choice and assignment of internship sites, especially in family medicine and radiology or medical imaging, where residents say they have been assigned administrative tasks and where Wajih Dhokkar cites a collective resignation of teachers; an increase in the number of posts at the residency exam in line with public-health needs and training capacity, with Anadolu quoting vice-president Bahaeddine Riahi on raising the seats from 700 to 1,000; cancellation of the suspension of the Diplôme de formation médicale spécialisée (DFMS) programme and a guarantee of residents' right to train abroad; payment of overdue continuity on-call allowances, described by Kapitalis and Business News as up to nine months late and by Radio Express FM as nine months late in
+    more than 30 hospital institutions; and better base pay and social cover, including maternity leave and protection during civilian service (Kapitalis). Business News on 20 December quoted Wajih Dhokkar saying the movement was decided at a general assembly on 4 December and that the Health Ministry had been informed several times; Radio Express FM on 21 December quoted Riahi saying the organisation had received no direct contact from the ministry since the strike announcement and raising the possibility of extending the strike or holding a national march. Anadolu reported no immediate Health Ministry comment. No public ministry response, negotiation, agreement or signature was found in the sources read. Anadolu recalls that the Health Ministry announced in July 2025 the suspension of a three-day young doctors' strike after an agreement, and that young doctors held a general strike and sit-in before parliament on 19 November 2025 during the Health Ministry budget debate. The OTJM and
+    FTDES have no canonical institution ids and are named only; the Ministry of Health (ministry-health) and UGTT (ugtt) have canonical ids. No canonical event records the 21-22 December 2026 strike; the 9 and 20 December sweep notes refer to this same strike, due on 21-22 December."
+  actors: []
+  institutions:
+    - ministry-health
+    - ugtt
+  location:
+    - region-tunisia
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - kapitalis-doctors-strike-2026-12-21
+    - africanmanager-doctors-strike-2026-12-21
+    - webdo-doctors-strike-2026-12-21
+    - leconomistemaghrebin-doctors-strike-2026-12-21
+    - leconomistemaghrebin-doctors-strike-preavis-2026-12-09
+    - nessma-doctors-strike-2026-12-21
+    - mosaiquefm-doctors-strike-2026-12-20
+    - businessnews-doctors-strike-ministry-2026-12-20
+    - businessnews-doctors-strike-ugtt-ftdes-2026-12-21
+    - alchourouk-doctors-strike-2026-12-20
+    - radioexpressfm-doctors-strike-2026-12-21
+    - anadolu-doctors-strike-2026-12-21
+  date_end: 2026-12-22
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Kapitalis (21 December 2026) for the scope, exemptions, red armband and detailed demands including pay delays of up to nine months and social cover; African Manager (21 December 2026) for the organisation's communiqué, the modalities and the reasons given; Webdo (21 December 2026) for the strike starting on 21 December and continuing on 22 December; L'Economiste Maghrébin (9 December 2026) for the préavis published on the evening of 8 December and its demands; L'Economiste Maghrébin (21 December 2026) for the strike being held and its reasons; Nessma (21 December 2026) for the scope, exemptions and red armband; Mosaique FM (20 December 2026, with TAP) for the 20 December modalities communiqué; Al Chourouk (20 December 2026) for the Arabic text of the modalities communiqué; Business News (20 December 2026) for Wajih Dhokkar's account of the 4 December general assembly, the ministry's non-response, radiology, 48-hour on-call shifts and nine-month delays; Business News (21
+    December 2026) for the UGTT and FTDES statements and the note that the young doctors had not obtained the expected answers before the strike; Radio Express FM (21 December 2026) for Bahaeddine Riahi's account of nine-month delays in more than 30 hospital institutions and the lack of direct ministry contact; Anadolu Agency (21 December 2026) for the independent-union description, Riahi's 700-to-1,000 residency seats demand, the nine-month delay, the absence of immediate ministry comment, the figure of about 7,000 young doctors and the 2025 context.
+  reasoning: "Grade B, not A: the strike beginning on 21 December 2026, its two-day dates, its national scope, the exemptions, the red armband and the demands are reported by many credible outlets, including the state news agency TAP relayed by Mosaique FM, Business News, Kapitalis, African Manager, Webdo, L'Economiste Maghrébin, Nessma, Al Chourouk, Radio Express FM and Anadolu. No primary OTJM communiqué was retrieved directly (the organisation's Facebook post is known through the outlets), and no Health Ministry record, negotiation document or signature was found, so it is not A. It is not C because the accounts come from multiple separately written outlets. The underlying organisation communiqué is relayed by several outlets and is not an independent witness counted twice; the corroboration for the fact of the strike is the reporting on 21 December that it was under way, the UGTT statement congratulating the young doctors on the strike's success, and the 20 December publication of
+    the modalities. No number for participation or strike rate is recorded because none was given; the UGTT's \"réussite\" is a political characterisation, not a rate. No specific hospital or region is recorded beyond the national jurisdiction because no source names one. Wajih Dhokkar's claims about a 4 December general assembly, radiology assignments and 48-hour shifts are attributed to him and are not adopted as verified facts. The Ministry of Health is cited as the counterpart that had not responded publicly by the sources' publication; the record makes no claim about private contacts after 21 December. The event is new: no canonical event records the 21-22 December 2026 young doctors' strike, and the strike is distinct from the hunger strikes and other labour actions in data. The OTJM and FTDES have no canonical institution ids and are named in prose only."
+  falsifiable_by: The OTJM communiqué or official Facebook posts, a Health Ministry statement, negotiation minutes or an agreement, or hospital attendance or strike-rate data would confirm or correct the dates, the scope, the demands and the absence of a ministry response. Evidence that the strike was postponed, cancelled or limited to particular hospitals, or that the Health Ministry responded, negotiated or signed something before 21 December 2026, would refute or amend the record. A correction showing that a body other than the OTJM called the strike, or that the FTDES and UGTT statements did not concern this strike, would change the attribution.
+  subcategory: labour
+- id: ev-tunis-carthage-airport-employee-verdict-2026-12-21
+  date: 2026-12-21
+  title_en: Tunis court sentences a Tunis-Carthage airport employee to 26 years over forged travel documents
+  title_fr: Le tribunal de première instance de Tunis condamne un employé de l’aéroport de Tunis-Carthage à 26 ans de prison pour faux documents de voyage
+  title_ar: الحكم بسجن موظف بمطار تونس قرطاج 26 عاما في قضية جوازات سفر مدلسة
+  category: legal
+  summary: 'Mosaique FM reported on 21 December 2026 that the criminal chamber of the Tunis Court of First Instance sentenced an employee of Tunis-Carthage International Airport to 26 years in prison. According to the reports, during 2025 the accused used his job and his position of responsibility at the airport to enable several people to leave Tunisian territory through the airport using forged travel documents, and also took part in forging them, in exchange for money. The charges as reported are forming a criminal association or entente, imitating or counterfeiting the seal of the public authority, and bribery or corruption: the Arabic reports give the three labels as تكوين وفاق وتقليد طابع السلط العمومية والارتشاء, and the French relays render them as association de malfaiteurs or entente criminelle, contrefaçon or falsification de sceaux de l’autorité publique, and corruption. Kapitalis, Webdo, Espacemanager, La Presse de Tunisie, Directinfo and Tuniscope attribute the account to
+    Mosaique FM; Medina FM and Jawhara FM carry matching accounts, Jawhara FM citing "matching media". No report read names the defendant, gives his age or any further identifying detail, mentions co-defendants, a fine, a case number, a hearing or the exact day of the ruling, and none describes an appeal. No judgment text, court communique or TAP dispatch was retrieved. The event date is the publication date of the first report: the reports say the chamber "issued" or "condemned" without giving a separate ruling day, so the verdict was given on or shortly before 21 December 2026.'
+  actors: []
+  institutions:
+    - judiciary
+  location:
+    - place-tunis-carthage-airport
+    - gov-tunis
+  confidence: C
+  causes: []
+  consequences: []
+  sources:
+    - mosaiquefm-ar-airport-verdict-2026-12-21
+    - kapitalis-airport-verdict-2026-12-21
+    - webdo-airport-verdict-2026-12-21
+    - espacemanager-airport-verdict-2026-12-21
+    - lapresse-airport-verdict-2026-12-21
+    - directinfo-airport-verdict-2026-12-21
+    - medinafm-airport-verdict-2026-12-21
+    - tuniscope-ar-airport-verdict-2026-12-21
+    - jawharafm-airport-verdict-2026-12-21
+  basis: inferred
+  verification: needs-primary-source
+  attributed_to: Mosaique FM (Arabic, 21 December 2026, 11:37) for the sentence, the court, the 2025 facts, the mechanism and the three charges; Kapitalis, Webdo, Espacemanager, La Presse de Tunisie, Directinfo and Tuniscope Arabic as relays that attribute the report to Mosaique FM; Medina FM and Jawhara FM for matching accounts.
+  reasoning: "Nine outlets carry the story, but they are one witness rather than nine: Kapitalis, Webdo, Espacemanager, La Presse, Directinfo and Tuniscope explicitly credit Mosaique FM, Jawhara FM cites matching media, and the Medina FM text follows the same wording. No TAP judicial dispatch, court communique, judgment text or separately sourced report was found. Because the whole record rests on a single originating outlet, the event is graded C with attribution to Mosaique FM and its relays. The verdict day is not stated in any report read; the record uses 21 December 2026, the publication date of the first report, and flags that the ruling may have been given a day or more earlier. The defendant is unnamed and no age is given, so no person record is proposed. The reports call it a ruling of the criminal chamber of the first-instance court of Tunis and mention no appeal, so it is described as a first-instance judgment of unknown finality. The three charge labels differ slightly
+    between the Arabic original (imitation of the seal of the public authority, bribery) and the French relays (counterfeiting or falsification of seals, corruption); both are recorded without choosing one. The case is unrelated to the 21 December 2026 Nabeul and Kasserine drug-network operations."
+  falsifiable_by: The judgment text, case number, court communique or hearing record from the Tunis Court of First Instance would confirm or correct the sentence, the charges, the ruling day, the defendant's identity and whether there were co-defendants, fines or a suspended or combined term. A TAP judicial dispatch or an independently sourced report would raise the grade. A correction by Mosaique FM, or an appeal or later judgment, would change the recorded sentence and the statement that the judgment is first-instance of unknown finality.
+  subcategory: forgery-verdict
+- id: ev-monastir-irrigation-water-measures-2026-12-15
+  date: 2026-12-15
+  title_en: Agriculture minister announces a Monastir irrigation water package, including 500,000 m3 from the far north, during a field visit
+  title_fr: Le ministre de l'Agriculture annonce un dispositif d'eau pour l'irrigation de Monastir, dont 500 000 m3 de l'extrême Nord, lors d'une visite de terrain
+  title_ar: وزير الفلاحة يعلن إجراءات لتأمين مياه الري بالمنطقة السقوية العمومية بالمنستير بينها 500 ألف متر مكعب من مياه أقصى الشمال
+  category: economic
+  summary: |-
+    During a field visit to Monastir governorate on Tuesday 15 December 2026, Minister of Agriculture, Water Resources and Fisheries Ezzeddine Ben Cheikh announced measures for the public irrigated perimeter of Monastir and the region's water supply, according to the ministry communiqué published Wednesday 16 December 2026 and the TAP dispatch of 16 December 2026 (18:04). The 21 December 2026 African Manager item that reported the visit with the weekdays "mardi" and "mercredi" is a later reprint of the same 16-17 December account, not a new act.
+    The measures announced, with the wording of the 16 December texts preserved:
+    (1) the ministry was working to allocate 500,000 m3 of water from the extreme north to the Monastir public irrigated perimeter as an initial solution to support irrigation and preserve early crop production (primeurs / باكورات) amid falling reserves of the Nebhana dam, the region's main source. TAP and the Arabic copies use "working to allocate" (العمل على تخصيص); the 21 December French reprint says "prévoit de consacrer". No delivery date, conveyance route or implementing text was given.
+    (2) exceptional authorisation to drill wells inside public irrigated perimeters and equip them with electricity, attributed to the ministry communiqué published Wednesday 16 December 2026.
+    (3) a programmed exploration well about 1,500 metres deep, at an estimated cost of about 4.8 million dinars, to explore additional water resources to be exploited if feasibility is proven.
+    (4) the possibility of installing a deep-water desalination station in cooperation with a Spanish partner was being studied, not decided; the 21 December article's "en partenariat avec un opérateur espagnol" compresses that study into a partnership.
+    (5) intensification of tertiary treated wastewater reuse in Monastir and Sousse governorates.
+    (6) the Essaouda-Nebhana dam link project is advancing, with a tender already launched by the General Directorate of Dams and Large Hydraulic Works (Direction générale des barrages et des grands travaux hydrauliques).
+    The same visit also covered the Teboulba fishing port extension (99% complete, about 60 million dinars), the Henchir El Louza public irrigated perimeter in the Beni Hassen delegation (98 hectares, solar plant about 135,000 dinars), a marine fish farm in Teboulba and the National Institute of Sea Sciences and Technologies. Governor of Monastir Issa Moussa accompanied the minister. No decree, JORT text, contract or official communiqué page was retrieved; the ministry's own text was read through media reproductions.
+  actors:
+    - ezzeddine-ben-cheikh
+    - issa-moussa
+  institutions: []
+  location:
+    - gov-monastir
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - africanmanager-monastir-water-2026-12-21
+    - africanmanager-monastir-water-2026-12-17
+    - webmanagercenter-monastir-water-2026-12-16
+    - mosaiquefm-monastir-water-2026-12-16
+    - jawharafm-monastir-water-2026-12-16
+    - tunisienumerique-monastir-water-2026-12-16
+    - rmfm-monastir-water-2026-12-16
+    - tap-monastir-water-2026-12-16
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Ministry of Agriculture, Water Resources and Fisheries communiqué of 16 December 2026 on the 15 December 2026 visit to Monastir, as relayed by TAP (16 December 2026, 18:04) and by Webmanagercenter ("WMC avec TAP", 16 December 2026), Jawhara FM (16 December 2026, signed TAP), Mosaique FM (16 December 2026), Tunisie Numérique (16 December 2026), RM FM (16 December 2026) and African Manager (17 and 21 December 2026); the ministry's own text was not retrieved.
+  reasoning: "Grade B, not A: the announcement is carried by TAP and several French and Arabic outlets, and RM FM reproduces the full ministry communiqué, but the ministry's own communiqué page or social post was not retrieved, and TAP's page body could not be loaded directly (title and 16/12/2026 18:04 timestamp read from the search index). The relays descend from one communiqué and wire origin, so B records agreement on what the communiqué says, not independent verification of its claims. Exact dates: RM FM's reproduction and Jawhara FM's TAP copy say \"yesterday Tuesday 15 December 2026\" for the visit; all 16 December copies say the communiqué was published Wednesday 16 December 2026, matching TAP's 16/12/2026 18:04 timestamp, Webmanagercenter, Mosaique FM (16 December, 18:43), Jawhara FM (16 December, 16:51) and Tunisie Numérique (16 December, 20:00 UTC). The event date is the visit and announcement day, 15 December 2026, with the ministry communiqué dated 16 December 2026; the 21
+    December African Manager seed is a reprint of the 16-17 December text and carries only weekdays. The record separates announced or planned measures (500,000 m3 allocation being worked on, exceptional drilling permits, programmed 1,500 m exploration well) from a study (deep-water desalination with a Spanish partner) and an already launched tender (Essaouda-Nebhana link). This is a dated ministerial announcement, not a decree, JORT act or signed contract. No canonical event covers this visit; canonical data has no institution record for the agriculture ministry or the dams directorate, so institutions is empty as in ev-disability-employment-measures-2026-12-18 and the bodies are named in prose. Person ids ezzeddine-ben-cheikh and issa-moussa exist (the latter governor of Monastir since 8 September 2024); location gov-monastir exists. Source URLs and event id checked against canonical data."
+  falsifiable_by: The ministry's own communiqué on agriculture.gov.tn or its official page, the full TAP dispatch, a JORT text or decree, or the DGBGTH tender notice for the Essaouda-Nebhana link would confirm or correct the wording, the 15-16 December dates, the 500,000 m3 allocation, the drilling permits, the 1,500 m and 4.8 MDT exploration well, the desalination study and the treated wastewater plan. Evidence that the visit occurred on another day or that the measures were decided on a different date would correct the record. A signed contract or budget line for the desalination station would show more than a study; evidence that the 500,000 m3 had already been delivered or that the allocation was never made would qualify the "working to allocate" formulation.
+  subcategory: water-irrigation
+- id: ev-eu-coreper-iaa-co2-no-mandate-2026-12-21
+  date: 2026-12-21
+  title_en: EU member states fail to agree Council mandates on the Industrial Accelerator Act and car/van CO2 standards; files pass to Lithuanian presidency
+  title_fr: Les États membres de l'UE échouent à s'accorder sur les mandats du Conseil pour l'Industrial Accelerator Act et les normes CO2 des voitures et camionnettes ; les dossiers passent à la présidence lituanienne
+  title_ar: دول الاتحاد الأوروبي تفشل في الاتفاق على تفويضي المجلس بشأن قانون مسرّع الصناعة ومعايير انبعاثات ثاني أكسيد الكربون للسيارات والشاحنات الصغيرة وتُحال الملفان إلى الرئاسة الليتوانية
+  category: economic
+  summary: >-
+    On the morning of Monday 21 December 2026, Coreper I met in Brussels at 10:00 to resume work on two Council negotiating mandates: the amendment of the Regulation on CO2 emission standards for cars and vans (17099/26) and the Regulation on accelerating industrial capacity and decarbonisation, the Industrial Accelerator Act (17079/26 + COR 1), according to Council document ST 17193/4/26 REV 4 of 20 December 2026. That revision cancelled the Friday 18 December 2026 10:00 meeting and placed both items, marked Continuation and Mandate for negotiations with the European Parliament, on the Monday 21 December 10:00 agenda; the earlier REV 3 of 18 December had listed neither item for the 21 December 11:45 session.
+  
+    According to Agence Europe's Europe Daily Bulletin No. 14008 (dated 22 December 2026, dateline Brussels 21 December 2026), the Irish Presidency put its own compromise proposals, drafted on the evening of 17 December, to a vote on Monday morning and established in less than ten minutes, barely five according to some, that it did not have a qualified majority for either text. Agence Europe says the Presidency had prepared no new compromise text over the weekend, that the Paris-Rome-Berlin compromise was not resumed, and that the two files were therefore passed on to the Lithuanian Presidency, which takes over the rotating Council Presidency on 1 January 2027. A Presidency spokesperson said on Monday: "The Irish Presidency made every effort to reach an agreement on these two complex proposals. After six months of in-depth work and consultations with Member States, we were very close to an agreement. However, no compromise could be found." French Minister for Industry Sébastien Martin
+    deplored the lack of agreement and blamed short-term interests, according to Agence Europe. Agence Europe reports the sticking points as the geographical scope of Made in Europe vehicles in the IAA and the inclusion of biofuels in the category of eligible fuels under the Renewable Energy Directive.
+  
+    Eunews (21 December 2026), Il Sole 24 Ore (21 December 2026) and EU Perspectives (21 December 2026, citing Reuters) report the same failure at Coreper I and the handover to the Lithuanian Presidency. Eunews and Il Sole 24 Ore report that the latest Irish proposals extended the IAA geographical scope for automotive components to Japan and South Korea until 2030 with a review clause after three years, and extended the van CO2 average-emissions calculation period from three to five years, from 2030 to 2034. EU Perspectives, citing Reuters, says France, Germany and Italy sought to allow vehicles running exclusively on eligible alternative fuels to count as zero-emission for up to 25 per cent of manufacturers' new fleets, against four per cent proposed by Ireland. No Council negotiating mandate was adopted on either file on 21 December 2026, and the regulations are not adopted. The European Parliament had confirmed its own negotiating mandate on the Industrial Accelerator Act on 17
+    December 2026 (canonical event ev-eu-iaa-plenary-mandate-2026-12-17); trilogues cannot begin until the Council adopts a position. No official Council press release or written outcome document confirming the result was retrieved: consilium.europa.eu press-release and meeting pages returned HTTP 403 browser check at 21:56 to 21:57 UTC on 21 December 2026, and requests for ST 17079/26 and ST 17099/26 revision PDFs returned HTTP 404.
+  actors: []
+  institutions:
+    - european-union
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - council-coreper-agenda-st-17193-rev4-2026-12-20
+    - agenceurope-co2-no-agreement-2026-12-21
+    - agenceurope-iaa-miracle-solution-2026-12-21
+    - eunews-eu-27-fail-automotive-2026-12-21
+    - ilsole24ore-eu-no-agreement-2026-12-21
+    - euperspectives-eu-governments-fail-2026-12-21
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Irish Presidency of the Council of the EU spokesperson, as quoted by Agence Europe (Europe Daily Bulletin No. 14008, dateline Brussels 21 December 2026), Eunews (21 December 2026), Il Sole 24 Ore (21 December 2026) and Reuters as cited by EU Perspectives (21 December 2026), for the failure and handover; Agence Europe for the Coreper I meeting account and the absence of a qualified majority; Council document ST 17193/4/26 REV 4 (20 December 2026) for the 21 December 10:00 agenda.
+  reasoning: "Grade B, not A, because no official Council press release, Coreper outcome document or written decision confirming the result was retrieved. The official tier-2 Council document ST 17193/4/26 REV 4 (20 December 2026) confirms that the 21 December 10:00 Coreper I session was scheduled to continue both mandate items and that the 18 December meeting was cancelled, but it is an agenda, not a record of the outcome. The outcome rests on Agence Europe (tier 3), Eunews (tier 3), Il Sole 24 Ore (tier 3) and EU Perspectives citing Reuters (tier 3), which agree that the Irish Presidency found no qualified majority on 21 December and that both files passed to the Lithuanian Presidency; the Irish Presidency spokesperson is the Council source quoted. The record states no mandate was adopted and no regulation was adopted. This is a new event, not a flag: canonical ev-eu-iaa-plenary-mandate-2026-12-17 records the European Parliament plenary confirmation of its own mandate on 17 December
+    2026 and does not assert a Council outcome; canonical source council-coreper-agenda-st-17193-2026-12-18 accurately described ST 17193/3/26 REV 3 and the 404 responses at the time, and is now superseded on the agenda point by REV 4. No canonical event or source records the 21 December 2026 Coreper I result. Institutions lists european-union (canonical); the Council, European Parliament and Irish and Lithuanian presidencies have no separate institution records and are named in prose. Actors is empty because no official named in the sources read has a canonical person record. Location is empty because Brussels has no Tunisian place id, consistent with canonical IAA events."
+  falsifiable_by: A Council press release, Coreper I outcome record or further revision of ST 17193/26 showing that the 21 December 2026 session did not fail or that a negotiating mandate on 17079/26 or 17099/26 was adopted on 21 December 2026 or later before 1 January 2027; the full text or minutes of the 21 December session showing a different vote or outcome; a correction or retraction by Agence Europe, Eunews, Il Sole 24 Ore or Reuters on the failure, the qualified-majority finding or the handover to the Lithuanian Presidency; or evidence that a Council compromise text was prepared over 19-20 December 2026 contrary to the Agence Europe account.
+  subcategory: trade-policy
+  documents:
+    - https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf
+- id: ev-afdb-bvmt-capital-market-grant-2026-12-10
+  date: 2026-12-10
+  title_en: African Development Bank approves a US$500,000 technical assistance grant to modernise Tunisia's capital market
+  title_fr: La Banque africaine de développement approuve un don de 500 000 dollars pour moderniser le marché des capitaux tunisien
+  title_ar: البنك الأفريقي للتنمية يوافق على منحة مساعدة فنية بقيمة 500 ألف دولار لتحديث سوق رأس المال في تونس
+  category: economic
+  summary: >-
+    The African Development Bank Group approved on 10 December 2026 a US$500,000 technical assistance grant to help modernise Tunisia's capital market and give businesses, including small and medium-sized enterprises, more options to finance their growth, according to the Bank's French press release dated 17 December 2026; the English release of the same date says the Bank has approved the grant without giving the approval date. The grant will support the Bourse des Valeurs Mobilières de Tunis (BVMT), Tunisia's stock exchange, to implement its capital market modernisation programme. The three-year project has an estimated total cost of US$550,000, including an in-kind contribution of US$50,000 from the BVMT. The grant is provided through the Capital Markets Development Trust Fund (CMDTF), a multi-donor fund administered by the Bank Group, funded by the Netherlands Ministry for Foreign Trade and Development Cooperation, the Luxembourg Ministry of Finance and the Swedish International
+    Development Cooperation Agency (Sida).
+  
+    The Bank says Tunisian businesses rely heavily on bank financing and that the project will support review of regulatory frameworks for new financial instruments, including exchange-traded funds, sukuk, green and sustainable bonds, real estate investment vehicles and syndicated bonds designed for SMEs. As part of the project, the BVMT will deploy a digital financial reporting platform based on eXtensible Business Reporting Language (XBRL), and by the end of the project at least 30 per cent of listed companies are expected to report through the platform. At least 100 market participants, including issuers, intermediaries, auditors and regulators, will be trained in the new financial instruments and in digital reporting, with at least 30 per cent of them women. The release quotes Bilel Sahnoun, Chief Executive Officer of BVMT, and Akane Zoukpo Sanankoua, Manager of the Bank Group's Capital Markets Development Division.
+  
+    African Manager (21 December 2026, metadata 13:49 UTC) relays the US$500,000 grant and describes it as a three-year initiative to modernise the Tunisian capital market and reduce reliance on traditional bank loans. It adds context figures not in the AfDB release: World Bank figures of 2.7 per cent growth in 2025 and 2.4 per cent year on year in the first half of 2026; EBRD figures putting Tunisian bank sector assets at about 100 per cent of GDP against about 4 per cent for non-bank financial institutions; and BVMT market capitalisation up 31 per cent in 2025 to TND 34.67 billion. Those context figures are attributed to African Manager's relay and the institutions it cites.
+  actors: []
+  institutions:
+    - afdb
+    - bvmt
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  disputes: []
+  sources:
+    - afdb-tunisia-capital-market-grant-2026-12-17
+    - afdb-fr-tunisia-capital-market-grant-2026-12-17
+    - africanmanager-tunisia-capital-market-2026-12-21
+  basis: documented
+  verification: unflagged
+  attributed_to: African Development Bank Group press releases dated 17 December 2026 in English and French, the French edition stating approval on 10 December 2026, for the grant amount, recipient BVMT, CMDTF channel, three-year duration, total cost, planned instruments, XBRL platform, training targets and quoted officials; African Manager (21 December 2026) for the relay and additional context figures.
+  reasoning: "Grade A because the Bank's own public record of its approval was read in full in English and French on 21 December 2026: it gives the instrument (US$500,000 technical assistance grant), recipient (BVMT), channel (CMDTF), three-year duration, total cost of US$550,000 including US$50,000 in kind from BVMT, the regulatory review areas, the XBRL reporting platform, the training targets and quoted officials. The French edition dates the approval to 10 December 2026, while the English edition says only that the Bank has approved it; both pages carry a 17 December 2026 publication date. The event date is therefore 10 December 2026, the date stated by the official French release, while the announcement date is 17 December 2026 and the feed item is 21 December 2026. African Manager and the English release are not independent of the Bank's announcement; the English and French releases are two language editions of the same institutional record. No Board resolution, grant agreement or
+    signature document was retrieved, so A rests on the Bank's public record of its own decision, following the canonical precedents ev-afdb-monastir-nord-wastewater-approval-2026-11-25 and ev-afdb-tunis-bizerte-railway-loan-2026-12-11. This is an event and not an agreement record because the Bank announces an approval and no signed grant agreement, terms or signature is reported. No canonical event records this grant or the Tunisia capital market programme; the existing canonical BVMT events concern Taysir Microfinance listing steps (ev-taysir-microfinance-bvmt-listing-approval-2026-12-04) and block trades (ev-mzabi-numidia-block-transfers-2026-12-16), which are different matters. Institutions afdb and bvmt have canonical records and are cited. BVMT CEO Bilel Sahnoun and Division Manager Akane Zoukpo Sanankoua have no canonical person records and are named in prose only, so actors is empty. The board's meeting place is not stated in the release; location gov-tunis is attached to the
+    BVMT and the Tunis-based programme, consistent with ev-taysir-microfinance-bvmt-listing-approval-2026-12-04, and Abidjan has no Tunisian place id."
+  falsifiable_by: The Bank's Board minutes or approval document and the signed CMDTF grant agreement would confirm or correct the approval date of 10 December 2026, the US$500,000 grant, the US$550,000 total cost, the US$50,000 BVMT in-kind contribution, the three-year duration and any conditions. A BVMT or AfDB statement giving a different approval date, amount, recipient, funder or project scope, or evidence that the grant was not approved would require revising the record. A CMDTF or AfDB project page would confirm the project identity and implementation period.
+  subcategory: capital-markets
+  documents:
+    - https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-approves-us500000-grant-99511
