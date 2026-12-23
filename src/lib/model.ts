@@ -285,8 +285,15 @@ export const BASIS_DESC: Record<Basis, string> = {
 		'A claim that circulates without reliable evidence. Recorded so it can be examined, never presented as evidence.'
 };
 
+const BASIS_RANK: Record<Basis, number> = {
+	documented: 0,
+	reported: 1,
+	inferred: 2,
+	unsubstantiated: 3
+};
+
 export function meetsBasis(b: Basis, floor: Basis): boolean {
-	return BASIS_ORDER.indexOf(b) <= BASIS_ORDER.indexOf(floor);
+	return BASIS_RANK[b] <= BASIS_RANK[floor];
 }
 
 

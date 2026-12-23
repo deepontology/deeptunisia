@@ -192,34 +192,40 @@
 	 * When the gutter is narrow (<200px) a character-count heuristic (≈32 chars)
 	 * gates the measurement so very long titles are shortened early.
 	 */
+	let gutterCacheAvail = -1;
+	const gutterCache = new Map<string, string>();
+
 	function gutterLabel(title: string): string {
 		const avail = GUTTER - 36;
 		if (avail <= 24) return title;
-		// Fast path for narrow gutters: long titles are guaranteed to clip.
-		if (GUTTER < 200 && title.length > 32) {
-			let cand = title.slice(0, 32).trimEnd() + '…';
-			if (!fits(cand, avail, ROW_LABEL_TYPE)) {
-				for (let n = 31; n > 0; n--) {
-					cand = title.slice(0, n).trimEnd() + '…';
-					if (fits(cand, avail, ROW_LABEL_TYPE)) return cand;
-				}
-				return '…';
-			}
-			// Try to use more of the space if 32 was conservative
-			for (let n = 33; n < title.length; n++) {
-				const wider = title.slice(0, n).trimEnd() + '…';
-				if (!fits(wider, avail, ROW_LABEL_TYPE)) return cand;
-				cand = wider;
-			}
-			return cand.length < title.length ? cand : title;
+		if (avail !== gutterCacheAvail) {
+			gutterCacheAvail = avail;
+			gutterCache.clear();
 		}
-		if (fits(title, avail, ROW_LABEL_TYPE)) return title;
+		const cached = gutterCache.get(title);
+		if (cached !== undefined) return cached;
+
+		if (fits(title, avail, ROW_LABEL_TYPE)) {
+			gutterCache.set(title, title);
+			return title;
+		}
 		const ellipsis = '…';
-		for (let len = title.length - 1; len > 0; len--) {
-			const cand = title.slice(0, len).trimEnd() + ellipsis;
-			if (fits(cand, avail, ROW_LABEL_TYPE)) return cand;
+		// Binary search the longest prefix whose ellipsised form fits in `avail`.
+		let lo = 1;
+		let hi = title.length - 1;
+		let best = ellipsis;
+		while (lo <= hi) {
+			const mid = (lo + hi) >> 1;
+			const cand = title.slice(0, mid).trimEnd() + ellipsis;
+			if (fits(cand, avail, ROW_LABEL_TYPE)) {
+				best = cand;
+				lo = mid + 1;
+			} else {
+				hi = mid - 1;
+			}
 		}
-		return ellipsis;
+		gutterCache.set(title, best);
+		return best;
 	}
 
 	const plotW = $derived(Math.max(200, width - GUTTER));

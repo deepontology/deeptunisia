@@ -74,18 +74,36 @@
 
 	/* --- Density curve -----------------------------------------------------
 	   Sampled once per filter change, not per frame. 240 samples across 70 years
-	   is roughly one per quarter, which is finer than the data's precision. */
+	   is roughly one per quarter, which is finer than the data's precision.
+	   Each position covers one contiguous sample index range [lo, hi], so a
+	   difference-array sweep computes exact counts in O(P + SAMPLES). */
 	const SAMPLES = 240;
+	const sampleTs = Array.from({ length: SAMPLES }, (_, i) => FLOOR + (span * i) / (SAMPLES - 1));
+	const stepInv = (SAMPLES - 1) / span;
 	const density = $derived.by(() => {
-		const eligible = ds.positions.filter(
-			(p) => meetsBasis(p.basis as Basis, app.basisFloor) && app.activeLayers.has(p.layer as Layer)
-		);
-		const counts: number[] = [];
-		for (let i = 0; i < SAMPLES; i++) {
-			const at = FLOOR + (span * i) / (SAMPLES - 1);
-			counts.push(eligible.reduce((n, p) => n + (possiblyActive(p.interval, at) ? 1 : 0), 0));
+		const diff = new Int32Array(SAMPLES + 1);
+		for (const p of ds.positions) {
+			if (!meetsBasis(p.basis as Basis, app.basisFloor) || !app.activeLayers.has(p.layer as Layer)) continue;
+			const iv = p.interval;
+			let lo = Math.max(0, Math.ceil((iv.startEarliest - FLOOR) * stepInv));
+			while (lo > 0 && possiblyActive(iv, sampleTs[lo - 1])) lo--;
+			while (lo < SAMPLES && !possiblyActive(iv, sampleTs[lo])) lo++;
+			if (lo >= SAMPLES) continue;
+			let hi = iv.endLatest === null ? SAMPLES - 1 : Math.min(SAMPLES - 1, Math.floor((iv.endLatest - FLOOR) * stepInv));
+			while (hi < SAMPLES - 1 && possiblyActive(iv, sampleTs[hi + 1])) hi++;
+			while (hi >= lo && !possiblyActive(iv, sampleTs[hi])) hi--;
+			if (hi < lo) continue;
+			diff[lo]++;
+			diff[hi + 1]--;
 		}
-		const max = Math.max(1, ...counts);
+		const counts = new Array<number>(SAMPLES);
+		let acc = 0;
+		let max = 1;
+		for (let i = 0; i < SAMPLES; i++) {
+			acc += diff[i];
+			counts[i] = acc;
+			if (acc > max) max = acc;
+		}
 		const pts = counts.map((c, i) => `${(i / (SAMPLES - 1)) * 100},${100 - (c / max) * 100}`);
 		return { path: `M0,100 L${pts.join(' L')} L100,100 Z`, max, counts };
 	});

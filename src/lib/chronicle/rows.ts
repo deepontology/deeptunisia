@@ -47,12 +47,35 @@ export function buildGroups(input: {
 		.filter((i) => activeLayers.has(i.layer))
 		.sort((a, b) => a.order - b.order);
 
+	const rolesByInst = new Map<string, Role[]>();
+	for (const role of roles) {
+		if (!role.institution) continue;
+		let list = rolesByInst.get(role.institution);
+		if (!list) {
+			list = [];
+			rolesByInst.set(role.institution, list);
+		}
+		list.push(role);
+	}
+
+	const positionsByRole = new Map<string, Position[]>();
+	for (const pos of positions) {
+		let list = positionsByRole.get(pos.role);
+		if (!list) {
+			list = [];
+			positionsByRole.set(pos.role, list);
+		}
+		list.push(pos);
+	}
+
 	const groups: ChronGroup[] = [];
 	for (const inst of insts) {
+		const instRoles = rolesByInst.get(inst.id);
+		if (!instRoles) continue;
 		const rows: ChronRow[] = [];
-		for (const role of roles.filter((r) => r.institution === inst.id)) {
-			const held = positions.filter((p) => p.role === role.id);
-			if (held.length === 0) continue;
+		for (const role of instRoles) {
+			const held = positionsByRole.get(role.id);
+			if (!held || held.length === 0) continue;
 			rows.push({
 				roleId: role.id,
 				title: nameOf(role),
