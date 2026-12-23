@@ -45104,3 +45104,78 @@
   lang: fr
   excerpt: "Au poste frontalier de Melloula, les travaux d’aménagement ont atteint un taux d’avancement de 70%, pour un coût estimé à 52 millions de dinars. À Ras Jedir, le chantier n’a pas encore démarré : son lancement est annoncé pour décembre 2026, avec une enveloppe de 252 millions de dinars."
   note: Read in full. Reports the same 19 November ministerial answers, 252 MDT and December 2026 start, and states that the Ras Jedir works had not started as of 20 November 2026.
+- id: jort-2026-121-fr
+  title: "Journal Officiel de la Republique Tunisienne (edition francaise) n 121 du 22 decembre 2026"
+  publisher: "Imprimerie Officielle de la Republique Tunisienne (IORT)"
+  date: "2026-12-22"
+  url: https://www.pist.tn/jort/2026/2026F/Jo1212026.pdf
+  tier: 1
+  lang: fr
+  note: "Verified HTTP 200 (1.7 MB, signed 2026-12-22 16:52:02 +01:00). Pages 3080-3096 include PM Kasserine rent-to-own housing order, Commerce 2027 measuring-instruments order, joint Agriculture/Industry olive harvest campaign dates order, board nominations (Promosport, Societe Port d'Enfidha), and ISIE council deliberation minutes 2026-16 (p. 3096)."
+- id: globenewswire-zenith-hood-2026-12-23
+  title: "Appointment of Ambassador Joey Hood to Advance a Comprehensive Settlement with Tunisia"
+  publisher: "GlobeNewswire / Zenith Energy Ltd."
+  date: "2026-12-23"
+  url: https://www.globenewswire.com/news-release/2026/12/23/3426642/0/en/appointment-of-ambassador-joey-hood-to-advance-a-comprehensive-settlement-with-tunisia.html
+  tier: 2
+  lang: en
+  note: "Direct release URL resolved from search; automated fetch returns HTTP 403."
+- id: africanmanager-zenith-hood-2026-12-23
+  title: "Zenith Energy nomme un ex-ambassadeur a Tunis pour son differend avec la Tunisie"
+  publisher: African Manager
+  date: "2026-12-23"
+  url: https://africanmanager.com/zenith-energy-nomme-un-ex-ambassadeur-a-tunis-pour-son-differend-avec-la-tunisie/
+  tier: 3
+  lang: fr
+- id: mid-ru-lavrov-nafti-2026-12-22
+  title: "Foreign Minister Sergey Lavrov's meeting with Tunisian Foreign Minister Mohamed Ali Nafti"
+  publisher: "Ministry of Foreign Affairs of the Russian Federation"
+  date: "2026-12-22"
+  url: https://mid.ru/en/foreign_policy/news/2177507/
+  tier: 2
+  lang: en
+  note: "Direct news URL resolved from search; automated check returned HTTP 302."
+- id: mosaiquefm-nafti-lavrov-2026-12-22
+  title: "Entretien Mohamed Ali Nafti - Serguei Lavrov a Moscou"
+  publisher: "Mosaique FM"
+  date: "2026-12-22"
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1541204/entretien-mohamed-ali-nafti-serguei-lavrov-a-moscou
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200."
+- id: africanmanager-nafti-lavrov-2026-12-23
+  title: "Entretien du ministre des Affaires etrangeres avec son homologue russe Serguei Lavrov"
+  publisher: African Manager
+  date: "2026-12-23"
+  url: https://africanmanager.com/entretien-du-ministre-des-affaires-etrangeres-avec-son-homologue-russe-serguei-lavrov/
+  tier: 3
+  lang: fr
+- id: africanmanager-nafti-libya-2026-12-23
+  title: "Le ministre des Affaires etrangeres s'entretient avec son homologue libyen"
+  publisher: African Manager
+  date: "2026-12-23"
+  url: https://africanmanager.com/le-ministre-des-affaires-etrangeres-sentretient-avec-son-homologue-libyen/
+  tier: 3
+  lang: fr
+- id: africanmanager-ras-jedir-demarrage-2026-12-22
+  title: "Medenine: Demarrage des travaux d'amenagement et d'extension du poste frontalier de Ras Jedir"
+  publisher: African Manager
+  date: "2026-12-22"
+  url: https://africanmanager.com/medenine-demarrage-des-travaux-damenagement-et-dextension-du-poste-frontalier-de-ras-jedir/
+  tier: 3
+  lang: fr
+- id: am-onh-storage-2026-12-23
+  title: "Lancement du Programme de stockage de l'huile d'olive"
+  publisher: African Manager
+  date: "2026-12-23"
+  url: https://africanmanager.com/lancement-du-programme-national-de-stockage-de-lhuile-dolive/
+  tier: 3
+  lang: fr
+- id: lapresse-onh-storage-2026-12-23
+  title: "Huile d'olive en Tunisie : le programme national de stockage officiellement lance"
+  publisher: "La Presse de Tunisie"
+  date: "2026-12-23"
+  url: https://www.lapresse.tn/2026/12/23/huile-dolive-en-tunisie-le-programme-national-de-stockage-officiellement-lance/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200."
