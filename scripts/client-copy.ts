@@ -50,7 +50,11 @@ export const FETCHED_FIELDS = { sources: ['excerpt'] } as const;
  * keeps them, and so does `src/generated/dataset.json`, which the build scripts
  * read; `static/sources.csv` never carried them.
  */
-export const UNREAD_IN_BROWSER = { sources: ['note', 'notes'] } as const;
+export const UNREAD_IN_BROWSER = {
+	sources: ['note', 'notes'],
+	people: ['positionIds', 'institutionsTouched'],
+	positions: ['roleTitleFr', 'roleTitleAr']
+} as const;
 
 /**
  * Fields the copy adds for the browser. Not in the published dataset; the test

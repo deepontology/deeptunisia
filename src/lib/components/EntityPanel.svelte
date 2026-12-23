@@ -36,7 +36,8 @@
 	import CommunityActions from '$lib/ui/CommunityActions.svelte';
 	import ShareMenu from '$lib/ui/ShareMenu.svelte';
 	import { canonicalShareUrl } from '$lib/share';
-	import { tradeIn, debtIn, energyIn, debt } from '$lib/world/countries';
+	import { browser } from '$app/environment';
+	import type * as WorldCountries from '$lib/world/countries';
 
 	let {
 		id,
@@ -100,9 +101,18 @@
 	const openQuestions = $derived(ds.questions.filter((q) => q.relates_to.includes(id)));
 
 	/** Institutions this person served in, for the "bridges" summary. */
-	const institutionsTouched = $derived(
-		(person?.institutionsTouched ?? []).map((i) => institutionById.get(i)).filter(Boolean)
-	);
+	const institutionsTouched = $derived.by(() => {
+		if (!person) return [];
+		const seen = new Set<string>();
+		const out: NonNullable<ReturnType<typeof institutionById.get>>[] = [];
+		for (const p of positionsByHolder.get(person.id) ?? []) {
+			if (!p.institution || seen.has(p.institution)) continue;
+			seen.add(p.institution);
+			const inst = institutionById.get(p.institution);
+			if (inst) out.push(inst);
+		}
+		return out;
+	});
 
 	/** The company record attached to this institution, if it has one. */
 	const company = $derived(institution ? (companyById.get(id) ?? null) : null);
@@ -142,19 +152,32 @@
 	 * country's card carries the same measurements the globe draws. These are
 	 * statistical measurements, not graded claims — deliberately rendered without
 	 * the basis/confidence apparatus, exactly as the globe and FlowCard do.
+	 *
+	 * The world dataset (~574 KB) is loaded lazily only when a foreign-state
+	 * institution card is actually opened, keeping non-World routes free of it.
 	 */
-	/**
-	 * Latest year with flow data. Trade and debt are real-world measurements,
-	 * not view-state projections — we show the most recent available figures,
-	 * not whatever year the time scrubber is parked on.
-	 */
-	const currentYear = $derived(debt?.years.at(-1) ?? new Date().getUTCFullYear());
+	let worldMod = $state<typeof WorldCountries | null>(null);
 	const iso2 = $derived((institution as { iso2?: string } | undefined)?.iso2 ?? null);
-	const flows = $derived(iso2 ? { iso2, year: currentYear } : null);
-	const tradeRow = $derived(flows ? tradeIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null);
-	const debtRow = $derived(flows ? debtIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null);
+	$effect(() => {
+		if (!browser || !iso2 || worldMod) return;
+		let live = true;
+		import('$lib/world/countries').then((m) => {
+			if (live) worldMod = m;
+		});
+		return () => {
+			live = false;
+		};
+	});
+	const currentYear = $derived(worldMod?.debt?.years.at(-1) ?? new Date().getUTCFullYear());
+	const flows = $derived(iso2 && worldMod ? { iso2, year: currentYear } : null);
+	const tradeRow = $derived(
+		flows && worldMod ? worldMod.tradeIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+	);
+	const debtRow = $derived(
+		flows && worldMod ? worldMod.debtIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+	);
 	const energyRow = $derived(
-		flows ? energyIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+		flows && worldMod ? worldMod.energyIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
 	);
 	const showFlows = $derived(
 		!!flows && (!!tradeRow || !!debtRow || !!energyRow)
