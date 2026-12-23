@@ -439,13 +439,15 @@ export function solveCardFrames(params: SolveCardParams): { frames: CardTargetFr
 		if ((a.id === selectedId) !== (b.id === selectedId)) return a.id === selectedId ? -1 : 1;
 		const da = Math.hypot(a.anchorX - cx, a.anchorY - cy);
 		const db = Math.hypot(b.anchorX - cx, b.anchorY - cy);
-		return da - db;
+		if (Math.abs(da - db) > 0.5) return da - db;
+		return a.id.localeCompare(b.id);
 	});
 
 	const frames = raw.slice(0, maxCards);
 	const focal = focalId ? frames.find((f) => f.id === focalId) : null;
+	const focalWorld = focalId ? cl.pos.get(focalId) ?? null : null;
 
-	if (focal) {
+	if (focal && focalWorld) {
 		// Clamp focal card gently inside viewport safe margins so titles and actions stay visible.
 		const marginX = 12 + focal.w / 2;
 		const marginTop = (vw < 600 ? 72 : 58) + focal.h / 2;
@@ -455,28 +457,31 @@ export function solveCardFrames(params: SolveCardParams): { frames: CardTargetFr
 		focal.sx = clampedX;
 		focal.sy = clampedY;
 
-		// Bounded radial parting around the focal card (Continuous UI clearance formula).
+		// Bounded radial parting around the focal card.
+		// Direction comes from stable world coordinates so zooming or panning near
+		// the focal centre never flips a neighbour's push direction ±180°.
 		const MAX_PUSH = 135;
 		for (const f of frames) {
 			if (f === focal) continue;
+			const wp = cl.pos.get(f.id);
+			const wdx = wp ? wp.x - focalWorld.x : f.anchorX - focal.sx;
+			const wdy = wp ? wp.y - focalWorld.y : f.anchorY - focal.sy;
+			const wDist = Math.hypot(wdx, wdy);
+			const ux = wDist > 0.001 ? wdx / wDist : 1;
+			const uy = wDist > 0.001 ? wdy / wDist : 0;
+
 			const dx = f.anchorX - focal.sx;
 			const dy = f.anchorY - focal.sy;
 			const reqX = (focal.w + f.w) / 2 + 12;
 			const reqY = (focal.h + f.h) / 2 + 12;
 			const u = Math.hypot(dx / reqX, dy / reqY);
 			if (u < 1.28) {
-				const safeU = Math.max(0.06, u);
-				const dist = Math.hypot(dx, dy);
-				const ux = dist > 0.5 ? dx / dist : 1;
-				const uy = dist > 0.5 ? dy / dist : 0;
-				const targetScale = 1.28 / safeU;
-				const pushX = (dx === 0 ? ux * reqX : dx) * (targetScale - 1) * 0.72;
-				const pushY = (dy === 0 ? uy * reqY : dy) * (targetScale - 1) * 0.72;
-				const mag = Math.hypot(pushX, pushY);
-				if (mag > 0.5) {
-					const capped = Math.min(MAX_PUSH, mag);
-					f.partDx = (pushX / mag) * capped;
-					f.partDy = (pushY / mag) * capped;
+				const pushRatio = (1.28 - u) / 1.28;
+				const edgeClear = Math.hypot(ux * reqX, uy * reqY);
+				const mag = Math.min(MAX_PUSH, pushRatio * edgeClear * 1.05);
+				if (mag > 0.25) {
+					f.partDx = ux * mag;
+					f.partDy = uy * mag;
 					f.sx = f.anchorX + f.partDx;
 					f.sy = f.anchorY + f.partDy;
 				}

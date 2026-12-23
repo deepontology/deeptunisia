@@ -129,9 +129,9 @@
 	data-node-id={card.id}
 	data-tier={tier}
 	data-no-pan={pinned || tier >= 3 ? '' : undefined}
-	style:transform="translate3d({Math.round(sx - w / 2)}px, {Math.round(sy - h / 2)}px, 0)"
-	style:width="{Math.round(w)}px"
-	style:height="{Math.round(h)}px"
+	style:transform="translate3d({(sx - w / 2).toFixed(2)}px, {(sy - h / 2).toFixed(2)}px, 0)"
+	style:width="{w}px"
+	style:height="{h}px"
 	style:--c={LAYER_COLOR[card.layer]}
 	style:z-index={pinned ? 40 : focal ? 35 : selected ? 28 : 10 + tier * 4}
 	aria-label="{title} — {layerLabel(card.layer)}"
@@ -444,9 +444,12 @@
 		pointer-events: auto;
 		display: flex;
 		flex-direction: column;
-		will-change: transform, opacity;
-		animation: cn-bloom var(--dur-fast) var(--ease-out);
+		will-change: transform;
 		transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+	}
+	.cn-card[data-tier='2'],
+	.cn-card[data-tier='3'] {
+		animation: cn-bloom var(--dur-fast) var(--ease-out);
 	}
 	@keyframes cn-bloom {
 		from {

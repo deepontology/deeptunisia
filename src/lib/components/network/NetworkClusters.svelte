@@ -605,13 +605,10 @@
 	onkeydown={onStageKey}
 	oncontextmenu={(e) => e.preventDefault()}
 >
-	<!-- Base SVG: GPU-transformed world layer with quantised stroke widths (zero non-scaling-stroke churn) -->
+	<!-- Base SVG: viewport-sized (avoids huge scaled surfaces in Gecko/Zen) with quantised stroke widths -->
 	<svg
 		class="cl-layer under"
-		width={cl.width}
-		height={cl.height}
-		viewBox="0 0 {cl.width} {cl.height}"
-		style:transform="translate3d({cam.x}px, {cam.y}px, 0) scale({cam.k})"
+		viewBox="0 0 {cam.vw} {cam.vh}"
 		role="presentation"
 	>
 		<defs>
@@ -619,7 +616,7 @@
 				<path d="M0,0 L8,4 L0,8 z" fill="context-stroke" />
 			</marker>
 		</defs>
-		<g>
+		<g transform={cam.transform}>
 			<rect x="0" y="0" width={cl.width} height={cl.height} fill="transparent" />
 
 			<!-- Level 0 apparatus chambers -->
@@ -825,9 +822,7 @@
 	<!-- Interactive world HTML layer: shares the single camera transform -->
 	<div
 		class="cl-world"
-		style:transform="translate({cam.x}px, {cam.y}px) scale({cam.k})"
-		style:width="{cl.width}px"
-		style:height="{cl.height}px"
+		style:transform="translate3d({cam.x}px, {cam.y}px, 0) scale({cam.k})"
 	>
 		<!-- Level 2: Institution cores (labels paint in a separate layer above people dots) -->
 		{#if showInst}
@@ -1052,14 +1047,11 @@
 	{#if topTies.length}
 		<svg
 			class="cl-layer over"
-			width={cl.width}
-			height={cl.height}
-			viewBox="0 0 {cl.width} {cl.height}"
-			style:transform="translate3d({cam.x}px, {cam.y}px, 0) scale({cam.k})"
+			viewBox="0 0 {cam.vw} {cam.vh}"
 			role="presentation"
 			aria-hidden="true"
 		>
-			<g>
+			<g transform={cam.transform}>
 				{#each topTies as e (e.id)}
 					{@const p = cl.tiePaths.get(e.id)}
 					{#if p}
@@ -1294,15 +1286,11 @@
 
 	.cl-layer {
 		position: absolute;
-		top: 0;
-		left: 0;
-		transform-origin: 0 0;
+		inset: 0;
+		width: 100%;
+		height: 100%;
 		display: block;
 		pointer-events: none;
-	}
-	.clusters.moving .cl-layer,
-	.clusters.moving .cl-world {
-		will-change: transform;
 	}
 	.cl-layer.over {
 		pointer-events: none;
@@ -1393,13 +1381,13 @@
 		position: absolute;
 		top: 0;
 		left: 0;
+		width: 0;
+		height: 0;
 		transform-origin: 0 0;
 		pointer-events: none;
 		direction: ltr;
 		z-index: 1;
 		font-family: var(--font-sans);
-	}
-	.clusters.moving .cl-world {
 		will-change: transform;
 	}
 	.cl-world > div {
