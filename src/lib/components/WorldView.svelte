@@ -27,7 +27,7 @@
 	import { cssVar } from '$lib/design/theme.svelte';
 	import { compact } from '$lib/design/media.svelte';
 	import { app } from '$lib/state.svelte';
-	import { ds, LAYER_COLOR } from '$lib/model';
+	import { ds, institutionById, LAYER_COLOR } from '$lib/model';
 	import { t, tf } from '$lib/t.svelte';
 	import { nameOf } from '$lib/names.svelte';
 	import { world, type WorldFamily } from '$lib/world/store.svelte';
@@ -109,6 +109,7 @@
 		if (!topo) return null;
 		return feature(topo, topo.objects.countries as GeometryCollection<{ name: string }>);
 	});
+	const tunisiaFeature = $derived(countries?.features.find((f) => String(f.id) === '788') ?? null);
 	/**
 	 * Interior borders as one path, rather than stroking 175 outlines.
 	 *
@@ -616,7 +617,20 @@
 	 * Algeria's four hundred million rather than ten. `scaleSqrt` is the same
 	 * correction a proportional-symbol map makes, and for the same reason.
 	 */
-	const trade = $derived.by(() => {
+	const instByIso = new Map<string, string>();
+	for (const inst of ds.institutions) {
+		const iso = (inst as { iso2?: string }).iso2;
+		if (iso && !instByIso.has(iso)) instByIso.set(iso, inst.id);
+	}
+
+	const pctFmt = $derived(new Intl.NumberFormat(app.locale, { style: 'percent', maximumFractionDigits: 0 }));
+
+	/**
+	 * Trade / energy / debt arc data, keyed on year, family and locale only.
+	 * Separated from the projection pass below so rotating or zooming the globe
+	 * never re-sorts partners, re-builds scaleSqrt, or re-formats tooltip strings.
+	 */
+	const tradeItems = $derived.by(() => {
 		const rows: {
 			iso2: string;
 			/** Unique per arc: a country code, or an institution id for a lending body. */
@@ -624,13 +638,6 @@
 			weight: number;
 			/** The partner's own figure for the same pair, where it filed one. */
 			counter: number | null;
-			/**
-			 * What the card shows when this arc is clicked.
-			 *
-			 * Narrowed to the measurement variants: this list is trade, energy and debt,
-			 * never agreements, and typing it as the full union let `countryName` be
-			 * spread onto a shape that has no such field.
-			 */
 			select: Extract<FlowSelection, { kind: 'trade' | 'energy' | 'debt' }>;
 			title: (name: string) => string;
 		}[] =
@@ -642,15 +649,9 @@
 						counter: null,
 						select: { kind: 'energy', iso2: r.iso2, countryName: '', year },
 						title: (name: string) => {
-							/*
-							 * Named per fuel, and in the direction that is actually happening.
-							 * Tunisia both sold and bought crude for most of the period, and a
-							 * single "energy" number would hide that it flipped from a net
-							 * exporter to a net importer around 1990.
-							 */
 							const parts = Object.entries(r.fuels)
 								.filter(([, v]) => v.out > 0 || v.in > 0)
-							.map(([fuel, v]) => {
+								.map(([fuel, v]) => {
 									const values = [
 										v.in > 0 ? tf('world.tooltip.energy.bought', { value: money(v.in) }) : null,
 										v.out > 0 ? tf('world.tooltip.energy.sold', { value: money(v.out) }) : null
@@ -665,71 +666,100 @@
 					}))
 				: family === 'trade'
 					? (flows ? tradeIn(year) : []).slice(0, 20).map((r) => ({
-						iso2: r.iso2,
-						key: r.iso2,
-						weight: r.total,
-						counter: r.mirrorTotal,
-						select: { kind: 'trade', iso2: r.iso2, countryName: '', year },
-						 title: (name: string) => {
-							const own = tf('world.tooltip.trade.own', {
-								heading: t('world.tunisiasays'),
-								exports: t('world.exports'),
-								imports: t('world.imports'),
-								out: money(r.out),
-								in: money(r.in)
-							});
-							const mirror =
-								r.mirrorTotal === null
-									? t('world.nocounter')
-									: r.gap === null
-										? tf('world.tooltip.trade.mirror', {
-												heading: t('world.partnersays'),
-												exports: t('world.exports'),
-												imports: t('world.imports'),
-												out: money(r.mirrorOut),
-												in: money(r.mirrorIn)
-											})
-										: tf('world.tooltip.trade.mirror.gap', {
-												heading: t('world.partnersays'),
-												exports: t('world.exports'),
-												imports: t('world.imports'),
-												out: money(r.mirrorOut),
-												in: money(r.mirrorIn),
-												gap: new Intl.NumberFormat(app.locale, { style: 'percent', maximumFractionDigits: 0 }).format(r.gap)
-											});
-							return tf('world.tooltip.trade', { name, year, own, mirror });
-						}
-					}))
-				: (debt ? debtIn(year) : []).slice(0, 20).map((r) => ({
-						// A lending body and its host country would collide on one key, so
-						// the institution id disambiguates when there is one.
-						iso2: r.iso2,
-						key: r.institutionId ?? r.iso2,
-						weight: r.stock ?? 0,
-						counter: null,
-						select: { kind: 'debt', iso2: r.iso2, countryName: '', institutionId: r.institutionId, year },
-						title: (name: string) => {
-							// Named for the lender, never the host: World Bank debt drawn to
-							// Washington is not United States bilateral debt.
-							const who = r.institutionId
-								? nameOf(ds.institutions.find((i) => i.id === r.institutionId))
-								: name;
-							return tf('world.tooltip.debt', {
-								who,
-								year,
-								stock: money(r.stock),
-								disbursed: money(r.disbursed),
-								repaid: money(r.repaid)
-							});
-						}
-					}));
+							iso2: r.iso2,
+							key: r.iso2,
+							weight: r.total,
+							counter: r.mirrorTotal,
+							select: { kind: 'trade', iso2: r.iso2, countryName: '', year },
+							title: (name: string) => {
+								const own = tf('world.tooltip.trade.own', {
+									heading: t('world.tunisiasays'),
+									exports: t('world.exports'),
+									imports: t('world.imports'),
+									out: money(r.out),
+									in: money(r.in)
+								});
+								const mirror =
+									r.mirrorTotal === null
+										? t('world.nocounter')
+										: r.gap === null
+											? tf('world.tooltip.trade.mirror', {
+													heading: t('world.partnersays'),
+													exports: t('world.exports'),
+													imports: t('world.imports'),
+													out: money(r.mirrorOut),
+													in: money(r.mirrorIn)
+												})
+											: tf('world.tooltip.trade.mirror.gap', {
+													heading: t('world.partnersays'),
+													exports: t('world.exports'),
+													imports: t('world.imports'),
+													out: money(r.mirrorOut),
+													in: money(r.mirrorIn),
+													gap: pctFmt.format(r.gap)
+												});
+								return tf('world.tooltip.trade', { name, year, own, mirror });
+							}
+						}))
+					: (debt ? debtIn(year) : []).slice(0, 20).map((r) => ({
+							iso2: r.iso2,
+							key: r.institutionId ?? r.iso2,
+							weight: r.stock ?? 0,
+							counter: null,
+							select: { kind: 'debt', iso2: r.iso2, countryName: '', institutionId: r.institutionId, year },
+							title: (name: string) => {
+								const who = r.institutionId
+									? nameOf(institutionById.get(r.institutionId))
+									: name;
+								return tf('world.tooltip.debt', {
+									who,
+									year,
+									stock: money(r.stock),
+									disbursed: money(r.disbursed),
+									repaid: money(r.repaid)
+								});
+							}
+						}));
 
 		const live = rows.filter((r) => r.weight > 0);
 		if (!live.length) return [];
 
 		const peak = Math.max(...live.map((r) => Math.max(r.weight, r.counter ?? 0)));
 		const width = scaleSqrt().domain([0, peak]).range([0.4, 7]);
+
+		const items: {
+			key: string;
+			iso2: string;
+			anchor: [number, number];
+			w: number;
+			wide: number;
+			title: string;
+			select: FlowSelection;
+		}[] = [];
+
+		for (const row of live) {
+			const c = countryOf(row.iso2);
+			if (!c) continue;
+			const own = width(row.weight);
+			const other = row.counter === null ? own : width(row.counter);
+			const name = c.names[app.locale] ?? c.names.en;
+			items.push({
+				key: row.key,
+				iso2: row.iso2,
+				anchor: c.anchor,
+				w: Math.min(own, other),
+				wide: Math.max(own, other),
+				title: row.title(name),
+				select: { ...row.select, countryName: name }
+			});
+		}
+		return items;
+	});
+
+	const trade = $derived.by(() => {
+		if (!tradeItems.length) return [];
 		const path = pathFor(globe.projection);
+		const tnVisible = globe.visible(TUNISIA[0], TUNISIA[1]);
 
 		const out: {
 			key: string;
@@ -743,52 +773,21 @@
 			select: FlowSelection;
 		}[] = [];
 
-		for (const row of live) {
-			const c = countryOf(row.iso2);
-			if (!c) continue;
-			if (!globe.visible(TUNISIA[0], TUNISIA[1]) && !globe.visible(c.anchor[0], c.anchor[1])) continue;
-
+		for (const item of tradeItems) {
+			if (!tnVisible && !globe.visible(item.anchor[0], item.anchor[1])) continue;
 			const d = path({
 				type: 'LineString',
-				coordinates: [[TUNISIA[0], TUNISIA[1]], c.anchor]
+				coordinates: [[TUNISIA[0], TUNISIA[1]], item.anchor]
 			});
 			if (!d) continue;
-
-			/*
-			 * Two widths, not an average.
-			 *
-			 * The wider account is drawn behind and the narrower over it, so what the
-			 * reader sees around the solid line is exactly the size of the disagreement
-			 * between the two countries' statistical offices. Where they agree there is
-			 * no halo at all. This is the one thing on the globe that is a picture of
-			 * uncertainty rather than of a quantity, and it is here because averaging
-			 * the two — which is what every other trade map does — would destroy the
-			 * only evidence that anybody disagrees.
-			 */
-			const own = width(row.weight);
-			const other = row.counter === null ? own : width(row.counter);
-
-			const name = c.names[app.locale] ?? c.names.en;
 			out.push({
-				/*
-				 * `row.key`, never `row.iso2`. A lending body is drawn at its seat, so the
-				 * World Bank and the United States both carry `iso2: 'US'` — keying the
-				 * each block on the country made two arcs claim one key, and Svelte threw
-				 * `each_key_duplicate` and rolled the whole render back. The visible
-				 * symptom was that the Trade/Debt switch simply did nothing: the state
-				 * updated, the re-render aborted, and nothing in the console said so
-				 * unless you were listening for a page error.
-				 */
-				key: row.key,
-				iso2: row.iso2,
+				key: item.key,
+				iso2: item.iso2,
 				d,
-				w: Math.min(own, other),
-				wide: Math.max(own, other),
-				title: row.title(name),
-				// The name is only known here, after the country has been resolved and
-				// localised. Building the selection without it left the card's heading
-				// blank and its Agora link reading `label=undefined`.
-				select: { ...row.select, countryName: name }
+				w: item.w,
+				wide: item.wide,
+				title: item.title,
+				select: item.select
 			});
 		}
 		return out;
@@ -832,11 +831,12 @@
 	 * it runs to Belgium, where the Union sits.
 	 */
 	function agreementPlacement(ag: (typeof ds.agreements)[number], party: string) {
-		let c = /^[A-Z]{2}$/.test(party) ? countryOf(party) : null;
+		const isIso = /^[A-Z]{2}$/.test(party);
+		let c = isIso ? countryOf(party) : null;
 		let label: string | null = null;
 
 		if (!c) {
-			const inst = ds.institutions.find((i) => i.id === party);
+			const inst = institutionById.get(party);
 			const seat = (inst as { seat?: string } | undefined)?.seat;
 			if (!inst || !seat) return null; // unseated body: a known gap, not an error
 			c = countryOf(seat);
@@ -850,49 +850,31 @@
 			select: {
 				kind: 'agreement',
 				agreementId: ag.id,
-				/*
-				 * The record to file a thread against. For a body that is the body
-				 * itself; for a state it is that country's institution record, where
-				 * one exists. Never the host country of a seat: a discussion about
-				 * the EU Association Agreement addressed to Belgium is nonsense.
-				 */
-				targetId: /^[A-Z]{2}$/.test(party)
-					? (ds.institutions.find((i) => (i as { iso2?: string }).iso2 === party)?.id ?? null)
-					: party,
+				targetId: isIso ? (instByIso.get(party) ?? null) : party,
 				partyName: label ?? c.names[app.locale] ?? c.names.en
 			} as FlowSelection
 		};
 	}
 
-	const arcs = $derived.by(() => {
-		const path = pathFor(globe.projection);
-		const out: { key: string; id: string; kind: string; d: string; title: string; select: FlowSelection }[] = [];
-
+	const agreementItems = $derived.by(() => {
+		const items: {
+			key: string;
+			id: string;
+			kind: string;
+			anchor: [number, number];
+			title: string;
+			select: FlowSelection;
+		}[] = [];
 		for (const ag of ds.agreements ?? []) {
 			for (const party of ag.parties) {
 				const placed = agreementPlacement(ag, party);
 				if (!placed) continue;
 				const { c } = placed;
-
-				if (!globe.visible(TUNISIA[0], TUNISIA[1]) && !globe.visible(c.anchor[0], c.anchor[1])) {
-					continue;
-				}
-
-				const d = path({
-					type: 'LineString',
-					coordinates: [[TUNISIA[0], TUNISIA[1]], c.anchor]
-				});
-				if (!d) continue;
-
-				out.push({
+				items.push({
 					key: `${ag.id}:${party}`,
 					id: ag.id,
 					kind: ag.kind,
-					d,
-					// The arc is labelled with the body's name, never the host country's.
-					// An arc to Brussels marked "Belgium" would assert a bilateral treaty
-					// that does not exist. nameOf detects the `title_*` convention itself;
-					// agreements have no `name_*`.
+					anchor: c.anchor,
 					title: tf('world.arc.agreement', {
 						agreement: nameOf(ag),
 						party: placed.label ?? c.names[app.locale] ?? c.names.en
@@ -900,6 +882,30 @@
 					select: placed.select
 				});
 			}
+		}
+		return items;
+	});
+
+	const arcs = $derived.by(() => {
+		const path = pathFor(globe.projection);
+		const tnVisible = globe.visible(TUNISIA[0], TUNISIA[1]);
+		const out: { key: string; id: string; kind: string; d: string; title: string; select: FlowSelection }[] = [];
+
+		for (const item of agreementItems) {
+			if (!tnVisible && !globe.visible(item.anchor[0], item.anchor[1])) continue;
+			const d = path({
+				type: 'LineString',
+				coordinates: [[TUNISIA[0], TUNISIA[1]], item.anchor]
+			});
+			if (!d) continue;
+			out.push({
+				key: item.key,
+				id: item.id,
+				kind: item.kind,
+				d,
+				title: item.title,
+				select: item.select
+			});
 		}
 		return out;
 	});
@@ -986,28 +992,30 @@
 	});
 
 	/** Those currently on the near face, projected, with how head-on they are. */
-	const visibleCountries = $derived.by(() =>
-		places
+	const visibleCountries = $derived.by(() => {
+		const proj = globe.projection;
+		return places
 			.filter((c) => globe.visible(c.lon, c.lat))
 			.map((c) => {
-				const p = globe.projection([c.lon, c.lat])!;
+				const p = proj([c.lon, c.lat])!;
 				return { ...c, sx: p[0], sy: p[1], facing: globe.facing(c.lon, c.lat) };
 			})
-			.filter((c) => Number.isFinite(c.sx) && Number.isFinite(c.sy))
-	);
+			.filter((c) => Number.isFinite(c.sx) && Number.isFinite(c.sy));
+	});
 
 	/** Sourced point-features (spec §8/§13): rendered on the globe once authored. */
-	const visibleAssets = $derived.by(() =>
-		(ds.places ?? [])
+	const visibleAssets = $derived.by(() => {
+		const proj = globe.projection;
+		return (ds.places ?? [])
 			.filter((p) => p.coordinates && globe.visible(p.coordinates[0], p.coordinates[1]))
 			.map((p) => {
-				const proj = globe.projection(p.coordinates!);
-				return proj
-					? { ...p, sx: proj[0], sy: proj[1], facing: globe.facing(p.coordinates![0], p.coordinates![1]) }
+				const xy = proj(p.coordinates!);
+				return xy
+					? { ...p, sx: xy[0], sy: xy[1], facing: globe.facing(p.coordinates![0], p.coordinates![1]) }
 					: null;
 			})
-			.filter((p): p is NonNullable<typeof p> => !!p && Number.isFinite(p.sx) && Number.isFinite(p.sy))
-	);
+			.filter((p): p is NonNullable<typeof p> => !!p && Number.isFinite(p.sx) && Number.isFinite(p.sy));
+	});
 
 	/**
 	 * Which country names get drawn.
@@ -1193,10 +1201,9 @@
 
 		// Tunisia, filled in the accent. This is the atlas's subject; on a globe of
 		// 175 equally-grey countries it has to be findable without reading a label.
-		const tn = countries.features.find((f) => String(f.id) === '788');
-		if (tn) {
+		if (tunisiaFeature) {
 			ctx.beginPath();
-			path(tn);
+			path(tunisiaFeature);
 			ctx.fillStyle = accent;
 			// The world topology is coarse; at country scale the governorates,
 			// which are not, take over the fill entirely.

@@ -400,7 +400,7 @@ if (!existsSync(BUILD)) {
 // The per-route measurement behind each ungated entry is in the release handoff notes, post-launch
 // list. The day a page gains a line, the checks below fail until its row says so and names the faces.
 const FONT_ROUTES: Record<string, { gated: boolean; preload: string[] }> = {
-	chronicle: { gated: true, preload: ['ibm-plex-sans-arabic-w400-arabic.woff2', 'newsreader-w400-italic-latin.woff2'] },
+	chronicle: { gated: true, preload: ['ibm-plex-sans-arabic-w400-arabic.woff2', 'libron/Libron-Italic-latin.woff2'] },
 	atlas: { gated: false, preload: [] },
 	network: { gated: false, preload: [] },
 	now: { gated: false, preload: [] },

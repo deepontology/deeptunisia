@@ -24,6 +24,9 @@
  */
 
 let ctx: CanvasRenderingContext2D | null | undefined;
+let lastFont = '';
+const widthCache = new Map<string, number>();
+const MAX_CACHE = 10_000;
 
 function context(): CanvasRenderingContext2D | null {
 	if (ctx !== undefined) return ctx;
@@ -32,6 +35,13 @@ function context(): CanvasRenderingContext2D | null {
 		return ctx;
 	}
 	ctx = document.createElement('canvas').getContext('2d');
+	// Drop any widths measured against fallback faces once web fonts finish loading.
+	const fonts = document.fonts;
+	if (fonts) {
+		const reset = () => widthCache.clear();
+		fonts.addEventListener?.('loadingdone', reset);
+		fonts.ready?.then(reset, () => {});
+	}
 	return ctx;
 }
 
@@ -60,8 +70,19 @@ export function textWidth(text: string, m: TextMetrics): number {
 	const c = context();
 	if (!c) return body.length * m.size * 0.72 + tracking;
 
-	c.font = `${m.weight ?? 400} ${m.size}px ${m.family ?? 'sans-serif'}`;
-	return c.measureText(body).width + tracking;
+	const font = `${m.weight ?? 400} ${m.size}px ${m.family ?? 'sans-serif'}`;
+	const key = `${font}\0${body}`;
+	let base = widthCache.get(key);
+	if (base === undefined) {
+		if (lastFont !== font) {
+			c.font = font;
+			lastFont = font;
+		}
+		base = c.measureText(body).width;
+		if (widthCache.size >= MAX_CACHE) widthCache.clear();
+		widthCache.set(key, base);
+	}
+	return base + tracking;
 }
 
 /** Does this text fit in `available` pixels, leaving `pad` px of breathing room? */
