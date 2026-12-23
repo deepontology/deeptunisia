@@ -45,13 +45,15 @@
 
 		enabled = true;
 
+		let lastTarget: HTMLElement | null = null;
 		const onMove = (e: PointerEvent) => {
 			visible = true;
 			dot.target = { x: e.clientX, y: e.clientY };
 			ring.target = { x: e.clientX, y: e.clientY };
 
 			const el = e.target as HTMLElement | null;
-			if (!el) return;
+			if (!el || el === lastTarget) return;
+			lastTarget = el;
 
 			// Explicit opt-in wins, so views can label their own affordances.
 			const labelled = el.closest<HTMLElement>('[data-cursor]');
@@ -73,7 +75,10 @@
 			}
 		};
 
-		const onLeave = () => (visible = false);
+		const onLeave = () => {
+			visible = false;
+			lastTarget = null;
+		};
 		const onDown = () => (pressed = true);
 		const onUp = () => (pressed = false);
 

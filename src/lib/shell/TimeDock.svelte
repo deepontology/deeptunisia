@@ -108,7 +108,7 @@
 	 * however narrow, because that is the one the reader is standing in.
 	 */
 	/** Must match the `.era-name` rule below, or the fit test lies about the render. */
-	const ERA_NAME_TYPE = { size: 9.5, family: 'JetBrains Mono, monospace', tracking: 0.04 };
+	const ERA_NAME_TYPE = { size: 9.5, family: 'OpenMono, monospace', tracking: 0.04 };
 
 	const bands = $derived(
 		ds.eras.map((era) => {

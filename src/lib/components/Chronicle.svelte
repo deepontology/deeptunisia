@@ -97,7 +97,7 @@
 	/** Must match the `.era-label` rule below, or the fit test lies about the render. */
 	const ERA_LABEL_TYPE = {
 		size: 9,
-		family: 'JetBrains Mono, monospace',
+		family: 'OpenMono, monospace',
 		tracking: 0.1,
 		uppercase: true
 	};
@@ -124,7 +124,7 @@
 	 */
 	const EV_LABEL_TYPE = {
 		size: 10,
-		family: 'JetBrains Mono, monospace'
+		family: 'OpenMono, monospace'
 	};
 
 	/**

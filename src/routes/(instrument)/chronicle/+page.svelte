@@ -15,7 +15,7 @@
 	     tenure blocks does not bound a late face: most of the blocks are on screen at once. See
 	     static/fonts/fonts.css. -->
 	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-arabic-w400-arabic.woff2" crossorigin="anonymous" />
-	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/newsreader-w400-italic-latin.woff2" crossorigin="anonymous" />
+	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/libron/Libron-Italic-latin.woff2" crossorigin="anonymous" />
 	<meta
 		name="description"
 		content="Every senior political, military, security and economic post in Tunisia from 1956 to 2026, drawn to scale on one timeline."

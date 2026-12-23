@@ -90,6 +90,33 @@
 /prose-en.json
   Cache-Control: public, max-age=3600
 
+/prose-fr.json
+  Cache-Control: public, max-age=3600
+
+/prose-ar.json
+  Cache-Control: public, max-age=3600
+
+/search-index.json
+  Cache-Control: public, max-age=3600
+
+/timelines.json
+  Cache-Control: public, max-age=3600
+
+/sensitivity.json
+  Cache-Control: public, max-age=3600
+
+/tn-adm.geojson
+  Cache-Control: public, max-age=86400
+
+/world-topo.json
+  Cache-Control: public, max-age=86400
+
+/med-50m.json
+  Cache-Control: public, max-age=86400
+
+/research/media/*
+  Cache-Control: public, max-age=86400
+
 # The published exports are meant to be taken and reused — that is the whole
 # claim of /data — so these carry CORS deliberately. Nothing else does.
 /positions.csv

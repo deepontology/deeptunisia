@@ -126,28 +126,32 @@ class AppState {
 
 export const app = new AppState();
 
-/** Drives the play/pause animation of the time scrubber. */
+/** Drives the play/pause animation of the time scrubber only while playing. */
 export function startPlayback() {
 	if (typeof window === 'undefined') return () => {};
-	let raf = 0;
-	let last = performance.now();
+	return $effect.root(() => {
+		$effect(() => {
+			if (!app.playing) return;
+			let raf = 0;
+			let last = performance.now();
 
-	const tick = (now: number) => {
-		const dt = now - last;
-		last = now;
-		if (app.playing) {
-			// Roughly two years of history per second at 1x.
-			const advance = (dt / 1000) * 2 * app.playSpeed * 365.2425 * 86_400_000;
-			const next = app.t + advance;
-			if (next >= CUTOFF) {
-				app.setDate(CUTOFF);
-				app.playing = false;
-			} else {
+			const tick = (now: number) => {
+				const dt = now - last;
+				last = now;
+				if (!app.playing) return;
+				// Roughly two years of history per second at 1x.
+				const advance = (dt / 1000) * 2 * app.playSpeed * 365.2425 * 86_400_000;
+				const next = app.t + advance;
+				if (next >= CUTOFF) {
+					app.setDate(CUTOFF);
+					app.playing = false;
+					return;
+				}
 				app.setDate(next);
-			}
-		}
-		raf = requestAnimationFrame(tick);
-	};
-	raf = requestAnimationFrame(tick);
-	return () => cancelAnimationFrame(raf);
+				raf = requestAnimationFrame(tick);
+			};
+			raf = requestAnimationFrame(tick);
+			return () => cancelAnimationFrame(raf);
+		});
+	});
 }
