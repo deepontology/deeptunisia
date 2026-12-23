@@ -41,6 +41,9 @@ const MB = 1024 * 1024;
  * Raised again 2026-12-21 for the 21 December sweep: 86 sources and 6 events
  * took the fetched source excerpts to 1.051 MB (1,101,760 bytes). Cap raised
  * to 1.15 MB on purpose, in the same change.
+ * Raised again 2026-12-22 for the 22 December sweep: 36 sources and 3 events
+ * took the static tree to 43.1 MB. Cap raised to 44 MB on purpose, in the
+ * same change.
  */
 const CAPS = {
 	'dataset (published)': 18,
@@ -49,7 +52,7 @@ const CAPS = {
 	'record text (fetched)': 2.4,
 	'dataset (generated)': 13,
 	'search index': 1.05,
-	'static tree': 43
+	'static tree': 44
 };
 
 const PATHS = {
