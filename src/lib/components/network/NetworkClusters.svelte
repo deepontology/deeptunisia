@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
+	import { prefersReducedMotion } from 'svelte/motion';
 	import { app } from '$lib/state.svelte';
 	import { t, tf, layerLabel, relLabel } from '$lib/t.svelte';
 	import { entityName } from '$lib/names.svelte';
@@ -19,6 +20,7 @@
 	import NavControls from '$lib/viz/NavControls.svelte';
 	import BasisLine, { basisLineText } from '$lib/ui/BasisLine.svelte';
 	import Chip from '$lib/ui/Chip.svelte';
+	import ClusterNodeCard from './ClusterNodeCard.svelte';
 	import { ELSEWHERE, type Scene, type Tie, type Unit } from '$lib/network/scene';
 	import {
 		clustersAt,
@@ -29,6 +31,11 @@
 		type ClusterLevel,
 		type ClusterMacro
 	} from '$lib/network/clusters';
+	import {
+		buildClusterCardIndex,
+		solveCardFrames,
+		type CardTargetFrame
+	} from '$lib/network/cluster-cards';
 
 	/**
 	 * Ground-up Continuous UI view for the Network page.
@@ -54,10 +61,11 @@
 		onpicktie: (e: Tie) => void;
 	} = $props();
 
-	const LEVELS: ClusterLevel[] = ['macro', 'groups', 'institutions', 'people'];
+	const LEVELS: ClusterLevel[] = ['macro', 'groups', 'institutions', 'people', 'dossier'];
 
 	const cl = $derived(clustersAt(scene, rtl));
-	const cam = new Camera({ world: { w: 2600, h: 2200 }, minScale: 0.07, maxScale: 10, padding: 24, overscroll: 0.45 });
+	const cardIndex = $derived(buildClusterCardIndex(scene, cl));
+	const cam = new Camera({ world: { w: 2600, h: 2200 }, minScale: 0.07, maxScale: 24, padding: 24, overscroll: 0.45 });
 
 	// Track world size and fit once measured.
 	let framed = false;
@@ -94,7 +102,7 @@
 	const safeK = $derived(Math.max(0.07, cam.k));
 	const macroLabelScale = $derived(Math.min(compact.current ? 5.6 : 7.0, Math.max(1, (compact.current ? 0.8 : 0.92) / safeK)));
 	const groupLabelScale = $derived(Math.min(2.6, Math.max(0.85, 0.86 / safeK)));
-	const instLabelScale = $derived(Math.min(1.5, Math.max(0.75, 0.92 / safeK)));
+	const instLabelScale = $derived(Math.min(1.12, Math.max(0.75, 0.9 / safeK)));
 	const edgePillScale = $derived(Math.min(7.0, Math.max(0.9, 0.86 / safeK)));
 
 	// --- Spatial breadcrumb (tracks viewport centre live) -----------------------
@@ -114,7 +122,7 @@
 		return hit;
 	});
 	const activeGroup = $derived.by((): ClusterGroup | null => {
-		if (!activeMacro || (w.level !== 'institutions' && w.level !== 'people')) return null;
+		if (!activeMacro || (w.level !== 'institutions' && w.level !== 'people' && w.level !== 'dossier')) return null;
 		let hit: ClusterGroup | null = null;
 		let best = Infinity;
 		for (const gk of activeMacro.groupKeys) {
@@ -136,7 +144,26 @@
 	let hoverGroup = $state<string | null>(null);
 	let hoverBundle = $state<string | null>(null);
 	let hoverTieId = $state<string | null>(null);
+	let pinnedCardId = $state<string | null>(null);
+	let localSelectId: string | null = null;
+	let leaveTimer: ReturnType<typeof setTimeout> | null = null;
 	let tipAt = $state<{ x: number; y: number } | null>(null);
+
+	function enterEntity(id: string, ev?: PointerEvent) {
+		if (leaveTimer) {
+			clearTimeout(leaveTimer);
+			leaveTimer = null;
+		}
+		app.hovered = id;
+		if (ev) tipAt = pointerAt(ev);
+	}
+	function leaveEntity(id: string) {
+		if (leaveTimer) clearTimeout(leaveTimer);
+		leaveTimer = setTimeout(() => {
+			if (app.hovered === id) app.hovered = null;
+			leaveTimer = null;
+		}, 45);
+	}
 
 	function pointerAt(e: PointerEvent | MouseEvent) {
 		const r = stageEl?.getBoundingClientRect();
@@ -150,7 +177,8 @@
 		if (lvl !== 'macro' && hoverMacro) hoverMacro = null;
 		if (lvl !== 'groups' && hoverGroup) hoverGroup = null;
 		if (lvl !== 'macro' && lvl !== 'groups' && hoverBundle) hoverBundle = null;
-		if (lvl !== 'institutions' && lvl !== 'people' && hoverTieId) hoverTieId = null;
+		if (lvl !== 'institutions' && lvl !== 'people' && lvl !== 'dossier' && hoverTieId) hoverTieId = null;
+		if ((lvl === 'macro' || lvl === 'groups') && pinnedCardId) pinnedCardId = null;
 	});
 
 	const tieById = $derived(new Map(scene.ties.map((e) => [e.id, e])));
@@ -162,7 +190,7 @@
 	const hotGroup = $derived(hoverGroup ? (cl.groupByKey.get(hoverGroup) ?? null) : null);
 	const hotTie = $derived(hoverTieId ? (tieById.get(hoverTieId) ?? null) : null);
 
-	const focus = $derived(app.selected ?? app.hovered);
+	const focus = $derived(pinnedCardId ?? app.selected ?? app.hovered);
 	const near = $derived.by(() => {
 		if (!focus) return null;
 		const s = new Set<string>([focus]);
@@ -282,7 +310,7 @@
 	}
 	function macroLabelPos(m: ClusterMacro): { x: number; y: number; tx: string; ty: string; origin: string } {
 		if (m.layer === 'political') {
-			return { x: m.x, y: m.y - m.r + 22, tx: '-50%', ty: '0', origin: 'top center' };
+			return { x: m.x, y: m.y - m.r + 34, tx: '-50%', ty: '0', origin: 'top center' };
 		}
 		if (m.layer === 'civil' || m.layer === 'economic') {
 			return { x: m.x, y: m.y + m.r + 14, tx: '-50%', ty: '0', origin: 'top center' };
@@ -359,7 +387,7 @@
 			}
 			tx = best.x;
 			ty = best.y;
-		} else if ((lvl === 'institutions' || lvl === 'people') && !activeGroup && cl.groups.length) {
+		} else if ((lvl === 'institutions' || lvl === 'people' || lvl === 'dossier') && !activeGroup && cl.groups.length) {
 			const pool = activeMacro ? activeMacro.groupKeys.map((k) => cl.groupByKey.get(k)!).filter(Boolean) : cl.groups;
 			let best = pool[0];
 			let bestD = Infinity;
@@ -372,6 +400,30 @@
 				ty = best.y;
 			}
 		}
+		if (lvl === 'dossier' && cl.pos.size) {
+			// Aim directly at a real entity dot (preferring a tied or active focal node) so the reader sees a full card immediately.
+			const preferred = pinnedCardId ?? app.selected ?? app.hovered;
+			if (preferred && cl.pos.has(preferred)) {
+				const pp = cl.pos.get(preferred)!;
+				tx = pp.x;
+				ty = pp.y;
+			} else {
+				let bestId: string | null = null;
+				let bestD = Infinity;
+				for (const [id, p] of cl.pos) {
+					const d = Math.hypot(c.x - p.x, c.y - p.y) - (tiesOf.has(id) ? 45 : 0);
+					if (d < bestD) {
+						bestD = d;
+						bestId = id;
+					}
+				}
+				if (bestId) {
+					const pp = cl.pos.get(bestId)!;
+					tx = pp.x;
+					ty = pp.y;
+				}
+			}
+		}
 		const targetK = Math.min(cam.maxScale, cam.fitScale * CLUSTER_TARGETS[lvl]);
 		cam.flyTo(tx, ty, targetK, 460, 'inout');
 	}
@@ -380,35 +432,222 @@
 		jumpLevel(LEVELS[(idx + 1) % LEVELS.length]);
 	}
 	function pickEntity(id: string) {
+		const p = cl.pos.get(id);
+		if (!p) return;
+		pinnedCardId = id;
+		const inst = cl.instById.get(id);
+		const targetK = inst
+			? Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * 11.5))
+			: Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * 12.2));
+		cam.flyTo(p.x, p.y, targetK, 500, 'inout');
+	}
+	function jumpToEntity(peerId: string) {
+		const p = cl.pos.get(peerId);
+		if (!p) {
+			openRecord(peerId);
+			return;
+		}
+		pinnedCardId = peerId;
+		if (app.selected) {
+			localSelectId = peerId;
+			app.select(peerId);
+		}
+		const targetK = Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * 12.5));
+		cam.flyTo(p.x, p.y, targetK, 520, 'inout');
+	}
+	function openRecord(id: string) {
+		localSelectId = id;
 		app.select(id);
 		const p = cl.pos.get(id);
 		if (!p) return;
 		const inst = cl.instById.get(id);
 		if (inst) {
-			flyToCircle(inst.x, inst.y, Math.max(inst.r, 34), 0.36, 4.6, 8.2);
+			flyToCircle(inst.x, inst.y, Math.max(inst.r, 34), 0.36, 4.6, 12.5);
 		} else {
-			cam.flyTo(p.x, p.y, Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * CLUSTER_TARGETS.people)), 500, 'inout');
+			cam.flyTo(p.x, p.y, Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * 12.5)), 500, 'inout');
 		}
+	}
+	function closeCard() {
+		pinnedCardId = null;
 	}
 	function onBgClick(e: MouseEvent) {
 		const el = e.target as Element | null;
-		if (el?.closest('.node, .hit, .cl-crumb, .cl-nav, .viewnav')) return;
+		if (el?.closest('.node, .hit, .cn-card, .cl-crumb, .cl-nav, .viewnav')) return;
 		hoverBundle = null;
 		hoverTieId = null;
+		pinnedCardId = null;
 		app.hovered = null;
 		if (app.selected) app.selected = null;
 	}
+	function onStageKey(e: KeyboardEvent) {
+		if (e.key === 'Escape') {
+			pinnedCardId = null;
+			if (app.selected) app.selected = null;
+			app.hovered = null;
+		}
+	}
 
-	// Fly to external selections (search, deep link, card jump).
+	// Fly to external selections only (search, deep link, card jump).
+	// `localSelectId` prevents cancelling the flight already issued by `pickEntity`/`openRecord`/`jumpToEntity`.
 	$effect(() => {
 		const id = app.selected;
 		if (!id) return;
+		if (id === localSelectId) {
+			localSelectId = null;
+			return;
+		}
 		untrack(() => {
 			const p = cl.pos.get(id);
 			if (!p) return;
-			const targetK = Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * (cl.instById.has(id) ? 4.8 : CLUSTER_TARGETS.people)));
+			pinnedCardId = id;
+			const targetK = Math.max(cam.k, Math.min(cam.maxScale, cam.fitScale * (cl.instById.has(id) ? 10.5 : 12.2)));
 			cam.flyTo(p.x, p.y, targetK, 540, 'out');
 		});
+	});
+
+	// --- Progressive dot-to-card solver & demand-driven morph spring -----------
+
+	const cardSolve = $derived(
+		solveCardFrames({
+			cl,
+			index: cardIndex,
+			camX: cam.x,
+			camY: cam.y,
+			camK: cam.k,
+			fitScale: cam.fitScale,
+			vw: cam.vw,
+			vh: cam.vh,
+			z,
+			pinnedId: pinnedCardId,
+			hoverId: w.level === 'institutions' || w.level === 'people' || w.level === 'dossier' ? app.hovered : null,
+			selectedId: app.selected,
+			maxCards: 24
+		})
+	);
+	const mountedCardIds = $derived(new Set(cardSolve.frames.map((f) => f.id)));
+
+	interface MorphState {
+		w: number;
+		h: number;
+		partDx: number;
+		partDy: number;
+	}
+	interface RenderedCard extends CardTargetFrame {
+		rw: number;
+		rh: number;
+		rsx: number;
+		rsy: number;
+	}
+
+	let morphMap = new Map<string, MorphState>();
+	let morphRaf = 0;
+	let morphLast = 0;
+	let renderedCards = $state.raw<RenderedCard[]>([]);
+
+	function projectCards(frames: CardTargetFrame[], snap: boolean): boolean {
+		const liveIds = new Set(frames.map((f) => f.id));
+		for (const id of [...morphMap.keys()]) {
+			if (!liveIds.has(id)) morphMap.delete(id);
+		}
+		let moving = false;
+		const out: RenderedCard[] = [];
+		for (const f of frames) {
+			let ms = morphMap.get(f.id);
+			if (!ms) {
+				ms = snap
+					? { w: f.w, h: f.h, partDx: f.partDx, partDy: f.partDy }
+					: { w: Math.min(28, f.w), h: Math.min(20, f.h), partDx: 0, partDy: 0 };
+				morphMap.set(f.id, ms);
+			}
+			if (snap) {
+				ms.w = f.w;
+				ms.h = f.h;
+				ms.partDx = f.partDx;
+				ms.partDy = f.partDy;
+			} else if (
+				Math.abs(f.w - ms.w) > 0.35 ||
+				Math.abs(f.h - ms.h) > 0.35 ||
+				Math.abs(f.partDx - ms.partDx) > 0.35 ||
+				Math.abs(f.partDy - ms.partDy) > 0.35
+			) {
+				moving = true;
+			}
+			out.push({
+				...f,
+				rw: ms.w,
+				rh: ms.h,
+				rsx: f.focal ? f.sx : f.anchorX + ms.partDx,
+				rsy: f.focal ? f.sy : f.anchorY + ms.partDy
+			});
+		}
+		renderedCards = out;
+		return moving;
+	}
+
+	$effect(() => {
+		const frames = cardSolve.frames;
+		const snap = prefersReducedMotion.current;
+		const moving = untrack(() => projectCards(frames, snap));
+		if (moving && !snap && !morphRaf) {
+			morphLast = performance.now();
+			const step = (now: number) => {
+				const dt = Math.min(0.05, Math.max(0.008, (now - morphLast) / 1000));
+				morphLast = now;
+				const k = 1 - Math.exp(-18 * dt);
+				const targets = cardSolve.frames;
+				let still = false;
+				const out: RenderedCard[] = [];
+				for (const f of targets) {
+					let ms = morphMap.get(f.id);
+					if (!ms) {
+						ms = { w: Math.min(28, f.w), h: Math.min(20, f.h), partDx: 0, partDy: 0 };
+						morphMap.set(f.id, ms);
+					}
+					ms.w += (f.w - ms.w) * k;
+					ms.h += (f.h - ms.h) * k;
+					ms.partDx += (f.partDx - ms.partDx) * k;
+					ms.partDy += (f.partDy - ms.partDy) * k;
+					if (
+						Math.abs(f.w - ms.w) > 0.35 ||
+						Math.abs(f.h - ms.h) > 0.35 ||
+						Math.abs(f.partDx - ms.partDx) > 0.35 ||
+						Math.abs(f.partDy - ms.partDy) > 0.35
+					) {
+						still = true;
+					} else {
+						ms.w = f.w;
+						ms.h = f.h;
+						ms.partDx = f.partDx;
+						ms.partDy = f.partDy;
+					}
+					out.push({
+						...f,
+						rw: ms.w,
+						rh: ms.h,
+						rsx: f.focal ? f.sx : f.anchorX + ms.partDx,
+						rsy: f.focal ? f.sy : f.anchorY + ms.partDy
+					});
+				}
+				renderedCards = out;
+				if (still) {
+					morphRaf = requestAnimationFrame(step);
+				} else {
+					morphRaf = 0;
+				}
+			};
+			morphRaf = requestAnimationFrame(step);
+		}
+		return () => {
+			if (morphRaf && !cardSolve.frames.length) {
+				cancelAnimationFrame(morphRaf);
+				morphRaf = 0;
+			}
+		};
+	});
+
+	$effect(() => () => {
+		if (morphRaf) cancelAnimationFrame(morphRaf);
+		if (leaveTimer) clearTimeout(leaveTimer);
 	});
 </script>
 
@@ -422,6 +661,7 @@
 	class:tier-groups={w.level === 'groups'}
 	class:tier-inst={w.level === 'institutions'}
 	class:tier-people={w.level === 'people'}
+	class:tier-dossier={w.level === 'dossier'}
 	style:--cw-macro={w.macro}
 	style:--cw-macro-ring={w.macroRing}
 	style:--cw-group={w.group}
@@ -445,6 +685,7 @@
 	aria-label="{t('network.view.clusters')} — {t('view.hint')}"
 	data-cursor="grab"
 	onclick={onBgClick}
+	onkeydown={onStageKey}
 	oncontextmenu={(e) => e.preventDefault()}
 >
 	<!-- Base SVG: nested chambers, spokes, chamber donuts, bundled chords and raw ties. -->
@@ -652,9 +893,10 @@
 					class:chamber={!!inst.chamber}
 					class:chip={inst.kind === 'chip' || inst.kind === 'register'}
 					class:dim={entityDim(inst.id)}
-					class:focus={app.selected === inst.id}
+					class:focus={app.selected === inst.id || pinnedCardId === inst.id}
 					class:hot={app.hovered === inst.id}
-					tabindex={w.level === 'institutions' || w.level === 'people' ? 0 : -1}
+					class:carded={mountedCardIds.has(inst.id)}
+					tabindex={w.level === 'institutions' || w.level === 'people' || w.level === 'dossier' ? 0 : -1}
 					style:transform="translate({inst.x}px, {inst.y}px) translate(-50%, -50%)"
 					style:width="{inst.coreR * 2}px"
 					style:height="{inst.coreR * 2}px"
@@ -662,13 +904,11 @@
 					aria-label="{entityName(inst.id)} — {layerLabel(inst.layer)}"
 					onpointerenter={(ev) => {
 						if (ev.pointerType === 'touch') return;
-						app.hovered = inst.id;
-						tipAt = pointerAt(ev);
+						enterEntity(inst.id, ev);
 					}}
-					onpointerleave={() => {
-						if (app.hovered === inst.id) app.hovered = null;
-					}}
+					onpointerleave={() => leaveEntity(inst.id)}
 					onclick={() => pickEntity(inst.id)}
+					ondblclick={() => openRecord(inst.id)}
 				></button>
 			{/each}
 		</div>
@@ -682,22 +922,21 @@
 					class:named={tiesOf.has(p.id)}
 					class:lit={!!near?.has(p.id)}
 					class:dim={entityDim(p.id)}
-					class:focus={app.selected === p.id}
+					class:focus={app.selected === p.id || pinnedCardId === p.id}
 					class:hot={app.hovered === p.id}
-					tabindex={w.level === 'people' || (w.level === 'institutions' && tiesOf.has(p.id)) ? 0 : -1}
+					class:carded={mountedCardIds.has(p.id)}
+					tabindex={w.level === 'people' || w.level === 'dossier' || (w.level === 'institutions' && tiesOf.has(p.id)) ? 0 : -1}
 					style:transform="translate({p.x}px, {p.y}px) translate(-50%, -50%)"
 					style:--r="{p.r}px"
 					style:--c={LAYER_COLOR[p.layer]}
 					aria-label="{entityName(p.id)}{p.basis ? ', ' + basisLineText({ basis: p.basis }) : ''}"
 					onpointerenter={(ev) => {
 						if (ev.pointerType === 'touch') return;
-						app.hovered = p.id;
-						tipAt = pointerAt(ev);
+						enterEntity(p.id, ev);
 					}}
-					onpointerleave={() => {
-						if (app.hovered === p.id) app.hovered = null;
-					}}
+					onpointerleave={() => leaveEntity(p.id)}
 					onclick={() => pickEntity(p.id)}
+					ondblclick={() => openRecord(p.id)}
 				>
 					<span class="nm" style:transform="translateY(-50%) scale(var(--cl-inst-s))">{entityName(p.id)}</span>
 				</button>
@@ -711,6 +950,7 @@
 					class="node cl-inst-lbl"
 					class:dim={entityDim(inst.id)}
 					class:hot={app.hovered === inst.id}
+					class:carded={mountedCardIds.has(inst.id)}
 					tabindex="-1"
 					style:transform="translate({inst.x}px, {inst.peopleCount > 0 ? inst.y + inst.r + 3 : inst.y + inst.coreR + 5}px) translate(-50%, 0) scale(var(--cl-inst-s))"
 					style:--c={LAYER_COLOR[inst.layer]}
@@ -879,6 +1119,33 @@
 		</g>
 	</svg>
 
+	<!-- Screen-space morphing dot-to-card overlay (outside scale(cam.k), capped <= 24 cards) -->
+	{#if renderedCards.length}
+		<div class="cl-cards">
+			{#each renderedCards as rf (rf.id)}
+				<ClusterNodeCard
+					card={rf.card}
+					w={rf.rw}
+					h={rf.rh}
+					sx={rf.rsx}
+					sy={rf.rsy}
+					tier={rf.tier}
+					focal={rf.focal}
+					pinned={rf.pinned}
+					selected={app.selected === rf.id}
+					{rtl}
+					onhover={(id) => enterEntity(id)}
+					onleave={(id) => leaveEntity(id)}
+					onpin={(id) => pickEntity(id)}
+					onjump={(peerId) => jumpToEntity(peerId)}
+					oninspecttie={(tie) => onpicktie(tie)}
+					onopenrecord={(id) => openRecord(id)}
+					onclose={() => closeCard()}
+				/>
+			{/each}
+		</div>
+	{/if}
+
 	<!-- Honest empty state when every layer is turned off -->
 	{#if !cl.macros.length}
 		<div class="cl-empty" role="status">
@@ -943,11 +1210,12 @@
 				</div>
 			</div>
 		{/if}
-		{#if app.selected}
+		{#if app.selected || pinnedCardId}
 			<button
 				class="clear-focus mono"
 				data-no-pan
 				onclick={() => {
+					pinnedCardId = null;
 					app.selected = null;
 					app.hovered = null;
 				}}
@@ -1030,7 +1298,7 @@
 			</span>
 			<span class="tip-cta">{t('network.cl.enter')}</span>
 		</div>
-	{:else if app.hovered && !app.selected && (w.level === 'institutions' || w.level === 'people') && tipAt}
+	{:else if app.hovered && !app.selected && !mountedCardIds.has(app.hovered) && (w.level === 'institutions' || w.level === 'people' || w.level === 'dossier') && tipAt}
 		<div class="cl-tip" style:left="{Math.min(tipAt.x + 14, cam.vw - 260)}px" style:top="{Math.min(tipAt.y + 16, cam.vh - 80)}px" aria-hidden="true">
 			<strong>{entityName(app.hovered)}</strong>
 			{#if tiesOf.get(app.hovered)}
@@ -1193,7 +1461,8 @@
 	.tier-macro .cl-macro-hits .hit,
 	.tier-groups .cl-group-hits .hit,
 	.tier-inst .cl-tie-hits .hit,
-	.tier-people .cl-tie-hits .hit {
+	.tier-people .cl-tie-hits .hit,
+	.tier-dossier .cl-tie-hits .hit {
 		pointer-events: stroke;
 	}
 
@@ -1260,11 +1529,19 @@
 	.tier-inst .cl-inst-lbl,
 	.tier-people .cl-inst,
 	.tier-people .cl-inst-lbl,
-	.tier-people .cl-person {
+	.tier-people .cl-person,
+	.tier-dossier .cl-inst,
+	.tier-dossier .cl-inst-lbl,
+	.tier-dossier .cl-person {
 		pointer-events: auto;
 	}
 	.tier-inst .cl-person.named {
 		pointer-events: auto;
+	}
+	.node.carded,
+	.node.carded .nm {
+		opacity: 0 !important;
+		pointer-events: none !important;
 	}
 
 	/* Level 0 macro chambers */
@@ -1328,9 +1605,9 @@
 		min-height: 24px;
 		padding: var(--s-1) var(--s-4);
 		border-radius: var(--r-full);
-		background: color-mix(in oklch, var(--surface-overlay) 95%, var(--c));
-		border: 1px solid color-mix(in oklch, var(--c) 52%, var(--border-default));
-		box-shadow: var(--elev-1);
+		background: var(--surface-overlay);
+		border: 1px solid color-mix(in oklch, var(--c) 56%, var(--border-default));
+		box-shadow: 0 0 0 2px var(--surface-base), var(--elev-1);
 		white-space: normal;
 		text-align: center;
 		line-height: 1.15;
@@ -1402,10 +1679,10 @@
 		flex-direction: column;
 		align-items: center;
 		gap: var(--s-1);
-		max-width: 96px;
+		max-width: 84px;
 		padding: var(--s-1) var(--s-2);
 		border-radius: var(--r-sm);
-		background: color-mix(in oklch, var(--surface-base) 92%, transparent);
+		background: var(--surface-base);
 		opacity: var(--cw-inst-label);
 		white-space: normal;
 		text-align: center;
@@ -1474,13 +1751,18 @@
 	.cl-person .nm {
 		position: absolute;
 		top: 50%;
+		max-width: 112px;
+		overflow: hidden;
+		text-overflow: ellipsis;
 		white-space: nowrap;
 		font-size: var(--t-xs);
-		line-height: 1;
+		line-height: 1.15;
+		padding: 1px var(--s-2);
+		border-radius: var(--r-sm);
+		background: color-mix(in oklch, var(--surface-base) 90%, transparent);
 		color: var(--text-primary);
 		pointer-events: none;
 		opacity: 0;
-		text-shadow: 0 0 3px var(--surface-base), 0 0 2px var(--surface-base), 0 0 1px var(--surface-base);
 	}
 	/* Show names at rest only for tied people; hover/focus always reveals any person. */
 	.cl-person.named .nm {
@@ -1535,6 +1817,14 @@
 	}
 
 	/* --- Screen-space overlays ---------------------------------------------- */
+
+	.cl-cards {
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		z-index: 3;
+		overflow: hidden;
+	}
 
 	.cl-crumb {
 		position: absolute;
@@ -1732,6 +2022,23 @@
 	}
 
 	@media (max-width: 900px) {
+		.cl-crumb {
+			max-width: calc(100% - 88px);
+			overflow-x: auto;
+			scrollbar-width: none;
+		}
+		.cl-crumb::-webkit-scrollbar {
+			display: none;
+		}
+		.crumb-btn {
+			flex: none;
+		}
+		.cl-depth-chip {
+			position: fixed;
+			bottom: calc(var(--dock-h) + var(--safe-b) + var(--s-4));
+			inset-inline-end: var(--s-4);
+			z-index: 5;
+		}
 		.crumb-btn,
 		.cl-depth-chip,
 		.clear-focus {

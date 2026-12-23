@@ -1049,7 +1049,18 @@
 					</summary>
 					<div class="legend-pop">
 						<div class="lsec">{t('network.legend.reading')}</div>
-						{#if dots}
+						{#if view === 'clusters'}
+							<div class="lgrid">
+								<span class="lrow"><i class="lg-ring"></i>{t('network.legend.clusters.macro')}</span>
+								<span class="lrow"><i class="lg-box"></i>{t('network.legend.clusters.card')}</span>
+								<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
+								<span class="lrow"><i class="lg-ring"></i>{t('network.legend.dots.ring')}</span>
+								<span class="lrow">
+									<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--bridge)" stroke-width="1.6" stroke-dasharray="5 3" /></svg>
+									{t('network.legend.clusters.bundle')}
+								</span>
+							</div>
+						{:else if dots}
 							<div class="lgrid">
 								<span class="lrow"><i class="lg-sq"></i>{t('network.legend.box')}</span>
 								<span class="lrow"><i class="lg-dot"></i>{t('network.legend.dots.person')}</span>

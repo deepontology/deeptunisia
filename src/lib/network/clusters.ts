@@ -39,7 +39,7 @@ import type { ChamberInfo, Scene, Tie } from './scene';
 
 // --- Zoom continuum (normalised to fitScale: z = k / fitScale) ----------------
 
-export type ClusterLevel = 'macro' | 'groups' | 'institutions' | 'people';
+export type ClusterLevel = 'macro' | 'groups' | 'institutions' | 'people' | 'dossier';
 
 export interface ClusterWeights {
 	/** Macro apparatus title/count pill and bridge arcs. */
@@ -81,8 +81,28 @@ export const CLUSTER_TARGETS: Record<ClusterLevel, number> = {
 	macro: 1,
 	groups: 2.25,
 	institutions: 4.1,
-	people: 7.2
+	people: 7.4,
+	dossier: 16.5
 };
+
+/**
+ * Screen-pitch threshold that decides when unfocused nodes auto-expand from
+ * dots/cores into compact tags (1), summary cards (2), or dossier cards (3).
+ * Tied to real world-to-screen spacing so cards never pile into a brick wall.
+ */
+export function clusterCardTier(k: number, isInst: boolean): 0 | 1 | 2 | 3 {
+	const sepPx = (isInst ? 76 : 25) * k;
+	if (isInst) {
+		if (sepPx < 130) return 0;
+		if (sepPx < 220) return 1;
+		if (sepPx < 310) return 2;
+		return 3;
+	}
+	if (sepPx < 105) return 0;
+	if (sepPx < 185) return 1;
+	if (sepPx < 275) return 2;
+	return 3;
+}
 
 /**
  * Continuous weights driven by `z = cam.k / cam.fitScale`.
@@ -91,14 +111,15 @@ export const CLUSTER_TARGETS: Record<ClusterLevel, number> = {
  */
 export function clusterWeights(z: number): ClusterWeights {
 	const toGroups = smoothstep(1.3, 1.85, z);
-	const leaveGroupLabel = smoothstep(2.65, 3.25, z);
+	// Keep sub-unit pills opaque across the entire Sub-units tier so edges never bleed through.
+	const leaveGroupLabel = smoothstep(3.05, 3.7, z);
 	const toInst = smoothstep(2.85, 3.55, z);
 	const toPeople = smoothstep(4.6, 5.7, z);
 
 	const macro = 1 - toGroups;
 	const macroRing = 1 - 0.55 * smoothstep(1.6, 2.8, z);
 	const group = toGroups * (1 - leaveGroupLabel);
-	// Sub-unit outlines preview inside macro chambers at overview (0.42),
+	// Sub-unit outlines preview inside macro chambers at overview (0.44),
 	// sharpen at sub-unit zoom (1.0), and soften to quiet landmarks up close.
 	const groupRing = 0.44 + 0.56 * smoothstep(1.2, 1.9, z) - 0.52 * smoothstep(3.4, 5.2, z);
 	// Institutions peek subtly inside sub-units before blooming at Level 2.
@@ -111,8 +132,9 @@ export function clusterWeights(z: number): ClusterWeights {
 	const groupEdge = toGroups * (1 - toInst);
 	const tieEdge = toGroups * toInst;
 
-	const level: ClusterLevel = z < 1.55 ? 'macro' : z < 3.15 ? 'groups' : z < 5.15 ? 'institutions' : 'people';
-	const progress = Math.max(0, Math.min(1, (Math.log(Math.max(1, z)) / Math.log(7.5))));
+	const level: ClusterLevel =
+		z < 1.55 ? 'macro' : z < 3.15 ? 'groups' : z < 5.15 ? 'institutions' : z < 11.2 ? 'people' : 'dossier';
+	const progress = Math.max(0, Math.min(1, Math.log(Math.max(1, z)) / Math.log(17)));
 
 	return {
 		macro,
@@ -414,9 +436,9 @@ function dotR(id: string): number {
 function ringsFor(n: number, isChamber: boolean): { r: number; count: number }[] {
 	const out: { r: number; count: number }[] = [];
 	let left = n;
-	const r0 = isChamber ? 32 : n <= 3 ? 22 : 28;
-	const step = 19;
-	const pitch = 20;
+	const r0 = isChamber ? 36 : n <= 3 ? 25 : 32;
+	const step = 24;
+	const pitch = 25;
 	for (let i = 0; left > 0; i++) {
 		const r = r0 + i * step;
 		const cap = Math.max(n <= 3 ? 3 : 6, Math.floor((2 * Math.PI * r) / pitch));
@@ -572,8 +594,8 @@ export function buildClusters(scene: Scene, rtl = false): ClusterScene {
 		let groupR = 34;
 
 		if (gm.actorUnits.length) {
-			const actorItems = gm.actorUnits.flatMap((u) => u.seats.filter((s) => s.primary).map((s) => ({ id: s.person, r: dotR(s.person) + 18 })));
-			const packed = packCircles(actorItems, 14, 34);
+			const actorItems = gm.actorUnits.flatMap((u) => u.seats.filter((s) => s.primary).map((s) => ({ id: s.person, r: dotR(s.person) + 28 })));
+			const packed = packCircles(actorItems, 18, 38);
 			for (const it of actorItems) {
 				const p = packed.placed.get(it.id)!;
 				localActors.push({ id: it.id, lx: p.x, ly: p.y, r: dotR(it.id) });
@@ -586,7 +608,7 @@ export function buildClusters(scene: Scene, rtl = false): ClusterScene {
 				const own = u.seats.filter((s) => s.primary);
 				const rings = ringsFor(own.length, isChamber);
 				const outerR = rings.length ? rings[rings.length - 1].r + 8 : isChamber ? 22 : u.kind === 'office' ? 14 : 11;
-				const instR = Math.max(isChamber ? 38 : own.length > 0 ? 32 : 28, outerR + (own.length > 0 ? 14 : 10));
+				const instR = Math.max(isChamber ? 40 : 34, outerR + (own.length > 0 ? 14 : 12));
 				const localPeople: BuiltGroup['localInsts'][number]['localPeople'] = [];
 				let k = 0;
 				rings.forEach((rg, ri) => {
@@ -624,8 +646,8 @@ export function buildClusters(scene: Scene, rtl = false): ClusterScene {
 			}
 			const packed = packCircles(
 				localInsts.map((it) => ({ id: it.id, r: it.r })),
-				32,
-				32
+				42,
+				36
 			);
 			for (const it of localInsts) {
 				const p = packed.placed.get(it.id)!;
