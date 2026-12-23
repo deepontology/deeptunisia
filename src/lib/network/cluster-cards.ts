@@ -385,26 +385,13 @@ export function solveCardFrames(params: SolveCardParams): { frames: CardTargetFr
 	const cy = vh / 2;
 	const pad = 160;
 
-	// Choose the single focal node: pinned beats hover; deep wheel zoom auto-focuses viewport centre.
+	// Only an explicit user action creates a focal card: pinned (click) beats hover (intent).
+	// Never auto-select or auto-frame an arbitrary entity closest to viewport centre.
 	let focalId: string | null = null;
 	if (pinnedId && cl.pos.has(pinnedId) && index.has(pinnedId)) {
 		focalId = pinnedId;
 	} else if (hoverId && cl.pos.has(hoverId) && index.has(hoverId)) {
 		focalId = hoverId;
-	} else if (z >= 10.2) {
-		let bestId: string | null = null;
-		let bestD = 165;
-		for (const [id, p] of cl.pos) {
-			if (!index.has(id)) continue;
-			const sx = camX + p.x * camK;
-			const sy = camY + p.y * camK;
-			const d = Math.hypot(sx - cx, sy - cy);
-			if (d < bestD) {
-				bestD = d;
-				bestId = id;
-			}
-		}
-		focalId = bestId;
 	}
 
 	const raw: CardTargetFrame[] = [];
@@ -422,8 +409,8 @@ export function solveCardFrames(params: SolveCardParams): { frames: CardTargetFr
 		const globalTier = clusterCardTier(camK, card.kind === 'institution');
 		let tier: CardTier = globalTier;
 		if (isPinned) tier = 3;
-		else if (isFocal) tier = Math.max(globalTier, z >= 13.2 ? 3 : 2) as CardTier;
-		else if (isSelected && z >= 3.2) tier = Math.max(globalTier, 1) as CardTier;
+		else if (isFocal) tier = 2;
+		else if (isSelected && z >= 3.2) tier = 1;
 
 		if (tier === 0) continue;
 

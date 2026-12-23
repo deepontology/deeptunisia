@@ -62,7 +62,7 @@
 		onleave: (id: string) => void;
 		onpin: (id: string) => void;
 		onjump: (peerId: string) => void;
-		oninspecttie: (tie: Tie) => void;
+		oninspecttie: (tie: Tie, ev?: MouseEvent) => void;
 		onopenrecord: (id: string) => void;
 		onclose: () => void;
 	} = $props();
@@ -376,7 +376,7 @@
 												type="button"
 												class="cn-inspect mono"
 												title={t('network.clickopen')}
-												onclick={() => oninspecttie(tr.tie)}
+												onclick={(ev) => oninspecttie(tr.tie, ev)}
 											>
 												{t('network.cl.card.inspect')}
 											</button>
@@ -444,7 +444,19 @@
 		pointer-events: auto;
 		display: flex;
 		flex-direction: column;
+		will-change: transform, opacity;
+		animation: cn-bloom var(--dur-fast) var(--ease-out);
 		transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+	}
+	@keyframes cn-bloom {
+		from {
+			opacity: 0;
+			scale: 0.94;
+		}
+		to {
+			opacity: 1;
+			scale: 1;
+		}
 	}
 	.cn-card.rtl {
 		direction: rtl;

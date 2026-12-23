@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
-	import { prefersReducedMotion } from 'svelte/motion';
 	import { app } from '$lib/state.svelte';
 	import { t, tf, layerLabel, relLabel } from '$lib/t.svelte';
 	import { entityName } from '$lib/names.svelte';
@@ -33,8 +32,7 @@
 	} from '$lib/network/clusters';
 	import {
 		buildClusterCardIndex,
-		solveCardFrames,
-		type CardTargetFrame
+		solveCardFrames
 	} from '$lib/network/cluster-cards';
 
 	/**
@@ -58,7 +56,7 @@
 	}: {
 		scene: Scene;
 		rtl?: boolean;
-		onpicktie: (e: Tie) => void;
+		onpicktie: (e: Tie, anchor?: { x: number; y: number }) => void;
 	} = $props();
 
 	const LEVELS: ClusterLevel[] = ['macro', 'groups', 'institutions', 'people', 'dossier'];
@@ -98,12 +96,33 @@
 	const z = $derived(cam.k / Math.max(0.05, cam.fitScale));
 	const w = $derived(clusterWeights(z));
 
-	// Screen-stabilised scale factors: crisp legible text at every zoom level.
+	// Quantise stroke/label scale factors into coarse steps so zooming updates styles
+	// only a handful of times per gesture instead of invalidating the tree every frame.
+	const qScale = (v: number) => Math.round(v * 16) / 16;
 	const safeK = $derived(Math.max(0.07, cam.k));
-	const macroLabelScale = $derived(Math.min(compact.current ? 5.6 : 7.0, Math.max(1, (compact.current ? 0.8 : 0.92) / safeK)));
-	const groupLabelScale = $derived(Math.min(2.6, Math.max(0.85, 0.86 / safeK)));
-	const instLabelScale = $derived(Math.min(1.12, Math.max(0.75, 0.9 / safeK)));
-	const edgePillScale = $derived(Math.min(7.0, Math.max(0.9, 0.86 / safeK)));
+	const strokeK = $derived(Math.pow(2, Math.round(Math.log2(Math.max(0.125, cam.k)) * 2) / 2));
+	const invStrokeK = $derived(1 / strokeK);
+	function dashFor(raw: string | undefined): string | undefined {
+		if (!raw) return undefined;
+		return raw
+			.split(/\s+/)
+			.map((n) => (Number(n) * invStrokeK).toFixed(2))
+			.join(' ');
+	}
+	const macroLabelScale = $derived(qScale(Math.min(compact.current ? 5.6 : 7.0, Math.max(1, (compact.current ? 0.8 : 0.92) / safeK))));
+	const groupLabelScale = $derived(qScale(Math.min(2.6, Math.max(0.85, 0.86 / safeK))));
+	const instLabelScale = $derived(qScale(Math.min(1.12, Math.max(0.75, 0.9 / safeK))));
+	const edgePillScale = $derived(qScale(Math.min(7.0, Math.max(0.9, 0.86 / safeK))));
+
+	// Layer mount gates: off-tier SVG curves, spokes, dots, and hit twins leave the DOM.
+	const showMacro = $derived(w.macro > 0.02);
+	const showMacroEdge = $derived(w.macroEdge > 0.02);
+	const showGroup = $derived(w.group > 0.02);
+	const showGroupEdge = $derived(w.groupEdge > 0.02);
+	const showInst = $derived(w.inst > 0.02);
+	const showInstLabel = $derived(w.instLabel > 0.02);
+	const showPeople = $derived(w.people > 0.02);
+	const showTieEdge = $derived(w.tieEdge > 0.02);
 
 	// --- Spatial breadcrumb (tracks viewport centre live) -----------------------
 
@@ -144,31 +163,69 @@
 	let hoverGroup = $state<string | null>(null);
 	let hoverBundle = $state<string | null>(null);
 	let hoverTieId = $state<string | null>(null);
+	// Local hover tracks instant highlight without churning global `app.hovered`;
+	// `hoverCardId` lags behind by 140ms intent so sweeping across dots never pops boxes.
+	let hoveredEntity = $state<string | null>(null);
+	let hoverCardId = $state<string | null>(null);
 	let pinnedCardId = $state<string | null>(null);
 	let localSelectId: string | null = null;
+	let intentTimer: ReturnType<typeof setTimeout> | null = null;
 	let leaveTimer: ReturnType<typeof setTimeout> | null = null;
 	let tipAt = $state<{ x: number; y: number } | null>(null);
+	let cachedRect: DOMRect | null = null;
+
+	function refreshRect(): DOMRect | null {
+		if (!stageEl) return null;
+		cachedRect = stageEl.getBoundingClientRect();
+		return cachedRect;
+	}
+	$effect(() => {
+		void cam.vw;
+		void cam.vh;
+		cachedRect = null;
+	});
 
 	function enterEntity(id: string, ev?: PointerEvent) {
 		if (leaveTimer) {
 			clearTimeout(leaveTimer);
 			leaveTimer = null;
 		}
-		app.hovered = id;
-		if (ev) tipAt = pointerAt(ev);
+		if (hoveredEntity !== id) hoveredEntity = id;
+		if (ev) tipAt = pointerAt(ev) ?? null;
+		if (hoverCardId === id || pinnedCardId === id || cam.moving) return;
+		if (intentTimer) clearTimeout(intentTimer);
+		intentTimer = setTimeout(() => {
+			if (hoveredEntity === id && !cam.moving) hoverCardId = id;
+			intentTimer = null;
+		}, 140);
 	}
 	function leaveEntity(id: string) {
+		if (intentTimer) {
+			clearTimeout(intentTimer);
+			intentTimer = null;
+		}
 		if (leaveTimer) clearTimeout(leaveTimer);
 		leaveTimer = setTimeout(() => {
-			if (app.hovered === id) app.hovered = null;
+			if (hoveredEntity === id) hoveredEntity = null;
+			if (hoverCardId === id) hoverCardId = null;
 			leaveTimer = null;
-		}, 45);
+		}, 55);
 	}
 
-	function pointerAt(e: PointerEvent | MouseEvent) {
-		const r = stageEl?.getBoundingClientRect();
-		if (!r) return null;
+	function pointerAt(e: PointerEvent | MouseEvent | undefined) {
+		if (!e) return undefined;
+		const r = cachedRect ?? refreshRect();
+		if (!r) return undefined;
 		return { x: e.clientX - r.left, y: e.clientY - r.top };
+	}
+
+	function tieAnchor(e: Tie, ev?: MouseEvent): { x: number; y: number } | undefined {
+		const p = cl.tiePaths.get(e.id);
+		if (p) {
+			const s = cam.worldToScreen(p.mid.x, p.mid.y);
+			if (s.x > 16 && s.x < cam.vw - 16 && s.y > 16 && s.y < cam.vh - 16) return s;
+		}
+		return pointerAt(ev);
 	}
 
 	// Clear stale tier-scoped hover when crossing zoom thresholds.
@@ -179,6 +236,7 @@
 		if (lvl !== 'macro' && lvl !== 'groups' && hoverBundle) hoverBundle = null;
 		if (lvl !== 'institutions' && lvl !== 'people' && lvl !== 'dossier' && hoverTieId) hoverTieId = null;
 		if ((lvl === 'macro' || lvl === 'groups') && pinnedCardId) pinnedCardId = null;
+		if ((lvl === 'macro' || lvl === 'groups') && hoverCardId) hoverCardId = null;
 	});
 
 	const tieById = $derived(new Map(scene.ties.map((e) => [e.id, e])));
@@ -190,7 +248,7 @@
 	const hotGroup = $derived(hoverGroup ? (cl.groupByKey.get(hoverGroup) ?? null) : null);
 	const hotTie = $derived(hoverTieId ? (tieById.get(hoverTieId) ?? null) : null);
 
-	const focus = $derived(pinnedCardId ?? app.selected ?? app.hovered);
+	const focus = $derived(pinnedCardId ?? app.selected ?? hoveredEntity);
 	const near = $derived.by(() => {
 		if (!focus) return null;
 		const s = new Set<string>([focus]);
@@ -401,27 +459,12 @@
 			}
 		}
 		if (lvl === 'dossier' && cl.pos.size) {
-			// Aim directly at a real entity dot (preferring a tied or active focal node) so the reader sees a full card immediately.
-			const preferred = pinnedCardId ?? app.selected ?? app.hovered;
+			// Only follow an explicit selection/pin; never auto-pick a stranger at viewport centre.
+			const preferred = pinnedCardId ?? app.selected;
 			if (preferred && cl.pos.has(preferred)) {
 				const pp = cl.pos.get(preferred)!;
 				tx = pp.x;
 				ty = pp.y;
-			} else {
-				let bestId: string | null = null;
-				let bestD = Infinity;
-				for (const [id, p] of cl.pos) {
-					const d = Math.hypot(c.x - p.x, c.y - p.y) - (tiesOf.has(id) ? 45 : 0);
-					if (d < bestD) {
-						bestD = d;
-						bestId = id;
-					}
-				}
-				if (bestId) {
-					const pp = cl.pos.get(bestId)!;
-					tx = pp.x;
-					ty = pp.y;
-				}
 			}
 		}
 		const targetK = Math.min(cam.maxScale, cam.fitScale * CLUSTER_TARGETS[lvl]);
@@ -475,6 +518,8 @@
 		if (el?.closest('.node, .hit, .cn-card, .cl-crumb, .cl-nav, .viewnav')) return;
 		hoverBundle = null;
 		hoverTieId = null;
+		hoverCardId = null;
+		hoveredEntity = null;
 		pinnedCardId = null;
 		app.hovered = null;
 		if (app.selected) app.selected = null;
@@ -482,6 +527,8 @@
 	function onStageKey(e: KeyboardEvent) {
 		if (e.key === 'Escape') {
 			pinnedCardId = null;
+			hoverCardId = null;
+			hoveredEntity = null;
 			if (app.selected) app.selected = null;
 			app.hovered = null;
 		}
@@ -505,10 +552,14 @@
 		});
 	});
 
-	// --- Progressive dot-to-card solver & demand-driven morph spring -----------
+	// --- Progressive dot-to-card solver (zero layout-thrashing width morph) ----
 
-	const cardSolve = $derived(
-		solveCardFrames({
+	const cardSolve = $derived.by(() => {
+		const hoverId =
+			w.level === 'institutions' || w.level === 'people' || w.level === 'dossier'
+				? hoverCardId
+				: null;
+		return solveCardFrames({
 			cl,
 			index: cardIndex,
 			camX: cam.x,
@@ -519,134 +570,16 @@
 			vh: cam.vh,
 			z,
 			pinnedId: pinnedCardId,
-			hoverId: w.level === 'institutions' || w.level === 'people' || w.level === 'dossier' ? app.hovered : null,
+			hoverId,
 			selectedId: app.selected,
 			maxCards: 24
-		})
-	);
-	const mountedCardIds = $derived(new Set(cardSolve.frames.map((f) => f.id)));
-
-	interface MorphState {
-		w: number;
-		h: number;
-		partDx: number;
-		partDy: number;
-	}
-	interface RenderedCard extends CardTargetFrame {
-		rw: number;
-		rh: number;
-		rsx: number;
-		rsy: number;
-	}
-
-	let morphMap = new Map<string, MorphState>();
-	let morphRaf = 0;
-	let morphLast = 0;
-	let renderedCards = $state.raw<RenderedCard[]>([]);
-
-	function projectCards(frames: CardTargetFrame[], snap: boolean): boolean {
-		const liveIds = new Set(frames.map((f) => f.id));
-		for (const id of [...morphMap.keys()]) {
-			if (!liveIds.has(id)) morphMap.delete(id);
-		}
-		let moving = false;
-		const out: RenderedCard[] = [];
-		for (const f of frames) {
-			let ms = morphMap.get(f.id);
-			if (!ms) {
-				ms = snap
-					? { w: f.w, h: f.h, partDx: f.partDx, partDy: f.partDy }
-					: { w: Math.min(28, f.w), h: Math.min(20, f.h), partDx: 0, partDy: 0 };
-				morphMap.set(f.id, ms);
-			}
-			if (snap) {
-				ms.w = f.w;
-				ms.h = f.h;
-				ms.partDx = f.partDx;
-				ms.partDy = f.partDy;
-			} else if (
-				Math.abs(f.w - ms.w) > 0.35 ||
-				Math.abs(f.h - ms.h) > 0.35 ||
-				Math.abs(f.partDx - ms.partDx) > 0.35 ||
-				Math.abs(f.partDy - ms.partDy) > 0.35
-			) {
-				moving = true;
-			}
-			out.push({
-				...f,
-				rw: ms.w,
-				rh: ms.h,
-				rsx: f.focal ? f.sx : f.anchorX + ms.partDx,
-				rsy: f.focal ? f.sy : f.anchorY + ms.partDy
-			});
-		}
-		renderedCards = out;
-		return moving;
-	}
-
-	$effect(() => {
-		const frames = cardSolve.frames;
-		const snap = prefersReducedMotion.current;
-		const moving = untrack(() => projectCards(frames, snap));
-		if (moving && !snap && !morphRaf) {
-			morphLast = performance.now();
-			const step = (now: number) => {
-				const dt = Math.min(0.05, Math.max(0.008, (now - morphLast) / 1000));
-				morphLast = now;
-				const k = 1 - Math.exp(-18 * dt);
-				const targets = cardSolve.frames;
-				let still = false;
-				const out: RenderedCard[] = [];
-				for (const f of targets) {
-					let ms = morphMap.get(f.id);
-					if (!ms) {
-						ms = { w: Math.min(28, f.w), h: Math.min(20, f.h), partDx: 0, partDy: 0 };
-						morphMap.set(f.id, ms);
-					}
-					ms.w += (f.w - ms.w) * k;
-					ms.h += (f.h - ms.h) * k;
-					ms.partDx += (f.partDx - ms.partDx) * k;
-					ms.partDy += (f.partDy - ms.partDy) * k;
-					if (
-						Math.abs(f.w - ms.w) > 0.35 ||
-						Math.abs(f.h - ms.h) > 0.35 ||
-						Math.abs(f.partDx - ms.partDx) > 0.35 ||
-						Math.abs(f.partDy - ms.partDy) > 0.35
-					) {
-						still = true;
-					} else {
-						ms.w = f.w;
-						ms.h = f.h;
-						ms.partDx = f.partDx;
-						ms.partDy = f.partDy;
-					}
-					out.push({
-						...f,
-						rw: ms.w,
-						rh: ms.h,
-						rsx: f.focal ? f.sx : f.anchorX + ms.partDx,
-						rsy: f.focal ? f.sy : f.anchorY + ms.partDy
-					});
-				}
-				renderedCards = out;
-				if (still) {
-					morphRaf = requestAnimationFrame(step);
-				} else {
-					morphRaf = 0;
-				}
-			};
-			morphRaf = requestAnimationFrame(step);
-		}
-		return () => {
-			if (morphRaf && !cardSolve.frames.length) {
-				cancelAnimationFrame(morphRaf);
-				morphRaf = 0;
-			}
-		};
+		});
 	});
+	const renderedCards = $derived(cardSolve.frames);
+	const mountedCardIds = $derived(new Set(renderedCards.map((f) => f.id)));
 
 	$effect(() => () => {
-		if (morphRaf) cancelAnimationFrame(morphRaf);
+		if (intentTimer) clearTimeout(intentTimer);
 		if (leaveTimer) clearTimeout(leaveTimer);
 	});
 </script>
@@ -662,22 +595,6 @@
 	class:tier-inst={w.level === 'institutions'}
 	class:tier-people={w.level === 'people'}
 	class:tier-dossier={w.level === 'dossier'}
-	style:--cw-macro={w.macro}
-	style:--cw-macro-ring={w.macroRing}
-	style:--cw-group={w.group}
-	style:--cw-group-ring={w.groupRing}
-	style:--cw-inst={w.inst}
-	style:--cw-inst-label={w.instLabel}
-	style:--cw-people={w.people}
-	style:--cw-names={w.names}
-	style:--cw-macro-edge={w.macroEdge}
-	style:--cw-group-edge={w.groupEdge}
-	style:--cw-tie-edge={w.tieEdge}
-	style:--cl-macro-s={macroLabelScale}
-	style:--cl-group-s={groupLabelScale}
-	style:--cl-inst-s={instLabelScale}
-	style:--cl-edge-s={edgePillScale}
-	style:--cl-progress={w.progress}
 	bind:this={stageEl}
 	use:navigable={{ cam }}
 	tabindex="0"
@@ -688,18 +605,25 @@
 	onkeydown={onStageKey}
 	oncontextmenu={(e) => e.preventDefault()}
 >
-	<!-- Base SVG: nested chambers, spokes, chamber donuts, bundled chords and raw ties. -->
-	<svg class="cl-layer under" viewBox="0 0 {cam.vw} {cam.vh}" role="presentation">
+	<!-- Base SVG: GPU-transformed world layer with quantised stroke widths (zero non-scaling-stroke churn) -->
+	<svg
+		class="cl-layer under"
+		width={cl.width}
+		height={cl.height}
+		viewBox="0 0 {cl.width} {cl.height}"
+		style:transform="translate3d({cam.x}px, {cam.y}px, 0) scale({cam.k})"
+		role="presentation"
+	>
 		<defs>
 			<marker id="dtc-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse">
 				<path d="M0,0 L8,4 L0,8 z" fill="context-stroke" />
 			</marker>
 		</defs>
-		<g transform={cam.transform}>
+		<g>
 			<rect x="0" y="0" width={cl.width} height={cl.height} fill="transparent" />
 
 			<!-- Level 0 apparatus chambers -->
-			<g class="cl-macros-svg" aria-hidden="true">
+			<g class="cl-macros-svg" style:opacity={w.macroRing} aria-hidden="true">
 				{#each cl.macros as m (m.key)}
 					<circle
 						cx={m.x}
@@ -708,13 +632,14 @@
 						class="m-chamber"
 						class:lit={macroLit(m.layer)}
 						class:dim={macroDim(m.layer)}
+						stroke-width={(macroLit(m.layer) ? 2.2 : 1.6) * invStrokeK}
 						style:--c={LAYER_COLOR[m.layer]}
 					/>
 				{/each}
 			</g>
 
 			<!-- Level 1 sub-unit chambers (previewed inside overview, sharpened as you zoom) -->
-			<g class="cl-groups-svg" aria-hidden="true">
+			<g class="cl-groups-svg" style:opacity={w.groupRing} aria-hidden="true">
 				{#each cl.groups as g (g.key)}
 					<circle
 						cx={g.x}
@@ -724,157 +649,176 @@
 						class:outside={g.outside}
 						class:lit={groupLit(g.key) || (!!hoverMacro && g.layer === hoverMacro)}
 						class:dim={groupDim(g.key) || (!!hoverMacro && !macroLit(g.layer))}
+						stroke-width={(groupLit(g.key) || (!!hoverMacro && g.layer === hoverMacro) ? 1.6 : 1) * invStrokeK}
+						stroke-dasharray={g.outside ? dashFor('4 3') : undefined}
 						style:--c={LAYER_COLOR[g.layer]}
 					/>
 				{/each}
 			</g>
 
 			<!-- Level 0 bundled chords between apparatus chambers -->
-			<g class="cl-macro-edges">
-				{#each cl.macroEdges as se (se.key)}
-					<path
-						d={se.d}
-						class="cl-bundle macro"
-						class:lit={bundleLit(se)}
-						class:dim={bundleDim(se)}
-						stroke={se.measurement ? 'var(--text-muted)' : 'var(--bridge)'}
-						stroke-dasharray={se.measurement ? undefined : DASH[se.basis]}
-						stroke-opacity={se.measurement ? 0.5 : BASIS_OPACITY[se.basis]}
-						stroke-width={bundleWidth(se)}
-					/>
-				{/each}
-			</g>
+			{#if showMacroEdge}
+				<g class="cl-macro-edges" style:opacity={w.macroEdge}>
+					{#each cl.macroEdges as se (se.key)}
+						<path
+							d={se.d}
+							class="cl-bundle macro"
+							class:lit={bundleLit(se)}
+							class:dim={bundleDim(se)}
+							stroke={se.measurement ? 'var(--text-muted)' : 'var(--bridge)'}
+							stroke-dasharray={se.measurement ? undefined : dashFor(DASH[se.basis])}
+							stroke-opacity={se.measurement ? 0.5 : BASIS_OPACITY[se.basis]}
+							stroke-width={bundleWidth(se) * invStrokeK}
+						/>
+					{/each}
+				</g>
+			{/if}
 
 			<!-- Level 1 bundled chords between sub-units -->
-			<g class="cl-group-edges">
-				{#each cl.groupEdges as se (se.key)}
-					<path
-						d={se.d}
-						class="cl-bundle group"
-						class:lit={bundleLit(se)}
-						class:dim={bundleDim(se)}
-						stroke={se.measurement ? 'var(--text-muted)' : se.crossLayer ? 'var(--bridge)' : LAYER_COLOR[se.fromLayer]}
-						stroke-dasharray={se.measurement ? undefined : DASH[se.basis]}
-						stroke-opacity={groupEdgeOpacity(se)}
-						stroke-width={bundleWidth(se)}
-					/>
-				{/each}
-			</g>
+			{#if showGroupEdge}
+				<g class="cl-group-edges" style:opacity={w.groupEdge}>
+					{#each cl.groupEdges as se (se.key)}
+						<path
+							d={se.d}
+							class="cl-bundle group"
+							class:lit={bundleLit(se)}
+							class:dim={bundleDim(se)}
+							stroke={se.measurement ? 'var(--text-muted)' : se.crossLayer ? 'var(--bridge)' : LAYER_COLOR[se.fromLayer]}
+							stroke-dasharray={se.measurement ? undefined : dashFor(DASH[se.basis])}
+							stroke-opacity={groupEdgeOpacity(se)}
+							stroke-width={bundleWidth(se) * invStrokeK}
+						/>
+					{/each}
+				</g>
+			{/if}
 
 			<!-- Level 2/3 spokes and chamber seat rings -->
-			<g class="cl-spokes">
-				{#each cl.spokes as sp (sp.key)}
-					<path
-						d={sp.d}
-						class="cl-spoke"
-						class:secondary={sp.secondary}
-						class:lit={!!near && (near.has(sp.personId) || sp.instId === focus)}
-						class:dim={!!near && !(near.has(sp.personId) || sp.instId === focus)}
-						stroke={LAYER_COLOR[sp.layer]}
-						stroke-dasharray={DASH[sp.basis]}
-						stroke-width={sp.secondary ? '1.35px' : '0.9px'}
-						stroke-opacity={sp.secondary ? 0.28 : 0.45}
-					/>
-				{/each}
-			</g>
+			{#if showPeople}
+				<g class="cl-spokes" style:opacity={w.people}>
+					{#each cl.spokes as sp (sp.key)}
+						<path
+							d={sp.d}
+							class="cl-spoke"
+							class:secondary={sp.secondary}
+							class:lit={!!near && (near.has(sp.personId) || sp.instId === focus)}
+							class:dim={!!near && !(near.has(sp.personId) || sp.instId === focus)}
+							stroke={LAYER_COLOR[sp.layer]}
+							stroke-dasharray={dashFor(DASH[sp.basis])}
+							stroke-width={(sp.secondary ? 1.35 : 0.9) * invStrokeK}
+							stroke-opacity={sp.secondary ? 0.28 : 0.45}
+						/>
+					{/each}
+				</g>
+			{/if}
 
-			<g class="cl-donuts">
-				{#each cl.insts as inst (inst.key)}
-					{#if inst.chamber}
-						{@const r = inst.coreR + 3.5}
-						{@const circ = 2 * Math.PI * r}
-						<g class="cl-donut" class:dim={entityDim(inst.id)} transform="translate({inst.x},{inst.y}) rotate(-90)">
-							<circle {r} class="donut-bg" stroke-width="4.5" />
-							{#each donutArcs(inst.chamber) as arc (arc.key)}
-								<circle
-									{r}
-									stroke={arc.color}
-									stroke-width="4.5"
-									stroke-dasharray="{Math.max(0.6, arc.share * circ - 0.8)} {circ}"
-									stroke-dashoffset={-arc.start * circ}
-									fill="none"
-								/>
-							{/each}
-						</g>
-					{/if}
-				{/each}
-			</g>
+			{#if showInst}
+				<g class="cl-donuts" style:opacity={w.inst}>
+					{#each cl.insts as inst (inst.key)}
+						{#if inst.chamber}
+							{@const r = inst.coreR + 3.5}
+							{@const circ = 2 * Math.PI * r}
+							<g class="cl-donut" class:dim={entityDim(inst.id)} transform="translate({inst.x},{inst.y}) rotate(-90)">
+								<circle {r} class="donut-bg" stroke-width="4.5" />
+								{#each donutArcs(inst.chamber) as arc (arc.key)}
+									<circle
+										{r}
+										stroke={arc.color}
+										stroke-width="4.5"
+										stroke-dasharray="{Math.max(0.6, arc.share * circ - 0.8)} {circ}"
+										stroke-dashoffset={-arc.start * circ}
+										fill="none"
+									/>
+								{/each}
+							</g>
+						{/if}
+					{/each}
+				</g>
+			{/if}
 
 			<!-- Level 2/3 individual claims -->
-			<g class="cl-ties">
-				{#each scene.ties as e (e.id)}
-					{#if !topIds.has(e.id)}
+			{#if showTieEdge}
+				<g class="cl-ties" style:opacity={w.tieEdge}>
+					{#each scene.ties as e (e.id)}
+						{#if !topIds.has(e.id)}
+							{@const p = cl.tiePaths.get(e.id)}
+							{#if p}
+								<path
+									d={p.d}
+									class="cl-tie"
+									class:dim={!!near}
+									stroke={edgeColor(e, false)}
+									stroke-dasharray={e.measurement ? undefined : dashFor(DASH[(e.rel.basis ?? 'documented') as Basis])}
+									stroke-opacity={tieEdgeOpacity(e)}
+									stroke-width={edgeWidth(e) * invStrokeK}
+								/>
+							{/if}
+						{/if}
+					{/each}
+				</g>
+			{/if}
+
+			<!-- Tier-gated hit twins (only mounted for active tiers) -->
+			{#if w.level === 'macro'}
+				<g class="cl-macro-hits">
+					{#each cl.macroEdges as se (se.key)}
+						<path
+							d={se.d}
+							class="hit"
+							stroke-width={14 * invStrokeK}
+							role="presentation"
+							onmouseenter={(ev) => {
+								hoverBundle = se.key;
+								tipAt = pointerAt(ev) ?? null;
+							}}
+							onmouseleave={() => {
+								if (hoverBundle === se.key) hoverBundle = null;
+							}}
+							onclick={() => zoomToBundle(se)}
+						/>
+					{/each}
+				</g>
+			{:else if w.level === 'groups'}
+				<g class="cl-group-hits">
+					{#each cl.groupEdges as se (se.key)}
+						<path
+							d={se.d}
+							class="hit"
+							stroke-width={14 * invStrokeK}
+							role="presentation"
+							onmouseenter={(ev) => {
+								hoverBundle = se.key;
+								tipAt = pointerAt(ev) ?? null;
+							}}
+							onmouseleave={() => {
+								if (hoverBundle === se.key) hoverBundle = null;
+							}}
+							onclick={() => zoomToBundle(se)}
+						/>
+					{/each}
+				</g>
+			{:else}
+				<g class="cl-tie-hits">
+					{#each scene.ties as e (e.id)}
 						{@const p = cl.tiePaths.get(e.id)}
 						{#if p}
 							<path
 								d={p.d}
-								class="cl-tie"
-								class:dim={!!near}
-								stroke={edgeColor(e, false)}
-								stroke-dasharray={e.measurement ? undefined : DASH[(e.rel.basis ?? 'documented') as Basis]}
-								stroke-opacity={tieEdgeOpacity(e)}
-								stroke-width={edgeWidth(e)}
+								class="hit"
+								stroke-width={14 * invStrokeK}
+								role="presentation"
+								onmouseenter={(ev) => {
+									hoverTieId = e.id;
+									tipAt = pointerAt(ev) ?? null;
+								}}
+								onmouseleave={() => {
+									if (hoverTieId === e.id) hoverTieId = null;
+								}}
+								onclick={(ev) => onpicktie(e, tieAnchor(e, ev))}
 							/>
 						{/if}
-					{/if}
-				{/each}
-			</g>
-
-			<!-- Tier-gated invisible hit twins so hidden layers never intercept clicks -->
-			<g class="cl-macro-hits">
-				{#each cl.macroEdges as se (se.key)}
-					<path
-						d={se.d}
-						class="hit"
-						role="presentation"
-						onmouseenter={(ev) => {
-							hoverBundle = se.key;
-							tipAt = pointerAt(ev);
-						}}
-						onmouseleave={() => {
-							if (hoverBundle === se.key) hoverBundle = null;
-						}}
-						onclick={() => zoomToBundle(se)}
-					/>
-				{/each}
-			</g>
-			<g class="cl-group-hits">
-				{#each cl.groupEdges as se (se.key)}
-					<path
-						d={se.d}
-						class="hit"
-						role="presentation"
-						onmouseenter={(ev) => {
-							hoverBundle = se.key;
-							tipAt = pointerAt(ev);
-						}}
-						onmouseleave={() => {
-							if (hoverBundle === se.key) hoverBundle = null;
-						}}
-						onclick={() => zoomToBundle(se)}
-					/>
-				{/each}
-			</g>
-			<g class="cl-tie-hits">
-				{#each scene.ties as e (e.id)}
-					{@const p = cl.tiePaths.get(e.id)}
-					{#if p}
-						<path
-							d={p.d}
-							class="hit"
-							role="presentation"
-							onmouseenter={(ev) => {
-								hoverTieId = e.id;
-								tipAt = pointerAt(ev);
-							}}
-							onmouseleave={() => {
-								if (hoverTieId === e.id) hoverTieId = null;
-							}}
-							onclick={() => onpicktie(e)}
-						/>
-					{/if}
-				{/each}
-			</g>
+					{/each}
+				</g>
+			{/if}
 		</g>
 	</svg>
 
@@ -886,238 +830,254 @@
 		style:height="{cl.height}px"
 	>
 		<!-- Level 2: Institution cores (labels paint in a separate layer above people dots) -->
-		<div class="cl-insts">
-			{#each cl.insts as inst (inst.key)}
-				<button
-					class="node cl-inst"
-					class:chamber={!!inst.chamber}
-					class:chip={inst.kind === 'chip' || inst.kind === 'register'}
-					class:dim={entityDim(inst.id)}
-					class:focus={app.selected === inst.id || pinnedCardId === inst.id}
-					class:hot={app.hovered === inst.id}
-					class:carded={mountedCardIds.has(inst.id)}
-					tabindex={w.level === 'institutions' || w.level === 'people' || w.level === 'dossier' ? 0 : -1}
-					style:transform="translate({inst.x}px, {inst.y}px) translate(-50%, -50%)"
-					style:width="{inst.coreR * 2}px"
-					style:height="{inst.coreR * 2}px"
-					style:--c={LAYER_COLOR[inst.layer]}
-					aria-label="{entityName(inst.id)} — {layerLabel(inst.layer)}"
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						enterEntity(inst.id, ev);
-					}}
-					onpointerleave={() => leaveEntity(inst.id)}
-					onclick={() => pickEntity(inst.id)}
-					ondblclick={() => openRecord(inst.id)}
-				></button>
-			{/each}
-		</div>
+		{#if showInst}
+			<div class="cl-insts" style:opacity={w.inst}>
+				{#each cl.insts as inst (inst.key)}
+					<button
+						class="node cl-inst"
+						class:chamber={!!inst.chamber}
+						class:chip={inst.kind === 'chip' || inst.kind === 'register'}
+						class:dim={entityDim(inst.id)}
+						class:focus={app.selected === inst.id || pinnedCardId === inst.id}
+						class:hot={hoveredEntity === inst.id}
+						class:carded={mountedCardIds.has(inst.id)}
+						tabindex={w.level === 'institutions' || w.level === 'people' || w.level === 'dossier' ? 0 : -1}
+						style:transform="translate({inst.x}px, {inst.y}px) translate(-50%, -50%)"
+						style:width="{inst.coreR * 2}px"
+						style:height="{inst.coreR * 2}px"
+						style:--c={LAYER_COLOR[inst.layer]}
+						aria-label="{entityName(inst.id)} — {layerLabel(inst.layer)}"
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							enterEntity(inst.id, ev);
+						}}
+						onpointerleave={() => leaveEntity(inst.id)}
+						onclick={() => pickEntity(inst.id)}
+						ondblclick={() => openRecord(inst.id)}
+					></button>
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Level 3: People -->
-		<div class="cl-people">
-			{#each cl.people as p (p.id)}
-				<button
-					class="node cl-person b-{p.basis ?? 'documented'} side-{p.side}"
-					class:outside={p.outside}
-					class:named={tiesOf.has(p.id)}
-					class:lit={!!near?.has(p.id)}
-					class:dim={entityDim(p.id)}
-					class:focus={app.selected === p.id || pinnedCardId === p.id}
-					class:hot={app.hovered === p.id}
-					class:carded={mountedCardIds.has(p.id)}
-					tabindex={w.level === 'people' || w.level === 'dossier' || (w.level === 'institutions' && tiesOf.has(p.id)) ? 0 : -1}
-					style:transform="translate({p.x}px, {p.y}px) translate(-50%, -50%)"
-					style:--r="{p.r}px"
-					style:--c={LAYER_COLOR[p.layer]}
-					aria-label="{entityName(p.id)}{p.basis ? ', ' + basisLineText({ basis: p.basis }) : ''}"
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						enterEntity(p.id, ev);
-					}}
-					onpointerleave={() => leaveEntity(p.id)}
-					onclick={() => pickEntity(p.id)}
-					ondblclick={() => openRecord(p.id)}
-				>
-					<span class="nm" style:transform="translateY(-50%) scale(var(--cl-inst-s))">{entityName(p.id)}</span>
-				</button>
-			{/each}
-		</div>
+		{#if showPeople}
+			<div class="cl-people" style:opacity={w.people} style:--cl-inst-s={instLabelScale} style:--cw-names={w.names}>
+				{#each cl.people as p (p.id)}
+					<button
+						class="node cl-person b-{p.basis ?? 'documented'} side-{p.side}"
+						class:outside={p.outside}
+						class:named={tiesOf.has(p.id)}
+						class:lit={!!near?.has(p.id)}
+						class:dim={entityDim(p.id)}
+						class:focus={app.selected === p.id || pinnedCardId === p.id}
+						class:hot={hoveredEntity === p.id}
+						class:carded={mountedCardIds.has(p.id)}
+						tabindex={w.level === 'people' || w.level === 'dossier' || (w.level === 'institutions' && tiesOf.has(p.id)) ? 0 : -1}
+						style:transform="translate({p.x}px, {p.y}px) translate(-50%, -50%)"
+						style:--r="{p.r}px"
+						style:--c={LAYER_COLOR[p.layer]}
+						aria-label="{entityName(p.id)}{p.basis ? ', ' + basisLineText({ basis: p.basis }) : ''}"
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							enterEntity(p.id, ev);
+						}}
+						onpointerleave={() => leaveEntity(p.id)}
+						onclick={() => pickEntity(p.id)}
+						ondblclick={() => openRecord(p.id)}
+					>
+						<span class="nm" style:transform="translateY(-50%) scale(var(--cl-inst-s))">{entityName(p.id)}</span>
+					</button>
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Institution labels painted after people dots and anchored outside seated rings -->
-		<div class="cl-inst-labels">
-			{#each cl.insts as inst (inst.key)}
-				<button
-					class="node cl-inst-lbl"
-					class:dim={entityDim(inst.id)}
-					class:hot={app.hovered === inst.id}
-					class:carded={mountedCardIds.has(inst.id)}
-					tabindex="-1"
-					style:transform="translate({inst.x}px, {inst.peopleCount > 0 ? inst.y + inst.r + 3 : inst.y + inst.coreR + 5}px) translate(-50%, 0) scale(var(--cl-inst-s))"
-					style:--c={LAYER_COLOR[inst.layer]}
-					onclick={() => pickEntity(inst.id)}
-				>
-					<span class="nm">{entityName(inst.id)}</span>
-					{#if inst.chamber}
-						<b class="mono">{inst.chamber.named}/{inst.chamber.seats}</b>
-					{:else if inst.peopleCount > 1}
-						<b class="mono">{inst.peopleCount}</b>
-					{/if}
-				</button>
-			{/each}
-		</div>
+		{#if showInstLabel}
+			<div class="cl-inst-labels" style:opacity={w.instLabel} style:--cl-inst-s={instLabelScale}>
+				{#each cl.insts as inst (inst.key)}
+					<button
+						class="node cl-inst-lbl"
+						class:dim={entityDim(inst.id)}
+						class:hot={hoveredEntity === inst.id}
+						class:carded={mountedCardIds.has(inst.id)}
+						tabindex="-1"
+						style:transform="translate({inst.x}px, {inst.peopleCount > 0 ? inst.y + inst.r + 3 : inst.y + inst.coreR + 5}px) translate(-50%, 0) scale(var(--cl-inst-s))"
+						style:--c={LAYER_COLOR[inst.layer]}
+						onclick={() => pickEntity(inst.id)}
+					>
+						<span class="nm">{entityName(inst.id)}</span>
+						{#if inst.chamber}
+							<b class="mono">{inst.chamber.named}/{inst.chamber.seats}</b>
+						{:else if inst.peopleCount > 1}
+							<b class="mono">{inst.peopleCount}</b>
+						{/if}
+					</button>
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Level 1: Sub-unit interactive zones & centered screen-stabilised pills -->
-		<div class="cl-groups-html">
-			{#each cl.groups as g (g.key)}
-				<button
-					class="node cl-group-hit"
-					class:hot={hoverGroup === g.key}
-					tabindex={w.level === 'groups' ? 0 : -1}
-					style:transform="translate({g.x}px, {g.y}px) translate(-50%, -50%)"
-					style:width="{g.r * 2}px"
-					style:height="{g.r * 2}px"
-					aria-label="{groupLabel(g.layer, g.group)} — {layerLabel(g.layer)} — {g.peopleCount ? countPeople(g.peopleCount) : countBodies(g.institutionCount)}"
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						hoverGroup = g.key;
-						tipAt = pointerAt(ev);
-					}}
-					onpointermove={(ev) => {
-						if (ev.pointerType === 'touch' || hoverGroup !== g.key) return;
-						tipAt = pointerAt(ev);
-					}}
-					onpointerleave={() => {
-						if (hoverGroup === g.key) hoverGroup = null;
-					}}
-					onclick={() => zoomToGroup(g)}
-				></button>
-				<button
-					class="node cl-group-pill"
-					class:outside={g.outside}
-					class:lit={groupLit(g.key)}
-					class:dim={groupDim(g.key)}
-					class:hot={hoverGroup === g.key}
-					tabindex="-1"
-					style:transform="translate({g.x}px, {g.y}px) translate(-50%, -50%) scale(calc(var(--cl-group-s) * 0.86))"
-					style:max-width="{Math.max(150, (g.r * 2.15) / Math.max(0.85, groupLabelScale * 0.86))}px"
-					style:--c={LAYER_COLOR[g.layer]}
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						hoverGroup = g.key;
-						tipAt = pointerAt(ev);
-					}}
-					onpointerleave={() => {
-						if (hoverGroup === g.key) hoverGroup = null;
-					}}
-					onclick={() => zoomToGroup(g)}
-				>
-					<i class="g-dot"></i>
-					<span class="g-name">{groupLabel(g.layer, g.group)}</span>
-					<b class="mono">{g.peopleCount > 0 ? g.peopleCount : g.institutionCount}</b>
-				</button>
-			{/each}
-		</div>
+		{#if showGroup}
+			<div class="cl-groups-html" style:opacity={w.group} style:--cl-group-s={groupLabelScale}>
+				{#each cl.groups as g (g.key)}
+					<button
+						class="node cl-group-hit"
+						class:hot={hoverGroup === g.key}
+						tabindex={w.level === 'groups' ? 0 : -1}
+						style:transform="translate({g.x}px, {g.y}px) translate(-50%, -50%)"
+						style:width="{g.r * 2}px"
+						style:height="{g.r * 2}px"
+						aria-label="{groupLabel(g.layer, g.group)} — {layerLabel(g.layer)} — {g.peopleCount ? countPeople(g.peopleCount) : countBodies(g.institutionCount)}"
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							hoverGroup = g.key;
+							tipAt = pointerAt(ev) ?? null;
+						}}
+						onpointerleave={() => {
+							if (hoverGroup === g.key) hoverGroup = null;
+						}}
+						onclick={() => zoomToGroup(g)}
+					></button>
+					<button
+						class="node cl-group-pill"
+						class:outside={g.outside}
+						class:lit={groupLit(g.key)}
+						class:dim={groupDim(g.key)}
+						class:hot={hoverGroup === g.key}
+						tabindex="-1"
+						style:transform="translate({g.x}px, {g.y}px) translate(-50%, -50%) scale(calc(var(--cl-group-s) * 0.86))"
+						style:max-width="{Math.max(150, (g.r * 2.15) / Math.max(0.85, groupLabelScale * 0.86))}px"
+						style:--c={LAYER_COLOR[g.layer]}
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							hoverGroup = g.key;
+							tipAt = pointerAt(ev) ?? null;
+						}}
+						onpointerleave={() => {
+							if (hoverGroup === g.key) hoverGroup = null;
+						}}
+						onclick={() => zoomToGroup(g)}
+					>
+						<i class="g-dot"></i>
+						<span class="g-name">{groupLabel(g.layer, g.group)}</span>
+						<b class="mono">{g.peopleCount > 0 ? g.peopleCount : g.institutionCount}</b>
+					</button>
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Level 1 progressive edge pills (revealed only on hover of an edge or sub-unit) -->
-		<div class="cl-group-pills" aria-hidden="true">
-			{#each cl.groupEdges as se (se.key)}
-				{#if bundleLit(se)}
-					<span
-						class="cl-edge-pill mono"
-						style:transform="translate({se.mid.x}px, {se.mid.y}px) translate(-50%, -50%) scale(var(--cl-group-s))"
-						style:--c={se.measurement ? 'var(--text-muted)' : se.crossLayer ? 'var(--bridge)' : LAYER_COLOR[se.fromLayer]}
-					>{se.count}</span>
-				{/if}
-			{/each}
-		</div>
+		{#if showGroup}
+			<div class="cl-group-pills" style:opacity={w.group} style:--cl-group-s={groupLabelScale} aria-hidden="true">
+				{#each cl.groupEdges as se (se.key)}
+					{#if bundleLit(se)}
+						<span
+							class="cl-edge-pill mono"
+							style:transform="translate({se.mid.x}px, {se.mid.y}px) translate(-50%, -50%) scale(var(--cl-group-s))"
+							style:--c={se.measurement ? 'var(--text-muted)' : se.crossLayer ? 'var(--bridge)' : LAYER_COLOR[se.fromLayer]}
+						>{se.count}</span>
+					{/if}
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Level 0 macro edge pills -->
-		<div class="cl-macro-pills" aria-hidden="true">
-			{#each cl.macroEdges as se (se.key)}
-				<span
-					class="cl-edge-pill macro mono"
-					class:lit={bundleLit(se)}
-					class:dim={bundleDim(se)}
-					style:transform="translate({se.mid.x}px, {se.mid.y}px) translate(-50%, -50%) scale(calc(var(--cl-edge-s) * 0.85))"
-					style:--c={se.measurement ? 'var(--text-muted)' : 'var(--bridge)'}
-				>{se.count}</span>
-			{/each}
-		</div>
+		{#if showMacro}
+			<div class="cl-macro-pills" style:opacity={w.macro} style:--cl-edge-s={edgePillScale} aria-hidden="true">
+				{#each cl.macroEdges as se (se.key)}
+					<span
+						class="cl-edge-pill macro mono"
+						class:lit={bundleLit(se)}
+						class:dim={bundleDim(se)}
+						style:transform="translate({se.mid.x}px, {se.mid.y}px) translate(-50%, -50%) scale(calc(var(--cl-edge-s) * 0.85))"
+						style:--c={se.measurement ? 'var(--text-muted)' : 'var(--bridge)'}
+					>{se.count}</span>
+				{/each}
+			</div>
+		{/if}
 
 		<!-- Level 0 macro interactive disks + crisp top-rim headers -->
-		<div class="cl-macros-html">
-			{#each cl.macros as m (m.key)}
-				<button
-					class="node cl-macro-hit"
-					tabindex={w.level === 'macro' ? 0 : -1}
-					style:transform="translate({m.x}px, {m.y}px) translate(-50%, -50%)"
-					style:width="{m.r * 2}px"
-					style:height="{m.r * 2}px"
-					aria-label="{layerLabel(m.layer)} — {macroSub(m)} — {t('network.cl.enter')}"
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						hoverMacro = m.layer;
-						tipAt = pointerAt(ev);
-					}}
-					onpointermove={(ev) => {
-						if (ev.pointerType === 'touch' || hoverMacro !== m.layer) return;
-						tipAt = pointerAt(ev);
-					}}
-					onpointerleave={() => {
-						if (hoverMacro === m.layer) hoverMacro = null;
-					}}
-					onclick={() => zoomToMacro(m)}
-				></button>
-				{@const lp = macroLabelPos(m)}
-				<button
-					class="node cl-macro-lbl"
-					class:lit={macroLit(m.layer)}
-					class:dim={macroDim(m.layer)}
-					class:hot={hoverMacro === m.layer}
-					tabindex="-1"
-					style:transform="translate({lp.x}px, {lp.y}px) translate({lp.tx}, {lp.ty}) scale(calc(var(--cl-macro-s) * 0.88))"
-					style:transform-origin={lp.origin}
-					style:--c={LAYER_COLOR[m.layer]}
-					onpointerenter={(ev) => {
-						if (ev.pointerType === 'touch') return;
-						hoverMacro = m.layer;
-						tipAt = pointerAt(ev);
-					}}
-					onpointerleave={() => {
-						if (hoverMacro === m.layer) hoverMacro = null;
-					}}
-					onclick={() => zoomToMacro(m)}
-				>
-					<span class="m-hd">
-						<i class="m-sw"></i>
-						<span class="m-name">{layerLabel(m.layer)}</span>
-					</span>
-					<span class="m-meta mono">{macroSub(m)}</span>
-				</button>
-			{/each}
-		</div>
+		{#if showMacro}
+			<div class="cl-macros-html" style:opacity={w.macro} style:--cl-macro-s={macroLabelScale}>
+				{#each cl.macros as m (m.key)}
+					<button
+						class="node cl-macro-hit"
+						tabindex={w.level === 'macro' ? 0 : -1}
+						style:transform="translate({m.x}px, {m.y}px) translate(-50%, -50%)"
+						style:width="{m.r * 2}px"
+						style:height="{m.r * 2}px"
+						aria-label="{layerLabel(m.layer)} — {macroSub(m)} — {t('network.cl.enter')}"
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							hoverMacro = m.layer;
+							tipAt = pointerAt(ev) ?? null;
+						}}
+						onpointerleave={() => {
+							if (hoverMacro === m.layer) hoverMacro = null;
+						}}
+						onclick={() => zoomToMacro(m)}
+					></button>
+					{@const lp = macroLabelPos(m)}
+					<button
+						class="node cl-macro-lbl"
+						class:lit={macroLit(m.layer)}
+						class:dim={macroDim(m.layer)}
+						class:hot={hoverMacro === m.layer}
+						tabindex="-1"
+						style:transform="translate({lp.x}px, {lp.y}px) translate({lp.tx}, {lp.ty}) scale(calc(var(--cl-macro-s) * 0.88))"
+						style:transform-origin={lp.origin}
+						style:--c={LAYER_COLOR[m.layer]}
+						onpointerenter={(ev) => {
+							if (ev.pointerType === 'touch') return;
+							hoverMacro = m.layer;
+							tipAt = pointerAt(ev) ?? null;
+						}}
+						onpointerleave={() => {
+							if (hoverMacro === m.layer) hoverMacro = null;
+						}}
+						onclick={() => zoomToMacro(m)}
+					>
+						<span class="m-hd">
+							<i class="m-sw"></i>
+							<span class="m-name">{layerLabel(m.layer)}</span>
+						</span>
+						<span class="m-meta mono">{macroSub(m)}</span>
+					</button>
+				{/each}
+			</div>
+		{/if}
 	</div>
 
 	<!-- Top SVG: focused or hovered individual ties above everything -->
-	<svg class="cl-layer over" viewBox="0 0 {cam.vw} {cam.vh}" role="presentation" aria-hidden="true">
-		<g transform={cam.transform}>
-			{#each topTies as e (e.id)}
-				{@const p = cl.tiePaths.get(e.id)}
-				{#if p}
-					<path d={p.d} class="cl-halo" stroke-width={edgeWidth(e) + 3} />
-					<path
-						d={p.d}
-						class="cl-tie top"
-						stroke={edgeColor(e, true)}
-						stroke-dasharray={e.measurement ? undefined : DASH[(e.rel.basis ?? 'documented') as Basis]}
-						stroke-opacity="1"
-						stroke-width={edgeWidth(e) + 0.6}
-						marker-end={!e.measurement ? 'url(#dtc-arrow)' : undefined}
-					/>
-				{/if}
-			{/each}
-		</g>
-	</svg>
+	{#if topTies.length}
+		<svg
+			class="cl-layer over"
+			width={cl.width}
+			height={cl.height}
+			viewBox="0 0 {cl.width} {cl.height}"
+			style:transform="translate3d({cam.x}px, {cam.y}px, 0) scale({cam.k})"
+			role="presentation"
+			aria-hidden="true"
+		>
+			<g>
+				{#each topTies as e (e.id)}
+					{@const p = cl.tiePaths.get(e.id)}
+					{#if p}
+						<path d={p.d} class="cl-halo" stroke-width={(edgeWidth(e) + 3) * invStrokeK} />
+						<path
+							d={p.d}
+							class="cl-tie top"
+							stroke={edgeColor(e, true)}
+							stroke-dasharray={e.measurement ? undefined : dashFor(DASH[(e.rel.basis ?? 'documented') as Basis])}
+							stroke-opacity="1"
+							stroke-width={(edgeWidth(e) + 0.6) * invStrokeK}
+							marker-end={!e.measurement ? 'url(#dtc-arrow)' : undefined}
+						/>
+					{/if}
+				{/each}
+			</g>
+		</svg>
+	{/if}
 
 	<!-- Screen-space morphing dot-to-card overlay (outside scale(cam.k), capped <= 24 cards) -->
 	{#if renderedCards.length}
@@ -1125,10 +1085,10 @@
 			{#each renderedCards as rf (rf.id)}
 				<ClusterNodeCard
 					card={rf.card}
-					w={rf.rw}
-					h={rf.rh}
-					sx={rf.rsx}
-					sy={rf.rsy}
+					w={rf.w}
+					h={rf.h}
+					sx={rf.sx}
+					sy={rf.sy}
 					tier={rf.tier}
 					focal={rf.focal}
 					pinned={rf.pinned}
@@ -1138,7 +1098,7 @@
 					onleave={(id) => leaveEntity(id)}
 					onpin={(id) => pickEntity(id)}
 					onjump={(peerId) => jumpToEntity(peerId)}
-					oninspecttie={(tie) => onpicktie(tie)}
+					oninspecttie={(tie, ev) => onpicktie(tie, pointerAt(ev))}
 					onopenrecord={(id) => openRecord(id)}
 					onclose={() => closeCard()}
 				/>
@@ -1194,7 +1154,7 @@
 		{:else}
 			<div class="cl-rail" data-no-pan role="group" aria-label={t('network.cl.depth')}>
 				<div class="cl-track" aria-hidden="true">
-					<i class="cl-fill"></i>
+					<i class="cl-fill" style:transform="scaleY({w.progress})"></i>
 				</div>
 				<div class="cl-steps">
 					{#each LEVELS as lvl (lvl)}
@@ -1225,8 +1185,10 @@
 		{/if}
 	</div>
 
-	<!-- Hover tooltips -->
-	{#if hotBundle && tipAt}
+	<!-- Hover tooltips (hidden while camera is moving for crisp 60fps zoom) -->
+	{#if cam.moving}
+		<!-- suppressed during active zoom/pan -->
+	{:else if hotBundle && tipAt}
 		<div class="cl-tip" style:left="{Math.max(8, Math.min(tipAt.x + 14, cam.vw - 320))}px" style:top="{Math.max(8, Math.min(tipAt.y + 16, cam.vh - 130))}px" aria-hidden="true">
 			<span class="verb">{hotBundle.measurement ? tf('network.cl.bundle.flows', { n: hotBundle.count }) : tf('network.cl.bundle', { n: hotBundle.count })}</span>
 			<strong>{bundleLabel(hotBundle, 'from')} {arrowGlyph} {bundleLabel(hotBundle, 'to')}</strong>
@@ -1298,11 +1260,11 @@
 			</span>
 			<span class="tip-cta">{t('network.cl.enter')}</span>
 		</div>
-	{:else if app.hovered && !app.selected && !mountedCardIds.has(app.hovered) && (w.level === 'institutions' || w.level === 'people' || w.level === 'dossier') && tipAt}
-		<div class="cl-tip" style:left="{Math.min(tipAt.x + 14, cam.vw - 260)}px" style:top="{Math.min(tipAt.y + 16, cam.vh - 80)}px" aria-hidden="true">
-			<strong>{entityName(app.hovered)}</strong>
-			{#if tiesOf.get(app.hovered)}
-				<span class="tip-sub mono">{tf('network.tip.ties', { n: tiesOf.get(app.hovered)! })}</span>
+	{:else if hoveredEntity && !app.selected && !mountedCardIds.has(hoveredEntity) && (w.level === 'institutions' || w.level === 'people' || w.level === 'dossier') && tipAt}
+		<div class="cl-tip" style:left="{Math.max(8, Math.min(tipAt.x + 14, cam.vw - 260))}px" style:top="{Math.max(8, Math.min(tipAt.y + 16, cam.vh - 80))}px" aria-hidden="true">
+			<strong>{entityName(hoveredEntity)}</strong>
+			{#if tiesOf.get(hoveredEntity)}
+				<span class="tip-sub mono">{tf('network.tip.ties', { n: tiesOf.get(hoveredEntity)! })}</span>
 			{/if}
 		</div>
 	{/if}
@@ -1332,37 +1294,35 @@
 
 	.cl-layer {
 		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
+		top: 0;
+		left: 0;
+		transform-origin: 0 0;
 		display: block;
+		pointer-events: none;
+	}
+	.clusters.moving .cl-layer,
+	.clusters.moving .cl-world {
+		will-change: transform;
 	}
 	.cl-layer.over {
 		pointer-events: none;
 		z-index: 2;
 	}
 
-	/* --- Nested SVG chambers ------------------------------------------------ */
+	/* --- Nested SVG chambers (no bulk transitions or non-scaling-stroke churn) --- */
 
 	.m-chamber {
 		fill: var(--c);
 		fill-opacity: 0.045;
 		stroke: var(--c);
 		stroke-opacity: 0.62;
-		stroke-width: 1.6px;
-		vector-effect: non-scaling-stroke;
-		transition: fill-opacity var(--dur-fast) var(--ease-out), stroke-opacity var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
 	}
 	.m-chamber.lit {
 		fill-opacity: 0.095;
 		stroke-opacity: 0.95;
-		stroke-width: 2.2px;
 	}
 	.m-chamber.dim {
 		opacity: var(--dim);
-	}
-	.cl-macros-svg {
-		opacity: var(--cw-macro-ring);
 	}
 
 	.g-chamber {
@@ -1370,23 +1330,13 @@
 		fill-opacity: 0.06;
 		stroke: var(--c);
 		stroke-opacity: 0.48;
-		stroke-width: 1px;
-		vector-effect: non-scaling-stroke;
-		transition: fill-opacity var(--dur-fast) var(--ease-out), stroke-opacity var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
-	}
-	.g-chamber.outside {
-		stroke-dasharray: 4 3;
 	}
 	.g-chamber.lit {
 		fill-opacity: 0.13;
 		stroke-opacity: 0.92;
-		stroke-width: 1.6px;
 	}
 	.g-chamber.dim {
 		opacity: var(--dim);
-	}
-	.cl-groups-svg {
-		opacity: var(--cw-group-ring);
 	}
 
 	.cl-bundle,
@@ -1395,23 +1345,6 @@
 		fill: none;
 		stroke-linecap: butt;
 		stroke-linejoin: round;
-		vector-effect: non-scaling-stroke;
-		transition: opacity var(--dur-fast) var(--ease-out), stroke-opacity var(--dur-fast) var(--ease-out);
-	}
-	.cl-macro-edges {
-		opacity: var(--cw-macro-edge);
-	}
-	.cl-group-edges {
-		opacity: var(--cw-group-edge);
-	}
-	.cl-ties {
-		opacity: var(--cw-tie-edge);
-	}
-	.cl-spokes {
-		opacity: var(--cw-people);
-	}
-	.cl-donuts {
-		opacity: var(--cw-inst);
 	}
 	.cl-bundle.lit {
 		stroke-opacity: 0.96;
@@ -1420,12 +1353,10 @@
 		opacity: 0.12;
 	}
 	.cl-spoke {
-		stroke-width: 0.9px;
 		stroke-opacity: 0.42;
 	}
 	.cl-spoke.lit {
 		stroke-opacity: 0.92;
-		stroke-width: 1.4px;
 	}
 	.cl-spoke.dim {
 		stroke-opacity: 0.08;
@@ -1437,7 +1368,6 @@
 		fill: none;
 		stroke: var(--surface-base);
 		stroke-opacity: 0.88;
-		vector-effect: non-scaling-stroke;
 		stroke-linecap: round;
 	}
 	.donut-bg {
@@ -1453,16 +1383,7 @@
 	.hit {
 		fill: none;
 		stroke: transparent;
-		stroke-width: 14px;
-		vector-effect: non-scaling-stroke;
 		cursor: pointer;
-		pointer-events: none;
-	}
-	.tier-macro .cl-macro-hits .hit,
-	.tier-groups .cl-group-hits .hit,
-	.tier-inst .cl-tie-hits .hit,
-	.tier-people .cl-tie-hits .hit,
-	.tier-dossier .cl-tie-hits .hit {
 		pointer-events: stroke;
 	}
 
@@ -1504,23 +1425,7 @@
 		outline-offset: 2px;
 	}
 
-	/* Tier opacity + pointer gating */
-	.cl-macros-html,
-	.cl-macro-pills {
-		opacity: var(--cw-macro);
-	}
-	.cl-groups-html,
-	.cl-group-pills {
-		opacity: var(--cw-group);
-	}
-	.cl-insts,
-	.cl-inst-labels {
-		opacity: var(--cw-inst);
-	}
-	.cl-people {
-		opacity: var(--cw-people);
-	}
-
+	/* Tier pointer gating (opacity is set inline on direct wrappers) */
 	.tier-macro .cl-macro-hit,
 	.tier-macro .cl-macro-lbl,
 	.tier-groups .cl-group-hit,
@@ -1654,7 +1559,6 @@
 		border-radius: var(--r-md);
 		background: var(--c);
 		box-shadow: 0 0 0 1.5px var(--surface-base);
-		transition: opacity var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 	}
 	.cl-inst.chamber {
 		border-radius: 50%;
@@ -1683,7 +1587,6 @@
 		padding: var(--s-1) var(--s-2);
 		border-radius: var(--r-sm);
 		background: var(--surface-base);
-		opacity: var(--cw-inst-label);
 		white-space: normal;
 		text-align: center;
 		line-height: 1.15;
@@ -1707,7 +1610,7 @@
 		flex: none;
 	}
 	.cl-inst-lbl.dim {
-		opacity: calc(var(--cw-inst-label) * var(--dim));
+		opacity: var(--dim);
 	}
 
 	/* Level 3 people (distinct epistemic encodings per DESIGN.md §3) */
@@ -1718,7 +1621,6 @@
 		background: var(--c);
 		border: 1.5px solid var(--c);
 		box-shadow: 0 0 0 1.2px var(--surface-base);
-		transition: opacity var(--dur-fast) var(--ease-out);
 	}
 	.cl-person.b-reported {
 		background: var(--surface-base);
@@ -1836,9 +1738,8 @@
 		gap: var(--s-2);
 		padding: var(--s-2) var(--s-4);
 		border-radius: var(--r-full);
-		background: color-mix(in oklch, var(--surface-overlay) 92%, transparent);
+		background: var(--surface-overlay);
 		border: 1px solid var(--border-default);
-		backdrop-filter: blur(8px);
 		box-shadow: var(--elev-1);
 		max-width: calc(100% - 140px);
 		overflow: hidden;
@@ -1890,10 +1791,9 @@
 		display: flex;
 		align-items: stretch;
 		gap: 0;
-		background: color-mix(in oklch, var(--surface-panel) 92%, transparent);
+		background: var(--surface-panel);
 		border: 1px solid var(--border-default);
 		border-radius: var(--r-md);
-		backdrop-filter: blur(8px);
 		box-shadow: var(--elev-2);
 		overflow: hidden;
 	}
@@ -1908,7 +1808,6 @@
 		inset: 0;
 		background: var(--accent);
 		transform-origin: top center;
-		transform: scaleY(var(--cl-progress));
 	}
 	.cl-steps {
 		display: flex;

@@ -91,17 +91,12 @@ export const CLUSTER_TARGETS: Record<ClusterLevel, number> = {
  * Tied to real world-to-screen spacing so cards never pile into a brick wall.
  */
 export function clusterCardTier(k: number, isInst: boolean): 0 | 1 | 2 | 3 {
+	// Unfocused nodes only auto-promote to lightweight T1 name tags when screen
+	// pitch allows. T2 summary cards and T3 dossiers open strictly on explicit
+	// hover intent or click so zooming never pops uninvited boxes over the map.
 	const sepPx = (isInst ? 76 : 25) * k;
-	if (isInst) {
-		if (sepPx < 130) return 0;
-		if (sepPx < 220) return 1;
-		if (sepPx < 310) return 2;
-		return 3;
-	}
-	if (sepPx < 105) return 0;
-	if (sepPx < 185) return 1;
-	if (sepPx < 275) return 2;
-	return 3;
+	if (isInst) return sepPx < 130 ? 0 : 1;
+	return sepPx < 105 ? 0 : 1;
 }
 
 /**

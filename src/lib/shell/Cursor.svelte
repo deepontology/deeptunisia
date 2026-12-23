@@ -102,7 +102,7 @@
 		<div
 			class="ring m-{mode}"
 			class:pressed
-			style:transform="translate3d({ring.current.x}px, {ring.current.y}px, 0) translate(-50%, -50%)"
+			style:transform="translate3d({ring.current.x}px, {ring.current.y}px, 0) translate(-50%, -50%) scale({pressed ? 0.54 : mode === 'action' ? 1 : mode === 'grab' ? 0.85 : mode === 'default' ? 0.65 : 1})"
 		>
 			{#if mode === 'scrub'}
 				<svg viewBox="0 0 44 20" width="44" height="20">
@@ -148,8 +148,8 @@
 		position: absolute;
 		top: 0;
 		left: 0;
-		width: 26px;
-		height: 26px;
+		width: 40px;
+		height: 40px;
 		border-radius: 50%;
 		border: 1px solid var(--accent);
 		color: var(--accent);
@@ -157,17 +157,12 @@
 		display: grid;
 		place-items: center;
 		transition:
-			width var(--dur-fast) var(--ease-spring),
-			height var(--dur-fast) var(--ease-spring),
 			opacity var(--dur-fast) var(--ease-out),
-			border-radius var(--dur-fast) var(--ease-out),
 			background var(--dur-fast) var(--ease-out),
 			border-color var(--dur-fast) var(--ease-out);
 		will-change: transform;
 	}
 	.ring.m-action {
-		width: 40px;
-		height: 40px;
 		opacity: 1;
 		background: color-mix(in oklch, var(--accent) 10%, transparent);
 	}
@@ -188,13 +183,10 @@
 		opacity: 1;
 	}
 	.ring.pressed {
-		width: 20px;
-		height: 20px;
 		background: color-mix(in oklch, var(--accent) 22%, transparent);
 	}
 	.ring.m-scrub.pressed {
-		width: 42px;
-		height: 20px;
+		opacity: 0.9;
 	}
 	/*
 	   A pannable surface. Wider and hollow — it reads as "you may take hold of this"
@@ -202,15 +194,11 @@
 	   press it contracts, the same grammar a physical grab has.
 	*/
 	.ring.m-grab {
-		width: 34px;
-		height: 34px;
 		opacity: 0.8;
 		border-style: dashed;
 		border-color: color-mix(in oklch, var(--accent) 70%, transparent);
 	}
 	.ring.m-grab.pressed {
-		width: 22px;
-		height: 22px;
 		border-style: solid;
 		background: color-mix(in oklch, var(--accent) 18%, transparent);
 	}
@@ -223,10 +211,7 @@
 		height: 5px;
 		border-radius: 50%;
 		background: var(--accent);
-		transition:
-			width var(--dur-fast) var(--ease-out),
-			height var(--dur-fast) var(--ease-out),
-			opacity var(--dur-fast) var(--ease-out);
+		transition: opacity var(--dur-fast) var(--ease-out);
 		will-change: transform;
 	}
 	/* Over text the dot would sit on the glyphs, so it gets out of the way. */
@@ -234,8 +219,7 @@
 		opacity: 0;
 	}
 	.dot.pressed {
-		width: 8px;
-		height: 8px;
+		opacity: 0.9;
 	}
 
 	.hint {

@@ -691,11 +691,25 @@
 		dismiss: () => closePinned()
 	};
 
+	let stageEl = $state<HTMLDivElement | null>(null);
+	let pinnedAnchor = $state<{ x: number; y: number } | null>(null);
 	const CARD_W = 320;
 	const CARD_H = 300;
 	const cardAt = $derived.by(() => {
 		if (!pinned) return null;
-		if (view === 'matrix' || view === 'clusters') return { x: Math.max(8, (browser ? window.innerWidth : 1024) - CARD_W - 24), y: 76 };
+		if (view === 'matrix') return { x: Math.max(8, (browser ? window.innerWidth : 1024) - CARD_W - 24), y: 76 };
+		if (view === 'clusters') {
+			const sw = stageEl?.clientWidth || (browser ? window.innerWidth : 1024);
+			const sh = stageEl?.clientHeight || (browser ? window.innerHeight : 768);
+			const ax = pinnedAnchor?.x ?? sw / 2;
+			const ay = pinnedAnchor?.y ?? sh / 2;
+			const estH = Math.min(440, Math.max(240, sh - 24));
+			// Prefer right of the clicked tie/button; flip left when near the right depth rail.
+			const rightSpace = sw - 128 - (ax + 26);
+			const x = rightSpace >= CARD_W ? ax + 26 : Math.max(12, Math.min(ax - CARD_W - 26, sw - CARD_W - 12));
+			const y = Math.max(12, Math.min(ay - 160, sh - estH - 12));
+			return { x, y };
+		}
 		const m = tiePaths.get(pinned.id)?.mid ?? { x: pinned.a.xr, y: pinned.a.y };
 		const s = cam.worldToScreen(m.x, m.y);
 		return {
@@ -708,11 +722,12 @@
 	const cardEdge = $derived(pinned ? { ...pinned, active: true } : null);
 
 	/** A tie opened from anywhere: a bundle of party ties opens its party; everything else its card. */
-	function openTie(e: Tie, fly = false) {
+	function openTie(e: Tie, fly = false, anchor?: { x: number; y: number }) {
 		if (e.bundle) {
 			app.selected = e.rel.to;
 			return;
 		}
+		pinnedAnchor = anchor ?? null;
 		pinnedId = e.id;
 		if (fly) {
 			const m = tiePaths.get(e.id)?.mid;
@@ -1159,11 +1174,11 @@
 		</div>
 	</div>
 
-	<div class="stage">
+	<div class="stage" bind:this={stageEl}>
 		{#if !ready}
 			<!-- Prerendered and pre-hydration: the stage waits for the client to choose. -->
 		{:else if view === 'clusters'}
-			<NetworkClusters {scene} {rtl} onpicktie={(e) => openTie(e)} />
+			<NetworkClusters {scene} {rtl} onpicktie={(e, anchor) => openTie(e, false, anchor)} />
 		{:else if view === 'matrix'}
 			<NetworkMatrix
 				{scene}
@@ -2943,6 +2958,8 @@
 		z-index: 7;
 		width: 320px;
 		max-width: calc(100% - 16px);
+		max-height: calc(100% - 24px);
+		overflow-y: auto;
 	}
 	.sheet-handle {
 		display: none;
