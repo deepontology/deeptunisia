@@ -16631,7 +16631,13 @@
       source: africanmanager-rasjedir-2026-11-20
       assessment: The 21 December 2026 authorisation meeting reported by Radio Nationale puts the total cost at 254 million dinars and the start at the beginning of 2027; the works award record gives 254,763,223.337 dinars including VAT. No source read reconciles the 252 MDT / December 2026 statement with the later figures. The later 254 MDT and early-2027 figures are recorded in the event summary; the 252 MDT figure remains the minister's November estimate.
       status: open
+    - claim: The Ras Jedir development works have a four-year execution duration and started on Monday 21 December 2026.
+      held_by: African Manager (22 December 2026, citing TAP)
+      source: africanmanager-ras-jedir-demarrage-2026-12-22
+      assessment: African Manager's 22 December article covers the same Monday 21 December session and 254 MDT envelope, but adds a four-year duration and writes "ont demarre lundi", whereas earlier Radio Nationale and Webdo reports state works start at the beginning of 2027 with no duration given.
+      status: open
   sources:
+    - africanmanager-ras-jedir-demarrage-2026-12-22
     - tuneps-rasjedir-ao05-2026
     - onpft-rasjedir-ao05-notice-2026-06-03
     - onpft-rasjedir-ao05-delay-2026-06-24
@@ -16658,3 +16664,77 @@
     - https://www.tuneps.tn/portail/offres/details/126403/20260501665
     - http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-lamenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/
     - http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-la-mission-dassistance-technique-pour-suivi-des-travaux-amenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/
+- id: ev-jort-121-2026-12-22
+  date: "2026-12-22"
+  title_en: "Official Gazette issue 121 publishes olive harvest dates, Kasserine housing order, board nominations and ISIE minutes"
+  title_fr: "Le JORT n 121 publie les dates de la campagne oleicole, l'arrete logement de Kasserine, des nominations et le PV de l'ISIE"
+  title_ar: "الرائد الرسمي عدد 121 ينشر تواريخ موسم جني الزيتون وقرار السكن بالقصرين وتسميات ومحضر الهيئة العليا للانتخابات"
+  category: political
+  subcategory: official-gazette
+  summary: "JORT issue 121 (Tuesday 22 December 2026, French edition p. 3080-3096, signed 16:52 +01:00) publishes: (1) a Prime Minister's order of 22 December 2026 on a turnkey rent-to-own housing project at Cite El Khadhra, Kasserine; (2) a Ministry of Commerce order of 22 December 2026 on 2027 verification and hallmarking of measuring instruments; (3) a joint Agriculture and Industry order of 22 December 2026 fixing opening and closing dates for the 2026/2027 olive harvest and processing campaign; (4) administrative and board nominations including Mahmoud Mezni to the Promosport board (effective 23 February 2026, replacing Nebgha Fayech) and a member to the Societe Port d'Enfidha board; and (5) ISIE council deliberation minutes 2026-16 of 11 December 2026 (p. 3096)."
+  actors: []
+  institutions: [etat-tunisien]
+  location: []
+  causes: []
+  consequences: []
+  confidence: A
+  basis: documented
+  verification: unflagged
+  sources:
+    - jort-2026-121-fr
+- id: ev-nafti-moscow-russia-arab-forum-2026-12-22
+  date: "2026-12-22"
+  title_en: "FM Mohamed Ali Nafti holds Moscow talks with Sergey Lavrov and Libyan counterpart at 7th Russian-Arab Cooperation Forum"
+  title_fr: "Le ministre Mohamed Ali Nafti s'entretient a Moscou avec Serguei Lavrov et son homologue libyen lors du 7e Forum arabo-russe"
+  category: political
+  subcategory: bilateral
+  summary: "On 22 and 23 December 2026, Tunisian Minister of Foreign Affairs Mohamed Ali Nafti visited Moscow to co-chair the 7th ministerial session of the Russian-Arab Cooperation Forum alongside Russian Foreign Minister Sergey Lavrov. On 22 December, Nafti and Lavrov held bilateral talks marking 70 years of diplomatic relations between Tunisia and Russia, focusing on trade, energy, food security, healthcare and regional crises. On the sidelines, Nafti also met Libyan counterpart Taher Al-Baour, reiterating support for a consensual inter-Libyan settlement and bilateral economic cooperation. The Tunisian Ministry of Foreign Affairs has no canonical institution record and is named in prose only."
+  actors: [mohamed-ali-nafti]
+  institutions: []
+  location: []
+  causes: []
+  consequences: []
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  sources:
+    - mid-ru-lavrov-nafti-2026-12-22
+    - mosaiquefm-nafti-lavrov-2026-12-22
+    - africanmanager-nafti-lavrov-2026-12-23
+    - africanmanager-nafti-libya-2026-12-23
+- id: ev-zenith-energy-appoints-joey-hood-2026-12-23
+  date: "2026-12-23"
+  title_en: "Zenith Energy appoints former US ambassador Joey Hood as strategic adviser on Tunisia dispute"
+  title_fr: "Zenith Energy nomme l'ex-ambassadeur americain Joey Hood comme conseiller strategique sur le differend avec la Tunisie"
+  category: economic
+  subcategory: arbitration
+  summary: "On 23 December 2026, Zenith Energy Ltd. announced via GlobeNewswire the appointment of former U.S. Ambassador to Tunisia Joey Hood (served 2023 to 2025) as a strategic adviser to help finalise a comprehensive settlement agreement with the Republic of Tunisia regarding ongoing legal and arbitration disputes. Hood works alongside CNQ Global Advisors, led by former U.S. Secretary of State Michael R. Pompeo (engaged in October 2026). The appointment coincides with suspended ICSID arbitration proceedings and confidential settlement discussions. Zenith Energy and Joey Hood have no canonical person or institution records and are named in prose only."
+  actors: []
+  institutions: []
+  location: []
+  causes: []
+  consequences: []
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  sources:
+    - globenewswire-zenith-hood-2026-12-23
+    - africanmanager-zenith-hood-2026-12-23
+- id: ev-onh-olive-oil-storage-programme-2026-12-23
+  date: "2026-12-23"
+  title_en: "National olive oil storage programme launched under ONH supervision"
+  title_fr: "Lancement du programme national de stockage de l'huile d'olive sous la supervision de l'ONH"
+  category: economic
+  subcategory: agriculture-policy
+  summary: "The Ministry of Agriculture announced the launch of the national olive oil storage programme under the direct supervision of the Office National de l'Huile (ONH) to regulate the market and support small producers. In parallel, ONH opened purchases from small farmers at regional centres at 10 TND per kilogram for extra-virgin olive oil."
+  actors: [ezzeddine-ben-cheikh]
+  institutions: []
+  location: []
+  causes: []
+  consequences: []
+  confidence: B
+  basis: reported
+  verification: needs-primary-source
+  sources:
+    - am-onh-storage-2026-12-23
+    - lapresse-onh-storage-2026-12-23

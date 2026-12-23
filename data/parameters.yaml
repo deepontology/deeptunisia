@@ -211,7 +211,8 @@ time:
   # Advanced to 2026-12-20 by scripts/merge-daily.ts (ticket 0144): newest merged record is dated 2026-12-20.
   # Advanced to 2026-12-21 by scripts/merge-daily.ts (ticket 0144): newest merged record is dated 2026-12-21.
   # Advanced to 2026-12-22 for the 22 December sweep.
-  cutoff: "2026-12-22"
+  # Advanced to 2026-12-23 for the 23 December sweep.
+  cutoff: "2026-12-23"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.

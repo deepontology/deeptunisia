@@ -1,0 +1,681 @@
+# daily-2026-12-23: daily dataset sweep (full mode), consolidated candidate file
+#
+# Window swept: after 2026-12-22T13:44:59Z (the newest feed item of the 2026-12-22
+#   sweep, merged at c59d7dd) through 2026-12-23T13:43:11Z (the newest item after
+#   this sweep's full feed pass). 70 items were screened: African Manager 54,
+#   Kapitalis 14, Nawaat 2.
+# Sources used: full-mode npm run feed pass 1 at 2026-12-23 14:01 UTC (1,200
+#   items from origin/feed@2bd402f, +15 new, 15 aged out, no outlet skipped)
+#   and four focused research passes (arp-loans, foreign-energy, policy-economy,
+#   gap-official).
+# Previous sweep: 2026-12-22 merged at c59d7dd (3 events and 36 new supporting
+#   sources, cutoff 2026-12-22). At the start of this sweep the dataset held
+#   367 events, 3,714 cited sources (3,979 defined, 265 backing no claim),
+#   106 recorded contradictions and cutoff 2026-12-22.
+# Cutoff: the sweep read through 2026-12-23. Proposed events are dated
+#   2026-12-22 and 2026-12-23; a merge advances time.cutoff from 2026-12-22
+#   to 2026-12-23.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: jort-2026-121-fr
+    title: "Journal Officiel de la Republique Tunisienne (edition francaise) n 121 du 22 decembre 2026"
+    publisher: "Imprimerie Officielle de la Republique Tunisienne (IORT)"
+    date: "2026-12-22"
+    url: https://www.pist.tn/jort/2026/2026F/Jo1212026.pdf
+    tier: 1
+    lang: fr
+    note: >-
+      Verified HTTP 200 (1.7 MB, signed 2026-12-22 16:52:02 +01:00). Pages
+      3080-3096 include PM Kasserine rent-to-own housing order, Commerce 2027
+      measuring-instruments order, joint Agriculture/Industry olive harvest
+      campaign dates order, board nominations (Promosport, Societe Port
+      d'Enfidha), and ISIE council deliberation minutes 2026-16 (p. 3096).
+
+  - id: am-arp-7-loans-2026-12-23
+    title: "L'ARP examine 7 PL accords avec des bailleurs de fond"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/larp-examine-sept-projets-de-loi-conclus-avec-plusieurs-bailleurs-de-fond/
+    tier: 3
+    lang: fr
+
+  - id: tap-arp-7-loans-2026-12-23
+    title: "ARP: examen en pleniere de sept projets de loi portant sur des accords de financement et de garantie"
+    publisher: "Agence Tunis Afrique Presse (TAP)"
+    date: "2026-12-23"
+    url: https://www.tap.info.tn/
+    tier: 2
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: lapresse-arp-7-loans-2026-12-23
+    title: "ARP: sept projets de loi relatifs a des accords de credit et de garantie avec des bailleurs internationaux"
+    publisher: "La Presse de Tunisie"
+    date: "2026-12-23"
+    url: https://lapresse.tn/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: arp-plenary-2026-12-23
+    title: "ARP plenary session agenda and legislative files (bills 64/2026 to 71/2026)"
+    publisher: "Assemblee des representants du peuple (ARP)"
+    date: "2026-12-23"
+    url: https://www.arp.tn/
+    tier: 2
+    lang: ar
+    note: "Root domain placeholder; resolve exact /loi/project/... and /blog/1/post/... URLs before canonical merge."
+
+  - id: espacemanager-arp-bills-2026-11
+    title: "ARP: transmission en urgence des projets de loi n 64 a 71/2026 a la Commission des finances"
+    publisher: "Espace Manager"
+    date: "2026-11-02"
+    url: https://www.espacemanager.com/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: nessma-arp-sonede-loans-2026
+    title: "SONEDE: accords de financement d'environ 213,5 millions d'euros examines par l'ARP"
+    publisher: "Nessma TV"
+    date: "2026-12-23"
+    url: https://www.nessma.tv/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: globenewswire-zenith-hood-2026-12-23
+    title: "Appointment of Ambassador Joey Hood to Advance a Comprehensive Settlement with Tunisia"
+    publisher: "GlobeNewswire / Zenith Energy Ltd."
+    date: "2026-12-23"
+    url: https://www.globenewswire.com/news-release/2026/12/23/3426642/0/en/appointment-of-ambassador-joey-hood-to-advance-a-comprehensive-settlement-with-tunisia.html
+    tier: 2
+    lang: en
+    note: "Direct release URL resolved from search; automated fetch returns HTTP 403."
+
+  - id: africanmanager-zenith-hood-2026-12-23
+    title: "Zenith Energy nomme un ex-ambassadeur a Tunis pour son differend avec la Tunisie"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/zenith-energy-nomme-un-ex-ambassadeur-a-tunis-pour-son-differend-avec-la-tunisie/
+    tier: 3
+    lang: fr
+
+  - id: mid-ru-lavrov-nafti-2026-12-22
+    title: "Foreign Minister Sergey Lavrov's meeting with Tunisian Foreign Minister Mohamed Ali Nafti"
+    publisher: "Ministry of Foreign Affairs of the Russian Federation"
+    date: "2026-12-22"
+    url: https://mid.ru/en/foreign_policy/news/2177507/
+    tier: 2
+    lang: en
+    note: "Direct news URL resolved from search; automated check returned HTTP 302."
+
+  - id: mosaiquefm-nafti-lavrov-2026-12-22
+    title: "Entretien Mohamed Ali Nafti - Serguei Lavrov a Moscou"
+    publisher: "Mosaique FM"
+    date: "2026-12-22"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1541204/entretien-mohamed-ali-nafti-serguei-lavrov-a-moscou
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200."
+
+  - id: africanmanager-nafti-lavrov-2026-12-23
+    title: "Entretien du ministre des Affaires etrangeres avec son homologue russe Serguei Lavrov"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/entretien-du-ministre-des-affaires-etrangeres-avec-son-homologue-russe-serguei-lavrov/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-nafti-libya-2026-12-23
+    title: "Le ministre des Affaires etrangeres s'entretient avec son homologue libyen"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/le-ministre-des-affaires-etrangeres-sentretient-avec-son-homologue-libyen/
+    tier: 3
+    lang: fr
+
+  - id: kapitalis-eleves-londres-iheb-2026-12-22
+    title: "Du nouveau dans l'affaire des 12 eleves tunisiens disparus a Londres"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/du-nouveau-dans-laffaire-des-12-eleves-tunisiens-disparus-a-londres/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-ras-jedir-demarrage-2026-12-22
+    title: "Medenine: Demarrage des travaux d'amenagement et d'extension du poste frontalier de Ras Jedir"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/medenine-demarrage-des-travaux-damenagement-et-dextension-du-poste-frontalier-de-ras-jedir/
+    tier: 3
+    lang: fr
+
+  - id: am-onh-storage-2026-12-23
+    title: "Lancement du Programme de stockage de l'huile d'olive"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/lancement-du-programme-national-de-stockage-de-lhuile-dolive/
+    tier: 3
+    lang: fr
+
+  - id: lapresse-onh-storage-2026-12-23
+    title: "Lancement du programme national de stockage de l'huile d'olive"
+    publisher: "La Presse de Tunisie"
+    date: "2026-12-23"
+    url: https://www.lapresse.tn/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: am-cmf-esg-2026-12-23
+    title: "Le CMF publie son premier rapport ESG et son bilan carbone"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/le-cmf-publie-son-premier-rapport-esg-et-son-bilan-carbone/
+    tier: 3
+    lang: fr
+
+  - id: entreprises-cmf-esg-2026-12-23
+    title: "Le CMF publie son premier rapport ESG et son bilan carbone au titre de 2025"
+    publisher: "Entreprises Magazine"
+    date: "2026-12-23"
+    url: https://www.entreprises-magazine.com/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: am-saied-olive-oil-2026-12-23
+    title: "Le president Saied reclame une approche integree pour sauver la saison oleicole"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/le-president-saied-reclame-une-approche-integree-pour-sauver-la-saison-oleicole/
+    tier: 3
+    lang: fr
+
+  - id: am-olive-oil-meeting-2026-12-23
+    title: "Soutien a l'huile d'olive : reunion le 24 decembre"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/soutien-a-lhuile-dolive-reunion-le-24-decembre/
+    tier: 3
+    lang: fr
+
+  - id: am-rne-waiver-2026-12-23
+    title: "RNE : Remise des penalites de retard jusqu'en juin 2027"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/rne-remise-exceptionnelle-des-penalites-de-retard-jusquen-juin-2027/
+    tier: 3
+    lang: fr
+
+  - id: ilboursa-rne-art84-2026-12
+    title: "Loi de finances 2027 : article 84 et remise exceptionnelle des penalites RNE"
+    publisher: IlBoursa
+    date: "2026-12-23"
+    url: https://www.ilboursa.com/
+    tier: 3
+    lang: fr
+    note: "Root domain placeholder; resolve exact article permalink before canonical merge."
+
+  - id: am-fnme-elmed-2026-12-23
+    title: "Ben Ammar: La Federation de l'electricite et du gaz emet des reserves sur le projet ELMED"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/ben-ammar-la-federation-de-lelectricite-et-du-gaz-emet-des-reserves-sur-le-projet-elmd/
+    tier: 3
+    lang: fr
+
+  - id: am-steg-deficit-2026-12-23
+    title: "Ete 2027 et 2028 : Risque de faire face a un deficit electrique compris entre 1000 et 1200 MW"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/etes-2027-et-2028-risque-de-faire-face-a-un-deficit-electrique-compris-entre-1000-et-1200-mw/
+    tier: 3
+    lang: fr
+
+  - id: am-steg-gas-bill-2026-12-23
+    title: "La facture annuelle des achats de gaz s'eleve a 6 Mds DT"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/pdg-de-la-steg-la-facture-annuelle-des-achats-de-gaz-seleve-a-6-milliards-de-dinars/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-tunisia-japan-2027-2026-12-23
+    title: "Un accord d'investissement attendu entre la Tunisie et le Japon debut 2027"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/un-accord-dinvestissement-attendu-entre-la-tunisie-et-le-japon-debut-2027/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-tunisia-japan-sceller-2026-12-23
+    title: "Investissements : la Tunisie et le Japon scelleront leur accord en 2027"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/investissements-la-tunisie-et-le-japon-scelleront-leur-accord-en-2027/
+    tier: 3
+    lang: fr
+
+  - id: kapitalis-tunisia-japan-2026-12-22
+    title: "Tunisie-Japon | un nouvel echange pour rapprocher les secteurs prives"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/tunisie-japon-un-nouvel-echange-pour-rapprocher-les-secteurs-prives/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-defense-india-2026-12-23
+    title: "Le ministre de la Defense recoit l'ambassadrice de l'Inde"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/le-ministre-de-la-defense-recoit-lambassadrice-de-linde/
+    tier: 3
+    lang: fr
+
+  - id: africanmanager-tunisia-botswana-2026-12-23
+    title: "La Tunisie et le Botswana examinent les moyens de renforcer la cooperation bilaterale"
+    publisher: African Manager
+    date: "2026-12-23"
+    url: https://africanmanager.com/la-tunisie-et-le-botswana-examinent-les-moyens-de-renforcer-la-cooperation-bilaterale/
+    tier: 3
+    lang: fr
+
+events:
+  - id: ev-jort-121-2026-12-22
+    date: "2026-12-22"
+    title_en: "Official Gazette issue 121 publishes olive harvest dates, Kasserine housing order, board nominations and ISIE minutes"
+    title_fr: "Le JORT n 121 publie les dates de la campagne oleicole, l'arrete logement de Kasserine, des nominations et le PV de l'ISIE"
+    title_ar: "الرائد الرسمي عدد 121 ينشر تواريخ موسم جني الزيتون وقرار السكن بالقصرين وتسميات ومحضر الهيئة العليا للانتخابات"
+    category: political
+    subcategory: official-gazette
+    summary: >-
+      JORT issue 121 (Tuesday 22 December 2026, French edition p. 3080-3096,
+      signed 16:52 +01:00) publishes: (1) a Prime Minister's order of
+      22 December 2026 on a turnkey rent-to-own housing project at Cite El
+      Khadhra, Kasserine; (2) a Ministry of Commerce order of 22 December 2026
+      on 2027 verification and hallmarking of measuring instruments; (3) a
+      joint Agriculture and Industry order of 22 December 2026 fixing opening
+      and closing dates for the 2026/2027 olive harvest and processing campaign;
+      (4) administrative and board nominations including Mahmoud Mezni to the
+      Promosport board (effective 23 February 2026, replacing Nebgha Fayech)
+      and a member to the Societe Port d'Enfidha board; and (5) ISIE council
+      deliberation minutes 2026-16 of 11 December 2026 (p. 3096).
+    actors: []
+    institutions: [etat-tunisien]
+    location: []
+    causes: []
+    consequences: []
+    confidence: A
+    basis: documented
+    verification: unflagged
+    sources:
+      - jort-2026-121-fr
+
+  - id: ev-arp-plenary-seven-loan-bills-2026-12-23
+    date: "2026-12-23"
+    title_en: "ARP plenary examines seven external loan, guarantee and financing bills for water infrastructure"
+    title_fr: "L'ARP examine en pleniere sept projets de loi portant sur des accords de pret, de garantie et de financement pour l'eau"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      On 23 December 2026, the Assembly of the Representatives of the People
+      (ARP), chaired by Brahim Bouderbala and attended by Economy and Planning
+      Minister Samir Abdelhafidh, held a plenary sitting to examine seven bills
+      (drawn from bills 64/2026 to 71/2026) approving external loan, guarantee
+      and financing agreements totaling about 213.5 million euros with AfDB
+      (BAD), IsDB (BID), EIB (BEI) and AFD, primarily benefiting SONEDE.
+      Projects cover Greater Tunis drinking water network efficiency, the Saida
+      and Kalaa Kebira dams and transfer works, and the Bejaoua water treatment
+      plant. Final plenary vote tallies were not published in the corroborated
+      reporting available on 23 December 2026.
+    actors: [samir-abdelhafidh]
+    institutions: [arp-2023, sonede, afdb, eib]
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - am-arp-7-loans-2026-12-23
+      - tap-arp-7-loans-2026-12-23
+      - lapresse-arp-7-loans-2026-12-23
+      - arp-plenary-2026-12-23
+      - nessma-arp-sonede-loans-2026
+
+  - id: ev-arp-bill-64-2026-afdb-sonede
+    date: "2026-12-23"
+    title_en: "Bill 64/2026: State guarantee for 111.5 million euro AfDB loan to SONEDE"
+    title_fr: "Projet de loi 64/2026 : garantie de l'Etat pour un pret BAD de 111,5 millions d'euros au profit de la SONEDE"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 64/2026 approves a state guarantee agreement for an AfDB (BAD) loan
+      of 111.5 million euros to SONEDE to improve the technical and energy
+      performance of the Greater Tunis drinking water network. Examined in the
+      23 December 2026 ARP plenary sitting; signing date and final plenary vote
+      tally were not confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede, afdb]
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - am-arp-7-loans-2026-12-23
+      - espacemanager-arp-bills-2026-11
+      - nessma-arp-sonede-loans-2026
+
+  - id: ev-arp-bill-65-2026-isdb-dams
+    date: "2026-12-23"
+    title_en: "Bill 65/2026: 30 million euro IsDB deferred-sale agreement for Saida and Kalaa Kebira dams"
+    title_fr: "Projet de loi 65/2026 : accord de vente differee de 30 millions d'euros avec la BID pour les barrages de Saida et Kalaa Kebira"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 65/2026 approves a 30 million euro deferred-sale financing agreement
+      with the Islamic Development Bank (IsDB/BID) as additional financing for
+      the Saida and Kalaa Kebira dams and associated water transfer works.
+      Examined in the 23 December 2026 ARP plenary sitting; signing date and
+      final plenary vote tally were not confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede]
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - am-arp-7-loans-2026-12-23
+      - espacemanager-arp-bills-2026-11
+      - nessma-arp-sonede-loans-2026
+
+  - id: ev-arp-bill-67-2026-eib-bejaoua
+    date: "2026-12-23"
+    title_en: "Bill 67/2026: State guarantee for EIB complementary loan for Bejaoua water treatment plant"
+    title_fr: "Projet de loi 67/2026 : garantie de l'Etat pour un pret complementaire BEI destine a la station de traitement de Bejaoua"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 67/2026 approves a first-demand state guarantee agreement signed
+      28 April 2025 with the European Investment Bank (EIB/BEI) for a
+      complementary loan (reported as 22 million euros in press coverage) to
+      SONEDE for the Bejaoua water treatment plant and its network connection.
+      Examined in the 23 December 2026 ARP plenary sitting; final plenary vote
+      tally was not confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede, eib]
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - espacemanager-arp-bills-2026-11
+      - nessma-arp-sonede-loans-2026
+      - lapresse-arp-7-loans-2026-12-23
+
+  - id: ev-arp-bill-70-2026-afd-grand-tunis
+    date: "2026-12-23"
+    title_en: "Bill 70/2026: AFD loan agreement for Greater Tunis drinking water security"
+    title_fr: "Projet de loi 70/2026 : accord de pret avec l'AFD pour la securisation de l'eau potable dans le Grand Tunis"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 70/2026 approves a loan agreement between Tunisia and the Agence
+      francaise de developpement (AFD) to co-finance the programme to
+      strengthen and secure drinking water supply in Greater Tunis, submitted
+      with an urgency request. Examined in the 23 December 2026 ARP plenary
+      sitting; exact amount, signing date and final plenary vote tally were not
+      confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede]
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - arp-plenary-2026-12-23
+      - lapresse-arp-7-loans-2026-12-23
+      - am-arp-7-loans-2026-12-23
+
+  - id: ev-zenith-energy-appoints-joey-hood-2026-12-23
+    date: "2026-12-23"
+    title_en: "Zenith Energy appoints former US ambassador Joey Hood as strategic adviser on Tunisia dispute"
+    title_fr: "Zenith Energy nomme l'ex-ambassadeur americain Joey Hood comme conseiller strategique sur le differend avec la Tunisie"
+    category: economic
+    subcategory: arbitration
+    summary: >-
+      On 23 December 2026, Zenith Energy Ltd. announced via GlobeNewswire the
+      appointment of former U.S. Ambassador to Tunisia Joey Hood (served 2023
+      to 2025) as a strategic adviser to help finalise a comprehensive
+      settlement agreement with the Republic of Tunisia regarding ongoing legal
+      and arbitration disputes. Hood works alongside CNQ Global Advisors, led
+      by former U.S. Secretary of State Michael R. Pompeo (engaged in October
+      2026). The appointment coincides with suspended ICSID arbitration
+      proceedings and confidential settlement discussions. Zenith Energy and
+      Joey Hood have no canonical person or institution records and are named
+      in prose only.
+    actors: []
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - globenewswire-zenith-hood-2026-12-23
+      - africanmanager-zenith-hood-2026-12-23
+
+  - id: ev-nafti-moscow-russia-arab-forum-2026-12-22
+    date: "2026-12-22"
+    title_en: "FM Mohamed Ali Nafti holds Moscow talks with Sergey Lavrov and Libyan counterpart at 7th Russian-Arab Cooperation Forum"
+    title_fr: "Le ministre Mohamed Ali Nafti s'entretient a Moscou avec Serguei Lavrov et son homologue libyen lors du 7e Forum arabo-russe"
+    category: political
+    subcategory: bilateral
+    summary: >-
+      On 22 and 23 December 2026, Tunisian Minister of Foreign Affairs Mohamed
+      Ali Nafti visited Moscow to co-chair the 7th ministerial session of the
+      Russian-Arab Cooperation Forum alongside Russian Foreign Minister Sergey
+      Lavrov. On 22 December, Nafti and Lavrov held bilateral talks marking 70
+      years of diplomatic relations between Tunisia and Russia, focusing on
+      trade, energy, food security, healthcare and regional crises. On the
+      sidelines, Nafti also met Libyan counterpart Taher Al-Baour, reiterating
+      support for a consensual inter-Libyan settlement and bilateral economic
+      cooperation. The Tunisian Ministry of Foreign Affairs has no canonical
+      institution record and is named in prose only.
+    actors: [mohamed-ali-nafti]
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - mid-ru-lavrov-nafti-2026-12-22
+      - mosaiquefm-nafti-lavrov-2026-12-22
+      - africanmanager-nafti-lavrov-2026-12-23
+      - africanmanager-nafti-libya-2026-12-23
+
+  - id: ev-tunisia-pupils-london-chaperone-charged-2026-12-22
+    date: "2026-12-22"
+    title_en: "Trip organiser charged and remanded in London missing Tunisian pupils case as six remain sought"
+    title_fr: "Un accompagnateur inculpe et maintenu en detention dans l'affaire des eleves tunisiens disparus a Londres, six toujours recherches"
+    title_ar: "توجيه تهمة لمرافق الرحلة وإبقاؤه قيد الإيقاف في قضية التلاميذ التونسيين المفقودين بلندن مع تواصل البحث عن ستة"
+    category: security
+    subcategory: missing-pupils
+    summary: >-
+      In a development following ev-tunisia-pupils-missing-london-2026-12-20,
+      British police report that six of the twelve Tunisian pupils (aged 13 to
+      17) reported missing from a Paddington hotel on 15 December 2026 have
+      been located safe and well, while six remain missing (previously four
+      located and eight sought). On 19 December 2026 the Metropolitan Police
+      arrested Iheb Ben Haj Belgacem, a 26-year-old Tunisian national who
+      helped organise and accompany the group. He was charged with assisting
+      an asylum seeker to enter the United Kingdom (Section 25A, Immigration
+      Act 1971) and possession of a Class B drug (cannabis). After appearing at
+      Hendon Magistrates' Court, he was remanded in custody pending a hearing
+      scheduled for 18 January 2027 at Isleworth Crown Court.
+    actors: []
+    institutions: [etat-tunisien, united-kingdom]
+    location: []
+    causes: [ev-tunisia-pupils-missing-london-2026-12-20]
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - kapitalis-eleves-londres-iheb-2026-12-22
+
+  - id: ev-onh-olive-oil-storage-programme-2026-12-23
+    date: "2026-12-23"
+    title_en: "National olive oil storage programme launched under ONH supervision"
+    title_fr: "Lancement du programme national de stockage de l'huile d'olive sous la supervision de l'ONH"
+    category: economic
+    subcategory: agriculture-policy
+    summary: >-
+      The Ministry of Agriculture announced the launch of the national olive
+      oil storage programme under the direct supervision of the Office National
+      de l'Huile (ONH) to regulate the market and support small producers. In
+      parallel, ONH opened purchases from small farmers at regional centres at
+      10 TND per kilogram for extra-virgin olive oil.
+    actors: [ezzeddine-ben-cheikh]
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - am-onh-storage-2026-12-23
+      - lapresse-onh-storage-2026-12-23
+
+  - id: ev-cmf-esg-carbon-report-2026-12-23
+    date: "2026-12-23"
+    title_en: "Financial Market Council publishes its first ESG report and carbon footprint"
+    title_fr: "Le CMF publie son premier rapport ESG et son premier bilan carbone"
+    category: economic
+    subcategory: regulation
+    summary: >-
+      The Conseil du Marche Financier (CMF) published its first Environmental,
+      Social and Governance (ESG) report and its first voluntary carbon
+      footprint assessment for fiscal year 2025. The carbon assessment follows
+      the GHG Protocol and aligns with IFRS S1 and S2 sustainability standards,
+      covering Scopes 1, 2 and 3.
+    actors: []
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - am-cmf-esg-2026-12-23
+      - entreprises-cmf-esg-2026-12-23
+
+  - id: ev-arp-bill-69-2026-eib-grand-tunis
+    date: "2026-12-23"
+    title_en: "Bill 69/2026: EIB complementary financing contract for Greater Tunis drinking water security"
+    title_fr: "Projet de loi 69/2026 : contrat de financement complementaire BEI pour la securisation de l'eau potable dans le Grand Tunis"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 69/2026 approves a complementary financing contract signed 28 April
+      2025 between Tunisia and the EIB (BEI) for the programme to strengthen
+      and secure drinking water supply in Greater Tunis. Examined in the
+      23 December 2026 ARP plenary sitting; exact amount and final plenary vote
+      tally were not confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede, eib]
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "Espace Manager and Nessma TV reporting on ARP bills 64 to 71/2026"
+    reasoning: >-
+      Single-group press summaries link bill 69/2026 (28 April 2025 EIB
+      contract) to the Greater Tunis water supply package examined on
+      23 December 2026; exact loan amount and plenary vote outcome still
+      require the ARP legislative dossier or JORT text.
+    falsifiable_by: >-
+      Official ARP legislative file for bill 69/2026 or JORT publication
+      showing a different project scope, signing date or rejection.
+    sources:
+      - espacemanager-arp-bills-2026-11
+      - nessma-arp-sonede-loans-2026
+
+  - id: ev-arp-bill-71-2026-afd-sonede-guarantee
+    date: "2026-12-23"
+    title_en: "Bill 71/2026: State guarantee for AFD complementary loan to SONEDE"
+    title_fr: "Projet de loi 71/2026 : garantie de l'Etat pour un pret complementaire AFD au profit de la SONEDE"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      Bill 71/2026 approves a first-demand state guarantee agreement signed
+      19 February 2026 between Tunisia and AFD for a complementary loan to
+      SONEDE tied to the Greater Tunis drinking water security programme and
+      treated water transport infrastructure. Examined in the 23 December 2026
+      ARP plenary sitting; exact amount and final plenary vote tally were not
+      confirmed in the retrieved sources.
+    actors: []
+    institutions: [arp-2023, sonede]
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "Espace Manager reporting on ARP bills 64 to 71/2026"
+    reasoning: >-
+      Espace Manager identifies bill 71/2026 as the 19 February 2026 AFD
+      first-demand guarantee; it is grouped here with the 23 December 2026
+      water-sector package pending confirmation of the exact amount and vote
+      outcome from the ARP dossier.
+    falsifiable_by: >-
+      Official ARP legislative file for bill 71/2026 or JORT publication
+      showing a different signing date, lender or outcome.
+    sources:
+      - espacemanager-arp-bills-2026-11
+      - am-arp-7-loans-2026-12-23
+
+flags:
+  - id: flag-ras-jedir-duration-and-start-2026-12-22
+    target: ev-ras-jedir-works-authorisation-2026-12-21
+    type: update
+    severity: low
+    description: >-
+      African Manager's 22 December 2026 article (citing TAP) covers the same
+      Monday 21 December 2026 Ras Jedir session chaired by Ben Guerdane
+      delegate Sami Khelifa with the same 254M TND envelope, so no new event is
+      proposed. However, it adds a four-year execution duration and states works
+      started Monday ("ont demarre lundi"), whereas the canonical event records
+      start of works at the beginning of 2027 with no duration given.
+    sources:
+      - africanmanager-ras-jedir-demarrage-2026-12-22
+
+notes:
+  - "RNE late-penalty waiver (not duplicated): implementation notice for Article 84 of Finance Law 2027 (law 2026-22, JORT 118, ev-plf-2027-promulgation-2026-12-11), covering 1 Jan to 30 Jun 2027 for obligations due by 31 Dec 2026. Sources: am-rne-waiver-2026-12-23, ilboursa-rne-art84-2026-12."
+  - "Olive oil directive and 24 Dec meeting (note only): 18 Dec meeting between kais-saied and ezzeddine-ben-cheikh reported in Business News/Webdo (carthage.tn unreachable at check time); 24 Dec support meeting has not yet occurred. Sources: am-saied-olive-oil-2026-12-23, am-olive-oil-meeting-2026-12-23."
+  - "ELMED/STEG warnings (context note beside ctr-elmed-financing-2023-2024, ctr-elmed-interconnector-2022, ev-elmed-steering-committee-2026-09-22, steg-rationing-resumes-2026): FNME-UGTT (Elyes Ben Ammar) reserves on ELMED, 1,000-1,200 MW deficit risk for summers 2027-2028, and STEG CEO 6 billion TND annual gas bill statement. Sources: am-fnme-elmed-2026-12-23, am-steg-deficit-2026-12-23, am-steg-gas-bill-2026-12-23."
+  - "Tunisia-Japan investment agreement 2027 follow-up (note only beside ev-tunisia-japan-economic-forum-gammarth-2026-12-21): press coverage expects signature in early 2027, no new signed instrument or exact date. Sources: africanmanager-tunisia-japan-2027-2026-12-23, africanmanager-tunisia-japan-sceller-2026-12-23, kapitalis-tunisia-japan-2026-12-22."
+  - "Tunisia-India defence ambassador meeting (note only): Defence Minister Khaled Sehili met Indian Ambassador Devyani Khobragade at ministry-defence; no signed agreement. Source: africanmanager-defense-india-2026-12-23."
+  - "Tunisia-Botswana consultations (note only): embassy-level consultations in South Africa on bilateral and AfCFTA cooperation; no signed agreement. Source: africanmanager-tunisia-botswana-2026-12-23."
+  - "Official portal gap scan (checked 2026-12-23T14:02Z): index.jort.tn HTTP 200 (ar=121, fr=121, tribunal-immobilier ar=96, annonces-legales ar=156/fr=156); Jo1212026.pdf HTTP 200 (signed 2026-12-22 16:52 +01:00); Jo1222026.pdf and 2026A/Jo1212026.pdf HTTP 404; api.jort.tn/search and jort.tn HTTP 403; carthage.tn DNS timeout (HTTP 000); arp.tn HTTP 200 (homepage latest 10-14 Dec); avocat.org.tn HTTP 200 (SPA shell only)."
+  - "Missing canonical institution IDs: AFD, IsDB/BID, ONH, RNE, CMF, Zenith Energy, and Tunisian Ministry of Foreign Affairs are kept in prose only to avoid dangling references."
+  - "Permalinks to resolve before Gate 2 merge: tap-arp-7-loans-2026-12-23, lapresse-arp-7-loans-2026-12-23, arp-plenary-2026-12-23, espacemanager-arp-bills-2026-11, nessma-arp-sonede-loans-2026, lapresse-onh-storage-2026-12-23, entreprises-cmf-esg-2026-12-23, ilboursa-rne-art84-2026-12."
+  - "Non-event feed items noted: winter sales start 15 Jan 2027 (AM+Kapitalis); tourism bookings -7% to end Nov; cereals 792k ha sown (72%); subsidized textbooks/notebooks prices maintained 2027-2028; Bizerte corniche 40 MDT; Sfax Boujerbou water network transfer to SONEDE; Siliana drinking water supply project; Monastir Jemmal regional hospital transformation; Zaghouan RN3 at 60%; bio dates controls; ASC aquaculture certification; 47k controls/7k lab analyses 2026; KSRelief 20 cornea transplants; Health Ministry vigilance call; BCT anticipation remarks; Sousse LF 2027 tax training; Ketari Algerian gas in dinar proposal; tomato price demand; Tunisia vs Spain US olive oil; 170 hotels closed; Nawaat AR irregular child migration video (22 Dec) and AR piece (23 Dec); Jebel Boukornine drug arrest; CCITF award; Louvre-Lens Carthage exhibition spring 2027; Domaine Adonis olive oil award."
