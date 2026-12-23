@@ -98,7 +98,7 @@ export function loadSearch(): Promise<void> {
 						stored?.kind === 'relationship' ? 0.45 : 1
 				}
 			});
-			index.addAll(built);
+			await index.addAllAsync(built, { chunkSize: 150 });
 			mini = index;
 			docs = built;
 			byId = new Map(built.map((d) => [d.id, strip(d)]));

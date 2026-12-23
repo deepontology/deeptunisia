@@ -44,6 +44,19 @@
 	let subject = $state('ben-ali');
 
 	const institutions = $derived([...ds.institutions].sort((a, b) => a.order - b.order));
+	const sortedPeople = $derived([...ds.people].sort((a, b) => nameOf(a).localeCompare(nameOf(b))));
+
+	const HOLDER_PAGE = 100;
+	let holderLimit = $state(HOLDER_PAGE);
+	$effect(() => {
+		void instFilter;
+		void layerFilter;
+		void fromYear;
+		void toYear;
+		void app.basisFloor;
+		void app.activeLayers;
+		holderLimit = HOLDER_PAGE;
+	});
 
 	const range = $derived<[number, number]>([
 		Date.UTC(Math.min(fromYear, toYear), 0, 1),
@@ -72,7 +85,7 @@
 		);
 	});
 
-	// --- Query 2: people who served in BOTH sets ------------------------------
+	const shownOfficeholders = $derived(officeholders.slice(0, holderLimit));
 	//
 	// This is the query that finds bridge figures, and it is the one the underlying
 	// research kept reaching for by hand.
@@ -240,7 +253,7 @@
 			<fieldset>
 				<legend>{t('investigate.subject')}</legend>
 				<select bind:value={subject}>
-					{#each [...ds.people].sort((a, b) => nameOf(a).localeCompare(nameOf(b))) as p (p.id)}
+					{#each sortedPeople as p (p.id)}
 						<option value={p.id}>{nameOf(p)}</option>
 					{/each}
 					{#each institutions as i (i.id)}
@@ -271,7 +284,7 @@
 						</tr>
 					</thead>
 					<tbody>
-						{#each officeholders as p (p.id)}
+						{#each shownOfficeholders as p (p.id)}
 							<tr>
 								<td class="who">
 									<a
@@ -291,6 +304,16 @@
 						{/each}
 					</tbody>
 				</table>
+				{#if officeholders.length > shownOfficeholders.length}
+					<div class="more-rows">
+						<Button variant="outline" size="xs" onclick={() => (holderLimit += HOLDER_PAGE)}>
+							+{Math.min(HOLDER_PAGE, officeholders.length - shownOfficeholders.length)}
+						</Button>
+						<Button variant="ghost" size="xs" onclick={() => (holderLimit = officeholders.length)}>
+							{officeholders.length}
+						</Button>
+					</div>
+				{/if}
 			{/if}
 		{:else if mode === 'crossings'}
 			<h2>{format(app.locale, 'investigate.crossingsCount', { n: crossings.length })}</h2>
@@ -690,5 +713,10 @@
 		td.num {
 			grid-column: 2;
 		}
+	}
+	.more-rows {
+		display: flex;
+		gap: var(--s-2);
+		padding-top: var(--s-4);
 	}
 </style>

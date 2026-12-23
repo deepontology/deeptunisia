@@ -192,27 +192,36 @@ export function parseContent(raw: string, locale: string): ContentDoc {
 	return doc;
 }
 
-// All content files, bundled as raw strings. import.meta.glob is build-time:
-// adding a file means adding it here implicitly, and the en/fr/ar sibling checks
-// in test-i18n.ts keep the set honest.
+// All content files, bundled as raw strings and parsed lazily on first read.
+// import.meta.glob is build-time: adding a file means adding it here implicitly,
+// and the en/fr/ar sibling checks in test-i18n.ts keep the set honest.
 const FILES = import.meta.glob('../content/*.md', { eager: true, query: '?raw', import: 'default' }) as Record<
 	string,
 	string
 >;
 
-const loaded: Record<string, Record<string, ContentDoc>> = {};
+const rawByView: Record<string, Record<string, string>> = {};
 for (const [path, raw] of Object.entries(FILES)) {
 	const name = path.match(/\/([^/]+)\.([a-z]{2})\.md$/);
 	if (!name) continue;
-	(loaded[name[1]] ??= {})[name[2]] = parseContent(raw, name[2]);
+	(rawByView[name[1]] ??= {})[name[2]] = raw;
 }
 
+const parsedCache: Record<string, Record<string, ContentDoc>> = {};
+
 /** The available views, for tests and the smoke audit. */
-export const CONTENT_VIEWS = Object.keys(loaded).sort();
+export const CONTENT_VIEWS = Object.keys(rawByView).sort();
 
 /** A content document in the reader's locale, falling back to en. */
 export function content(view: string, locale: string): ContentDoc {
-	const set = loaded[view];
+	const set = rawByView[view];
 	if (!set) throw new Error(`no content files for view "${view}"`);
-	return set[locale] ?? set.en;
+	const lang = set[locale] !== undefined ? locale : 'en';
+	const viewCache = (parsedCache[view] ??= {});
+	let doc = viewCache[lang];
+	if (!doc) {
+		doc = parseContent(set[lang], lang);
+		viewCache[lang] = doc;
+	}
+	return doc;
 }

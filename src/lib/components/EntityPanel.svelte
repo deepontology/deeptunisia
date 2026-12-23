@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { loadTimelines, type TimelineItems } from '$lib/timelines';
+	import { timelineFor } from '$lib/timelines';
 	import type { Snippet } from 'svelte';
 	import { app } from '$lib/state.svelte';
 	import { format } from '$lib/i18n';
@@ -134,18 +134,9 @@
 		return rel.from === id ? rel.to : rel.from;
 	}
 
-	// Spec §9 — the derived per-entity timeline. Items come from the build
-	// (buildTimeline in build-data.ts), never authored; rendering lives in
-	// EntityTimeline (one axis, undated counted rather than drawn).
-	let timelineIndex = $state<Record<string, TimelineItems>>({});
-	$effect(() => {
-		let live = true;
-		void loadTimelines().then((x) => {
-			if (live) timelineIndex = x;
-		});
-		return () => (live = false);
-	});
-	const timeline = $derived(timelineIndex[id] ?? []);
+	// Spec §9 — the derived per-entity timeline, computed on demand from the
+	// in-memory graph without fetching the 3.2 MB static/timelines.json index.
+	const timeline = $derived(timelineFor(id));
 
 	/**
 	 * Trade, debt and energy figures for a foreign-state institution, so the

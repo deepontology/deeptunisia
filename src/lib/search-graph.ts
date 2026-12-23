@@ -157,9 +157,9 @@ function strip(d: Doc | Hit): Hit {
 	return { id, kind, name, detail, layer, date };
 }
 
-/** Build the index, once. Resolves when `searchGraph` can answer. */
+/** Build the index, once, yielding between chunks to avoid main-thread stalls. */
 export function buildGraphIndex(): Promise<void> {
-	building ??= ensureEnglishProse().then(() => {
+	building ??= ensureEnglishProse().then(async () => {
 		docs = buildDocs();
 		const index = new MiniSearch<Doc>({
 			fields: ['name', 'haystack'],
@@ -177,7 +177,7 @@ export function buildGraphIndex(): Promise<void> {
 					stored?.kind === 'relationship' ? 0.45 : 1
 			}
 		});
-		index.addAll(docs);
+		await index.addAllAsync(docs, { chunkSize: 150 });
 		byId = new Map(docs.map((d) => [d.id, strip(d)]));
 		mini = index;
 		// Built without the prose (offline): let the next open of the palette try again.
