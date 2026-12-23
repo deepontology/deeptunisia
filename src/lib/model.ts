@@ -235,8 +235,8 @@ export function possiblyActive(iv: Interval, t: number): boolean {
 	return time.possiblyActive(iv, t);
 }
 
-export function resolveInterval(start: string | null, end: string | null): Interval {
-	return time.resolveInterval(start, end);
+export function resolveInterval(start?: string | null, end?: string | null): Interval {
+	return time.resolveInterval(start ?? undefined, end ?? undefined);
 }
 
 /** 0 = not active, 1 = possibly active, 2 = certainly active. */

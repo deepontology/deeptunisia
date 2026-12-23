@@ -150,7 +150,7 @@
 	let worldMod = $state<typeof WorldCountries | null>(null);
 	const iso2 = $derived((institution as { iso2?: string } | undefined)?.iso2 ?? null);
 	$effect(() => {
-		if (!browser || !iso2 || worldMod) return;
+		if (!browser || !institution || worldMod) return;
 		let live = true;
 		import('$lib/world/countries').then((m) => {
 			if (live) worldMod = m;
@@ -180,10 +180,11 @@
 	 * IDS data, keyed by the graph entity id.
 	 */
 	const instBody = $derived.by(() => {
-		if (!institution) return null;
-		const body = debt?.bodies[institution.id];
+		const d = worldMod?.debt;
+		if (!institution || !d) return null;
+		const body = d.bodies[institution.id];
 		if (!body) return null;
-		const i = debt!.years.indexOf(currentYear);
+		const i = d.years.indexOf(currentYear);
 		if (i < 0) return null;
 		const stock = body.stock[i];
 		const disbursed = body.disbursed[i];

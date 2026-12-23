@@ -142,7 +142,7 @@ export function timelineFor(entityId: string): TimelineItems {
 				endPrecision: 'unknown',
 				status: 'unknown',
 				raw: { start: d.date ?? null, end: null }
-			}
+			} as TimelineItem['interval']
 		});
 	}
 	items.sort((a, b) => a.interval.startEarliest - b.interval.startEarliest);
