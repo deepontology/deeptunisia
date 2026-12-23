@@ -1,0 +1,2116 @@
+# daily-2026-12-22: daily dataset sweep (full mode), consolidated candidate file
+#
+# Window swept: after 2026-12-21T21:37:06Z (the newest feed item of the 2026-12-21
+#   sweep, merged at 051e7d3) through 2026-12-22T13:44:59Z (the newest item after
+#   this sweep's full feed pass 2). 53 items were screened: African Manager 41,
+#   Kapitalis 11, Al Jazeera 1.
+# Sources used: full-mode npm run feed pass 2 at 2026-12-22 14:05 UTC (1,200
+#   items from origin/feed@7345e3e, +16 new, 16 aged out, no outlet skipped)
+#   and direct reading of the outlets and official sites listed in the source
+#   notes below.
+# Previous sweep: 0198 (2026-12-21) is merged on main at 051e7d3 (PR #237) and
+#   was deployed on 2026-12-22; its 6 events and 86 sources are canonical and
+#   not repeated. At the start of this sweep the dataset held 364 events, 3,677
+#   cited sources (3,943 defined, 266 backing no claim) and cutoff 2026-12-21.
+# Cutoff: the sweep read through 2026-12-22. The proposed events are dated
+#   10, 15 and 21-22 December 2026; a merge advances time.cutoff from 2026-12-21
+#   to 2026-12-22.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: am-food-trade-balance-2026-12-22
+    title: "La balance commerciale alimentaire enregistre un excédent de 761,1 MDT"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/la-balance-commerciale-alimentaire-enregistre-un-excedent-de-7611-mdt/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La balance commerciale alimentaire a enregistré, au cours des onze
+      premiers mois de l'année 2026, un excédent de 761,1 millions de dinars,
+      enregistrant ainsi un taux de couverture de 111,2 % à fin novembre 2026
+      contre 115 % à fin novembre 2025, selon les données publiées par
+      l'Observatoire National de l'Agriculture (ONAGRI).
+    note: >-
+      ONAGRI eleven-month trade figures: surplus driven by olive oil exports
+      (+25.2%) despite cereal imports (+22.4%); food exports +12.4%, imports
+      +16.2%; offset 2.9% of the overall trade deficit. A statistical release,
+      not a new act.
+
+  - id: am-electricity-peak-2026-12-22
+    title: "Électricité : face au pic de 7 100 MW, la course contre la montre pour 2027 !"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/electricite-face-au-pic-de-7-100-mw-la-course-contre-la-montre-pour-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Ezzedine Khalfallah, expert en stratégie énergétique, a indiqué que pour
+      l'été 2027 la demande devrait augmenter de 4 %, avec une charge de pointe
+      prévue aux alentours de 7 100 mégawatts.
+    note: >-
+      Expert interview on Expresso, 21 December 2026: STEG capacity and demand
+      management, contracts with industrial users to cut peak consumption,
+      smart tariffs, and over 60% of air conditioners bought on the parallel
+      market. No decision or figure from an official document.
+
+  - id: am-covid-variant-2026-12-22
+    title: "Nouveau variant du Covid: Faut-il s'inquiéter ?"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/nouveau-variant-du-covid-faut-il-sinquieter/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le professeur en virologie Dr Mahjoub Ouni a déclaré que le nouveau
+      variant du coronavirus responsable du syndrome respiratoire du Moyen-Orient
+      (MERS) ne possède pas le potentiel épidémique propre au coronavirus.
+    note: >-
+      Health explainer interview on Radio Nationale; no Tunisian case or
+      official measure reported.
+
+  - id: kapitalis-olive-oil-us-2026-12-22
+    title: "Huile d'olive | La Tunisie rivalise avec l'Espagne sur le marché américain"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/huile-dolive-la-tunisie-rivalise-avec-lespagne-sur-le-marche-americain/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      En octobre 2026, la Tunisie a devancé l'Espagne pour devenir le principal
+      fournisseur d'huile d'olive des États-Unis : 8 750 tonnes contre 10 640
+      tonnes pour l'Espagne sur l'ensemble, selon les données de la Commission
+      américaine du commerce international.
+    note: >-
+      USITC October 2026 trade data relayed by Olive Oil Times: Tunisian
+      shipments 8.74 thousand tonnes, Spanish 10.64 thousand tonnes overall,
+      Tunisia first in October. Trade statistics, not an act.
+
+  - id: kapitalis-nurses-emigration-2026-12-22
+    title: "Accélération des flux d'émigration des infirmiers tunisiens"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/acceleration-des-flux-demigration-des-infirmiers-tunisiens/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le président de l'Association tunisienne des infirmiers, Rabeh Khelifi, a
+      mis en garde contre les répercussions de l'émigration des infirmiers sur
+      le secteur de la santé publique en Tunisie.
+    note: >-
+      Khelifi on Diwan FM, 21 December 2026: destinations Germany (about 40%),
+      Canada, Italy, France, China and African countries; ISST January 2026
+      study of expatriate nurses (84.6% cite low pay); ATCT average annual
+      growth of 14% in international health recruitment; call for a special
+      status for the profession. Statements, no new act.
+
+  - id: am-nouri-libya-reception-2026-12-22
+    title: "Nouri: La Tunisie réaffirme son soutien à un règlement politique libyo-libyen"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/nouri-la-tunisie-reaffirme-son-soutien-a-un-reglement-politique-libyo-libyen/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Lors d'une réception organisée à Tunis à l'occasion du 75e anniversaire de
+      l'indépendance de la Libye, le ministre de l'Intérieur, Khaled Nouri, a
+      réaffirmé la position de la Tunisie sur le dossier libyen.
+    note: >-
+      Nouri restated support for a Libyan-Libyan political settlement free of
+      foreign interference and cited the mixed commission meeting of 10-11
+      November 2026 and draft MoUs. A reception statement, no new act.
+
+  - id: am-aesthetic-medicine-2026-12-22
+    title: "Médecine esthétique : un cadre juridique réclamé"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/medecine-esthetique-un-cadre-juridique-reclame/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le syndicat tunisien des médecins esthétiques a appelé à renforcer le
+      contrôle sur le terrain effectué par le ministère de la Santé et les
+      structures compétentes pour vérifier la nature des activités exercées
+      dans les centres de médecine esthétique.
+    note: >-
+      Syndicate statement of 21 December 2026: asks for a legislative framework,
+      publication of the cahier des charges, enforcement of Law 91-21 articles
+      6-9 and sanctions for illegal practice. A demand, no act.
+
+  - id: am-tozeur-dates-sales-2026-12-22
+    title: "Tozeur : Lancement d'une opération de vente directe de dattes et de produits dérivés"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/tozeur-lancement-dune-operation-de-vente-directe-de-dattes-et-de-produits-derives/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Complexe interprofessionnel commun des dattes de Tozeur a mis en place
+      un point de vente directe du producteur au consommateur, consacré aux
+      dattes et à leurs produits dérivés, jusqu'au 27 décembre courant.
+    note: >-
+      TAP-sourced local sales operation with 16 exhibitors, prices 3 to 8
+      dinars, aimed at promoting local production. A local market initiative.
+
+  - id: am-japan-medical-training-2026-12-22
+    title: "La Tunisie et le Japon examinent les perspectives de coopération en matière de formation médicale"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/la-tunisie-et-le-japon-examinent-les-perspectives-de-cooperation-en-matiere-de-formation-medicale/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'ambassadeur de Tunisie au Japon, Ahmed Chafra, a rencontré Atsushi
+      Yamazaki, représentant de la société Toray Medical, afin d'examiner la
+      contribution de l'entreprise au programme de formation médicale spécialisée
+      destiné à des médecins de plusieurs pays africains et organisé en Tunisie.
+    note: >-
+      Meeting on Monday 21 December 2026 per a Tunisian embassy communique:
+      preparation of the third phase of the programme and strengthening
+      Tunisia's role as a regional medical training hub. Follow-up to the
+      Tunisia-Japan forum, no agreement signed.
+
+  - id: kapitalis-himpara-interreg-2026-12-22
+    title: "924 000 euros pour soutenir les PME en Tunisie et en Sicile"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/924-000-euros-pour-soutenir-les-pme-en-tunisie-et-en-sicile/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Une plateforme transfrontalière destinée à soutenir les micro, petites et
+      moyennes entreprises tunisiennes et siciliennes actives dans les secteurs
+      de l'économie circulaire, verte et bleue, sera opérationnelle à partir de
+      janvier 2027 dans le cadre d'Interreg Next Italie-Tunisie 2021-2027.
+    note: >-
+      H.Impa.Ra project: total budget 924,000 euros, 831,600 euros (90%) from
+      the EU, coordinated by Ass.For.Seo with Bic Sicilia, Faculte des sciences
+      de Tunis and INSTM; preparatory meetings on 14 December 2026. An
+      EU-funded project launch, not a Tunisian government act.
+
+  - id: am-hainan-visa-exemption-2026-12-22
+    title: "Les Tunisiens exemptés de visa pour les séjours de courte durée dans la province chinoise de Hainan"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/les-tunisiens-exemptes-de-visa-pour-les-sejours-de-courte-duree-dans-la-province-chinoise-de-hainan/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Les ressortissants tunisiens titulaires d'un passeport ordinaire peuvent
+      désormais se rendre sans visa dans la province chinoise de Hainan pour
+      des séjours ne dépassant pas 30 jours, et ce, depuis le 18 décembre 2026,
+      a annoncé l'ambassade de Tunisie à Pékin.
+    note: >-
+      Chinese immigration measure effective 18 December 2026, announced by the
+      Tunisian embassy in Beijing: 30-day visa-free stays for tourism, business,
+      family, medical or sports purposes; transit via Guangzhou from 1 February
+      2027. A foreign measure, noted.
+
+  - id: am-nafti-russia-community-2026-12-22
+    title: "Nafti rencontre des membres de la communauté tunisienne établie en Russie"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/nafti-rencontre-des-membres-de-la-communaute-tunisienne-etablie-en-russie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre des Affaires étrangères Mohamed Ali Nafti a rencontré lundi
+      au siège de l'ambassade de Tunisie à Moscou des membres de la communauté
+      tunisienne établie en Russie, en marge de la septième session du Forum
+      de coopération arabo-russe.
+    note: >-
+      Foreign ministry communique: Nafti in Moscow for the 7th Arab-Russian
+      cooperation forum at ministerial level on 22-23 December 2026; discussed
+      consular services and community proposals. A visit, no agreement reported.
+
+  - id: am-raia-apia-2026-12-22
+    title: "Entrepreneuriat agricole : le comité de pilotage de RAIA tient sa première réunion"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/entrepreneuriat-agricole-le-comite-de-pilotage-de-raia-tient-sa-premiere-reunion/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Agence de promotion des investissements agricoles (APIA) a tenu lundi
+      la première réunion du comité de pilotage du projet RAIA, en présence de
+      partenaires internationaux et de structures nationales concernées.
+    note: >-
+      APIA/FAO/ILO project funded with Dutch support, launched 10 October 2025,
+      covering Bizerte, Nabeul, Zaghouan, Siliana, Sfax and Medenine: 120
+      creation and 240 extension projects, more than 1,000 jobs targeted.
+      First steering committee meeting, no new instrument.
+
+  - id: am-otic-xtk058-device-2026-12-22
+    title: "Massage électrique XTK-058 : l'OTIC réclame la saisie des appareils vendus en Tunisie"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/massage-electrique-xtk-058-lotic-reclame-la-saisie-des-appareils-vendus-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'organisation tunisienne pour informer le consommateur (OTIC) a réclamé
+      la saisie conservatoire des unités du modèle XTK-058 vendues en Tunisie
+      et leur analyse en laboratoire, après une alerte européenne Safety Gate.
+    note: >-
+      OTIC statement of 21 December 2026: EU alert A12/00712/24, DEHP, cadmium
+      and chlorinated paraffins found; asks ministries to investigate the
+      import circuit and suspend sales. A consumer-safety demand, no decision.
+
+  - id: am-bizerte-yacht-2026-12-22
+    title: "Bizerte : Des mesures contre le propriétaire du yacht échoué à Menzel Jemil"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/bizerte-des-mesures-contre-le-proprietaire-du-yacht-echoue-a-menzel-jemil/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le gouverneur de Bizerte, Salem Ben Yaacoub, a appelé à accélérer le
+      retrait du yacht échoué sur les côtes de la région de Rimal dans la
+      délégation de Menzel Jemil et à adopter des mesures contraignantes à
+      l'égard de son propriétaire.
+    note: >-
+      Sectoral meeting at the Bizerte governorate on Monday 21 December 2026;
+      the yacht ran aground on 2 December 2026. A local administrative meeting.
+
+  - id: am-mdhilla-tsp-2026-12-22
+    title: "L'usine Mdhilla 1 couvre plus de 100 % des besoins en engrais TSP"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/lusine-mdhilla-1-couvre-plus-de-100-des-besoins-en-engrais-tsp/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'usine Mdhilla 1, relevant du Groupe Chimique Tunisien, a distribué
+      environ 40 184 tonnes de Triple Super Phosphate jusqu'au 18 décembre 2026,
+      dépassant les besoins estimés de la campagne 2026-2027 (40 000 tonnes),
+      soit un taux de couverture de 100,46 %.
+    note: >-
+      GCT plant figures relayed by African Manager: TSP distributions up 42.32%
+      year on year; all phosphate fertilizers (DAP and TSP) 135,284 tonnes, up
+      15.09%. Operating figures, not a new act.
+
+  - id: am-sousse-transport-conference-2026-12-22
+    title: "Transport intelligent: Sousse abrite une conférence sur la logistique et la mobilité durable"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/transport-intelligent-sousse-abrite-une-conference-sur-la-logistique-et-la-mobilite-durable/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La 2e conférence internationale sur le transport intelligent et la
+      logistique 2026 s'est ouverte lundi à Sousse sous l'égide du gouverneur
+      Sofien Tanfouri, en lien avec la stratégie nationale du transport à
+      l'horizon 2040.
+    note: >-
+      Academic conference on smart transport, logistics and sustainable
+      mobility; governor Tanfouri and University of Sousse president spoke. No
+      decision announced.
+
+  - id: am-gabes-ammonitre-exercise-2026-12-22
+    title: "Gabès : la protection civile simule une intervention à l'usine Ammonitre"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/gabes-la-protection-civile-simule-une-intervention-a-lusine-ammonitre/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'usine Ammonitre accueillera mardi un exercice d'application de la
+      protection civile, a annoncé la direction régionale de Gabès, dans le
+      cadre de la convention liant l'ONPC au Groupe chimique tunisien.
+    note: >-
+      Civil protection drill at the GCT Ammonitre plant in Gabes, under a
+      standing ONPC-GCT convention. A routine exercise.
+
+  - id: am-japanese-investments-2026-12-22
+    title: "Évolution significative des investissements japonais en Tunisie"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/evolution-significative-des-investissements-japonais-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Nacef Ben Khiria, président de la Chambre tuniso-japonaise, a confirmé une
+      évolution significative des investissements japonais en Tunisie,
+      accompagnée d'une diversification des produits manufacturés.
+    note: >-
+      Ben Khiria on Radio Nationale on the sidelines of the Tunisia-Japan
+      economic forum: Japanese firms setting up research and development
+      centres in Tunisia and higher local value added. Statements, follow-up
+      to ev-tunisia-japan-economic-forum-gammarth-2026-12-21.
+
+  - id: am-conde-nast-2026-12-22
+    title: "Tunis parmi les 27 destinations mondiales, selon Condé Nast Traveler"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/tunis-parmi-les-27-destinations-mondiales-selon-conde-nast-traveler/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le magazine américain de voyage Condé Nast Traveler a retenu Tunis parmi
+      les 27 destinations mondiales à visiter en 2027, ainsi que dans son top 10
+      des destinations africaines de l'année.
+    note: >-
+      Tourism ranking article: Medina programme, Dar Ben Gacem, Dar Ben Turkia,
+      Carthage museum reopening, B7L9, Sidi Bou Said. No act.
+
+  - id: am-tunis-el-manar-ranking-2026-12-22
+    title: "Classement des universités arabes : Tunis El Manar se hisse au 14ème rang"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/classement-des-universites-arabes-tunis-el-manar-se-hisse-au-14eme-rang/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L'Université de Tunis El Manar occupe le 14ème rang des meilleures
+      institutions arabes dans l'édition 2026 du classement des universités
+      arabes (AArU), qui a évalué 274 universités dans 20 pays.
+    note: >-
+      University ranking press release; first in Tunisia, first in the Maghreb,
+      fourth in North Africa. A ranking, no act.
+
+  - id: africanmanager-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "Tunisie – Afrique du Sud : accord visant à renforcer la coopération économique et commerciale"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/tunisie-afrique-du-sud-accord-visant-a-renforcer-la-cooperation-economique-et-commerciale/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Centre de Promotion des Exportations (CEPEX) et l’organisme sud-africain
+      Eastern Cape Development Corporation (ECDC) viennent de signer un
+      protocole d’accord visant à renforcer la coopération économique et
+      commerciale entre la Tunisie et l’Afrique du Sud, en marge de la quatrième
+      édition des » Tunisia Africa Business Meetings « (TABM), tenue récemment à
+      Tunis.
+    note: >-
+      Window item read in full (feed timestamp 2026-12-22T10:13:06Z). It
+      attributes the accord to a CEPEX communique published Tuesday (22
+      December), lists the agreed scope, notes the Eastern Cape dimension and
+      says the connection was facilitated by the Swiss Import Promotion
+      Programme (SIPPO). It does not name signatories, give a day within TABM or
+      link the communique.
+
+  - id: kapitalis-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "Impulser les échanges entre la Tunisie et l’Afrique du Sud"
+    publisher: Kapitalis
+    date: "2026-12-22"
+    url: https://kapitalis.com/tunisie/2026/12/22/impulser-les-echanges-entre-la-tunisie-et-lafrique-du-sud/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      À l’occasion de la 4e édition des Tunisia Africa Business Meetings (TABM),
+      tenue les 9 et 10 décembre 2026 à Tunis, le Centre de Promotion des
+      Exportations (Cepex) et l’organisme sud-africain Eastern Cape Development
+      Corporation (ECDC) ont signé un protocole d’accord visant à renforcer la
+      coopération économique et commerciale entre la Tunisie et l’Afrique du
+      Sud. [...] L’accord a été signé par M. Mourad Ben Hassine, Pdg du Cepex,
+      et Akho Skenjana, directeur exécutif de l’ECDC.
+    note: >-
+      Window item read in full (feed timestamp 2026-12-22T12:15:03Z). It places
+      the signing at TABM held 9-10 December 2026 in Tunis without giving the
+      exact day, and names Mourad Ben Hassine (Pdg du Cepex) and Akho Skenjana
+      (directeur exécutif de l'ECDC). It adds the SIPPO background (first contact
+      at In-Cosmetics in Spain in 2023, then the SIPPO Forum in Switzerland in
+      2024) and the scope. Tag page also names Mourad Ben Hassine.
+
+  - id: tap-fr-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "Tunisie – Afrique du Sud : signature d'un protocole d'accord visant à renforcer la coopération économique et commerciale"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-22"
+    url: https://www.tap.info.tn/fr/Portail-Economie/20939377-tunisie-afrique
+    tier: 2
+    lang: fr
+    excerpt: >-
+      TUNIS, 22 déc. (TAP)-Le Centre de Promotion des Exportations (CEPEX) et
+      l’organisme sud-africain Eastern Cape Development Corporation (ECDC)
+      viennent de signer un protocole d’accord visant à renforcer la coopération
+      économique et commerciale entre...
+    note: >-
+      State news agency; page timestamp 22/12/2026 10:39, read with curl -k.
+      The page truncates after the first paragraph behind "Plus"; the full
+      French text was read through WebManagerCenter's "WMC avec TAP" copy (same
+      TAP text) and gives no signatories, exact day, instrument number or text.
+      Headline and opening also matched the search-index entry.
+
+  - id: tap-en-tunisia-south-africa-cepex-ecdc-2026-12-22
+    title: "Tunisia and South Africa sign agreement to boost trade and investment ties"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-22"
+    url: https://www.tap.info.tn/en/Portal-Economy/20939642-tunisia-and-south
+    tier: 2
+    lang: en
+    excerpt: >-
+      TUNIS, December 22 (TAP) – The Export Promotion Centre (CEPEX) and South
+      Africa's Eastern Cape Development Corporation (ECDC) have signed a
+      memorandum of understanding aimed at strengthening economic and trade
+      cooperation between the two...
+    note: >-
+      State news agency English edition; page timestamp 22/12/2026 11:11, read
+      with curl -k. The page truncates after the first paragraph behind "More".
+      It calls the instrument a memorandum of understanding; the full English
+      account was read through Nessma TV's TAP-bylined translation, which names
+      the signatories and places the signing during the fourth TABM recently
+      organized in Tunis.
+
+  - id: wmc-tap-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "CEPEX : un accord avec l’Afrique du Sud pour ouvrir de nouveaux marchés aux entreprises tunisiennes"
+    publisher: WebManagerCenter (WMC avec TAP)
+    date: "2026-12-22"
+    url: https://www.webmanagercenter.com/2026/12/22/579799/cepex-un-accord-avec-lafrique-du-sud-pour-ouvrir-de-nouveaux-marches-aux-entreprises-tunisiennes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      D’après un communiqué publié mardi par le CEPEX, cet accord prévoit
+      notamment l’intensification des échanges d’informations économiques et
+      commerciales, l’identification d’opportunités d’affaires et
+      d’investissement, l’organisation de rencontres professionnelles BtoB,
+      ainsi que l’accompagnement des entreprises tunisiennes et sud-africaines
+      dans leurs démarches de prospection et d’accès aux marchés respectifs.
+    note: >-
+      Read in full, byline "WMC avec TAP", dated 22 December 2026. Carries the
+      French TAP text attributing the account to a CEPEX communique published
+      Tuesday; states TABM was "tenue récemment à Tunis". Gives the scope, the
+      Eastern Cape prospects and SIPPO facilitation; names no signatory and
+      gives no exact day or link to the communique.
+
+  - id: lapresse-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "Tunisie-Afrique du Sud : le CEPEX ouvre de nouvelles perspectives aux entreprises tunisiennes"
+    publisher: La Presse de Tunisie
+    date: "2026-12-22"
+    url: https://www.lapresse.tn/2026/12/22/tunisie-afrique-du-sud-le-cepex-ouvre-de-nouvelles-perspectives-aux-entreprises-tunisiennes/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le mémorandum d’entente a été signé en marge de la quatrième édition des
+      Rencontres d’affaires tuniso-africaines, récemment organisée à Tunis, par
+      le président-directeur général du CEPEX, Mourad Ben Hassine, et le
+      directeur exécutif de l’ECDC, Akho Skingana, selon les informations
+      publiées par le Centre.
+    note: >-
+      Read in full, dated 22 December 2026. Calls the instrument a "mémorandum
+      d'entente"; places the TABM "récemment organisée à Tunis"; gives the
+      signatories as Mourad Ben Hassine (président-directeur général du CEPEX)
+      and Akho Skingana (directeur exécutif de l'ECDC); says SIPPO contributed
+      to the first contacts in 2023 and subsequent meetings; gives no exact day
+      or link to the communique.
+
+  - id: entreprisesmagazine-tunisie-exportations-cepex-ecdc-2026-12-22
+    title: "Tunisie – Exportations : Le CEPEX s’allie à l’ECDC pour gagner du terrain en Afrique du Sud"
+    publisher: Entreprises Magazine
+    date: "2026-12-22"
+    url: https://www.entreprises-magazine.com/tunisie-exportations-le-cepex-sallie-a-lecdc-pour-gagner-du-terrain-en-afrique-du-sud/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Centre de Promotion des Exportations (CEPEX) et l’Eastern Cape
+      Development Corporation (ECDC) d’Afrique du Sud ont conclu un protocole
+      d’accord pour intensifier les relations d’affaires et le commerce entre
+      les deux pays. Conclu par Mourad Ben Hassine, Président-Directeur Général
+      du CEPEX et Akho Skenjan, Directeur exécutif de l’ECDC, en marge de la
+      4ème édition « Tunisia Africa Business Meetings » (TABM)...
+    note: >-
+      Read in full, dated 22 December 2026 on the page (a search-index news
+      timestamp of 21 December 17:07 GMT appears to be an indexing offset; the
+      article screenshot filename is 2026-12-22 104242). Names "Akho Skenjan"
+      as ECDC directeur exécutif, gives the TABM occasion and scope,
+      and details the SIPPO connection (In-Cosmetics Spain 2023, SIPPO Forum
+      Switzerland 2024). Gives no exact day.
+
+  - id: tuniscope-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+    title: "Tunisie – Afrique du Sud : le CEPEX et l'ECDC scellent un accord pour booster les échanges"
+    publisher: Tuniscope
+    date: "2026-12-22"
+    url: https://www.tuniscope.com/article/447302/business/economie/tunisie-ndash-afrique-du-sud-le-cepex-et-l-ecdc-scellent-un-accord-pour-booster-les-echanges-021713
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le Centre de promotion des exportations (CEPEX) et l’agence sud-africaine
+      Eastern Cape Development Corporation (ECDC) ont paraphé un protocole
+      d’accord destiné à densifier les relations économiques et commerciales
+      entre Tunis et Pretoria. L’annonce a été officialisée mardi dans un
+      communiqué du CEPEX, après une signature intervenue en marge de la 4e
+      édition des Tunisia Africa Business Meetings (TABM) à Tunis.
+    note: >-
+      Read in full, published 22 December 2026 (listed at 13:16 Tunis time). It
+      attributes the announcement to a CEPEX communique issued Tuesday ("mardi")
+      and places the signature in the margins of TABM in Tunis; names no
+      signatory and gives no exact day or link to the communique.
+
+  - id: nessma-en-cepex-south-africa-agreement-2026-12-22
+    title: "CEPEX signs agreement with South African institution"
+    publisher: Nessma TV (English), byline TAP
+    date: "2026-12-22"
+    url: https://www.nessma.tv/en/tunisia/actu/cepex-signs-agreement-with-south-african-institution/611978
+    tier: 3
+    lang: en
+    excerpt: >-
+      The memorandum of understanding was signed during the fourth edition of
+      the Tunisian-African Business Meetings event, recently organized in Tunis,
+      by the CEO of the Export Promotion Center, Mourad Ben Hassine, and the
+      executive director of the Eastern Cape Development Corporation, Akho
+      Skengana, according to a publication by the Center.
+    note: >-
+      TAP-bylined English translation, Tuesday 22 December 2026 10:00, read in
+      full. It calls the instrument a memorandum of understanding, says it was
+      signed during the fourth TABM recently organized in Tunis, names Mourad
+      Ben Hassine as CEO of the Export Promotion Center and Akho Skengana as
+      ECDC executive director, and describes the scope and SIPPO facilitation.
+      Not an independent witness; it is the English translation of the TAP
+      dispatch.
+
+  - id: sippo-tn-cepex-ecdc-testimonials-2026-11-27
+    title: "From Connection to Collaboration: SIPPO Facilitates a New Partnership Between CEPEX and ECDC"
+    publisher: SIPPO Tunisia (Swiss Import Promotion Programme)
+    date: "2026-11-27"
+    url: https://www.sippo.tn/en/news/testimonials-from-cepex-and-ecdc
+    tier: 2
+    lang: en
+    excerpt: >-
+      These exchanges have already resulted in a tangible outcome: a Memorandum
+      of Understanding between CEPEX and ECDC is currently being finalized and
+      is expected to be signed soon.
+    note: >-
+      Read in full, dated 27 November 2026. Quotes Linda Lubengu (Trade
+      Promotion Specialist, ECDC South Africa) and Sami Hassen (Central Director,
+      CEPEX Tunisia). Traces the first CEPEX-ECDC contact to In-Cosmetics in
+      Spain in 2023 and later exchanges at SIPPO forums in Switzerland. Published
+      before TABM; it says the MoU was still being finalised and expected to be
+      signed soon, so it corroborates SIPPO's facilitation and the pre-signing
+      state but not the signature itself.
+
+  - id: ecdc-about-leadership
+    title: "About ECDC - Corporate Profile and Leadership"
+    publisher: Eastern Cape Development Corporation (ECDC)
+    date: "?"
+    url: https://www.ecdc.co.za/aboutecdc
+    tier: 2
+    lang: en
+    excerpt: >-
+      Akho Skenjana - Acting Executive Manager: Economic Development & Sector
+      Support.
+    note: >-
+      Official ECDC site read at source on 22 December 2026; page undated. Under
+      "Executive Managers" it lists Simpiwe Somdyala as Chief Executive Officer
+      and Akho Skenjana as Acting Executive Manager: Economic Development &
+      Sector Support. Resolves the spelling "Akho Skenjana" against the press
+      variants Skenjan/Skingana/Skengana and shows his ECDC title differs from
+      the press description "executive director". The page does not mention
+      Tunisia or the MoU. ECDC's media centre and blog sitemap were also checked
+      and showed no post on this agreement at check time.
+
+  - id: tap-ar-ena-china-governance-academy-2026-12-21
+    title: "خلال ندوة في بيكين: توقيع إتفاقية تعاون بين المدرسة الوطنية للإدارة والأكاديمية الوطنية الصينية للحوكمة"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-21"
+    url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-Portal-Politic/20937734-%D8%AE%D9%84%D8%A7%D9%84-%D9%86%D8%AF%D9%88%D8%A9-%D9%81%D9%8A-%D8%A8%D9%8A%D9%83%D9%8A%D9%86
+    tier: 2
+    lang: ar
+    excerpt: >-
+      تونس 21 ديسمبر 2026 (وات)- تم مؤخرا توقيع إتفاقية تعاون بين المدرسة الوطنية
+      للإدارة والأكاديمية الوطنية الصينية للحوكمة، تهدف إلى إرساء إطار للتعاون
+      والشراكة بين الجانبين يشمل خاصة تبادل الخبرات والتجارب وتنظيم الدورات
+      التكوينية والبحوث العلمية في المجالات ذات الأولوية، والهادفة إلى دعم القدرات
+      وتطوير الكفاءات.
+    note: >-
+      State news agency; page timestamp 21/12/2026 19:08. The site answers an
+      automated GET with only the headline and lede (the rest sits behind
+      "المزيد"), so the full TAP Arabic dispatch was read through Assabah News's
+      syndication ending "(وات)" and checked against Radio Nationale's text; the
+      lede here is the TAP page's own. The dispatch attributes the account to
+      an ENA communique published that Monday and names the signatories as ENA
+      director خولة العبيدي and academy president "تساي تشي". It gives no
+      signing day, instrument number, duration, budget or legal form.
+
+  - id: tap-en-ena-china-governance-academy-2026-12-21
+    title: "ENA and China National Academy of Governance ink cooperation agreement"
+    publisher: Tunis Afrique Presse (TAP)
+    date: "2026-12-21"
+    url: https://www.tap.info.tn/en/Portal-Politics/20937835-ena-and-china
+    tier: 2
+    lang: en
+    excerpt: >-
+      TUNIS, Dec. 21, 2026 (TAP) - The National School of Administration (ENA)
+      and China National Academy of Governance recently inked a cooperation
+      agreement aimed at establishing a partnership framework between the two
+      institutions.
+    note: >-
+      Read at source with curl -k (the site's TLS chain is incomplete) at
+      21/12/2026 20:49; the public page truncates after the first paragraph
+      ("More"), so only the lede was read. It confirms the English rendering of
+      the two institutions and the phrase "recently inked"; signatory names are
+      not in the visible lede.
+
+  - id: assabah-tap-ena-china-governance-academy-2026-12-21
+    title: "توقيع اتفاقية تعاون بين المدرسة الوطنية للإدارة والأكاديمية الوطنية الصينية للحوكمة"
+    publisher: Assabah News
+    date: "2026-12-21"
+    url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1129873-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تم مؤخرا توقيع إتفاقية تعاون بين المدرسة الوطنية للإدارة والأكاديمية الوطنية
+      الصينية للحوكمة، تهدف إلى إرساء إطار للتعاون والشراكة بين الجانبين يشمل خاصة
+      تبادل الخبرات والتجارب وتنظيم الدورات التكوينية والبحوث العلمية في المجالات
+      ذات الأولوية، والهادفة إلى دعم القدرات وتطوير الكفاءات. وقد وقعت كل من مديرة
+      المدرسة الوطنية للإدارة خولة العبيدي ورئيس الأكاديمية الوطنية الصينية للحوكمة
+      "تساي تشي" هذه الاتفاقية، في إطار الندوة الحوارية رفيعة المستوى التي تنظمها
+      الشبكة الصينية العربية لأبحاث السياسات وبناء القدرات، من 8 إلى 21 ديسمبر
+      الجاري بالعاصمة الصينية بيكين، حول "القيادة والحوكمة الرقمية والذكاء الاصطناعي
+      في الإدارة العامة"، وفق بلاغ نشرته المدرسة الوطنية اليوم الإثنين.
+    note: >-
+      Read in full, published Monday 21 December 2026 at 19:53 and ending
+      "(وات)". It carries the TAP Arabic dispatch and is the full-text source
+      used for the two signatories' names and the ENA communique attribution;
+      it adds no independent detail beyond TAP.
+
+  - id: wmc-tap-ena-china-governance-academy-2026-12-22
+    title: "Tunisie-Chine : l’ENA signe un accord de coopération avec l’Académie nationale de gouvernance"
+    publisher: WebManagerCenter (WMC avec TAP)
+    date: "2026-12-22"
+    url: https://www.webmanagercenter.com/2026/12/22/579762/tunisie-chine-lena-signe-un-accord-de-cooperation-avec-lacademie-nationale-de-gouvernance/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Ecole nationale d’administration (ENA) et l’Académie nationale de
+      gouvernance de Chine ont récemment signé un accord de coopération visant à
+      établir un cadre de partenariat entre les deux institutions.
+    note: >-
+      Read in full; byline "WMC avec TAP", published 22 December 2026 at 10:04.
+      It is the full French TAP text: scope (exchange of expertise and
+      experience, training sessions, scientific research in priority fields),
+      the 8-21 December Beijing seminar and its theme, "communiqué publié
+      lundi", and the network's November 2024 launch in Beijing. It names the
+      signatories only by office ("la directrice de l'ENA et le président de
+      l'Académie nationale de gouvernance de Chine").
+
+  - id: africanmanager-ena-china-governance-academy-2026-12-22
+    title: "Accord de coopération entre l’ENA et l’Académie nationale de gouvernance de Chine"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/accord-de-cooperation-entre-lena-et-lacademie-nationale-de-gouvernance-de-chine/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’Ecole nationale d’administration (ENA) et l’Académie nationale de
+      gouvernance de Chine ont récemment signé un accord de coopération visant à
+      établir un cadre de partenariat entre les deux institutions.
+    note: >-
+      The window item, read in full; dated 22 December 2026 on the page (window
+      timestamp 2026-12-22T09:14:10Z). Its text is the same TAP/ENA communique
+      copy as WebManagerCenter's; it names no signatory and adds no independent
+      witness.
+
+  - id: ena-site-director-ar-2026-12-04
+    title: "اختتام أشغال الحلقة التكوينية الثالثة عشر لمعهد القيادة الإدارية"
+    publisher: Ecole Nationale d'Administration (ENA), Tunisie
+    date: "2026-12-04"
+    url: https://www.ena.tn/ar/%d8%af%d9%88%d8%b1%d8%a9-%d8%aa%d9%83%d9%88%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d9%83%d9%88%d9%91%d9%86%d9%8a%d9%86/
+    tier: 2
+    lang: ar
+    excerpt: >-
+      أشرفت السيدة خولة العبيدي، مديرة المدرسة الوطنية للإدارة، يوم الخميس 3
+      ديسمبر 2026، بمقر المدرسة، على اختتام أشغال الحلقة التكوينية الثالثة عشر
+      لمعهد القيادة الإدارية بعنوان سنة 2026، في مجال “التصرف الإداري الحديث”
+      بمشاركة 42 دارسة ودارس.
+    note: >-
+      Read at source (ENA post dated 2026-12-04; event dated 3 December 2026).
+      It confirms the Arabic spelling and title of the ENA director in December
+      2026. It does not mention China or an agreement. The ENA site's latest
+      post in its WordPress REST index was dated 11 December 2026 and its
+      /ar/actualites-ar/ listing did not show the 21 December communique at
+      check time.
+
+  - id: ena-site-director-fr-2025-01-08
+    title: "Visite d’une délégation de l’Institut de Défense Nationale à l’ENA de Tunis"
+    publisher: Ecole Nationale d'Administration (ENA), Tunisie
+    date: "2025-01-08"
+    url: https://www.ena.tn/fr/elementor-25982/
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Lors de cette visite, la directrice l’ENA Mme Khaoula Laabidi a prononcé un
+      discours de bienvenue dans lequel elle a exprimé sa gratitude envers le
+      directeur général et les responsables de l’IDN...
+    note: >-
+      Read at source; ENA's French rendering of the director's name (Khaoula
+      Laabidi) matching the Arabic خولة العبيدي on the December 2026 Arabic post.
+      Predates the agreement and does not mention China.
+
+  - id: govcn-cai-qi-nag-2026-06-18
+    title: "China's State Council appoints, removes officials"
+    publisher: The State Council of the People's Republic of China (english.www.gov.cn), Xinhua
+    date: "2026-06-18"
+    url: https://english.www.gov.cn/news/202606/18/content_WS6a33f0e9c6d00ca5f9a0bb09.html
+    tier: 1
+    lang: en
+    excerpt: >-
+      BEIJING, June 18 -- The State Council, China's cabinet, announced the
+      appointment and removal of officials on Thursday. Cai Qi concurrently
+      serves as president of the National Academy of Governance, replacing Chen
+      Xi.
+    note: >-
+      Read at source. Official English record of Cai Qi's concurrent appointment
+      as president of the National Academy of Governance (announced 18 June
+      2026; the State Council gazette 2026 no. 19 dates the appointment 31 May
+      2026). It identifies the "تساي تشي" named as president in TAP's Arabic
+      dispatch but does not mention Tunisia or any agreement.
+
+  - id: yaffa-menapar-china-seminar-2026-12-16
+    title: "Palestine Chairs Arab-Chinese Conference on Leadership, Digital Governance and Artificial Intelligence"
+    publisher: Yaffa News Network
+    date: "2026-12-16"
+    url: https://www.yaffaps.com/en/page-150267.html
+    tier: 4
+    lang: en
+    excerpt: >-
+      The Middle East and North Africa Public Administration Research Network
+      (MENAPAR), chaired by the State of Palestine, in partnership with the
+      Chinese National Academy of Governance, continues to organize a high-level
+      dialogue seminar on "Leadership, Digital Governance and Artificial
+      Intelligence in Public Administration". The seminar is being held in the
+      People's Republic of China from December 8 to 21, 2026... Khoulah
+      Al-Obaidi, Director of the National School of Administration in Tunisia,
+      also praised the efforts of MENAPAR...
+    note: >-
+      Context only; does not mention the agreement. The page is
+      JavaScript-rendered and returned no article body to fetch, so the quoted
+      passage was read from the search index on 22 December 2026. It
+      independently places the seminar in China on 8-21 December 2026,
+      identifies MENAPAR and the Chinese National Academy of Governance as
+      organisers within the China-Arab network, lists Tunisia among 11 Arab
+      participating states, and gives the ENA director's name in English as
+      Khoulah Al-Obaidi.
+
+  - id: tuneps-rasjedir-ao05-2026
+    title: "AO05/2026 Projet d’Aménagement et d’Extension du Poste Frontalier Terrestre de Ras Jedir en lot unique - Fiche détails"
+    publisher: "TUNEPS - Office National des Postes Frontaliers Terrestres (acheteur public)"
+    date: "2026-06-03"
+    url: "https://www.tuneps.tn/portail/offres/details/126403/20260501665"
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Informations générales |N° A.O |20260501665 |Type |Appel d'offres national
+      (part dinar) ... Objet A.O |AO05/2026 Projet d’Aménagement et d’Extension
+      du Poste Frontalier Terrestre de Ras Jedir en lot unique |Date et heure
+      publication |03/06/2026 08:30 |Nom acheteur public |Office National des
+      Postes Frontaliers Terrestres ... Mode passation |Appel d'offres ouvert
+      |Source financement |Budget ... Dernier délai réception offres
+      |28/07/2026 10:00 |Date heure ouverture offres |28/07/2026 10:30 ...
+      Méthodologie evaluation |Moins disant
+    note: >-
+      Official procurement record on the national e-procurement portal. Direct
+      fetch of tuneps.tn from this host returned a transport error on 22 Dec
+      2026; the fields above were read from the indexed TUNEPS fiche, whose
+      notice number and object match Tunoffre's mirror. It gives the buyer
+      ONPFT, reference 05/2026, TUNEPS id 20260501665, publication 3 June 2026
+      08:30, national open tender (part dinar), civil-engineering unit-price
+      contract in a single lot, source of financing Budget, offers due 28 July
+      2026 10:00 (extended from 7 July), opening 28 July 2026 10:30, evaluation
+      lowest bidder, required classification Entreprise générale (B0) -
+      supérieure. The Arab lot label reads: طلب عروض عدد 05/2026 قسط وحيد
+      لإنجاز أشغال تهيئة وتوسعة المعبر الحدودي رأس الجدير.
+
+  - id: onpft-rasjedir-ao05-notice-2026-06-03
+    title: "AOP N°05/2026 (TUNEPS : 20260501665) relatif au Projet d’Amenagement et d’Extension du Poste Frontalier Terrestre RasJdir (Gouvernorat de medennine)"
+    publisher: Office National des Postes Frontaliers Terrestres (ONPFT)
+    date: "2026-06-03"
+    url: "http://www.onpft.tn/fr/aop-n05-2026-tuneps-20260501665-relatif-au-projet-damenagement-et-dextension-du-poste-frontalier-terrestre-rasjdir-gouvernorat-de-medennine/"
+    tier: 2
+    lang: fr
+    excerpt: >-
+      AOP N°05/2026 (TUNEPS : 20260501665 ) relatif au Projet d’Amenagement et
+      d’Extension du Poste Frontalier Terrestre RasJdir (Gouvernorat de
+      medennine)
+    note: >-
+      ONPFT's own website post announcing tender AO05/2026, verified through
+      the site's WordPress REST API (post 2771, date_gmt 2026-06-03T11:01:12Z,
+      modified 2026-06-04T13:51:35Z). The public page returned HTTP 500 with an
+      empty body on 22 Dec 2026; the title and date were served by the API.
+      Confirms ONPFT as the publishing buyer of the Ras Jedir tender. The site
+      header on ONPFT pages reads "République tunisienne | Ministère du
+      Transport".
+
+  - id: onpft-rasjedir-ao05-delay-2026-06-24
+    title: "Prolongation des Délais AOP N°05/2026 (TUNEPS : 20260501665) relatif au Projet d’Amenagement et d’Extension du Poste Frontalier Terrestre RasJdir (Gouvernorat de medennine)"
+    publisher: Office National des Postes Frontaliers Terrestres (ONPFT)
+    date: "2026-06-24"
+    url: "http://www.onpft.tn/fr/prolongation-des-delais-aop-n05-2026-tuneps-20260501665-relatif-au-projet-damenagement-et-dextension-du-poste-frontalier-terrestre-rasjdir-gouvernorat-de-medennine/"
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Prolongation des Délais AOP N°05/2026 (TUNEPS : 20260501665 ) relatif au
+      Projet d’Amenagement et d’Extension du Poste Frontalier Terrestre RasJdir
+      (Gouvernorat de medennine)
+    note: >-
+      ONPFT post 2832, via WordPress REST API: date_gmt 2026-06-24T13:26:48Z,
+      body empty. Title records a deadline extension for AO05/2026. Some search
+      indexes display a 10 July 2026 crawl date; the site's WP record is 24
+      June 2026. The TUNEPS fiche records the deadline moved from 7 July to
+      28 July 2026 after an extension of 21 days.
+
+  - id: onpft-rasjedir-works-award-2026-11-25
+    title: "Attributions du Marché relatifs à l’Aménagement et l’Extension du Poste Frontalier Terrestre RasJedir – Médenine"
+    publisher: Office National des Postes Frontaliers Terrestres (ONPFT)
+    date: "2026-11-25"
+    url: "http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-lamenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/"
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Attributions du Marché relatifs à l’Aménagement et l’Extension du Poste
+      Frontalier Terrestre RasJedir – Médenine
+    note: >-
+      ONPFT post 2982, via WordPress REST API: date_gmt 2026-11-25T11:16:28Z,
+      published under category "appels d'offres et achats publics". The post
+      body is empty at retrieval, so the title and date establish that ONPFT
+      published a works award notice on 25 November 2026 but give no winner,
+      amount or contract date.
+
+  - id: onpft-rasjedir-ta-award-2026-11-25
+    title: "Attributions du Marché relatifs à la Mission d’Assistance Technique pour suivi des Travaux Aménagement et l’Extension du Poste Frontalier Terrestre RasJedir – Médenine"
+    publisher: Office National des Postes Frontaliers Terrestres (ONPFT)
+    date: "2026-11-25"
+    url: "http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-la-mission-dassistance-technique-pour-suivi-des-travaux-amenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/"
+    tier: 2
+    lang: fr
+    excerpt: >-
+      Attributions du Marché relatifs à la Mission d’Assistance Technique pour
+      suivi des Travaux Aménagement et l’Extension du Poste Frontalier
+      Terrestre RasJedir – Médenine
+    note: >-
+      ONPFT post 2985, via WordPress REST API: date_gmt 2026-11-25T11:19:00Z,
+      body empty. Title records publication of an award notice for technical
+      assistance to monitor the Ras Jedir development and extension works.
+
+  - id: tunoffre-rasjedir-ao05-result
+    title: "AO05/2026 Projet d’Aménagement et d’Extension du Poste Frontalier Terrestre de Ras Jedir en lot unique - Résultat de l’attribution"
+    publisher: Tunoffre
+    date: "?"
+    url: "https://tunoffre.tn/ao/tender/20260501665"
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Résultat de l'attribution - Attributaire : ste bouzguenda freres
+      254,76 M DT
+    note: >-
+      Private TUNEPS mirror, read in full on 22 Dec 2026. Metadata gives
+      publication 3 June 2026 and deadline 28 July 2026 10:00; no result or
+      award date is displayed. Result line names "ste bouzguenda freres" at
+      254.76 million dinars for AO05/2026. Not an official award notice; the
+      award and amount are corroborated by TendersInfo.
+
+  - id: tunoffre-rasjedir-ao08-result
+    title: "AO 08/2026 Mission d’assistance technique pour suivi des Travaux D’aménagement et d’extension du poste frontalier de : RAS JEDIR - Résultat de l’attribution"
+    publisher: Tunoffre
+    date: "?"
+    url: "https://tunoffre.tn/ao/tender/20260701052"
+    tier: 4
+    lang: fr
+    excerpt: >-
+      Résultat de l'attribution - Attributaire : TUNISIE ENGINEERING &
+      CONSEIL - TEC 1,08 M DT
+    note: >-
+      Private TUNEPS mirror, read in full on 22 Dec 2026. Metadata gives
+      publication 13 July 2026 and deadline 14 August 2026 10:00; no award date
+      is displayed. Lists TUNISIE ENGINEERING & CONSEIL (TEC) at 1.08 million
+      dinars for the technical-assistance mission AO 08/2026, matching the
+      TND 1,083,030.9 award recorded by TunisianTenders.
+
+  - id: tendersinfo-rasjedir-ao05-award
+    title: "Contract Awarded For Ao05/2026 Projet D’Aménagement Et D’Extension Du Poste Frontalier Terrestre De Ras Jedir En Lot Unique - Société Bouzguenda Frères-Won Tender"
+    publisher: TendersInfo
+    date: "2026-12-01"
+    url: "https://tendersinfo.net/ResultDetail/Resultinformation?resultId=dEKkAcOpQx5SIgkyaC8qL12+LWkGhoNOBaD5F/hGt2c=&tenderNo=PJMc0gvEUXQbpdEDBpbhYA==&tendertype=Live"
+    tier: 4
+    lang: en
+    excerpt: >-
+      Société Bouzguenda Frères-Won Tender ... Office National Des Postes
+      Frontaliers Terrestres ... Amount Excluding Vat:214086742.3 Tnd Amount
+      Including Vat:254763223.337 Tnd ... Awarded Date 01-Dec-2026 ...
+      Completion Date 28-Feb-2027
+    note: >-
+      Tender aggregator record, TRID 15828812, read in full via curl on 22 Dec
+      2026. Names Société Bouzguenda Frères as winner and gives TND
+      214,086,742.3 excluding VAT and TND 254,763,223.337 including VAT. The
+      page carries its own disclaimer: "Contract Award Date is not an actual
+      date. Please do not consider as actual date. Kindly refer document
+      published by department for exact / correct date". Its 28 Feb 2027
+      "Completion Date" is not presented as a works completion deadline and is
+      not adopted. Verify the exact amounts and winner against the TUNEPS
+      award notice or ONPFT procurement file.
+
+  - id: tunisiantenders-rasjedir-ta-award
+    title: "Technical Assistance for the Ft Ras Jedir Development and Extension Project"
+    publisher: TunisianTenders
+    date: "2026-12-01"
+    url: "https://www.tunisiantenders.com/contract-awards/technical-assistance-for-the-ft-ras-jedir-1cee3da"
+    tier: 4
+    lang: en
+    excerpt: >-
+      Summary: Technical Assistance for the Ft Ras Jedir Development and
+      Extension Project ... Contract Date: 01 Dec 2026 ... Contract Value: TND
+      1083030.9 ... Notice Type: Award ... TNT Ref No: 30335962
+    note: >-
+      Aggregator award record read on 22 Dec 2026; the award notice reference
+      itself is login-gated. Establishes a technical-assistance award dated
+      1 Dec 2026 for TND 1,083,030.9 (1.08 M DT). The winner TEC is named by
+      Tunoffre, not on this page.
+
+  - id: radionationale-rasjedir-2026-12-21
+    title: "مطلع 2027: انطلاق أشغال تهيئة وتوسعة المعبر الحدودي رأس جدير بكلفة تناهز 254 مليون دينار"
+    publisher: Radio Nationale (الإذاعة الوطنية التونسية)
+    date: "2026-12-21"
+    url: "https://radionationale.tn/article/6b2946d1da2f5e5f98813e31/%D9%85%D8%B7%D9%84%D8%B9-2027-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%AA%D9%87%D9%8A%D8%A6%D8%A9-%D9%88%D8%AA%D9%88%D8%B3%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF%D9%8A-%D8%B1%D8%A3%D8%B3-%D8%AC%D8%AF%D9%8A%D8%B1-%D8%A8%D9%83%D9%84%D9%81%D8%A9-%D8%AA%D9%86%D8%A7%D9%87%D8%B2-254-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1"
+    tier: 3
+    lang: ar
+    excerpt: >-
+      تم اليوم الإثنين 21 ديسمبر 2026، خلال جلسة أشرف عليها معتمد بنقردان،
+      سامي خليفة، إعطاء الإذن الإداري لانطلاق أشغال تهيئة وتوسعة المعبر
+      الحدودي رأس جدير. ووفق ما نقله مراسل الإذاعة التونسية بالجهة العوني
+      لعجيل، من المقرر أن تنطلق الأشغال التي تبلغ كلفتها الجملية 254 مليون
+      دينار، بداية سنة 2027. وقد شهدت الجلسة حضور كل من الرئيس المدير العام
+      لديوان المعابر البرية الحدودية والمدير المركزي للاستغلال والإطارات
+      الفنية بالديوان إلى جانب ممثلين عن الإدارة العامة للحدود والأجانب
+      والديوانة التونسية. كما واكب الجلسة المكلف بتسيير بلدية بنقردان وممثلي
+      المقاولات المكلفة بأشغال تهيئة وتوسيعة المعبر.
+    note: >-
+      Originating report, read in full, timestamped 2026.12.21 16:33. State
+      radio correspondent العوني لعجيل reports the administrative authorisation
+      given on Monday 21 Dec 2026 at a session chaired by the Ben Guerdane
+      delegate Sami Khalifa, total cost 254 million dinars, works start at the
+      beginning of 2027, and attendees as listed above. It gives no venue,
+      exact start date, duration, contractor name or cost breakdown.
+
+  - id: africanmanager-rasjedir-2026-12-22
+    title: "Un mégaprojet de 254 MDT pour métamorphoser la frontière tuniso-libyenne !"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: "https://africanmanager.com/un-megaprojet-de-254-mdt-pour-metamorphoser-la-frontiere-tuniso-libyenne/"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Lundi 21 décembre 2026, lors d’une réunion présidée par le délégué de Ben
+      Guerdane, Sami Khalifa, l’autorisation administrative a été donnée pour
+      le lancement des travaux d’aménagement et d’extension du poste
+      frontalier de Ras Jedir. Selon la Radio nationale, le démarrage des
+      travaux, dont le coût total s’élève à 254 millions de dinars, est prévu
+      pour le début de l’année 2027.
+    note: >-
+      Feed seed, published 2026-12-22T09:09:16Z, read in full. Attributes the
+      figures and timetable to Radio Nationale. Lists the PDG of the Office des
+      passages frontaliers terrestres, the central director of operations and
+      technical staff, representatives of the DGFE and Tunisian Customs, the
+      person in charge of running the Ben Guerdane municipality, and
+      representatives of the works companies. Gives no contractor name.
+
+  - id: nessma-rasjedir-2026-12-21
+    title: "Lancement des travaux d’aménagement du poste frontalier de Ras Jedir"
+    publisher: Nessma TV
+    date: "2026-12-21"
+    url: "https://www.nessma.tv/fr/nationale/actu/lancement-des-travaux-damenagement-du-poste-frontalier-de-ras-jedir/611806"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      L’autorisation administrative a été donnée, lundi 21 décembre 2026 au
+      matin, pour le lancement des travaux d’aménagement et d’extension du
+      poste frontalier de Ras Jedir, sous la supervision du délégué de Ben
+      Guerdane, Sami Khelifa, au nom du gouverneur de Médenine, Oualid
+      Tabboubi. Le coût global du projet s’élève à 254 millions de dinars. ...
+      Cette activité s’est déroulée en présence du président-directeur général
+      de l’Office des passages frontaliers terrestres, du directeur central de
+      l’exploitation, de plusieurs cadres techniques de l’office, ainsi que de
+      représentants de la direction générale des frontières et des étrangers,
+      de la Douane tunisienne, du chef de la police des frontières, du chef du
+      bureau des douanes, du commandant du poste frontalier de Ras Jedir, du
+      secrétaire général de la municipalité de Ben Guerdane et de représentants
+      de l’entreprise de construction chargée du projet.
+    note: >-
+      Published 21 Dec 2026 18:51, read in full. Adds the morning timing, the
+      formula "au nom du gouverneur de Médenine, Oualid Tabboubi", and local
+      attendees (border police chief, customs bureau chief, Ras Jedir post
+      commander, secretary-general of the Ben Guerdane municipality). Refers
+      to "l'entreprise de construction" in the singular. Its Arabic edition
+      (same date, 18:07) carries the same account.
+
+  - id: webdo-rasjedir-2026-12-21
+    title: "Tunisie : 254 millions de dinars pour moderniser le principal passage frontalier avec la Libye"
+    publisher: Webdo
+    date: "2026-12-21"
+    url: "https://www.webdo.tn/fr/actualite/national/tunisie-254-millions-de-dinars-pour-moderniser-le-principal-passage-frontalier-avec-la-libye/409993/"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le projet de réaménagement et d’extension du poste frontalier de Ras
+      Jedir entre dans sa phase de mise en œuvre. Une autorisation
+      administrative pour le démarrage des travaux a été accordée ce lundi
+      21 décembre 2026, à l’issue d’une réunion présidée par le délégué de Ben
+      Guerdane, Sami Khalifa. Le chantier, dont le coût global est estimé à
+      254 millions de dinars, devrait démarrer au début de l’année 2027.
+    note: >-
+      By Wided Belhaj, published 21 Dec 2026 17:51, read in full. Lists the
+      same attendees and places the project in the state's land border post
+      modernisation programme alongside Melloula (Algerian border) and
+      Bouchebka (Kasserine). Says the works aim to improve passenger and goods
+      flows, customs/security operational capacity and Ras Jedir's role as a
+      commercial and logistics platform toward Libya and African markets. Gives
+      no contractor name.
+
+  - id: assabah-rasjedir-2026-12-21
+    title: "بداية السنة القادمة.. الانطلاق في توسيع معبر راس جدير"
+    publisher: Assabah News
+    date: "2026-12-21"
+    url: "https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%87%D8%A7%D8%AA/1129854-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9/"
+    tier: 3
+    lang: ar
+    excerpt: >-
+      في اطار مشروع توسيعة وتهيئة المعبر الحدودي براس اشرف اليوم ونيابة عن
+      وليد الطبوبي والي مدنين، معتمد بنقردان سامي خليفة على جلسة تم خلالها
+      اعطاء الاذن الإداري لانطلاق أشغال تهيئة وتوسعة المعبر الحدودي راس
+      جدير بكلفة جملية قدرها 254 مليون دينار. وقد شهدت الجلسة حضور كل من
+      الرئيس المدير العام لديوان المعابر البرية الحدودية والمدير المركزي
+      للاستغلال والاطارات الفنية بالديوان الى جانب ممثلين عن الادارة العامة
+      للحدود والاجانب والديوانة التونسية ... ومن المنتظر ان تكون انطلاقة
+      الاشغال بداية سنة 2027.
+    note: >-
+      Published 21 Dec 2026, read in full; credited to العوني لعجيل with photos
+      by فيروز اللافي. Corroborates the 21 Dec session, the 254 million dinar
+      cost, the early-2027 start and the roles of Sami Khalifa and governor
+      Walid Tabboubi; refers to the works companies in the plural (المقاولات).
+
+  - id: africanmanager-rasjedir-2026-11-20
+    title: "Ras Jedir: Les travaux d'aménagement prévus ce décembre"
+    publisher: African Manager
+    date: "2026-11-20"
+    url: "https://africanmanager.com/ras-jedir-les-travaux-damenagement-prevus-ce-decembre"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le ministre du Transport, Rachid Amri a annoncé que le taux
+      d’avancement des travaux d’aménagement du poste frontalier de Melloula a
+      atteint 70 %, pour un coût avoisinant les 52 millions de dinars. Par
+      ailleurs, le lancement des travaux d’aménagement du poste frontalier de
+      Ras Jedir est prévu pour décembre 2026, avec un budget estimé à 252
+      millions de dinars.
+    note: >-
+      Read in full. Reports Transport Minister Rachid Amri's statement (made
+      Thursday 19 November 2026 during the 2027 budget debate), giving 252 MDT
+      and December 2026 for Ras Jedir, a month before the 21 December
+      authorisation at 254 MDT and early 2027. The discrepancy is recorded in
+      the event's open dispute.
+
+  - id: webdo-rasjedir-2026-11-20
+    title: "La Tunisie relance ses grands chantiers aux frontières, dans les ports et les aéroports"
+    publisher: Webdo
+    date: "2026-11-20"
+    url: "https://www.webdo.tn/fr/actualite/national/la-tunisie-relance-ses-grands-chantiers-aux-frontieres-dans-les-ports-et-les-aeroports/407498/"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Au poste frontalier de Melloula, les travaux d’aménagement ont atteint un
+      taux d’avancement de 70%, pour un coût estimé à 52 millions de dinars. À
+      Ras Jedir, le chantier n’a pas encore démarré : son lancement est annoncé
+      pour décembre 2026, avec une enveloppe de 252 millions de dinars.
+    note: >-
+      Read in full. Reports the same 19 November ministerial answers, 252 MDT
+      and December 2026 start, and states that the Ras Jedir works had not
+      started as of 20 November 2026.
+
+  - id: africanmanager-bochra-lejmi-2026-12-22
+    title: "Tunisie-Afrique : Le pari gagnant selon Bochra Lejmi"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: "https://africanmanager.com/tunisie-afrique-le-pari-gagnant-selon-bochra-lejmi/"
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Banque africaine d’import-export financera une étude de faisabilité
+      pour le projet de corridor commercial terrestre continental, dont le
+      point de départ sera le poste frontière de Ras Jedir, desservant les pays
+      africains enclavés. Cette étude vise à évaluer les coûts et à établir un
+      calendrier pour la réalisation du projet. La Tunisie collabore avec le
+      Secrétariat général de la ZLECAf ... sur ce dossier.
+    note: >-
+      Context only; not cited by the event. Interview with Bochra Lejmi,
+      director of African cooperation at the Ministry of Trade and Export
+      Development; page datePublished 2026-12-22T12:50:21Z; read in full.
+      "La Banque africaine d'import-export" is the African Export-Import Bank
+      (Afreximbank), not the African Development Bank (AfDB). The feasibility
+      study is separate from the 254 MDT ONPFT works contract: the interview
+      states no financing amount, date, route or link to the works contract.
+      The same announcement was reported by L'Economiste Maghrébin on 4 Nov
+      2025.
+
+  - id: mosaiquefm-ar-cocaine-verdict-2026-12-21
+    title: "40 سنة سجنًا لوفاق إجرامي أجنبي حاول تهريب مخدرات عبر ميناء حلق الوادي"
+    publisher: Mosaique FM
+    date: "2026-12-21"
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1541109/40-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86-%D8%A7-%D9%84%D9%88%D9%81%D8%A7%D9%82-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D8%AD%D8%A7%D9%88%D9%84-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت هيئة الدائرة الجنائية بالمحكمة الابتدائية بتونس بالسجن مُدّة 40 سنة
+      في حقّ عناصر وفاق إجرامي يضم 3 أجانب تخصّص في تهريب مخدر الكوكايين إلى تونس
+      وذلك إثر إحباط محاولة إدخال شحنة قادمة من إحدى الدول الأوروبيّة عبر ميناء
+      حلق الوادي مخفية بإحكام داخل حقائب سفر المتّهمين. كما قضت المحكمة بتخطئة
+      كلّ واحد منهم بمبلغ 310 آلاف دينار مع الإذن بترحيلهم من التراب التونسي
+      بمجرد انتهاء العقوبة وتحجير دخولهم إليه مجددا. ووجّهت إلى المظنون فيهم
+      تهم تتعلّق "بتكوين وفاق اجرامي لتهريب المخدرات والمسك والحيازة والملكية
+      والعرض والنقل والشراء والإحالة والتسليم والتوسّط والتوزيع والتوريد والتهريب
+      بنية الاتجار لمادة مخدرة مدرجة بالجدول "ب".
+    note: >-
+      Originating report (Arabic), published 21 December 2026 at 18:12 Tunis
+      time; read in full from the AMP rendering, with JSON-LD metadata
+      (datePublished 2026-12-21T18:12, dateModified 2026-12-22T14:06). Gives
+      the criminal chamber panel of the Tunis Court of First Instance
+      (هيئة الدائرة الجنائية بالمحكمة الابتدائية بتونس), a criminal network
+      including 3 foreign nationals, 40 years' imprisonment, a 310,000-dinar
+      fine on each of them (كلّ واحد منهم), permission to deport them once the
+      sentence is served and a ban on re-entering, the foiled attempt to bring
+      a cocaine consignment from one of the European countries via the port of
+      La Goulette hidden inside the accused's travel bags, and the charge list.
+      No names, nationalities, quantity, arrest date, case number, hearing day
+      or appeal is stated. The Arabic sentence attaches "each" expressly to the
+      fine; the same outlet's French edition reads "40 ans de prison chacun".
+      The body contains a stray Latin "E" inside "محاولة" in the source HTML
+      (normalised in the excerpt above).
+
+  - id: mosaiquefm-fr-cocaine-verdict-2026-12-21
+    title: "40 ans de prison pour trois trafiquants de cocaïne étrangers"
+    publisher: Mosaique FM
+    date: "2026-12-21"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1541116/40-ans-de-prison-pour-trois-trafiquants-de-cocaine-etrangers
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle près le Tribunal de première instance de Tunis a
+      condamné trois ressortissants étrangers à 40 ans de prison chacun, pour
+      leur implication dans un réseau criminel spécialisé dans le trafic de
+      cocaïne vers la Tunisie. Cette condamnation intervient à la suite du
+      démantèlement d'une tentative d'introduction d'une cargaison de cocaïne en
+      provenance d'un pays européen, via le port de La Goulette. La drogue était
+      soigneusement dissimulée dans les bagages des accusés. Le tribunal a
+      également condamné chacun d'eux à une amende de 310 000 dinars et ordonné
+      leur expulsion du territoire tunisien à l'issue de leur peine, avec
+      interdiction d'y revenir.
+    note: >-
+      French edition of the originating outlet, published 21 December 2026 at
+      19:23 Tunis time; read in full from the AMP rendering (JSON-LD
+      datePublished 2026-12-21T19:23). Explicitly gives 40 years each
+      (chacun), a 310,000-dinar fine each, expulsion at the end of the sentence
+      with a ban on returning, the foiled attempt to bring a cocaine consignment
+      from a European country via the port of La Goulette hidden in the
+      accused's luggage, and the charges as constitution d'une entente
+      criminelle en vue du trafic de stupéfiants plus detention, possession,
+      transport, purchase, delivery, distribution, importation and smuggling of
+      stupefying substances listed in Table B for commercial purposes. Calls
+      the court "la chambre criminelle près le Tribunal de première instance de
+      Tunis". No names, nationalities, quantity, arrest date, case number,
+      separate hearing day or appeal.
+
+  - id: kapitalis-cocaine-verdict-2026-12-21
+    title: "Trafic de cocaïne | Lourdes peines contre les membres d’un réseau international"
+    publisher: Kapitalis
+    date: "2026-12-21"
+    url: https://kapitalis.com/tunisie/2026/12/21/trafic-de-cocaine-lourdes-peines-contre-les-membres-dun-reseau-international/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le tribunal de première instance de Tunis a rendu son verdict dans le
+      cadre d’une affaire liée à un réseau international de trafic de drogue
+      impliquant trois étrangers. Les prévenus, qui avaient été arrêtés au port
+      de La Goulette (banlieue nord de Tunis) en possession d’une importante
+      quantité de cocaïne, ont été condamnés à 40 ans de prison ferme, indique
+      une source citée par Mosaïque FM ce lundi 21 décembre 2026. Outre la peine
+      de prison, la justice a infligé à chacun des prévenus une amende de 310 000
+      dinars et a ordonné leur expulsion du territoire tunisien dès
+      l’accomplissement de leur peine, assortie d’une interdiction définitive
+      d’y revenir, ajoute encore la même source.
+    note: >-
+      The window seed item, signed Y. N., published 21 December 2026 (feed
+      timestamp 22:35:43 UTC) and read in full. Explicitly attributes the
+      verdict to a source cited by Mosaique FM and dates the report to Monday
+      21 December 2026. Adds "arrêtés au port de La Goulette ... en possession
+      d'une importante quantité de cocaïne" and the "interdiction définitive"
+      on returning; gives no quantity, names, nationalities, arrest date, case
+      number or appeal.
+
+  - id: kapitalis-ar-cocaine-verdict-2026-12-21
+    title: "القضاء يصدر حكما ب40 سنة في حق 3 أجانب تخصصوا في تهريب المخدرات الى تونس"
+    publisher: Kapitalis (Anbaa Tounes)
+    date: "2026-12-21"
+    url: https://kapitalis.com/anbaa-tounes/2026/12/21/%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%AD%D9%83%D9%85%D8%A7-%D8%A8%D8%A840-%D8%B3%D9%86%D8%A9-%D9%81%D9%8A-%D8%AD%D9%82-3-%D8%A3%D8%AC%D8%A7%D9%86%D8%A8-%D8%AA%D8%AE%D8%B5%D8%B5/
+    tier: 3
+    lang: ar
+    excerpt: >-
+      قضت هيئة الدائرة الجنائية بالمحكمة الابتدائية بتونس بالسجن مُدّة 40 سنة
+      في حقّ عناصر وفاق إجرامي يضم 3 أجانب تخصّص في تهريب مخدر الكوكايين إلى تونس
+      وذلك إثر إحباط محاولة إدخال شحنة قادمة من إحدى الدول الأوروبيّة عبر ميناء
+      حلق الوادي مخفية بإحكام داخل حقائب سفر المتّهمين، وفق موزاييك اف ام. كما
+      قضت المحكمة بتخطئة كلّ واحد منهم بمبلغ 310 آلاف دينار مع الإذن بترحيلهم من
+      التراب التونسي بمجرد انتهاء العقوبة وتحجير دخولهم إليه مجددا.
+    note: >-
+      Kapitalis's Arabic edition (Anbaa Tounes), published 21 December 2026
+      (search index timestamp 18:22 UTC); read in full. Reproduces the Mosaique
+      FM account and explicitly attributes it ("وفق موزاييك اف ام"): 40 years,
+      310,000-dinar fine on each (كل واحد منهم), deportation and re-entry ban,
+      and the same Table B charge list. No independent detail.
+
+  - id: webdo-cocaine-verdict-2026-12-21
+    title: "Tunisie : 40 ans de prison pour trois étrangers impliqués dans un trafic de cocaïne"
+    publisher: Webdo
+    date: "2026-12-21"
+    url: https://www.webdo.tn/fr/actualite/divers/tunisie-40-ans-de-prison-pour-trois-etrangers-impliques-dans-un-trafic-de-cocaine/409999/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle du tribunal de première instance de Tunis a
+      condamné trois ressortissants étrangers à une peine de 40 ans de prison
+      chacun pour leur implication dans un réseau criminel spécialisé dans
+      l’importation de cocaïne en Tunisie. L’affaire remonte à une tentative
+      d’introduction d’une cargaison de cocaïne en provenance d’un pays
+      européen. La drogue avait été dissimulée dans des valises appartenant aux
+      trois accusés, avant que l’opération ne soit déjouée au port de La
+      Goulette.
+    note: >-
+      By Wided Belhaj, published 21 December 2026 at 18:43 Tunis time; read in
+      full. Carries the same account without naming Mosaique FM in the body:
+      40 years each, a 310,000-dinar fine each ("310 000 dinars d’amende pour
+      chacun des condamnés"), expulsion at the end of the sentence, definitive
+      ban on returning, drugs hidden in suitcases at the port of La Goulette,
+      Table B classification and the same charge family. No names,
+      nationalities, quantity, arrest date, case number or appeal.
+
+  - id: directinfo-cocaine-verdict-2026-12-21
+    title: "Tunisie : 40 ans de prison pour trois étrangers impliqués dans un trafic de cocaïne"
+    publisher: Directinfo (Webmanagercenter)
+    date: "2026-12-21"
+    url: https://directinfo.webmanagercenter.com/2026/12/21/tunisie-40-ans-de-prison-pour-trois-etrangers-impliques-dans-un-trafic-de-cocaine/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La chambre criminelle du tribunal de première instance de Tunis a
+      condamné trois ressortissants étrangers à une peine totale de 40 ans de
+      prison pour leur implication dans un réseau criminel spécialisé dans le
+      trafic de cocaïne vers la Tunisie. Les trois individus avaient tenté
+      d’introduire une cargaison de drogue en provenance d’un pays européen,
+      dissimulée dans leurs bagages, via le port de La Goulette. Outre les
+      peines d’emprisonnement, la justice leur a infligé une amende de 310 000
+      dinars chacun et ordonné leur expulsion du territoire tunisien à l’issue
+      de leur peine, avec une interdiction définitive d’y revenir.
+    note: >-
+      By Rym Maalaoui, published 21 December 2026 (search index 17:46 UTC);
+      read in full. Its lead says "une peine totale de 40 ans de prison" for
+      the three, while still giving a 310,000-dinar fine each and expulsion
+      with a definitive re-entry ban; the originating outlet's French edition
+      and the other relays say 40 years each. No names, nationalities,
+      quantity, arrest date, case number or appeal.
+
+  - id: assarih-cocaine-verdict-2026-12-21
+    title: "خططوا لإدخال شُحنة كوكايين ضخمة عبر ميناء حلق الوادي..أحكام بـ 40 سنة سجنا في حق عصابة أجانب"
+    publisher: Assarih
+    date: "2026-12-21"
+    url: https://assarih.com/%d8%ae%d8%b7%d8%b7%d9%88%d8%a7-%d9%84%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%b4%d9%8f%d8%ad%d9%86%d8%a9-%d9%83%d9%88%d9%83%d8%a7%d9%8a%d9%8a%d9%86-%d8%b6%d8%ae%d9%85%d8%a9-%d8%b9%d8%a8%d8%b1-%d9%85%d9%8a/
+    tier: 4
+    lang: ar
+    excerpt: >-
+      أصدرت الدائرة الجنائية بالمحكمة الابتدائية بتونس أحكاما بسجن ثلاثة أجانب
+      مدة 40 سنة، بعد إدانتهم بتكوين وفاق إجرامي متخصص في تهريب مخدر الكوكايين إلى
+      تونس. وتعود القضية إلى إحباط محاولة إدخال شحنة قادمة من إحدى الدول الأوروبية
+      عبر ميناء حلق الوادي، كانت مخفية بإحكام داخل حقائب سفر المتهمين. كما قضت
+      المحكمة بتخطئة كل واحد من المتهمين بمبلغ 310 آلاف دينار، مع الإذن بترحيلهم
+      من التراب التونسي فور انتهاء عقوبتهم، وتحجير دخولهم إليه مجدداً.
+    note: >-
+      Published 21 December 2026 (search index 18:18 UTC); read in full. Relays
+      the same Mosaique FM facts without independent sourcing and adds
+      commentary on the authorities' crackdown on maritime drug smuggling. No
+      names, nationalities, quantity, arrest date, case number or appeal.
+
+  - id: mansheet-cocaine-verdict-2026-12-21
+    title: "40 سنة سجنا لوفاق إجرامي أجنبي حاول تهريب مخدرات عبر ميناء حلق الوادي"
+    publisher: Mansheet
+    date: "2026-12-21"
+    url: https://mansheet.net/2422732/40-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86%D9%8B%D8%A7-%D9%84%D9%88%D9%81%D8%A7%D9%82-%D8%A5%D8%AC%D8%B1%D8%A7%D9%85%D9%8A-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D8%AD%D8%A7%D9%88%D9%84-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A
+    tier: 4
+    lang: ar
+    excerpt: >-
+      المصدر: موزاييك إف إم. الإثنين 21 ديسمبر 2026. قضت هيئة الدائرة الجنائية
+      بالمحكمة الابتدائية بتونس بالسجن مُدّة 40 سنة في حقّ عناصر وفاق إجرامي يضم 3
+      أجانب تخصّص في تهريب مخدر الكوكايين...
+    note: >-
+      Arabic news aggregator; published 21 December 2026 (search index 17:12
+      UTC). Page read at 14:00 UTC on 22 December 2026; it labels the item
+      "المصدر: موزاييك إف إم" and carries only an abbreviated excerpt of the
+      Mosaique FM report. No independent detail.
+
+  - id: am-iraq-nine-tunisians-2026-12-22
+    title: "La justice irakienne condamne neuf Tunisiens à la prison à vie"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/la-justice-irakienne-condamne-neuf-tunisiens-a-la-prison-a-vie/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Le tribunal pénal de Karkh, en Irak, a condamné mardi neuf ressortissants
+      tunisiens à la prison à vie pour appartenance à l'organisation « État
+      islamique » (Daesh), rapporte la presse émiratie, précisant que cette
+      décision s'inscrit dans le cadre des efforts judiciaires déployés pour
+      traduire en justice les membres de cette organisation et engager des
+      poursuites judiciaires à leur encontre.
+    note: >-
+      Feed item 2 (published 2026-12-22T13:18:01Z), read in full. Reports the
+      Tuesday 22 December 2026 verdict by the Karkh Criminal Court and adds that
+      the nine convicted Tunisians were extradited/transferred from northeast
+      Syria. Attributes the item generically to "la presse émiratie" and gives
+      no names, statutory articles, or case numbers.
+
+  - id: shafaq-iraq-nine-tunisians-2026-12-22
+    title: "بعد تسلمهم من سوريا.. المؤبد بحق 9 تونسيين لانتمائهم إلى داعش في بغداد"
+    publisher: Shafaq News
+    date: "2026-12-22"
+    url: https://shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A7%D9%84%D9%82%D8%B6%D9%80%D9%80%D9%80%D9%80%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%85-%D8%A8%D8%AF-%D8%A8%D8%AD%D9%80%D9%82-9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D9%8A%D9%86-%D9%8A%D9%86%D8%AA%D9%85%D9%88%D9%86-%D9%84%D8%AF%D8%A7%D8%B9%D8%B4
+    tier: 3
+    lang: ar
+    excerpt: >-
+      أصدرت محكمة جنايات الكرخ، اليوم الثلاثاء، أحكاماً بالسجن المؤبد بحق 9
+      مدانين، يحملون الجنسية التونسية، عن جريمة الانتماء إلى تنظيم داعش. وذكر
+      مجلس القضاء الأعلى في بيان، أن الأحكام صدرت بحقهم وفقاً لأحكام المادة
+      الرابعة/1 وبدلالة المادة الثانية/1 و3 من قانون مكافحة الإرهاب رقم 13 لسنة
+      2005، واستدلالاً بأحكام المادة 132/1 من قانون العقوبات.
+    note: >-
+      Read directly. Explicitly quotes the Iraqi Supreme Judicial Council
+      statement, dating the ruling to Tuesday 22 December 2026, identifying the
+      court as the Karkh Criminal Court in Baghdad, and citing Article 4/1 read
+      with Article 2/1 and 3 of Anti-Terrorism Law No. 13 of 2005 and Article
+      132/1 of the Penal Code. Primary sjc.iq communiqué URL was not retrieved
+      directly.
+
+  - id: alrabiaa-iraq-nine-tunisians-2026-12-22
+    title: "القضاء: السجن المؤبد بحق 9 تونسيين ينتمون إلى داعش"
+    publisher: Alrabiaa TV
+    date: "2026-12-22"
+    url: https://alrabiaa.tv/news/cmxyn6cxy019e01foo57u4fzh
+    tier: 3
+    lang: ar
+    excerpt: >-
+      القضاء: السجن المؤبد بحق 9 تونسيين ينتمون إلى داعش
+    note: >-
+      Iraqi broadcaster headline retrieved directly; search summary also cites
+      the Supreme Judicial Council statement noting the first Karkh investigative
+      court handled the probe with support from the National Centre for
+      International Judicial Cooperation after transfer from northeast Syria.
+      Full body was not parsed beyond headline in this fetch pass.
+
+  - id: jort-2026-034-amvppc-tarifs-2026-03-31
+    title: "Arrêté conjoint de la ministre des finances et de la ministre des affaires culturelles du 27 mars 2026, portant fixation des droits d'entrée aux musées, monuments historiques et sites archéologiques"
+    publisher: Imprimerie Officielle de la République Tunisienne (JORT)
+    date: "2026-03-31"
+    url: https://www.pist.tn/jort/2026/2026F/Jo0342026.pdf
+    tier: 1
+    lang: fr
+    excerpt: >-
+      Arrêté conjoint de la ministre des finances et de la ministre des affaires
+      culturelles du 27 mars 2026, portant fixation des droits d'entrée aux
+      musées, monuments historiques et sites archéologiques. ... Les droits
+      d'entrée aux musées, monuments historiques et sites archéologiques
+      exploités par l'Agence de mise en valeur du patrimoine et de promotion
+      culturelle ... (JORT n° 34, 31 mars 2026, page 617).
+    note: >-
+      Primary gazette text retrieved directly (Jo0342026.pdf, 975,684 bytes).
+      Establishes the progressive entry-tariff schedule taking effect in stages
+      (1 April 2026, 1 January 2027, and 1 January 2028 reclassification of El
+      Jem, Carthage and Kairouan to Category A). Preferential rates for Tunisian
+      citizens, residents and Maghreb nationals (4 to 9 DT), reduced 2 DT rate,
+      and free-access days are codified in Articles 4 and 5.
+
+  - id: am-museum-tariffs-2026-12-22
+    title: "Hausse des tarifs d'entrée dans les musées et sites archéologiques en 2027"
+    publisher: African Manager
+    date: "2026-12-22"
+    url: https://africanmanager.com/hausse-des-tarifs-dentree-dans-les-musees-et-sites-archeologiques-en-2027/
+    tier: 3
+    lang: fr
+    excerpt: >-
+      La Tunisie appliquera à partir de janvier 2027 une nouvelle grille tarifaire
+      pour l'accès à ses musées et sites archéologiques, marquée par une hausse
+      des billets pour les visiteurs étrangers non-résidents, a annoncé l'Agence
+      de mise en valeur du patrimoine et de promotion culturelle (AMVPPC).
+    note: >-
+      Feed item 28 (published 2026-12-22T09:11:57Z), read in full. Reports the
+      1 January 2027 step (Category A: 30 to 45 DT; Category B: 20 to 30 DT;
+      combined Bardo-Carthage ticket: 45 to 70 DT; C/D/E unchanged at 10/8/5 DT)
+      and expressly identifies it as the second stage of the March 2026 joint
+      order. Note only; not a new December 2026 act.
+
+  - id: mosaiquefm-museum-tariffs-2026-12-22
+    title: "Hausse des tarifs d'entrée dans les musées dès janvier 2027"
+    publisher: Mosaique FM
+    date: "2026-12-22"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1541132/hausse-des-tarifs-d-entree-dans-les-musees-des-janvier-2027
+    tier: 3
+    lang: fr
+    excerpt: >-
+      Hausse des tarifs d'entrée dans les musées dès janvier 2027 (AMVPPC,
+      deuxième étape de l'arrêté conjoint de mars 2026).
+    note: >-
+      URL resolved from search index; confirms the same AMVPPC reminder of the
+      scheduled 1 January 2027 stage of the 27 March 2026 joint order. Note only.
+
+events:
+  - id: ev-tunisia-south-africa-cepex-ecdc-mou-2026-12-10
+    date: "~2026-12-10"
+    title_en: "Tunisia's CEPEX and South Africa's ECDC sign a cooperation protocol at the Tunisia Africa Business Meetings"
+    title_fr: "Le CEPEX tunisien et l'ECDC sud-africain signent un protocole d'accord aux Rencontres d'affaires tuniso-africaines"
+    title_ar: "مركز النهوض بالصادرات التونسي ومؤسسة تنمية الكاب الشرقي بجنوب أفريقيا يوقعان مذكرة تفاهم على هامش لقاءات الأعمال التونسية الإفريقية"
+    category: economic
+    subcategory: trade-cooperation
+    location:
+      - gov-tunis
+    actors: []
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: >-
+      On the margins of the fourth Tunisia Africa Business Meetings (TABM),
+      held on 9-10 December 2026 in Tunis, the Centre de Promotion des
+      Exportations (CEPEX) and South Africa's Eastern Cape Development
+      Corporation (ECDC) signed a protocol of agreement (called a memorandum of
+      understanding in TAP's English edition and some reports) to strengthen
+      economic and commercial cooperation between Tunisia and South Africa.
+      CEPEX announced the signing in a communique published on Tuesday 22
+      December 2026; TAP's French and English dispatches, African Manager,
+      WebManagerCenter ("WMC avec TAP"), Kapitalis, La Presse de Tunisie,
+      Entreprises Magazine, Tuniscope and Nessma TV's TAP-bylined English
+      translation reported it that day. No source read gives the exact day
+      within the 9-10 December meetings: Kapitalis gives the TABM dates only,
+      and the other reports say "recently" or "en marge de" the fourth edition
+      in Tunis. Assabah News (canonical source assabah-tabm-2026-12-10),
+      reporting the opening day, quoted CEPEX's Mourad Ben Hassine on a planned
+      new agreement with South Africa alongside executive action plans with
+      Guinea and Senegal; the structured date is therefore approximate,
+      anchored on the closing day 10 December 2026.
+
+      Kapitalis, La Presse de Tunisie, Entreprises Magazine and Nessma TV's
+      TAP-bylined translation name the signatories as CEPEX director-general /
+      president-directeur general Mourad Ben Hassine and ECDC executive director
+      Akho Skenjana, spelled Akho Skenjan in Entreprises Magazine, Akho
+      Skingana in La Presse and Akho Skengana in the TAP English translation.
+      ECDC's official leadership page lists him as Acting Executive Manager:
+      Economic Development & Sector Support, while the press describes him as
+      directeur exécutif / executive director. TAP's French dispatch, African
+      Manager, WebManagerCenter and Tuniscope do not name signatories.
+
+      The stated scope is the intensification of exchanges of economic and
+      commercial information, identification of business and investment
+      opportunities, organisation of BtoB professional meetings, and support for
+      Tunisian and South African companies in prospecting and accessing each
+      other's markets. CEPEX says the cooperation opens prospects with South
+      Africa's Eastern Cape province, where ECDC is the reference body for
+      economic development, investment promotion and trade support, and is
+      meant to broaden Tunisian companies' outlets on the continent, consolidate
+      their position in African markets and stimulate intra-African trade. The
+      connection was facilitated by the Swiss Import Promotion Programme
+      (SIPPO) under Swiss economic cooperation; SIPPO Tunisia's page of 27
+      November 2026 traces the first contact to In-Cosmetics in Spain in 2023
+      and later SIPPO forums in Switzerland, and said the CEPEX-ECDC MoU was
+      then being finalised and expected to be signed soon. No instrument text,
+      instrument number, duration, value or JORT publication was found.
+
+      This is a different instrument from the Tunisia-Senegal joint action plan
+      for 2027 signed at the same TABM on 10 December 2026
+      (ev-tunisia-senegal-trade-action-plan-2026-12-10) and from the separate
+      CEPEX-ASEPEX protocol of 29 October 2026. CEPEX had said on 1 December
+      2026 that five memorandums with African counterpart agencies would be
+      signed at TABM; besides this South Africa protocol, another post-TABM
+      CEPEX protocol reported is with Benin's APIEx (also described as signed
+      on the margins of the 9-10 December TABM), and no source read reports the
+      other three or names their counterparties.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      The CEPEX communique published Tuesday 22 December 2026 as quoted by
+      African Manager, WebManagerCenter's "WMC avec TAP" copy, Tuniscope, La
+      Presse de Tunisie, Kapitalis and Entreprises Magazine, and TAP's French
+      and English dispatches, for the signature, the TABM occasion, the stated
+      scope and SIPPO facilitation; Kapitalis for the 9-10 December 2026 TABM
+      dates and, with La Presse de Tunisie, Entreprises Magazine and Nessma
+      TV's TAP-bylined translation, for the signatories' names and press titles;
+      SIPPO Tunisia (27 November 2026) for the 2023 first contact, the SIPPO
+      forums and the pre-signing status of the MoU; ECDC's About page for Akho
+      Skenjana's spelling and official title; Assabah News (canonical
+      assabah-tabm-2026-12-10) for Ben Hassine's opening-day statement on a
+      planned new South Africa agreement; African Manager (canonical
+      africanmanager-cepex-mou-2026-12-01) for CEPEX's 1 December 2026
+      announcement of five MoUs to be signed at TABM.
+    reasoning: >-
+      The signing is reported by the state news agency TAP (tier 2) and at
+      least seven credible Tunisian outlets, all quoting a CEPEX communique
+      published Tuesday 22 December 2026, and the signatories are named by four
+      of them. That supports grade B but not grade A: the outlets are not
+      independent witnesses, since they carry the CEPEX/TAP account; the CEPEX
+      communique page at www.cepex.nat.tn was not reachable (transport failure)
+      and no communique URL, signed text, instrument number, duration or JORT
+      publication was found; TAP pages truncate after the first paragraph; and
+      ECDC's site carried no statement on the agreement at check time. The
+      record is an event rather than an agreement record because the text,
+      legal form, term and parties' obligations are unavailable; a protocol
+      between a Tunisian public export agency and a South African provincial
+      development corporation is not a treaty or accession. The date is
+      approximate (~2026-12-10): sources place the signature in the margins of
+      the TABM of 9-10 December 2026 without naming the day, and the canonical
+      Assabah report of the opening day had Ben Hassine still announcing a
+      planned new South Africa agreement, which points to 10 December if the
+      signing fell within TABM; 10 December is used as the approximate anchor
+      and the exact day remains unverified. Actors is empty because neither
+      Mourad Ben Hassine nor Akho Skenjana has a canonical person record;
+      institutions uses etat-tunisien because CEPEX, ECDC and South Africa have
+      no canonical institution records, so both organisations and their
+      officials are named in prose only. Location gov-tunis is the Tunis
+      governorate, where TABM was held in Tunis. The title wording varies
+      (protocole d'accord, memorandum of understanding, mémorandum d'entente);
+      the event summary records the variation rather than choosing one legal
+      characterisation.
+    falsifiable_by: >-
+      The CEPEX communique at source, a signed protocol text, an instrument
+      number or a JORT publication giving an exact signing date (9 or 10
+      December 2026 or another day), formal title, signatories, duration or
+      scope different from those above; an ECDC statement or TAP full text
+      contradicting the agreement or giving a different signatory or title for
+      Akho Skenjana; evidence that the instrument was signed outside TABM or is
+      an implementation of an earlier CEPEX-ECDC or other instrument; or
+      evidence that this is the same instrument as
+      ev-tunisia-senegal-trade-action-plan-2026-12-10.
+    disputes: []
+    sources:
+      - africanmanager-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - kapitalis-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - tap-fr-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - tap-en-tunisia-south-africa-cepex-ecdc-2026-12-22
+      - wmc-tap-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - lapresse-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - entreprisesmagazine-tunisie-exportations-cepex-ecdc-2026-12-22
+      - tuniscope-tunisie-afrique-du-sud-cepex-ecdc-2026-12-22
+      - nessma-en-cepex-south-africa-agreement-2026-12-22
+      - sippo-tn-cepex-ecdc-testimonials-2026-11-27
+      - ecdc-about-leadership
+      - assabah-tabm-2026-12-10
+      - africanmanager-cepex-mou-2026-12-01
+
+  - id: ev-ena-china-governance-academy-cooperation-2026-12-21
+    date: "~2026-12-21"
+    title_en: "Tunisia's ENA and China's National Academy of Governance sign a cooperation agreement in Beijing"
+    title_fr: "L'ENA tunisienne et l'Académie nationale de gouvernance de Chine signent un accord de coopération à Pékin"
+    title_ar: "المدرسة الوطنية للإدارة والأكاديمية الوطنية الصينية للحوكمة توقعان اتفاقية تعاون في بيكين"
+    category: political
+    subcategory: institutional-cooperation
+    location: []
+    actors: []
+    institutions: [china, etat-tunisien]
+    causes: []
+    consequences: []
+    summary: >-
+      The Ecole nationale d'administration (ENA) and China's National Academy of
+      Governance signed a cooperation agreement "recently" on the margins of a
+      high-level seminar held in Beijing from 8 to 21 December 2026 by the
+      China-Arab Research Network on Policy and Capacity Building, on the theme
+      "Leadership, digital governance and artificial intelligence in public
+      administration", according to an ENA communique published on Monday
+      21 December 2026 and carried by the state news agency TAP and the outlets
+      that followed it. No source gives the exact signing day within or beside
+      the seminar; TAP's Arabic dispatch and the French copy both say only
+      "recently", and place the signing on the seminar's margins in Beijing.
+
+      The agreement aims to establish a partnership framework between the two
+      institutions. Its stated scope is the exchange of expertise and experience
+      and the organisation of training sessions and scientific research in
+      priority fields, to build capacity and develop skills. No duration, term,
+      budget, instrument number, legal form or signed text is reported.
+
+      TAP's Arabic dispatch names the signatories as the ENA director, خولة
+      العبيدي (Khaoula Laabidi on ENA's French pages), and the president of the
+      National Academy of Governance, "تساي تشي", the Arabic rendering of Cai
+      Qi, who per the Chinese State Council announcement of 18 June 2026
+      concurrently serves as president of the National Academy of Governance.
+      The French-language TAP copy names them only by office. TAP attributes the
+      account to the ENA communique published that Monday; the ENA website's own
+      posts did not expose that communique to automated reading at check time.
+
+      TAP says the seminar brought together senior civil servants and
+      public-administration officials alongside representatives of Arab
+      governmental and academic institutions and regional and international
+      organisations, and that the China-Arab network was officially launched in
+      Beijing in November 2024 as the first institutional platform bringing
+      China and Arab countries together on governance and public administration.
+      Yaffa News Network, relaying a MENAPAR statement, reports that MENAPAR,
+      chaired by Palestine, organised the seminar with the Chinese National
+      Academy of Governance within the China-Arab network, with representatives
+      of 11 Arab countries including Tunisia, and quotes the ENA director on
+      the seminar.
+
+      This is an institutional cooperation agreement between a Tunisian public
+      administration school and a Chinese state academy. It is a different
+      instrument from the government-to-government development grant signed on
+      2 December 2026 (ev-tunisia-china-development-grant-2026-12-02).
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      The ENA communique of Monday 21 December 2026 as quoted by TAP (Arabic
+      dispatch 21 December 2026, 19:08; English 20:49) and carried by
+      WebManagerCenter's "WMC avec TAP" copy, Assabah News and African Manager,
+      for the agreement, its stated scope, the Beijing seminar and the
+      publication date; TAP Arabic as carried by Assabah for the two
+      signatories' names; ENA's official site for the ENA director's name and
+      title; the Chinese State Council's English announcement of 18 June 2026
+      for Cai Qi's presidency of the National Academy of Governance; Yaffa News
+      Network (16 December 2026) for MENAPAR's role in the seminar and the ENA
+      director's participation.
+    reasoning: >-
+      The signing is supported by the ENA's own communique of Monday 21 December
+      2026, quoted and attributed by TAP, the state news agency (tier 2), and
+      repeated by French- and Arabic-language outlets; the Arabic dispatch names
+      both signatories and the Chinese academy president matches the official
+      Chinese record for Cai Qi. The grade is B rather than A because no primary
+      document was read in hand: the ENA website did not expose the 21 December
+      communique in its posts, REST index or sitemap at check time (latest post
+      11 December 2026), no instrument text, number, duration or budget was
+      found, and all outlets carry the same TAP/ENA text rather than independent
+      witnesses. The date is approximate (~2026-12-21): no source states the
+      signing day, only that it was "recently" on the margins of the 8-21
+      December seminar in Beijing, so the record anchors on the 21 December
+      communique date. location is empty because the only stated venue is
+      Beijing, China, and the graph has no place or region id for Beijing;
+      actors is empty because neither Khaoula Laabidi nor Cai Qi has a
+      canonical person record; ENA and the Chinese National Academy of
+      Governance have no canonical institution records, so the event is
+      attached to the two states' ids, etat-tunisien and china, and the two
+      bodies are named in prose only. It is recorded as an event, not an
+      agreement record, because the instrument's legal form and terms are
+      unknown and an institutional cooperation accord between two training
+      academies is not a treaty or accession.
+    falsifiable_by: >-
+      The ENA communique on ena.tn, a signed text or an instrument number giving
+      an exact signing date, venue, formal title, term or scope different from
+      those above; a Chinese official readout from the National Academy of
+      Governance or the Chinese embassy in Tunis confirming or contradicting the
+      signing; evidence that the agreement was concluded with a different
+      Chinese body or is an implementing programme under an earlier instrument;
+      or evidence that the two signatories were not the ENA director and Cai
+      Qi.
+    disputes: []
+    sources:
+      - tap-ar-ena-china-governance-academy-2026-12-21
+      - tap-en-ena-china-governance-academy-2026-12-21
+      - assabah-tap-ena-china-governance-academy-2026-12-21
+      - wmc-tap-ena-china-governance-academy-2026-12-22
+      - africanmanager-ena-china-governance-academy-2026-12-22
+      - ena-site-director-ar-2026-12-04
+      - ena-site-director-fr-2025-01-08
+      - govcn-cai-qi-nag-2026-06-18
+      - yaffa-menapar-china-seminar-2026-12-16
+
+  - id: ev-ras-jedir-works-authorisation-2026-12-21
+    date: "2026-12-21"
+    title_en: "Administrative authorisation given to start Ras Jedir border post development and extension works"
+    title_fr: "Feu vert administratif au lancement des travaux d'aménagement et d'extension du poste frontalier de Ras Jedir"
+    title_ar: "إعطاء الإذن الإداري لانطلاق أشغال تهيئة وتوسعة المعبر الحدودي رأس جدير"
+    category: economic
+    subcategory: infrastructure
+    location: [gov-medenine]
+    institutions: [douane, ministry-interior]
+    actors: []
+    causes: []
+    consequences: []
+    documents:
+      - "https://www.tuneps.tn/portail/offres/details/126403/20260501665"
+      - "http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-lamenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/"
+      - "http://www.onpft.tn/fr/attributions-du-marche-relatifs-a-la-mission-dassistance-technique-pour-suivi-des-travaux-amenagement-et-lextension-du-poste-frontalier-terrestre-rasjedir-medenine/"
+    summary: >-
+      On Monday 21 December 2026 a session chaired by the delegate of Ben
+      Guerdane, Sami Khalifa (also spelled Sami Khelifa), on behalf of the
+      governor of Médenine, Walid Tabboubi (Oualid Tabboubi in French reports),
+      gave the administrative authorisation to launch development and extension
+      works (aménagement et extension) at the Ras Jedir land border post with
+      Libya in Médenine governorate. Radio Nationale's correspondent in the
+      region (العوني لعجيل) reported the session at 16:33; Radio Nationale,
+      Nessma TV, Webdo, Assabah News and African Manager put the total cost at
+      254 million dinars
+      and the start of works at the beginning of 2027 (no exact day or duration
+      is given). The reports list attendees as the president-director general
+      of the Office National des Postes Frontaliers Terrestres (ONPFT), its
+      central director of operations and technical staff, representatives of
+      the Direction générale des frontières et des étrangers (DGFE) and
+      Tunisian Customs (Douane), the border police chief, the customs bureau
+      chief, the commander of the Ras Jedir post, the secretary-general of the
+      Ben Guerdane municipality and representatives of the works company or
+      companies. Webdo places the project in the state's land border post
+      modernisation programme alongside Melloula and Bouchebka.
+      Procurement records establish the project's contractual basis: ONPFT, a
+      public establishment under the Ministry of Transport, published national
+      open tender AO05/2026 for the single-lot, unit-price civil-engineering
+      contract on TUNEPS on 3 June 2026 and on its own site, with offers due
+      28 July 2026 after an extension, funding source "Budget" (state budget)
+      and lowest-bidder evaluation. ONPFT published notices of award for the
+      works contract and for a technical-assistance supervision mission on
+      25 November 2026. Tunoffre's TUNEPS result mirror lists Société
+      Bouzguenda Frères ("ste bouzguenda freres") at 254.76 million dinars for
+      AO05/2026; TendersInfo names Société Bouzguenda Frères as winner and
+      gives 214,086,742.3 dinars excluding VAT and 254,763,223.337 dinars
+      including VAT. For the technical assistance (AO 08/2026), Tunoffre lists
+      Tunisie Engineering & Conseil (TEC) at 1.08 million dinars and
+      TunisianTenders records an award dated 1 December 2026 at 1,083,030.9
+      dinars. No TUNEPS award notice, signed contract or JORT text was read
+      directly.
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    attributed_to: >-
+      Radio Nationale (correspondent العوني لعجيل, 21 December 2026) for the
+      21 December meeting, administrative authorisation, 254 million dinar
+      cost, early-2027 start and attendees, relayed or repeated by Nessma TV,
+      Webdo, Assabah News and African Manager; ONPFT/TUNEPS procurement records
+      for the AO05/2026 tender and 25 November 2026 award notices; Tunoffre and
+      TendersInfo for the award results and exact amounts; TunisianTenders and
+      Tunoffre for the technical-assistance award.
+    reasoning: >-
+      Graded B because the 21 December 2026 session and authorisation are
+      reported by state Radio Nationale and carried by several credible
+      outlets, while the project, its 254 MDT level, state-budget financing and
+      contractual award are corroborated by ONPFT's official notices and the
+      TUNEPS record. It is not graded A because no ONPFT, ministry, governorate
+      or delegation communiqué, administrative act, TUNEPS award notice or
+      signed contract documenting the 21 December authorisation or the exact
+      contract value was retrieved, and the press accounts appear to descend
+      from Radio Nationale's single correspondent report.
+    falsifiable_by: >-
+      A published ONPFT, Ministry of Transport, Médenine governorate or Ben
+      Guerdane delegation communiqué, or the administrative authorisation act,
+      giving a different date, cost, start date or attendee list; a TUNEPS
+      award notice or signed contract confirming, correcting or contradicting
+      Société Bouzguenda Frères, TEC, the exact amounts or the 25 November 2026
+      award date; evidence that the works started on another date or that the
+      contract was not financed from the state budget; or a correction that
+      another bidder won AO05/2026 or AO 08/2026.
+    disputes:
+      - claim: >-
+          The Ras Jedir development works cost 252 million dinars and were
+          scheduled to start in December 2026.
+        held_by: >-
+          Rachid Amri, Minister of Transport, in budget answers on 19 November
+          2026 (reported by African Manager and Webdo on 20 November 2026)
+        source: africanmanager-rasjedir-2026-11-20
+        assessment: >-
+          The 21 December 2026 authorisation meeting reported by Radio
+          Nationale puts the total cost at 254 million dinars and the start at
+          the beginning of 2027; the works award record gives 254,763,223.337
+          dinars including VAT. No source read reconciles the 252 MDT / December
+          2026 statement with the later figures. The later 254 MDT and
+          early-2027 figures are recorded in the event summary; the 252 MDT
+          figure remains the minister's November estimate.
+        status: open
+    sources:
+      - tuneps-rasjedir-ao05-2026
+      - onpft-rasjedir-ao05-notice-2026-06-03
+      - onpft-rasjedir-ao05-delay-2026-06-24
+      - onpft-rasjedir-works-award-2026-11-25
+      - onpft-rasjedir-ta-award-2026-11-25
+      - tunoffre-rasjedir-ao05-result
+      - tunoffre-rasjedir-ao08-result
+      - tendersinfo-rasjedir-ao05-award
+      - tunisiantenders-rasjedir-ta-award
+      - radionationale-rasjedir-2026-12-21
+      - africanmanager-rasjedir-2026-12-22
+      - nessma-rasjedir-2026-12-21
+      - webdo-rasjedir-2026-12-21
+      - assabah-rasjedir-2026-12-21
+      - africanmanager-rasjedir-2026-11-20
+      - webdo-rasjedir-2026-11-20
+
+  - id: ev-tunis-first-instance-cocaine-verdict-2026-12-21
+    date: "2026-12-21"
+    title_en: "Tunis first-instance court sentences three foreign nationals to 40 years each in a cocaine-trafficking case"
+    title_fr: "Le tribunal de première instance de Tunis condamne trois étrangers à 40 ans de prison chacun dans une affaire de trafic de cocaïne"
+    title_ar: "المحكمة الابتدائية بتونس تقضي بسجن ثلاثة أجانب 40 سنة لكل واحد في قضية تهريب كوكايين"
+    category: legal
+    subcategory: drug-verdict
+    location: [place-la-goulette-port, gov-tunis]
+    actors: []
+    institutions: [judiciary]
+    causes: []
+    consequences: []
+    summary: >-
+      Mosaique FM reported on 21 December 2026 (Arabic 18:12, French 19:23
+      Tunis time) that the criminal chamber panel of the Tunis Court of First
+      Instance (هيئة الدائرة الجنائية بالمحكمة الابتدائية بتونس; French: la
+      chambre criminelle près le Tribunal de première instance de Tunis)
+      sentenced the members of a criminal network that included three foreign
+      nationals to 40 years in prison for smuggling cocaine into Tunisia. The
+      French edition says 40 years each; the Arabic original gives a 40-year
+      term for the network's members and states expressly that each of them
+      (كلّ واحد منهم) was fined 310,000 dinars. Kapitalis (French and Arabic),
+      Webdo, Directinfo, Assarih and Mansheet carried the verdict the same day;
+      Kapitalis explicitly credited Mosaique FM.
+
+      According to the reports, the case followed the foiling of an attempt to
+      bring a cocaine consignment from one of the European countries through
+      the port of La Goulette, hidden inside the accused's travel bags or
+      suitcases. The court ordered the deportation of each accused from
+      Tunisian territory once the sentence is served and banned them from
+      returning; Kapitalis and Webdo describe the ban as definitive
+      (interdiction définitive d'y revenir). The fines are reported as 310,000
+      dinars each. The charges as reported are forming a criminal entente or
+      conspiracy to smuggle narcotics, and holding, possessing, owning,
+      displaying, transporting, purchasing, referring, delivering, mediating,
+      distributing, supplying and smuggling a narcotic substance listed in
+      Table B for the purpose of trafficking or commerce; the French relays
+      render the list as detention, possession, transport, purchase, delivery,
+      distribution, importation and smuggling of stupefying substances listed
+      in Table B for commercial purposes.
+
+      No report read names the accused or gives their nationalities beyond
+      "foreign", the precise quantity or weight of cocaine, the arrest date, a
+      case number, the chamber number or a separate hearing day, and none
+      mentions an appeal. Directinfo's lead says "une peine totale de 40 ans de
+      prison" for the three, while still giving a 310,000-dinar fine each; the
+      Arabic original, the French edition of the same outlet, Kapitalis, Webdo
+      and Assarih read the prison term as 40 years each and the record follows
+      that reading while flagging the divergence.
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: >-
+      Mosaique FM (Arabic, 21 December 2026, 18:12; French edition, 19:23
+      Tunis time) for the verdict, the 40-year sentence, the 310,000-dinar fine
+      each, the deportation and re-entry ban, the foiled cocaine shipment via
+      the port of La Goulette and the charges; Kapitalis French (22:35 UTC,
+      explicitly citing Mosaique FM), Kapitalis Arabic (Anbaa Tounes), Webdo,
+      Directinfo, Assarih and Mansheet as same-day relays of the same account.
+    reasoning: >-
+      Grade C, not B: every account read rests on one originating outlet.
+      Mosaique FM's Arabic and French items are two language editions of the
+      same report, and Kapitalis (French and Arabic), Webdo, Directinfo,
+      Assarih and Mansheet carry the same facts and wording the same evening;
+      Kapitalis and Mansheet explicitly credit Mosaique FM. No TAP dispatch,
+      Interior Ministry or Justice Ministry communiqué, court communiqué,
+      judgment text or independently sourced report was found by web search on
+      22 December 2026, so the relays are one witness, not eight. Grade C
+      carries basis inferred with verification needs-primary-source and must
+      not carry basis reported (V27). The event date is 21 December 2026, the
+      publication day of the originating report and the day Kapitalis attaches
+      to the report ("ce lundi 21 décembre 2026"); no report names a separate
+      ruling or hearing day, so the verdict was given on or shortly before
+      that date. The chamber is named only as the criminal chamber panel of the
+      Tunis Court of First Instance, with no chamber number. Because the
+      accused are unnamed and no nationality is given, no person record is
+      proposed; because no weight or arrest date is stated, none is recorded.
+      No report mentions an appeal, so the judgment is described as a
+      first-instance ruling of unknown finality. Directinfo's "peine totale de
+      40 ans" conflicts with Mosaique FM French ("40 ans de prison chacun")
+      and the other relays; the record follows the originating French edition
+      and flags the divergence rather than adjudicating it. This is a new
+      event: no canonical event records any cocaine-trafficking verdict, and it
+      is distinct from the Mosaique-reported 2 February 2026 verdict (three
+      accused, 40 years each, more than 3 kg of cocaine hidden in a car on a
+      ferry at La Goulette), the 11 February 2026 postal-parcel verdict (40
+      years each, 200,000-dinar fines each, 2 kg), the 28 June 2025
+      two-foreigners verdict (40 years each, 200,000-dinar fine) and the 22
+      December 2026 women's-network verdict (55 years total, fines above 3
+      million dinars, about 10 kg via a truck). It is also unrelated to the
+      Tunis-Carthage airport forgery verdict published on 21 December 2026
+      (ev-tunis-carthage-airport-employee-verdict-2026-12-21) and to the
+      Nabeul-Kasserine drug-network operations of the same day.
+    falsifiable_by: >-
+      The judgment text, case number, court communiqué or hearing record of the
+      Tunis Court of First Instance would confirm or correct the ruling day,
+      the 40-year term for each accused, the 310,000-dinar fine each, the
+      deportation and re-entry ban, the charges, the chamber number and whether
+      an appeal was lodged. A TAP dispatch, an official statement or an
+      independently sourced report would raise the grade. A statement giving
+      the accused's names or nationalities, the seized quantity, the arrest
+      date or the procedural history, or a correction by Mosaique FM or a
+      relay, would correct the corresponding gaps or the Directinfo "total 40
+      years" wording. A later appeal judgment would change the recorded
+      sentence and the statement that the ruling is of unknown finality.
+    sources:
+      - mosaiquefm-ar-cocaine-verdict-2026-12-21
+      - mosaiquefm-fr-cocaine-verdict-2026-12-21
+      - kapitalis-cocaine-verdict-2026-12-21
+      - kapitalis-ar-cocaine-verdict-2026-12-21
+      - webdo-cocaine-verdict-2026-12-21
+      - directinfo-cocaine-verdict-2026-12-21
+      - assarih-cocaine-verdict-2026-12-21
+      - mansheet-cocaine-verdict-2026-12-21
+
+  - id: ev-iraq-karkh-court-nine-tunisians-life-sentence-2026-12-22
+    date: "2026-12-22"
+    category: legal
+    subcategory: terror-verdict
+    title_en: "Iraqi Karkh Criminal Court sentences nine Tunisian nationals to life imprisonment for Daesh membership"
+    title_fr: "La cour pénale de Karkh en Irak condamne neuf ressortissants tunisiens à la prison à vie pour appartenance à Daech"
+    title_ar: "محكمة جنايات الكرخ في العراق تقضي بالسجن المؤبد بحق 9 تونسيين للانتماء إلى داعش"
+    summary: >-
+      On Tuesday 22 December 2026, the Karkh Criminal Court in Baghdad sentenced
+      nine unnamed Tunisian nationals to life imprisonment for belonging to the
+      Islamic State (Daesh) organisation, according to a statement by Iraq's
+      Supreme Judicial Council relayed by Shafaq News, Alrabiaa TV and African
+      Manager. The defendants had been transferred to Iraqi authorities from
+      detention facilities in northeast Syria. The verdicts were issued under
+      Article 4/1 read with Article 2/1 and 3 of Iraq's Anti-Terrorism Law
+      No. 13 of 2005 and Article 132/1 of the Iraqi Penal Code. Under Iraqi law,
+      a life sentence corresponds to 20 years in prison. No names, ages, exact
+      transfer dates, case numbers, or appeal status were reported, and no
+      Tunisian Foreign Ministry or consular statement was retrieved.
+    actors: []
+    institutions:
+      - etat-tunisien
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    reasoning: >-
+      Multiple outlets across Arabic and French (Shafaq News, Alrabiaa TV,
+      African Manager) report the same 22 December 2026 ruling by the Karkh
+      Criminal Court in Baghdad, and Shafaq News quotes the Iraqi Supreme
+      Judicial Council statement including the exact statutory articles. Graded
+      B rather than A because the primary Supreme Judicial Council release on
+      sjc.iq was not retrieved directly in hand, the defendants are unnamed, and
+      no Tunisian official or consular confirmation was found. location is left
+      empty because the graph has no place or region id for Baghdad. No
+      individual actor or Iraqi judicial institution has a canonical id;
+      etat-tunisien is attached for the nine Tunisian nationals.
+    falsifiable_by: >-
+      A published primary communiqué or judgment summary from Iraq's Supreme
+      Judicial Council (sjc.iq) correcting the count, date, charges, statutory
+      articles or sentences; an appellate ruling modifying the convictions; or
+      an official statement by the Tunisian Ministry of Foreign Affairs
+      disputing the defendants' Tunisian nationality or confirming consular
+      proceedings.
+    sources:
+      - am-iraq-nine-tunisians-2026-12-22
+      - shafaq-iraq-nine-tunisians-2026-12-22
+      - alrabiaa-iraq-nine-tunisians-2026-12-22
+
+notes:
+  - >-
+    Window. 53 feed items dated after 2026-12-21T21:37:06Z through
+    2026-12-22T13:44:59Z: African Manager 41, Kapitalis 11, Al Jazeera 1. Full
+    feed pass 1 skipped Kapitalis, France 24 and Al Jazeera on robots.txt
+    connect timeouts; pass 2 loaded all outlets, 1,200 items from
+    origin/feed@7345e3e, +16 new, 16 aged out, 429 KB.
+  - >-
+    Policy and administrative notes. The syndicat tunisien des medecins
+    esthetiques called on 21 December 2026 for stronger Health Ministry
+    inspections, a legislative framework, publication of the cahier des
+    charges and enforcement of Law 91-21 articles 6 to 9 against illegal
+    practice; a demand, not an act. The Tozeur interprofessional date complex
+    opened a direct producer-to-consumer sales point with 16 exhibitors until
+    27 December 2026, prices 3 to 8 dinars; a local initiative. Tunisian
+    ambassador to Japan Ahmed Chafra met Atsushi Yamazaki of Toray Medical on
+    21 December on the third phase of a medical training programme for African
+    doctors organised in Tunisia; a follow-up meeting, no agreement signed.
+    China exempted Tunisian ordinary-passport holders from visas for stays up
+    to 30 days in Hainan from 18 December 2026, with a Guangzhou transit
+    route from 1 February 2027 per the Tunisian embassy in Beijing; a foreign
+    consular measure. The APIA held the first steering committee meeting of
+    the RAIA agricultural entrepreneurship project on 21 December with FAO,
+    ILO and the Netherlands (launched 10 October 2025, six governorates, 120
+    creation and 240 extension projects, more than 1,000 jobs targeted); no
+    new instrument. The OTIC demanded on 21 December the provisional seizure
+    and laboratory testing of XTK-058 electric massage devices sold in
+    Tunisia after EU Safety Gate alert A12/00712/24 (DEHP, cadmium,
+    chlorinated paraffins); a consumer-safety demand, no decision. Bizerte
+    governor Salem Ben Yaacoub called at a 21 December sectoral meeting for
+    faster removal of the yacht grounded at Menzel Jemil on 2 December and for
+    binding measures against its owner; a local administrative meeting.
+    Mdhilla 1, a GCT plant, distributed about 40,184 tonnes of TSP up to 18
+    December 2026 against estimated campaign needs of 40,000 tonnes (100.46%
+    coverage), total DAP and TSP 135,284 tonnes (+15.09%); operating figures.
+    Sousse hosted the second international smart transport and logistics
+    conference on 21 December under governor Sofiane Tanfouri, tied to the
+    2030/2040 national transport strategy, with no decision announced. The
+    civil protection held a drill at the GCT Ammonitre plant in Gabes under
+    its standing convention with GCT; a routine exercise.
+  - >-
+    Economic and diplomatic statements. ONAGRI reported a food trade surplus
+    of 761.1 million dinars for the first eleven months of 2026, coverage
+    111.2% against 115% a year earlier, driven by olive oil exports (+25.2%)
+    despite cereal imports (+22.4%); food exports rose 12.4% and imports
+    16.2%. USITC October 2026 data relayed by Olive Oil Times put Tunisia at
+    8.75 thousand tonnes of olive oil shipped to the United States, first for
+    the month ahead of Spain, though Spain remained first overall with 10.64
+    thousand tonnes. ATI president Rabeh Khelifi warned on Diwan FM on 21
+    December that nurse emigration is accelerating, mainly to Germany (about
+    40%), Canada, Italy, France and China; an ISST January 2026 study found
+    84.6% of expatriate nurses cited low pay and ATCT put average annual
+    growth in international health recruitment at 14%; he called for a
+    special status for the profession. Energy strategy expert Ezzedine
+    Khalfallah said on Expresso on 21 December that summer 2027 demand should
+    rise 4% with a peak near 7,100 MW, citing STEG capacity work, industrial
+    load contracts, smart tariffs and over 60% of air conditioners bought on
+    the parallel market; an expert interview. Interior Minister Khaled Nouri
+    told a Tunis reception for Libya's 75th independence anniversary that
+    Tunisia supports a Libyan-Libyan political settlement free of foreign
+    interference and cited the 10-11 November mixed commission and draft
+    MoUs; a reception statement. Foreign Minister Mohamed Ali Nafti met the
+    Tunisian community in Moscow on 21 December before the seventh
+    Arab-Russian cooperation forum at ministerial level on 22-23 December; a
+    visit with no agreement reported. Nacef Ben Khiria, president of the
+    Tunisian-Japanese chamber, told Radio Nationale on the sidelines of the
+    Tunisia-Japan forum that Japanese investment is rising and diversifying,
+    with some companies opening research and development centres in Tunisia;
+    statements following ev-tunisia-japan-economic-forum-gammarth-2026-12-21.
+    A virology explainer quoted Dr Mahjoub Ouni saying the MERS-like
+    coronavirus variant lacks epidemic potential; no Tunisian case or measure
+    reported. Conde Nast Traveler listed Tunis among 27 destinations for 2027
+    and Tunisia in its top 10 African destinations, a ranking; the University
+    of Tunis El Manar placed 14th among 274 Arab universities in the 2026
+    AArU ranking, first in Tunisia and the Maghreb, a ranking; INSTM
+    researchers in Monastir reported the first laboratory artificial
+    incubation of green turtle eggs in Tunisia, a science note.
+  - >-
+    Dropped. Sport (FTF calendar, CS Sfaxien-USMA and Petro Atletico-Esperance
+    referees, Nadal exhibition, Ligue 1 referees), world items (Iran and Iraq
+    strikes, Israel-Iran and US politics, Morocco-Israel trade, Saddam Haftar
+    in Libya, Air Algerie Cargo, France poll, US defense bill, UN interim
+    secretary-general, Putin and Ukraine, Australia cyberattacks), opinion
+    pieces without new facts and the Conde Nast-style rankings are outside the
+    graph or below the bar.
+  - >-
+    Museum and heritage-site tariffs 2027. No event proposed. The 1 January
+    2027 tariff increase announced by AMVPPC (Category A from 30 to 45 DT,
+    Category B from 20 to 30 DT, combined Bardo-Carthage ticket from 45 to
+    70 DT; C/D/E unchanged at 10/8/5 DT; preferential, reduced and free-access
+    regimes preserved) is the scheduled second stage of the joint order of
+    27 March 2026 published in JORT n 34 of 31 March 2026 (p. 617), not a new
+    December 2026 regulatory act.
+  - >-
+    Official gap scan (checked 14:39 UTC on 22 December 2026). JORT issue 121
+    is not yet published: index.jort.tn (generated_at 2026-12-22T14:39:23.859Z)
+    still lists journal-officiel 2026 at ar: 120 and fr: 120,
+    tribunal-immobilier at ar: 96, and annonces-legales at ar: 155 and fr: 155.
+    On pist.tn (lowercase /jort/ path), Jo1212026.pdf returns HTTP 404 while
+    Jo1202026.pdf returns HTTP 200 (950,526 bytes). iort.tn/siteiort redirects
+    to /siteiort/siteiort (HTTP 200), jort.tn returns 301, and
+    api.jort.tn/search?q=2026 returns HTTP 200. carthage.tn (HTTP 200) still
+    shows 2026-12-15 as its newest homepage date, with no 18 December olive-oil
+    audience listed. avocat.org.tn (HTTP 200) still shows no 18 December ONAT
+    letter on the homepage scan. arp.tn (HTTP 200) still shows 2026-12-16 as its
+    newest homepage date ahead of the scheduled 23 December 2026 plenary on
+    seven water-financing bills.
+  - >-
+    Deferred low-priority feed slices. Items not researched in separate passes
+    (joint fodder-market stabilisation team, Mornag aquifer pumping and
+    recharge, Kerkennah plastic grinding service, LTDH solidarity statement
+    with Kamel Jendoubi) were deferred for follow-up;
+    no candidate event or flag is proposed from them in this pass.
+  - >-
+    Hygiene (baseline data run on 2026-12-22). 364 canonical events, 3,677
+    cited sources (3,943 defined, 266 backing no claim), cutoff 2026-12-21.
+    Verification worklist 149 flags; contradiction worklist 1,657 candidates
+    (both are worklists, not candidate records). 20 positions carry a verified:
+    end dated before 2026-06 plus 6 at the 2026-06 boundary. The same three V9
+    influence edges remain unmoored. 19 lines mention rupture in
+    data/events.yaml (15 events carry rupture: true). No duplicate canonical
+    event, person, institution, source, position or relationship id.
