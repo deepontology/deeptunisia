@@ -17,6 +17,7 @@
 	import Tooltip from '$lib/ui/Tooltip.svelte';
 	import ConnectionCard from './ConnectionCard.svelte';
 	import NetworkMatrix from './network/NetworkMatrix.svelte';
+	import NetworkClusters from './network/NetworkClusters.svelte';
 	import { compact } from '$lib/design/media.svelte';
 	import { Camera } from '$lib/viz/camera.svelte';
 	import { navigable } from '$lib/viz/gestures';
@@ -128,11 +129,11 @@
 	 * which shows the whole picture at once; a wide screen opens on the map.
 	 * Any can be chosen, and the choice travels in the URL.
 	 */
-	type View = 'map' | 'dots' | 'matrix';
-	const VIEWS: View[] = ['map', 'dots', 'matrix'];
+	type View = 'map' | 'dots' | 'clusters' | 'matrix';
+	const VIEWS: View[] = ['clusters', 'map', 'dots', 'matrix'];
 	let view = $state<View>('map');
 	/** Map and dots share a canvas, a camera and every interaction. */
-	const canvasView = $derived(view !== 'matrix');
+	const canvasView = $derived(view === 'map' || view === 'dots');
 	/**
 	 * The stage renders once the client has chosen the view. The page is
 	 * prerendered at desktop width, so choosing during render would hand a
@@ -153,7 +154,7 @@
 		if (v === view) return;
 		// Keep the reader's place when trading map for dots: the same point of
 		// the world under the centre of the screen, at the same zoom.
-		if (v !== 'matrix' && view !== 'matrix' && cam.vw > 2) {
+		if (canvasView && (v === 'map' || v === 'dots') && cam.vw > 2) {
 			const c = cam.screenToWorld(cam.vw / 2, cam.vh / 2);
 			keepAt = { x: c.x / Math.max(1, worldH()), y: c.y / Math.max(1, worldH()), fx: c.x };
 		}
@@ -694,7 +695,7 @@
 	const CARD_H = 300;
 	const cardAt = $derived.by(() => {
 		if (!pinned) return null;
-		if (view === 'matrix') return { x: Math.max(8, cam.vw - CARD_W - 16), y: 16 };
+		if (view === 'matrix' || view === 'clusters') return { x: Math.max(8, (browser ? window.innerWidth : 1024) - CARD_W - 24), y: 76 };
 		const m = tiePaths.get(pinned.id)?.mid ?? { x: pinned.a.xr, y: pinned.a.y };
 		const s = cam.worldToScreen(m.x, m.y);
 		return {
@@ -1038,7 +1039,7 @@
 		<div class="tb-row">
 			<span class="eyebrow">{t('nav.network')}</span>
 			<AboutView hint={t('network.hint')} />
-			{#if canvasView}
+			{#if canvasView || view === 'clusters'}
 				<details class="legend" data-no-pan open={legendOpen} ontoggle={onLegendToggle}>
 					<summary aria-label={t('network.legend')}>
 						<svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"
@@ -1108,6 +1109,7 @@
 		<div class="tb-row controls">
 			<Segmented
 				options={[
+					{ value: 'clusters', label: t('network.view.clusters'), title: t('network.view.clusters.hint') },
 					{ value: 'map', label: t('network.view.map'), title: t('network.view.map.hint') },
 					{ value: 'dots', label: t('network.view.dots'), title: t('network.view.dots.hint') },
 					{ value: 'matrix', label: t('network.view.matrix'), title: t('network.view.matrix.hint') }
@@ -1149,6 +1151,8 @@
 	<div class="stage">
 		{#if !ready}
 			<!-- Prerendered and pre-hydration: the stage waits for the client to choose. -->
+		{:else if view === 'clusters'}
+			<NetworkClusters {scene} {rtl} onpicktie={(e) => openTie(e)} />
 		{:else if view === 'matrix'}
 			<NetworkMatrix
 				{scene}
@@ -1949,6 +1953,8 @@
 		}
 		.controls {
 			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: var(--s-2) var(--s-4);
 		}
 		.stats {
 			gap: var(--s-4);

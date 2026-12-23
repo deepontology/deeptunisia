@@ -85,7 +85,7 @@ ok('the card anchors to the midpoint of the line on screen', NETWORK.includes('t
 // The dot view: the same scene as a node-link diagram, posts drawn as spokes.
 const DOTS_TS = readFileSync(join(HERE, '..', 'src', 'lib', 'network', 'dots.ts'), 'utf8');
 ok('the dot view is built from the scene, once per scene', DOTS_TS.includes('export function buildDots(scene: Scene') && DOTS_TS.includes('new WeakMap<Scene'));
-ok('the dot view is a third reading in the switch and the URL', NETWORK.includes("const VIEWS: View[] = ['map', 'dots', 'matrix']") && NETWORK.includes("t('network.view.dots')"));
+ok('the dot view is a reading in the switch and the URL', NETWORK.includes("const VIEWS: View[] = ['clusters', 'map', 'dots', 'matrix']") && NETWORK.includes("t('network.view.dots')") && NETWORK.includes("t('network.view.clusters')"));
 ok('the dot view draws posts as spokes and a chamber as a ring of seat colours', NETWORK.includes('dots.spokes') && NETWORK.includes('donutArcs('));
 ok('the legend is the reader\'s to open: no width-driven open attribute', NETWORK.includes('open={legendOpen} ontoggle={onLegendToggle}') && !NETWORK.includes('open={!compact.current'));
 ok('lanes stretch on a wide screen, in steps', NETWORK.includes('Math.floor(w * 8) / 8') && SCENE_TS.includes('export function laneWidth(layer: Layer, widen = 1)'));
