@@ -1,7 +1,16 @@
 <script lang="ts">
 	import Chronicle from '$lib/components/Chronicle.svelte';
-	import ChronicleVertical from '$lib/components/chronicle-v/ChronicleVertical.svelte';
 	import { compact } from '$lib/design/media.svelte';
+	import type { Component } from 'svelte';
+
+	let Vertical = $state<Component | null>(null);
+	$effect(() => {
+		if (compact.current && !Vertical) {
+			import('$lib/components/chronicle-v/ChronicleVertical.svelte').then((m) => {
+				Vertical = m.default;
+			});
+		}
+	});
 </script>
 
 <svelte:head>
@@ -23,7 +32,9 @@
 </svelte:head>
 
 {#if compact.current}
-	<ChronicleVertical />
+	{#if Vertical}
+		<Vertical />
+	{/if}
 {:else}
 	<Chronicle />
 {/if}

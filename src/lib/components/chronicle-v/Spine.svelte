@@ -260,6 +260,8 @@
 	.cv-spine {
 		position: sticky;
 		inset-inline-start: 0;
+		grid-column: 1;
+		grid-row: 1;
 		/* Above the sticky column headers, so a column scrolled sideways passes
 		   under the spine's top corner instead of over it. */
 		z-index: calc(var(--z-sheet) + 1);

@@ -27,10 +27,12 @@
 		scale: VScale;
 		focus: 'none' | 'linked' | 'dim';
 		basisFloor: Basis;
+		/** Zero-based position in the layer's column list for explicit grid placement. */
+		colIndex?: number;
 		onselect(personId: string): void;
 	}
 
-	let { row, scale, focus, basisFloor, onselect }: Props = $props();
+	let { row, scale, focus, basisFloor, colIndex, onselect }: Props = $props();
 
 	const visible = $derived(visiblePositions(row, basisFloor));
 	/*
@@ -40,17 +42,29 @@
 	 * picture, in a page that holds about two thousand blocks.
 	 */
 	const hatchId = $derived(`cv-fuzz-${row.roleId}`);
-	/* Where each block starts on the scale, so a block knows the room below it. */
-	const tops = $derived(visible.map((p) => scale.y(p.interval.startEarliest)));
-	/* Pixels from `top` to the next block's top in this column; infinite for the last one. */
-	function roomBelow(top: number) {
-		let room = Infinity;
-		for (const t of tops) if (t > top && t - top < room) room = t - top;
-		return room;
-	}
+	/* Pixels from each block's top to the next strictly lower block's top, in O(N log N). */
+	const rooms = $derived.by(() => {
+		const ys = visible.map((p) => scale.y(p.interval.startEarliest));
+		const sorted = [...ys].sort((a, b) => a - b);
+		const nextGreater = new Map<number, number>();
+		for (let i = 0; i < sorted.length; i++) {
+			const y = sorted[i];
+			if (nextGreater.has(y)) continue;
+			let j = i + 1;
+			while (j < sorted.length && sorted[j] === y) j++;
+			nextGreater.set(y, j < sorted.length ? sorted[j] - y : Infinity);
+		}
+		return ys.map((y) => nextGreater.get(y) ?? Infinity);
+	});
 </script>
 
-<div class="cv-col" class:linked={focus === 'linked'} class:dim={focus === 'dim'}>
+<div
+	class="cv-col"
+	class:linked={focus === 'linked'}
+	class:dim={focus === 'dim'}
+	style:grid-column={colIndex !== undefined ? colIndex + 2 : undefined}
+	style:grid-row="1"
+>
 	<header class="cv-col-head">
 		<div class="cv-col-title">{row.title}</div>
 		<div class="cv-col-inst">{row.institutionName}</div>
@@ -63,8 +77,8 @@
 				</pattern>
 			</defs>
 		</svg>
-		{#each visible as pos (pos.id)}
-			<TenureBlock {pos} {scale} layer={row.layer} room={roomBelow(scale.y(pos.interval.startEarliest))} {hatchId} {onselect} />
+		{#each visible as pos, i (pos.id)}
+			<TenureBlock {pos} {scale} layer={row.layer} room={rooms[i]} {hatchId} {onselect} />
 		{/each}
 	</div>
 </div>
