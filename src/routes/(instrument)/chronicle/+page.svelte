@@ -4,11 +4,16 @@
 	import type { Component } from 'svelte';
 
 	let Vertical = $state<Component | null>(null);
+	let verticalFailed = $state(false);
 	$effect(() => {
-		if (compact.current && !Vertical) {
-			import('$lib/components/chronicle-v/ChronicleVertical.svelte').then((m) => {
-				Vertical = m.default;
-			});
+		if (compact.current && !Vertical && !verticalFailed) {
+			import('$lib/components/chronicle-v/ChronicleVertical.svelte')
+				.then((m) => {
+					Vertical = m.default;
+				})
+				.catch(() => {
+					verticalFailed = true;
+				});
 		}
 	});
 </script>
@@ -31,7 +36,7 @@
 	/>
 </svelte:head>
 
-{#if compact.current}
+{#if compact.current && !verticalFailed}
 	{#if Vertical}
 		<Vertical />
 	{/if}

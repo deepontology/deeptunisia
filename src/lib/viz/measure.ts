@@ -35,6 +35,13 @@ function context(): CanvasRenderingContext2D | null {
 		return ctx;
 	}
 	ctx = document.createElement('canvas').getContext('2d');
+	// Drop any widths measured against fallback faces once web fonts finish loading.
+	const fonts = document.fonts;
+	if (fonts) {
+		const reset = () => widthCache.clear();
+		fonts.addEventListener?.('loadingdone', reset);
+		fonts.ready?.then(reset, () => {});
+	}
 	return ctx;
 }
 

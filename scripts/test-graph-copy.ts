@@ -18,6 +18,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { computeDatasetHash } from './canonical.ts';
+import { timelineFor } from '../src/lib/timelines.ts';
 import {
 	BUILD_ONLY,
 	CLIENT_COLLECTIONS,
@@ -244,6 +245,29 @@ for (const [name, file] of Object.entries({ en: overlays.en, fr: overlays.fr, ar
 		for (const id of Object.keys(records)) if (!ids.has(id)) orphans++;
 	}
 	ok(`${name}: every record in the side file exists in the published graph`, orphans === 0, orphans ? `${orphans} orphan(s)` : '');
+}
+
+// 7. On-demand client timeline derivation matches static/timelines.json for every entity.
+{
+	const ids = [
+		...((graph.people as Rec[]).map((p) => p.id)),
+		...((graph.institutions as Rec[]).map((i) => i.id))
+	];
+	let tlMismatches = 0;
+	let firstTl = '';
+	for (const id of ids) {
+		const got = timelineFor(id);
+		const want = timelines[id] ?? [];
+		if (stable(got) !== stable(want)) {
+			tlMismatches++;
+			firstTl ||= `${id}: got ${got.length} item(s), want ${want.length}`;
+		}
+	}
+	ok(
+		'timelineFor() matches static/timelines.json for every person and institution',
+		tlMismatches === 0,
+		tlMismatches === 0 ? `${ids.length} entities` : firstTl
+	);
 }
 
 console.log(`\n${checks - failures}/${checks} checks passed`);

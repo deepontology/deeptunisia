@@ -30,9 +30,11 @@
 	 */
 
 	const view = new EventsView();
+	let mounted = $state(false);
 	let recordsOpen = $state(false);
 
 	onMount(() => {
+		mounted = true;
 		const params = page.url.searchParams;
 		view.face = parseFace(params.get('view'));
 		view.thread = parseThread(params);
@@ -187,7 +189,7 @@
 
 	<details class="records" bind:open={recordsOpen}>
 		<summary>{t('events.allRecords')} <span class="mono">{ds.events.length}</span></summary>
-		{#if !browser || recordsOpen}
+		{#if !mounted || recordsOpen}
 			<ul>
 				{#each allRecords as e (e.id)}
 					<li>

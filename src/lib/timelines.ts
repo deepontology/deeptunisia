@@ -99,6 +99,12 @@ export function timelineFor(entityId: string): TimelineItems {
 	}
 	for (const l of ds.licences) {
 		if (l.holder !== entityId) continue;
+		let interval: TimelineItem['interval'];
+		try {
+			interval = resolveInterval(l.grant ?? null, null);
+		} catch {
+			interval = resolveInterval(null, null);
+		}
 		items.push({
 			title: `${l.kind} licence — ${entityEnName(l.issuer ?? '')}`,
 			kind: 'licence',
@@ -106,7 +112,7 @@ export function timelineFor(entityId: string): TimelineItems {
 			basis: l.basis,
 			disputed: (l.disputes?.length ?? 0) > 0,
 			ref: { kind: 'licence', id: l.id },
-			interval: resolveInterval(l.grant ?? null, null)
+			interval
 		});
 	}
 	for (const e of ds.education) {
