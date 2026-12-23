@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:3ed70463512595e1",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Du nouveau dans l’affaire des 12 élèves tunisiens disparus à Londres",
+      "link": "https://kapitalis.com/tunisie/2026/12/22/du-nouveau-dans-laffaire-des-12-eleves-tunisiens-disparus-a-londres/",
+      "published": "2026-12-22T22:41:01Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:aa3900e966933c96",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie-Japon | un nouvel échange pour rapprocher les secteurs privés",
+      "link": "https://kapitalis.com/tunisie/2026/12/22/tunisie-japon-un-nouvel-echange-pour-rapprocher-les-secteurs-prives/",
+      "published": "2026-12-22T22:04:07Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:a4e5a66d76397fb6",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Un réseau de trafic de drogue démantelé à Jebel Boukornine",
+      "link": "https://kapitalis.com/tunisie/2026/12/22/un-reseau-de-trafic-de-drogue-demantele-a-jebel-boukornine/",
+      "published": "2026-12-22T21:20:07Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:cbf22a43d4341b57",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La CCITF distinguée pour son engagement en faveur de l’inclusion professionnelle",
+      "link": "https://kapitalis.com/tunisie/2026/12/22/la-ccitf-distinguee-pour-son-engagement-en-faveur-de-linclusion-professionnelle/",
+      "published": "2026-12-22T20:25:53Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:a9700ec53855a296",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le Tunindex clôture mardi sur une note négative",
+      "link": "https://africanmanager.com/le-tunindex-cloture-mardi-sur-une-note-negative/",
+      "published": "2026-12-22T20:18:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b37be651c0c54fff",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le ministère de la Santé appelle à la vigilance et au respect des mesures préventives",
+      "link": "https://africanmanager.com/le-ministere-de-la-sante-appelle-a-la-vigilance-et-au-respect-des-mesures-preventives/",
+      "published": "2026-12-22T20:14:04Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:602095948e536a16",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Commerce : Les soldes d’hiver démarrent le 15 janvier 2027",
+      "link": "https://africanmanager.com/commerce-les-soldes-dhiver-demarrent-le-15-janvier-2027/",
+      "published": "2026-12-22T20:11:55Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:kapitalis:f29e0440d90b9cf1",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11927,76 +11997,6 @@
       "published": "2026-12-01T08:19:10Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:b98b262aae07c8ec",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Fenira: Les investissements de 2027 ne doivent pas se limiter aux projets en cours ou à l’arrêt !",
-      "link": "https://africanmanager.com/fenira-les-investissements-de-2027-ne-doivent-pas-se-limiter-aux-projets-en-cours-ou-a-larret/",
-      "published": "2026-12-01T08:14:14Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:79174fed0405594a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le PLF 2027 vise à alléger la pression fiscale, selon la ministre des Finances",
-      "link": "https://africanmanager.com/le-plf-2027-vise-a-alleger-la-pression-fiscale-selon-la-ministre-des-finances/",
-      "published": "2026-12-01T08:09:20Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:4f171b3abea3f7dc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-Hongrie: 70 ans de diplomatie. Et l’économie ?",
-      "link": "https://africanmanager.com/tunisie-hongrie-70ans-de-relations-diplomatiques-et-une-volonte-commune-de-renforcer-le-partenariat-bilateral/",
-      "published": "2026-12-01T08:05:53Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:60eec46baca18f17",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Huile d’olive en Tunisie : -40 % en 26/27 mais plus d’exportations",
-      "link": "https://africanmanager.com/production-dhuile-dolive-recul-attendu-de-40-en-2026-2027-malgre-la-hausse-des-exportations/",
-      "published": "2026-12-01T08:04:07Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1369fe31fb829048",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Un projet de contrat par objectifs de l’ATFP",
-      "link": "https://africanmanager.com/la-preparation-des-sessions-de-formation-pour-lannee-2027-et-lavancement-du-projet-de-contrat-par-objectifs-de-latfp/",
-      "published": "2026-12-01T08:03:31Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:51cacd13e58bf868",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie : +4,5 % en recettes touristiques en septembre 26",
-      "link": "https://africanmanager.com/tunisie-les-recettes-touristiques-progressent-de-45-a-fin-septembre-2026-malgre-un-repli-des-arrivees/",
-      "published": "2026-12-01T07:58:26Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:8094c9ee473912a3",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "PLF 27 : la ministre Mechket écarte toute taxation de l’épargne",
-      "link": "https://africanmanager.com/plf-2027-la-ministre-des-finances-ecarte-toute-taxation-de-lepargne/",
-      "published": "2026-12-01T07:55:50Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
