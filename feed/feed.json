@@ -3,6 +3,206 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:1200cc05bf03a1c1",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Affaire Rached Tamboura | La date du verdict annoncée",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/affaire-rached-tamboura-la-date-du-verdict-annoncee/",
+      "published": "2026-12-23T18:44:14Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:793fb548b97bffaa",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo | Un temps agité, pluvieux et frais attendu cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/meteo-un-temps-agite-pluvieux-et-frais-attendu-cette-nuit/",
+      "published": "2026-12-23T18:15:10Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:0058d16c043e2948",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Assurance transport : interconnexion zéro papier",
+      "link": "https://africanmanager.com/fin-du-papier-dans-lassurance-transport-la-douane-le-cni-et-la-ftusa-interconnectent-leurs-systemes-dinformation/",
+      "published": "2026-12-23T16:38:59Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:e0a7c781d3f57349",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "2 PL pour financement de la STEG, renvoyés en plénière",
+      "link": "https://africanmanager.com/deux-projets-de-loi-relatifs-au-financement-de-la-steg-renvoyes-en-pleniere/",
+      "published": "2026-12-23T16:35:54Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:85079f7033de681c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie et Moscou coprésident le Forum arabo-russe",
+      "link": "https://africanmanager.com/la-tunisie-et-la-russie-copresident-la-7e-session-du-forum-de-cooperation-arabo-russe-a-moscou/",
+      "published": "2026-12-23T16:33:08Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:7ce86321bc3d839b",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Bourse de Tunis:Le Tunindec clôture mercredi dans le rouge",
+      "link": "https://africanmanager.com/bourse-de-tunisle-tunindec-cloture-mercredi-dans-le-rouge/",
+      "published": "2026-12-23T16:29:58Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:72980e3305bf1cdd",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Virus respiratoires : un pic de circulation en Tunisie fin janvier",
+      "link": "https://africanmanager.com/virus-respiratoires-un-pic-de-circulation-attendu-en-tunisie-fin-janvier-et-debut-fevrier-2027/",
+      "published": "2026-12-23T15:02:46Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:31b08f117544285d",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les députés examinent 7 importants projets de loi",
+      "link": "https://africanmanager.com/les-deputes-examinent-7-importants-projets-de-loi/",
+      "published": "2026-12-23T14:51:18Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:714a700e96b1b8d7",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Zenith Energy appelle à la rescousse l’ex ambassadeur US à Tunis Joey Hood",
+      "link": "https://africanmanager.com/zenith-energy-appelle-a-la-rescousse-lex-ambassadeur-us-a-tunis-joey-hood/",
+      "published": "2026-12-23T14:14:55Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:65c3f60cca7ae371",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Plus de 1500 tonnes de produits périmés saisis !",
+      "link": "https://africanmanager.com/plus-de-1500-tonnes-de-produits-perimes-saisis/",
+      "published": "2026-12-23T14:13:59Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:14b3a6e49d70b3be",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’ARP examine 7 PL d’accords avec des bailleurs de fond",
+      "link": "https://africanmanager.com/larp-examine-sept-projets-de-loi-conclus-avec-plusieurs-bailleurs-de-fond/",
+      "published": "2026-12-23T13:43:11Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:5d6aaeb99dbfa2bf",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Tunisie et le Japon scelleront leur accord en 2027",
+      "link": "https://africanmanager.com/investissements-la-tunisie-et-le-japon-scelleront-leur-accord-en-2027/",
+      "published": "2026-12-23T13:20:48Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:444ea93052e980db",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Accord d’investissement Tunisie Japonattendu début 2027",
+      "link": "https://africanmanager.com/un-accord-dinvestissement-attendu-entre-la-tunisie-et-le-japon-debut-2027/",
+      "published": "2026-12-23T13:15:20Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:cad2a726c7b9b6a2",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’Arabie saoudite prête à accueillir des pourparlers entre Eisenkot et Abbas sur la solution à deux États",
+      "link": "https://africanmanager.com/larabie-saoudite-prete-a-accueillir-des-pourparlers-entre-eisenkot-et-abbas-sur-la-solution-a-deux-etats/",
+      "published": "2026-12-23T12:58:27Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:79dfc8930fa29e95",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Trump et Eisenkot écartent toute opération militaire immédiate contre l’Iran",
+      "link": "https://africanmanager.com/trump-et-eisenkot-ecartent-toute-operation-militaire-immediate-contre-liran/",
+      "published": "2026-12-23T12:53:12Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:d1e8807a4ea1969d",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Tunisie ne serait pas à l’abri d’une crise d’électricité les étés 2027-87",
+      "link": "https://africanmanager.com/la-tunisie-ne-serait-a-labri-dune-crise-de-lelectricite-les-etes-2027-87/",
+      "published": "2026-12-23T12:22:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:1bfe4efdb6ef02af",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "على وجه الخطأ",
+      "link": "https://nawaat.org/2026/12/23/%d8%b9%d9%84%d9%89-%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%ae%d8%b7%d8%a3/",
+      "published": "2026-12-23T12:02:03Z",
+      "lang": "ar",
+      "author": "Milene Ben Mansour"
+    },
+    {
+      "id": "feed:african-manager:db5cdeb9b5d0e1bb",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Zenith Energy appelle à l’aide un ex ambassadeur à Tunis",
+      "link": "https://africanmanager.com/zenith-energy-nomme-un-ex-ambassadeur-a-tunis-pour-son-differend-avec-la-tunisie/",
+      "published": "2026-12-23T12:00:21Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:ed1ccc8184356738",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Des contrôles pour le respect des normes Bio des dattes",
+      "link": "https://africanmanager.com/dattes-des-controles-pour-garantir-le-respect-des-normes-de-lagriculture-biologique/",
+      "published": "2026-12-23T11:59:11Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:12f9de7373ab2ca2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Décès de Clint Eastwood, une légende du cinéma mondial",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/deces-de-clint-eastwood-une-legende-du-cinema-mondial/",
+      "published": "2026-12-23T11:41:50Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
       "id": "feed:african-manager:3aef57b1757675df",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11797,206 +11997,6 @@
       "published": "2026-12-02T08:09:46Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7b17fbbff8f12e3f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-France : 241 MDT pour le rail, l’ONAS et l’emploi",
-      "link": "https://africanmanager.com/tunisie-france-trois-conventions-de-financement-de-241-md-pour-soutenir-le-transport-ferroviaire-lassainissement-et-lemploi-des-jeunes/",
-      "published": "2026-12-02T08:09:42Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d812881efcd293c0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "5 mesures pour soutenir le transport maritime et aérien",
-      "link": "https://africanmanager.com/de-nouvelles-mesures-pour-soutenir-le-transport-maritime-et-aerien/",
-      "published": "2026-12-02T08:06:46Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b8decc2c4cfbfb5b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Etat reprend les dettes CNRPS de l’OCA, la STS et la SNCFT",
-      "link": "https://africanmanager.com/adoption-des-articles-51-a-54-sur-la-restructuration-des-dettes-de-plusieurs-entreprises-publiques/",
-      "published": "2026-12-02T08:06:39Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0c8f0a22ddc28a8c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La ministre Khaldi émet des réserves sur des articles de loi",
-      "link": "https://africanmanager.com/la-ministre-des-finances-precise-que-les-articles-additionnels-emanent-des-deputes/",
-      "published": "2026-12-02T08:04:41Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:fce6af6c581647ec",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’ARP adopte une série de mesures fiscales, douanières et administratives",
-      "link": "https://africanmanager.com/larp-adopte-une-serie-de-mesures-fiscales-douanieres-et-administratives/",
-      "published": "2026-12-02T08:03:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d7c2e30596cd609d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-Danemark : vers un renforcement du partenariat dans le secteur de la santé",
-      "link": "https://africanmanager.com/tunisie-danemark-vers-un-renforcement-du-partenariat-dans-le-secteur-de-la-sante/",
-      "published": "2026-12-02T08:03:33Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:87b54e27fd81ae5a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sousse : Un point de vente directe à Ezzouhour pour soutenir le pouvoir d’achat",
-      "link": "https://africanmanager.com/sousse-un-point-de-vente-directe-a-ezzouhour-pour-soutenir-le-pouvoir-dachat/",
-      "published": "2026-12-02T07:59:56Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6743e39d80b66aee",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le gouvernorat du Kef mise sur les sociétés communautaires pour valoriser ses richesses",
-      "link": "https://africanmanager.com/le-gouvernorat-du-kef-mise-sur-les-societes-communautaires-pour-valoriser-ses-richesses/",
-      "published": "2026-12-02T07:59:48Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6fa4a7f670400aec",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Zaghouan : les municipalités appelées à renforcer le suivi de terrain et l’entretien des espaces publics",
-      "link": "https://africanmanager.com/zaghouan-les-municipalites-appelees-a-renforcer-le-suivi-de-terrain-et-lentretien-des-espaces-publics/",
-      "published": "2026-12-02T07:58:07Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:bb7dfe9b69f85b73",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’ARP vote 40 MDT pour les bovins et 100 MDT pour la filière oléicole",
-      "link": "https://africanmanager.com/larp-vote-40-mdt-pour-les-bovins-et-100-mdt-pour-la-filiere-oleicole/",
-      "published": "2026-12-02T07:56:22Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0c3318c2858b032f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’ARP adopte dix articles à vocation sociale",
-      "link": "https://africanmanager.com/larp-adopte-dix-articles-a-vocation-sociale/",
-      "published": "2026-12-02T07:56:11Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d24a8954e9068196",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’ARP adopte deux mesures fiscales en faveur des entrepreneurs",
-      "link": "https://africanmanager.com/larp-adopte-deux-mesures-fiscales-en-faveur-des-entrepreneurs/",
-      "published": "2026-12-02T07:54:07Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a4c3957eacd45a33",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les prix du pétrole flambent suite aux attaques contre Hormuz",
-      "link": "https://africanmanager.com/les-prix-du-petrole-flambent-suite-aux-attaques-contre-hormuz/",
-      "published": "2026-12-02T07:53:59Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0e579be9dde9d871",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’attaque américano-israélienne contre l’Iran est une « erreur de calcul manifeste », déclare le chef de l’ONU",
-      "link": "https://africanmanager.com/lattaque-americano-israelienne-contre-liran-est-une-erreur-de-calcul-manifeste-declare-le-chef-de-lonu/",
-      "published": "2026-12-02T07:52:18Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:9b24c66848c3679b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Iran : « Si nous n’exportons pas de pétrole, personne d’autre ne peut en exporter »",
-      "link": "https://africanmanager.com/iran-si-nous-nexportons-pas-de-petrole-personne-dautre-ne-peut-en-exporter/",
-      "published": "2026-12-02T07:52:08Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:90e891d2401881cc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des partisans de Hezbollah bloquent des routes à Beyrouth",
-      "link": "https://africanmanager.com/des-partisans-de-hezbollah-bloquent-des-routes-a-beyrouth/",
-      "published": "2026-12-02T07:51:17Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:2ee322c8fa713f65",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Trump affirme que lui et Eisenkot partagent le même point de vue sur l’Iran",
-      "link": "https://africanmanager.com/trump-affirme-que-lui-et-eisenkot-partagent-le-meme-point-de-vue-sur-liran/",
-      "published": "2026-12-02T07:50:57Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d69c8f96b41d5bc2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Trump répète ne pas chercher un accord avec l’Iran",
-      "link": "https://africanmanager.com/trump-repete-ne-pas-chercher-un-accord-avec-liran/",
-      "published": "2026-12-02T07:50:10Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6030d8dc5c062a86",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Eisenkot affirme être « plus proche que jamais » d’évincer Netanyahu",
-      "link": "https://africanmanager.com/eisenkot-affirme-etre-plus-proche-que-jamais-devincer-netanyahu/",
-      "published": "2026-12-02T07:49:59Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:83e7695de7e371d0",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunisie | Trois nouvelles conventions signées avec l’AFD ( Les détails)",
-      "link": "https://kapitalis.com/tunisie/2026/12/01/tunisie-trois-nouvelles-conventions-signees-avec-lafd-les-details/",
-      "published": "2026-12-01T22:24:57Z",
-      "lang": "fr",
-      "author": "Yusra NY"
     }
   ]
 }
