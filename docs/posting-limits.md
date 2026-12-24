@@ -1,7 +1,6 @@
 # Posting limits — spec
 
-**Supersedes the volume half of `capabilitiesFor` in `community/identity.ts`.** Depends on
-`authenticity.md` G2 and G3 being closed first; the reason is in §9.
+**Supersedes the volume half of `capabilitiesFor` in `community/identity.ts`.** Depends on the authenticity gates (G2 and G3, internal design notes) being closed first; the reason is in §9.
 
 ---
 
@@ -14,10 +13,7 @@ write path enforces a budget and no hold is enforced. Implementation is parked b
 counsel review; wiring is deferred pending counsel review.
 
 Everything in §3, §4, §5, §6, §7, §8 and §9 is specified, not live — the normative design,
-not enforced behaviour. Two things are worth recording because implementing them would change
-the spec rather than follow it, and the notes below describe what the specified
-implementation would do: Two things are worth recording
-because implementing them changed the spec rather than following it:
+not enforced behaviour. The notes below record design lessons from prototyping the spec:
 
 **The hold needs no column and no job.** §5 implied a stored publication state. Whether a
 post has cleared its hold is now *derived* from `created_at`, so there is no `published_at`

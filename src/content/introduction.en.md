@@ -17,7 +17,7 @@ Some lines rest on an official decree. Some rest on a press report. Some are our
 Underneath runs **DeepEpisteme**, an engine we built that refuses to publish a claim without its evidence. It is the part of the project we care about most.
 
 {#one-b}
-Around the map sit the parts people use: the **atlas** itself, open **research** such as the Police Satisfaction Index, long form **investigations**, and **Agora**, a pseudonymous space for discussion that opens soon.
+Around the map sit the parts people use: the **atlas** itself, open **research** such as the Police Satisfaction Index and Citizen Budget 2027, long form **investigations**, and **Agora**, a pseudonymous space for discussion now open in beta.
 
 Everything is open. The code is MIT licensed, the data is CC BY 4.0, and every change to the record is public and dated.
 
@@ -117,7 +117,7 @@ Each claim in the record, whether it is a person holding an office, a family tie
 
 {#fields}
 - **Sources** where it comes from, ranked from tier 1, an official gazette, to tier 5, a lead
-- **Kind** documented, reported, inferred or unsubstantiated
+- **Kind (basis)** documented, reported, inferred or unsubstantiated
 - **Strength** how solid the evidence is, graded A to D
 - **Verification** whether a person has opened the source; unflagged means nobody has
 - **Said by** who makes the claim, if it is weak
@@ -153,7 +153,7 @@ The same data always builds the same record, byte for byte. Each release publish
 
 ### It is portable {#portable}
 
-Everything specific to Tunisia lives in one settings file. A fictional test country called Ruritania runs through the same checks to prove it. The engine is being extracted into its own repository now.
+Everything specific to Tunisia lives in one settings file. A fictional test country called Ruritania and an AI industry ledger (DeepSlop) run through the same checks to prove it. The engine is live in its own repository (`deepontology/deepepisteme`) and on npm.
 
 ## {years} years of power, *on one map.* {#atlas-title}
 
@@ -224,6 +224,7 @@ Each wave repeats the frozen questions, so change over time is measured, not gue
 
 {#studies}
 - **Police Satisfaction Index** How people live with the police, every month
+- **Citizen Budget 2027** Allocate Tunisia's enacted 2027 state budget on one board against Finance Law 2027
 - **Grading reliability** Do independent people grade the same evidence the same way under our rules?
 - **What democracy means** Which parts of democracy people call essential, and how present each is in Tunisia today
 - **Police stories** A second door into the index: a few structured questions, then a personal account
@@ -238,7 +239,7 @@ Each wave repeats the frozen questions, so change over time is measured, not gue
 ## A public square that *cannot rewrite the record.* {#agora-title}
 
 {#agora-lead}
-Agora is where readers discuss any person, office or claim, report errors, and propose changes. It is built, tested, and kept closed in production by a server switch until it opens as a public beta.
+Agora is where readers discuss any person, office or claim, report errors, and propose changes. It is open in public beta under a server-enforced mode (`COMMUNITY_MODE=beta`); the rolling posting budget and ten-minute hold window remain specified in design and are not yet wired into the live runtime.
 
 {#agora-ends}
 - **Agora** discuss, report, propose
@@ -265,9 +266,9 @@ Agora is where readers discuss any person, office or claim, report errors, and p
 - So the worst a perfect bot attack can do is reorder a discussion page. The record itself is out of reach.
 - That protection comes from the design of the evidence rules, not from checking IDs, which in Tunisia would mean handing identities to the state.
 
-### Why it is still closed {#closed}
+### What stays paused during beta {#closed}
 
-Opening Agora is a deliberate decision, not a code change. Its identity design depends on one legal question: whether Tunisian law allows a service to run without being able to identify its users. We are getting a proper legal answer before the first public post, because the people most likely to use Agora are the people with most to lose.
+Agora is open in public beta for signed discussion and proposals, while the rolling posting budget and ten-minute hold window remain specified-not-wired pending independent legal review. Operating mode stays server-enforced (`COMMUNITY_MODE`) so the operator can close writes immediately without rebuilding the atlas.
 
 ## Built for a country where *speaking has a cost.* {#priv-title}
 
@@ -336,14 +337,14 @@ Many facts about power are never written in a single document. They sit in piece
 ## Early, honest, *and open to everyone.* {#now-title}
 
 {#live-psi}
-The atlas and open data, the Police Satisfaction Index, *The Chemical Century* investigation, and the engine’s research paper, *The Epistemology Is the Compiler*.
+The atlas and open data, the Police Satisfaction Index, Citizen Budget 2027, Agora in public beta, *The Fiscal Machine* and *The Chemical Century* investigations, DeepEpisteme as its own open-source repository, and the engine’s research paper, *The Epistemology Is the Compiler*.
 
 {#live}
-The atlas and open data, *The Chemical Century* investigation, and the engine’s research paper, *The Epistemology Is the Compiler*.
+The atlas and open data, Citizen Budget 2027, Agora in public beta, *The Fiscal Machine* and *The Chemical Century* investigations, DeepEpisteme as its own open-source repository, and the engine’s research paper, *The Epistemology Is the Compiler*.
 
 {#status}
-- Agora as a public beta. The grading reliability study, waiting for raters.
-- The democracy study, police stories, a quality of life index, and the engine as its own repository.
+- The grading reliability study, waiting for raters. Agora posting budget and hold window (specified, not yet wired).
+- The democracy study, police stories, and a quality of life index.
 - APM, a civic agency engine. More deployments beyond Tunisia.
 
 ### This is not ours. It belongs to whoever picks it up. {#ours}

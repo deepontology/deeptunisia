@@ -34,7 +34,7 @@ Used by Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate.
 
 ### What the registers share
 
-Colour, rules, the accent, spacing, the basis language and the state language. A reader who learns that a dotted line means "reported" on Chronicle knows it on `/guide` too.
+Colour, rules, the accent, spacing, the basis language and the state language. A reader who learns that a dashed line means "reported" on Chronicle knows it on `/guide` too.
 
 ---
 

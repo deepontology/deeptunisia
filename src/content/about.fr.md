@@ -35,7 +35,7 @@ Ce n'est pas de la neutralité pour elle-même. C'est la seule vraie protection 
 - Chaque donateur est publié ci-dessous avec le montant, la période, l'objet et les restrictions.
 - Le jeu de données est du texte brut sous contrôle de version, si bien que chaque changement factuel est un diff daté et attribuable.
 - Les corrections sont publiées, pas appliquées en silence — chacune figure sur [ce qui a changé](/corrections), générée à partir de cet historique plutôt que rédigée à la main.
-- Pas de comptes d'utilisateur, pas de commentaires, pas de suivi. Il n'y a rien ici à compromettre ni à fuiter.
+- Pas de comptes d'utilisateur, pas de suivi tiers. Il n'existe ici aucune base de comptes à compromettre ni à fuiter.
 
 ## Qui finance DeepTunisia {#funding}
 
@@ -63,25 +63,24 @@ La réponse est le chiffre le plus inconfortable de cette page. La couverture su
 
 ## Comment lire le tableau de couverture {#coverage-caveat}
 
-Deux anciens présidents n'ont actuellement **aucune relation enregistrée**. C'est un trou dans la carte, pas un constat sur eux. Les catégories listées sont dérivées, pas rédigées : une catégorie compte comme attendue dès que ce projet l'a remplie pour un seul président, si bien que le standard n'est jamais que « ceci a été fait ici et pas là ».
+La couverture varie fortement d'un président à l'autre (de plus d'une centaine de liens pour les régimes documentés après 2011 à une douzaine pour les présidents de transition). Ces écarts sont des trous dans la carte, pas un constat sur les personnes. Les catégories listées sont dérivées, pas rédigées : une catégorie compte comme attendue dès que ce projet l'a remplie pour un seul président, si bien que le standard n'est jamais que « ceci a été fait ici et pas là ».
 
 ## Couverture linguistique {#language-coverage}
 
 {#language-note}
 
-Les noms d'entités, les intitulés et les institutions sont stockés en arabe, en français et en anglais dans les données elles-mêmes, et les trois sont recherchables — chercher un nom arabe ou une translittération alternative trouve la bonne fiche. Les textes analytiques longs n'ont délibérément pas été traduits à la machine : une page de méthodologie traduite à la machine minerait l'intérêt même du projet.
+Les noms d'entités, les intitulés et les institutions sont stockés en arabe, en français et en anglais dans les données elles-mêmes, et les trois sont recherchables : chercher un nom arabe ou une translittération alternative trouve la bonne fiche. Les pages analytiques en français et en arabe sont actuellement publiées comme brouillons `machine` ou `model-reviewed` explicitement signalés, et les comptages relus par des humains sont publiés séparément ci-dessus.
 
 ## Feuille de route {#roadmap}
 
 Le graphe de connaissances est le produit ; le site web est une fenêtre ouverte dessus. Les couches sont ajoutées dans l'ordre de leur dépendance au fait que le graphe soit d'abord juste.
 
-- **Maintenant** — le graphe, le système visuel, l'architecture des preuves, la recherche structurée, l'export des données ouvertes.
+- **Maintenant** — le graphe, le système visuel, l'architecture des preuves, la recherche structurée, la traversée du graphe sur `/investigate`, l'export des données ouvertes.
 - **Ensuite** — une couverture plus large, en particulier la chronologie de la police d'avant 2011 et la carte des familles d'affaires ; un second relecteur.
-- **Puis** — une couche de recherche assistée qui répond aux questions en parcourant ce graphe et en citant des fiches, jamais en générant de la prose.
-- **Plus tard** — l'ingestion continue avec vérification humaine dans la boucle ; une couverture internationale de la façon dont la Tunisie est discutée à l'étranger ; la soumission sécurisée de preuves.
+- **Plus tard** — une plus grande capacité de vérification humaine ; une couverture internationale de la façon dont la Tunisie est discutée à l'étranger ; la soumission sécurisée de preuves.
 - **À terme** — des bourses de recherche, des subventions journalistiques, un foyer institutionnel.
 
-La chaîne d'ingestion est conçue mais délibérément pas encore construite. La découverte, l'extraction, la résolution d'entités et la détection des contradictions sont toutes simples ; la partie qui détermine réellement si le projet vaut quelque chose est l'étape de vérification humaine, et construire l'automatisation avant que la capacité de vérification n'existe produirait du volume au prix de la seule chose qui distingue ceci de la matière qu'il est censé corriger.
+L'ingestion automatique sans supervision humaine est délibérément exclue. Les fiches candidates rédigées lors des veilles quotidiennes restent dans `data/contrib/` jusqu'à ce qu'une personne vérifie la source citée et les fusionne à travers le compilateur ; produire du volume sans capacité de vérification détruirait la raison d'être de l'archive.
 
 ## Corrections {#corrections}
 

@@ -83,7 +83,12 @@
 			{/each}
 		</div>
 		<p class="basis-note">
-			{t('ev.shape1')} <em>{t('ev.shape.em')}</em> {t('ev.shape2')}
+			{format(app.locale, 'ev.shape1', {
+				ratio: Math.round(
+					(ds.meta.basisCounts.documented + ds.meta.basisCounts.reported) /
+						Math.max(1, ds.meta.basisCounts.inferred)
+				)
+			})} <em>{t('ev.shape.em')}</em> {t('ev.shape2')}
 		</p>
 
 		<div class="counts mono">

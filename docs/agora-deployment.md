@@ -1,7 +1,7 @@
 # Agora — Deployment and Mode Contract
 
-**Updated:** 2026-09-25 (v0.1.3 plan, milestone M1)
-**Status:** Production runs `off`. The code is staged; the client is not public.
+**Updated:** 2026-12-24
+**Status:** Production runs `beta` (`COMMUNITY_MODE = "beta"` in `wrangler.toml`, matching `VITE_COMMUNITY_MODE=beta` in the production build). The posting budget, ten-minute hold, and petitions remain specified-not-wired.
 
 ## The mode contract
 
@@ -11,9 +11,9 @@ a live database. So the interface reports the mode and the handler enforces it.
 
 | Mode | Public reads | Public writes and identity creation | Production |
 |---|---|---|---|
-| `off` | None | None | **yes — the default** |
+| `off` | None | None | no (fallback default when unset/unrecognised) |
 | `read-only` | The public `GET` routes only | None | no |
-| `beta` | Yes | Yes (signed API) | no |
+| `beta` | Yes | Yes (signed API) | **yes — current production mode** |
 
 `off` returns the same `404` for every Agora `/api/*` route, with `cache-control:
 no-store`, before any D1 query, signature check, nonce write, or moderation
@@ -115,11 +115,11 @@ nothing in this checklist removes public data.
 
 ### 4. Set the mode
 
-`wrangler.toml` ships:
+`wrangler.toml` currently ships:
 
 ```toml
 [vars]
-COMMUNITY_MODE = "off"
+COMMUNITY_MODE = "beta"
 ```
 
 Raise it only with a deliberate edit to that file, which puts the change under
@@ -131,7 +131,7 @@ distinct database exists.
 ### 5. The public gate
 
 ```bash
-node scripts/verify-deploy.cjs https://deeptunisia.org off
+node scripts/verify-deploy.cjs https://deeptunisia.org beta
 ```
 
 `npm run deploy` checks that the deploy did not close a study and that the
@@ -182,7 +182,5 @@ Before raising the mode, the operator should confirm:
 
 1. **Moderation protocol:** Who holds the MODERATORS keys? What's the response
    time for reports?
-2. **Legal posture:** `docs/legal-brief.md` records the operator's position. Is
-   it still current? `docs/agora-launch-decision.md` still governs whether the
-   section opens at all.
+2. **Legal posture:** Independent legal review of the identity and posting-limits design remains an operator gate before wiring the posting budget and ten-minute hold.
 3. **Backup:** Is the D1 database included in any backup strategy?

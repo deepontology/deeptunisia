@@ -35,7 +35,7 @@ This is not neutrality for its own sake. It is the project's only real protectio
 - Every donor is published below with amount, period, purpose and restrictions.
 - The dataset is plain text under version control, so every factual change is a dated, attributable diff.
 - Corrections are published, not quietly applied — every one of them is listed on [what has changed](/corrections), generated from that history rather than curated.
-- No user accounts, no comments, no tracking. There is nothing here to compromise and nothing to leak.
+- No user accounts, no third-party tracking. There is no account database here to compromise or leak.
 
 ## Who funds DeepTunisia {#funding}
 
@@ -63,25 +63,24 @@ The answer is the most uncomfortable number on this page. Coverage tracks *when 
 
 ## How to read the coverage table {#coverage-caveat}
 
-Two former presidents currently have **no recorded relationships at all**. That is a hole in the map, not a finding about them. The categories listed are derived, not authored: a category counts as expected once this project has managed it for any one president, so the standard is only ever "this has been done here and not there".
+Coverage varies sharply across presidents (from over a hundred ties for post-2011 documented regimes to a dozen for transitional presidents). Those gaps are holes in the map, not findings about individuals. The categories listed are derived, not authored: a category counts as expected once this project has managed it for any one president, so the standard is only ever "this has been done here and not there".
 
 ## Language coverage {#language-coverage}
 
 {#language-note}
 
-Entity names, titles and institutions are stored in Arabic, French and English in the data itself, and all three are searchable — searching an Arabic name or an alternative transliteration finds the right record. Long-form analytical text has deliberately not been machine-translated: a machine-translated methodology page would undermine the whole point.
+Entity names, titles and institutions are stored in Arabic, French and English in the data itself, and all three are searchable: searching an Arabic name or an alternative transliteration finds the right record. French and Arabic long-form pages currently ship as clearly labelled `machine` or `model-reviewed` drafts rather than silent machine translations, and human-reviewed counts are reported separately above.
 
 ## Roadmap {#roadmap}
 
 The knowledge graph is the product; the website is a window onto it. Layers are added in order of how much they depend on the graph being right first.
 
-- **Now** — the graph, the visual system, the evidence architecture, structured search, open data export.
+- **Now** — the graph, the visual system, the evidence architecture, structured search, `/investigate` graph traversal, open data export.
 - **Next** — broader coverage, particularly the pre-2011 police chronology and the business-family map; a second reviewer.
-- **Then** — an assisted research layer that answers questions by traversing this graph and citing records, never by generating prose.
-- **Later** — continuous ingestion with human verification in the loop; international coverage of how Tunisia is discussed abroad; secure evidence submission.
+- **Later** — wider human verification capacity; international coverage of how Tunisia is discussed abroad; secure evidence submission.
 - **Eventually** — research fellowships, journalism grants, an institutional home.
 
-The ingestion pipeline is designed but deliberately not built yet. Discovery, extraction, entity resolution and contradiction detection are all straightforward; the part that actually determines whether the project is worth anything is the human verification step, and building the automation before the verification capacity exists would produce volume at the cost of the only thing that distinguishes this from the material it is meant to correct.
+Unattended automated ingestion is deliberately not built. Candidate records drafted during daily sweeps stay in `data/contrib/` until a human checks the cited source and merges them through the compiler gate; building unattended volume before verification capacity exists would defeat the purpose of the archive.
 
 ## Corrections {#corrections}
 
