@@ -76,8 +76,7 @@ database_id = "d5538482-77ab-4c0c-800d-269b82962c34"
 [observability]
 enabled = true
 # Sampling, not full capture. Worker logs are a record of who asked for what, and
-# docs/anonymity-audit.md is explicit that the operator not looking at a log is not
-# the same as the log not existing.
+# the operator not looking at a log is not the same as the log not existing.
 head_sampling_rate = 0.01
 
 # No log line per request. A survey answer stores its time to the millisecond, so

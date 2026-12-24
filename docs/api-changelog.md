@@ -36,7 +36,8 @@ tier. See `docs/public-data-releases.md`.
   hashes differ from that builder's by representation only.
 - Only cited sources ship. Bulk dataset, changes file against the previous
   release, evidence graph, and release pointers beside the trees.
-- Generic kinds (eras, roles, questions, hypotheses) are excluded until an
-  engine verifier fix ships; see `docs/public-data-releases.md`.
+- Generic kinds (eras, roles, questions, hypotheses) publish with a null
+  envelope; questions ship again since engine 2.1.2 scoped the CSV basis check
+  to envelope records (see `docs/public-data-releases.md`).
 
 Still not in any release: a DOI, hosted files, and the query tier.

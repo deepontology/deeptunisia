@@ -1,5 +1,5 @@
 ---
-translated_by: model-reviewed
+translated_by: human
 ---
 
 ## Who runs this, and why you should not take our word for it {#who}

@@ -91,7 +91,7 @@ const en: Dict = {
 	'ev.lede1': 'The value of a power map is entirely in its receipts. This page holds the analytical claims with honest verdicts and explicit falsifiers, the questions still open, the places where sources disagree and the disagreement has',
 	'ev.lede.em': 'not',
 	'ev.lede2': 'been resolved, and every source cited anywhere on the site.',
-	'ev.shape1': 'Every claim in the dataset sits in one of these four categories. Note the shape: documented and reported claims outnumber inferences by roughly eight to one, and the unsubstantiated tier exists to hold claims the evidence',
+	'ev.shape1': 'Every claim in the dataset sits in one of these four categories. Note the shape: documented and reported claims outnumber inferences by roughly {ratio} to one, and the unsubstantiated tier exists to hold claims the evidence',
 	'ev.shape.em': 'fails',
 	'ev.eyebrow': 'Evidence',
 	'ev.support.strong': 'Well supported',
@@ -1094,9 +1094,9 @@ const en: Dict = {
 	'tour.welcome.t': 'Welcome to Deep Tunisia',
 	'tour.welcome.b':
 		'This is an instrument, not a page. A few controls shape how you read every claim on the map. This tour teaches the ones that matter.',
-	'tour.bubbles.t': 'Three sections, one distinction',
+	'tour.bubbles.t': 'Four sections, one distinction',
 	'tour.bubbles.b':
-		'The Graph holds the sourced record. Media is what you read: in-house investigations and the third-party feed. The Agora is the community layer. A filled dot means the record; a hollow one means it is not.',
+		'The Graph holds the sourced record. Media is what you read: in-house investigations and the third-party feed. Research holds the pre-registered public studies. The Agora is the community layer. A filled dot means the record; a hollow one means it is not.',
 	'tour.views.t': 'The views',
 	'tour.views.b':
 		'Chronicle, Network, Atlas, Rankings, Now, Investigate — each reads the same data differently. Pick the one that matches your question.',
@@ -2283,7 +2283,7 @@ const fr: Dict = {
 	'ev.lede1': 'La valeur d\'une carte du pouvoir tient entièrement à ses justificatifs. Cette page rassemble les affirmations analytiques avec leurs verdicts honnêtes et leurs réfutateurs explicites, les questions encore ouvertes, les endroits où les sources divergent et où le désaccord',
 	'ev.lede.em': 'n\'a pas',
 	'ev.lede2': 'été tranché, et chaque source citée où que ce soit sur le site.',
-	'ev.shape1': 'Chaque affirmation du jeu de données relève de l\'une de ces quatre catégories. Notez la forme : les affirmations documentées et rapportées dépassent les inférences d\'environ huit contre une, et le palier « non étayé » existe pour recueillir les affirmations',
+	'ev.shape1': 'Chaque affirmation du jeu de données relève de l\'une de ces quatre catégories. Notez la forme : les affirmations documentées et rapportées dépassent les inférences d\'environ {ratio} contre une, et le palier « non étayé » existe pour recueillir les affirmations',
 	'ev.shape.em': 'que les preuves échouent',
 	'ev.eyebrow': 'Preuves',
 	'ev.support.strong': 'Bien étayé',
@@ -3259,9 +3259,9 @@ const fr: Dict = {
 	'tour.welcome.t': 'Bienvenue sur Deep Tunisia',
 	'tour.welcome.b':
 		'Ceci est un instrument, pas une page. Quelques contrôles façonnent la lecture de chaque affirmation sur la carte. Cette visite enseigne ceux qui comptent.',
-	'tour.bubbles.t': 'Trois sections, une distinction',
+	'tour.bubbles.t': 'Quatre sections, une distinction',
 	'tour.bubbles.b':
-		'Le Graphe est le registre sourcé. Les Médias sont ce que vous lisez : les enquêtes maison et le fil d’actualité de tiers. L’Agora est la couche communautaire. Un point plein désigne le registre ; un point creux, le reste.',
+		'Le Graphe est le registre sourcé. Les Médias sont ce que vous lisez : les enquêtes maison et le fil d’actualité de tiers. La Recherche rassemble les études publiques pré-enregistrées. L’Agora est la couche communautaire. Un point plein désigne le registre ; un point creux, le reste.',
 	'tour.views.t': 'Les vues',
 	'tour.views.b':
 		'Chronique, Réseau, Atlas, Classements, Actuellement, Enquêter — chacune lit les mêmes données différemment. Choisissez celle qui correspond à votre question.',
@@ -4438,7 +4438,7 @@ const ar: Dict = {
 	'ev.lede1': 'قيمة أي خريطة للسلطة تكمن كلّها في مستنداتها. تجمع هذه الصفحة الادعاءات التحليلية بأحكامها الصريحة وبما يمكن أن يدحضها، والأسئلة التي ما زالت مفتوحة، والمواضع التي تختلف فيها المصادر ولم',
 	'ev.lede.em': 'يُحسم فيها الخلاف',
 	'ev.lede2': 'بعد، وكل مصدر ورد في أي مكان من الموقع.',
-	'ev.shape1': 'كل ادعاء في هذه البيانات يقع في واحدة من هذه الفئات الأربع. لاحظ الشكل: تفوق الادعاءات الموثّقة والمنقولة عدد الاستنتاجات بنحو ثمانية إلى واحد، وتوجد الفئة غير المُثبتة لتضم ادعاءات',
+	'ev.shape1': 'كل ادعاء في هذه البيانات يقع في واحدة من هذه الفئات الأربع. لاحظ الشكل: تفوق الادعاءات الموثّقة والمنقولة عدد الاستنتاجات بنحو {ratio} إلى واحد، وتوجد الفئة غير المُثبتة لتضم ادعاءات',
 	'ev.shape.em': 'تعجز الأدلة',
 	'ev.eyebrow': 'الأدلة',
 	'ev.support.strong': 'مدعوم جيدًا',
@@ -5413,9 +5413,9 @@ const ar: Dict = {
 	'tour.welcome.t': 'مرحبًا بك في Deep Tunisia',
 	'tour.welcome.b':
 		'هذا أدوات، ليس صفحة. بعض التحكم تشكل كيف تقرأ كل معلومة على الخريطة. هذه الجولة تعلمك الأدوات التي تهم.',
-	'tour.bubbles.t': 'ثلاثة أقسام، تمييز واحد',
+	'tour.bubbles.t': 'أربعة أقسام، تمييز واحد',
 	'tour.bubbles.b':
-		'الرسم البياني هو السجل الموثّق. الوسائط هي ما تقرأ: التحقيقات الداخلية والأخبار الواردة من مصادر أخرى. الأغورا هي طبقة المجتمع. النقطة الممتلئة تعني السجل، والفارغة تعني ما ليس كذلك.',
+		'الرسم البياني هو السجل الموثّق. الوسائط هي ما تقرأ: التحقيقات الداخلية والأخبار الواردة من مصادر أخرى. البحث يضم الدراسات العمومية المسجَّلة مسبقًا. الأغورا هي طبقة المجتمع. النقطة الممتلئة تعني السجل، والفارغة تعني ما ليس كذلك.',
 	'tour.views.t': 'العروض',
 	'tour.views.b':
 		'السجلة، الشبكة، الخريطة، التصنيفات، الآن، التحقق — كلها تقرأ البيانات النفسها بشكل مختلف. اختر التي تطابق سؤالتك.',

@@ -1,8 +1,8 @@
 # Commit & Tag Signing — signed commits + automated DOI (Phase 2.2)
 
-**Status:** Enforced — `commit.gpgsign true` + `tag.gpgsign true` (SSH ED25519), branch protection requires verified commits, release workflow verifies signed tags and deposits to Zenodo.
+**Status:** Commit and tag signing is enforced (`commit.gpgsign true` + `tag.gpgsign true`, SSH ED25519; branch protection requires verified commits; release workflow verifies signed tags). Automated Zenodo deposit is wired in `.github/workflows/release.yml` and runs in `--dry-run` mode until `ZENODO_TOKEN` is configured, so no live DOI has been minted yet.
 
-**Paper reference:** §9 availability section — "git authorship is attributable in the sense of a dated, named diff, but it is not cryptographically authenticated" — and data-availability promise of a DOI "before submission." Both are now mechanical: authorship is signed, the DOI is minted by a tag.
+**Paper reference:** §9 availability section — "git authorship is attributable in the sense of a dated, named diff, but it is not cryptographically authenticated" — and data-availability promise of a DOI "before submission." Authorship signing is enforced now; DOI minting activates once `ZENODO_TOKEN` is set.
 
 > Authorship "is a claim like any other" — so it is signed like any other. A dated, named diff without a signature asserts who edited the graph; a signed diff proves it.
 
