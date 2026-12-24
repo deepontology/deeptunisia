@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:55c179daf10d8088",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Grippe saisonnière | Les bons réflexes à adopter",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/grippe-saisonniere-les-bons-reflexes-a-adopter/",
+      "published": "2026-12-23T22:22:24Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:9a7a78e768781f5b",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La FTAV et Nouvelair s’unissent pour lever les freins opérationnels et renforcer leur partenariat",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/la-ftav-et-nouvelair-sunissent-pour-lever-les-freins-operationnels-et-renforcer-leur-partenariat/",
+      "published": "2026-12-23T21:52:06Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:cedfca4f20ad0bf4",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Manouba: Remise de 16 avis de financement de projets",
+      "link": "https://africanmanager.com/manouba-remise-de-16-avis-dapprobation-de-financement-de-projets/",
+      "published": "2026-12-23T21:22:32Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b1e0a67d2790d2fe",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’Espérance de Tunis, 6e meilleur club africain en 2026 (IFFHS)",
+      "link": "https://africanmanager.com/lesperance-de-tunis-6e-meilleur-club-africain-en-2026-iffhs/",
+      "published": "2026-12-23T21:20:41Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:c2e942a260a3f725",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunis | Les Ailes de la Cité’26 ce jeudi à la CST",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/tunis-les-ailes-de-la-cite26-ce-jeudi-a-la-cst/",
+      "published": "2026-12-23T20:53:55Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:00d803546d540c37",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Mandat de dépôt contre l’individu qui a torturé un chien à Kalâa Kebira",
+      "link": "https://kapitalis.com/tunisie/2026/12/23/mandat-de-depot-contre-lindividu-qui-a-torture-un-chien-a-kalaa-kebira/",
+      "published": "2026-12-23T20:20:40Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:nawaat:e9f02c15270edb72",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "Nawaat Festival #6 – Beats Of Freedom – Aftermovie",
+      "link": "https://nawaat.org/2026/12/23/nawaat-festival-6-beats-of-freedom-aftermovie/",
+      "published": "2026-12-23T19:47:06Z",
+      "lang": "en",
+      "author": "La rédaction"
+    },
+    {
       "id": "feed:kapitalis:1200cc05bf03a1c1",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11925,76 +11995,6 @@
       "title": "Coupe de la CAF (2e tour préliminaire-retour) : le CRB surclasse l’AS Douanes (6-0) et se qualifie pour la phase de groupes",
       "link": "https://africanmanager.com/coupe-de-la-caf-2e-tour-preliminaire-retour-le-crb-surclasse-las-douanes-6-0-et-se-qualifie-pour-la-phase-de-groupes/",
       "published": "2026-12-02T09:30:29Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6917be75382bd568",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Jerboui: Le secteur de l’huile d’olive fait face à une crise structurelle !",
-      "link": "https://africanmanager.com/jerboui-le-secteur-de-lhuile-dolive-fait-face-a-une-crise-structurelle/",
-      "published": "2026-12-02T09:21:36Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:0a09021d776c8add",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Algérie a besoin d’importer 14,5 millions de tonnes de céréales !",
-      "link": "https://africanmanager.com/lalgerie-a-besoin-dimporter-145-millions-de-tonnes-de-cereales/",
-      "published": "2026-12-02T08:46:27Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:2be9f7e74a1278bb",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Israel Aerospace Industry prévoit une JV avec Al Nasr au Maroc !",
-      "link": "https://africanmanager.com/israel-aerospace-industry-prevoit-une-jv-avec-al-nasr-au-maroc/",
-      "published": "2026-12-02T08:34:38Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:b71306fd96fe43c9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "35 MDT pour soutenir les sociétés communautaires",
-      "link": "https://africanmanager.com/35-mdt-pour-soutenir-les-societes-communautaires/",
-      "published": "2026-12-02T08:22:35Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:54191b5c715d14b1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’usine Mdhilla 1 est à l’arrêt suite à l’épuisement de matière première !",
-      "link": "https://africanmanager.com/lusine-mdhilla-1-est-a-larret-suite-a-lepuisement-de-matiere-premiere/",
-      "published": "2026-12-02T08:17:28Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:ef016a64278f4d5a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Nouveaux financements pour startups et micro-entreprises",
-      "link": "https://africanmanager.com/larp-adopte-de-nouvelles-lignes-de-financement-au-profit-des-startups-et-des-micro-entreprises/",
-      "published": "2026-12-02T08:11:25Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ab4dd35c9c3e49c9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "5 articles pour la compétitivité de l’industrie locale",
-      "link": "https://africanmanager.com/larp-adopte-cinq-articles-visant-a-soutenir-la-competitivite-de-lindustrie-locale/",
-      "published": "2026-12-02T08:09:46Z",
       "lang": "fr",
       "author": "African Manager"
     }
