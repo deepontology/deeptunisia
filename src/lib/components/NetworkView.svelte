@@ -738,6 +738,9 @@
 	$effect(() => {
 		if (deepLinked) return;
 		const params = page.url.searchParams;
+		const flowParam = params.get('flow');
+		// Wait for the lazy world chunk before deciding a trade/debt flow is absent.
+		if (flowParam && (flowParam.startsWith('trade:') || flowParam.startsWith('debt:')) && !worldMod) return;
 		untrack(() => {
 			deepLinked = true;
 			const agreement = params.get('agreement');
