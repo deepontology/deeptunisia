@@ -26,12 +26,12 @@
 	/>
 </svelte:head>
 
-<div class="page">
-	<div class="column">
-		<header class="page-head">
-			<span class="eyebrow">{t('nav.method')}</span>
-			<h1>{t('m.head')}</h1>
-			<p class="lede">
+<div class="page archive-page">
+	<div class="column archive-sheet">
+		<header class="archive-head">
+			<span class="archive-eyebrow">{t('nav.method')}</span>
+			<h1 class="archive-title">{t('m.head')}</h1>
+			<p class="archive-lede">
 				{t('m.lede')}
 			</p>
 		</header>
@@ -212,51 +212,9 @@
 </div>
 
 <style>
-	.page {
-		flex: 1;
-		min-height: 0;
-		overflow-y: auto;
-	}
-	.page-head {
-		padding: var(--s-9) 0 var(--s-5);
-	}
-	.page-head .eyebrow {
-		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		letter-spacing: var(--track-caps);
-		text-transform: uppercase;
-		color: var(--text-muted);
-	}
-	/* Arabic has no letter case and its script does not track. */
-	:global([dir='rtl']) .page-head .eyebrow {
-		letter-spacing: 0;
-	}
-	h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-read);
-		font-size: var(--step-4);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
-		color: var(--text-primary);
-	}
-	.lede {
-		margin: 0;
-		font-size: var(--step-1);
-		line-height: var(--lh-relaxed);
-		color: var(--text-secondary);
-	}
-
-	/* ARCHIVE REGISTER, one column. The reading face and the body size are set
-	   HERE, with the measure, because the measure is in `ch`: it only comes out as
-	   one width across the whole column in the face and at the size the prose is
-	   set in. --font-read carries every script on the page: Libron has no Arabic
-	   glyphs, so Arabic falls through to the Plex Arabic fallback in the same
-	   stack. */
+	/* The archive frame (page, sheet, head, title, lede) lives in app.css.
+	   This column carries the reading face into the document's own blocks. */
 	.column {
-		max-width: var(--measure);
-		margin-inline: auto;
-		padding: 0 var(--s-6) var(--s-12);
 		font-family: var(--font-read);
 		font-size: var(--step-0);
 		line-height: var(--lh-relaxed);
@@ -300,27 +258,27 @@
 		margin-top: 0;
 	}
 	.prose h3 {
-		margin: var(--s-7) 0 var(--s-3);
+		margin: 1.6em 0 0.4em;
 		font-family: var(--font-read);
 		font-size: var(--step-1);
-		font-weight: 500;
-		line-height: var(--lh-snug);
+		font-weight: 700;
+		line-height: 1.3;
 		color: var(--text-primary);
 	}
 
 	/* The four-basis legend, inside the column. The dash swatch is the model's
 	   encoding of the same basis the graph draws, so the legend and the graph can
-	   never disagree. Scoped under .prose so the column's own list rules do not
-	   reach into the box. */
+	   never disagree. Hairline rows, no box: same vocabulary as /guide. */
 	.prose .bases {
 		list-style: none;
 		margin: 0 0 var(--s-7);
-		padding: var(--s-5);
-		border: 1px solid var(--border-default);
-		border-radius: var(--r-lg);
-		background: var(--surface-sunken);
+		padding: var(--s-5) 0;
+		border-top: 1px solid var(--border-strong);
+		border-bottom: 1px solid var(--border-default);
+		border-radius: 0;
+		background: transparent;
 		display: grid;
-		gap: var(--s-4);
+		gap: var(--s-5);
 	}
 	.prose .base {
 		display: block;
@@ -329,12 +287,18 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-3);
-		margin-bottom: var(--s-1);
+		margin-bottom: var(--s-2);
 	}
 	.prose .b-head strong {
-		font-size: var(--step--1);
-		font-weight: 500;
+		font-family: var(--font-display);
+		font-size: 12px;
+		font-weight: 600;
+		letter-spacing: 0.03em;
+		text-transform: uppercase;
 		color: var(--c);
+	}
+	:global([dir='rtl']) .prose .b-head strong {
+		letter-spacing: 0;
 	}
 	.prose .base p {
 		margin: 0;
@@ -345,11 +309,12 @@
 	.prose .b-count {
 		margin-inline-start: auto;
 		padding-inline-start: var(--s-4);
-		font-size: var(--t-2xs);
+		font-family: var(--font-mono);
+		font-size: 11px;
 		line-height: var(--lh-snug);
 		text-align: end;
 		white-space: nowrap;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 
 	/* Inside the reading column, in the reading face. */
@@ -363,16 +328,18 @@
 	.weights th,
 	.weights td {
 		text-align: start;
-		padding: var(--s-2) var(--s-4) var(--s-2) 0;
+		padding-block: var(--s-2);
+		padding-inline: 0 var(--s-4);
 		border-bottom: 1px solid var(--border-subtle);
 	}
 	.weights th {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		text-transform: uppercase;
 		letter-spacing: var(--track-caps);
-		color: var(--text-faint);
-		font-weight: 400;
+		color: var(--text-muted);
+		font-weight: 500;
+		padding-block: var(--s-3);
 	}
 	:global([dir='rtl']) .weights th {
 		letter-spacing: 0;
@@ -383,9 +350,11 @@
 		padding-inline-end: var(--s-4);
 	}
 	.weights td.num {
+		font-family: var(--font-mono);
+		font-size: 12px;
 		color: var(--accent);
 	}
 	.weights .inst {
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 </style>

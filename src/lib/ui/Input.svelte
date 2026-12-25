@@ -92,7 +92,7 @@
 	 * pointer is coarse keeps the desktop instrument dense, which is the whole
 	 * premise of the shell.
 	 */
-	@media (pointer: coarse) {
+	@media (max-width: 680px), (pointer: coarse) {
 		.s-xs,
 		.s-sm,
 		.s-md {

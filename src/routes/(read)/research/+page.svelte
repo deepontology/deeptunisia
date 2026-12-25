@@ -401,7 +401,7 @@
 	.card-visual {
 		position: relative;
 		min-height: 15rem;
-		background: #000;
+		background: var(--plate-bg);
 		overflow: hidden;
 	}
 	.card-visual picture,
@@ -439,7 +439,7 @@
 		align-items: center;
 		gap: 0.45rem;
 		padding: 0.3rem 0.6rem;
-		font-size: 0.625rem;
+		font-size: 0.6875rem;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
 		background: var(--surface-base);
@@ -659,7 +659,7 @@
 	}
 	.here-chip {
 		padding: 0.2rem 0.5rem;
-		font-size: 0.6875rem;
+		font-size: 0.75rem;
 		letter-spacing: 0.08em;
 		border: 1px solid var(--border-strong);
 		color: var(--text-primary);
@@ -721,6 +721,15 @@
 		.step::before {
 			top: 0.15rem;
 			inset-inline-start: -0.45rem;
+		}
+		.here-chip {
+			display: inline-flex;
+			align-items: center;
+			min-height: var(--touch, 44px);
+			padding-inline: 0.75rem;
+		}
+		.card-link:hover h2 {
+			color: inherit;
 		}
 	}
 </style>

@@ -399,7 +399,7 @@
 		align-items: center;
 		gap: var(--s-1);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: var(--track-wide);
 		text-transform: uppercase;
 		color: var(--text-muted);
@@ -473,6 +473,11 @@
 		.trail button,
 		.trail .here {
 			min-height: var(--tap);
+		}
+		.context button,
+		.dive,
+		.step-back {
+			min-height: var(--touch, 44px);
 		}
 		.context {
 			order: 3;

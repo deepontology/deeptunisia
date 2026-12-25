@@ -239,20 +239,32 @@
 	.scroll {
 		flex: 1;
 		overflow-y: auto;
-		padding: var(--s-6) var(--s-6) var(--s-11);
+		padding: 28px 24px 96px;
+	}
+	/* One reading column inside the instrument shell: the wire is prose, not a
+	   dense plot, so its copy follows the Archive measure while the controls
+	   stay compact mono chrome. */
+	.notice,
+	.controls,
+	.items,
+	.more,
+	.empty,
+	.foot {
+		max-width: 860px;
+		margin-inline: auto;
 	}
 
 	/* The disclaimer is not a footnote. It is the first thing on the page and it
 	   carries the inferred tint, which everywhere else on this site means "do not
 	   read this as established". */
 	.notice {
-		max-width: 88ch;
-		margin: 0 0 var(--s-6);
-		padding: var(--s-4) var(--s-5);
+		margin: 0 auto var(--s-6);
+		padding: 2px 0 2px 16px;
 		border-inline-start: 2px solid var(--basis-inferred);
-		background: color-mix(in oklch, var(--basis-inferred) 7%, transparent);
-		font-size: var(--t-xs);
-		line-height: 1.65;
+		background: transparent;
+		font-family: var(--font-read);
+		font-size: 15px;
+		line-height: 1.6;
 		color: var(--text-secondary);
 	}
 
@@ -260,35 +272,39 @@
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
-		gap: var(--s-5);
-		margin-block-end: var(--s-6);
+		gap: 10px 18px;
+		margin: 0 auto 22px;
 	}
 	.outlets {
 		display: flex;
 		flex-wrap: wrap;
-		gap: var(--s-2);
+		gap: 6px;
 	}
 	.outlets button {
-		font: inherit;
-		font-size: var(--t-xs);
+		min-height: 34px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
 		color: var(--text-secondary);
-		background: var(--surface-raised);
+		background: transparent;
 		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-sm);
-		padding: var(--s-3) var(--s-4);
+		border-radius: var(--r-xs);
+		padding: 6px 10px;
 		cursor: pointer;
+		transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 	}
 	.outlets button:hover {
 		background: var(--surface-hover);
+		border-color: var(--border-strong);
+		color: var(--text-primary);
 	}
 	.outlets button.on {
 		color: var(--accent-text);
 		background: var(--accent);
 		border-color: var(--accent);
+		font-weight: 600;
 	}
 	.outlets .n,
 	.linked .n {
-		font-family: var(--font-mono);
 		font-variant-numeric: tabular-nums;
 		opacity: 0.75;
 		margin-inline-start: var(--s-2);
@@ -296,40 +312,48 @@
 	.linked {
 		display: inline-flex;
 		align-items: center;
-		gap: var(--s-3);
-		font-size: var(--t-xs);
+		gap: 8px;
+		min-height: 34px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
 		color: var(--text-secondary);
 		cursor: pointer;
+	}
+	.linked input {
+		width: 16px;
+		height: 16px;
+		accent-color: var(--accent);
+	}
+	.langs {
+		margin-block-start: 0;
+	}
+	.lang-tag {
+		text-transform: uppercase;
 	}
 
 	.items {
 		list-style: none;
-		margin: 0;
+		margin: 0 auto;
 		padding: 0;
-		max-width: 900px;
-		display: grid;
-		gap: 1px;
-		background: var(--border-subtle);
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
-		overflow: hidden;
+		border-top: 1px solid var(--border-default);
 	}
 	.items li {
-		background: var(--surface-raised);
-		padding: var(--s-4) var(--s-5);
+		padding: 16px 0 14px;
+		border-bottom: 1px solid var(--border-subtle);
 	}
 	.meta {
 		display: flex;
 		align-items: center;
-		gap: var(--s-4);
-		margin-block-end: var(--s-3);
+		flex-wrap: wrap;
+		gap: 4px 12px;
+		margin-block-end: 7px;
 		font-family: var(--font-mono);
 		font-variant-numeric: tabular-nums;
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 11.5px;
+		color: var(--text-muted);
 	}
 	.outlet {
-		color: var(--text-muted);
+		color: var(--text-secondary);
 	}
 	/* Same weight as the outlet; the name is metadata about who published it, not a
 	   credential and not an assessment of the piece. */
@@ -339,26 +363,21 @@
 	.lang {
 		margin-inline-start: auto;
 		text-transform: uppercase;
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 10.5px;
+		color: var(--text-muted);
 		border: 1px solid var(--border-subtle);
 		border-radius: var(--r-xs);
-		padding: 0 4px;
+		padding: 0 5px;
 		line-height: 1.6;
-	}
-	.langs {
-		margin-block-start: 6px;
-	}
-	.lang-tag {
-		text-transform: uppercase;
-		font-size: var(--t-2xs);
 	}
 
 	.title {
-		margin: 0 0 var(--s-3);
-		font-size: var(--t-sm);
-		line-height: 1.6;
+		margin: 0 0 4px;
+		font-family: var(--font-read);
+		font-size: 17px;
+		line-height: 1.45;
 		color: var(--text-primary);
+		overflow-wrap: anywhere;
 	}
 
 	/* A linked name is underlined, not filled. Anything that reads as a badge would
@@ -389,34 +408,73 @@
 	}
 
 	.src {
-		font-size: var(--t-2xs);
-		color: var(--text-muted);
-		text-decoration: none;
+		display: inline-flex;
+		align-items: center;
+		min-height: 30px;
+		margin-top: 2px;
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--accent);
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-decoration-color: var(--accent-border);
+		text-underline-offset: 0.18em;
 	}
 	.src:hover {
-		color: var(--text-secondary);
-		text-decoration: underline;
+		text-decoration-thickness: 2px;
+		text-decoration-color: var(--accent);
 	}
 
 	.more {
 		display: flex;
 		align-items: center;
 		gap: var(--s-5);
-		max-width: 900px;
-		margin-block-start: var(--s-5);
+		margin: 20px auto 0;
 	}
 	.count {
 		margin: 0;
-		font-size: var(--t-xs);
+		font-family: var(--font-mono);
+		font-size: 11.5px;
 		color: var(--text-muted);
 	}
 
 	.empty,
 	.foot {
-		max-width: 88ch;
-		margin-block-start: var(--s-6);
-		font-size: var(--t-xs);
-		line-height: 1.7;
+		margin: 24px auto 0;
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.65;
 		color: var(--text-muted);
+	}
+	.foot {
+		padding-top: 16px;
+		border-top: 1px solid var(--border-subtle);
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.outlets button,
+		.linked {
+			min-height: var(--touch, 44px);
+		}
+		.outlets button {
+			min-width: var(--touch, 44px);
+			justify-content: center;
+		}
+		.src {
+			min-height: var(--touch, 44px);
+		}
+		.more :global(.btn) {
+			min-height: var(--touch, 44px);
+		}
+	}
+	@media (max-width: 680px) {
+		.toolbar {
+			padding: 12px 18px;
+		}
+		.scroll {
+			padding: 20px 18px 72px;
+		}
+		.title {
+			font-size: 16px;
+		}
 	}
 </style>

@@ -35,12 +35,12 @@
 	/>
 </svelte:head>
 
-<div class="page">
-	<div class="column">
-		<header class="page-head">
-			<span class="eyebrow">{t('guide.eyebrow')}</span>
-			<h1>{t('guide.title')}</h1>
-			<div class="lede"><Content view="guide" section="intro" /></div>
+<div class="page archive-page">
+	<div class="column archive-sheet">
+		<header class="archive-head">
+			<span class="archive-eyebrow">{t('guide.eyebrow')}</span>
+			<h1 class="archive-title">{t('guide.title')}</h1>
+			<div class="archive-lede"><Content view="guide" section="intro" /></div>
 		</header>
 
 		<div class="prose">
@@ -93,56 +93,13 @@
 </div>
 
 <style>
-	.page {
-		flex: 1;
-		min-height: 0;
-		overflow-y: auto;
-	}
-
-	/* ARCHIVE REGISTER, one column. The reading face and the body size are set
-	   HERE, with the measure, because the measure is in `ch`: it only comes out as
-	   one width across the whole column in the face and at the size the prose is
-	   set in. Everything inside — head, sections, legend, table — is measured
-	   against this one box.
-
-	   --font-read carries every script on the page: Libron has no Arabic glyphs, so
-	   Arabic falls through to the Plex Arabic fallback in the same stack. */
+	/* The archive frame (page, sheet, head, title, lede) lives in app.css so
+	   every reading route shares one measure and one voice. The column carries
+	   the reading face for every element inside it; Arabic falls through to
+	   the Plex Arabic fallback in the same stack. */
 	.column {
-		max-width: var(--measure);
-		margin-inline: auto;
-		padding: 0 var(--s-6) var(--s-12);
 		font-family: var(--font-read);
 		font-size: var(--step-0);
-		line-height: var(--lh-relaxed);
-		color: var(--text-secondary);
-	}
-
-	.page-head {
-		padding: var(--s-9) 0 var(--s-5);
-	}
-	.page-head .eyebrow {
-		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		letter-spacing: var(--track-caps);
-		text-transform: uppercase;
-		color: var(--text-muted);
-	}
-	/* Arabic has no letter case and its script does not track. */
-	:global([dir='rtl']) .page-head .eyebrow {
-		letter-spacing: 0;
-	}
-	.page-head h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-read);
-		font-size: var(--step-4);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
-		color: var(--text-primary);
-	}
-	.lede :global(.content p) {
-		margin: 0;
-		font-size: var(--step-1);
 		line-height: var(--lh-relaxed);
 		color: var(--text-secondary);
 	}
@@ -192,12 +149,18 @@
 	.prose :global(.content h2) {
 		counter-increment: section;
 		margin: var(--s-9) 0 var(--s-4);
-		font-family: var(--font-read);
+		font-family: var(--font-display);
 		font-size: var(--step-2);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
+		font-weight: 700;
+		line-height: 1.22;
+		letter-spacing: -0.02em;
 		color: var(--text-primary);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-wrap: balance;
+	}
+	:global([dir='rtl']) .prose :global(.content h2) {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
 	}
 	/* The eyebrow SectionHeader wears: mono, capped, tracked, number in the
 	   accent with a faint slash. */
@@ -206,8 +169,8 @@
 		display: block;
 		margin-bottom: var(--s-2);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		font-weight: 400;
+		font-size: 11px;
+		font-weight: 500;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--accent);
@@ -219,8 +182,8 @@
 		margin: var(--s-6) 0 var(--s-3);
 		font-family: var(--font-read);
 		font-size: var(--step-1);
-		font-weight: 500;
-		line-height: var(--lh-snug);
+		font-weight: 700;
+		line-height: 1.3;
 		color: var(--text-primary);
 	}
 
@@ -253,14 +216,17 @@
 	}
 	.base strong {
 		display: block;
-		font-size: var(--step--1);
+		font-family: var(--font-display);
+		font-size: 12px;
+		font-weight: 600;
+		letter-spacing: 0.02em;
 		color: var(--text-primary);
 	}
 	.base p {
-		margin: var(--s-1) 0 0;
+		margin: var(--s-2) 0 0;
 		font-size: var(--step--1);
 		line-height: var(--lh-normal);
-		color: var(--text-muted);
+		color: var(--text-secondary);
 	}
 
 	/* The table fills the reading column, in the reading face: the measure it
@@ -275,15 +241,16 @@
 	.views th {
 		text-align: start;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
-		color: var(--text-faint);
+		color: var(--text-muted);
 		padding: var(--s-3) var(--s-4);
 		border-bottom: 1px solid var(--border-strong);
 	}
 	.views td {
-		padding: var(--s-4);
+		padding-block: var(--s-4);
+		padding-inline: 0 var(--s-4);
 		border-bottom: 1px solid var(--border-subtle);
 		vertical-align: top;
 		color: var(--text-secondary);

@@ -61,7 +61,7 @@
 
 {#if answer || hint}
 	<div class="about" class:standalone class:open class:expanded bind:this={wrapEl}>
-		<button type="button" class="about-toggle" aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
+		<button type="button" class="about-toggle" aria-label={t('view.about')} aria-expanded={open} aria-controls={id} onclick={() => (open = !open)}>
 			<svg viewBox="0 0 14 14" width="11" height="11" aria-hidden="true">
 				<circle cx="7" cy="7" r="5.6" fill="none" stroke="currentColor" stroke-width="1.2" />
 				<circle cx="7" cy="4.6" r="0.85" fill="currentColor" />
@@ -166,9 +166,23 @@
 		content: ' ';
 	}
 
-	@media (max-width: 900px) {
+	@media (max-width: 680px), (pointer: coarse) {
 		.about-toggle {
-			min-height: 28px;
+			height: auto;
+			min-height: var(--touch, 44px);
+			min-width: var(--touch, 44px);
+			justify-content: center;
+			padding-inline: var(--s-4);
+			font-size: var(--t-xs);
+		}
+		.standalone {
+			padding: var(--s-1) calc(var(--s-4) + var(--safe-r)) var(--s-1) calc(var(--s-4) + var(--safe-l));
+		}
+		.about:not(.standalone):not(.expanded) .about-toggle {
+			padding-inline: var(--s-2);
+		}
+		.about:not(.standalone):not(.expanded) .about-toggle span {
+			display: none;
 		}
 	}
 </style>

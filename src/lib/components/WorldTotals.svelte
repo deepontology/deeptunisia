@@ -367,6 +367,7 @@ const figures = $derived.by<Figure[]>(() => {
 		padding: 0 4px;
 	}
 	.why-btn {
+		position: relative;
 		font-size: var(--t-2xs);
 		letter-spacing: var(--track-wide);
 		text-transform: uppercase;
@@ -376,6 +377,12 @@ const figures = $derived.by<Figure[]>(() => {
 		border: none;
 		padding: 0;
 		border-bottom: 1px dotted var(--border-strong);
+	}
+	.why-btn::after {
+		content: '';
+		position: absolute;
+		inset-block: calc((1em - var(--touch)) / 2);
+		inset-inline: 0;
 	}
 	.why-btn:hover,
 	.why-btn[aria-expanded='true'] {
@@ -505,6 +512,12 @@ const figures = $derived.by<Figure[]>(() => {
 			background: color-mix(in oklch, var(--n-1000) 55%, transparent);
 			backdrop-filter: blur(2px);
 			animation: fade-in var(--dur-fast) var(--ease-out);
+		}
+		.explain-close {
+			width: var(--touch, 44px);
+			height: var(--touch, 44px);
+			top: var(--s-2);
+			inset-inline-end: var(--s-2);
 		}
 	}
 

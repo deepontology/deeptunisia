@@ -48,14 +48,16 @@
 	}
 	h3 {
 		margin: 0 0 var(--s-3);
-		font-size: var(--t-md);
-		font-weight: 500;
+		font-family: var(--font-display);
+		font-size: var(--t-lg);
+		font-weight: 600;
+		letter-spacing: -0.01em;
 		color: var(--text-primary);
 	}
 	p {
 		margin: 0;
 		max-width: 46ch;
-		font-size: var(--t-sm);
+		font-size: var(--t-base);
 		line-height: 1.55;
 		color: var(--text-secondary);
 	}
