@@ -374,25 +374,25 @@ html[data-palette='daylight'] .topbar .enter {
    4 · CENTERED EDITORIAL MASTHEAD
    ========================================================================== */
 .masthead {
-  padding-block: clamp(1.9rem, 4.2vw, 3.3rem) clamp(1.6rem, 3.2vw, 2.6rem);
+  padding-block: clamp(1.05rem, 2.1vw, 1.7rem) clamp(0.95rem, 1.8vw, 1.35rem);
   border-bottom: 2px solid var(--rule-strong);
 }
 .masthead-lockup {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(1rem, 2.4vw, 1.85rem);
+  gap: clamp(0.85rem, 2vw, 1.5rem);
 }
 .masthead-mark {
-  width: clamp(46px, 6.2vw, 76px);
-  height: clamp(46px, 6.2vw, 76px);
+  width: clamp(42px, 5.2vw, 62px);
+  height: clamp(42px, 5.2vw, 62px);
   flex-shrink: 0;
   color: var(--brand-mark);
 }
 .masthead-title {
   text-align: center;
   font-family: var(--font-mono);
-  font-size: clamp(2.5rem, 6.8vw, 5.2rem);
+  font-size: clamp(2.25rem, 5.4vw, 4.1rem);
   font-weight: 900;
   line-height: 0.96;
   letter-spacing: -0.045em;
@@ -437,8 +437,8 @@ html[data-palette='daylight'] .topbar .enter {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.9rem 2rem;
-  padding-block: 0.9rem;
+  gap: 0.65rem 2rem;
+  padding-block: 0.55rem;
 }
 .search-form {
   flex: 1 1 320px;
@@ -519,7 +519,7 @@ html[data-palette='daylight'] .topbar .enter {
 .deck-stage {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(2.25rem, 4.8vw, 4rem);
+  padding-block: clamp(1.35rem, 2.6vw, 2.2rem);
 }
 
 /* All slides occupy the same single grid cell so the showcase height is
@@ -566,7 +566,7 @@ html[data-palette='daylight'] .topbar .enter {
 .slide-copy {
   display: flex;
   flex-direction: column;
-  gap: 1.35rem;
+  gap: 1.05rem;
 }
 .slide-kicker {
   display: flex;
@@ -1356,10 +1356,59 @@ html[data-theme="light"] .card-link .plate {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
+  }
+  .topbar .seg button {
+    min-width: 38px;
+  }
+  .top-brand {
+    min-height: 44px;
+    min-width: 44px;
+    justify-content: center;
+  }
+  .search-input {
+    min-height: 44px;
+  }
+  .era-jumps a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding-inline: 0.3rem;
   }
   .rail-nav button { min-height: 44px; }
-  .dialsteps { flex-wrap: wrap; }
-  .dialsteps button { min-height: 44px; }
+}
+.plate--schematic {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1.7778;
+  background: var(--plate-bg);
+  border: 1px solid var(--rule);
+  margin-bottom: 0.85rem;
+  overflow: hidden;
+}
+.plate--schematic svg {
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 640px) {
+  .dialsteps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+  .dialsteps button {
+    min-height: 44px;
+    padding: 0.4rem 0.35rem;
+    font-size: 10.5px;
+    text-align: center;
+  }
+  #dialsvg .node.dim text {
+    opacity: 0;
+  }
+  #dialsvg .node text {
+    font-size: 8.5px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1479,7 +1528,7 @@ html[data-theme="light"] .card-link .plate {
             </p>
             <div class="slide-facts rv-line rv-4">
               <div><div class="fact-v">91.4%</div><div class="fact-l" data-i18n="hero.s1.f1">Tax share of 2027 revenue</div></div>
-              <div><div class="fact-v">11.85B</div><div class="fact-l" data-i18n="hero.s1.f2">Enacted subsidies (TND)</div></div>
+              <div><div class="fact-v" data-i18n="hero.s1.f2v">11.85B</div><div class="fact-l" data-i18n="hero.s1.f2">Enacted subsidies (TND)</div></div>
               <div><div class="fact-v">&minus;23.5%</div><div class="fact-l" data-i18n="hero.s1.f3">Real SMIG vs food CPI</div></div>
             </div>
             <div class="slide-cta rv-line rv-4">
@@ -1489,34 +1538,34 @@ html[data-theme="light"] .card-link .plate {
           </div>
           <figure class="hero-plate rv-line rv-3">
             <div class="plate-bar">
-              <span>FIG. 01 · FINANCE LAW 2027</span>
+              <span data-i18n="fig1.title">FIG. 01 · FINANCE LAW 2027</span>
               <span>JORT NO. 118</span>
             </div>
             <svg viewBox="0 0 420 215" dir="ltr" role="img" aria-label="Finance Law 2027 budget breakdown in billions of Tunisian dinars">
-              <text x="0" y="14" fill="#8a8a86" font-size="9.5" font-family="OpenMono,monospace">ENACTED BUDGET LINES (BILLIONS TND)</text>
+              <text x="0" y="14" fill="#8a8a86" font-size="9.5" font-family="OpenMono,monospace" data-i18n="fig1.eyebrow">ENACTED BUDGET LINES (BILLIONS TND)</text>
               <line x1="138" y1="26" x2="138" y2="200" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
 
-              <text x="0" y="46" fill="#f7f7f5" font-size="10.5" font-weight="700" font-family="OpenMono,monospace">Total spending</text>
+              <text x="0" y="46" fill="#f7f7f5" font-size="10.5" font-weight="700" font-family="OpenMono,monospace" data-i18n="fig1.total">Total spending</text>
               <rect x="138" y="35" width="224" height="14" fill="#f7f7f5"/>
               <text x="370" y="46" fill="#f7f7f5" font-size="10" font-weight="700" font-family="OpenMono,monospace">68.9B</text>
 
-              <text x="0" y="76" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace">Tax revenue</text>
+              <text x="0" y="76" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.tax">Tax revenue</text>
               <rect x="138" y="65" width="161" height="14" fill="#a8a8a2"/>
               <text x="307" y="76" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">49.6B</text>
 
-              <text x="0" y="106" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace">Public wages</text>
+              <text x="0" y="106" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.wages">Public wages</text>
               <rect x="138" y="95" width="89" height="14" fill="none" stroke="#f7f7f5" stroke-width="1.4"/>
               <text x="235" y="106" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">27.3B</text>
 
-              <text x="0" y="136" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace">Debt service</text>
+              <text x="0" y="136" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.debt">Debt service</text>
               <rect x="138" y="125" width="69" height="14" fill="none" stroke="#c6c6c2" stroke-width="1.4" stroke-dasharray="5 3"/>
               <text x="215" y="136" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">21.3B</text>
 
-              <text x="0" y="166" fill="#e0b254" font-size="10.5" font-weight="600" font-family="OpenMono,monospace">Subsidies</text>
+              <text x="0" y="166" fill="#e0b254" font-size="10.5" font-weight="600" font-family="OpenMono,monospace" data-i18n="fig1.subsidies">Subsidies</text>
               <rect x="138" y="155" width="38" height="14" fill="#e0b254"/>
               <text x="184" y="166" fill="#e0b254" font-size="10" font-weight="600" font-family="OpenMono,monospace">11.8B (+21%)</text>
 
-              <text x="0" y="196" fill="#8a8a86" font-size="10.5" font-family="OpenMono,monospace">Direct invest.</text>
+              <text x="0" y="196" fill="#8a8a86" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.invest">Direct invest.</text>
               <rect x="138" y="185" width="23" height="14" fill="#5a5a56"/>
               <text x="169" y="196" fill="#8a8a86" font-size="10" font-family="OpenMono,monospace">7.0B</text>
             </svg>
@@ -1789,6 +1838,7 @@ html[data-theme="light"] .card-link .plate {
 		</li>
 		<li class="card index-card" data-status="design">
 			<a class="card-link" href="/research/democracy">
+			<div class="plate plate--schematic" aria-hidden="true"><svg viewBox="0 0 320 180" width="320" height="180" focusable="false"><rect width="320" height="180" fill="none"/><g stroke="rgba(255,255,255,0.14)" stroke-width="1"><line x1="28" y1="36" x2="292" y2="36"/><line x1="28" y1="72" x2="292" y2="72"/><line x1="28" y1="108" x2="292" y2="108"/><line x1="28" y1="144" x2="292" y2="144"/><line x1="116" y1="24" x2="116" y2="156"/><line x1="204" y1="24" x2="204" y2="156"/></g><g stroke="rgba(255,255,255,0.42)" stroke-width="1.2" fill="none" stroke-dasharray="4 4"><rect x="44" y="48" width="56" height="48"/><rect x="132" y="48" width="56" height="84"/><rect x="220" y="84" width="56" height="48"/></g><circle cx="72" cy="72" r="3" fill="#e0b254"/><circle cx="160" cy="90" r="3" fill="#e0b254"/><circle cx="248" cy="108" r="3" fill="#e0b254"/></svg></div>
 				<span class="card-badge card-badge--quiet"><span data-i18n="index.badge.design">In development</span></span>
 				<span class="card-title" data-l10n-en="What Does Democracy Mean to Tunisians?" data-l10n-fr="Que signifie la démocratie pour les Tunisiens ?" data-l10n-ar="ماذا تعني الديمقراطية للتونسيين؟">What Does Democracy Mean to Tunisians?</span>
 				<span class="card-status"><span data-i18n="index.design">In development. The questions and the formula are published before the first answer.</span></span>
@@ -2121,7 +2171,16 @@ html[data-theme="light"] .card-link .plate {
   "viz.rup.1987": "Ben Ali",
   "viz.rup.2011": "Révolution",
   "viz.rup.2021": "25 juillet",
-  "viz.dialAlt": "Un réseau des 46 personnes les plus connectées du graphe, disposées par couche, avec un contrôle pour relever le seuil de preuve."
+  "viz.dialAlt": "Un réseau des 46 personnes les plus connectées du graphe, disposées par couche, avec un contrôle pour relever le seuil de preuve.",
+  "hero.s1.f2v": "11,85 Md",
+  "fig1.title": "FIG. 01 · LOI DE FINANCES 2027",
+  "fig1.eyebrow": "LIGNES BUDGÉTAIRES VOTÉES (MILLIARDS TND)",
+  "fig1.total": "Dépenses totales",
+  "fig1.tax": "Recettes fiscales",
+  "fig1.wages": "Masse salariale",
+  "fig1.debt": "Service de la dette",
+  "fig1.subsidies": "Subventions",
+  "fig1.invest": "Invest. direct"
  },
  "ar": {
   "misc.1": "انتقل إلى المحتوى",
@@ -2288,7 +2347,16 @@ html[data-theme="light"] .card-link .plate {
   "viz.rup.1987": "بن علي",
   "viz.rup.2011": "الثورة",
   "viz.rup.2021": "25 جويلية",
-  "viz.dialAlt": "شبكة أكثر 46 شخصاً ارتباطاً في الرسم البياني مرتّبة حسب الطبقة مع أداة لرفع عتبة الدليل."
+  "viz.dialAlt": "شبكة أكثر 46 شخصاً ارتباطاً في الرسم البياني مرتّبة حسب الطبقة مع أداة لرفع عتبة الدليل.",
+  "hero.s1.f2v": "11.85 مليار",
+  "fig1.title": "شكل 01 · قانون المالية 2027",
+  "fig1.eyebrow": "اعتمادات الميزانية المصادق عليها (مليار دينار)",
+  "fig1.total": "الإنفاق العام",
+  "fig1.tax": "الموارد الجبائية",
+  "fig1.wages": "الأجور العمومية",
+  "fig1.debt": "خدمة الدين",
+  "fig1.subsidies": "الدعم",
+  "fig1.invest": "الاستثمار المباشر"
  }
 };
   /* ---- END GENERATED DICTIONARIES ---- */
