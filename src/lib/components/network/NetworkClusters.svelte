@@ -1931,9 +1931,7 @@
 			flex: none;
 		}
 		.cl-depth-chip {
-			position: absolute;
-			bottom: var(--s-4);
-			inset-inline-end: var(--s-4);
+			position: static;
 			z-index: 5;
 		}
 		.crumb-btn,
