@@ -1,15 +1,17 @@
 <script lang="ts">
 	import { app } from '$lib/state.svelte';
 	import { t, tf, layerLabel, relLabel } from '$lib/t.svelte';
-	import { entityName } from '$lib/names.svelte';
+	import { entityName, nameOf } from '$lib/names.svelte';
 	import {
 		BASIS_COLOR,
 		BASIS_OPACITY,
 		BASIS_ORDER,
 		describeInterval,
 		LAYER_COLOR,
+		roleById,
 		type Basis
 	} from '$lib/model';
+	import { clusterWord, instTypeLabel } from '$lib/network/clusters-words';
 	import BasisLine from '$lib/ui/BasisLine.svelte';
 	import Chip from '$lib/ui/Chip.svelte';
 	import type { Tie } from '$lib/network/scene';
@@ -69,10 +71,11 @@
 
 	let bodyEl = $state<HTMLDivElement | null>(null);
 
+	const cw = (key: string, params?: Record<string, string | number>) => clusterWord(app.locale, key, params);
+
 	function localizedRole(p: CardPost | CardRosterEntry): string {
-		if (app.locale === 'ar' && p.roleTitleAr) return p.roleTitleAr;
-		if (app.locale === 'fr' && p.roleTitleFr) return p.roleTitleFr;
-		return p.roleTitle;
+		const role = roleById.get(p.roleId);
+		return (role ? nameOf(role) : '') || p.roleTitle;
 	}
 
 	function localizedConstituency(p: CardPost): string {
@@ -82,10 +85,23 @@
 	}
 
 	function verLabel(v: ClusterCardData['verification']): string {
-		if (v === 'verified') return t('network.cl.card.ver.verified');
-		if (v === 'disputed') return t('network.cl.card.ver.disputed');
-		if (v === 'needs-primary-source') return t('network.cl.card.ver.needs');
+		if (v === 'verified') return cw('network.cl.card.ver.verified');
+		if (v === 'disputed') return cw('network.cl.card.ver.disputed');
+		if (v === 'needs-primary-source') return cw('network.cl.card.ver.needs');
 		return '';
+	}
+
+	function onDossierKeydown(e: KeyboardEvent) {
+		if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+		const target = e.target as HTMLElement | null;
+		const list = target?.closest('.cn-list');
+		if (!list) return;
+		const items = Array.from(list.querySelectorAll<HTMLButtonElement>('.cn-tie-jump, .cn-row'));
+		const idx = items.indexOf(target as HTMLButtonElement);
+		if (idx < 0 || items.length < 2) return;
+		e.preventDefault();
+		const next = (idx + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+		items[next]?.focus();
 	}
 
 	function verTitle(v: ClusterCardData['verification']): string {
@@ -185,7 +201,7 @@
 				<div class="cn-head-r">
 					<BasisLine record={{ basis: card.basis }} />
 					{#if pinned}
-						<button type="button" class="cn-close mono" onclick={onclose} aria-label={t('network.cl.card.backfield')}>
+						<button type="button" class="cn-close mono" onclick={onclose} aria-label={cw('network.cl.card.backfield')}>
 							×
 						</button>
 					{/if}
@@ -206,7 +222,7 @@
 						<p class="cn-role">
 							<span>{localizedRole(primaryPost)}</span>
 							{#if primaryPost.acting}
-								<span class="cn-tag-sm mono">{t('network.cl.card.acting')}</span>
+								<span class="cn-tag-sm mono">{cw('network.cl.card.acting')}</span>
 							{/if}
 							<span class="cn-sub"> · {entityName(primaryPost.instId)}</span>
 						</p>
@@ -215,10 +231,10 @@
 						<p class="cn-role cn-muted">
 							{t('network.outside')}
 							{#if card.historicalPosts > 0}
-								· {tf('network.cl.card.histposts', { n: card.historicalPosts })}
+								· {cw('network.cl.card.histposts', { n: card.historicalPosts })}
 							{/if}
 							{#if card.seniorYears > 0}
-								· {tf('network.cl.card.senioryears', { n: Math.round(card.seniorYears) })}
+								· {cw('network.cl.card.senioryears', { n: Math.round(card.seniorYears) })}
 							{/if}
 						</p>
 					{/if}
@@ -232,18 +248,18 @@
 						<p class="cn-meta mono">
 							{card.chamber.named}/{card.chamber.seats}
 							{#if card.chamber.withheld > 0}
-								· {tf('network.cl.card.withheld', { n: card.chamber.withheld })}
+								· {cw('network.cl.card.withheld', { n: card.chamber.withheld })}
 							{/if}
 							{#if card.chamber.uncertain > 0}
-								· {tf('network.cl.card.uncertain', { n: card.chamber.uncertain })}
+								· {cw('network.cl.card.uncertain', { n: card.chamber.uncertain })}
 							{/if}
 						</p>
 					</div>
 				{:else}
 					<p class="cn-role">
-						<span class="cn-type">{card.instType ?? ''}</span>
+						<span class="cn-type">{instTypeLabel(app.locale, card.instType)}</span>
 						{#if card.peopleCount > 0}
-							<span class="cn-sub"> · {tf(card.peopleCount === 1 ? 'network.cl.people.one' : 'network.cl.people.count', { n: card.peopleCount })}</span>
+							<span class="cn-sub"> · {cw(card.peopleCount === 1 ? 'network.cl.people.one' : 'network.cl.people.count', { n: card.peopleCount })}</span>
 						{/if}
 						{#if card.roster.length > 0}
 							<span class="cn-sub"> · {entityName(card.roster[0].personId)}</span>
@@ -257,7 +273,7 @@
 				<!-- Real authored ties by epistemic basis (kept separate from measured flows) -->
 				<div class="cn-basis-strip">
 					<div class="cn-sec-head mono">
-						<span>{t('network.cl.card.basis')}</span>
+						<span>{cw('network.cl.card.basis')}</span>
 						<span>{card.tieTotal > 0 ? `${arrowIn}${card.inCount} · ${card.outCount}${arrowOut}` : '0'}</span>
 					</div>
 					{#if basisSum > 0}
@@ -284,19 +300,20 @@
 					{/if}
 					{#if card.flows.length > 0}
 						<div class="cn-flow-note mono">
-							{tf('network.cl.bundle.flows', { n: card.flows.length })}
+							{cw('network.cl.bundle.flows', { n: card.flows.length })}
 						</div>
 					{/if}
 				</div>
 
 				<!-- T3: Interactive dossier sections -->
 				{#if tier >= 3}
-					<div class="cn-dossier">
+					<!-- svelte-ignore a11y_no_static_element_interactions -->
+					<div class="cn-dossier" onkeydown={onDossierKeydown}>
 						<!-- Provenance -->
 						<div class="cn-prov mono">
-							<span>{tf(card.sourcesCount === 1 ? 'network.cl.card.sources.one' : 'network.cl.card.sources', { n: card.sourcesCount })}</span>
+							<span>{cw(card.sourcesCount === 1 ? 'network.cl.card.sources.one' : 'network.cl.card.sources', { n: card.sourcesCount })}</span>
 							{#if card.restsOnOrigins > 0}
-								<span>· {tf(card.restsOnOrigins === 1 ? 'network.cl.card.origins.one' : 'network.cl.card.origins', { n: card.restsOnOrigins })}</span>
+								<span>· {cw(card.restsOnOrigins === 1 ? 'network.cl.card.origins.one' : 'network.cl.card.origins', { n: card.restsOnOrigins })}</span>
 							{/if}
 							{#if card.verification !== 'unflagged'}
 								<Chip variant="outline" size="xs" tint={card.verification === 'disputed' ? 'var(--basis-unsubstantiated)' : card.verification === 'verified' ? 'var(--basis-documented)' : 'var(--basis-reported)'}>
@@ -309,7 +326,7 @@
 						{#if card.kind === 'person' && card.posts.length > 1}
 							<section class="cn-sec">
 								<div class="cn-sec-head mono">
-									<span>{t('network.cl.card.posts')}</span>
+									<span>{cw('network.cl.card.posts')}</span>
 									<span>{card.posts.length}</span>
 								</div>
 								<div class="cn-list">
@@ -330,7 +347,7 @@
 						{:else if card.kind === 'institution' && card.roster.length > 0}
 							<section class="cn-sec">
 								<div class="cn-sec-head mono">
-									<span>{t('network.cl.card.roster')}</span>
+									<span>{cw('network.cl.card.roster')}</span>
 									<span>{card.roster.length}</span>
 								</div>
 								<div class="cn-list">
@@ -351,7 +368,7 @@
 						{#if card.ties.length > 0}
 							<section class="cn-sec">
 								<div class="cn-sec-head mono">
-									<span>{t('network.cl.card.ties')}</span>
+									<span>{cw('network.cl.card.ties')}</span>
 									<span>{card.ties.length}</span>
 								</div>
 								<div class="cn-list">
@@ -378,7 +395,7 @@
 												title={t('network.clickopen')}
 												onclick={(ev) => oninspecttie(tr.tie, ev)}
 											>
-												{t('network.cl.card.inspect')}
+												{cw('network.cl.card.inspect')}
 											</button>
 										</div>
 									{/each}
@@ -390,7 +407,7 @@
 						{#if card.flows.length > 0}
 							<section class="cn-sec">
 								<div class="cn-sec-head mono">
-									<span>{t('network.cl.card.flows')}</span>
+									<span>{cw('network.cl.card.flows')}</span>
 									<span>{card.flows.length}</span>
 								</div>
 								<div class="cn-list">
@@ -412,10 +429,10 @@
 			{#if tier >= 3}
 				<footer class="cn-foot">
 					<button type="button" class="cn-action mono" onclick={() => onopenrecord(card.id)}>
-						{t('network.cl.card.fullrecord')} {arrowOut}
+						{cw('network.cl.card.fullrecord')} {arrowOut}
 					</button>
 					<button type="button" class="cn-action ghost mono" onclick={onclose}>
-						{arrowIn} {t('network.cl.card.backfield')}
+						{arrowIn} {cw('network.cl.card.backfield')}
 					</button>
 				</footer>
 			{:else}

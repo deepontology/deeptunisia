@@ -34,6 +34,9 @@
 		buildClusterCardIndex,
 		solveCardFrames
 	} from '$lib/network/cluster-cards';
+	import { clusterWord } from '$lib/network/clusters-words';
+
+	const cw = (key: string, params?: Record<string, string | number>) => clusterWord(app.locale, key, params);
 
 	/**
 	 * Ground-up Continuous UI view for the Network page.
@@ -109,7 +112,7 @@
 			.map((n) => (Number(n) * invStrokeK).toFixed(2))
 			.join(' ');
 	}
-	const macroLabelScale = $derived(qScale(Math.min(compact.current ? 5.6 : 7.0, Math.max(1, (compact.current ? 0.8 : 0.92) / safeK))));
+	const macroLabelScale = $derived(qScale(Math.min(compact.current ? 9.0 : 7.5, Math.max(1, (compact.current ? 0.95 : 0.92) / safeK))));
 	const groupLabelScale = $derived(qScale(Math.min(2.6, Math.max(0.85, 0.86 / safeK))));
 	const instLabelScale = $derived(qScale(Math.min(1.12, Math.max(0.75, 0.9 / safeK))));
 	const edgePillScale = $derived(qScale(Math.min(7.0, Math.max(0.9, 0.86 / safeK))));
@@ -322,13 +325,13 @@
 		return group;
 	}
 	function countGroups(n: number): string {
-		return tf(n === 1 ? 'network.cl.units.one' : 'network.cl.units.count', { n });
+		return cw(n === 1 ? 'network.cl.units.one' : 'network.cl.units.count', { n });
 	}
 	function countBodies(n: number): string {
-		return tf(n === 1 ? 'network.cl.inst.one' : 'network.cl.inst.count', { n });
+		return cw(n === 1 ? 'network.cl.inst.one' : 'network.cl.inst.count', { n });
 	}
 	function countPeople(n: number): string {
-		return tf(n === 1 ? 'network.cl.people.one' : 'network.cl.people.count', { n });
+		return cw(n === 1 ? 'network.cl.people.one' : 'network.cl.people.count', { n });
 	}
 	function macroSub(m: ClusterMacro): string {
 		return `${countGroups(m.groupCount)} · ${m.peopleCount > 0 ? countPeople(m.peopleCount) : countBodies(m.institutionCount)}`;
@@ -340,7 +343,7 @@
 		return g ? groupLabel(g.layer, g.group) : gk;
 	}
 	function bundleBreakdown(e: ClusterBundleEdge): string {
-		if (e.measurement) return tf('network.cl.bundle.flows', { n: e.count });
+		if (e.measurement) return cw('network.cl.bundle.flows', { n: e.count });
 		return BASIS_ORDER.filter((b) => e.basisCounts[b] > 0)
 			.map((b) => `${e.basisCounts[b]} ${t('basis.' + b).toLowerCase()}`)
 			.join(' · ');
@@ -1001,7 +1004,7 @@
 						style:transform="translate({m.x}px, {m.y}px) translate(-50%, -50%)"
 						style:width="{m.r * 2}px"
 						style:height="{m.r * 2}px"
-						aria-label="{layerLabel(m.layer)} — {macroSub(m)} — {t('network.cl.enter')}"
+						aria-label="{layerLabel(m.layer)} — {macroSub(m)} — {cw('network.cl.enter')}"
 						onpointerenter={(ev) => {
 							if (ev.pointerType === 'touch') return;
 							hoverMacro = m.layer;
@@ -1101,14 +1104,14 @@
 	<!-- Honest empty state when every layer is turned off -->
 	{#if !cl.macros.length}
 		<div class="cl-empty" role="status">
-			<p>{t('network.cl.empty')}</p>
+			<p>{cw('network.cl.empty')}</p>
 		</div>
 	{/if}
 
 	<!-- Live spatial breadcrumb -->
-	<nav class="cl-crumb" data-no-pan aria-label={t('network.cl.path')}>
+	<nav class="cl-crumb" data-no-pan aria-label={cw('network.cl.path')}>
 		<button class="crumb-btn mono" class:current={!activeMacro} aria-current={!activeMacro ? 'location' : undefined} onclick={() => jumpLevel('macro')}>
-			{t('network.cl.state')}
+			{cw('network.cl.state')}
 		</button>
 		{#if activeMacro}
 			<span class="crumb-sep" aria-hidden="true">›</span>
@@ -1140,11 +1143,11 @@
 	<div class="viewnav cl-nav">
 		<NavControls {cam} label={t('network.view.clusters')} />
 		{#if compact.current}
-			<button class="cl-depth-chip mono" data-no-pan onclick={cycleLevel} aria-label={t('network.cl.depth')}>
-				{LEVELS.indexOf(w.level) + 1}/{LEVELS.length} {t('network.cl.level.' + w.level)}
+			<button class="cl-depth-chip mono" data-no-pan onclick={cycleLevel} aria-label={cw('network.cl.depth')}>
+				{LEVELS.indexOf(w.level) + 1}/{LEVELS.length} {cw('network.cl.level.' + w.level)}
 			</button>
 		{:else}
-			<div class="cl-rail" data-no-pan role="group" aria-label={t('network.cl.depth')}>
+			<div class="cl-rail" data-no-pan role="group" aria-label={cw('network.cl.depth')}>
 				<div class="cl-track" aria-hidden="true">
 					<i class="cl-fill" style:transform="scaleY({w.progress})"></i>
 				</div>
@@ -1156,7 +1159,7 @@
 							aria-pressed={w.level === lvl}
 							onclick={() => jumpLevel(lvl)}
 						>
-							{t('network.cl.level.' + lvl)}
+							{cw('network.cl.level.' + lvl)}
 						</button>
 					{/each}
 				</div>
@@ -1182,7 +1185,7 @@
 		<!-- suppressed during active zoom/pan -->
 	{:else if hotBundle && tipAt}
 		<div class="cl-tip" style:left="{Math.max(8, Math.min(tipAt.x + 14, cam.vw - 320))}px" style:top="{Math.max(8, Math.min(tipAt.y + 16, cam.vh - 130))}px" aria-hidden="true">
-			<span class="verb">{hotBundle.measurement ? tf('network.cl.bundle.flows', { n: hotBundle.count }) : tf('network.cl.bundle', { n: hotBundle.count })}</span>
+			<span class="verb">{hotBundle.measurement ? cw('network.cl.bundle.flows', { n: hotBundle.count }) : cw('network.cl.bundle', { n: hotBundle.count })}</span>
 			<strong>{bundleLabel(hotBundle, 'from')} {arrowGlyph} {bundleLabel(hotBundle, 'to')}</strong>
 			<div class="tip-meta">
 				{#if !hotBundle.measurement}
@@ -1193,9 +1196,9 @@
 				{/if}
 			</div>
 			{#if !hotBundle.measurement}
-				<span class="tip-sub mono">{bundleBreakdown(hotBundle)}{bundleMixed(hotBundle) ? ` · ${t('network.cl.bundle.weakest')}` : ''}</span>
+				<span class="tip-sub mono">{bundleBreakdown(hotBundle)}{bundleMixed(hotBundle) ? ` · ${cw('network.cl.bundle.weakest')}` : ''}</span>
 			{/if}
-			<span class="tip-cta">{t('network.cl.enter')}</span>
+			<span class="tip-cta">{cw('network.cl.enter')}</span>
 		</div>
 	{:else if hotTie && tipAt}
 		<div class="cl-tip" style:left="{Math.max(8, Math.min(tipAt.x + 14, cam.vw - 300))}px" style:top="{Math.max(8, Math.min(tipAt.y + 16, cam.vh - 100))}px" aria-hidden="true">
@@ -1226,11 +1229,11 @@
 					.join(' · ')}{hotMacro.groupCount > 5 ? ` +${hotMacro.groupCount - 5}` : ''}
 			</span>
 			<span class="tip-sub mono">
-				{#if hotMacro.internalTies}{tf('network.cl.internal', { n: hotMacro.internalTies })}{/if}
+				{#if hotMacro.internalTies}{cw('network.cl.internal', { n: hotMacro.internalTies })}{/if}
 				{#if hotMacro.internalTies && hotMacro.externalTies} · {/if}
 				{#if hotMacro.externalTies}{tf('network.tip.ties', { n: hotMacro.externalTies })}{/if}
 			</span>
-			<span class="tip-cta">{t('network.cl.enter')}</span>
+			<span class="tip-cta">{cw('network.cl.enter')}</span>
 		</div>
 	{:else if hotGroup && tipAt && !app.selected}
 		<div class="cl-tip" style:left="{Math.min(tipAt.x + 14, cam.vw - 290)}px" style:top="{Math.min(tipAt.y + 16, cam.vh - 120)}px" aria-hidden="true">
@@ -1246,11 +1249,11 @@
 				</span>
 			{/if}
 			<span class="tip-sub mono">
-				{#if hotGroup.internalTies}{tf('network.cl.internal', { n: hotGroup.internalTies })}{/if}
+				{#if hotGroup.internalTies}{cw('network.cl.internal', { n: hotGroup.internalTies })}{/if}
 				{#if hotGroup.internalTies && hotGroup.externalTies} · {/if}
 				{#if hotGroup.externalTies}{tf('network.tip.ties', { n: hotGroup.externalTies })}{/if}
 			</span>
-			<span class="tip-cta">{t('network.cl.enter')}</span>
+			<span class="tip-cta">{cw('network.cl.enter')}</span>
 		</div>
 	{:else if hoveredEntity && !app.selected && !mountedCardIds.has(hoveredEntity) && (w.level === 'institutions' || w.level === 'people' || w.level === 'dossier') && tipAt}
 		<div class="cl-tip" style:left="{Math.max(8, Math.min(tipAt.x + 14, cam.vw - 260))}px" style:top="{Math.max(8, Math.min(tipAt.y + 16, cam.vh - 80))}px" aria-hidden="true">
@@ -1641,7 +1644,7 @@
 	.cl-person .nm {
 		position: absolute;
 		top: 50%;
-		max-width: 112px;
+		max-width: 82px;
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -1666,10 +1669,17 @@
 		inset-inline-end: calc(100% + 4px);
 		transform-origin: right center;
 	}
+	.clusters.rtl .cl-person.side-r .nm {
+		transform-origin: right center;
+	}
+	.clusters.rtl .cl-person.side-l .nm {
+		transform-origin: left center;
+	}
 	.clusters.focusing .cl-person.lit .nm,
 	.cl-person.hot .nm,
 	.cl-person.focus .nm {
 		opacity: 1;
+		max-width: none;
 		font-weight: 600;
 	}
 
@@ -1921,8 +1931,8 @@
 			flex: none;
 		}
 		.cl-depth-chip {
-			position: fixed;
-			bottom: calc(var(--dock-h) + var(--safe-b) + var(--s-4));
+			position: absolute;
+			bottom: var(--s-4);
 			inset-inline-end: var(--s-4);
 			z-index: 5;
 		}

@@ -90,11 +90,14 @@ export const CLUSTER_TARGETS: Record<ClusterLevel, number> = {
  * dots/cores into compact tags (1), summary cards (2), or dossier cards (3).
  * Tied to real world-to-screen spacing so cards never pile into a brick wall.
  */
-export function clusterCardTier(k: number, isInst: boolean): 0 | 1 | 2 | 3 {
+export function clusterCardTier(k: number, isInst: boolean, z?: number): 0 | 1 | 2 | 3 {
 	// Unfocused nodes only auto-promote to lightweight T1 name tags when screen
 	// pitch allows. T2 summary cards and T3 dossiers open strictly on explicit
 	// hover intent or click so zooming never pops uninvited boxes over the map.
-	const sepPx = (isInst ? 76 : 25) * k;
+	// Using effectiveK = max(k, z * 0.28) ensures compact 390px viewports with a
+	// smaller fitScale still promote T1 tags at the 5/5 Cards depth stop (z=16.5).
+	const effK = z !== undefined ? Math.max(k, z * 0.28) : k;
+	const sepPx = (isInst ? 76 : 25) * effK;
 	if (isInst) return sepPx < 130 ? 0 : 1;
 	return sepPx < 105 ? 0 : 1;
 }

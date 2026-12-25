@@ -12,6 +12,7 @@
 
 import type { Verification } from '$data/index';
 import {
+	ds,
 	institutionById,
 	personById,
 	type Basis,
@@ -30,9 +31,8 @@ export type CardTier = 0 | 1 | 2 | 3;
 
 export interface CardPost {
 	id: string;
+	roleId: string;
 	roleTitle: string;
-	roleTitleFr?: string;
-	roleTitleAr?: string;
 	instId: string;
 	interval: Interval;
 	acting: boolean;
@@ -45,9 +45,8 @@ export interface CardPost {
 
 export interface CardRosterEntry {
 	personId: string;
+	roleId: string;
 	roleTitle: string;
-	roleTitleFr?: string;
-	roleTitleAr?: string;
 	interval: Interval;
 	acting: boolean;
 	primary: boolean;
@@ -156,9 +155,8 @@ export function buildClusterCardIndex(scene: Scene, cl: ClusterScene): Map<strin
 			if (!pList) postsByPerson.set(s.person, (pList = []));
 			pList.push({
 				id: pos.id,
+				roleId: pos.role,
 				roleTitle: pos.roleTitle,
-				roleTitleFr: pos.roleTitleFr,
-				roleTitleAr: pos.roleTitleAr,
 				instId: pos.institution,
 				interval: pos.interval,
 				acting: pos.acting,
@@ -174,9 +172,8 @@ export function buildClusterCardIndex(scene: Scene, cl: ClusterScene): Map<strin
 				if (!rList) rosterByInst.set(u.id, (rList = []));
 				rList.push({
 					personId: s.person,
+					roleId: pos.role,
 					roleTitle: pos.roleTitle,
-					roleTitleFr: pos.roleTitleFr,
-					roleTitleAr: pos.roleTitleAr,
 					interval: pos.interval,
 					acting: pos.acting,
 					primary: s.primary,
@@ -295,6 +292,12 @@ export function buildClusterCardIndex(scene: Scene, cl: ClusterScene): Map<strin
 		});
 	}
 
+	// Count historical positions per person from ds.positions (people.positionIds is stripped from browser copies).
+	const totalPositionsByPerson = new Map<string, number>();
+	for (const pos of ds.positions) {
+		totalPositionsByPerson.set(pos.holder, (totalPositionsByPerson.get(pos.holder) ?? 0) + 1);
+	}
+
 	for (const p of cl.people) {
 		const rec = personById.get(p.id);
 		const cnt = countsByEntity.get(p.id);
@@ -312,7 +315,7 @@ export function buildClusterCardIndex(scene: Scene, cl: ClusterScene): Map<strin
 			sourcesCount: rec?.sources?.length ?? 0,
 			restsOnOrigins: rec?.restsOnOrigins ?? 0,
 			posts: postsByPerson.get(p.id) ?? [],
-			historicalPosts: rec?.positionIds?.length ?? 0,
+			historicalPosts: totalPositionsByPerson.get(p.id) ?? 0,
 			seniorYears: rec?.seniorYears ?? 0,
 			peopleCount: 0,
 			postCount: 0,
@@ -406,7 +409,7 @@ export function solveCardFrames(params: SolveCardParams): { frames: CardTargetFr
 		if (!isFocal && !isPinned && !isSelected) {
 			if (sx < -pad || sx > vw + pad || sy < -pad || sy > vh + pad) continue;
 		}
-		const globalTier = clusterCardTier(camK, card.kind === 'institution');
+		const globalTier = clusterCardTier(camK, card.kind === 'institution', z);
 		let tier: CardTier = globalTier;
 		if (isPinned) tier = 3;
 		else if (isFocal) tier = 2;
