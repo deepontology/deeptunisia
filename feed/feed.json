@@ -3,6 +3,16 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:554d91b85609dab3",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Zingman, un homme d’affaires sur les routes russes en Afrique",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/zingman-un-homme-daffaires-sur-les-routes-russes-en-afrique/",
+      "published": "2026-12-25T06:41:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
       "id": "feed:kapitalis:a93251cd82e0b111",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11985,16 +11995,6 @@
       "title": "Articles additionnels du PLF : Aucun accord entre l’ARP et le ministère des Fianances",
       "link": "https://africanmanager.com/articles-additionnels-du-plf-aucun-accord-entre-larp-et-le-ministere-des-fianances/",
       "published": "2026-12-03T08:13:52Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:cb206d53f9b31dc2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sonatrach abaisse de 10% à 16% les prix de vente du GPL pour décembre",
-      "link": "https://africanmanager.com/sonatrach-abaisse-de-10-a-16-les-prix-de-vente-du-gpl-pour-decembre/",
-      "published": "2026-12-03T08:10:09Z",
       "lang": "fr",
       "author": "Africanmanager"
     }
