@@ -10,7 +10,7 @@ La tentative officielle de mémoire collective a été scellée. Une archive pub
 
 DeepTunisia n'appartient à aucun parti politique, aucun ministère, aucun groupe médiatique commercial et aucune ligne éditoriale de bailleur. Le jeu de données vit en YAML en texte brut sous contrôle de version, le graphe complet s'exporte en JSON et CSV sur [/data](/data), et chaque modification laisse un diff public sur [/corrections](/corrections).
 
-Il n'existe aucune base de comptes à saisir, aucune table d'utilisateurs à réquisitionner et aucun paywall entre un lecteur et une source. Chaque ressource — polices et cartes comprises — est servie localement sans aucune requête vers un tiers.
+Il n'existe aucune table de comptes ni base d'e-mails ou de mots de passe à saisir, et aucun paywall entre un lecteur et une source. Chaque ressource (polices et cartes comprises) est servie localement sans aucune requête vers un tiers.
 
 ## Où va réellement le soutien {#priorities}
 
@@ -30,11 +30,11 @@ Une couche de génération automatique de prose par IA au-dessus du graphe est v
 
 ## L'Agora et l'identité en douze mots {#agora}
 
-La couche de discussion — [/agora](/agora) — est construite mais pas encore ouverte. Son principe est simple : la discussion reste ancrée à la fiche, qui demeure visible à l'écran.
+La couche de discussion ([/agora](/agora)) est ouverte en bêta. Son principe est simple : la discussion reste ancrée à la fiche, qui demeure visible à l'écran.
 
 Pour ne jamais imposer de choix entre participation et sécurité personnelle, l'Agora n'utilise ni e-mail, ni mot de passe, ni compte serveur. L'identité repose sur une paire de clés générée localement à partir de douze mots BIP-39 tirés aléatoirement, jamais transmis ni récupérables par l'opérateur.
 
-La spécification décrit également un budget de publication glissant et un délai de retenue de dix minutes avant parution. **Ces deux mécanismes sont spécifiés sur le papier et ne sont pas encore câblés dans le système en production** ; leur mise en œuvre attend l'examen juridique et l'ouverture publique.
+La spécification décrit également un budget de publication glissant et un délai de retenue de dix minutes avant parution. **Ces deux mécanismes sont spécifiés sur le papier et ne sont pas encore câblés dans le système en production** ; leur mise en œuvre attend l'examen juridique.
 
 ## Gouvernance et contact {#contact}
 

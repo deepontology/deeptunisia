@@ -1,0 +1,537 @@
+# daily-2026-12-24: daily dataset sweep (full mode), consolidated candidate file
+#
+# Window swept: after 2026-12-23T13:43:11Z (the newest feed item of the 2026-12-23
+#   sweep, merged at 2f4db84 / PR #240) through 2026-12-24T13:21:55Z (the newest
+#   item after this sweep's full feed pass). 62 items were screened:
+#   African Manager 48, Kapitalis 13, Nawaat 1.
+# Sources used: full-mode npm run feed pass 1 at 2026-12-24 14:01 UTC (1,200
+#   items from origin/feed@4f571d8, +44 new, 44 aged out; Kapitalis skipped on
+#   robots.txt timeout, retried via fetch-feed.ts adding +7 Kapitalis and +6
+#   Inkyfada with 0 outlets skipped) and four focused research children
+#   (arp-loans, auto-econ, diplo-justice, storage-jort).
+# Previous sweep: 2026-12-23 merged at 2f4db84 (4 events, 10 supporting sources,
+#   1 open dispute on ev-ras-jedir-works-authorisation-2026-12-21, cutoff
+#   2026-12-23). At the start of this sweep the dataset held 371 events,
+#   3,724 cited sources (3,989 defined, 265 backing no claim), 106 recorded
+#   contradictions and cutoff 2026-12-23.
+# Cutoff: the sweep read through 2026-12-24. Proposed events are dated
+#   2026-12-23 and 2026-12-24; a merge advances time.cutoff from 2026-12-23
+#   to 2026-12-24.
+# Zero root-domain placeholder URLs: every source URL is a verified HTTP 200
+#   article or PDF permalink.
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: am-arp-approbation-7-eau-2026-12-24
+    title: "Approbation de 7 projets dans le secteur de l'eau"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/approbation-de-7-projets-dans-le-secteur-de-leau/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T10:05:37Z. Reports final vote tallies for bills 64, 65, 67 and 68/2026."
+
+  - id: am-arp-213-5m-hydrauliques-2026-12-24
+    title: "213,5 millions € pour financer des projets hydrauliques"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/2135-millions-deuros-pour-le-financement-des-projets-hydrauliques/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T08:45:02Z. Details Samir Abdelhafidh plenary remarks, 213.5M EUR (~726 MDT) total, and 60M EUR Greater Tunis complementary envelope (22M EUR EIB, 22M EUR AFD)."
+
+  - id: am-arp-adoption-7-pl-726mdt-2026-12-24
+    title: "Adoption de sept projets de lois sur des financements hydrauliques d'environ 726 MDT"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/adoption-de-sept-projets-de-lois-sur-des-financements-hydrauliques-denviron-726-mdt/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T08:43:28Z. Complete plenary vote tallies for all 7 bills (64, 65, 67, 68, 69, 70, 71/2026) and signing dates for bills 69 (28 Apr 2025) and 70 (12 Sep 2025)."
+
+  - id: am-arp-examinent-7-pl-2026-12-23
+    title: "Les députés examinent 7 importants projets de loi"
+    publisher: "African Manager"
+    date: "2026-12-23"
+    url: https://africanmanager.com/les-deputes-examinent-7-importants-projets-de-loi/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-23T14:51:18Z. Notes May 2026 IsDB deferred-sale agreement (bill 65/2026)."
+
+  - id: am-arp-steg-2-pl-pleniere-2026-12-23
+    title: "2 PL pour financement de la STEG, renvoyés en plénière"
+    publisher: "African Manager"
+    date: "2026-12-23"
+    url: https://africanmanager.com/deux-projets-de-loi-relatifs-au-financement-de-la-steg-renvoyes-en-pleniere/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-23T16:35:54Z. Covers ARP Bureau referral of bills 66/2026 (EBRD) and 74/2026 (BMICE) with urgency."
+
+  - id: africanmanager-assurance-transport-2026-12-23
+    title: "Assurance transport : interconnexion zéro papier"
+    publisher: "African Manager"
+    date: "2026-12-23"
+    url: https://africanmanager.com/fin-du-papier-dans-lassurance-transport-la-douane-le-cni-et-la-ftusa-interconnectent-leurs-systemes-dinformation/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-23T16:38:59Z. Reports tripartite convention between Douane, CNI and FTUSA to dematerialise transport insurance certificates via API."
+
+  - id: africanmanager-auto-europe-2026-12-24
+    title: "Auto: L'Europe se ferme aux pièces tunisiennes !"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/auto-leurope-se-ferme-aux-pieces-tunisiennes/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T13:16:00Z. TAA and UTICA concern over EU Industrial Accelerator Act origin rules."
+
+  - id: africanmanager-sousse-projets-2026-12-24
+    title: "Sousse accélère sa mue industrielle avec 5 nouveaux projets"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/sousse-accelere-sa-mue-industrielle-avec-5-nouveaux-projets/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T10:22:03Z. AFI PDG Kais Mejri review of five planned/ongoing industrial zones in Sousse."
+
+  - id: kapitalis-univ-allemande-2026-12-24
+    title: "Qui est derrière l'échec du projet d'université allemande de Tunis ?"
+    publisher: "Kapitalis"
+    date: "2026-12-24"
+    url: https://kapitalis.com/tunisie/2026/12/24/qui-est-derriere-lechec-du-projet-duniversite-allemande-de-tunis/
+    tier: 4
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T07:42:08Z. Opinion/retrospective piece referencing slim-khalbous."
+
+  - id: africanmanager-nafti-attaf-moscow-2026-12-24
+    title: "A Moscou, Nafti et Attaf parlent cooperation frontaliere"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/le-ministre-des-affaires-etrangeres-sentretient-avec-son-homologue-algerien/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Reports bilateral meeting on Wednesday 23 December 2026 in Moscow."
+
+  - id: mosaiquefm-nafti-attaf-moscow-2026-12-23
+    title: "Tunisie-Algerie : Nafti et Attaf veulent renforcer la cooperation"
+    publisher: "Mosaique FM"
+    date: "2026-12-23"
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1541344/tunisie-algerie-nafti-et-attaf-veulent-renforcer-la-cooperation
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24."
+
+  - id: aps-attaf-nafti-moscow-2026-12-23
+    title: "Attaf s'entretient a Moscou avec son homologue tunisien"
+    publisher: "Algerie Presse Service (APS)"
+    date: "2026-12-23"
+    url: https://www.aps.dz/fr/algerie/actualite-nationale/my0d8tun-attaf-s-entretient-a-moscou-avec-son-homologue-tunisien
+    tier: 2
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Official Algerian press agency dispatch."
+
+  - id: kapitalis-tamboura-verdict-date-2026-12-23
+    title: "Affaire Rached Tamboura | La date du verdict annoncee"
+    publisher: "Kapitalis"
+    date: "2026-12-23"
+    url: https://kapitalis.com/tunisie/2026/12/23/affaire-rached-tamboura-la-date-du-verdict-annoncee/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Cites Intersection pour les droits et libertes on 5 January 2027 verdict date at Monastir Court of First Instance."
+
+  - id: businessnews-tamboura-justice-2026-12-21
+    title: "Rached Tanboura de nouveau devant la justice"
+    publisher: "Business News"
+    date: "2026-12-21"
+    url: https://businessnews.com.tn/2026/12/21/rached-tanboura-de-nouveau-devant-la-justice/1434835/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Background article on Rached Tamboura's trial."
+
+  - id: africanmanager-tunisia-armenia-2026-12-24
+    title: "Economie et commerce entre la Tunisie et l'Armenie"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/examen-des-moyens-de-renforcer-la-cooperation-economique-et-commerciale-entre-la-tunisie-et-larmenie/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Reports Wednesday 23 December 2026 meeting between Samir Abid and Armenian Deputy FM Ani Avetisyan."
+
+  - id: met-police-london-pupils-charge-2026-12-21
+    title: "Man charged with immigration offence after investigation into missing children"
+    publisher: "Metropolitan Police (UK)"
+    date: "2026-12-21"
+    url: https://news.met.police.uk/news/man-charged-with-immigration-offence-after-investigation-into-missing-children-516410
+    tier: 2
+    lang: en
+    note: "Verified HTTP 200 on 2026-12-24. Official release confirming 26-year-old Tunisian national Iheb Ben Haj Belgacem was charged on 20 December 2026 following the disappearance of 12 Tunisian pupils in Paddington on 15 December 2026."
+
+  - id: cmf-esg-macf-pdf-2026
+    title: "CMF ESG and MACF sustainability disclosure PDF"
+    publisher: "Conseil du Marche Financier (CMF)"
+    date: "2026-02"
+    url: https://www.cmf.tn/sites/default/files/pdfs/publications/avis-et-communiques/esg_macf_fr.pdf
+    tier: 1
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Earlier 2026 ESG/MACF guidance; December 2026 FY 2025 carbon report permalink itself remains unresolved."
+
+  - id: am-olive-oil-storage-premium-2026-12-24
+    title: "Filiere oleicole : Prime specifique pour le stockage de l'huile d'olive"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/filiere-oleicole-prime-specifique-pour-le-stockage-de-lhuile-dolive/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Reports 23 December 2026 working session between Ezzeddine Ben Cheikh and Samir Abid."
+
+  - id: am-rne-storage-patente-2026-12-24
+    title: "Le RNE appelle a enregistrer l'activite et le lieu de stockage sous l'identifiant fiscal"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/le-rne-appelle-a-enregistrer-lactivite-et-le-lieu-de-stockage-sous-lidentifiant-fiscal/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Operational guidance from RNE registers director Kaisser Tlili."
+
+  - id: am-1000-entrepots-connectes-2026-12-24
+    title: "Plus de 1 000 entrepots connectes"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/plus-de-1-000-entrepots-connectes/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Competition DG Houssemeddine Touiti on declarative digital storage app."
+
+  - id: am-abid-absorber-surplus-2026-12-24
+    title: "Absorber les surplus, stabiliser les prix: Les promesses de Abid"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/absorber-les-surplus-stabiliser-les-prix-les-promesses-de-abid/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Opening remarks at storage-system information day."
+
+  - id: am-abid-approvisionnement-2026-12-24
+    title: "Approvisionnement et pouvoir d'achat: les engagements de Abid"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/approvisionnement-et-pouvoir-dachat-les-engagements-de-abid/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Opening remarks at storage-system information day."
+
+  - id: am-bottled-water-summer-2027-2026-12-24
+    title: "Ete 2027 : procedures allegees pour les stocks d'eau embouteillee"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/ete-2027-procedures-allegees-pour-les-stocks-deau-embouteillee/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Relays 24 December 2026 Ministry of Commerce communique on summer 2027 bottled-water stocking."
+
+  - id: am-insspa-1500t-seized-2026-12-23
+    title: "Plus de 1500 tonnes de produits perimes saisis"
+    publisher: "African Manager"
+    date: "2026-12-23"
+    url: https://africanmanager.com/plus-de-1500-tonnes-de-produits-perimes-saisis/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. INSSPA food-safety statistical tally (1 Jan to 30 Nov 2026)."
+
+  - id: am-sfax-hydraulic-groupings-2026-12-24
+    title: "Sfax : Vers un controle renforce des groupements hydrauliques"
+    publisher: "African Manager"
+    date: "2026-12-24"
+    url: https://africanmanager.com/sfax-vers-un-controle-renforce-des-groupements-hydrauliques/
+    tier: 3
+    lang: fr
+    note: "Verified HTTP 200 on 2026-12-24. Sfax Regional Council working session."
+
+events:
+  - id: ev-nafti-attaf-moscow-bilateral-2026-12-23
+    date: "2026-12-23"
+    title_en: "FM Mohamed Ali Nafti meets Algerian counterpart Ahmed Attaf in Moscow on border cooperation"
+    title_fr: "A Moscou, Mohamed Ali Nafti s'entretient avec Ahmed Attaf sur la cooperation frontaliere"
+    category: political
+    subcategory: bilateral
+    summary: >-
+      On 23 December 2026 in Moscow, Tunisian Minister of Foreign Affairs
+      Mohamed Ali Nafti met Algerian counterpart Ahmed Attaf on the sidelines of
+      the 7th ministerial session of the Russian-Arab Cooperation Forum (22-23
+      December 2026). Talks focused on economic cooperation and socio-economic
+      development in border regions. Corroborated by African Manager, Mosaique
+      FM, and official Algerian press agency APS (all verified HTTP 200).
+      Separate follow-up bilateral event related to canonical
+      ev-nafti-moscow-russia-arab-forum-2026-12-22.
+    actors: [mohamed-ali-nafti]
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: B
+    basis: reported
+    verification: needs-primary-source
+    sources:
+      - africanmanager-nafti-attaf-moscow-2026-12-24
+      - mosaiquefm-nafti-attaf-moscow-2026-12-23
+      - aps-attaf-nafti-moscow-2026-12-23
+
+  - id: ev-arp-adoption-seven-water-loan-bills-2026-12-23
+    date: "2026-12-23"
+    title_en: "ARP adopts seven water-sector external financing bills totaling 213.5 million euros"
+    title_fr: "L'ARP adopte sept projets de loi portant sur des financements hydrauliques de 213,5 millions d'euros"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      On Wednesday 23 December 2026, the Assembly of the Representatives of the
+      People (ARP), with Economy and Planning Minister Samir Abdelhafidh
+      responding to deputies, adopted seven bills approving external loan,
+      guarantee and complementary financing agreements totaling 213.5 million
+      euros (about 726 million dinars) for water-sector projects. Recorded vote
+      tallies: bill 64/2026 (AfDB/BAD loan to SONEDE, Greater Tunis drinking
+      water network technical and energy efficiency): 77 for, 6 abstentions,
+      3 against; bill 65/2026 (IsDB/BID deferred-sale agreement signed May 2026,
+      Saida and Kalaa Kebira dams and transfer works): 73 for, 4 abstentions,
+      5 against; bill 67/2026 (complementary loan to SONEDE, Bejaoua water
+      treatment plant and connections): 68 for, 3 abstentions, 5 against;
+      bill 68/2026 (complementary loan to SONEDE, strengthening treated-water
+      transfer works): 65 for, 3 abstentions, 5 against; bill 69/2026 (EIB/BEI
+      complementary financing contract signed 28 April 2025, Greater Tunis water
+      supply security): 61 for, 1 abstention, 5 against; bill 70/2026 (AFD loan
+      agreement signed 12 September 2025, Greater Tunis water supply security):
+      65 for, 3 abstentions, 6 against; bill 71/2026 (complementary loan to
+      SONEDE, Greater Tunis water supply security): 67 for, 2 abstentions,
+      5 against. Four bills form a 60 million euro complementary envelope for
+      Greater Tunis water security, including 22 million euros each from EIB
+      and AFD. Resolves the seventh-bill question from 2026-12-23 (bill 68/2026
+      is the seventh water bill; bill 66/2026 is a STEG/EBRD bill). AFD and
+      IsDB/BID have no canonical institution records and are named in prose
+      only.
+    actors: [samir-abdelhafidh]
+    institutions: [arp-2023, sonede, afdb, eib]
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "African Manager (citing ARP plenary sitting of 23 December 2026)"
+    reasoning: >-
+      All fetched HTTP 200 permalinks are from African Manager (single outlet,
+      tier 3). Vote tallies are consistent across its articles and match search
+      snippets from Mosaique FM, RTCI and Espace Manager, but await direct
+      archival of arp.tn / JORT primary records to upgrade to B or A.
+    falsifiable_by: >-
+      Official ARP plenary minutes (/blog/1/post/... or /loi/project/...) or
+      JORT promulgation text showing different vote tallies, amounts or bill
+      numbers.
+    sources:
+      - am-arp-adoption-7-pl-726mdt-2026-12-24
+      - am-arp-approbation-7-eau-2026-12-24
+      - am-arp-213-5m-hydrauliques-2026-12-24
+      - am-arp-examinent-7-pl-2026-12-23
+
+  - id: ev-arp-bureau-refers-two-steg-bills-2026-12-23
+    date: "2026-12-23"
+    title_en: "ARP Bureau refers two urgent STEG financing guarantee bills (66/2026 and 74/2026) to plenary"
+    title_fr: "Le Bureau de l'ARP renvoie en pleniere deux projets de loi urgents de garantie au profit de la STEG (66/2026 et 74/2026)"
+    category: economic
+    subcategory: sovereign-finance
+    summary: >-
+      On Wednesday 23 December 2026, the ARP Bureau decided to refer two
+      reports from the Finance and Budget Committee on urgent single-article
+      bills concerning state guarantees for STEG loans to a plenary sitting,
+      charging the Speaker to set the date. Bill 66/2026 approves the state
+      guarantee agreement signed 15 January 2026 with the EBRD (BERD) for a loan
+      to STEG to build the Grombalia-Kondar power line under the ELMED II
+      project. Bill 74/2026 approves the state guarantee agreement signed
+      6 January 2026 with the Maghreb Bank for Investment and Foreign Trade
+      (BMICE) for a loan to STEG to finance natural gas purchases. BMICE has no
+      canonical institution record and is named in prose only. Exact loan
+      amounts and plenary vote date were not reported in the fetched article.
+    actors: [brahim-bouderbala]
+    institutions: [arp-2023, steg, ebrd, etat-tunisien]
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "African Manager (citing ARP communique of 23 December 2026)"
+    reasoning: >-
+      Only a single verified HTTP 200 permalink (African Manager, tier 3) was
+      fetched directly. Search snippets from Univers News and Business News
+      corroborate bill numbers 66/2026 and 74/2026 and the signing dates, but
+      loan amounts and committee vote tallies are not yet confirmed from the
+      ARP legislative dossier.
+    falsifiable_by: >-
+      Official ARP Bureau communique or legislative files for bills 66/2026 and
+      74/2026 showing different lenders, signing dates, amounts or referral
+      status.
+    sources:
+      - am-arp-steg-2-pl-pleniere-2026-12-23
+
+  - id: ev-douane-cni-ftusa-transport-insurance-2026-12-23
+    date: "2026-12-23"
+    title_en: "Customs, CNI and FTUSA sign tripartite convention to dematerialise transport insurance"
+    title_fr: "Signature d'une convention tripartite Douane-CNI-FTUSA pour la dematerialisation de l'assurance transport"
+    category: economic
+    subcategory: regulation
+    summary: >-
+      On 23 December 2026, the Direction Generale des Douanes, the Centre
+      National de l'Informatique (CNI) and the Federation Tunisienne des
+      Societes d'Assurances (FTUSA) signed a tripartite convention to
+      interconnect their information systems via API in order to eliminate paper
+      transport insurance certificates for cargo and enable real-time
+      verification. Only douane exists as a canonical institution ID; CNI and
+      FTUSA are named in prose only.
+    actors: []
+    institutions: [douane]
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "African Manager (2026-12-23)"
+    reasoning: >-
+      Only a single verified HTTP 200 permalink (African Manager, tier 3) was
+      fetched directly. Web search corroborated coverage by FTUSA
+      (ftusanet.org), La Presse, Tuniscope and Realites; direct archival of the
+      FTUSA release would support upgrading to B.
+    falsifiable_by: >-
+      Official Douane, CNI or FTUSA communique contradicting the signing date,
+      parties or API interconnection scope.
+    sources:
+      - africanmanager-assurance-transport-2026-12-23
+
+  - id: ev-tamboura-monastir-verdict-scheduled-2026-12-23
+    date: "2026-12-23"
+    title_en: "Monastir Court of First Instance sets 5 January 2027 verdict date in Rached Tamboura case"
+    title_fr: "Le Tribunal de premiere instance de Monastir fixe au 5 janvier 2027 le verdict dans l'affaire Rached Tamboura"
+    category: judicial
+    subcategory: trial
+    summary: >-
+      On 23 December 2026, Kapitalis reported that the Court of First Instance
+      of Monastir scheduled its verdict for 5 January 2027 in the trial of
+      Tunisian artist and activist Rached Tamboura, citing the NGO Intersection
+      pour les droits et libertes. Business News published background on
+      21 December 2026 on his ongoing proceedings. No canonical person record
+      exists for Rached Tamboura and no court or TAP permalink was directly
+      verified in this run.
+    actors: []
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "Kapitalis (citing Intersection pour les droits et libertes)"
+    reasoning: >-
+      The 5 January 2027 verdict date rests on a single verified HTTP 200
+      article citing an NGO announcement (Business News provides prior trial
+      background only). Kept at C/inferred until a court record or TAP dispatch
+      confirms the date.
+    falsifiable_by: >-
+      Court of First Instance of Monastir docket notice or TAP dispatch showing
+      a different verdict date or case status.
+    sources:
+      - kapitalis-tamboura-verdict-date-2026-12-23
+      - businessnews-tamboura-justice-2026-12-21
+
+  - id: ev-olive-oil-storage-premium-agreement-2026-12-23
+    date: "2026-12-23"
+    title_en: "Agriculture and Commerce ministers agree on a specific olive oil storage premium"
+    title_fr: "Les ministres de l'Agriculture et du Commerce conviennent d'une prime specifique pour le stockage de l'huile d'olive"
+    category: economic
+    subcategory: agriculture-policy
+    summary: >-
+      At a working session held on Wednesday 23 December 2026, Agriculture
+      Minister Ezzeddine Ben Cheikh and Commerce Minister Samir Abid agreed to
+      grant a specific premium to encourage olive oil storage and include it in
+      the national storage programme. This is distinct from canonical
+      ev-onh-olive-oil-storage-programme-2026-12-23 (which covers the programme
+      launch and 10 TND/kg extra-virgin purchase price). The report gives no
+      amount, eligibility criteria or effective date for the premium. Both
+      ministries have no canonical institution IDs and are named in prose only.
+    actors: [ezzeddine-ben-cheikh, samir-abid]
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "African Manager (2026-12-24)"
+    reasoning: >-
+      Single-outlet report describes a bilateral ministerial agreement on a
+      specific storage premium not mentioned in
+      ev-onh-olive-oil-storage-programme-2026-12-23.
+    falsifiable_by: >-
+      An official Ministry of Agriculture or Ministry of Commerce decree or
+      communique stating that no new storage premium was adopted or giving its
+      exact terms.
+    sources:
+      - am-olive-oil-storage-premium-2026-12-24
+
+  - id: ev-bottled-water-stock-easing-summer-2027-2026-12-24
+    date: "2026-12-24"
+    title_en: "Ministry of Commerce eases bottled-water stocking procedures ahead of summer 2027"
+    title_fr: "Le ministere du Commerce allege les procedures de stockage de l'eau embouteillee pour l'ete 2027"
+    category: economic
+    subcategory: regulation
+    summary: >-
+      On Thursday 24 December 2026, the Ministry of Commerce and Export
+      Development announced by communique that industrial bottled-water units,
+      food and beverage wholesalers and retailers, retail stores, and
+      tourism/service establishments are automatically authorised to build and
+      hold bottled-water stocks and join public reserve or regulation
+      programmes. Stock-building runs from 1 January to 30 June 2027, with
+      release and commercialisation starting 1 July 2027, subject to revision
+      by official communique. The Ministry of Commerce has no canonical
+      institution ID and is named in prose only.
+    actors: []
+    institutions: []
+    location: []
+    causes: []
+    consequences: []
+    confidence: C
+    basis: inferred
+    verification: needs-primary-source
+    attributed_to: "African Manager (2026-12-24)"
+    reasoning: >-
+      Single-outlet report relays a Ministry of Commerce communique creating a
+      time-bounded automatic stocking regime for bottled water ahead of summer
+      2027.
+    falsifiable_by: >-
+      The primary Ministry of Commerce communique or a JORT notice contradicting
+      the dates or scope of the authorisation.
+    sources:
+      - am-bottled-water-summer-2027-2026-12-24
+
+notes:
+  - topic: london-pupils-met-police-permalink-resolved
+    summary: "Direct official Metropolitan Police permalink verified HTTP 200 (met-police-london-pupils-charge-2026-12-21: https://news.met.police.uk/news/man-charged-with-immigration-offence-after-investigation-into-missing-children-516410). Resolves the primary UK police URL requirement for held 2026-12-23 event ev-tunisia-pupils-london-chaperone-charged-2026-12-22."
+  - topic: arp-water-bills-seventh-bill-resolved
+    summary: "Resolved the seventh-bill question from 2026-12-23: the 7 adopted water-loan bills are 64, 65, 67, 68, 69, 70 and 71/2026 (213.5M EUR / ~726 MDT). Bill 66/2026 is not a water bill; it is the STEG/EBRD ELMED II Grombalia-Kondar guarantee agreement (referred to plenary alongside bill 74/2026). Corroborating outlets seen in search but not fetched directly (arp.tn, mosaiquefm.net, rtci.tn, espacemanager.com, universnews.tn, businessnews.com.tn) are omitted from sources until their exact permalinks are archived."
+  - topic: cmf-esg-carbon-report-permalink-status
+    summary: "Verified HTTP 200 official CMF PDF on ESG/MACF disclosures (cmf-esg-macf-pdf-2026, earlier 2026 guidance). No direct December 2026 cmf.tn or entreprises-magazine.com permalink for the FY 2025 carbon report was resolved; held event ev-cmf-esg-carbon-report-2026-12-23 stays held."
+  - topic: eu-iaa-coreper-auto-parts
+    summary: "No new binding EU/Coreper adoption confirmed. Commission proposed the Industrial Accelerator Act (COM(2026)100) on 2026-03-04; EU press indicates Coreper talks on automotive component rules and third-country exemptions remain stalled/postponed. African Manager 2026-12-24 reflects TAA/UTICA concern (linked to european-union, utica). Note only until a formal Council/Coreper text is published."
+  - topic: tunisia-armenia-economic-talks
+    summary: "On 23 December 2026, Samir Abid (samir-abid) met Armenian Deputy FM Ani Avetisyan in Tunis and agreed to designate two points of contact to follow up on economic/trade cooperation. No binding agreement signed; routine diplomatic note."
+  - topic: sousse-afi-industrial-zones
+    summary: "African Manager 2026-12-24 reports AFI PDG Kais Mejri reviewed five planned/ongoing industrial zone projects in Sousse governorate. Progress review, not a new decree or inauguration; AFI and Kais Mejri have no canonical IDs."
+  - topic: kapitalis-tunis-german-university-retrospective
+    summary: "Kapitalis 2026-12-24 opinion/retrospective revisiting competing accusations over the stalled Tunis German University project involving slim-khalbous. Not a new dated event."
+  - topic: rne-storage-patente-and-digital-app
+    summary: "At the 24 December 2026 Ministry of Commerce information day, RNE registers director Kaisser Tlili reiterated recording storage activity/location under the business tax ID (patente), and Competition DG Houssemeddine Touiti reported 1,000+ warehouses connected to the declarative digital storage app. Operational updates, not new legal acts."
+  - topic: samir-abid-storage-speeches
+    summary: "Two 24 December 2026 African Manager articles cover Commerce Minister Samir Abid's opening remarks at the storage-system information day. General policy messaging; no new binding measure beyond the olive oil storage premium and bottled-water stocking communique."
+  - topic: insspa-food-safety-tally
+    summary: "INSSPA reported seizing/destroying 1,574.2 tonnes of unsafe/expired food products (1 Jan to 30 Nov 2026) across 47,000+ controls and 7,726 lab analyses. Statistical roundup, not a single policy event."
+  - topic: sfax-hydraulic-groupings
+    summary: "Sfax Regional Council working session calling for stronger financial/administrative audits and progressive integration of struggling hydraulic groupings into sonede. Regional administrative meeting; note only."
+  - topic: official-portal-gap-scan-2026-12-24
+    summary: "As of 2026-12-24T14:02Z: index.jort.tn/api/index and /recent return HTTP 200 (22,864 PDFs). No journal-officiel issue after 121 (22 Dec 2026); issue 122 is normally Friday 25 Dec 2026. pist.tn returns 404 (SSL hostname mismatch unless -k) for Jo1222026.pdf (FR/AR) and Jo1212026.pdf (AR). annonces-legales issue 157 (FR/AR) uploaded 2026-12-23T15:20Z on lake.jort.tn. iort.tn and www.arp.tn return HTTP 200. www.carthage.tn failed SSL verification. avocat.org.tn unreachable (Errno 101)."

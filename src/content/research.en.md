@@ -1,14 +1,16 @@
 ---
-translated_by: model-reviewed
+translated_by: human
 ---
 
 {#program}
 
 DT Research is a program of open, pre-registered studies about Tunisia and the people who live in it. Each study publishes its questionnaire, its method, its data and its analysis, and states the limits of its sample on the same page as its results. Nothing here is a poll claiming to speak for the country. It is a record of what the people who took part said, in a form anyone can check.
 
-The Police Satisfaction Index asks, every month, how people experience the police: whether they trust them, whether they feel watched and unfree around them, and what happened when they met them. It is published as a monthly series, so a change shows as a change.
+The Police Satisfaction Index asks monthly how people experience the police (trust, feeling watched, and encounters), published as a monthly series.
 
-Another study asks what democracy means to Tunisians. If a country is going to be built, the words used to describe what we want should be examined first. Tunisians argue about democracy constantly, but the word does not carry one meaning: for some it is elections, for others courts that can check power, a press that can publish, schools and clinics that work, or order and a leader who gets things done. A survey that reports support for democracy has measured agreement on a word, not on a programme. This program exists to make that difference visible.
+Citizen Budget 2027 (fielding now) lets respondents allocate Tunisia's enacted 2027 budget against Finance Law 2027 under a frozen pre-registered instrument.
+
+A third study (in design) asks what Tunisians mean by democracy: elections, courts, a free press, public services, or order. Measuring support for a word without asking what it means hides that disagreement.
 
 ## Why this study {#why}
 
