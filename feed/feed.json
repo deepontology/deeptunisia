@@ -3,6 +3,86 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:a93251cd82e0b111",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Ariana | Campagne de contrôle sanitaire dans les pâtisseries",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/ariana-campagne-de-controle-sanitaire-dans-les-patisseries/",
+      "published": "2026-12-24T23:11:23Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:a6f5eeb398a2fe0f",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Trafic de drogue au centre-ville de Tunis | Une vidéo mène à l’arrestation d’un suspect",
+      "link": "https://kapitalis.com/tunisie/2026/12/24/trafic-de-drogue-au-centre-ville-de-tunis-une-video-mene-a-larrestation-dun-suspect/",
+      "published": "2026-12-24T22:21:14Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:ea3496b1fdb0bd0c",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Un timbre scelle la fraternité tuniso-palestinienne",
+      "link": "https://kapitalis.com/tunisie/2026/12/24/de-kairouan-a-jerusalem-un-timbre-scelle-la-fraternite-tuniso-palestinienne/",
+      "published": "2026-12-24T20:57:16Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:dc893dafd41e2068",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "«Harmonie d’Hiver» résonne au Théâtre des jeunes créateurs ce samedi",
+      "link": "https://kapitalis.com/tunisie/2026/12/24/harmonie-dhiver-resonne-au-theatre-des-jeunes-createurs-ce-samedi/",
+      "published": "2026-12-24T20:32:06Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:5bd388bc2ee7a70c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Investir en Tunisie en 2027 : ce que dit la Loi de finances, et ce que le marché va exiger",
+      "link": "https://africanmanager.com/investir-en-tunisie-en-2027-ce-que-dit-la-loi-de-finances-et-ce-que-le-marche-va-exiger/",
+      "published": "2026-12-24T19:50:29Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:f8ce61636b398b14",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "3 transactions de blocs à 11,9 MDT",
+      "link": "https://africanmanager.com/3-transactions-de-blocs-a-119-mdt/",
+      "published": "2026-12-24T19:43:14Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:f1169acad7b58028",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "M. Ammar préside la commission d’enquête ONU sur la Syrie",
+      "link": "https://africanmanager.com/monia-ammar-une-magistrate-tunisienne-a-la-tete-de-la-commission-denquete-de-lonu-sur-la-syrie/",
+      "published": "2026-12-24T19:10:21Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:cefc4a4cae400c84",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Italcar organise la 4ème édition du Fleet Meeting annuel à Sousse",
+      "link": "https://africanmanager.com/italcar-organise-la-quatrieme-edition-de-lannual-fleet-meeting-a-sousse/",
+      "published": "2026-12-24T19:08:08Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:african-manager:2dc970f74374e108",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11917,86 +11997,6 @@
       "published": "2026-12-03T08:10:09Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:19d217d8f225da42",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunisie-France : renforcement du partenariat dans le secteur de la santé",
-      "link": "https://africanmanager.com/tunisie-france-renforcement-du-partenariat-dans-le-secteur-de-la-sante/",
-      "published": "2026-12-03T08:08:01Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:e533641706bda5e1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Exonération de la TC sur les marbres locaux jusqu’à fin 2031",
-      "link": "https://africanmanager.com/marbre-exoneration-de-la-taxe-a-la-consommation-sur-les-produits-locaux-jusquau-31-decembre-2031/",
-      "published": "2026-12-03T08:07:51Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:5cc9f5a6de46761e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les Marocains en tête des acquisitions de la nationalité belge",
-      "link": "https://africanmanager.com/les-marocains-en-tete-des-acquisitions-de-la-nationalite-belge/",
-      "published": "2026-12-03T08:05:51Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:77bd8795688583a7",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Un don chinois de 92 millions DT pour la reconstruction du stade d’El Menzah",
-      "link": "https://africanmanager.com/un-don-chinois-de-92-millions-dt-pour-la-reconstruction-du-stade-del-menzah/",
-      "published": "2026-12-03T08:05:34Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:438b638fdf742fd1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Ben Arous: Des projets de logements en attente de livraison",
-      "link": "https://africanmanager.com/ben-arous-des-projets-de-logements-en-attente-de-livraison/",
-      "published": "2026-12-03T08:03:35Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:1bcdafdcde17413b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Commission des finances et ministère en désaccord",
-      "link": "https://africanmanager.com/aucun-accord-entre-la-commission-des-finances-et-le-ministere-sur-les-articles-additionnels/",
-      "published": "2026-12-03T08:03:11Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:fd8adb11aa918085",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Abid : Il est important de préserver le pouvoir d’achat des citoyens",
-      "link": "https://africanmanager.com/abid-il-est-important-de-preserver-le-pouvoir-dachat-des-citoyens/",
-      "published": "2026-12-03T08:01:48Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:4703e57213aa0870",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Projet de centrale solaire de 100 MW à 315 MDT à Tataouine",
-      "link": "https://africanmanager.com/tataouine-un-projet-de-centrale-solaire-de-100-mw-mobilise-315-millions-dt/",
-      "published": "2026-12-03T08:00:41Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
