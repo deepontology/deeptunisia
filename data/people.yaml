@@ -36799,3 +36799,27 @@
     - lapresse-chaabane-limam-verdict-2026-10-11
     - babnet-chaabane-limam-verdict-2026-10-10
     - lecourrier-chaabane-profile-2025-10-17
+- id: monia-ammar
+  name_en: Monia Ammar
+  name_fr: Monia Ammar
+  name_ar: منية عمار
+  aliases:
+    - Mounia Ammar
+    - منية عمّار
+  layers:
+    - judicial
+  tagline: Tunisian judge and international human rights and humanitarian law expert; chair of the UN Independent International Commission of Inquiry on the Syrian Arab Republic since 24 December 2026
+  summary: "Monia Ammar is a Tunisian judge and international expert in international human rights law and international humanitarian law. On 24 December 2026 the President of the United Nations Human Rights Council, Ambassador Sidharto R. Suryodipuro (Indonesia), appointed her Chairperson of the Independent International Commission of Inquiry on the Syrian Arab Republic, succeeding Brazilian Paulo Sergio Pinheiro, who chaired the Commission from its creation in 2011 until he stepped down in June 2026; Colombian jurist Diego Rodriguez-Pinzon was appointed a new member. Ammar had served as a member of the Commission since 15 December 2025 alongside Fionnuala Ni Aolain (Ireland). OHCHR describes her as having a career spanning nearly four decades in the judicial and legal fields: she previously served as a senior judge at the Court of Cassation in Tunisia and was Regional International Humanitarian Law Coordinator for the Middle East and North Africa at the International Committee of the
+    Red Cross in Cairo from 2014 to 2016. In 2007 she was elected chair of the Arab Independent Experts Commission within the League of Arab States, and in 2010 she headed the Arab Women IHL Committee of the Arab Women Organization. In 2019 she founded the Arab Center for International Law in Tunisia, dedicated to legal research, training and advocacy in human rights and humanitarian law. No birth date, age or place of birth is given in the sources read. No canonical person record existed for her; the graph also has no records for Diego Rodriguez-Pinzon, Fionnuala Ni Aolain or Paulo Sergio Pinheiro."
+  confidence: B
+  verification: needs-primary-source
+  attributed_to: OHCHR press release of 24 December 2026 for the appointment, prior membership and career summary; La Presse de Tunisie (24 December 2026), Business News (24 December 2026), Nessma TV (24 December 2026), SANA (24 December 2026) and African Manager (24 December 2026) for corroborating biographical detail and Arabic and French spellings.
+  reasoning: The identity, appointment and career facts are consistent across the official OHCHR release and five outlets in English, French and Arabic, including the Arabic spelling منية عمار. The record is graded B, not A, because no birth date, identity document or independent biographical register was retrieved; the career details all originate in the OHCHR release. The OHCHR page itself returned HTTP 403 to direct automated fetch on 2026-12-25 (Cloudflare challenge), though its full text was verified through the search index and full-text syndication. A human should merge this person with the appointment event ev-monia-ammar-un-syria-inquiry-chair-2026-12-24 and archive the OHCHR release.
+  falsifiable_by: An official CV, civil registry or biographical register giving a birth date, age, place of birth or different career facts would correct the person record. Evidence that the person named in the OHCHR release and the persons named by the outlets are different individuals, or a correction of the appointment, would change the identification or the event. A later UN notice naming a different chair would correct the tagline.
+  sources:
+    - ohchr-ammar-syria-chair-2026-12-24
+    - lapresse-ammar-syria-chair-2026-12-24
+    - businessnews-ammar-syria-chair-2026-12-24
+    - nessma-ammar-syria-chair-2026-12-24
+    - sana-ammar-syria-chair-2026-12-24
+    - am-ammar-syria-chair-2026-12-24

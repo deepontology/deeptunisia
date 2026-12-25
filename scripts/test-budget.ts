@@ -44,14 +44,18 @@ const MB = 1024 * 1024;
  * Raised again 2026-12-22 for the 22 December sweep: 36 sources and 3 events
  * took the static tree to 43.1 MB. Cap raised to 44 MB on purpose, in the
  * same change.
+ * Raised again 2026-12-25 for the 25 December sweep: 51 sources, 10 events
+ * and 1 person took the published dataset past 18 MB and the search index
+ * past 1.05 MB. Caps raised to 19 MB and 1.15 MB on purpose, in the same
+ * change.
  */
 const CAPS = {
-	'dataset (published)': 18,
+	'dataset (published)': 19,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 1.15,
 	'record text (fetched)': 2.4,
 	'dataset (generated)': 13,
-	'search index': 1.05,
+	'search index': 1.15,
 	'static tree': 44
 };
 
