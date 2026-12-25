@@ -17,6 +17,7 @@
 	import Tooltip from '$lib/ui/Tooltip.svelte';
 	import ConnectionCard from './ConnectionCard.svelte';
 	import NetworkMatrix from './network/NetworkMatrix.svelte';
+	import NetworkClusters from './network/NetworkClusters.svelte';
 	import { compact } from '$lib/design/media.svelte';
 	import { Camera } from '$lib/viz/camera.svelte';
 	import { navigable } from '$lib/viz/gestures';
@@ -128,11 +129,11 @@
 	 * which shows the whole picture at once; a wide screen opens on the map.
 	 * Any can be chosen, and the choice travels in the URL.
 	 */
-	type View = 'map' | 'dots' | 'matrix';
-	const VIEWS: View[] = ['map', 'dots', 'matrix'];
+	type View = 'map' | 'dots' | 'clusters' | 'matrix';
+	const VIEWS: View[] = ['clusters', 'map', 'dots', 'matrix'];
 	let view = $state<View>('map');
 	/** Map and dots share a canvas, a camera and every interaction. */
-	const canvasView = $derived(view !== 'matrix');
+	const canvasView = $derived(view === 'map' || view === 'dots');
 	/**
 	 * The stage renders once the client has chosen the view. The page is
 	 * prerendered at desktop width, so choosing during render would hand a
@@ -153,7 +154,7 @@
 		if (v === view) return;
 		// Keep the reader's place when trading map for dots: the same point of
 		// the world under the centre of the screen, at the same zoom.
-		if (v !== 'matrix' && view !== 'matrix' && cam.vw > 2) {
+		if (canvasView && (v === 'map' || v === 'dots') && cam.vw > 2) {
 			const c = cam.screenToWorld(cam.vw / 2, cam.vh / 2);
 			keepAt = { x: c.x / Math.max(1, worldH()), y: c.y / Math.max(1, worldH()), fx: c.x };
 		}
@@ -690,11 +691,25 @@
 		dismiss: () => closePinned()
 	};
 
+	let stageEl = $state<HTMLDivElement | null>(null);
+	let pinnedAnchor = $state<{ x: number; y: number } | null>(null);
 	const CARD_W = 320;
 	const CARD_H = 300;
 	const cardAt = $derived.by(() => {
 		if (!pinned) return null;
-		if (view === 'matrix') return { x: Math.max(8, cam.vw - CARD_W - 16), y: 16 };
+		if (view === 'matrix') return { x: Math.max(8, (browser ? window.innerWidth : 1024) - CARD_W - 24), y: 76 };
+		if (view === 'clusters') {
+			const sw = stageEl?.clientWidth || (browser ? window.innerWidth : 1024);
+			const sh = stageEl?.clientHeight || (browser ? window.innerHeight : 768);
+			const ax = pinnedAnchor?.x ?? sw / 2;
+			const ay = pinnedAnchor?.y ?? sh / 2;
+			const estH = Math.min(440, Math.max(240, sh - 24));
+			// Prefer right of the clicked tie/button; flip left when near the right depth rail.
+			const rightSpace = sw - 128 - (ax + 26);
+			const x = rightSpace >= CARD_W ? ax + 26 : Math.max(12, Math.min(ax - CARD_W - 26, sw - CARD_W - 12));
+			const y = Math.max(12, Math.min(ay - 160, sh - estH - 12));
+			return { x, y };
+		}
 		const m = tiePaths.get(pinned.id)?.mid ?? { x: pinned.a.xr, y: pinned.a.y };
 		const s = cam.worldToScreen(m.x, m.y);
 		return {
@@ -707,11 +722,12 @@
 	const cardEdge = $derived(pinned ? { ...pinned, active: true } : null);
 
 	/** A tie opened from anywhere: a bundle of party ties opens its party; everything else its card. */
-	function openTie(e: Tie, fly = false) {
+	function openTie(e: Tie, fly = false, anchor?: { x: number; y: number }) {
 		if (e.bundle) {
 			app.selected = e.rel.to;
 			return;
 		}
+		pinnedAnchor = anchor ?? null;
 		pinnedId = e.id;
 		if (fly) {
 			const m = tiePaths.get(e.id)?.mid;
@@ -1041,7 +1057,7 @@
 		<div class="tb-row">
 			<span class="eyebrow">{t('nav.network')}</span>
 			<AboutView hint={t('network.hint')} />
-			{#if canvasView}
+			{#if canvasView || view === 'clusters'}
 				<details class="legend" data-no-pan open={legendOpen} ontoggle={onLegendToggle}>
 					<summary aria-label={t('network.legend')}>
 						<svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"
@@ -1051,7 +1067,18 @@
 					</summary>
 					<div class="legend-pop">
 						<div class="lsec">{t('network.legend.reading')}</div>
-						{#if dots}
+						{#if view === 'clusters'}
+							<div class="lgrid">
+								<span class="lrow"><i class="lg-ring"></i>{t('network.legend.clusters.macro')}</span>
+								<span class="lrow"><i class="lg-box"></i>{t('network.legend.clusters.card')}</span>
+								<span class="lrow"><i class="lg-dot hollow"></i>{t('network.legend.outside')}</span>
+								<span class="lrow"><i class="lg-ring"></i>{t('network.legend.dots.ring')}</span>
+								<span class="lrow">
+									<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="var(--bridge)" stroke-width="1.6" stroke-dasharray="5 3" /></svg>
+									{t('network.legend.clusters.bundle')}
+								</span>
+							</div>
+						{:else if dots}
 							<div class="lgrid">
 								<span class="lrow"><i class="lg-sq"></i>{t('network.legend.box')}</span>
 								<span class="lrow"><i class="lg-dot"></i>{t('network.legend.dots.person')}</span>
@@ -1111,6 +1138,7 @@
 		<div class="tb-row controls">
 			<Segmented
 				options={[
+					{ value: 'clusters', label: t('network.view.clusters'), title: t('network.view.clusters.hint') },
 					{ value: 'map', label: t('network.view.map'), title: t('network.view.map.hint') },
 					{ value: 'dots', label: t('network.view.dots'), title: t('network.view.dots.hint') },
 					{ value: 'matrix', label: t('network.view.matrix'), title: t('network.view.matrix.hint') }
@@ -1149,9 +1177,11 @@
 		</div>
 	</div>
 
-	<div class="stage">
+	<div class="stage" bind:this={stageEl}>
 		{#if !ready}
 			<!-- Prerendered and pre-hydration: the stage waits for the client to choose. -->
+		{:else if view === 'clusters'}
+			<NetworkClusters {scene} {rtl} onpicktie={(e, anchor) => openTie(e, false, anchor)} />
 		{:else if view === 'matrix'}
 			<NetworkMatrix
 				{scene}
@@ -1952,6 +1982,8 @@
 		}
 		.controls {
 			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: var(--s-2) var(--s-4);
 		}
 		.stats {
 			gap: var(--s-4);
@@ -2929,6 +2961,8 @@
 		z-index: 7;
 		width: 320px;
 		max-width: calc(100% - 16px);
+		max-height: calc(100% - 24px);
+		overflow-y: auto;
 	}
 	.sheet-handle {
 		display: none;
