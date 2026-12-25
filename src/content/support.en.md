@@ -10,7 +10,7 @@ The state's formal attempt at collective memory was sealed. A public archive onl
 
 DeepTunisia belongs to no political party, no ministry, no commercial media group, and no donor editorial line. The dataset lives in plain-text YAML under version control, the full graph exports cleanly as JSON and CSV on [/data](/data), and every change leaves an attributable diff on [/corrections](/corrections).
 
-There is no central user database to seize, no account table to subpoena, and no paywall standing between a reader and a source. Every asset—including the fonts and maps—is served locally from the site itself with zero third-party requests.
+There is no central account table or email/password database to seize, and no paywall standing between a reader and a source. Every asset (including the fonts and maps) is served locally from the site itself with zero third-party asset requests.
 
 ## Where support actually goes {#priorities}
 
@@ -30,11 +30,11 @@ An automated AI prose layer that invents answers on top of the graph is delibera
 
 ## Agora and twelve-word identity {#agora}
 
-DeepTunisia's discussion layer—[/agora](/agora)—is built and not yet open. Its design rests on one structural rule: conversation attaches directly to the record, and the record stays on screen beside the debate.
+DeepTunisia's discussion layer ([/agora](/agora)) is open in beta. Its design rests on one structural rule: conversation attaches directly to the record, and the record stays on screen beside the debate.
 
 To avoid forcing citizens to choose between speaking and protecting their privacy, Agora uses no emails, passwords, or persistent accounts. Identity is a client-side cryptographic keypair derived locally from twelve randomly generated BIP-39 words—never transmitted to a server and never recoverable by the operator.
 
-The design specification also describes a rolling posting budget (where cited replies cost less than uncited assertions) and a ten-minute pre-publication hold window. **Both rules are specified in design and are not yet wired into the live runtime**; wiring awaits legal review and public launch.
+The design specification also describes a rolling posting budget (where cited replies cost less than uncited assertions) and a ten-minute pre-publication hold window. **Both rules are specified in design and are not yet wired into the live runtime**; wiring awaits legal review.
 
 ## Governance and contact {#contact}
 

@@ -36,12 +36,19 @@
 
 	interface Props {
 		children: Snippet;
+		/** Total column count so windowed columns sit on their exact grid tracks. */
+		columnCount?: number;
 	}
 
-	let { children }: Props = $props();
+	let { children, columnCount = 0 }: Props = $props();
 </script>
 
-<div class="cv-strip-track">
+<div
+	class="cv-strip-track"
+	style:grid-template-columns={columnCount > 0
+		? `var(--cv-spine-w) repeat(${columnCount}, max(var(--cv-col-min), (100% - var(--cv-spine-w)) / 3))`
+		: undefined}
+>
 	{@render children()}
 </div>
 

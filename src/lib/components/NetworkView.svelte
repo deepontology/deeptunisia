@@ -33,12 +33,13 @@
 		meetsBasis,
 		possiblyActive,
 		personById,
+		roleById,
 		type Basis,
 		type Layer,
 		type Position
 	} from '$lib/model';
 	import { REL_TYPE_COLOR } from '$lib/viz/groups';
-	import { tradeIn, debtIn } from '$lib/world/countries';
+	import type * as WorldCountries from '$lib/world/countries';
 	import { moneyM } from '$lib/world/format';
 	import { sceneAt, laneFrames, nameWidth, GEO, WIDEN_MAX, ELSEWHERE, type FlowTie, type Tie, type Unit } from '$lib/network/scene';
 	import { routeTies } from '$lib/network/route';
@@ -175,16 +176,30 @@
 	 * than becoming an invented box here. Ids are namespaced `flow-` and never
 	 * enter data/relationships.yaml.
 	 */
+	let worldMod = $state<typeof WorldCountries | null>(null);
+	$effect(() => {
+		if (!browser || worldMod) return;
+		let live = true;
+		import('$lib/world/countries').then((m) => {
+			if (live) worldMod = m;
+		});
+		return () => {
+			live = false;
+		};
+	});
+
+	const byIso = new Map(
+		ds.institutions
+			.map((i) => [(i as unknown as { iso2?: string }).iso2, i] as const)
+			.filter(([iso]) => Boolean(iso))
+	);
+
 	/** The year on the clock: flows are yearly, so they rebuild only when it changes. */
 	const year = $derived(new Date(app.t).getUTCFullYear());
 	const flows = $derived.by((): FlowTie[] => {
-		const byIso = new Map(
-			ds.institutions
-				.map((i) => [(i as unknown as { iso2?: string }).iso2, i] as const)
-				.filter(([iso]) => Boolean(iso))
-		);
+		if (!worldMod) return [];
 		const out: FlowTie[] = [];
-		for (const f of tradeIn(year).slice(0, 20)) {
+		for (const f of worldMod.tradeIn(year).slice(0, 20)) {
 			const target = byIso.get(f.iso2);
 			if (!target) continue;
 			out.push({
@@ -196,7 +211,7 @@
 				value: f.total
 			});
 		}
-		for (const f of debtIn(year).slice(0, 20)) {
+		for (const f of worldMod.debtIn(year).slice(0, 20)) {
 			const target = f.institutionId ? institutionById.get(f.institutionId) : byIso.get(f.iso2);
 			if (!target || f.stock === null) continue;
 			out.push({
@@ -491,10 +506,7 @@
 	}
 
 	function postTitle(p: Position): string {
-		const x = p as Position & { roleTitleFr?: string; roleTitleAr?: string };
-		if (app.locale === 'ar' && x.roleTitleAr) return x.roleTitleAr;
-		if (app.locale === 'fr' && x.roleTitleFr) return x.roleTitleFr;
-		return p.roleTitle;
+		return nameOf(roleById.get(p.role)) || p.roleTitle;
 	}
 
 	/** What the hovered entity is doing on the map right now. */
@@ -726,6 +738,9 @@
 	$effect(() => {
 		if (deepLinked) return;
 		const params = page.url.searchParams;
+		const flowParam = params.get('flow');
+		// Wait for the lazy world chunk before deciding a trade/debt flow is absent.
+		if (flowParam && (flowParam.startsWith('trade:') || flowParam.startsWith('debt:')) && !worldMod) return;
 		untrack(() => {
 			deepLinked = true;
 			const agreement = params.get('agreement');

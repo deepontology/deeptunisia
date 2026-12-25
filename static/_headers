@@ -68,6 +68,10 @@
 /_app/immutable/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Workers Assets reads static assets from Workers KV with a one-year edge cache,
+# but fills CF-Cache-Status by timing that read: HIT only when it finishes in
+# 100 ms or less. An 18 MB file reads MISS either way, so /dataset.json's MISS
+# is the header's heuristic, not a missing cache entry. Keep the hour and CORS.
 /dataset.json
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
@@ -85,6 +89,33 @@
 # a reader who is offline beyond what the browser's own HTTP cache still holds.
 /prose-en.json
   Cache-Control: public, max-age=3600
+
+/prose-fr.json
+  Cache-Control: public, max-age=3600
+
+/prose-ar.json
+  Cache-Control: public, max-age=3600
+
+/search-index.json
+  Cache-Control: public, max-age=3600
+
+/timelines.json
+  Cache-Control: public, max-age=3600
+
+/sensitivity.json
+  Cache-Control: public, max-age=3600
+
+/tn-adm.geojson
+  Cache-Control: public, max-age=86400
+
+/world-topo.json
+  Cache-Control: public, max-age=86400
+
+/med-50m.json
+  Cache-Control: public, max-age=86400
+
+/research/media/*
+  Cache-Control: public, max-age=86400
 
 # The published exports are meant to be taken and reused — that is the whole
 # claim of /data — so these carry CORS deliberately. Nothing else does.

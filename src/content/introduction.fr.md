@@ -17,7 +17,7 @@ Certains liens reposent sur un décret officiel. D’autres sur un article de pr
 En dessous tourne **DeepEpisteme**, un moteur que nous avons construit et qui refuse de publier une affirmation sans sa preuve. C’est la partie du projet à laquelle nous tenons le plus.
 
 {#one-b}
-Autour de la carte se trouvent les parties que les gens utilisent : l’**atlas** lui-même, la **recherche** ouverte comme l’Indice de satisfaction envers la police, les **enquêtes** au long cours, et **Agora**, un espace de discussion sous pseudonyme qui ouvre bientôt.
+Autour de la carte se trouvent les parties que les gens utilisent : l’**atlas** lui-même, la **recherche** ouverte comme l’Indice de satisfaction envers la police et le Budget citoyen 2027, les **enquêtes** au long cours, et **Agora**, un espace de discussion sous pseudonyme ouvert en bêta.
 
 Tout est ouvert. Le code est sous licence MIT, les données sous CC BY 4.0, et chaque modification du registre est publique et datée.
 
@@ -117,7 +117,7 @@ Chaque affirmation du registre, qu’il s’agisse d’une personne occupant une
 
 {#fields}
 - **Sources** d’où elle vient, classée du niveau 1, un journal officiel, au niveau 5, une piste
-- **Type** documentée, rapportée, inférée ou non étayée
+- **Type (basis)** documentée, rapportée, inférée ou non étayée
 - **Solidité** la force de la preuve, notée de A à D
 - **Vérification** si une personne a ouvert la source ; non signalé signifie que personne ne l'a fait
 - **Portée par** qui porte l’affirmation, si elle est fragile
@@ -153,7 +153,7 @@ Les mêmes données produisent toujours le même registre, octet pour octet. Cha
 
 ### Il est portable {#portable}
 
-Tout ce qui est propre à la Tunisie tient dans un seul fichier de réglages. Un pays fictif de test, la Ruritanie, passe par les mêmes vérifications pour le démontrer. Le moteur est en cours d’extraction vers son propre dépôt.
+Tout ce qui est propre à la Tunisie tient dans un seul fichier de réglages. Un pays fictif de test, la Ruritanie, et un registre de l’industrie de l’IA (DeepSlop) passent par les mêmes vérifications pour le démontrer. Le moteur est désormais publié dans son propre dépôt (`deepontology/deepepisteme`) et sur npm.
 
 ## {years} ans de pouvoir, *sur une seule carte.* {#atlas-title}
 
@@ -224,6 +224,7 @@ Chaque vague reprend les questions figées, si bien que l’évolution dans le t
 
 {#studies}
 - **Indice de satisfaction envers la police** Comment les gens vivent avec la police, chaque mois
+- **Budget citoyen 2027** Répartissez le budget voté 2027 de l’État tunisien sur un même tableau face à la loi de finances 2027
 - **Fiabilité de la notation** Des personnes indépendantes notent-elles la même preuve de la même façon selon nos règles ?
 - **Ce que veut dire la démocratie** Quelles composantes de la démocratie les gens jugent essentielles, et à quel point chacune est présente en Tunisie aujourd’hui
 - **Récits sur la police** Une seconde porte vers l’indice : quelques questions structurées, puis un récit personnel
@@ -238,7 +239,7 @@ Chaque vague reprend les questions figées, si bien que l’évolution dans le t
 ## Une place publique qui *ne peut pas réécrire le registre.* {#agora-title}
 
 {#agora-lead}
-Agora est l’endroit où les lecteurs discutent de n’importe quelle personne, fonction ou affirmation, signalent des erreurs et proposent des modifications. Elle est construite, testée, et maintenue fermée en production par un interrupteur côté serveur jusqu’à son ouverture en bêta publique.
+Agora est l’endroit où les lecteurs discutent de n’importe quelle personne, fonction ou affirmation, signalent des erreurs et proposent des modifications. Elle est ouverte en bêta publique sous un mode contrôlé côté serveur (`COMMUNITY_MODE=beta`) ; le budget de publication glissant et le délai de retenue de dix minutes restent spécifiés sur le papier et ne sont pas encore câblés.
 
 {#agora-ends}
 - **Agora** discuter, signaler, proposer
@@ -265,9 +266,9 @@ Agora est l’endroit où les lecteurs discutent de n’importe quelle personne,
 - Le pire qu’une attaque de robots parfaite puisse faire est donc de réordonner une page de discussion. Le registre lui-même reste hors d’atteinte.
 - Cette protection vient de la conception des règles de preuve, pas d’un contrôle d’identité, qui en Tunisie reviendrait à remettre les identités à l’État.
 
-### Pourquoi elle est encore fermée {#closed}
+### Ce qui reste en attente pendant la bêta {#closed}
 
-Ouvrir Agora est une décision délibérée, pas une modification de code. Sa conception de l’identité dépend d’une question juridique : le droit tunisien permet-il à un service de fonctionner sans pouvoir identifier ses utilisateurs ? Nous obtenons une réponse juridique sérieuse avant la première contribution publique, parce que les personnes les plus susceptibles d’utiliser Agora sont celles qui ont le plus à perdre.
+Agora est ouverte en bêta publique pour la discussion signée et les propositions, tandis que le budget de publication glissant et le délai de retenue de dix minutes restent spécifiés mais non câblés en attendant un examen juridique indépendant. Le mode reste contrôlé côté serveur (`COMMUNITY_MODE`) afin que l’opérateur puisse fermer les écritures sans reconstruire l’atlas.
 
 ## Conçu pour un pays où *parler a un prix.* {#priv-title}
 
@@ -336,14 +337,14 @@ Beaucoup de faits sur le pouvoir ne sont jamais écrits dans un seul document. I
 ## Jeune, honnête, *et ouvert à tous.* {#now-title}
 
 {#live-psi}
-L’atlas et les données ouvertes, l’Indice de satisfaction envers la police, l’enquête *Le Siècle Chimique*, et l’article de recherche du moteur, *The Epistemology Is the Compiler*.
+L’atlas et les données ouvertes, l’Indice de satisfaction envers la police, le Budget citoyen 2027, Agora en bêta publique, les enquêtes *La Machine Fiscale* et *Le Siècle Chimique*, DeepEpisteme dans son propre dépôt open source, et l’article de recherche du moteur, *The Epistemology Is the Compiler*.
 
 {#live}
-L’atlas et les données ouvertes, l’enquête *Le Siècle Chimique*, et l’article de recherche du moteur, *The Epistemology Is the Compiler*.
+L’atlas et les données ouvertes, le Budget citoyen 2027, Agora en bêta publique, les enquêtes *La Machine Fiscale* et *Le Siècle Chimique*, DeepEpisteme dans son propre dépôt open source, et l’article de recherche du moteur, *The Epistemology Is the Compiler*.
 
 {#status}
-- Agora en bêta publique. L’étude sur la fiabilité de la notation, qui attend ses évaluateurs.
-- L’étude sur la démocratie, les récits sur la police, un indice de qualité de vie, et le moteur dans son propre dépôt.
+- L’étude sur la fiabilité de la notation, qui attend ses évaluateurs. Le budget de publication et le délai de retenue d’Agora (spécifiés, non câblés).
+- L’étude sur la démocratie, les récits sur la police et un indice de qualité de vie.
 - APM, un moteur d’agir civique. D’autres déploiements au-delà de la Tunisie.
 
 ### Ce n’est pas à nous. C’est à quiconque s’en saisit. {#ours}

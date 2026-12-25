@@ -16,7 +16,7 @@ Cet effet de levier explique l'ampleur du projet : une personne seule ne peut au
 
 L'interface est composée en **OpenMono** — la police monospace open source d'Anomaly basée sur Iosevka — associée à **IBM Plex Sans Arabic** pour l'arabe et à **Inter** à l'intérieur des canevas graphiques denses afin d'éviter la troncature des étiquettes.
 
-Chaque police, fond de carte, icône et fichier de données est **auto-hébergé**. Le site n'effectue aucune requête vers un domaine tiers : aucune police distante, aucun CDN, aucun traceur analytique. L'adresse IP et le parcours de lecture d'un visiteur ne sont jamais communiqués à un tiers.
+Chaque police, fond de carte, icône et fichier de données est **auto-hébergé**. Le site n'effectue aucune requête vers un domaine tiers : aucune police distante, aucun CDN de ressources tiers, aucun traceur analytique. Notre hébergeur (Cloudflare) exécute un contrôle de sécurité qui pose un cookie, divulgué sur [/introduction](/introduction) ; le parcours de lecture d'un visiteur n'est jamais communiqué à un prestataire analytique tiers.
 
 Le système visuel propose trois éditions de presse — Sombre N&B (`Eclipse`), Papier chaud (`Paper`) et Blanc N&B pur (`Daylight`) — en suivant par défaut le thème du système d'exploitation. Dans chaque édition, les teintes des couches institutionnelles et les quatre styles de trait probatoire restent fixes afin que l'habillage ne repeigne jamais la preuve.
 

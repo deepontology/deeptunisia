@@ -153,6 +153,7 @@
 	const TREE_KICKERS = ['intro.node.parent', 'intro.node.engine', 'intro.node.apm', 'intro.node.deploy', 'intro.node.next'];
 	const STAGES = $derived([
 		data.psiOpen ? { cls: 'live', key: 'intro.stage.open' } : { cls: '', key: 'intro.stage.closed' },
+		{ cls: 'live', key: 'intro.stage.open' },
 		{ cls: 'soon', key: 'intro.stage.ready' },
 		{ cls: '', key: 'intro.stage.review' },
 		{ cls: '', key: 'intro.stage.designed' },
@@ -205,6 +206,7 @@
 	<meta property="og:title" content={`DeepTunisia · ${t('intro.meta.title')}`} />
 	<meta property="og:description" content={t('intro.meta.description')} />
 	<meta property="og:url" content={OG_URL} />
+	<link rel="canonical" href={OG_URL} />
 	<meta property="og:image" content={OG_IMAGE} />
 	<meta property="og:image:alt" content={t('intro.og.alt')} />
 	<meta property="og:image:width" content="1200" />
@@ -312,7 +314,7 @@
 						{@render node(tr[5], t('intro.state.live'), 'live-t')}
 						{@render node(tr[6], t('intro.state.live'), 'live-t')}
 						{@render node(tr[7], t('intro.state.live'), 'live-t')}
-						{@render node(tr[8], t('intro.state.soon'), 'soon-t')}
+						{@render node(tr[8], t('intro.state.live'), 'live-t')}
 					</div>
 				</div>
 			{/if}
@@ -466,7 +468,7 @@
 
 		<!-- 06 · agora -->
 		<section id="agora" class="block" use:reveal>
-			<p class="sec-kicker mono"><span class="sec-num">06</span><span class="sec-slash">/</span>{t('intro.sec.agora')} <span class="chip soon">{t('intro.state.soon')}</span></p>
+			<p class="sec-kicker mono"><span class="sec-num">06</span><span class="sec-slash">/</span>{t('intro.sec.agora')} <span class="chip live">{t('intro.state.live')}</span></p>
 			<h2 class="big">{@render inl(head('agora-title'), true)}</h2>
 			{@render ps('agora-lead', 'lead')}
 			{#if list('agora-ends').length === 2}

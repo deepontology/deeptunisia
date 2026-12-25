@@ -257,65 +257,153 @@
    Nico Verbruggen, derived from Newsreader via Readerly, released as web
    fonts at github.com/nicoverbruggen/libron (v0.30). Used by the research
    pages through the .research-type switch in src/lib/design/tokens.css.
-   Latin only: Arabic text falls through to IBM Plex Sans Arabic. */
+   Subsetted into latin and latin-ext; Arabic falls through to IBM Plex Sans Arabic. */
+/* latin-ext */
 @font-face {
   font-family: 'Libron';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(./libron/Libron-Regular.woff2) format('woff2');
+  src: url(./libron/Libron-Regular-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'Libron';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./libron/Libron-Regular-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'Libron';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(./libron/Libron-Italic.woff2) format('woff2');
+  src: url(./libron/Libron-Italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'Libron';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./libron/Libron-Italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'Libron';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(./libron/Libron-Bold.woff2) format('woff2');
+  src: url(./libron/Libron-Bold-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'Libron';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./libron/Libron-Bold-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'Libron';
   font-style: italic;
   font-weight: 700;
   font-display: swap;
-  src: url(./libron/Libron-BoldItalic.woff2) format('woff2');
+  src: url(./libron/Libron-BoldItalic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Libron';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./libron/Libron-BoldItalic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* OpenMono (SIL Open Font License 1.1; ./openmono/OFL.txt). An open-source
-   monospaced typeface by Anomaly (custom Iosevka build). Self-hosted here for
-   zero cross-origin requests across the landing broadsheet, reading pages, and
-   instrument chrome. Arabic falls through to IBM Plex Sans Arabic. */
+   monospaced typeface by Anomaly (custom Iosevka build). Subsetted into latin
+   and latin-ext for zero cross-origin requests and compact wire transfer;
+   Arabic falls through to IBM Plex Sans Arabic. */
+/* latin-ext */
 @font-face {
   font-family: 'OpenMono';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(./openmono/OpenMono-Regular.woff2) format('woff2');
+  src: url(./openmono/OpenMono-Regular-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./openmono/OpenMono-Regular-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'OpenMono';
   font-style: normal;
   font-weight: 500 600;
   font-display: swap;
-  src: url(./openmono/OpenMono-SemiBold.woff2) format('woff2');
+  src: url(./openmono/OpenMono-SemiBold-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url(./openmono/OpenMono-SemiBold-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'OpenMono';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(./openmono/OpenMono-Bold.woff2) format('woff2');
+  src: url(./openmono/OpenMono-Bold-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* latin */
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./openmono/OpenMono-Bold-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
 @font-face {
   font-family: 'OpenMono';
   font-style: normal;
   font-weight: 900;
   font-display: swap;
-  src: url(./openmono/OpenMono-Black.woff2) format('woff2');
+  src: url(./openmono/OpenMono-Black-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(./openmono/OpenMono-Black-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }

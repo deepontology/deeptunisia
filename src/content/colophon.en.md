@@ -16,7 +16,7 @@ That leverage explains the scope: one person cannot otherwise maintain a source-
 
 The interface is set in **OpenMono**—Anomaly's open-source monospaced typeface built on Iosevka—paired with **IBM Plex Sans Arabic** for Arabic script and **Inter** inside dense graph canvases where tight proportional packing prevents label collisions.
 
-Every typeface, map topology, icon, and dataset file is **self-hosted**. The site makes zero cross-origin requests: no remote font hosts, no CDNs, no analytics beacons, and no third-party scripts. A reader's IP address and reading path are never disclosed to an outside provider.
+Every typeface, map topology, icon, and dataset file is **self-hosted**. The site makes zero cross-origin requests: no remote font hosts, no third-party asset CDNs, no analytics beacons, and no third-party scripts. Our host (Cloudflare) runs a security check that sets one cookie, disclosed on [/introduction](/introduction); a reader's reading path is never disclosed to an outside analytics provider.
 
 The visual system runs in three broadsheet editions—Full B&W Dark (`Eclipse`), Warm Newsprint (`Paper`), and Pure B&W Light (`Daylight`)—following the reader's operating system by default. Across every edition, institutional layer hues and the four epistemic stroke styles (solid, dashed, dotted, long-broken) stay fixed so presentation never recolours evidence.
 

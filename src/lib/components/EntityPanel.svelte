@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { loadTimelines, type TimelineItems } from '$lib/timelines';
+	import { timelineFor } from '$lib/timelines';
 	import type { Snippet } from 'svelte';
 	import { app } from '$lib/state.svelte';
 	import { format } from '$lib/i18n';
@@ -36,7 +36,8 @@
 	import CommunityActions from '$lib/ui/CommunityActions.svelte';
 	import ShareMenu from '$lib/ui/ShareMenu.svelte';
 	import { canonicalShareUrl } from '$lib/share';
-	import { tradeIn, debtIn, energyIn, debt } from '$lib/world/countries';
+	import { browser } from '$app/environment';
+	import type * as WorldCountries from '$lib/world/countries';
 
 	let {
 		id,
@@ -100,9 +101,18 @@
 	const openQuestions = $derived(ds.questions.filter((q) => q.relates_to.includes(id)));
 
 	/** Institutions this person served in, for the "bridges" summary. */
-	const institutionsTouched = $derived(
-		(person?.institutionsTouched ?? []).map((i) => institutionById.get(i)).filter(Boolean)
-	);
+	const institutionsTouched = $derived.by(() => {
+		if (!person) return [];
+		const seen = new Set<string>();
+		const out: NonNullable<ReturnType<typeof institutionById.get>>[] = [];
+		for (const p of positionsByHolder.get(person.id) ?? []) {
+			if (!p.institution || seen.has(p.institution)) continue;
+			seen.add(p.institution);
+			const inst = institutionById.get(p.institution);
+			if (inst) out.push(inst);
+		}
+		return out;
+	});
 
 	/** The company record attached to this institution, if it has one. */
 	const company = $derived(institution ? (companyById.get(id) ?? null) : null);
@@ -124,37 +134,41 @@
 		return rel.from === id ? rel.to : rel.from;
 	}
 
-	// Spec §9 — the derived per-entity timeline. Items come from the build
-	// (buildTimeline in build-data.ts), never authored; rendering lives in
-	// EntityTimeline (one axis, undated counted rather than drawn).
-	let timelineIndex = $state<Record<string, TimelineItems>>({});
-	$effect(() => {
-		let live = true;
-		void loadTimelines().then((x) => {
-			if (live) timelineIndex = x;
-		});
-		return () => (live = false);
-	});
-	const timeline = $derived(timelineIndex[id] ?? []);
+	// Spec §9 — the derived per-entity timeline, computed on demand from the
+	// in-memory graph without fetching the 3.2 MB static/timelines.json index.
+	const timeline = $derived(timelineFor(id));
 
 	/**
 	 * Trade, debt and energy figures for a foreign-state institution, so the
 	 * country's card carries the same measurements the globe draws. These are
 	 * statistical measurements, not graded claims — deliberately rendered without
 	 * the basis/confidence apparatus, exactly as the globe and FlowCard do.
+	 *
+	 * The world dataset (~574 KB) is loaded lazily only when a foreign-state
+	 * institution card is actually opened, keeping non-World routes free of it.
 	 */
-	/**
-	 * Latest year with flow data. Trade and debt are real-world measurements,
-	 * not view-state projections — we show the most recent available figures,
-	 * not whatever year the time scrubber is parked on.
-	 */
-	const currentYear = $derived(debt?.years.at(-1) ?? new Date().getUTCFullYear());
+	let worldMod = $state<typeof WorldCountries | null>(null);
 	const iso2 = $derived((institution as { iso2?: string } | undefined)?.iso2 ?? null);
-	const flows = $derived(iso2 ? { iso2, year: currentYear } : null);
-	const tradeRow = $derived(flows ? tradeIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null);
-	const debtRow = $derived(flows ? debtIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null);
+	$effect(() => {
+		if (!browser || !institution || worldMod) return;
+		let live = true;
+		import('$lib/world/countries').then((m) => {
+			if (live) worldMod = m;
+		});
+		return () => {
+			live = false;
+		};
+	});
+	const currentYear = $derived(worldMod?.debt?.years.at(-1) ?? new Date().getUTCFullYear());
+	const flows = $derived(iso2 && worldMod ? { iso2, year: currentYear } : null);
+	const tradeRow = $derived(
+		flows && worldMod ? worldMod.tradeIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+	);
+	const debtRow = $derived(
+		flows && worldMod ? worldMod.debtIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+	);
 	const energyRow = $derived(
-		flows ? energyIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
+		flows && worldMod ? worldMod.energyIn(flows.year).find((r) => r.iso2 === flows.iso2) ?? null : null
 	);
 	const showFlows = $derived(
 		!!flows && (!!tradeRow || !!debtRow || !!energyRow)
@@ -166,10 +180,11 @@
 	 * IDS data, keyed by the graph entity id.
 	 */
 	const instBody = $derived.by(() => {
-		if (!institution) return null;
-		const body = debt?.bodies[institution.id];
+		const d = worldMod?.debt;
+		if (!institution || !d) return null;
+		const body = d.bodies[institution.id];
 		if (!body) return null;
-		const i = debt!.years.indexOf(currentYear);
+		const i = d.years.indexOf(currentYear);
 		if (i < 0) return null;
 		const stock = body.stock[i];
 		const disbursed = body.disbursed[i];

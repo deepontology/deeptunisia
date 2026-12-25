@@ -3,6 +3,12 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
 	plugins: [sveltekit()],
+	json: {
+		// Emit JSON.parse('...') for bundled JSON assets (notably graph.json and
+		// world.json) so V8 parses them with its fast JSON parser instead of
+		// compiling megabytes of JS object literals.
+		stringify: true
+	},
 	server: {
 		fs: { allow: ['..'] },
 		// The agent-tool folders can link back into the main checkout, and a

@@ -410,6 +410,8 @@
 		font-size: var(--t-sm);
 		border-inline-start: 2px solid transparent;
 		transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+		content-visibility: auto;
+		contain-intrinsic-size: auto 56px;
 	}
 	.holders li:hover {
 		background: var(--surface-hover);

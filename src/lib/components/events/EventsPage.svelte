@@ -30,8 +30,11 @@
 	 */
 
 	const view = new EventsView();
+	let mounted = $state(false);
+	let recordsOpen = $state(false);
 
 	onMount(() => {
+		mounted = true;
 		const params = page.url.searchParams;
 		view.face = parseFace(params.get('view'));
 		view.thread = parseThread(params);
@@ -184,18 +187,20 @@
 		<EventsTimeline {view} />
 	{/if}
 
-	<details class="records">
+	<details class="records" bind:open={recordsOpen}>
 		<summary>{t('events.allRecords')} <span class="mono">{ds.events.length}</span></summary>
-		<ul>
-			{#each allRecords as e (e.id)}
-				<li>
-					<a href={`/e/${encodeURIComponent(e.id)}`} data-sveltekit-reload>
-						<span class="mono">{formatDate(e.interval.startEarliest, 'day')}</span>
-						{eventTitle(e)}
-					</a>
-				</li>
-			{/each}
-		</ul>
+		{#if !mounted || recordsOpen}
+			<ul>
+				{#each allRecords as e (e.id)}
+					<li>
+						<a href={`/e/${encodeURIComponent(e.id)}`} data-sveltekit-reload>
+							<span class="mono">{formatDate(e.interval.startEarliest, 'day')}</span>
+							{eventTitle(e)}
+						</a>
+					</li>
+				{/each}
+			</ul>
+		{/if}
 	</details>
 </div>
 

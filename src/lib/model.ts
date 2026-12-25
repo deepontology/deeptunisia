@@ -235,6 +235,10 @@ export function possiblyActive(iv: Interval, t: number): boolean {
 	return time.possiblyActive(iv, t);
 }
 
+export function resolveInterval(start?: string | null, end?: string | null): Interval {
+	return time.resolveInterval(start ?? undefined, end ?? undefined);
+}
+
 /** 0 = not active, 1 = possibly active, 2 = certainly active. */
 export function activity(iv: Interval, t: number): 0 | 1 | 2 {
 	if (certainlyActive(iv, t)) return 2;
@@ -285,8 +289,15 @@ export const BASIS_DESC: Record<Basis, string> = {
 		'A claim that circulates without reliable evidence. Recorded so it can be examined, never presented as evidence.'
 };
 
+const BASIS_RANK: Record<Basis, number> = {
+	documented: 0,
+	reported: 1,
+	inferred: 2,
+	unsubstantiated: 3
+};
+
 export function meetsBasis(b: Basis, floor: Basis): boolean {
-	return BASIS_ORDER.indexOf(b) <= BASIS_ORDER.indexOf(floor);
+	return BASIS_RANK[b] <= BASIS_RANK[floor];
 }
 
 

@@ -994,9 +994,9 @@ claims:
     claim: Translatable strings in dataset prose.
     surfaces:
       - path: landing/index.html
-        locator: '<b>human-translated entries</b> of ([\d,]+) translatable'
+        locator: '<b>human-translated French entries</b> \(0 Arabic\) of ([\d,]+) translatable'
       - path: landing/_strings.en.json
-        locator: '<b>human-translated entries</b> of ([\d,]+) translatable'
+        locator: '<b>human-translated French entries</b> \(0 Arabic\) of ([\d,]+) translatable'
       - path: landing/_strings.fr.json
         locator: 'sur ([\d ]+) chaînes traduisibles'
         format: space

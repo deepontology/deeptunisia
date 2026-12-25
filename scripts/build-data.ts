@@ -2952,8 +2952,8 @@ export interface Person extends ClaimAxes {
 	sources: string[];
 	birthResolved: Interval | null;
 	deathResolved: Interval | null;
-	positionIds: string[];
-	institutionsTouched: string[];
+	positionIds?: string[];
+	institutionsTouched?: string[];
 	layerCount: number;
 	seniorYears: number;
 	erasSpanned: string[];
@@ -3924,9 +3924,11 @@ let datasetHashValue = '';
 	// same way as the French and Arabic: to `prose-en.json`, merged into the records on first use.
 	const overlayEn: Record<string, Record<string, Record<string, unknown>>> = {};
 	for (const c of ENGLISH_PROSE_COLLECTIONS) {
+		const unread: readonly string[] = (UNREAD_IN_BROWSER as Record<string, readonly string[]>)[c] ?? [];
 		graph[c] = (client[c] as Record<string, unknown>[]).map((rec) => {
 			const kept: Record<string, unknown> = {};
 			for (const [k, v] of Object.entries(rec)) {
+				if (unread.includes(k)) continue;
 				if (SPLIT_PROSE.has(k)) ((overlayEn[c] ??= {})[rec.id as string] ??= {})[k] = v;
 				else kept[k] = v;
 			}
@@ -4283,10 +4285,17 @@ if (!FIXTURE_MODE) {
 		'/media/bot-farm/article',
 		'/media/chemical-century',
 		'/media/chemical-century/article',
+		'/media/the-fiscal-machine',
 		'/research/citizen-budget',
 		'/research/police',
 		'/research/police/participate',
-		'/research/democracy'
+		'/research/democracy',
+		/* Papers and policy reports, served as PDFs from static/. */
+		'/deeptunisia-release-paper-v1.0.0.pdf',
+		'/deeptunisia-release-paper-v1.0.pdf',
+		'/media/the-fiscal-machine/PAPER_EN.pdf',
+		'/media/the-fiscal-machine/PAPER_FR.pdf',
+		'/media/the-fiscal-machine/PAPER_AR.pdf'
 	];
 	// The day the data last changed, not the day the build ran: the sitemap then
 	// moves only when the dataset does, so a rebuild cannot dirty it.

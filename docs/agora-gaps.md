@@ -70,10 +70,10 @@ No public surface may claim production validates a graph id — the gap is speci
 
 Two surfaces disagreed:
 
-* `docs/authenticity.md` Depth 5: petitions at bare headcount are **not deliverable** in 2026 — the whole claim is the count, a count of unverified pseudonyms is a number an adversary can set, and the first credible accusation of inflation destroys the atlas with it. Design frames 1 (publish arguments, not counts) or 2 (named signatures are the strong ones); schema reserves room for a `nullifier` column for 2027 if Tunisia's biometric passport and ICAO PKD both land, but no petition table or endpoint is wired today.
+* Authenticity design note (Depth 5, internal design record): petitions at bare headcount are **not deliverable** in 2026 — the whole claim is the count, a count of unverified pseudonyms is a number an adversary can set, and the first credible accusation of inflation destroys the atlas with it. Design frames 1 (publish arguments, not counts) or 2 (named signatures are the strong ones); schema reserves room for a `nullifier` column for 2027 if Tunisia's biometric passport and ICAO PKD both land, but no petition table or endpoint is wired today.
 * `output/deeptunisia-release-paper-v0.1.1.md` §5.9: describes petitions as present — *"whose petitions convert discussion into action — always under the same honesty rules as the graph itself"* — and the landing strings (`landing/_strings.en.json:inst.v5d` "Discuss, propose a change, report, petition — around the record, not away from it") echo it.
 
-**Verdict 2026-09-02 — docs is authoritative.** Petitions are **specified-not-wired**, in the same bucket as the posting budget and hold (`docs/posting-limits.md` header, `community/budget.ts` imported by nothing). The paper's §5.9 describes design intent and honesty rules fixed *before* the feature ships, not shipped code; the landing string is aspirational and will be retuned when the feature gates are defined. No endpoint, no table, no count is wired; `docs/authenticity.md` Depth 5 governs. This is the same specified-not-wired posture already applied to the budget/hold — wording, not wiring, and wiring is deferred pending counsel review.
+**Verdict 2026-09-02 — docs is authoritative.** Petitions are **specified-not-wired**, in the same bucket as the posting budget and hold (`docs/posting-limits.md` header, `community/budget.ts` imported by nothing). The paper's §5.9 describes design intent and honesty rules fixed *before* the feature ships, not shipped code; the landing string is aspirational and will be retuned when the feature gates are defined. No endpoint, no table, no count is wired; this verdict governs. This is the same specified-not-wired posture already applied to the budget/hold — wording, not wiring, and wiring is deferred pending counsel review.
 
 Until both of the authenticity note's 2027 conditions (Tunisia circulates a chip passport **and** joins the ICAO PKD) hold, any petition feature must not publish a bare count — framing 1 or 2 above, with `unverified pseudonymous signatures` labelled as such if a count is shown at all.
 
@@ -83,7 +83,7 @@ Until both of the authenticity note's 2027 conditions (Tunisia circulates a chip
 
 * Schema (`community/schema.sql`) accepts exactly the target types the API advertises.
 * Code (`community/api.ts` + `community/worker.ts` + `community/server.ts`) validates typed targets against the graph only where `ENTITY_IDS` is wired, and says so in the type and in comments — nothing in the read or write path implies a production check that the Worker does not perform.
-* Docs (`docs/authenticity.md` + this file) rule petitions out for now and record that the paper's petition language is intent, not implementation.
+* Docs (this file) rule petitions out for now and record that the paper's petition language is intent, not implementation.
 * No public page claims the posting budget, hold, or petition count is enforced — `docs/posting-limits.md` header already says "Specified — not wired ... implementation parked behind counsel review; wiring is deferred pending counsel review."
 
 The Agora is live: `wrangler.toml` ships `COMMUNITY_MODE = "beta"` and the

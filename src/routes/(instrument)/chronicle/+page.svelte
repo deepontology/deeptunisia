@@ -1,7 +1,21 @@
 <script lang="ts">
 	import Chronicle from '$lib/components/Chronicle.svelte';
-	import ChronicleVertical from '$lib/components/chronicle-v/ChronicleVertical.svelte';
 	import { compact } from '$lib/design/media.svelte';
+	import type { Component } from 'svelte';
+
+	let Vertical = $state<Component | null>(null);
+	let verticalFailed = $state(false);
+	$effect(() => {
+		if (compact.current && !Vertical && !verticalFailed) {
+			import('$lib/components/chronicle-v/ChronicleVertical.svelte')
+				.then((m) => {
+					Vertical = m.default;
+				})
+				.catch(() => {
+					verticalFailed = true;
+				});
+		}
+	});
 </script>
 
 <svelte:head>
@@ -15,15 +29,17 @@
 	     tenure blocks does not bound a late face: most of the blocks are on screen at once. See
 	     static/fonts/fonts.css. -->
 	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-arabic-w400-arabic.woff2" crossorigin="anonymous" />
-	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/newsreader-w400-italic-latin.woff2" crossorigin="anonymous" />
+	<link rel="preload" fetchpriority="low" as="font" type="font/woff2" href="/fonts/libron/Libron-Italic-latin.woff2" crossorigin="anonymous" />
 	<meta
 		name="description"
 		content="Every senior political, military, security and economic post in Tunisia from 1956 to 2026, drawn to scale on one timeline."
 	/>
 </svelte:head>
 
-{#if compact.current}
-	<ChronicleVertical />
+{#if compact.current && !verticalFailed}
+	{#if Vertical}
+		<Vertical />
+	{/if}
 {:else}
 	<Chronicle />
 {/if}

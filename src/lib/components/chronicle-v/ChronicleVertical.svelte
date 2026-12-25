@@ -180,12 +180,39 @@
 	const rows = $derived(rowsByLayer.get(layer)?.rows ?? []);
 	const layerGroups = $derived(rowsByLayer.get(layer)?.groups ?? []);
 
-	/** The stage's height. The canvas runs on past both ends of the domain by the
-	 *  room the reading line needs to reach the first and last instants. */
+	/** The stage's dimensions. Height sets the reading-line lead/tail; width drives horizontal column windowing. */
 	let stageH = $state(0);
+	let stageW = $state(0);
 	const vscale = $derived<VScale>(
 		makeVScale(domain, pxPerYear, { before: stageH * LINE_AT, after: stageH * (1 - LINE_AT) })
 	);
+
+	/**
+	 * Horizontal column windowing.
+	 * A phone shows 3 columns at a time while a large layer holds 40-70 columns
+	 * (~13,000 DOM nodes if mounted eagerly). Track scrollLeft against the same
+	 * column width formula as ColumnStrip (`max(96px, (w - 58px) / 3)`) and mount
+	 * only the visible slice plus an overscan buffer on each side; explicit CSS
+	 * grid-column indices keep total track scrollWidth and scroll-snap exact.
+	 */
+	const SPINE_W = 58;
+	const COL_MIN = 96;
+	const COL_OVERSCAN = 3;
+	const colW = $derived(Math.max(COL_MIN, ((stageW || 390) - SPINE_W) / 3));
+	let scrollCol = $state(0);
+
+	const visibleCols = $derived.by(() => {
+		const total = rows.length;
+		if (total === 0) return { start: 0, end: -1, items: [] as { row: ChronRow; idx: number }[] };
+		const visibleCount = Math.ceil(((stageW || 390) - SPINE_W) / colW) + 1;
+		const start = Math.max(0, Math.min(total - 1, scrollCol - COL_OVERSCAN));
+		const end = Math.min(total - 1, scrollCol + visibleCount + COL_OVERSCAN);
+		const items: { row: ChronRow; idx: number }[] = [];
+		for (let i = start; i <= end; i++) {
+			items.push({ row: rows[i], idx: i });
+		}
+		return { start, end, items };
+	});
 
 	/** Every event clearing the reader's evidence floor, oldest first. */
 	const spineEvents = $derived(
@@ -201,6 +228,37 @@
 	let stripEl = $state<HTMLDivElement | null>(null);
 	let anchor = $state<number | null>(null);
 	let centred = false;
+
+	$effect(() => {
+		const el = stripEl;
+		if (!el) return;
+		let raf = 0;
+		const sync = () => {
+			raf = 0;
+			const next = Math.max(0, Math.floor(Math.abs(el.scrollLeft) / colW));
+			if (next !== scrollCol) scrollCol = next;
+		};
+		const onScroll = () => {
+			if (!raf) raf = requestAnimationFrame(sync);
+		};
+		sync();
+		el.addEventListener('scroll', onScroll, { passive: true });
+		return () => {
+			el.removeEventListener('scroll', onScroll);
+			if (raf) cancelAnimationFrame(raf);
+		};
+	});
+
+	// Reset horizontal scroll position when switching layers so the new layer
+	// opens on its first column instead of an out-of-range offset.
+	let prevLayer: Layer = 'political';
+	$effect(() => {
+		if (layer !== prevLayer) {
+			prevLayer = layer;
+			scrollCol = 0;
+			if (stripEl) stripEl.scrollLeft = 0;
+		}
+	});
 
 	/**
 	 * A layer with no post to draw cannot stay open — the reader would be looking
@@ -342,9 +400,9 @@
 			<TenureList groups={layerGroups} basisFloor={app.basisFloor} events={spineEvents} />
 		</div>
 	{:else}
-		<div class="cv-stage" style:--cv-h="{vscale.height}px" style:--cv-n={rows.length} bind:clientHeight={stageH}>
+		<div class="cv-stage" style:--cv-h="{vscale.height}px" style:--cv-n={rows.length} bind:clientHeight={stageH} bind:clientWidth={stageW}>
 			<div class="cv-strip" bind:this={stripEl}>
-				<ColumnStrip>
+				<ColumnStrip columnCount={rows.length}>
 					<Spine scale={vscale} events={spineEvents} onpick={pickEvents} />
 					{#if focusEvent}
 						<div class="cv-focus" style:top="{vscale.y(focusEvent.interval.startEarliest)}px"></div>
@@ -352,15 +410,19 @@
 					{#each ruptureEvents as ev (ev.id)}
 						<RuptureRule event={ev} scale={vscale} />
 					{/each}
-					{#each rows as row (row.roleId)}
+					{#each visibleCols.items as item (item.row.roleId)}
 						<Column
-							{row}
+							row={item.row}
+							colIndex={item.idx}
 							scale={vscale}
-							focus={focusFor(row)}
+							focus={focusFor(item.row)}
 							basisFloor={app.basisFloor}
 							onselect={(id) => app.select(id)}
 						/>
 					{/each}
+					{#if rows.length > 0 && visibleCols.end < rows.length - 1}
+						<div class="cv-end-sentinel" style:grid-column={rows.length + 1} style:grid-row="1" aria-hidden="true"></div>
+					{/if}
 				</ColumnStrip>
 			</div>
 			<div class="cv-line">
@@ -541,6 +603,12 @@
 		min-height: 0;
 		overflow-y: auto;
 		overscroll-behavior: contain;
+	}
+
+	.cv-end-sentinel {
+		width: 100%;
+		height: 1px;
+		pointer-events: none;
 	}
 
 	@media (prefers-reduced-motion: reduce) {

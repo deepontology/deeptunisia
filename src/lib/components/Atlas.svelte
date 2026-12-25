@@ -204,10 +204,19 @@
 	}
 
 	const survival = $derived.by((): SurvivalRow[] => {
+		const byHolder = new Map<string, (typeof visiblePositions)[number][]>();
+		for (const p of visiblePositions) {
+			let list = byHolder.get(p.holder);
+			if (!list) {
+				list = [];
+				byHolder.set(p.holder, list);
+			}
+			list.push(p);
+		}
 		const rows: SurvivalRow[] = [];
 		for (const person of ds.people) {
-			const held = visiblePositions.filter((p) => p.holder === person.id);
-			if (held.length === 0) continue;
+			const held = byHolder.get(person.id);
+			if (!held || held.length === 0) continue;
 			const cells = eras.map((era) => {
 				const from = era.interval.startEarliest;
 				const to = era.interval.endLatest ?? CUTOFF;

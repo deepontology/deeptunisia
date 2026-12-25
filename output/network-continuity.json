@@ -10,7 +10,7 @@
     "successionMaxGapYears": 1,
     "nullTrials": 200,
     "seed": 20260911,
-    "cutoff": 1797724800000
+    "cutoff": 1798156800000
   },
   "cohorts": [
     {
@@ -230,7 +230,7 @@
       "min": 0,
       "median": 1,
       "max": 83,
-      "atLeastReal": 62
+      "atLeastReal": 61
     }
   },
   "review": {
