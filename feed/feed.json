@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:nawaat:ce54a77430f43648",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "نقاشات مهرجان نواة: صحفيون في مرمى الاستهداف",
+      "link": "https://nawaat.org/2026/12/25/%d9%86%d9%82%d8%a7%d8%b4%d8%a7%d8%aa-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d9%86%d9%88%d8%a7%d8%a9-%d8%b5%d8%ad%d9%81%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d8%a7%d8%b3/",
+      "published": "2026-12-25T21:22:30Z",
+      "lang": "ar",
+      "author": "La rédaction"
+    },
+    {
+      "id": "feed:kapitalis:b42d36cba035e72b",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Condamnée à six mois de prison, Fatma Mseddi fera appel",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/condamnee-a-six-mois-de-prison-fatma-mseddi-fera-appel/",
+      "published": "2026-12-25T20:37:59Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:6f96d758f27e9027",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le Tunindex clôture vendredi sur une nouvelle baisse",
+      "link": "https://africanmanager.com/le-tunindex-cloture-vendredi-sur-une-nouvelle-baisse/",
+      "published": "2026-12-25T20:35:38Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:347cd52e279ae712",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "SAH prend 0,88 %, Sotuver s’effrite et Biat s’approche de l’équilibre",
+      "link": "https://africanmanager.com/sah-prend-088-sotuver-seffrite-et-biat-sapproche-de-lequilibre/",
+      "published": "2026-12-25T19:14:04Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:07d35c251564f74e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Taïeb Rached visé par une nouvelle condamnation",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/tunisie-taieb-rached-vise-par-une-nouvelle-condamnation/",
+      "published": "2026-12-25T19:04:10Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:48decf76144eaaf7",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Anis Lounifi sera accompagné à sa dernière demeure lundi 28 décembre 2026",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/anis-lounifi-sera-accompagne-a-sa-derniere-demeure-lundi-28-decembre-2026/",
+      "published": "2026-12-25T18:20:58Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:8d071e72e91d7a67",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Pluies éparses et rafales jusqu’à 70 km/h cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/tunisie-pluies-eparses-et-rafales-jusqua-70-km-h-cette-nuit/",
+      "published": "2026-12-25T18:05:56Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:african-manager:eb7c2f455d3df5e2",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11927,76 +11997,6 @@
       "published": "2026-12-04T07:46:46Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:f276eca180aa8938",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Diplomatie scientifique : la Tunisie resserre ses liens avec trois pays africains",
-      "link": "https://africanmanager.com/diplomatie-scientifique-la-tunisie-resserre-ses-liens-avec-trois-pays-africains/",
-      "published": "2026-12-04T07:45:20Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d84f2005d0bea6a9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Oasis du Sud : le PIHOS se prépare à entrer en chantier",
-      "link": "https://africanmanager.com/oasis-du-sud-le-pihos-se-prepare-a-entrer-en-chantier/",
-      "published": "2026-12-04T07:45:04Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b03e4dd81e84df04",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Des pluies éparses attendues à l’extrême sud Est du pays",
-      "link": "https://africanmanager.com/des-pluies-eparses-attendues-a-lextreme-sud-est-du-pays/",
-      "published": "2026-12-04T07:42:59Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1810a7804890cd0e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "ARP: 3 % des postes publics aux diplômés en situation de handicap",
-      "link": "https://africanmanager.com/arp-3-des-postes-publics-aux-diplomes-en-situation-de-handicap/",
-      "published": "2026-12-04T07:38:33Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:kapitalis:af708e25d1f11b8d",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Gouvernance bancaire en Tunisie | Entre solidarité corporatiste et exigence de traçabilité",
-      "link": "https://kapitalis.com/tunisie/2026/12/04/gouvernance-bancaire-en-tunisie-entre-solidarite-corporatiste-et-exigence-de-tracabilite/",
-      "published": "2026-12-04T07:19:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:c5fc492f9a09d687",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Nouveau site Valeo à Chbedda tourné vers les technologies de demain",
-      "link": "https://kapitalis.com/tunisie/2026/12/04/nouveau-site-valeo-a-chbedda-tourne-vers-les-technologies-de-demain/",
-      "published": "2026-12-04T06:54:58Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:c4e32b614fda628e",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "L’Europe, sous tension, bascule à droite",
-      "link": "https://kapitalis.com/tunisie/2026/12/04/leurope-sous-tension-bascule-a-droite/",
-      "published": "2026-12-04T06:32:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
     }
   ]
 }
