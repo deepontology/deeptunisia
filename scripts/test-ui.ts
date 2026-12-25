@@ -1111,9 +1111,6 @@ ok(
 		/\.c-btn,\s*\n\s*\.c-btn\.solid\s*\{\s*\n\s*min-height:\s*var\(--touch, 44px\);/.test(FISCAL_EXPERIENCE) &&
 		/\.pill-row button\s*\{\s*min-height:\s*var\(--touch, 44px\);\s*\}/.test(FISCAL_EXPERIENCE)
 );
-console.log(`
-   ${checks - failures}/${checks} checks passed${failures ? `, ${failures} FAILED` : ''}
-`);
 
 console.log('\n  ── D5: Archive frame, wire column and Instrument chrome ──\n');
 

@@ -309,6 +309,15 @@ svg {
 	margin: 0 0 30px;
 	border-bottom: 1px solid var(--border-default);
 }
+/* Avoid stacking a second horizontal rule immediately under .archive-head. */
+.archive-head + .prose > h2:first-child,
+.archive-head + .prose > .content:first-child > h2:first-child,
+.archive-head + .prose > .content:first-child > .section-head:first-child,
+.archive-head + section {
+	border-top: none !important;
+	margin-top: 0;
+	padding-top: 0;
+}
 .archive-eyebrow {
 	display: block;
 	font-family: var(--font-mono);

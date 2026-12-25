@@ -1969,6 +1969,15 @@
 			height: var(--touch, 44px);
 		}
 	}
+	@media (max-width: 680px) {
+		.toolbar {
+			padding: var(--s-2) var(--s-4);
+			gap: var(--s-2);
+		}
+		.stats {
+			display: none;
+		}
+	}
 
 	/* --- Stage and canvas ----------------------------------------------------- */
 
