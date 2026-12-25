@@ -45179,3 +45179,59 @@
   tier: 3
   lang: fr
   note: "Verified HTTP 200."
+- id: am-arp-approbation-7-eau-2026-12-24
+  title: "Approbation de 7 projets dans le secteur de l'eau"
+  publisher: African Manager
+  date: "2026-12-24"
+  url: https://africanmanager.com/approbation-de-7-projets-dans-le-secteur-de-leau/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T10:05:37Z. Reports final vote tallies for bills 64, 65, 67 and 68/2026."
+- id: am-arp-213-5m-hydrauliques-2026-12-24
+  title: "213,5 millions € pour financer des projets hydrauliques"
+  publisher: African Manager
+  date: "2026-12-24"
+  url: https://africanmanager.com/2135-millions-deuros-pour-le-financement-des-projets-hydrauliques/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T08:45:02Z. Details Samir Abdelhafidh plenary remarks, 213.5M EUR (~726 MDT) total, and 60M EUR Greater Tunis complementary envelope (22M EUR EIB, 22M EUR AFD)."
+- id: am-arp-adoption-7-pl-726mdt-2026-12-24
+  title: "Adoption de sept projets de lois sur des financements hydrauliques d'environ 726 MDT"
+  publisher: African Manager
+  date: "2026-12-24"
+  url: https://africanmanager.com/adoption-de-sept-projets-de-lois-sur-des-financements-hydrauliques-denviron-726-mdt/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-24T08:43:28Z. Complete plenary vote tallies for all 7 bills (64, 65, 67, 68, 69, 70, 71/2026) and signing dates for bills 69 (28 Apr 2025) and 70 (12 Sep 2025)."
+- id: am-arp-examinent-7-pl-2026-12-23
+  title: "Les députés examinent 7 importants projets de loi"
+  publisher: African Manager
+  date: "2026-12-23"
+  url: https://africanmanager.com/les-deputes-examinent-7-importants-projets-de-loi/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Published 2026-12-23T14:51:18Z. Notes May 2026 IsDB deferred-sale agreement (bill 65/2026)."
+- id: africanmanager-nafti-attaf-moscow-2026-12-24
+  title: "A Moscou, Nafti et Attaf parlent cooperation frontaliere"
+  publisher: African Manager
+  date: "2026-12-24"
+  url: https://africanmanager.com/le-ministre-des-affaires-etrangeres-sentretient-avec-son-homologue-algerien/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Reports bilateral meeting on Wednesday 23 December 2026 in Moscow."
+- id: mosaiquefm-nafti-attaf-moscow-2026-12-23
+  title: "Tunisie-Algerie : Nafti et Attaf veulent renforcer la cooperation"
+  publisher: "Mosaique FM"
+  date: "2026-12-23"
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1541344/tunisie-algerie-nafti-et-attaf-veulent-renforcer-la-cooperation
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24."
+- id: aps-attaf-nafti-moscow-2026-12-23
+  title: "Attaf s'entretient a Moscou avec son homologue tunisien"
+  publisher: "Algerie Presse Service (APS)"
+  date: "2026-12-23"
+  url: https://www.aps.dz/fr/algerie/actualite-nationale/my0d8tun-attaf-s-entretient-a-moscou-avec-son-homologue-tunisien
+  tier: 2
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-24. Official Algerian press agency dispatch."
