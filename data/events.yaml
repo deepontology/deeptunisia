@@ -16780,3 +16780,292 @@
     - am-arp-approbation-7-eau-2026-12-24
     - am-arp-213-5m-hydrauliques-2026-12-24
     - am-arp-examinent-7-pl-2026-12-23
+- id: ev-tabib-appeal-verdict-2026-12-25
+  date: 2026-12-25
+  title_en: Tunis appeal chamber upholds Chawki Tabib's forgery conviction, requalifies the offence and cuts his sentence from ten to six years
+  title_fr: La chambre criminelle de la Cour d'appel de Tunis confirme la condamnation de Chawki Tabib, requalifie les faits et ramène sa peine de dix à six ans
+  title_ar: الدائرة الجنائية المختصة في الفساد المالي بمحكمة الاستئناف بتونس تقرّ الحكم الابتدائي في حق شوقي الطبيب وتخفّض عقوبته من 10 إلى 6 سنوات
+  category: legal
+  summary: At dawn on Friday 25 December 2026 the criminal chamber specialised in financial corruption at the Tunis Court of Appeal (also called the 37th criminal chamber) upheld the conviction of Chawki Tabib, lawyer, former bâtonnier and former president of the INLUCC, on the principle of guilt, reclassified the offence and reduced his prison sentence from ten to six years. The hearing had been held on Thursday 24 December 2026 after the 10 December sitting was adjourned to 24 December at the defence's request; AFP says the Thursday hearing lasted more than eight hours. TAP French and English dispatches report on Friday that the chamber confirmed the first-instance judgment on principle, reclassified the charges and cut the sentence from 10 to 6 years. TAP Arabic, relayed by Radio Nationale and Jawhara FM and attributed to a judicial source for TAP, says the court reclassified the acts from forgery and possession/use of forged material to possession and use of a forged certificate
+    issued by the Registre national des entreprises (RNE); Mosaique FM French, Realites, Tunisie Numerique, APA and African Manager render the retained offence as detention and use of forged documents or a falsified attestation issued by the RNE. The first-instance judgment of 21 May 2026 (canonical tabib-convicted-2026) had imposed ten years, which Realites says was seven years for forgery and three for detention and use of forgery; TAP Arabic and AFP give the first-instance date as 22 May 2026. Realites says the case followed a 2020 complaint by the legal representative of a company it names "Vivan" over documents the INLUCC transmitted to parliament about suspected conflict of interest involving former head of government Elyes Fakhfakh; Assabah gives the same 2020 report to parliament. Business News says this conviction is a file distinct from the one behind Tabib's April 2026 detention, which it ties to his INLUCC management, while Realites and Business News both record him as
+    incarcerated since 14 April 2026. A judicial source told Mosaique FM that social-media information circulated on the evening of Thursday 24 December about a possible change of assignment or transfer of the woman president of the chamber was baseless; Mosaique FM French and Arabic, African Manager, Tunisie Numerique and Jawhara FM carry the denial. No source read states whether the appeal ruling is final or open to cassation.
+  actors:
+    - chawki-tabib
+  institutions:
+    - inlucc
+    - judiciary
+  location:
+    - gov-tunis
+  confidence: B
+  causes:
+    - tabib-convicted-2026
+  consequences: []
+  disputes:
+    - claim: The appeal ruling was delivered on 24 December 2026.
+      held_by: Business News (25 December 2026) and Univers News (English and Arabic)
+      source: businessnews-tabib-appel-2026-12-25
+      assessment: Not adopted. TAP French and English (Friday 25 December), the TAP Arabic dispatch carried by Radio Nationale ("dawn of Friday 25 December 2026"), Mosaique FM ("this morning"), Realites ("dawn of this Friday 25 December 2026"), Tunisie Numerique and AFP/APAnews ("dawn of Friday 25 December 2026") place the pronouncement at dawn on 25 December after the hearing held on Thursday 24 December, which AFP says lasted more than eight hours. Business News dates the appeal proceeding to 24 December, which is consistent with an overnight pronouncement reported on 25 December; the record uses 2026-12-25 as the ruling date and keeps Business News's dating as an open dispute.
+      status: open
+  sources:
+    - am-tabib-appel-2026-12-25
+    - mosaique-tabib-appel-fr-2026-12-25
+    - mosaique-tabib-appel-ar-2026-12-25
+    - tap-fr-tabib-appel-2026-12-25
+    - tap-en-tabib-appel-2026-12-25
+    - radionationale-tabib-appel-2026-12-25
+    - jawhara-tabib-appel-2026-12-25
+    - realites-tabib-appel-2026-12-25
+    - businessnews-tabib-appel-2026-12-25
+    - tunisienumerique-tabib-appel-2026-12-25
+    - assabah-tabib-appel-2026-12-25
+    - apa-tabib-appel-2026-12-25
+    - afp-lalibre-tabib-appel-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: TAP (French and English dispatches of 25 December 2026, citing a judicial source), Radio Nationale and Jawhara FM carrying the TAP Arabic dispatch, Mosaique FM (French and Arabic, citing a judicial source), Realites Magazine, Business News, Tunisie Numerique, Assabah News, African Manager, and AFP via La Libre and APAnews for the ten-to-six reduction, the requalification and the 25 December pronouncement; Mosaique FM and the outlets relaying it for the judicial source's denial of the rumour about the chamber president; Realites for the seven-plus-three first-instance split, the "Vivan" complaint and the 37th chamber; Business News for the separate INLUCC management file behind the April 2026 detention.
+  reasoning: "Graded B, not A: several credible outlets and the official agency TAP report the same chamber, pronouncement, requalification and reduction from ten to six years, in French, English and Arabic. TAP French and English pages were read directly (HTTP 200 with curl -k because of the incomplete certificate chain), but their body is truncated behind a subscriber login, and no judgment text, case number, court communique or hearing minute was retrieved; TAP itself attributes the details to an anonymous judicial source, so the event does not reach A. Not C: apart from TAP's judicial-source dispatch (relayed by Radio Nationale, Jawhara FM and others), Mosaique FM, Realites, Business News, Assabah News and AFP carry separately worded reports, even though all ultimately rest on judicial sources and the AFP copy is one witness across La Libre, Nampa and APAnews. The event date is 25 December 2026 because TAP (Friday), the TAP Arabic dispatch as carried by Radio Nationale (\"dawn of
+    Friday 25 December 2026\"), Mosaique FM (\"this morning\"), Realites (\"dawn of this Friday 25 December 2026\") and AFP (\"dawn of Friday\") place the pronouncement then, after a hearing held on Thursday 24 December; Business News dates the ruling to 24 December and is recorded as a dispute rather than followed. This is a new dated event, not a correction of canonical tabib-convicted-2026 (2026-05-21, first instance, ten years): that record stands for the May conviction, and this record captures the December appellate outcome that reduces the sentence and requalifies the offence while upholding guilt in principle. The reclassified offence is described as possession and use of a forged certificate from the RNE in the TAP Arabic wording and as detention and use of a forged document or falsified attestation from the RNE in French reports, a terminology difference noted in the summary. The name of the chamber president is not given; Mosaique FM French and the relays use the feminine form
+    (\"la présidente\", \"رئيسة الدائرة\"), so only the fact that she is a woman is recorded. The \"Vivan\" company name and the seven versus three year split rest on Realites alone and are attributed; the separate-file characterisation of the April 2026 detention rests on Business News and is attributed. All referenced graph ids were checked in canonical data: chawki-tabib in people.yaml; inlucc and judiciary in institutions.yaml; gov-tunis in regions.yaml; tabib-convicted-2026 in events.yaml. The chamber itself has no canonical institution id and is named in prose."
+  falsifiable_by: The appeal judgment text, its case number, a Tunis Court of Appeal communique or hearing minute would confirm or correct the ruling date (24 versus 25 December 2026), the exact chamber, the retained offence wording, the six-year term and whether the ruling is final or open to cassation. A court document showing the sentence was kept at ten years, reduced to another term, or limited to a requalification without a term reduction would refute the record. A correction by TAP or any cited outlet on the date, the requalification or the sentence would change the corresponding clause. Evidence naming the chamber president or showing a different account of the 24 December rumour, and a first-instance record settling 21 versus 22 May 2026, would correct the related statements.
+  subcategory: appeal-ruling
+- id: ev-onh-olive-oil-9-8-dt-promotion-2026-12-24
+  date: 2026-12-24
+  title_en: Agriculture minister chairs working session fixing ONH extra-virgin olive oil at 9.800 DT/L for the 2026-2027 promotion programme
+  title_fr: Le ministre de l'Agriculture préside une séance de travail fixant l'huile d'olive extra vierge de l'ONH à 9,800 DT/L pour le programme de promotion 2026-2027
+  category: economic
+  summary: On Thursday 24 December 2026, Agriculture, Water Resources and Fisheries Minister Ezzeddine Ben Cheikh chaired a working session on the follow-up of the national olive oil promotion programme on the domestic market for the 2026-2027 season, according to a Ministry of Agriculture communiqué relayed by African Manager, La Presse de Tunisie, Business News, Webdo, Nessma TV, Espace Manager and Tuniscope, and carried by TAP in a dispatch timestamped 24 December 2026 at 23:52. The sale price of the Office national de l'huile (ONH) extra-virgin olive oil was fixed at 9.800 DT per litre in 5-litre food bottles (49 DT per 5-litre bottle per Business News and Webdo), with payment facilities, for members of cooperatives, mutual societies and amicales of public ministries, institutions, establishments and enterprises. Mutuelles and amicales were invited to promote the operation and encourage their members to benefit from quality products at preferential prices with payment facilities. The
+    minister called for organisational and logistical arrangements with all stakeholders, suitable delivery spaces and close coordination with ONH to define cooperatives' and associations' needs and organise supply and delivery. Participants welcomed the previous season's operation and called for it to continue, improve and reach more beneficiaries. African Manager recalls that the previous season's price under the agreement between the Reseau tunisien des amicales and the ministry was 11.600 DT per litre and that the network's steering committee invited amicales in a communiqué published Tuesday to take part in the session. The primary ministry communiqué page was not retrieved from agriculture.gov.tn; Espace Manager says the ministry published it on its social networks. The TAP dispatch was seen via search index and page metadata, but its page failed strict TLS verification from this host and is not listed as a source URL.
+  actors:
+    - ezzeddine-ben-cheikh
+  institutions: []
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - am-onh-9-8-dinars-2026-12-25
+    - lapresse-onh-9-8-dinars-2026-12-25
+    - businessnews-onh-9-8-dinars-2026-12-24
+    - webdo-onh-9-8-dinars-2026-12-25
+    - nessma-onh-9-8-dinars-2026-12-24
+    - espacemanager-onh-9-8-dinars-2026-12-24
+    - tuniscope-onh-9-8-dinars-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Ministry of Agriculture communique on the working session of Thursday 24 December 2026, relayed by African Manager, La Presse de Tunisie, Business News, Webdo, Nessma TV, Espace Manager and Tuniscope; TAP dispatch of 24 December 2026 23:52 seen via search index and page metadata.
+  reasoning: "Seven credible Tunisian outlets and the state news agency TAP carry a consistent account of the same ministry communiqué, with Business News and Nessma dated 24 December and the others 25 December. That supports grade B, not grade A: the outlets relay one ministry origin whose communiqué page on agriculture.gov.tn was not retrieved, and the TAP page could not be fetched under strict TLS verification from this host. The decision is a price fixed for the 2026-2027 domestic promotion operation and is distinct from the 23 December 2026 storage programme and 10 DT/kg purchase price in canonical ev-onh-olive-oil-storage-programme-2026-12-23."
+  falsifiable_by: The Ministry of Agriculture communiqué itself, a TAP full text, or an ONH notice giving a different date, price, bottle size, beneficiary categories or payment terms, or evidence that the working session took place on another day.
+  subcategory: agriculture-policy
+- id: ev-olive-producers-harvest-warnings-2026-12-23
+  date: 2026-12-23
+  title_en: Olive producers' representatives warn that falling prices are pushing farmers to abandon the harvest
+  title_fr: Les représentants des producteurs d'olives alertent sur l'abandon de la récolte face à la chute des prix
+  category: economic
+  summary: On Tuesday 22 and Wednesday 23 December 2026, representatives of Tunisian olive producers warned on Radio nationale that falling prices and rising costs were pushing farmers to abandon or delay the harvest. Najah Saidi Hamed, president of the Chambre nationale des producteurs d'olives, said on Tuesday 22 December that harvest progress did not exceed 25% and that the chances of saving the 2026-2027 campaign were now limited given producers' losses, and called for advance preparation of future campaigns (La Presse de Tunisie, 22 December; Webdo, 23 December). On Wednesday 23 December, Mohamed Nasraoui, secretary-general of the Fédération tunisienne des producteurs d'olives, said prices had collapsed and no longer cover production costs. He cited farm labour at 30-40 DT per day for 30-45 kg of olives per day, a harvest cost averaging about 0.7 DT per kg and reaching 1 DT in some areas, against olive sale prices of 500-600 millimes per kg in some regions, and said some producers
+    leave fallen olives on the ground or delay picking (Business News, 23 December; ANSAmed, 24 December; Kapitalis, 25 December). Nasraoui put Tunisian olive oil production at about 300,000 tonnes for 2026-2027 against 500,000 tonnes the previous campaign, a fall of about 40%, and linked the price pressure to international supply, citing International Olive Council world production of 3.74 million tonnes (+6.4%) including 1.6 million tonnes in Spain; he called for faster ONH direct purchases from small growers and activation of the 60,000-tonne storage programme (Business News; ANSAmed; Kapitalis). ANSAmed and Kapitalis add 2025-2026 exports of 413,100 tonnes for more than 5.2 billion dinars, 84.3% sold in bulk, with Italy taking 19.7% of exports and 38% of organic export volumes. Business News also quotes Nasraoui putting retail oil prices at 10-12 DT per litre, the EU zero-duty quota at 57,600 tonnes (the figure in Business News's 18 December report on Leith Ben Becher is 56,700
+    tonnes while African Manager's 25 December reprint says 56,000), domestic consumption at 30,000-40,000 tonnes a year against potential of 100,000 tonnes, and Spanish production at about 1.66 million tonnes plus stocks of 350,000-400,000 tonnes. On 25 December, ONH director-general Moez Ben Amor told Radio nationale that production was forecast at about 300,000 tonnes against nearly 500,000 tonnes the previous record season, that the harvest started late and stood at about 30% at the time of his interview, and that the 10 DT/kg extra-virgin purchase price and the storage programme launched on 23 December continued; he cited the 100 million dinar credit line under article 40 of law 2026-22 of 10 December 2026 for 1 January 2027 to 31 December 2030 (Business News, 25 December). The warnings follow President Kais Saied's meeting at the Carthage palace on Tuesday 22 December 2026 with Prime Minister Sarra Zaafrani Zenzri, Salah Zouari and BCT governor Fathi Zouhair Nouri, where he called
+    measures taken so far insufficient and urged a more integrated approach (La Presse de Tunisie, 23 December); ANSAmed and Kapitalis refer to that 22 December intervention as the day before the 23 December ministry announcement, not to a 24 December intervention. Kapitalis reproduces ANSAmed's text almost verbatim and shifts the call for stronger ONH purchases from Nasraoui (ANSAmed) to Saidi Hamed, so the shared account is treated as one report family.
+  actors: []
+  institutions: []
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - businessnews-nasraoui-olive-2026-12-23
+    - ansamed-olive-harvest-2026-12-24
+    - kapitalis-olive-campagne-2026-12-25
+    - lapresse-olive-harvest-2026-12-22
+    - webdo-olive-harvest-2026-12-23
+    - businessnews-onh-ben-amor-2026-12-25
+    - lapresse-saied-olive-saison-2026-12-23
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Mohamed Nasraoui (secretary-general, Fédération tunisienne des producteurs d'olives) and Najah Saidi Hamed (president, Chambre nationale des producteurs d'olives) on Radio nationale, as reported by Business News, La Presse de Tunisie, Webdo, ANSAmed and Kapitalis on 22-25 December 2026; Moez Ben Amor (ONH director-general) on Radio nationale, reported by Business News on 25 December 2026; Presidency of the Republic communique on the 22 December 2026 Carthage meeting as relayed by La Presse de Tunisie on 23 December 2026.
+  reasoning: "Multiple credible outlets independently report the 25% harvest figure and the harvest abandonment warnings from the two producer representatives, and ONH's director-general confirms the 300,000-tonne forecast and about 30% harvest progress on 25 December, supporting grade B. It is not grade A: no Radio nationale recording, ministry production report or ONH statistical release was retrieved, and the EU quota figure varies across outlets. The exact date of Najah Saidi Hamed's statement is pinned to Tuesday 22 December by La Presse (22 December) and Webdo (23 December), which describe a Radio nationale interview that Tuesday; ANSAmed on 24 December says she gave the 25% figure the previous day, which would put it on 23 December. The event is dated 23 December, the date of Mohamed Nasraoui's Radio nationale interview reported in full by Business News on 23 December. Kapitalis and ANSAmed share almost all wording and shift the attribution of the call for ONH purchases and
+    60,000-tonne storage, so they are not counted as two independent witnesses to every detail."
+  falsifiable_by: Radio nationale recordings, ONH or Ministry of Agriculture harvest and production statistics, or the producers' written statements giving different dates, harvest percentages, cost figures, production forecasts or export figures; evidence that the 10 DT/kg purchase price or 60,000 t storage programme was not operational on the dates stated; or a different date for Najah Saidi Hamed's 25% statement.
+  subcategory: agriculture-policy
+- id: ev-bardaoui-olive-dates-pretoria-2026-12-25
+  date: "~2026-12-25"
+  title_en: Tunisia's ambassador in South Africa discusses olive oil and date promotion with Botswana, Mozambique and Namibia envoys
+  title_fr: L'ambassadrice de Tunisie en Afrique du Sud discute de la promotion de l'huile d'olive et des dattes avec les hauts-commissaires du Botswana, du Mozambique et de la Namibie
+  category: political
+  summary: Tunisia's ambassador to South Africa, Karima Bardaoui (also written Bardaaoui), held meetings in Pretoria with the high commissioners of Botswana, Mozambique and Namibia, described as recent in reports published on Friday 25 December 2026 by African Manager, La Presse de Tunisie and Nessma TV. The talks, part of her periodic meetings with heads of diplomatic missions in her jurisdiction, covered ways to strengthen economic, commercial and investment cooperation and promote Tunisian products, notably olive oil and dates, on those markets; prospects for agro-food partnerships and agricultural value addition; stronger exchanges under the African Continental Free Trade Area (ZLECAf); and political consultation, higher education, scientific research and innovation, artificial intelligence, digital transition and sustainable natural resource management. The reports give no exact meeting date, no agreement, measure or figure, and all three carry the same account. Karima Bardaoui, the
+    high commissioners, Botswana, Mozambique, Namibia and Pretoria have no canonical records and are named in prose only.
+  actors: []
+  institutions: []
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - am-bardaoui-pretoria-2026-12-25
+    - lapresse-bardaoui-pretoria-2026-12-25
+    - nessma-bardaoui-pretoria-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: African Manager, La Presse de Tunisie and Nessma TV reports of 25 December 2026, apparently relaying a common diplomatic or TAP account of Ambassador Karima Bardaoui's meetings in Pretoria.
+  reasoning: Three credible Tunisian outlets published the same account on 25 December 2026, supporting grade B for the fact of the meetings and their stated topics. The exact meeting date is not reported; the approximate date is anchored on the publication date. The outlets appear to share one origin and no primary TAP page, embassy statement or joint communique was retrieved, so the record is B rather than A.
+  falsifiable_by: The TAP dispatch, Tunisian embassy or foreign ministry statement, or a counterpart government release giving an exact date, different participants, or a different scope; evidence that no such meetings took place or that a binding agreement was signed.
+  subcategory: diplomacy
+- id: ev-monia-ammar-un-syria-inquiry-chair-2026-12-24
+  date: 2026-12-24
+  title_en: UN Human Rights Council President appoints Tunisian judge Monia Ammar chair of the Independent International Commission of Inquiry on Syria
+  title_fr: Le president du Conseil des droits de l'homme de l'ONU nomme la juge tunisienne Monia Ammar presidente de la Commission d'enquete internationale independante sur la Syrie
+  category: political
+  summary: On Thursday 24 December 2026 the President of the United Nations Human Rights Council, Ambassador Sidharto R. Suryodipuro (Indonesia), appointed Tunisian judge Monia Ammar as Chairperson of the Independent International Commission of Inquiry on the Syrian Arab Republic and Colombian jurist Diego Rodriguez-Pinzon as a new member, the OHCHR announced in Geneva. Ammar, a member of the Commission since 15 December 2025 alongside Fionnuala Ni Aolain (Ireland), succeeds Brazilian Paulo Sergio Pinheiro, who chaired the Commission from its establishment in 2011 until he stepped down in June 2026; the Commission submitted 32 formal reports to the Human Rights Council during his tenure. The Council created the Commission on 22 August 2011 by resolution S-17/1 to investigate alleged violations of international human rights law in Syria since March 2011, establish facts and circumstances and identify those responsible where possible; it has extended the mandate 16 times, most recently for
+    one year by resolution 61/3 of 27 March 2026. The OHCHR biography describes Ammar as a Tunisian judge and expert in international human rights law and international humanitarian law with a career spanning nearly four decades, formerly a senior judge at the Court of Cassation and ICRC regional coordinator for international humanitarian law in the Middle East and North Africa in Cairo from 2014 to 2016. It records her election as chair of the Arab Independent Experts Commission under the League of Arab States in 2007, head of the Arab Women IHL Committee of the Arab Women Organization in 2010, and her founding of the Arab Center for International Law in Tunisia in 2019. The Commission is due to present its next report at the Council's 64th session (22 February to 2 April 2027). La Presse de Tunisie, Business News, Nessma TV, SANA and African Manager carried the appointment. No canonical person record existed for Monia Ammar; a candidate person record monia-ammar is proposed in this
+    file and should be merged with this event. The only relevant canonical institution id is united-nations; there is no place id for Geneva or institution id for the Commission.
+  actors:
+    - monia-ammar
+  institutions:
+    - united-nations
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - ohchr-ammar-syria-chair-2026-12-24
+    - lapresse-ammar-syria-chair-2026-12-24
+    - businessnews-ammar-syria-chair-2026-12-24
+    - nessma-ammar-syria-chair-2026-12-24
+    - sana-ammar-syria-chair-2026-12-24
+    - am-ammar-syria-chair-2026-12-24
+  basis: documented
+  verification: needs-primary-source
+  attributed_to: OHCHR press release of 24 December 2026 for the appointment, the outgoing chair and the new member; the same release plus La Presse de Tunisie, Business News, Nessma TV, SANA and African Manager for Ammar's biography and prior membership.
+  reasoning: The appointment is announced in the official OHCHR press release, an institutional primary record (tier 2), and is independently reported by Tunisian, Syrian and international outlets. The grade is A for the appointment, the succession to Pinheiro and the Rodriguez-Pinzon appointment. Direct automated fetch of the ohchr.org page returned HTTP 403 from a Cloudflare challenge on 2026-12-25; the full release text was verified through the search index and full-text syndication, and all details are consistent across OHCHR, La Presse, Business News and SANA. No separate UN decision document or letter of appointment was read, so a human should archive the OHCHR page and may leave verification at needs-primary-source. The candidate person is graded B because the same institutional release is the origin of the career details and no birth date or independent biographical register was read. No records are created for Diego Rodriguez-Pinzon, Fionnuala Ni Aolain or Paulo Sergio Pinheiro.
+  falsifiable_by: A later OHCHR or Human Rights Council notice naming a different chair or member, or a correction of the appointment date, would correct the event. A UN decision record, letter of appointment or statement showing different terms or an effective date other than 24 December 2026 would change the record. A biographical register or official CV giving a birth date or different career facts for Monia Ammar would correct the person record.
+  subcategory: appointments
+- id: ev-bnp-paribas-ubci-commercial-partnership-2026-12-08
+  date: 2026-12-08
+  title_en: BNP Paribas and UBCI announce a commercial partnership in corporate and investment banking and trade finance
+  title_fr: BNP Paribas et l'UBCI annoncent un partenariat commercial en banque de financement et d'investissement et en financement du commerce international
+  category: economic
+  summary: "On 8 December 2026 before the Tunis market open, ilBoursa published a communique dated 07:27 announcing that BNP Paribas and UBCI (Union bancaire pour le commerce et l'industrie) had signed a new commercial partnership. Francois Benaroya, Director General Europe-Mediterranean of BNP Paribas, announced the signature on LinkedIn the same day, and Univers News reported the accord on 8 December. Under the arrangement each bank becomes the other's preferred partner in corporate and investment banking (CIB, via BNP Paribas CIB) and international trade finance: UBCI is BNP Paribas's preferred banking partner for its clients' operations in Tunisia, BNP Paribas is UBCI clients' preferred international partner, and the banks are to share practices and expertise. UBCI Director General Mohamed Koubaa is quoted in the communique. BNP Paribas retains 11% of UBCI (11.09% per the CMF 2025 reference document), after selling 39% to Tunisian group CARTE, an agreement dated 28 August 2019 (7.8
+    million shares at 23.500 dinars) completed in March 2021. The African Manager article of 25 December is a late relay of the 8 December announcement, not a new agreement. Neither the communique nor the LinkedIn post names signatories, an exact signature day, duration, exclusivity clauses or financial terms, and no agreement text or BNP Paribas or UBCI website release was found; UBCI's news list on 25 December showed its latest item dated 18 November 2026. UBCI and BNP Paribas have no canonical institution or company records and are named in prose only."
+  actors: []
+  institutions: []
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - ilboursa-ubci-bnp-paribas-2026-12-08
+    - benaroya-linkedin-ubci-bnp-2026-12-08
+    - universnews-ubci-bnp-paribas-2026-12-08
+    - cmf-ubci-reference-2025
+    - am-bnp-paribas-ubci-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: UBCI-issued communique published by ilBoursa on 8 December 2026 for the partnership and Mohamed Koubaa quote; Francois Benaroya's LinkedIn post of 8 December 2026 for the signature announcement, scope and equity background; Univers News (8 December 2026) for the equity history and the 11.09% stake; CMF UBCI 2025 reference document for the 39% CARTE cession finalised March 2021 and BNP Paribas's 11.09% holding; African Manager (25 December 2026) for the late relay.
+  reasoning: "The partnership is announced in a dated communique reproduced by ilBoursa and in a same-day LinkedIn post by BNP Paribas's Europe-Mediterranean chief executive, and is reported independently by Univers News on 8 December. The grade is B rather than A: the underlying agreement text, signature page, signatory names and terms were not retrieved, neither bank's own website published a release found in this run, and the African Manager account of 25 December is a late relay rather than an independent source. The event date is the 8 December announcement date, not the 25 December pickup; the exact signature day is not established. The equity facts are backed by the official CMF reference filing and show that Benaroya's \"En 2021, nous avons cede 39%\" summarises a 2019 agreement completed in March 2021; African Manager states 2019 sale finalised March 2021, consistent with the CMF. No person ids exist for Benaroya or Koubaa and no institution ids exist for UBCI or BNP Paribas, so
+    actors and institutions are empty and the names stay in prose."
+  falsifiable_by: The signed agreement text, a BNP Paribas or UBCI press release, or a regulatory filing giving a different signature date, signatories, scope, duration or termination terms; evidence that the 8 December 2026 communique and the African Manager 25 December article describe two different agreements; or a correction showing the partnership was only proposed rather than signed. A shareholding statement showing a stake different from the CMF 11.09% would correct the equity sentence.
+  subcategory: banking
+- id: ev-ccit-innorpi-ip-partnership-2027-2026-12-23
+  date: 2026-12-23
+  title_en: CCIT and INNORPI agree a strategic 2027 partnership on intellectual property support for SMEs and startups
+  title_fr: La CCIT et l'INNORPI conviennent d'un partenariat strategique 2027 pour la protection de la propriete intellectuelle des PME et startups
+  category: economic
+  summary: "On Wednesday 23 December 2026 at the headquarters of the Chambre de commerce et d'industrie de Tunis (CCIT) in Tunis, the CCIT and the Institut national de la normalisation et de la propriete industrielle (INNORPI) agreed to establish a strategic partnership for the year 2027 to help Tunisian firms, particularly SMEs and startups, protect their intellectual property and value their intangible assets. CCIT president Moncef Ben Jemaa and INNORPI Director General Nafaa Boutiti defined the main axes, according to a CCIT communique: stronger awareness among businesses of the importance of intellectual property; help in protecting trademarks, product identity and technical know-how; and a change of paradigm treating intellectual and industrial property as a strategic investment rather than an administrative formality. TAP carried the communique on 24 December, with copies by Webmanagercenter (WMC avec TAP), African Manager and Entreprises Magazine on 24-25 December. No instrument
+    title, signature, duration beyond the 2027 horizon, budget or detailed work programme was published. CCIT and INNORPI have no canonical institution records, and Ben Jemaa and Boutiti no person records; they are named in prose only."
+  actors: []
+  institutions: []
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - tap-ccit-innorpi-2026-12-24
+    - wmc-tap-ccit-innorpi-2026-12-24
+    - am-ccit-innorpi-2026-12-24
+    - entreprisesmagazine-ccit-innorpi-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: CCIT communique of 23 December 2026 as carried by TAP (24 December 2026), Webmanagercenter "WMC avec TAP", African Manager (24 December 2026) and Entreprises Magazine (25 December 2026).
+  reasoning: "The meeting and the agreement to establish a 2027 strategic partnership are reported by the state news agency TAP and two other outlets from a CCIT communique, with consistent date, place, officials and axes. The grade is B, not A: the CCIT communique itself was not retrieved on an official CCIT URL, no signed accord or instrument text exists in the sources read, and all reports ultimately depend on the same single institutional source. It is an event of agreement to cooperate, not an agreement record. The location is gov-tunis because the meeting is placed at CCIT headquarters in Tunis."
+  falsifiable_by: The CCIT communique on an official CCIT site, or a signed partnership instrument, showing a different date, venue, signatories, term or scope; evidence that the parties only discussed cooperation without agreeing to a 2027 partnership; or a CCIT or INNORPI correction of the officials' titles or the programme axes.
+  subcategory: institutional-cooperation
+- id: ev-tunisia-algeria-30-joint-research-projects-2026-11-19
+  date: 2026-11-19
+  title_en: Tunisian-Algerian joint committee selects 30 joint research and innovation projects for three-year funding from 2027
+  title_fr: Le comite mixte tuniso-algerien retient 30 projets conjoints de recherche et d'innovation pour un financement de trois ans a partir de 2027
+  category: economic
+  summary: "The Tunisian-Algerian Joint Committee for cooperation in research and innovation held a meeting by videoconference on 19 November 2026 devoted to the second phase of selection of joint research and development projects, according to an official communique of the Tunisian Direction generale de la recherche scientifique (Ministry of Higher Education and Scientific Research) and a counterpart release of the Algerian DGRSDT published on 21 December 2026. After national scientific evaluations and cross-matching of proposals from both sides, the committee selected 30 joint projects for three-year funding starting in 2027, ten projects in each of three priority areas: artificial intelligence and advanced technologies; energy; and environment and circular economy. Financing is to be provided jointly by both countries under their national procedures and bilateral arrangements. Projects cover AI in agriculture, rare paediatric disease detection, antimicrobial resistance genomics,
+    transport and electrical grid systems, renewable energy and green hydrogen, solar drying, energy storage, textile and organic waste recycling, biofertilisers and natural resource management. ENIM announced that three of its projects were selected (AI diagnosis of photovoltaic faults, a techno-economic study for green hydrogen production and export to southern Europe, and textile waste recovery), and La Presse notes the programme stems from the 21 December 2017 agreement between the two higher education ministries. African Manager reports 14 Tunisian universities and structures participating, naming Jendouba, Sfax, Tunis El Manar, Monastir, Carthage, Sousse, Gafsa, La Manouba, several national engineering schools and the Institut des Regions Arides of Medenine; the Algerian DGRSDT list gives coordinators and affiliations. The two official communiques disagree on application totals: the Tunisian text says 276 eligible of 330 proposals, while the Algerian DGRSDT release and Webdo say
+    273 eligible of 327; the dispute is recorded below. No funding amount or project budget is published. No canonical institution ids exist for the two higher education ministries, the universities or the DGRSDT, so the event is attached to the two state ids and the bodies are named in prose."
+  actors: []
+  institutions:
+    - etat-tunisien
+    - algeria
+  location: []
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: 276 projects were declared eligible out of 330 proposals submitted.
+      held_by: Tunisian Direction generale de la recherche scientifique communique, carried by African Manager (25 December 2026) and indexed on the ministry page.
+      source: mesrs-tunisia-algeria-research-2026-12
+      assessment: The Algerian DGRSDT release published 21 December 2026, in English and Arabic, and Webdo (25 December 2026) give 273 eligible out of 327 proposals. Both official texts agree on the 30 selected projects, ten per priority area, three-year funding from 2027 and the 19 November 2026 meeting, but differ on the applicant and eligibility totals; the discrepancy is not reconciled here.
+      status: open
+  sources:
+    - mesrs-tunisia-algeria-research-2026-12
+    - dgrsdt-tunisia-algeria-research-2026-12-21
+    - am-tunisia-algeria-research-2026-12-25
+    - webdo-tunisia-algeria-research-2026-12-25
+    - lapresse-enim-research-2026-12-25
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Direction generale de la recherche scientifique (Tunisian Ministry of Higher Education and Scientific Research) communique for 276 eligible of 330, 30 projects, ten per priority area and three-year funding from 2027; DGRSDT (Algerian ministry) release of 21 December 2026 for 273 eligible of 327, the list of 30 projects and coordinator affiliations; African Manager (25 December 2026) for the 14 Tunisian institutions; Webdo (25 December 2026) for project detail and 327/273; La Presse de Tunisie (25 December 2026) for the ENIM three projects and 2017 agreement.
+  reasoning: "The selection of 30 projects, the ten-per-domain split, the three-year funding from 2027 and the 19 November 2026 videoconference are stated in both the Tunisian and Algerian official communiques and repeated by several Tunisian outlets. Grade B rather than A because the two official texts conflict on the number of proposals and eligible projects, no signed committee decision, minutes or instrument text was retrieved, and the Tunisian ministry page is an image whose posting date is not shown. The event date is the 19 November 2026 committee meeting and decision reported by both communiques; the Algerian DGRSDT page was published 21 December 2026 and Tunisian press pickup was 25 December 2026. The record is an event, not an agreement record: no new instrument was signed in November or December 2026, the programme operating under the 21 December 2017 bilateral agreement. No person or institution id is created for the named coordinators, universities or ministries."
+  falsifiable_by: The full signed minutes or decision of the joint committee, or the complete official project list on a verified Tunisian ministry page, would settle the applicant and eligibility totals and confirm or correct the 30 selected projects, the 19 November date, the ten-per-domain split and the funding duration. A correction by either ministry of its communique figures (276/330 or 273/327) would resolve the open dispute. A new signed bilateral instrument or a later committee notice with different funding terms or project count would change the record.
+  subcategory: research-cooperation
+- id: ev-jort-122-2026-12-23
+  date: 2026-12-23
+  title_en: Official Gazette issue 122 publishes China cooperation ratification, 2027 fiscal payment calendars, health signature delegations, university appointments and Mornag school expropriation
+  title_fr: Le JORT n 122 publie la ratification de l'accord avec la Chine, les calendriers fiscaux 2027, des delegations de signature a la sante, des nominations universitaires et une expropriation a Mornag
+  title_ar: الرائد الرسمي عدد 122 ينشر المصادقة على اتفاق التعاون مع الصين وجداول الدفع الجبائية لسنة 2027 وتفويضات التوقيع بوزارة الصحة وتعيينات جامعية ونزع ملكية أرض لبناء مدرسة بمرناق
+  category: political
+  summary: "JORT issue 122 of Wednesday 23 December 2026 (French edition for information, 169th year, 10 PDF pages, paginated pp. 3098-3106, acts on pp. 3099-3106) publishes under five ministry headings: (1) Decree 2026-303 of 22 December 2026 (p. 3099), ratifying the development cooperation agreement between Tunisia and China signed in Tunis on 2 December 2026 (the agreement recorded in canonical ev-tunisia-china-development-grant-2026-12-02); (2) two Foreign Ministry arrêtés of 22 December 2026 (pp. 3099-3100) opening internal competitions on files for promotion to gestionnaire général (1 post) and gestionnaire conseiller (2 posts) of documents and archives, starting 11 January 2027 with applications closing 8 January 2027; (3) a Finance Ministry arrêté of 22 December 2026 (p. 3101) setting quarterly payment calendars for fiscal claims and administrative fiscal fines owed to the State under article 82 of the 2027 finance law (law 2026-22 of 10 December 2026), in 1 to 20 installments
+    running to 31 March 2032 by amount band; (4) two Health Ministry arrêtés of 9 December 2026 delegating, respectively, the right to sign translation reports before disciplinary councils and disciplinary sanctions except dismissal to four public health directors general (Najwa Ben Amara, Sahbi Dhahri, Lotfi Somii, Naceur Zaidi; p. 3102, effective 26 November 2026) and signature authority to Houcine Othmani, director general of the legal and litigation unit (p. 3104, effective 25 November 2026); (5) four Higher Education arrêtés dated 11, 14 and 16 December 2026 (pp. 3104-3105) assigning named cadres to secretary-general, university-secretary and secretary-principal posts at the Universite de Kairouan, the Institut superieur des arts et metiers de Siliana and establishments of the Universites de Jendouba and Manouba; and (6) Decree 2026-304 of 22 December 2026 (p. 3106), expropriating for public utility a 29a 79ca parcel (titre foncier 78343 Ben Arous, registered, owner Societe Al-Baath
+    Immobiliere 'Najar Imo') in the delegation of Mornag, Ben Arous governorate, for construction of a primary school at the site."
+  actors: []
+  institutions:
+    - etat-tunisien
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - jort-2026-122-fr
+  basis: documented
+  verification: unflagged
+  reasoning: "Grade A because every statement is taken from the official French edition of the gazette: the jort.tn issue and act pages transcribing the Imprimerie Officielle text (pages 3099-3106) and api.jort.tn/search OCR snippets for issue 122 (10 PDF pages; header Mercredi 14 rajab 1448, 23 decembre 2026). Direct PDF downloads were blocked: jort.tn and ocr.jort.tn returned Cloudflare 403, lake.jort.tn redirects to jort.tn, and pist.tn/jort/2026/2026F/Jo1222026.pdf returned 404 on 2026-12-25. The full signed PDF and the authoritative Arabic edition were not read directly; only facts present in the extracted French gazette text are asserted. The French text is labelled a translation for information. No person IDs are used and institutions lists only etat-tunisien (the ministries of Foreign Affairs, Higher Education and State Domains have no canonical institution records; the Finance and Health ministries have canonical records but this issue event follows ev-jort-121-2026-12-22 in
+    tagging the state)."
+  falsifiable_by: The signed Arabic and French PDFs of JORT issue 122 (pages 3099-3106) would confirm or correct act numbers, dates, page placement, names, amounts, parcel details and effective dates; the Arabic edition is authoritative. A later JORT erratum or official notice showing different terms for any of the eleven acts would supersede that part.
+  subcategory: official-gazette
+- id: ev-jort-122-higher-education-appointments-2026-12-23
+  date: 2026-12-23
+  title_en: JORT 122 publishes Higher Education arrêtés assigning eleven named cadres to senior administrative posts at universities and institutes
+  title_fr: Le JORT n 122 publie des arretes de l'enseignement superieur chargeant onze cadres nommes de postes administratifs superieurs dans des universites et instituts
+  category: political
+  summary: "JORT issue 122 of 23 December 2026 (French edition, pp. 3104-3105) publishes four Ministry of Higher Education and Scientific Research arrêtés assigning named cadres to functional posts. By arrêté of 14 December 2026 (p. 3104), Imen Bhibah, administrateur général de l'enseignement supérieur et de la recherche scientifique, is charged with the functions of secrétaire général of the Universite de Kairouan, receiving the indemnities and advantages of a director of central administration under article 10 of decree 91-517 of 10 April 1991. By arrêté of 16 December 2026 (p. 3104), Moez Nouri, administrateur en chef, is charged with the functions of secrétaire principal d'établissement d'enseignement supérieur et de recherche at the Institut superieur des arts et metiers de Siliana. A second arrêté of 16 December 2026 (p. 3105) charges four cadres, with effect from 1 November 2026, with functional posts at establishments of the Universite de Jendouba: Mondher Abdelli and Foued Abdi
+    (administrateurs généraux) as secrétaires généraux of the Institut superieur des langues appliquees et d'informatique de Beja and the Institut superieur de biotechnologie de Beja respectively; Jihed Abidi (administrateur général) as secrétaire général of the Institut superieur d'informatique de Kef; and Mounira Ounali (administrateur en chef) as secrétaire général of the Institut national des technologies et des sciences du Kef. An arrêté of 11 December 2026 (p. 3105) assigns five cadres to functional posts at the Universite de Manouba and its establishments: Hasna Jelassi (ingenieur en chef) as secrétaire d'établissement at the Institut superieur de documentation de Tunis; Lamia Ben Khalifa (administrateur conseiller) and Olfa Boussora (technicien en chef) as secrétaires d'université heading accounting and budget supervision and international cooperation respectively; and Chafik Arfaoui (gestionnaire de documents et d'archives) and Besma Hanchi epouse Sallemi (administrateur) as
+    secrétaires d'établissement at the Faculte des lettres, des arts et des humanites de la Manouba. None of the named appointees has a canonical person record, and none of the universities or institutes has a canonical institution record, so they are named in prose only."
+  actors: []
+  institutions:
+    - etat-tunisien
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - jort-2026-122-fr
+  basis: documented
+  verification: unflagged
+  reasoning: Grade A because the four arrêtés, their dates, page citations, grades, posts, establishments, the 1 November 2026 effect date for the Jendouba appointees and the allowance rule for the Kairouan secretary-general are read from the official French edition pages on jort.tn (pp. 3104-3105) and api.jort.tn/search OCR snippets (pages 8-9). The full PDF was blocked by Cloudflare (403) and the PIST Jo1222026.pdf path returned 404 on 2026-12-25; the authoritative Arabic edition was not read. The event date is the 23 December 2026 publication date in JORT 122 because the four decisions carry three different dates (11, 14 and 16 December 2026). No canonical person or university institution ids exist for the named individuals or institutions, so no id is invented.
+  falsifiable_by: The signed Arabic and French PDFs of JORT issue 122, pages 3104-3105, would confirm or correct names, grades, establishments, posts, dates and the effect date; the Arabic edition is authoritative. A later JORT erratum or an official appointment or revocation notice would supersede affected entries.
+  subcategory: appointments

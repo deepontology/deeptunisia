@@ -45235,3 +45235,425 @@
   tier: 2
   lang: fr
   note: "Verified HTTP 200 on 2026-12-24. Official Algerian press agency dispatch."
+- id: am-tabib-appel-2026-12-25
+  title: La peine de Chawki Tabib réduite en appel
+  publisher: African Manager
+  date: 2026-12-25
+  url: https://africanmanager.com/la-peine-de-chawki-tabib-reduite-en-appel/
+  tier: 3
+  lang: fr
+  excerpt: La Chambre criminelle spécialisée dans les affaires de corruption financière près la Cour d’appel de Tunis a confirmé, ce matin, la condamnation de l’ancien président de l’Instance nationale de lutte contre la corruption (INLUCC), Chawki Tabib, pour « détention et usage de faux documents » délivrés par le Registre national des entreprises. La même chambre a, en revanche, réduit la peine infligée à Chawki Tabib en première instance, la faisant passer de dix à six ans de prison.
+  note: The seed report, verified HTTP 200 and read in full on 2026-12-25. Page metadata gives article:published_time 2026-12-25T12:02:20Z, credited to Africanmanager. It also reports a judicial source denying, in a statement to Mosaique FM, social-media information about a possible change of assignment of the president of the specialised criminal chamber.
+- id: mosaique-tabib-appel-fr-2026-12-25
+  title: La peine de Chawki Tabib réduite en appel
+  publisher: Mosaique FM
+  date: 2026-12-25
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1541505/la-peine-de-chawki-tabib-reduite-en-appel
+  tier: 3
+  lang: fr
+  excerpt: La Chambre criminelle spécialisée dans les affaires de corruption financière près la Cour d’appel de Tunis a confirmé, ce matin, la condamnation de l’ancien président de l’Instance nationale de lutte contre la corruption (INLUCC), Chawki Tabib, pour « détention et usage de faux documents » délivrés par le Registre national des entreprises. La même chambre a, en revanche, réduit la peine infligée à Chawki Tabib en première instance, la faisant passer de dix à six ans de prison.
+  note: Verified HTTP 200 and read in full on 2026-12-25; page JSON startPublish 2026-12-25 09:59 Africa/Tunis. It is the source to which the judicial source gave the denial of the rumour about the chamber president's change of assignment; its text is the one African Manager reproduces word for word.
+- id: mosaique-tabib-appel-ar-2026-12-25
+  title: الحط من العقوبة السجنية في حق شوقي الطبيب من 10 إلى 6 سنوات
+  publisher: Mosaique FM
+  date: 2026-12-25
+  url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1541498/%D8%A7%D9%84%D8%AD%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AD%D9%82-%D8%B4%D9%88%D9%82%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A8-%D9%85%D9%86-10-%D8%A5%D9%84%D9%89-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA
+  tier: 3
+  lang: ar
+  excerpt: قضت الدائرة الجنائية المختصة بالنظر في قضايا الفساد المالي بمحكمة الاستئناف بتونس فجر اليوم بإقرار الحكم الابتدائي في حق شوقي الطبيب، من حيث مبدأ الادانة، مع تعديل نصه وصفا باعتبار الافعال المنسوبة اليه من قبيل مسك واستعمال شهادة مدلسة مسلمة من السجل الوطني للمؤسسات، وتعديله من حيث العقاب بالنزول به من عشرة أعوام إلى ستة أعوام سجنا، وفق مصدر قضائي.
+  note: Verified HTTP 200 and read in full on 2026-12-25; page JSON startPublish 2026-12-25 09:24 Africa/Tunis. Adds the Arabic legal characterisation (forged certificate issued by the RNE) and quotes a judicial source to Mosaique denying as baseless the rumour circulated the previous evening about a transfer of the chamber president.
+- id: tap-fr-tabib-appel-2026-12-25
+  title: La peine de Chawki Tabib, ancien président de l'INLUCC, ramenée de dix à six ans de prison en appel
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-25
+  url: https://www.tap.info.tn/fr/Portail-Politique/20949234-la-peine-de-chawki
+  tier: 2
+  lang: fr
+  excerpt: Tunis, 25 déc. (TAP) - La Chambre criminelle spécialisée dans les affaires de corruption financière près la Cour d'appel de Tunis a décidé, vendredi, de confirmer le jugement dn première instance condamnant Chawki Tabib, quant au principe de la...
+  note: Verified HTTP 200 on 2026-12-25 with curl -k only (tap.info.tn presents an incomplete certificate chain to this host's trust store); timestamp 25/12/2026 13:13, TUNIS/Tunisie. The page renders the headline, timestamp and lead paragraph only; the article body is empty behind a subscriber login. The lead confirms the chamber, the Friday ruling, confirmation on principle and (in the headline) the reduction from ten to six years. The submitted sentence is truncated by the site after "de la...".
+- id: tap-en-tabib-appel-2026-12-25
+  title: Appeal Court reduces former anti-corruption chief Chawki Tabib's prison sentence to six years
+  publisher: Tunis Afrique Presse (TAP), English service
+  date: 2026-12-25
+  url: https://www.tap.info.tn/en/Portal-Politics/20949710-appeal-court
+  tier: 2
+  lang: en
+  excerpt: TUNIS, Dec. 25 (TAP) - The Criminal Chamber specialising in financial corruption cases at the Tunis Court of Appeal on Friday upheld the conviction of Chawki Tabib, while reclassifying the charges against him and reducing his prison sentence from 10...
+  note: Verified HTTP 200 on 2026-12-25 with curl -k only (incomplete TLS chain); timestamp 25/12/2026 13:46, TUNIS/Tunisia. Headline, timestamp and lead paragraph rendered; body empty behind subscriber login. The lead confirms directly, in English, the Friday upholding of the conviction, the reclassification of the charges and the ten-to-six reduction; it is truncated after "from 10...".
+- id: radionationale-tabib-appel-2026-12-25
+  title: إقرار الحكم الابتدائي في حق شوقي الطبيب والحط بالعقوبة السجنية من 10 إلى 6 أعوام
+  publisher: Radio Nationale (Radio Tunisienne)
+  date: 2026-12-25
+  url: https://www.radionationale.tn/article/6b2e3eb8da2f5e5f9832fdf2/%D8%A5%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D8%AD%D9%82-%D8%B4%D9%88%D9%82%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%AD%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86%D9%8A%D8%A9-%D9%85%D9%86-10-%D8%A5%D9%84%D9%89-6-%D8%A3%D8%B9%D9%88%D8%A7%D9%85
+  tier: 3
+  lang: ar
+  excerpt: قضت الدائرة الجنائية المختصة بالنظر في قضايا الفساد المالي بمحكمة الاستئناف بتونس ، فجر اليوم الجمعة 25 ديسمبر 2026 ، بإقرار الحكم الابتدائي الصادر في حق شوقي الطبيب من حيث مبدأ الادانة مع تعديل نصه وصفا، باعتبار الافعال المنسوبة اليه من قبيل مسك واستعمال شهادة مدلسة مسلمة من السجل الوطني للمؤسسات وكذلك تعديله من حيث العقاب بالنزول به من عشرة أعوام الى ستة أعوام سجن وفق ما أكّده مصدر قضائي لوكالة تونس افريقيا للأنباء.
+  note: Verified HTTP 200 and read in full on 2026-12-25. Public broadcaster carrying the full TAP Arabic dispatch and attributing the details to a judicial source for TAP. Gives the date as dawn of Friday 25 December 2026 and the requalification from forgery and possession/use of forged material to possession/use of a forged certificate issued by the RNE. Its first-instance date is written as 22 May.
+- id: jawhara-tabib-appel-2026-12-25
+  title: الحطّ من العقوبة السجنيّة لشوقي الطبيب من 10 إلى 6 سنوات
+  publisher: Jawhara FM
+  date: 2026-12-25
+  url: https://www.jawharafm.net/ar/article/%D8%A7%D9%84%D8%AD%D8%B7%D9%91-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86%D9%8A%D9%91%D8%A9-%D9%84%D8%B4%D9%88%D9%82%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A8-%D9%85%D9%86-10-%D8%A5%D9%84%D9%89-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/105/304024
+  tier: 3
+  lang: ar
+  excerpt: من جهة أخرى نفى المصدر ما تمّ تداوله مساء أمس بخصوص نقلة رئيسة الدائرة التي تولّت الاستماع إلى مرافعات المحامين.
+  note: Verified HTTP 200 and read in full on 2026-12-25. Carries the TAP Arabic dispatch with the judicial source for TAP and adds the denial of what circulated the previous evening about a transfer of the chamber president who heard the lawyers' pleadings.
+- id: realites-tabib-appel-2026-12-25
+  title: Chawki Tabib obtient une réduction de sa peine de prison en appel
+  publisher: Realites Magazine
+  date: 2026-12-25
+  url: https://realites.com.tn/fr/chawki-tabib-obtient-une-reduction-de-sa-peine-de-prison-en-appel/
+  tier: 3
+  lang: fr
+  excerpt: La chambre criminelle spécialisée dans les affaires de corruption financière près la Cour d’appel de Tunis a décidé, à l’aube de ce vendredi 25 décembre 2026, de confirmer le jugement de première instance prononcé à l’encontre de Chawki Tabib sur le principe de la condamnation, tout en requalifiant les faits qui lui sont reprochés et en réduisant sa peine de dix à six ans de prison, selon une source judiciaire.
+  note: Verified HTTP 200 and read in full on 2026-12-25; article:published_time 2026-12-25T08:35:51Z (09:35 Tunis). Adds the first-instance split (seven years for forgery and three for detention and use of forgery), the 2020 complaint by the legal representative of the company it names "Vivan", the 37th criminal chamber, and the 14 April 2026 committal.
+- id: businessnews-tabib-appel-2026-12-25
+  title: "Chawki Tabib : peine de prison réduite de dix à six ans en appel"
+  publisher: Business News
+  date: 2026-12-25
+  url: https://businessnews.com.tn/2026/12/25/chawki-tabib-peine-de-prison-reduite-de-dix-a-six-ans-en-appel/1435310/
+  tier: 3
+  lang: fr
+  excerpt: L’ancien bâtonnier de l’Ordre national des avocats de Tunisie et ancien président de l’Instance nationale de lutte contre la corruption (Inlucc), Chawki Tabib, a vu sa peine de prison réduite de dix à six ans à l’issue de son procès en appel devant la Cour d’appel de Tunis le 24 décembre 2026.
+  note: Verified HTTP 200 and read in full on 2026-12-25; article:published_time 2026-12-25T08:53:48Z (09:53 Tunis). It dates the appeal proceeding to 24 December 2026 and names the 37th criminal chamber. It recalls the 21 May 2026 ten-year first-instance sentence, the 10 December adjournment to 24 December at defence request, and says this conviction is distinct from the INLUCC management file behind his April 2026 detention.
+- id: tunisienumerique-tabib-appel-2026-12-25
+  title: "Affaire Chawki Tabib : sa peine ramenée de dix à six ans de prison en appel"
+  publisher: Tunisie Numerique
+  date: 2026-12-25
+  url: https://www.tunisienumerique.com/affaire-chawki-tabib-sa-peine-ramenee-de-dix-a-six-ans-de-prison-en-appel/
+  tier: 3
+  lang: fr
+  excerpt: La chambre criminelle spécialisée dans les affaires de corruption financière auprès de la Cour d’appel de Tunis a décidé, à l’aube de ce vendredi 25 décembre 2026, de confirmer le jugement de première instance prononcé à l’encontre de Chawki Tabib quant au principe de sa condamnation, tout en ramenant sa peine de dix à six ans de prison, selon une source judiciaire citée par Mosaïque FM.
+  note: Verified HTTP 200 and read in full on 2026-12-25; article:published_time 2026-12-25T09:30:00Z. Cites Mosaique FM for the judicial source, renders the reclassified offence as detention and use of a falsified attestation issued by the RNE, and specifies that the rumour about a mutation of the chamber president circulated on the evening of Thursday 24 December and was denied as baseless to Mosaique FM.
+- id: assabah-tabib-appel-2026-12-25
+  title: '"الاستئناف" تخفض الحكم ضد شوقي الطبيب إلى 6 سنوات'
+  publisher: Assabah News
+  date: 2026-12-25
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/1130576-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81%D8%AA%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%B6%D8%AF-%D8%B4%D9%88%D9%82%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A8-%D8%A5/
+  tier: 3
+  lang: ar
+  excerpt: خفضت الدائرة الجنائية المختصة بالنظر في قضايا الفساد المالي بمحكمة الاستئناف بتونس من الحكم الابتدائي الصادر ضد العميد الاسبق شوقي الطبيب من 10سنوات إلى 6سنوات سجنا.
+  note: Verified HTTP 200 and read in full on 2026-12-25; article:published_time 2026-12-25T11:09:57Z. Gives the reduction from ten to six years and the charge wording (forgery and possession/use of forged material) tied to the 2020 INLUCC report to parliament on suspected conflict of interest involving former head of government Elyes Fakhfakh.
+- id: apa-tabib-appel-2026-12-25
+  title: "Tunisie: la peine de l'ex-bâtonnier Chawki Tabib réduite en appel à six ans de prison"
+  publisher: APAnews (Agence de Presse Africaine)
+  date: 2026-12-25
+  url: https://fr.apanews.net/society/tunisie-la-peine-de-lex-batonnier-chawki-tabib-reduite-en-appel-a-six-ans-de-prison/
+  tier: 3
+  lang: fr
+  excerpt: La Cour d’appel de Tunis a réduit la peine de prison de l’ex-bâtonnier tunisien Chawki Tabib de dix à six ans. Le verdict a été prononcé à l’aube du vendredi 25 décembre 2026, au terme d’une audience de plus de huit heures.
+  note: Verified HTTP 200 and read in full on 2026-12-25; article:published_time 2026-12-25T13:42:14Z. Carries the AFP dispatch quoting defence lawyer Boubaker Bethabet and adds its own lead giving dawn on Friday 25 December and a hearing of more than eight hours. Counted with the AFP dispatch and not as a second independent wire witness.
+- id: afp-lalibre-tabib-appel-2026-12-25
+  title: "Tunisie: la peine de l'ex-bâtonnier Chawki Tabib réduite en appel à six ans de prison"
+  publisher: Agence France-Presse (via La Libre Belgique)
+  date: 2026-12-25
+  url: https://www.lalibre.be/dernieres-depeches/2026/12/25/tunisie-la-peine-de-lex-batonnier-chawki-tabib-reduite-en-appel-a-six-ans-de-prison-VLDNBGENHZHERJRQDQSEEKRRB4/
+  tier: 3
+  lang: fr
+  excerpt: L'ancien bâtonnier tunisien Chawki Tabib a été condamné en appel à six ans de prison pour "falsification" de documents durant sa présidence de l'Instance nationale de lutte contre la corruption (INLUCC), a indiqué vendredi à l'AFP l'un de ses avocats.
+  note: Verified HTTP 200 and read on 2026-12-25. AFP dispatch via La Libre, quoting defence lawyer Boubaker Bethabet; says the verdict came after a Thursday hearing of more than eight hours. It gives the first-instance date as 22 May 2026 and lists "faux commis par un agent public" and "détention et usage de faux". The same AFP dispatch was also seen on NAMPA (HTTP 200) and in APAnews, so these are one originating wire report.
+- id: am-onh-9-8-dinars-2026-12-25
+  title: L'huile d'olive extra vierge à 9,800 DT/L
+  publisher: African Manager
+  date: 2026-12-25
+  url: https://africanmanager.com/lhuile-dolive-extra-vierge-a-9800-dt-l/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 25 December 2026. Relays the Ministry of Agriculture communique on the working session chaired by Ezzeddine Ben Cheikh on Thursday 24 December 2026. Adds the Reseau tunisien des amicales steering committee communique published Tuesday, the previous season's 11.600 DT/L price and the invitation to amicales.
+- id: lapresse-onh-9-8-dinars-2026-12-25
+  title: "Tunisie : l'huile d'olive extra vierge à 9,800 dinars le litre, qui pourra en bénéficier ?"
+  publisher: La Presse de Tunisie
+  date: 2026-12-25
+  url: https://lapresse.tn/2026/12/25/tunisie-lhuile-dolive-extra-vierge-a-9800-dinars-le-litre-qui-pourra-en-beneficier/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 25 December 2026. Carries the same Ministry of Agriculture communique text as African Manager, including the 9.800 DT/L price in 5-litre food bottles, the mutual societies and amicales invitation, the positive assessment of the previous season and the 11.600 DT/L previous price.
+- id: businessnews-onh-9-8-dinars-2026-12-24
+  title: "Huile d'olive : l'Office national de l'huile fixe le litre à 9,8 dinars"
+  publisher: Business News
+  date: 2026-12-24
+  url: https://businessnews.com.tn/2026/12/24/huile-dolive-loffice-national-de-lhuile-fixe-le-litre-a-98-dinars/1435271
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 24 December 2026 at 23:29. Says the measure was examined on Thursday 24 December 2026 in a meeting chaired by Ezzeddine Ben Cheikh, gives 9.8 DT/L in 5-litre bottles (49 DT per bottle), payment facilities, and the target public of cooperative, mutual and amicale members in public ministries, bodies and establishments.
+- id: webdo-onh-9-8-dinars-2026-12-25
+  title: "Huile d'olive : Le litre d'extra-vierge proposé à ce prix aux adhérents des coopératives et mutuelles"
+  publisher: Webdo Tunisie
+  date: 2026-12-25
+  url: https://webdo.tn/fr/actualite/national/huile-dolive-le-litre-dextra-vierge-propose-a-ce-prix-aux-adherents-des-cooperatives-et-mutuelles/410193/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published Friday 25 December 2026 at 06:28. Reports the Thursday 24 December 2026 meeting chaired by Ezzeddine Ben Cheikh, 9,800 DT/L and 49 DT per 5-litre bottle, payment facilities and the previous season's positive results.
+- id: nessma-onh-9-8-dinars-2026-12-24
+  title: Le ministère de l'Agriculture fournit de l'huile d'olive extra vierge aux adhérents des coopératives et des amicales
+  publisher: Nessma TV
+  date: 2026-12-24
+  url: https://www.nessma.tv/fr/nationale/actu/le-ministere-de-lagriculture-fournit-de-lhuile-dolive-extra-vierge/612872
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published Thursday 24 December 2026 at 21:45. Carries the ministry account of the 24 December session, the 9,800 DT/L price in 5-litre food bottles, payment facilities and the mutual and amicale beneficiary public.
+- id: espacemanager-onh-9-8-dinars-2026-12-24
+  title: "Tunisie : le prix du litre d'huile d'olive extra vierge fixé à 9,800 dinars"
+  publisher: Espace Manager
+  date: 2026-12-24
+  url: https://espacemanager.com/tunisie-le-prix-du-litre-dhuile-dolive-extra-vierge-fixe-a-9800-dinars/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 24 December 2026. Reports the Thursday 24 December 2026 working session, 9,800 DT/L in 5-litre food cans, and says the Ministry of Agriculture communique was published on its social networks.
+- id: tuniscope-onh-9-8-dinars-2026-12-25
+  title: "Bonne nouvelle pour les Tunisiens : le litre d'huile d'olive à 9,800 dinars !"
+  publisher: Tuniscope
+  date: 2026-12-25
+  url: https://tuniscope.com/article/447557/actualites/societe/huile-d-olive-444309
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 25 December 2026. Reports the Thursday 24 December 2026 session chaired by Azeddine Ben Cheikh, 9,800 DT/L in 5-litre food bottles, payment facilities, and the call to cooperatives and mutual associations to promote the programme.
+- id: businessnews-nasraoui-olive-2026-12-23
+  title: Des producteurs tunisiens contraints de laisser leurs olives sur les arbres face à l'effondrement des prix
+  publisher: Business News
+  date: 2026-12-23
+  url: https://businessnews.com.tn/2026/12/23/des-producteurs-tunisiens-contraints-de-laisser-leurs-olives-sur-les-arbres-face-a-leffondrement-des-prix/1435075/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published Wednesday 23 December 2026 at 14:59. Reports Mohamed Nasraoui, secretary-general of the Federation tunisienne des producteurs d'olive, on Radio nationale on Wednesday 23 December 2026. Gives labour at 30-40 DT per day for 30-45 kg per day, harvest cost about 0.7 DT/kg and up to 1 DT in some areas, olive sale prices of 500-600 millimes/kg in some regions, Spain at about 1.66 million tonnes plus stocks of 350,000-400,000 tonnes, a 57,600-tonne EU zero-duty quota, domestic consumption of 30,000-40,000 tonnes against potential of 100,000 tonnes, retail prices of 10-12 DT/L, and calls to activate the 60,000-tonne storage mechanism and ONH direct purchases. Subscriber article, full text rendered.
+- id: ansamed-olive-harvest-2026-12-24
+  title: In Tunisia crollano i prezzi dell'olio d'oliva, produttori rinunciano alla raccolta
+  publisher: ANSAmed (ANSA)
+  date: 2026-12-24
+  url: https://www.ansa.it/ansamed/it/notizie/rubriche/nazioni/2026/12/24/in-tunisia-crollano-i-prezzi-dellolio-doliva-produttori-rinunciano-alla-raccolta_eb3ae4fa-b245-4790-a326-b2ef6ad47285.html
+  tier: 3
+  lang: it
+  note: Verified HTTP 200 on 2026-12-25. Published 24 December 2026 at 14:52. Reports Mohamed Nasraoui and Najah Saidi Hamed, 25% of olives harvested, production of about 300,000 t against 500,000 t (-40%), International Olive Council world production of 3.74 million t (+6.4%) including 1.6 million t in Spain, and 2025-2026 exports of 413,100 t for more than 5.2 billion dinars, 84.3% in bulk, Italy taking 19.7% of exports and 38% of organic volumes. Says the ministry announced the storage programme yesterday (23 December), the day after a new intervention by President Kais Saied (22 December).
+- id: kapitalis-olive-campagne-2026-12-25
+  title: Tunisie | La campagne de l'huile d'olive menacée
+  publisher: Kapitalis
+  date: 2026-12-25
+  url: https://kapitalis.com/tunisie/2026/12/25/tunisie-la-campagne-de-lhuile-dolive-menacee/
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-25. Published 25 December 2026, byline I. B. Read in full. Its text closely matches the ANSAmed report of 24 December, with one attribution shift: it attributes the call for stronger ONH direct purchases and 60,000-tonne storage to Najah Saidi Hamed whereas ANSAmed attributes it to Mohamed Nasraoui. Treated as part of the same report family."
+- id: lapresse-olive-harvest-2026-12-22
+  title: "Campagne oléicole 2026-2027: les producteurs confrontés à une saison difficile"
+  publisher: La Presse de Tunisie
+  date: 2026-12-22
+  url: https://lapresse.tn/2026/12/22/campagne-oleicole-2026-2027-les-producteurs-confrontes-a-une-saison-difficile
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-25. Published 22 December 2026. Reports Najah Saidi Hamed, president of the Chambre nationale des producteurs d'olives, on Radio nationale: harvest progress does not exceed 25%, chances of saving the campaign are now limited given producers' losses, and future campaigns need advance plans."
+- id: webdo-olive-harvest-2026-12-23
+  title: "Saison oléicole : Avec seulement 25 % de récolte, la campagne au bord de l'échec"
+  publisher: Webdo Tunisie
+  date: 2026-12-23
+  url: https://webdo.tn/fr/actualite/national/saison-oleicole-avec-seulement-25-de-recolte-la-campagne-au-bord-de-lechec/410073/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published Wednesday 23 December 2026 at 07:46. Places Najah Saidi Hamed's Radio nationale interview on Tuesday 22 December 2026, says only 25% of olives had been harvested by 22 December, and recalls the 18 December Saied audience and the 23 October support package.
+- id: businessnews-onh-ben-amor-2026-12-25
+  title: "Huile d'olive : une récolte estimée à 300.000 tonnes"
+  publisher: Business News
+  date: 2026-12-25
+  url: https://businessnews.com.tn/2026/12/25/huile-dolive-une-recolte-estimee-a-300-000-tonnes/1435319
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-25. Published 25 December 2026 at 10:26. Reports ONH director-general Moez Ben Amor on Radio nationale's Yaoum Said morning show: production forecast about 300,000 t against nearly 500,000 t the previous record season, late harvest start, harvest progress about 30% at the time of the interview, 10 DT/kg extra-virgin purchase price, storage programme launched on 23 December 2026, and the 100 million dinar credit line under article 40 of law 2026-22 of 10 December 2026 for 1 January 2027 to 31 December 2030."
+- id: lapresse-saied-olive-saison-2026-12-23
+  title: "Tunisie : Kaïs Saïed réclame des mesures urgentes pour sauver la saison oléicole"
+  publisher: La Presse de Tunisie
+  date: 2026-12-23
+  url: https://lapresse.tn/2026/12/23/4379222
+  tier: 3
+  lang: fr
+  note: "Verified HTTP 200 on 2026-12-25. Published 23 December 2026. Reports the Presidency communique on the Tuesday 22 December 2026 Carthage palace meeting with Prime Minister Sarra Zaafrani Zenzri, Salah Zouari and BCT governor Fathi Zouhair Nouri: Saied judged measures taken so far insufficient for the olive season, called for a more integrated approach, and also discussed phosphate production and bank financing."
+- id: am-bardaoui-pretoria-2026-12-25
+  title: Promotion de l'huile d'olive et des dattes sur les marchés du Botswana, du Mozambique et de la Namibie
+  publisher: African Manager
+  date: 2026-12-25
+  url: https://africanmanager.com/promotion-de-lhuile-dolive-et-des-dattes-sur-les-marches-du-botswana-du-mozambique-et-de-la-namibie/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 25 December 2026. Reports that Ambassador Karima Bardaoui, Tunisia's ambassador in South Africa, recently discussed in Pretoria with the high commissioners of Botswana, Mozambique and Namibia ways to strengthen economic, commercial and investment cooperation and promote Tunisian products, notably olive oil and dates. Gives no exact meeting date, no agreement and no measure.
+- id: lapresse-bardaoui-pretoria-2026-12-25
+  title: "Huile d'olive et dattes : la Tunisie veut renforcer ses exportations vers les marchés africains"
+  publisher: La Presse de Tunisie
+  date: 2026-12-25
+  url: https://lapresse.tn/2026/12/25/huile-dolive-et-dattes-la-tunisie-veut-renforcer-ses-exportations-vers-les-marches-africains/
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published 25 December 2026. Spells the ambassador's name Karima Bardaaoui and reports Pretoria meetings with the high commissioners of Botswana, Mozambique and Namibia on economic, commercial and investment cooperation, olive oil and dates, ZLECAf, agro-food partnerships, political consultation, higher education, research and innovation, AI, digital transition and natural resource management. No date or outcome given.
+- id: nessma-bardaoui-pretoria-2026-12-25
+  title: Examen des voies de renforcement des exportations d'huile d'olive et de dattes vers le Botswana, le Mozambique et la Namibie
+  publisher: Nessma TV
+  date: 2026-12-25
+  url: https://www.nessma.tv/fr/nationale/actu/examen-des-voies-de-renforcement-des-exportations-dhuile-dolive-et-de-dattes-vers-le-botswana-le-mozambique-et-la-namibie/612998
+  tier: 3
+  lang: fr
+  note: Verified HTTP 200 on 2026-12-25. Published Friday 25 December 2026 at 13:42. Same account of Karima Bardaoui's Pretoria meetings with the high commissioners of Botswana, Mozambique and Namibia, with no exact date or outcome; appears to be a common diplomatic or TAP-origin account.
+- id: ohchr-ammar-syria-chair-2026-12-24
+  title: Human Rights Council President appoints new Chair and new member of Commission of Inquiry on Syria
+  publisher: OHCHR (United Nations Human Rights Council)
+  date: 2026-12-24
+  url: https://www.ohchr.org/en/press-releases/2026/12/human-rights-council-president-appoints-new-chair-and-new-member-commission
+  tier: 2
+  lang: en
+  note: Official institutional press release, dated 24 December 2026. Direct automated fetch from this environment returned HTTP 403 from a Cloudflare challenge on 2026-12-25; the complete release text was verified through the search index and full-text syndication. It names Ambassador Sidharto R. Suryodipuro (Indonesia), President of the Human Rights Council, as appointing Monia Ammar (Tunisia) as Chairperson and Diego Rodriguez-Pinzon (Colombia) as a new member of the Independent International Commission of Inquiry on the Syrian Arab Republic; records Pinheiro's chairmanship from 2011 to his June 2026 resignation and the 32 reports submitted; gives Ammar's biography, her 15 December 2025 appointment alongside Fionnuala Ni Aolain, the Commission's creation on 22 August 2011 by resolution S-17/1, the last one-year extension by resolution 61/3 of 27 March 2026, and the next report at the 64th session (22 February to 2 April 2027).
+- id: lapresse-ammar-syria-chair-2026-12-24
+  title: "ONU: la juge tunisienne Monia Ammar prend la tete de la commission d'enquete sur la Syrie"
+  publisher: La Presse de Tunisie
+  date: 2026-12-24
+  url: https://www.lapresse.tn/2026/12/24/onu-la-juge-tunisienne-monia-ammar-prend-la-tete-de-la-commission-denquete-sur-la-syrie
+  tier: 3
+  lang: fr
+  note: Read in full. Dated 24 December 2026 (page timestamp later updated 25 December). Reports the Human Rights Council announcement, Pinheiro's succession from 2011 to his June 2026 withdrawal, the Colombian Rodriguez-Pinzon appointment, Ammar's career at the Court of Cassation, ICRC Cairo 2014-2016, the Arab League independent experts committee in 2007, the Arab Women Organization IHL committee in 2010, the Arab Center for International Law founded in 2019, and her 15 December 2025 appointment as a member alongside Fionnuala Ni Aolain.
+- id: businessnews-ammar-syria-chair-2026-12-24
+  title: "ONU : Monia Ammar prend la tete de la commission d'enquete sur la Syrie"
+  publisher: Business News
+  date: 2026-12-24
+  url: https://www.businessnews.com.tn/2026/12/24/onu-monia-ammar-prend-la-tete-de-la-commission-denquete-sur-la-syrie/1435238/
+  tier: 3
+  lang: fr
+  note: Read in full. Published 24 December 2026 at 18:10 by Sarra Hlaoui. Reports the Thursday 24 December appointment announced by the UN Human Rights Council, the succession to Paulo Sergio Pinheiro after 15 years, her prior membership of the three-person Commission since December 2025, and her founding of the Arab Center for International Law in Tunisia.
+- id: nessma-ammar-syria-chair-2026-12-24
+  title: Tunisian judge Monia Ammar to chair UN commission on Syria
+  publisher: Nessma TV
+  date: 2026-12-24
+  url: https://www.nessma.tv/en/tunisia/actu/tunisian-judge-monia-ammar-to-chair-un-commission-on-syria/612832
+  tier: 3
+  lang: en
+  note: Read in full. Published 24 December 2026 at 19:50. Reports the HRC statement announcing Monia Ammar as head of the Independent International Commission of Inquiry on the Syrian Arab Republic and Colombian Diego Rodriguez-Pinzon as a new member; gives the nearly four decades of judicial and legal experience, Court of Cassation, ICRC Cairo 2014-2016, 2007 and 2010 Arab bodies, 2019 Arab Center for International Law, and the 15 December 2025 membership with Fionnuala Ni Aolain.
+- id: sana-ammar-syria-chair-2026-12-24
+  title: Human Rights Council appoints new chair and member of Independent International Commission of Inquiry on Syria
+  publisher: SANA (Syrian Arab News Agency)
+  date: 2026-12-24
+  url: https://sana.sy/politics/2674119
+  tier: 3
+  lang: ar
+  note: "Arabic report read in full, published 24 December 2026 at 16:19. Relays the HRC statement from its official website: Indonesian Ambassador Sidharto R. Suryodipuro appointed Tunisian judge Munya Ammar as chair, succeeding Brazilian Paulo Sergio Pinheiro who headed the Commission from its creation in 2011 until his resignation in June 2026, and Colombian Diego Rodriguez-Pinzon as new member; includes her biography and 15 December 2025 membership appointment. Used for Arabic spelling and corroboration."
+- id: am-ammar-syria-chair-2026-12-24
+  title: M. Ammar preside la commission d'enquete ONU sur la Syrie
+  publisher: African Manager
+  date: 2026-12-24
+  url: https://africanmanager.com/monia-ammar-une-magistrate-tunisienne-a-la-tete-de-la-commission-denquete-de-lonu-sur-la-syrie/
+  tier: 3
+  lang: fr
+  note: The seed item, read in full. Published 24 December 2026. Reports the Thursday announcement by the UN Human Rights Council, Pinheiro's chairmanship from 2011 to June 2026, Ammar's prior membership from December 2025 alongside Fionnuala Ni Aolain, Diego Rodriguez-Pinzon as replacement member, and the same biographical outline as OHCHR.
+- id: ilboursa-ubci-bnp-paribas-2026-12-08
+  title: L'UBCI et BNP Paribas renforcent leur cooperation a travers un Partenariat commercial
+  publisher: ilBoursa
+  date: 2026-12-08
+  url: https://www.ilboursa.com/marches/lubci-et-bnp-paribas-renforcent-leur-cooperation-a-travers-un-partenariat-commercial_66196
+  tier: 3
+  lang: fr
+  note: Read in full. Published 8 December 2026 at 07:27 and tagged "Communique". Reports the signature of a commercial partnership between UBCI and BNP Paribas; reciprocity in corporate and investment banking (CIB) and trade finance; BNP Paribas holding 11% of UBCI's capital; and a quote from Mohamed Koubaa, Director General of UBCI. Also prints background sections on UBCI (founded 1961) and BNP Paribas. This is the earliest dated disclosure located and predates African Manager's 25 December item by 17 days. No signatory names, signature date, duration or financial terms are given beyond the scope.
+- id: benaroya-linkedin-ubci-bnp-2026-12-08
+  title: Une nouvelle etape dans notre relation privilegiee avec l'UBCI, en Tunisie
+  publisher: LinkedIn (Francois Benaroya, BNP Paribas)
+  date: 2026-12-08
+  url: https://www.linkedin.com/posts/francoisbenaroya_une-nouvelle-%C3%A9tape-dans-notre-relation-privil%C3%A9gi%C3%A9e-activity-7536095707150110720-wdiu
+  tier: 4
+  lang: fr
+  note: Public LinkedIn post, examined on 2026-12-25 and dated in the index 8 December 2026. Francois Benaroya, Director General Europe-Mediterranean of BNP Paribas, announces the signature of a new commercial partnership agreement between BNP Paribas and UBCI. States that BNP Paribas sold 39% of UBCI's capital to Tunisian group CARTE in 2021 and still holds 11%. Describes the reciprocal preferred-partner scope in CIB via BNP Paribas CIB and in trade finance. Thanks Hassine Doghri, Mohamed Koubaa, Abdelmajid Fassi Fihri, Seyf Ismail and both teams. This is the social announcement referenced by African Manager on 25 December; it gives no exact signature day beyond the post date, no signatories, and no term.
+- id: universnews-ubci-bnp-paribas-2026-12-08
+  title: "UBCI-BNP Paribas : le retrait du capital n'a pas mis fin au partenariat"
+  publisher: Univers News
+  date: 2026-12-08
+  url: https://www.universnews.tn/ubci-bnp-paribas-le-retrait-du-capital-na-pas-mis-fin-au-partenariat
+  tier: 3
+  lang: fr
+  note: "Read in full from the indexed article; HTTP 200 on 2026-12-25. Dated 8 December 2026. Reports the signature of a commercial partnership focused on CIB and trade finance, reciprocal preferred-partner status, trade finance operations including documentary credits, guarantees and financing solutions. Gives the equity background: process begun in 2019, CARTE acquired 39% (7.8 million shares at 23.500 dinars each, 183.3 million dinars) on 28 August 2019, operation completed in March 2021, BNP Paribas retains 11.09%; UBCI dropped the BNP visual identity at the end of 2021. No signatory or term is given."
+- id: cmf-ubci-reference-2025
+  title: Document de reference UBCI 2025
+  publisher: Conseil du Marche Financier (CMF)
+  date: 2025-10-01
+  url: https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/references/doc_reference_ubci_2025.pdf
+  tier: 1
+  lang: fr
+  note: Official CMF filing PDF, verified HTTP 200 and read in part with pdftotext on 2026-12-25. States that in 2019 BNP Paribas announced a strategic review of its UBCI stake, leading to the cession of 39% of the capital to the CARTE group, which became reference shareholder, and that BNP Paribas retained 11.09%; the operation was finalised in March 2021. Confirms the equity figures reported by Univers News and Benaroya's post independently of the December 2026 announcement. Does not mention the December 2026 partnership (it predates it).
+- id: am-bnp-paribas-ubci-2026-12-25
+  title: "BNP Paribas - UBCI : un partenariat commercial renforce dans la continuite"
+  publisher: African Manager
+  date: 2026-12-25
+  url: https://africanmanager.com/bnp-paribas-ubci-un-partenariat-commercial-renforce-dans-la-continuite/
+  tier: 3
+  lang: fr
+  note: The seed item, read in full. Published 25 December 2026. Relays the announcement made by Francois Benaroya on LinkedIn and reports the reciprocal partnership in CIB and trade finance. States BNP Paribas sold 39% of UBCI in 2019 with the operation finalised in March 2021 and retains about 11%; this matches the official CMF filing. The piece is a late relay of the 8 December announcement, not a new agreement.
+- id: tap-ccit-innorpi-2026-12-24
+  title: "Propriete intellectuelle : un partenariat CCIT-INNORPI pour accompagner les PME et les startups"
+  publisher: TAP (Agence Tunis Afrique Presse)
+  date: 2026-12-24
+  url: https://tap.info.tn/fr/Portail-Titres-de-l%27actualit%C3%A9/20947482-propri%C3%A9t%C3%A9
+  tier: 2
+  lang: fr
+  note: TAP state news agency item listed at 24 December 2026 15:44 in its headline feed, verified HTTP 200 via curl on 2026-12-25. The article body could not be fetched with the text tool (transport error); the text was read from the Webmanagercenter "WMC avec TAP" copy below. Reports the CCIT-INNORPI meeting of Wednesday 23 December at CCIT headquarters and the strategic partnership for 2027.
+- id: wmc-tap-ccit-innorpi-2026-12-24
+  title: "PME et startups : un partenariat pour renforcer la propriete intellectuelle en Tunisie"
+  publisher: Webmanagercenter (WMC avec TAP)
+  date: 2026-12-24
+  url: https://www.webmanagercenter.com/2026/12/24/579978/pme-et-startups-un-partenariat-pour-renforcer-la-propriete-intellectuelle-en-tunisie/
+  tier: 3
+  lang: fr
+  note: Read in full, HTTP 200 on 2026-12-25. Credited "WMC avec TAP", 24 December 2026. Reports that CCIT and INNORPI agreed in Tunis on Wednesday 23 December to establish a strategic partnership for 2027 to help Tunisian firms, especially SMEs and startups, protect intellectual property and value intangible assets. At a meeting at CCIT headquarters, CCIT president Moncef Ben Jemaa and INNORPI Director General Nafaa Boutiti defined axes including awareness, trademark protection, product identity, technical know-how and treating intellectual property as a strategic investment rather than an administrative formality. Cites a CCIT communique.
+- id: am-ccit-innorpi-2026-12-24
+  title: Partenariat CCIT-INNORPI pour accompagner PME et startups
+  publisher: African Manager
+  date: 2026-12-24
+  url: https://africanmanager.com/un-partenariat-ccit-innorpi-pour-accompagner-les-pme-et-les-startups/
+  tier: 3
+  lang: fr
+  note: The seed item, read in full. Published 24 December 2026. Carries the same CCIT communique text as the WMC avec TAP copy, with the same meeting date (Wednesday 23 December in Tunis at CCIT headquarters), the same two officials (Moncef Ben Jemaa and Nafaa Boutiti) and the same axes for the 2027 partnership. No signature, instrument title, duration, budget or detailed programme is given.
+- id: entreprisesmagazine-ccit-innorpi-2026-12-25
+  title: "Propriete industrielle : La CCIT et l'INNORPI veulent mieux armer les entreprises en Tunisie pour proteger leurs innovations"
+  publisher: Entreprises Magazine
+  date: 2026-12-25
+  url: https://www.entreprises-magazine.com/propriete-industrielle-la-ccit-et-linnorpi-veulent-mieux-armer-les-entreprises-en-tunisie-pour-proteger-leurs-innovations/
+  tier: 3
+  lang: fr
+  note: Read in full. Published 25 December 2026. Independent write-up of the same CCIT-INNORPI 2027 partnership; adds no date, signature or terms. Describes the aim as making intellectual and industrial property a driver of expansion and innovation for firms and confirms the strategic horizon 2027.
+- id: mesrs-tunisia-algeria-research-2026-12
+  title: "Cooperation tuniso-algerienne : selection de 30 projets conjoints de recherche et d'innovation"
+  publisher: Ministere de l'Enseignement superieur et de la Recherche scientifique (Direction generale de la recherche scientifique), Tunisie
+  date: 2026-12
+  url: https://www.mes.tn/image.php?id=21575
+  tier: 2
+  lang: fr
+  note: Official Tunisian ministry communique page (image), HTTP 200 on 2026-12-25. The posting day is not printed on the page; the Algerian counterpart release is published 21 December 2026. The indexed OCR text states the Tunisian-Algerian Joint Committee held a videoconference meeting on 19 November 2026 for the second phase of selection, that 276 projects were declared eligible out of 330 proposals across the three priority areas, that 30 joint projects were retained for three-year funding from 2027 (ten per thematic area), and that financing is jointly assured by both countries. These 276/330 figures conflict with the Algerian DGRSDT release's 273/327 and are recorded as an open dispute.
+- id: dgrsdt-tunisia-algeria-research-2026-12-21
+  title: "Release: Algerian-Tunisian Cooperation, Selection of 30 Joint Research and Innovation Projects"
+  publisher: Direction generale de la recherche scientifique et du developpement technologique (DGRSDT), Algerie
+  date: 2026-12-21
+  url: https://dgrsdt.dz/en/blog/release-algerian-tunisian-cooperation-selection-of-30-joint-research-and-innovation-projects/164
+  tier: 2
+  lang: en
+  note: Official Algerian DGRSDT release, published 21 December 2026 per the page, read in full in English and Arabic. States the Algerian-Tunisian Joint Committee met by videoconference on 19 November 2026 for the second phase of selection; 273 projects were deemed eligible out of 327 proposals in three priority areas (Artificial Intelligence and Advanced Technologies; Energy; Environment and Circular Economy); 30 joint projects were selected for funding over three years beginning 2027, ten per thematic area. Notes the limited number of funded projects is due to budgetary constraints. Lists all 30 projects with coordinators and affiliations, including Tunisian teams in Sfax, Monastir, Tunis El Manar, Carthage, Sousse, Gafsa, Jendouba, La Manouba and at the Institut des Regions Arides, Medenine. Its Arabic page carries the same 273/327 figures.
+- id: am-tunisia-algeria-research-2026-12-25
+  title: "Tunisie-Algerie : 30 projets de recherche et d'innovation retenus"
+  publisher: African Manager
+  date: 2026-12-25
+  url: https://africanmanager.com/cooperation-tuniso-algerienne-30-projets-conjoints-de-recherche-et-dinnovation-retenus/
+  tier: 3
+  lang: fr
+  note: The seed item, read in full. Published 25 December 2026. Reports 30 projects selected for three-year funding from 2027 by the Joint Committee, the 19 November videoconference meeting, 276 eligible of 330 applications across AI and advanced technologies, energy, environment and circular economy; joint financing; sectors covered; and 14 Tunisian universities and structures including the universities of Jendouba, Sfax, Tunis El Manar, Monastir, Carthage, Sousse, Gafsa and La Manouba, several national engineering schools and the Institut des Regions Arides of Medenine. Quotes the Direction generale de la recherche scientifique communique.
+- id: webdo-tunisia-algeria-research-2026-12-25
+  title: "Tunisie-Algerie : 30 projets de recherche finances des 2027 dans trois domaines prioritaires"
+  publisher: Webdo
+  date: 2026-12-25
+  url: https://www.webdo.tn/fr/actualite/national/tunisie-algerie-30-projets-de-recherche-finances-des-2027-dans-trois-domaines-prioritaires/410232/
+  tier: 3
+  lang: fr
+  note: Read in full. Published 25 December 2026 at 12:01. Reports the same committee meeting of 19 November 2026, 30 projects, ten per priority area, three-year funding from 2027, joint financing, and the same participating institutions. Gives 327 submitted proposals and 273 eligible, matching the Algerian DGRSDT release and conflicting with the Tunisian communique figures reported by African Manager (276 of 330). Also details projects (AI in agriculture, rare disease detection, antimicrobial resistance, transport and grid systems, green hydrogen, solar, textile and organic waste recycling) and the ministries' budget explanation for the limited number funded.
+- id: lapresse-enim-research-2026-12-25
+  title: "ENIM : trois projets de recherche retenus pour un financement tuniso-algerien"
+  publisher: La Presse de Tunisie
+  date: 2026-12-25
+  url: https://www.lapresse.tn/2026/12/25/enim-trois-projets-de-recherche-retenus-pour-un-financement-tuniso-algerien/
+  tier: 3
+  lang: fr
+  note: "Read in full. Published 25 December 2026. Reports that the Ecole Nationale d'Ingenieurs de Monastir (ENIM) announced three of its projects were among the 30 selected, with Algerian research teams: AI fault diagnosis for photovoltaic systems, a techno-economic study for green hydrogen production and export between North Africa and southern Europe, and textile waste recovery under a circular economy approach. Places the programme under the 21 December 2017 agreement between the two higher education and research ministries and states that on 19 November 2026 the joint Tunisian-Algerian commission announced the selection of 30 projects, ten per area. Gives no applicant or eligibility totals."
+- id: jort-2026-122-fr
+  title: Journal Officiel de la Republique Tunisienne (edition francaise) n 122 du 23 decembre 2026
+  publisher: Imprimerie Officielle de la Republique Tunisienne (IORT)
+  date: 2026-12-23
+  url: https://jort.tn/pdf/journal-officiel/fr/2026/122/
+  tier: 1
+  lang: fr
+  note: 'This record uses the official jort.tn PDF path (Cloudflare 403 to automated fetch on 2026-12-25). The canonical jort-2026-121-fr PIST path https://www.pist.tn/jort/2026/2026F/Jo1222026.pdf returned HTTP 404 on 2026-12-25. The issue exists in the mirror: index.jort.tn (generated 2026-12-25T14:03:09Z) counts 122 Arabic and 122 French journal-officiel issues for 2026. lake.jort.tn/journal-officiel/fr/2026/122.pdf redirects (HTTP 301) to https://jort.tn/view/journal-officiel/fr/2026/122/; jort.tn PDF/view pages and the ocr.jort.tn markdown path returned the Cloudflare challenge (HTTP 403). Content read from official jort.tn issue and act pages for the French edition (169eme annee, n 122, Mercredi 14 rajab 1448, 23 decembre 2026, "TRADUCTION FRANCAISE POUR INFORMATION") and from api.jort.tn/search OCR snippets. Ten PDF pages; paginated pages 3098-3106 (page 1 cover/sommaire, p. 2 sommaire at 3098). Acts: Decree 2026-303 China cooperation ratification (p. 3099); two Foreign Ministry
+    arrêtés on internal promotion competitions (pp. 3099-3100); Finance arrêté on 2027 fiscal payment calendars (p. 3101); two Health arrêtés on signature delegations (pp. 3102, 3104); four Higher Education arrêtés dated 11, 14 and 16 December 2026 on appointments (pp. 3104-3105); Decree 2026-304 Mornag expropriation (p. 3106).'
