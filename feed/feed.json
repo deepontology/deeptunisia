@@ -3,6 +3,26 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:697c4fcfd68728fa",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Manouba | Le Lions club Tunis Médina poursuit sa campagne en faveur des chiens errants",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/manouba-le-lions-club-tunis-medina-poursuit-sa-campagne-en-faveur-des-chiens-errants/",
+      "published": "2026-12-25T22:32:42Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:5e476d8ced5cda7f",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Projet DIPGEN : le diagnostic génétique et la sensibilisation au cœur de la réunion de l’IPT",
+      "link": "https://kapitalis.com/tunisie/2026/12/25/projet-dipgen-le-diagnostic-genetique-et-la-sensibilisation-au-coeur-de-la-reunion-de-lipt/",
+      "published": "2026-12-25T21:58:38Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:nawaat:ce54a77430f43648",
       "outlet": "Nawaat",
       "outletId": "nawaat",
@@ -11977,26 +11997,6 @@
       "published": "2026-12-04T07:48:25Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:8f4bfabe57b3ab22",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Huile d’olive de Lâas : le gouvernorat du Kef lance la procédure d’obtention de l’AOC",
-      "link": "https://africanmanager.com/huile-dolive-de-laas-le-gouvernorat-du-kef-lance-la-procedure-dobtention-de-laoc/",
-      "published": "2026-12-04T07:48:18Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b4105264b35af843",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Eau minérale: Hausse des prix pour les entreprises spécialisées dans l’embouteillage",
-      "link": "https://africanmanager.com/eau-minerale-hausse-des-prix-pour-les-entreprises-specialisees-dans-lembouteillage/",
-      "published": "2026-12-04T07:46:46Z",
-      "lang": "fr",
-      "author": "Africanmanager"
     }
   ]
 }
