@@ -1456,6 +1456,8 @@
   id: place-skhira-refinery
   name_en: "La Skhira Oil Refinery"
   name_fr: "raffinerie de Skhira"
+  name_ar: >-
+    مصفاة النفط بالصخيرة
   parent: gov-sfax
   coordinates: [10.1281707, 34.3314177]
   asset: true
@@ -1627,6 +1629,8 @@
   id: place-yasmine-hammamet-marina
   name_en: "Yasmine-Hammamet Marina"
   name_fr: "port de plaisance Yasmine Hammamet"
+  name_ar: >-
+    ميناء ياسمين الحمامات الترفيهي
   parent: gov-nabeul
   coordinates: [10.5459205, 36.3736095]
   asset: true
@@ -1667,6 +1671,8 @@
   id: place-sehib-mine
   name_en: "Sehib phosphate mine"
   name_fr: "mine de phosphate de Sehib"
+  name_ar: >-
+    منجم فوسفات صهيب
   parent: gov-gafsa
   coordinates: [8.6467126, 34.2370276]
   asset: true
