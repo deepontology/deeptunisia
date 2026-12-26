@@ -9,6 +9,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type { ParsedDataset } from 'deepepisteme';
 import {
 	exportBibtex,
 	exportCslJson,
@@ -28,6 +29,13 @@ export interface InteropExportSummary {
 	bibtexBytes: number;
 }
 
+type RawRow = Record<string, unknown>;
+
+function rows(ds: Record<string, unknown>, key: string): RawRow[] {
+	const value = ds[key];
+	return Array.isArray(value) ? (value as RawRow[]) : [];
+}
+
 export function exportDeepTunisiaInterop(options?: {
 	datasetPath?: string;
 	outDir?: string;
@@ -41,33 +49,51 @@ export function exportDeepTunisiaInterop(options?: {
 
 	const ds = JSON.parse(readFileSync(datasetPath, 'utf8')) as Record<string, unknown>;
 	const meta = (ds.meta ?? {}) as { datasetHash?: string };
-	const records: Record<string, readonly Record<string, unknown>[]> = {
-		person: (ds.people as Record<string, unknown>[]) ?? [],
-		institution: (ds.institutions as Record<string, unknown>[]) ?? [],
-		company: (ds.companies as Record<string, unknown>[]) ?? [],
-		position: (ds.positions as Record<string, unknown>[]) ?? [],
-		relationship: (ds.relationships as Record<string, unknown>[]) ?? [],
-		contract: (ds.contracts as Record<string, unknown>[]) ?? [],
-		agreement: (ds.agreements as Record<string, unknown>[]) ?? [],
-		event: (ds.events as Record<string, unknown>[]) ?? [],
-		source: (ds.sources as Record<string, unknown>[]) ?? []
+
+	// Preserve real legal names and Tunisia jurisdiction for companies whose
+	// canonical YAML carries legal_name_fr without legal_name_en.
+	const companies = rows(ds, 'companies').map((c) => ({
+		...c,
+		...(typeof c.legal_name_en !== 'string' || !c.legal_name_en.trim()
+			? { legal_name_en: (c.legal_name_fr as string | undefined) ?? (c.legal_name_ar as string | undefined) }
+			: {}),
+		...(typeof c.jurisdiction !== 'string' && typeof c.country !== 'string' ? { country: 'TN' } : {})
+	}));
+
+	const records: Record<string, readonly { id: string }[]> = {
+		source: rows(ds, 'sources') as { id: string }[],
+		question: rows(ds, 'questions') as { id: string }[],
+		hypothesis: rows(ds, 'hypotheses') as { id: string }[],
+		verification: rows(ds, 'verifications') as { id: string }[],
+		institution: rows(ds, 'institutions') as { id: string }[],
+		role: rows(ds, 'roles') as { id: string }[],
+		person: rows(ds, 'people') as { id: string }[],
+		position: rows(ds, 'positions') as { id: string }[],
+		relationship: rows(ds, 'relationships') as { id: string }[],
+		event: rows(ds, 'events') as { id: string }[],
+		era: rows(ds, 'eras') as { id: string }[],
+		agreement: rows(ds, 'agreements') as { id: string }[],
+		'world-claim': rows(ds, 'worldClaims') as { id: string }[],
+		company: companies as { id: string }[],
+		contract: rows(ds, 'contracts') as { id: string }[],
+		licence: rows(ds, 'licences') as { id: string }[],
+		vacancy: rows(ds, 'vacancies') as { id: string }[],
+		declaration: rows(ds, 'declarations') as { id: string }[],
+		education: rows(ds, 'education') as { id: string }[],
+		place: rows(ds, 'places') as { id: string }[],
+		region: rows(ds, 'regions') as { id: string }[]
 	};
 
-	const datasetInput = {
-		records,
-		idIndex: new Map(),
-		basis: new Map(),
-		intervals: new Map(),
-		findings: []
-	};
+	const datasetInput: ParsedDataset = records;
 
-	const ftm = exportFollowTheMoney(datasetInput as never, { datasetName: 'DeepTunisia' });
-	const jsonld = exportJsonLd(datasetInput as never, {
+	const ftm = exportFollowTheMoney(datasetInput, { datasetName: 'DeepTunisia' });
+	const jsonld = exportJsonLd(datasetInput, {
 		baseUrl: 'https://deeptunisia.org',
 		datasetName: 'DeepTunisia'
 	});
-	const csl = exportCslJson(records.source);
-	const bibtex = exportBibtex(records.source);
+	const sourceRows = rows(ds, 'sources');
+	const csl = exportCslJson(sourceRows);
+	const bibtex = exportBibtex(sourceRows);
 
 	writeFileSync(join(outDir, 'deeptunisia.ftm.jsonl'), ftm, 'utf8');
 	writeFileSync(join(outDir, 'deeptunisia.jsonld'), JSON.stringify(jsonld, null, 2) + '\n', 'utf8');
@@ -87,7 +113,7 @@ export function exportDeepTunisiaInterop(options?: {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
 	const outIdx = process.argv.indexOf('--out');
-	const outDir = outIdx !== -1 ? process.argv[outIdx + 1] : undefined;
+	const outDir = outIdx !== -1 && process.argv[outIdx + 1] ? process.argv[outIdx + 1] : undefined;
 	const summary = exportDeepTunisiaInterop(outDir ? { outDir } : undefined);
 	console.log(
 		`  interop exports written to ${summary.outDir}: ${summary.ftmEntities} FtM entities, ${summary.jsonLdNodes} JSON-LD nodes, ${summary.cslSources} CSL sources, ${summary.bibtexBytes} BibTeX bytes (hash ${summary.datasetHash.slice(0, 8)})`
