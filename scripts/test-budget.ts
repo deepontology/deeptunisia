@@ -48,17 +48,17 @@ const MB = 1024 * 1024;
  * and 1 person took the published dataset past 18 MB and the search index
  * past 1.05 MB. Caps raised to 19 MB and 1.15 MB on purpose, in the same
  * change.
- * Raised again 2026-12-26 for the events trilingual translation wave: 172
- * Arabic titles and 285 French/Arabic summaries took the published dataset to
- * 19.3 MB and the static tree to 45.3 MB. Caps raised to 20 MB and 47 MB on
- * purpose, in the same change.
+ * Raised again 2026-12-26 for the trilingual translation wave (events,
+ * institutions, companies, contracts, agreements, places, people summaries):
+ * published dataset 19.5 MB, generated dataset 13.05 MB, static tree 45.8 MB.
+ * Caps raised to 20 MB, 13.5 MB, and 47 MB on purpose, in the same change.
  */
 const CAPS = {
 	'dataset (published)': 20,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 1.15,
 	'record text (fetched)': 2.4,
-	'dataset (generated)': 13,
+	'dataset (generated)': 13.5,
 	'search index': 1.15,
 	'static tree': 47
 };
