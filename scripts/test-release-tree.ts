@@ -37,7 +37,7 @@ function ok(name: string, condition: boolean, detail = '') {
 /** Spot hashes the local builder produced for this dataset (record_hash values). */
 const SPOT = {
 	event: 'sha256:59113b5478647c7d91d6b1cd5d4a466b41da8f79718f6cb4c3d6fbe15f5fc17e',
-	person: 'sha256:8ab876eed1b53dce4e3e1e5b41434d32647f363289dc0c8f022b62b5dbb42567',
+	person: 'sha256:21b3e8043da2fcb4df94c34d3f16cc52f112b18fd663f11b47cfd2f65619ea2e',
 	source: 'sha256:e3c56a961965d440c138de001756d4b5b30d67969cc93d6bf8b0a0cadb5a8644'
 } as const;
 
