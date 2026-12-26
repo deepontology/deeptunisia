@@ -706,6 +706,23 @@
       companies.yaml `registration` field is jurisdiction-bound to Tunisian
       registries and is left unset — the French/Dutch registries were not
       consulted this run."
+  notes_fr:
+    - >-
+      `founded` ~1970 = consortium Airbus Industrie ; la forme juridique Airbus SE remonte à
+      la lignée EADS (2000), renommée Airbus Group en 2014 puis Airbus SE en 2017
+      (Wikipédia). Entreprise étrangère : aucune donnée de registre tunisien n'existe ; le
+      champ `registration` de companies.yaml est lié à la juridiction tunisienne et est
+      laissé vide, les registres français et néerlandais n'ayant pas été consultés lors de
+      cette session.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      `founded` ~1970 = ائتلاف Airbus Industrie؛ أما الشكل القانوني Airbus SE فيعود إلى مسار
+      EADS (2000) الذي أُعيدت تسميته Airbus Group عام 2014 ثم Airbus SE عام 2017
+      (ويكيبيديا). شركة أجنبية: لا توجد بيانات في السجلات التونسية؛ فالحقل `registration` في
+      ملف companies.yaml مقيّد بالولاية القانونية التونسية وتُرك فارغاً، ولم يُطَّلع على
+      السجلين الفرنسي والهولندي خلال هذه الجولة.
+  notes_ar_by: model-reviewed
 - id: eni
   legal_name_en: Eni S.p.A.
   legal_form: S.p.A. (listed on Euronext Milan)
@@ -728,6 +745,22 @@
       Italian state-linked chain (Ministry of Economy and Finance + CDP) — a
       minority, so `state_owned: false` with this note. Tunisia presence since
       1961 (eni.com Tunisia page)."
+  notes_fr:
+    - >-
+      Date de fondation 1953-02-10 selon Wikipédia. Capital social 4 005 358 876 € (bloc
+      siège social enregistré sur eni.com). Environ 32 % des actions sont détenues par la
+      chaîne liée à l'État italien (ministère de l'Économie et des Finances + CDP), soit une
+      participation minoritaire ; `state_owned: false` est donc retenu avec cette note.
+      Présence en Tunisie depuis 1961 (page Tunisie d'eni.com).
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تاريخ التأسيس 1953-02-10 وفق ويكيبيديا. رأس المال 4,005,358,876 يورو (بيانات المقر
+      المسجّل على موقع eni.com). نحو 32% من الأسهم مملوكة عبر السلسلة المرتبطة بالدولة
+      الإيطالية (وزارة الاقتصاد والمالية + CDP)، وهي حصة أقلية، لذلك ضُبط الحقل
+      `state_owned: false` مع هذه الملاحظة. الحضور في تونس منذ عام 1961 (صفحة تونس على
+      eni.com).
+  notes_ar_by: model-reviewed
 - id: alstom
   legal_name_en: Alstom SA
   legal_form: SA (listed on Euronext Paris)
@@ -747,6 +780,18 @@
     - "`founded` 1928 = Alsthom; the Alstom SA line dates from GEC-Alsthom
       (1989) and the 1998 flotation (Wikipedia). French company — no Tunisian
       registry record; `registration` left unset."
+  notes_fr:
+    - >-
+      `founded` 1928 = Alsthom ; la lignée Alstom SA remonte à GEC-Alsthom (1989) et à
+      l'introduction en bourse de 1998 (Wikipédia). Entreprise française : aucun
+      enregistrement au registre tunisien ; `registration` est laissé vide.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      `founded` 1928 = شركة Alsthom؛ ويعود مسار Alstom SA إلى GEC-Alsthom (1989) والإدراج في
+      البورصة عام 1998 (ويكيبيديا). شركة فرنسية: لا يوجد لها قيد في السجل التونسي، لذلك تُرك
+      الحقل `registration` فارغاً.
+  notes_ar_by: model-reviewed
 - id: caf
   legal_name_en: Construcciones y Auxiliar de Ferrocarriles, S.A. (CAF)
   legal_form: "S.A. (listed on the Madrid stock exchange, BME: CAF)"
@@ -766,6 +811,17 @@
     - Founding date per Wikipedia (Compañía Auxiliar de Ferrocarriles,
       1917-03-04). Spanish company — no Tunisian registry record; `registration`
       left unset.
+  notes_fr:
+    - >-
+      Date de fondation selon Wikipédia (Compañía Auxiliar de Ferrocarriles, 1917-03-04).
+      Entreprise espagnole : aucun enregistrement au registre tunisien ; `registration` est
+      laissé vide.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تاريخ التأسيس وفق ويكيبيديا (Compañía Auxiliar de Ferrocarriles، 1917-03-04). شركة
+      إسبانية: لا يوجد لها قيد في السجل التونسي، لذلك تُرك الحقل `registration` فارغاً.
+  notes_ar_by: model-reviewed
 - id: badc
   legal_name_en: Bangladesh Agricultural Development Corporation (BADC)
   legal_form: autonomous government body under the Ministry of Agriculture (Bangladesh)
@@ -787,6 +843,20 @@
       Corporation under Ordinance XXXVII of 1961; renamed BADC (Wikipedia,
       Banglapedia; TBS confirms the 16 October 1961 date). Statutory government
       body, hence `state_owned: true`."
+  notes_fr:
+    - >-
+      Créée le 16 octobre 1961 sous le nom d'East Pakistan Agricultural Development
+      Corporation en vertu de l'ordonnance XXXVII de 1961 ; renommée BADC (Wikipédia,
+      Banglapedia ; TBS confirme la date du 16 octobre 1961). Organisme gouvernemental
+      statutaire, d'où `state_owned: true`.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تأسست في 16 أكتوبر 1961 باسم مؤسسة التنمية الزراعية لشرق باكستان (East Pakistan
+      Agricultural Development Corporation) بمقتضى الأمر XXXVII لسنة 1961؛ وأُعيدت تسميتها
+      BADC (ويكيبيديا، بنغلابيديا؛ ويؤكد موقع TBS تاريخ 16 أكتوبر 1961). هيئة حكومية
+      قانونية، ولذلك ضُبط الحقل `state_owned: true`.
+  notes_ar_by: model-reviewed
 - id: jica
   legal_name_en: Japan International Cooperation Agency (JICA)
   legal_form: Incorporated Administrative Agency (Japan)
@@ -808,6 +878,19 @@
       jica.go.jp). A Japanese government agency — `state_owned: true` — not a
       commercial company; typed state-enterprise for lack of a closer
       institution type."
+  notes_fr:
+    - >-
+      Créée en août 1974 ; réorganisée en agence administrative incorporée le 1er octobre
+      2003 ; capital de 8 544 milliards de yens (février 2026, jica.go.jp). Agence
+      gouvernementale japonaise (`state_owned: true`) et non entreprise commerciale ;
+      classée en state-enterprise faute de type d'institution plus proche.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تأسست في أغسطس 1974؛ وأُعيد تنظيمها كوكالة إدارية مستقلة في 1 أكتوبر 2003؛ رأس المال
+      8,544 مليار ين (فبراير 2026، jica.go.jp). وكالة حكومية يابانية (`state_owned: true`)
+      وليست شركة تجارية؛ صُنّفت كـ state-enterprise لعدم وجود نوع مؤسساتي أقرب.
+  notes_ar_by: model-reviewed
 - id: terna
   legal_name_en: Terna S.p.A.
   legal_form: S.p.A. (listed on Euronext Milan since June 2004)
@@ -828,6 +911,21 @@
       note. The candidate's 1999 founding year is omitted because its cited
       Wikipedia page was not imported as a source record; no date is inferred
       here."
+  notes_fr:
+    - >-
+      Cotée depuis juin 2004 selon le rapport de gouvernance d'entreprise de Terna ;
+      principal actionnaire : CDP Reti S.p.A. (29,851 %, filiale de la Cassa Depositi e
+      Prestiti), soit une minorité liée à l'État, d'où `state_owned: false` avec cette note.
+      L'année de fondation 1999 proposée initialement est omise car la page Wikipédia citée
+      n'a pas été importée comme fiche source ; aucune date n'est inférée ici.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      مدرجة منذ يونيو 2004 وفق تقرير الحوكمة لشركة تيرنا؛ وأكبر مساهم هو CDP Reti S.p.A.
+      (بنسبة 29.851%، فرع لـ Cassa Depositi e Prestiti)، وهي أقلية مرتبطة بالدولة، لذلك ضُبط
+      الحقل `state_owned: false` مع هذه الملاحظة. وحُذفت سنة التأسيس المقترحة 1999 لأن صفحة
+      ويكيبيديا المستشهد بها لم تُستورد كبطاقة مصدر؛ ولا يُستنتج أي تاريخ هنا.
+  notes_ar_by: model-reviewed
 - id: solar-water-plc
   legal_name_en: Solar Water PLC
   legal_form: Public limited company (United Kingdom)
@@ -850,6 +948,25 @@
       `registration.registry` field only accepts the Tunisian registries
       (jurisdiction-bound); a schema/jurisdiction extension would be needed to
       carry the Companies House reference structurally.
+  notes_fr:
+    - >-
+      Numéro UK Companies House 04094302 ; constituée le 23 octobre 2000 ; siège social 19
+      Marina Point, Lensbury Avenue, Imperial Wharf, London SW6 2GX ; code SIC 36000
+      (captage, traitement et distribution d'eau). Le numéro d'immatriculation est consigné
+      ici dans les notes car le champ `registration.registry` de companies.yaml n'accepte
+      que les registres tunisiens (liés à la juridiction) ; une extension de
+      schéma/juridiction serait nécessaire pour porter la référence Companies House de
+      manière structurée.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      رقم التسجيل في سجل الشركات البريطاني (UK Companies House): 04094302؛ تأسست في 23
+      أكتوبر 2000؛ المقر المسجّل 19 Marina Point, Lensbury Avenue, Imperial Wharf, London
+      SW6 2GX؛ رمز النشاط SIC 36000 (جمع المياه ومعالجتها وتوزيعها). أُدرج رقم التسجيل هنا
+      ضمن الملاحظات لأن حقل `registration.registry` في companies.yaml لا يقبل سوى السجلات
+      التونسية (المرتبطة بالولاية القانونية)؛ ويتطلب حمل مرجع Companies House بشكل مهيكل
+      توسيع المخطط والولاية القانونية.
+  notes_ar_by: model-reviewed
 
 - id: tunisie-autoroutes
   legal_name_fr: Tunisie Autoroutes
@@ -895,6 +1012,19 @@
       Debt above 1.8 bn dinars; cumulative losses 176.1 MDT at last published
       audits; 200 MDT of the state budget went to servicing its debt (Kapitalis,
       13 Aug 2026). Figures are attributed reporting, not audited here.
+  notes_fr:
+    - >-
+      Dette supérieure à 1,8 milliard de dinars ; pertes cumulées de 176,1 MDT aux derniers
+      audits publiés ; 200 MDT du budget de l'État consacrés au service de sa dette
+      (Kapitalis, 13 août 2026). Chiffres issus de comptes rendus attribués, non audités
+      ici.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      مديونية تفوق 1.8 مليار دينار؛ خسائر متراكمة بقيمة 176.1 مليون دينار تونسي وفق آخر
+      التدقيقات المنشورة؛ تخصيص 200 مليون دينار تونسي من ميزانية الدولة لخدمة دينها
+      (Kapitalis، 13 أغسطس 2026). أرقام منسوبة إلى تقارير صحفية وليست مدقّقة هنا.
+  notes_ar_by: model-reviewed
   sources:
     - kapitalis-autoroutes-a1-a2-2026
 
@@ -943,6 +1073,18 @@
       Shareholding per IlBoursa (undated): Arab Bank PLC 64.24%, public 30.44%,
       Groupe Zerzeri 5.32%. Capital increase December 2025 (128 -> 150 million
       titles) post-dates those percentages. ISIN TN0003600350.
+  notes_fr:
+    - >-
+      Actionnariat selon IlBoursa (non daté) : Arab Bank PLC 64,24 %, public 30,44 %, Groupe
+      Zerzeri 5,32 %. L'augmentation de capital de décembre 2025 (128 -> 150 millions de
+      titres) est postérieure à ces pourcentages. ISIN TN0003600350.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      هيكل المساهمة وفق IlBoursa (غير مؤرخ): Arab Bank PLC بنسبة 64.24%، العموم بنسبة
+      30.44%، مجموعة زرزري بنسبة 5.32%. وجاءت الزيادة في رأس المال في ديسمبر 2025 (من 128
+      إلى 150 مليون سهم) بعد تاريخ هذه النسب. رمز ISIN: TN0003600350.
+  notes_ar_by: model-reviewed
   sources:
     - source-ilboursa-atb-profile
 
@@ -954,6 +1096,36 @@
   confidence: B
   basis: reported
   notes: ["German building-materials group specialising in gypsum. Kapitalis and African Manager both report the group entered the Tunisian market in 2004 through the acquisition of Les Plâtres Tunisiens at Meknassi (Sidi Bouzid governorate), the platform managing its commercial activity for the Maghreb and Africa. No RCC/CIN number, legal form, capital or exact incorporation date was found this run — left unset, not guessed.", "On 17 September 2026 the Tataouine governor chaired a working session with regional services and Knauf representatives on a planned 70 MDT gypsum extraction and processing unit in Tataouine, a project on hold since 2012; the land-tenure terms are not settled. This is an announced investment, not an awarded contract or a start of works."]
+  notes_fr:
+    - >-
+      Groupe allemand de matériaux de construction spécialisé dans le gypse. Kapitalis et
+      African Manager rapportent tous deux que le groupe est entré sur le marché tunisien en
+      2004 via l'acquisition de Les Plâtres Tunisiens à Meknassi (gouvernorat de Sidi
+      Bouzid), plateforme assurant la gestion de son activité commerciale pour le Maghreb et
+      l'Afrique. Aucun numéro RCC/CIN, aucune forme juridique, aucun capital ni aucune date
+      exacte de constitution n'a été trouvé lors de cette session : champs laissés vides et
+      non devinés.
+    - >-
+      Le 17 septembre 2026, le gouverneur de Tataouine a présidé une séance de travail avec
+      les services régionaux et des représentants de Knauf au sujet d'un projet d'unité
+      d'extraction et de transformation de gypse de 70 MDT à Tataouine, projet à l'arrêt
+      depuis 2012 ; les conditions foncières ne sont pas réglées. Il s'agit d'un
+      investissement annoncé, et non d'un marché attribué ou d'un démarrage de travaux.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      مجموعة ألمانية لمواد البناء متخصصة في الجبس. أفاد موقعا Kapitalis وAfrican Manager بأن
+      المجموعة دخلت السوق التونسية عام 2004 عبر الاستحواذ على شركة «الجبس التونسي» (Les
+      Plâtres Tunisiens) في المكناسي (ولاية سيدي بوزيد)، وهي المنصة التي تدير نشاطها التجاري
+      لمنطقة المغرب العربي وإفريقيا. لم يُعثر على رقم سجل تجاري أو معرف جبائي (RCC/CIN) أو
+      شكل قانوني أو رأس مال أو تاريخ تأسيس دقيق خلال هذه الجولة، فتُركت الحقول فارغة دون
+      تخمين.
+    - >-
+      في 17 سبتمبر 2026، ترأس والي تطاوين جلسة عمل مع المصالح الجهوية وممثلين عن شركة كناف
+      حول مشروع وحدة لاستخراج الجبس وتحويله بقيمة 70 مليون دينار تونسي في تطاوين، وهو مشروع
+      متوقف منذ عام 2012؛ ولم تُحسم بعد الترتيبات العقارية. ويمثل ذلك استثماراً معلناً لا
+      صفقة مسندة أو بداية أشغال.
+  notes_ar_by: model-reviewed
   sources: [kapitalis-knauf-tataouine-2026-09-18, african-manager-knauf-tataouine-2026-09-18]
 
 - id: eurostat-tunisie
@@ -966,6 +1138,36 @@
   verification: needs-primary-source
   attributed_to: "Kapitalis and African Manager, reporting the 14 September 2026 inauguration"
   notes: ["Tunisian subsidiary of the French Eurostat Group (Toulouse), inaugurated at Tunis on 14 September 2026 in the presence of French ambassador Anne Guéguen and Slim Ferchichi of the Industry, Mines and Energy ministry. Site 1,500 m²; 28 employees; two thermoforming lines, two machining centres and an assembly workshop; the group states the site should eventually generate 20% of its value and lead MEA sales (Kapitalis; African Manager).", "Group figures as printed by Kapitalis: 50 years of experience, more than EUR 10m invested to date, three plants (France, Poland, Tunisia), 150 employees and EUR 35m revenue, 80% export. African Manager relays the French embassy's frame of 1,700 French-participation firms employing over 170,000 people in Tunisia. No RCC/CIN, legal form or capital found this run — omitted."]
+  notes_fr:
+    - >-
+      Filiale tunisienne du groupe français Eurostat (Toulouse), inaugurée à Tunis le 14
+      septembre 2026 en présence de l'ambassadrice de France Anne Guéguen et de Slim
+      Ferchichi du ministère de l'Industrie, des Mines et de l'Énergie. Site de 1 500 m² ;
+      28 salariés ; deux lignes de thermoformage, deux centres d'usinage et un atelier
+      d'assemblage ; le groupe indique que le site devrait à terme générer 20 % de sa valeur
+      et piloter les ventes MEA (Kapitalis ; African Manager).
+    - >-
+      Chiffres du groupe tels qu'imprimés par Kapitalis : 50 ans d'expérience, plus de 10
+      millions d'euros investis à ce jour, trois usines (France, Pologne, Tunisie), 150
+      salariés et 35 millions d'euros de chiffre d'affaires, dont 80 % à l'export. African
+      Manager relaie le cadrage de l'ambassade de France évoquant 1 700 entreprises à
+      participation française employant plus de 170 000 personnes en Tunisie. Aucun RCC/CIN,
+      forme juridique ni capital trouvé lors de cette session : omis.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      فرع تونسي لمجموعة أوروستات الفرنسية (تولوز)، دُشّن في تونس العاصمة يوم 14 سبتمبر 2026
+      بحضور السفيرة الفرنسية آن غيغن وسليم فرشيشي عن وزارة الصناعة والمناجم والطاقة. تبلغ
+      مساحة الموقع 1,500 م² ويضم 28 موظفاً وخطّين للتشكيل الحراري ومركزين لتصنيع القوالب
+      وورشة للتجميع؛ وتذكر المجموعة أنه يُرتقب أن يولّد الموقع في نهاية المطاف 20% من قيمتها
+      وأن يقود مبيعات منطقة الشرق الأوسط وإفريقيا (Kapitalis؛ African Manager).
+    - >-
+      أرقام المجموعة كما أوردها موقع Kapitalis: 50 عاماً من الخبرة، أكثر من 10 ملايين يورو
+      مستثمرة حتى اليوم، ثلاثة مصانع (فرنسا وبولندا وتونس)، 150 موظفاً ورقم معاملات بقيمة 35
+      مليون يورو منها 80% للتصدير. وينقل موقع African Manager معطيات السفارة الفرنسية بشأن
+      وجود 1,700 شركة ذات مساهمة فرنسية تشغّل أكثر من 170,000 شخص في تونس. لم يُعثر على رقم
+      RCC/CIN أو شكل قانوني أو رأس مال خلال هذه الجولة، فحُذفت.
+  notes_ar_by: model-reviewed
   sources: [kapitalis-eurostat-tunisie-2026-09-15, african-manager-eurostat-tunisie-2026-09-16]
 
 - id: aksa-composites
@@ -989,6 +1191,35 @@
       investment, not a capital amount at a balance-sheet date, and the
       `capital` field is left empty. The record is single-outlet and
       association-sourced, so it is graded C.
+  notes_fr:
+    - >-
+      Entreprise turque et filiale du groupe Akkök. Elle a signé son bail industriel au
+      technopole de Borj Cédria le 24 septembre 2026, avec un investissement initial annoncé
+      de 5 millions USD, selon le compte rendu de l'association professionnelle Gitas relayé
+      par Kapitalis. Aucun numéro RCC/CIN, aucune forme juridique ni aucun montant de
+      capital n'a été trouvé dans les sources lues, de sorte qu'aucun n'est indiqué : les 5
+      millions USD représentent un investissement annoncé et non un capital à une date de
+      bilan, et le champ `capital` est laissé vide.
+    - >-
+      Aucune date de constitution, aucun numéro RCC/CIN, aucune forme juridique ni aucun
+      montant de capital n'a été trouvé dans les sources lues, de sorte qu'aucun n'est
+      indiqué : les 5 millions USD représentent un investissement annoncé et non un capital
+      à une date de bilan, et le champ `capital` est laissé vide. La fiche repose sur une
+      source unique issue d'une association professionnelle, d'où sa note C.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      شركة تركية وفرع لمجموعة أكوك (Akkök). وقّعت عقد إيجارها الصناعي بالقطب التكنولوجي ببرج
+      السدرية يوم 24 سبتمبر 2026 باستثمار أولي معلن قدره 5 ملايين دولار أمريكي، وفق رواية
+      الجمعية المهنية Gitas كما نقلها موقع Kapitalis. لم يُعثر على رقم RCC/CIN أو شكل قانوني
+      أو مبلغ رأس مال في المصادر المقروءة فلم يُذكر أي منها: فمبلغ 5 ملايين دولار أمريكي
+      استثمار معلن وليس رأس مال في تاريخ موازنة، وتُرك حقل `capital` فارغاً.
+    - >-
+      لم يُعثر على تاريخ تأسيس أو رقم RCC/CIN أو شكل قانوني أو مبلغ رأس مال في المصادر
+      المقروءة فلم يُذكر أي منها: فمبلغ 5 ملايين دولار أمريكي استثمار معلن وليس رأس مال في
+      تاريخ موازنة، وتُرك حقل `capital` فارغاً. تستند البطاقة إلى مصدر وحيد صادر عن جمعية
+      مهنية، لذلك صُنّفت في الدرجة C.
+  notes_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -1082,6 +1313,118 @@
       at 30/06/2026. MicroRate institutional rating β+ with stable outlook,
       October 2025. These are issuer-disclosed items, not a court or
       administration finding.
+  notes_fr:
+    - >-
+      Objet et forme : société anonyme de microfinance régie par le décret-loi n° 2011-117
+      du 5 novembre 2011, modifié par la loi n° 2014-46 du 24 juillet 2014 ; date de
+      constitution 26/03/2013 ; siège social 2, place Mendès France, Mutuelleville, 1082
+      Tunis ; identifiant unique 1292840N. Le numéro RCC n'est pas donné dans les sources
+      lues : le champ `registration` est omis plutôt que rempli par approximation, et un
+      extrait BRCT/RNE reste à demander.
+    - >-
+      Agrément : approbation du projet par l'Autorité de Contrôle de la Microfinance (ACM)
+      en février 2014, autorisation d'exercer du ministère des Finances le 28 mars 2014,
+      début de l'activité de microcrédit le 19 mai 2014. Le document de référence présente
+      Taysir comme la première institution de microfinance agréée en Tunisie au titre du
+      décret-loi 2011-117 ; la date d'autorisation est documentée, le rang de « première »
+      est la formulation de la société.
+    - >-
+      Actionnariat au 30/09/2026 : Horchani Finance SARL, 2 629 880 actions (26 298 800 DT,
+      99,9954 %) ; Horchani Pêches, Horchani Distribution des Produits de la Mer, Société
+      Tunisienne de Matériaux de Constructions, Rached Horchani, Naila Bsiri Horchani et Rim
+      Loukil, 20 actions chacun (0,0008 %), soit 7 actionnaires (4 personnes morales, 3
+      personnes physiques). Le document de référence décrit Horchani Finance comme une SARL
+      créée en novembre 2013, elle-même détentrice au 31/12/2025 de participations dans BH
+      Bank (18,55 %), BIAT (7,17 %), Amen Bank (5,00 %), Tunisie Leasing (8,66 %), Attijari
+      Leasing (9,09 %) et STAR (4,15 %).
+    - >-
+      Aucun lien de famille ou de propriété entre le groupe Horchani de Rached Horchani et
+      la fiche personne farhat-horchani n'est établi par les sources lues ; aucun lien n'est
+      affirmé ici.
+    - >-
+      Capital : 3 000 000 DT à la constitution (AGC du 26/03/2013, 30 000 actions de 100 DT)
+      ; 26 300 000 DT au 31/12/2025 (263 000 actions de 100 DT) ; l'AGE du 16/10/2026 a
+      divisé la valeur nominale de 100 DT à 10 DT, portant le nombre d'actions à 2 630 000
+      sans changer le capital. L'offre au public de 526 000 actions (20,0 %) est décrite par
+      l'avis de la BVMT sans préciser s'il s'agit d'actions nouvelles ou d'actions cédées
+      par les actionnaires existants ; le point n'est pas tranché ici.
+    - >-
+      Chiffres clés au 30/09/2026 : 49 614 clients actifs (43 593 un an plus tôt, +13,8 %) ;
+      35 agences dans 22 gouvernorats (33 agences à fin 2025) ; encours brut de crédits
+      252,0 MDT (200,8 MDT un an plus tôt, +25,48 %) ; produit net des activités de
+      microfinance 35,3 MDT (+13,34 %) ; résultat net 2025 17,5 MDT (14,3 MDT en 2024, +22,6
+      %) ; fonds propres 47,9 MDT à fin 2025 ; 398 salariés au 31/12/2025 dont 58 % de
+      femmes ; objectif de 50 agences à fin 2030 et projet de transformation digitale.
+    - >-
+      Introduction en Bourse : accord de principe du conseil d'administration de la BVMT le
+      4 décembre 2026 pour l'admission de 2 630 000 actions au marché principal ; offre au
+      public de 526 000 actions (20,0 %) par offre à prix ouvert, Tunisie Valeurs comme
+      intermédiaire introducteur ; note d'opération visée par le CMF encore requise.
+      Document de référence 2026-2 enregistré par le CMF le 30 novembre 2026.
+    - >-
+      Revue de diligence raisonnable de Grant Thornton divulguée dans le document de
+      référence : un risque fiscal supplémentaire non couvert de 742 kDT au 31/12/2025,
+      porté à 930 kDT au 30/06/2026 ; un risque social supplémentaire non couvert de 22 kDT
+      au 30/06/2026 ; un actif net ajusté de 47,9 MDT au 31/12/2025 et 57,2 MDT au
+      30/06/2026. Notation institutionnelle MicroRate β+ avec perspective stable, octobre
+      2025. Il s'agit d'éléments déclarés par l'émetteur, et non d'une décision judiciaire
+      ou administrative.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      الغرض والشكل القانوني: شركة خفية الاسم للتمويل الصغير خاضعة للمرسوم عدد 2011-117
+      المؤرخ في 5 نوفمبر 2011، المعدّل بالقانون عدد 2014-46 المؤرخ في 24 يوليو 2014؛ تاريخ
+      التأسيس 26/03/2013؛ المقر الاجتماعي: 2 ساحة منديس فرانس، ميتوالفيل، 1082 تونس؛ المعرّف
+      الوحيد 1292840N. لم يرد رقم السجل التجاري (RCC) في المصادر المقروءة: لذلك حُذف حقل
+      `registration` بدلاً من ملئه بتقدير تقريبي، ويبقى استخراج مستند من السجل الوطني
+      للمؤسسات (BRCT/RNE) مطلوباً.
+    - >-
+      الاعتماد: موافقة هيئة رقابة التمويل الصغير (ACM) على المشروع في فبراير 2014، وترخيص
+      وزارة المالية بمزاولة النشاط في 28 مارس 2014، وانطلاق نشاط القروض الصغرى في 19 مايو
+      2014. وتقدّم الوثيقة المرجعية تيسير بوصفها أول مؤسسة تمويل صغير مرخّص لها في تونس
+      بمقتضى المرسوم عدد 2011-117؛ وتاريخ الترخيص موثّق، أما وصف «الأولى» فهو صياغة الشركة
+      نفسها.
+    - >-
+      هيكل المساهمة في 30/09/2026: شركة Horchani Finance ذات المسؤولية المحدودة: 2,629,880
+      سهماً (26,298,800 د.ت، 99.9954%)؛ وكل من Horchani Pêches وHorchani Distribution des
+      Produits de la Mer والشركة التونسية لمواد البناء (Société Tunisienne de Matériaux de
+      Constructions) وراشد حرشاني ونائلة بصيري حرشاني وريم لوكيل: 20 سهماً لكل واحد
+      (0.0008%)، أي إجمالي 7 مساهمين (4 ذوات معنوية و3 أشخاص طبيعيين). وتصف الوثيقة المرجعية
+      Horchani Finance بأنها شركة ذات مسؤولية محدودة تأسست في نوفمبر 2013 وتمتلك بدورها في
+      31/12/2025 مساهمات في بنك الإسكان BH Bank (18.55%)، وBIAT (7.17%)، وبنك الأمان Amen
+      Bank (5.00%)، وتونس للإيجار المالي Tunisie Leasing (8.66%)، والتجاري للإيجار المالي
+      Attijari Leasing (9.09%)، وشركة ستار STAR (4.15%).
+    - >-
+      لا تثبت المصادر المقروءة وجود أي صلة قرابة أو ملكية بين مجموعة حرشاني التابعة لراشد
+      حرشاني وبطاقة الشخص farhat-horchani؛ ولا يُؤكّد أي رابط هنا.
+    - >-
+      رأس المال: 3,000,000 د.ت عند التأسيس (الجلسة العامة التأسيسية بتاريخ 26/03/2013،
+      30,000 سهم بقيمة 100 د.ت)؛ و26,300,000 د.ت في 31/12/2025 (263,000 سهم بقيمة 100 د.ت)؛
+      وقامت الجلسة العامة الخارقة للعادة بتاريخ 16/10/2026 بتقسيم القيمة الاسمية من 100 د.ت
+      إلى 10 د.ت، مما رفع عدد الأسهم إلى 2,630,000 سهم دون تغيير رأس المال. ويصف بلاغ بورصة
+      تونس العرض العمومي البالغ 526,000 سهم (20.0%) دون توضيح ما إذا كانت أسهماً جديدة أو
+      أسهماً مفوّتة من طرف المساهمين الحاليين؛ ولم يُحسم هذا الأمر هنا.
+    - >-
+      الأرقام الرئيسية في 30/09/2026: 49,614 عميلاً نشطاً (مقابل 43,593 قبل عام، +13.8%)؛ 35
+      وكالة في 22 ولاية (33 وكالة في نهاية 2025)؛ قائم القروض الخام 252.0 م.د.ت (200.8 م.د.ت
+      قبل عام، +25.48%)؛ الناتج الصافي لأنشطة التمويل الصغير 35.3 م.د.ت (+13.34%)؛ النتيجة
+      الصافية لعام 2025: 17.5 م.د.ت (14.3 م.د.ت في 2024، +22.6%)؛ الأموال الذاتية 47.9 م.د.ت
+      في نهاية 2025؛ 398 موظفاً في 31/12/2025 بينهم 58% من النساء؛ هدف الوصول إلى 50 وكالة
+      بنهاية 2030 ومشروع تحوّل رقمي.
+    - >-
+      الإدراج في البورصة: موافقة مبدئية من مجلس إدارة بورصة تونس (BVMT) بتاريخ 4 ديسمبر 2026
+      على إدراج 2,630,000 سهم في السوق الرئيسية؛ عرض عمومي لـ 526,000 سهم (20.0%) عبر عرض
+      بسعر مفتوح، مع تولي «تونس للأوراق المالية» (Tunisie Valeurs) دور الوسيط المُدرِج؛ ولا
+      تزال مذكرة العملية المؤشّر عليها من هيئة السوق المالية (CMF) مطلوبة. وسُجلت الوثيقة
+      المرجعية 2026-2 لدى هيئة السوق المالية بتاريخ 30 نوفمبر 2026.
+    - >-
+      أعمال العناية الواجبة لمكتب Grant Thornton المفصح عنها في الوثيقة المرجعية: خطر جبائي
+      إضافي غير مغطّى بقيمة 742 ألف دينار تونسي في 31/12/2025، ارتفع إلى 930 ألف دينار تونسي
+      في 30/06/2026؛ وخطر اجتماعي إضافي غير مغطّى بقيمة 22 ألف دينار تونسي في 30/06/2026؛
+      وصافي أصول معدّل بقيمة 47.9 م.د.ت في 31/12/2025 و57.2 م.د.ت في 30/06/2026. تصنيف
+      مؤسساتي من MicroRate بدرجة β+ مع نظرة مستقبلية مستقرة، أكتوبر 2025. وهذه معطيات مفصح
+      عنها من طرف المُصدِر وليست حكماً قضائياً أو قراراً إدارياً.
+  notes_ar_by: model-reviewed
   reasoning: >-
     The record is graded A because every field it asserts (legal form,
     constitution date, capital and its balance-sheet date, state ownership,
@@ -1117,6 +1460,129 @@
     the point is recorded as an open dispute on this record.'
   - Detention lead, not a record. On 27 November 2024 an investigating judge at the Sousse 1 court placed a former STIA chief executive under a detention warrant on suspicion of financial and administrative corruption, according to Mosaique FM as relayed by DirectInfo (28 November 2024) and African Manager (9 December 2026). No name, court record or person id exists in the graph. DirectInfo calls the company "Société tunisienne de fabrication de voitures", while African Manager calls it STIA, and both cite the same court, date and radio source. The draft resolutions do not say whether the detained former chief executive is the manager blamed for the accounting delay.
   - The 16 December 2026 meeting is a future scheduled act, not a completed one. The convocation itself is the dated act recorded in the event candidate. The liquidator's name, the successor auditor's name and the measures the liquidator is asked to take are left blank in the draft resolutions.
+  notes_fr:
+    - >-
+      Identité et lacune de registre. Société anonyme, siège social Avenue Taha Hussein,
+      4000 Sousse ; la liste des sociétés faisant appel public à l'épargne de la CMF indique
+      Rue Taha Houcine, Khezama Est, 4000 Sousse. L'avis de la CMF et la convocation du 7
+      décembre 2026 décrivent tous deux la société comme "en liquidation". Aucun numéro
+      RCC/CIN, date d'immatriculation ni capital fixé dans un document primaire n'a été
+      trouvé : les champs `registration` et `cin` sont omis, non devinés, et un extrait
+      BRCT/RNE reste à demander.
+    - >-
+      Fondation et activité. Fondée à Sousse le 30 mars 1961 (Wikipédia FR ; African Manager
+      ; Leaders, 19 décembre 2008). Elle a assemblé la Renault 4 dès janvier 1964, les
+      Citroën 2CV et 3CV dès 1972 ainsi que des modèles Renault et Peugeot ; à partir de
+      1987, elle a arrêté les véhicules de tourisme et les utilitaires légers pour se
+      concentrer sur les bus, autocars, camions et autres poids lourds en CKD. Leaders (19
+      décembre 2008) mentionne un capital de 20 millions TND, présenté comme en vigueur à
+      cette date ; aucune date de bilan n'ayant été trouvée, ce capital est conservé dans
+      cette note comme chiffre rapporté, et non comme champ structuré.
+    - >-
+      Privatisation et cession d'actifs de 2009. L'État a lancé la privatisation en 2006. La
+      CAREPP a décidé le 25 novembre 2008 de privatiser la STIA par cession d'actifs sur
+      appel d'offres à la Société Le Moteur (pm.gov.tn). Wikipédia FR et African Manager
+      indiquent que le groupe Mabrouk, via ICAR, a repris l'ensemble des actifs et de
+      l'activité en février 2009 ; Leaders rapportait le 19 décembre 2008 que Mabrouk était
+      le seul soumissionnaire du second tour pour 99,99 pour cent de la STIA. Tustex (4 mars
+      2009) annonce une assemblée générale extraordinaire le 27 mars 2009 avec la cession
+      des actifs de la société à l'ordre du jour, et L'Économiste (26 décembre 2025) décrit
+      le transfert des actifs d'exploitation à ICAR en 2009, locaux, stocks et fonds de
+      commerce compris, pour plus de 31 millions TND. Les sources décrivent donc une cession
+      d'actifs, et non un transfert documenté des actions de l'entité en liquidation. Les
+      estimations de prix divergent (4,5 millions TND en février 2008, environ 20 millions
+      TND en décembre 2008, plus de 31 millions TND en 2025), de sorte qu'aucun prix n'est
+      retenu.
+    - >-
+      Liquidation et participation résiduelle. La CMF répertorie la STIA comme "en
+      liquidation" et a publié ses comptes 2012-2017 pour approbation lors d'assemblées
+      générales ordinaires en janvier et décembre 2025. L'Économiste situe le début de la
+      dissolution anticipée en mars 2018 ; le premier exercice de la convocation CMF
+      s'achève le 7 mars 2018 et le suivant débute le 8 mars 2018, ce qui concorde avec une
+      dissolution en mars 2018, mais la date de l'assemblée générale extraordinaire n'est
+      pas précisée dans les sources lues. Les comptes consolidés audités de la STB pour 2025
+      incluent la STIA parmi les sociétés exclues du périmètre de consolidation car en
+      liquidation ou en situation compromise, ce qui suggère que la STB conserve une
+      participation dans la coquille ; le pourcentage n'est pas indiqué. Le même rapport
+      décrit GEVE, société détenue à 50/50 par la STB et la BNA, créée pour détenir et
+      revendre les actifs de la STIA. `state_owned: false` décrit l'activité opérationnelle
+      privatisée, et non l'absence documentée d'une participation résiduelle de l'État ou de
+      la STB dans l'entité en liquidation ; le point est enregistré comme dispute ouverte
+      sur cette fiche.
+    - >-
+      Piste de détention, et non fiche constituée. Le 27 novembre 2024, un juge
+      d'instruction près le tribunal de Sousse 1 a placé un ancien PDG de la STIA sous
+      mandat de dépôt sur soupçons de corruption financière et administrative, selon
+      Mosaïque FM relayé par DirectInfo (28 novembre 2024) et African Manager (9 décembre
+      2026). Aucun nom, dossier judiciaire ni identifiant de personne n'existe dans le
+      graphe. DirectInfo nomme l'entreprise "Société tunisienne de fabrication de voitures",
+      tandis qu'African Manager l'appelle STIA, tous deux citant le même tribunal, la même
+      date et la même radio. Les projets de résolutions ne précisent pas si l'ancien PDG
+      détenu est le dirigeant mis en cause pour le retard comptable.
+    - >-
+      L'assemblée du 16 décembre 2026 est un acte futur programmé et non un acte accompli.
+      La convocation elle-même constitue l'acte daté consigné dans la fiche événement
+      candidate. Le nom du liquidateur, le nom du commissaire aux comptes successeur et les
+      mesures demandées au liquidateur sont laissés en blanc dans les projets de
+      résolutions.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      الهوية ونقص بيانات السجل. شركة خفية الاسم، مقرها الاجتماعي شارع طه حسين، 4000 سوسة؛
+      وتورد قائمة هيئة السوق المالية (CMF) للشركات ذات المساهمة العامة نهج طه حسين، خزامة
+      الشرقية، 4000 سوسة. ويصف كل من إعلان الهيئة ودعوة الاجتماع المؤرخة في 7 ديسمبر 2026
+      الشركة بأنها «في حالة تصفية» ("en liquidation"). لم يُعثر على رقم RCC/CIN أو تاريخ قيد
+      أو رأس مال مثبّت في وثيقة أولية، ولذلك حُذف حقلا `registration` و`cin` دون تخمين،
+      ويبقى استخراج مستند من السجل الوطني للمؤسسات (BRCT/RNE) مطلوباً.
+    - >-
+      التأسيس والنشاط. تأسست في سوسة بتاريخ 30 مارس 1961 (ويكيبيديا الفرنسية؛ African
+      Manager؛ Leaders في 19 ديسمبر 2008). وقامت بتجميع سيارة رينو 4 منذ يناير 1964، وستروين
+      2CV و3CV منذ 1972 وطرازات رينو وبيجو؛ وابتداءً من عام 1987 أوقفت السيارات السياحية
+      والمركبات الخفيفة وركّزت على الحافلات والشاحنات والمركبات الثقيلة بنظام CKD. ويذكر
+      موقع Leaders (19 ديسمبر 2008) رأس مال قدره 20 مليون دينار تونسي قُدّم باعتباره الساري
+      في ذلك التاريخ؛ ولم يُعثر على تاريخ موازنة، فحُفظ رأس المال في هذه الملاحظة كرقم مروي
+      لا كحقل مهيكل.
+    - >-
+      الخصخصة وتفويت الأصول عام 2009. أطلقت الدولة عملية الخصخصة عام 2006. وقررت اللجنة
+      العليا لتطهير وإعادة هيكلة المنشآت ذات المساهمات العمومية (CAREPP) يوم 25 نوفمبر 2008
+      خصخصة شركة STIA عن طريق بيع الأصول عبر طلب عروض لفائدة شركة «المحرك» (Société Le
+      Moteur) وفق pm.gov.tn. وتفيد ويكيبيديا الفرنسية وAfrican Manager بأن مجموعة مبروك، عبر
+      شركة ICAR، استحوذت على كافة الأصول والنشاط في فبراير 2009؛ وذكرت Leaders يوم 19 ديسمبر
+      2008 أن مجموعة مبروك كانت المشارك الوحيد في الدور الثاني للاستحواذ على 99.99% من STIA.
+      ويعلن موقع Tustex (4 مارس 2009) عن جلسة عامة خارقة للعادة ليوم 27 مارس 2009 تتضمن بيع
+      أصول الشركة في جدول أعمالها، وتصف صحيفة L'Économiste (26 ديسمبر 2025) انتقال أصول
+      الاستغلال إلى ICAR عام 2009، بما فيها المباني والمخزونات والأصل التجاري، بأكثر من 31
+      مليون دينار تونسي. وهكذا تصف المصادر بيع أصول لا نقلاً موثّقاً لأسهم الكيان الخاضع
+      للتصفية. وتتباين تقديرات السعر (4.5 مليون دينار تونسي في فبراير 2008، ونحو 20 مليون
+      دينار تونسي في ديسمبر 2008، وأكثر من 31 مليون دينار تونسي في 2025)، لذلك لم يُسجّل أي
+      سعر.
+    - >-
+      التصفية والملكية المتبقية. تصنّف هيئة السوق المالية (CMF) شركة STIA باعتبارها «في حالة
+      تصفية» ("en liquidation")، ونشرت حساباتها للسنوات 2012-2017 للمصادقة في جلسات عامة
+      عادية في يناير وديسمبر 2025. وتضع L'Économiste بداية الحلّ المسبق في مارس 2018؛ وتنتهي
+      أول فترة محاسبية في دعوة الهيئة في 7 مارس 2018 وتبدأ التالية في 8 مارس 2018، بما يتسق
+      مع حلّ في مارس 2018، لكن تاريخ الجلسة العامة الخارقة للعادة غير مذكور في المصادر
+      المقروءة. وتدرج القوائم المالية المجمّعة المدقّقة للشركة التونسية للبنك (STB) لعام
+      2025 شركة STIA ضمن الشركات المستبعدة من نطاق التجميع لكونها في حالة تصفية أو وضعية
+      حرجة، مما يشير إلى أن STB ما زالت تحتفظ بمساهمة في الكيان الفارغ؛ غير أن النسبة غير
+      محددة. ويصف التقرير نفسه شركة GEVE المملوكة مناصفة (50/50) بين STB والبنك الوطني
+      الفلاحي (BNA)، والتي أُنشئت لحيازة أصول STIA وإعادة بيعها. ويعكس الحقل `state_owned:
+      false` النشاط التشغيلي المخصخص، وليس غياباً موثّقاً لمساهمة متبقية للدولة أو لـ STB في
+      الكيان قيد التصفية؛ وتُسجّل المسألة كخلاف مفتوح على هذه البطاقة.
+    - >-
+      معطى إيقاف قيد التحقق وليس سجلاً مكتمل الأركان. في 27 نوفمبر 2024، أصدر قاضي تحقيق
+      بمحكمة سوسة 1 بطاقة إيداع بالسجن في حق رئيس مدير عام سابق لشركة STIA للاشتباه في فساد
+      مالي وإداري، وفق إذاعة موزاييك أف أم كما نقلها موقع DirectInfo (28 نوفمبر 2024)
+      وAfrican Manager (9 ديسمبر 2026). ولا يوجد اسم أو ملف قضائي أو معرّف شخص في الرسم
+      البياني. ويسمّي DirectInfo الشركة "Société tunisienne de fabrication de voitures"
+      بينما يسمّيها African Manager باسم STIA، ويستشهد الاثنان بالمحكمة والتاريخ والإذاعة
+      نفسها. ولا توضّح مشاريع اللوائح ما إذا كان الرئيس المدير العام السابق الموقوف هو
+      المسؤول الموجَّه إليه اللوم بسبب التأخر المحاسبي.
+    - >-
+      الاجتماع المقرّر ليوم 16 ديسمبر 2026 إجراء مستقبلي مبرمج وليس عملاً منجزاً. والدعوة
+      للاجتماع نفسها هي الإجراء المؤرّخ المسجّل في سجل الحدث المقترح. وقد تُرك اسم المصفّي
+      واسم مراقب الحسابات الخلف والتدابير المطلوبة من المصفّي فارغة في مشاريع اللوائح.
+  notes_ar_by: model-reviewed
   sources:
   - cmf-avis-ago-stia-2026-12-07
   - cmf-bo-7752-2026-12-07

@@ -15993,6 +15993,14 @@
     his ministerial dates are not yet recorded here. Distinct from Sihem
     Boughdiri (finance ministry, p-finance-boughdiri) — same surname, no
     relationship recorded.
+  summary_ar: >-
+    عُيّن أمينًا عامًا للمجلس الأعلى للتربية والتعليم بمقتضى أمر مؤرخ في 12 أوت 2026 (نُشر
+    بالرائد الرسمي في 14 أوت)، ضمن دفعة شملت أيضًا تعيين أعضاء الهيئة العليا للمجلس. وتقرأ
+    التغطية الصحفية في Business News وL'Économiste Maghrébin هذا التعيين باعتباره عودةً
+    لوزير تربية سابق كان قد أُقيل ("limogé")؛ غير أن تواريخ ولايته الوزارية لم تُسجّل هنا
+    بعد. وهو شخص مختلف عن سهام البوغديري (وزارة المالية، p-finance-boughdiri)، إذ يتشاركان
+    اللقب العائلي دون وجود صلة قرابة مسجّلة.
+  summary_ar_by: model-reviewed
   summary_fr: >-
     Nommé secrétaire général du Conseil supérieur de l'éducation et de
     l'enseignement par décret du 12 août 2026 (JORT publié le 14 août), lot qui
@@ -16035,6 +16043,19 @@
     "Salah Bukhatir président"; Zawya "Salah A. Bukhatir chairman"). Whether he
     chaired the project from its 2008 inception is not documented — group
     president Abderrahman Bukhatir announced it in May 2008.
+  summary_fr: >-
+    Homme d'affaires émirati ; président du groupe Bukhatir (Charjah) et du projet Tunis
+    Sports City / SCIT lors de sa relance en mars 2022 (Jeune Afrique : « Salah Bukhatir
+    président » ; Zawya : « Salah A. Bukhatir chairman »). Il n'est pas documenté qu'il ait
+    présidé le projet depuis son lancement en 2008 : le président du groupe, Abderrahman
+    Bukhatir, l'avait annoncé en mai 2008.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رجل أعمال إماراتي؛ رئيس مجموعة بوخاطر (الشارقة) ورئيس مشروع Tunis Sports City / SCIT عند
+    إعادة إطلاقه في مارس 2022 (Jeune Afrique: «Salah Bukhatir président»؛ وZawya: «Salah A.
+    Bukhatir chairman»). ولا يوجد توثيق يثبت ما إذا كان قد ترأس المشروع منذ انطلاقه سنة
+    2008، إذ كان رئيس المجموعة عبد الرحمن بوخاطر قد أعلن عنه في ماي 2008.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16054,6 +16075,17 @@
     Tunisian executive; CEO of SCIT — Sport Cities International Tunis — from
     1 February 2022 (Zawya, 15/03/2022), quoted as "président exécutif de Tunis
     Sport City" by Webmanagercenter on 31/03/2024.
+  summary_fr: >-
+    Dirigeant tunisien ; directeur général de SCIT (Sport Cities International Tunis) à
+    compter du 1er février 2022 (Zawya, 15/03/2022), cité comme « président exécutif de
+    Tunis Sport City » par Webmanagercenter le 31/03/2024.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مسؤول تنفيذي تونسي؛ الرئيس التنفيذي لشركة SCIT (Sport Cities International Tunis)
+    ابتداءً من 1 فيفري 2022 (Zawya، 15/03/2022)، وقد أورده موقع Webmanagercenter بتاريخ
+    31/03/2024 بصفته «رئيسًا تنفيذيًا لتونس سبورت سيتي» («président exécutif de Tunis Sport
+    City»).
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16076,6 +16108,21 @@
     calls him lieutenant-general and deceased. When his tenure ended, and
     whether anyone held the post between him and Mahmoud Ben Mohamed (2002),
     is recorded nowhere accessible.
+  summary_fr: >-
+    Nommé chef d'état-major de l'armée de l'air tunisienne par le décret n° 1115/1985 du 16
+    septembre 1985 (JORT n° 65, p. 1201 ; scan image seule sur legislation.tn). Graphie
+    arabe reprise de la liste des chefs sur la Wikipédia arabophone ; un hommage publié par
+    des anciens militaires sur Facebook le présente comme général de corps d'armée et
+    décédé. La date de fin de son mandat, ainsi que l'existence éventuelle d'un titulaire
+    entre lui et Mahmoud Ben Mohamed (2002), ne figurent dans aucune source accessible.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُيّن رئيسًا لأركان جيش الطيران التونسي بمقتضى الأمر عدد 1115/1985 المؤرخ في 16 سبتمبر
+    1985 (الرائد الرسمي عدد 65، ص 1201؛ نسخة مصوّرة فقط على legislation.tn). التهجئة العربية
+    (عبد الحميد الفهري) مأخوذة من قائمة القادة على ويكيبيديا العربية، فيما يصفه منشور تأبيني
+    لقدامى العسكريين على فيسبوك برتبة فريق وأنه متوفى. ولا ترد في أي مصدر متاح لا نهاية فترة
+    ولايته ولا ما إذا كان أحد قد شغل المنصب بينه وبين محمود بن محمد (2002).
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16093,6 +16140,16 @@
     Appointed chief of staff of the Air Force by decree of 4 July 2002 (frwiki
     cites JORT n°58 p.1620; frwiki prints the issue date as 2012, an obvious
     typo for 2002). Succeeded by Taieb Laajimi on 9 February 2008.
+  summary_fr: >-
+    Nommé chef d'état-major de l'armée de l'air par décret du 4 juillet 2002 (la Wikipédia
+    francophone cite le JORT n° 58, p. 1620 ; elle indique par erreur l'année de parution
+    2012, coquille évidente pour 2002). Remplacé par Taieb Laajimi le 9 février 2008.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُيّن رئيسًا لأركان جيش الطيران بمقتضى أمر مؤرخ في 4 جويلية 2002 (تحيل ويكيبيديا
+    الفرنسية إلى الرائد الرسمي عدد 58، ص 1620، وتذكر سنة صدور العدد بـ 2012 وهو خطأ مطبعي
+    واضح عوض 2002). خلفه الطيب العجمي في 9 فيفري 2008.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16111,6 +16168,19 @@
     1 août 1989 (JORT n°54 p.1166; image-only scan). Arabic spelling with
     definite article on both parts rests on the single arwiki navy page — a
     second independent source was not found this pass. Tenure end unrecorded.
+  summary_fr: >-
+    Nommé premier chef de la Marine nationale par le décret n° 1070/1989 du 1er août 1989
+    (JORT n° 54, p. 1166 ; scan image seule). La graphie arabe comportant l'article défini
+    sur les deux éléments repose uniquement sur la page de la marine sur la Wikipédia
+    arabophone, faute de seconde source indépendante trouvée lors de cette vérification. La
+    date de fin de mandat n'est pas documentée.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُيّن أول قائد للبحرية الوطنية بمقتضى الأمر عدد 1070/1989 المؤرخ في 1 أوت 1989 (الرائد
+    الرسمي عدد 54، ص 1166؛ نسخة مصوّرة فقط). وتستند التهجئة العربية بالتعريف في جزأيها (محمد
+    الشاذلي الشريف) إلى صفحة البحرية في ويكيبيديا العربية وحدها، إذ لم يُعثر على مصدر ثانٍ
+    مستقل في هذه الجولة. وتاريخ انتهاء مهامه غير مسجّل.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16134,6 +16204,17 @@
     n°1818/2003 du 21 août 2003, JORT n°69 p.2844). Still in post in March
     2008 (Aujourd'hui le Maroc); succeeded by Mohamed Khamassi by late 2010
     (exact handover unverified).
+  summary_fr: >-
+    Nommé chef de la Marine nationale au grade de contre-amiral (décret n° 1818/2003 du 21
+    août 2003, JORT n° 69, p. 2844). Toujours en poste en mars 2008 (Aujourd'hui le Maroc) ;
+    remplacé par Mohamed Khamassi vers la fin de 2010 (passation exacte non vérifiée).
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُيّن قائدًا للبحرية الوطنية برتبة عميد بالبحرية (كونتر أميرال) بمقتضى الأمر عدد
+    1818/2003 المؤرخ في 21 أوت 2003 (الرائد الرسمي عدد 69، ص 2844). كان لا يزال في منصبه في
+    مارس 2008 (Aujourd'hui le Maroc)، وخلفه محمد الخماسي بحلول أواخر سنة 2010 (تاريخ تسليم
+    المهام الدقيق غير متحقّق منه).
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16161,6 +16242,13 @@
     Zaafarani on her elevation to Head of Government; charged in April 2026
     with the interim management of Industry, Mines and Energy after that
     ministry's dismissal.
+  summary_ar: >-
+    مهندس مدني (المدرسة الوطنية للمهندسين بتونس 1989؛ ماجستير في الجسور والطرقات، باريس
+    1990)؛ مسيرة مهنية في الإدارات الجهوية لوزارة التجهيز (سوسة وسليانة والمهدية ونابل) ثم
+    مدير عام للجسور والطرقات منذ 2014. عُيّن وزيرًا للتجهيز والإسكان في 20 مارس 2025 خلفًا
+    لسارة الزعفراني إثر ترقيتها إلى رئاسة الحكومة؛ وكُلّف في أفريل 2026 بالتسيير بالنيابة
+    لوزارة الصناعة والمناجم والطاقة عقب إقالة تلك الوزارة.
+  summary_ar_by: model-reviewed
   summary_fr: >-
     Ingénieur civil (ENIT 1989 ; mastère spécialisé ponts et chaussées, Paris
     1990) ; carrière dans les directions régionales de l'Équipement (Sousse,
@@ -16189,6 +16277,21 @@
     SNJT and press unions describe the case as targeting his journalism,
     while the relayed judicial charges cite illicit enrichment and money
     laundering.
+  summary_fr: >-
+    Rédacteur en chef du média d'investigation Al Qatiba. Arrêté le 4 septembre 2026, placé
+    en garde à vue, puis incarcéré en vertu d'un mandat de dépôt du 8 septembre 2026 émis
+    par le pôle judiciaire économique et financier de Tunis ; le SNJT et des syndicats de
+    presse décrivent l'affaire comme visant son travail journalistique, tandis que les chefs
+    d'accusation judiciaires relayés évoquent l'enrichissement illicite et le blanchiment
+    d'argent.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رئيس تحرير الموقع الاستقصائي «الكتيبة» (Al Qatiba). أُوقف في 4 سبتمبر 2026 ووُضع قيد
+    الاحتفاظ، ثم أُودع السجن بمقتضى بطاقة إيداع صادرة بتاريخ 8 سبتمبر 2026 عن القطب القضائي
+    الاقتصادي والمالي بتونس؛ وتصف النقابة الوطنية للصحفيين التونسيين ونقابات صحفية القضية
+    بأنها تستهدف عمله الصحفي، فيما تشير التهم القضائية المنقولة إلى الإثراء غير المشروع وغسل
+    الأموال.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -16207,6 +16310,21 @@
     health as reported 10 September 2026. All single-outlet (Al Jazeera)
     claims — verify against a Tunisian judicial source or the flotilla
     committee before import.
+  summary_fr: >-
+    Membre du comité directeur de la Global Sumud Flotilla, placé en détention provisoire à
+    Mornaguia depuis environ février 2026 avec trois autres organisateurs ; en grève de la
+    faim depuis le 16 août 2026 avec un état de santé dégradé selon des informations du 10
+    septembre 2026. Toutes ces affirmations proviennent d'une seule source (Al Jazeera) : à
+    vérifier auprès d'une source judiciaire tunisienne ou du comité de la flottille avant
+    import.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عضو في اللجنة التوجيهية لأسطول الصمود العالمي (Global Sumud Flotilla)، موقوف احتياطيًا
+    في سجن المرناقية منذ نحو فيفري 2026 مع ثلاثة منظّمين آخرين؛ ومضرب عن الطعام منذ 16 أوت
+    2026 مع تدهور حالته الصحية وفق ما أُورد في 10 سبتمبر 2026. جميع هذه المعطيات صادرة عن
+    وسيلة إعلامية واحدة (الجزيرة)، لذا يجب التحقّق منها لدى مصدر قضائي تونسي أو لجنة الأسطول
+    قبل الاستيراد.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -16241,6 +16359,16 @@
     One of four Tunisian Global Sumud Flotilla organisers reported held in
     pre-trial detention at Mornaguia since ~February 2026. Single-outlet
     claim — verify before import.
+  summary_fr: >-
+    L'un des quatre organisateurs tunisiens de la Global Sumud Flotilla signalés comme
+    placés en détention provisoire à Mornaguia depuis environ février 2026. Affirmation
+    issue d'une source unique : à vérifier avant import.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    أحد المنظّمين التونسيين الأربعة لأسطول الصمود العالمي (Global Sumud Flotilla) الذين
+    أفادت تقارير بوضعهم قيد الإيقاف التحفظي في سجن المرناقية منذ نحو فيفري 2026. ادعاء صادر
+    عن مصدر إعلامي وحيد؛ يجب التحقّق منه قبل الاستيراد.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -16276,6 +16404,16 @@
     One of four Tunisian Global Sumud Flotilla organisers reported held in
     pre-trial detention at Mornaguia since ~February 2026. Single-outlet
     claim — verify before import.
+  summary_fr: >-
+    L'un des quatre organisateurs tunisiens de la Global Sumud Flotilla signalés comme
+    placés en détention provisoire à Mornaguia depuis environ février 2026. Affirmation
+    issue d'une source unique : à vérifier avant import.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    أحد المنظّمين التونسيين الأربعة لأسطول الصمود العالمي (Global Sumud Flotilla) الذين
+    أفادت تقارير بوضعهم قيد الإيقاف التحفظي في سجن المرناقية منذ نحو فيفري 2026. ادعاء صادر
+    عن مصدر إعلامي وحيد؛ يجب التحقّق منه قبل الاستيراد.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -16312,6 +16450,18 @@
     pre-trial detention at Mornaguia since ~February 2026. Single-outlet
     claim — verify before import. Not to be confused with the Boughdiri
     ministers already in the graph.
+  summary_fr: >-
+    L'un des quatre organisateurs tunisiens de la Global Sumud Flotilla signalés comme
+    placés en détention provisoire à Mornaguia depuis environ février 2026. Affirmation
+    issue d'une source unique : à vérifier avant import. À ne pas confondre avec les
+    ministres Boughdiri déjà présents dans le graphe.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    أحد المنظّمين التونسيين الأربعة لأسطول الصمود العالمي (Global Sumud Flotilla) الذين
+    أفادت تقارير بوضعهم قيد الإيقاف التحفظي في سجن المرناقية منذ نحو فيفري 2026. ادعاء صادر
+    عن مصدر إعلامي وحيد؛ يجب التحقّق منه قبل الاستيراد. ولا ينبغي الخلط بينه وبين الوزراء من
+    عائلة البوغديري المدرجين بالفعل في الرسم البياني.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -16350,6 +16500,21 @@
     night of 7–8 September 2026. The career and sentence details need a
     primary check (verdict record) before import; the death itself is
     multi-outlet reported. Same evidentiary standard as any business figure.
+  summary_fr: >-
+    Homme d'affaires tunisien présenté comme ancien directeur général de Carthage Cement et
+    condamné à six ans de prison en juin 2026 ; décédé en détention dans la nuit du 7 au 8
+    septembre 2026. Les détails sur son parcours et sa condamnation nécessitent une
+    vérification primaire (texte du jugement) avant import ; le décès lui-même est rapporté
+    par plusieurs médias. Même niveau d'exigence probatoire que pour toute autre
+    personnalité du monde des affaires.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رجل أعمال تونسي ذُكر أنه مدير عام سابق لشركة «قرطاج للإسمنت» (Carthage Cement) وحُكم
+    عليه بالسجن ست سنوات في جوان 2026؛ وتوفي قيد الاحتجاز ليلة 7-8 سبتمبر 2026. وتتطلب
+    تفاصيل مسيرته والحكم الصادر ضده تدقيقًا أوليًا (نص الحكم) قبل الاستيراد، بينما نقلت عدة
+    وسائل إعلام خبر الوفاة ذاته. ويُطبّق المعيار الإثباتي نفسه المعتمد تجاه أي شخصية من عالم
+    الأعمال.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: June 2026 verdict record; court or prison-administration statement on the death
@@ -16375,6 +16540,20 @@
   layers: [economic, civil]
   tagline: Engineer; SONEDE president-director general from 11 December 2024
   summary: "Engineer-general charged with the functions of president-director general of SONEDE (Société nationale d'exploitation et de distribution des eaux) by décret n° 2024-636 of 11 December 2024 (JORT n° 150 of 13 December 2024). Named as SONEDE PDG in the August 2026 JICA record of discussions, the September 2026 AfDB guarantee signing and SONEDE's own board page."
+  summary_fr: >-
+    Ingénieur général chargé des fonctions de président-directeur général de la SONEDE
+    (Société nationale d'exploitation et de distribution des eaux) par le décret n° 2024-636
+    du 11 décembre 2024 (JORT n° 150 du 13 décembre 2024). Mentionné comme PDG de la SONEDE
+    dans le compte rendu de discussions de la JICA d'août 2026, la signature de garantie de
+    la BAD en septembre 2026 et la page du conseil d'administration de la SONEDE.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مهندس عام كُلّف بمهام رئيس مدير عام للشركة الوطنية لاستغلال وتوزيع المياه (SONEDE)
+    بمقتضى الأمر عدد 2024-636 المؤرخ في 11 ديسمبر 2024 (الرائد الرسمي عدد 150 بتاريخ 13
+    ديسمبر 2024). وورد اسمه بصفته الرئيس المدير العام للشركة في محضر مباحثات الوكالة
+    اليابانية للتعاون الدولي (JICA) لشهر أوت 2026، وتوقيع ضمان البنك الإفريقي للتنمية (AfDB)
+    في سبتمبر 2026، وصفحة مجلس إدارة الشركة.
+  summary_ar_by: model-reviewed
   confidence: A
   basis: documented
   sources: [jort-2024-150]
@@ -16385,6 +16564,18 @@
   layers: [civil]
   tagline: President-director general of the Office national des postes from 27 April 2026
   summary: "Appointed president-director general of the Office national des postes by décret n° 2026-61 of 27 April 2026 (JORT n° 43 of 28 April 2026), succeeding Marouen Ben Slimene, whose functions were ended the same day by décret n° 2026-62. No Arabic spelling was fetched, so none is proposed."
+  summary_fr: >-
+    Nommé président-directeur général de l'Office national des postes par le décret n°
+    2026-61 du 27 avril 2026 (JORT n° 43 du 28 avril 2026), succédant à Marouen Ben Slimene,
+    dont il a été mis fin aux fonctions le même jour par le décret n° 2026-62. Aucune
+    graphie arabe n'ayant été récupérée, aucune n'est proposée.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُيّن رئيسًا مديرًا عامًا للديوان الوطني للبريد بمقتضى الأمر عدد 2026-61 المؤرخ في 27
+    أفريل 2026 (الرائد الرسمي عدد 43 بتاريخ 28 أفريل 2026)، خلفًا لمروان بن سليمان الذي
+    أُنهيت مهامه في اليوم ذاته بمقتضى الأمر عدد 2026-62. ولم تُجلب أي تهجئة عربية لاسمه، لذا
+    لم تُقترح أي صيغة.
+  summary_ar_by: model-reviewed
   confidence: A
   basis: documented
   sources: [jort-2026-043]
@@ -16396,6 +16587,38 @@
   layers: [judicial, civil]
   tagline: Tunisian lawyer and human-rights defender; jailed in a drug-trafficking case
   summary: "Tunisian lawyer and human-rights defender with whom Avocats sans frontières says it has collaborated repeatedly. On 16 September 2026 the investigating judge of the Tunis economic and financial judicial pole issued nine pre-trial detention warrants against nine detained suspects in a case a judicial source described to TAP as an international drug-trafficking and money-laundering network operating between Tunisia and a European country; 21 people face prosecution and nine are held. Mrabet, three security agents and a pharmacist are among the nine jailed. The first-instance prosecutor authorised a five-day garde à vue on 4 September for Mrabet and a wanted trafficker sentenced in absentia to 40 years; the two were arrested in flagrante delicto at the trafficker's home, where more than 8 kg of cocaine and 394,000 dinars were seized. Mrabet's defence committee denies every charge and says he was at the client's home strictly in his professional capacity; ASF says he spent eight days in custody without access to his lawyers. No charge is adjudicated; pre-trial detention only."
+  summary_fr: >-
+    Avocat tunisien et défenseur des droits humains avec lequel Avocats sans frontières
+    (ASF) indique avoir collaboré à plusieurs reprises. Le 16 septembre 2026, le juge
+    d'instruction du pôle judiciaire économique et financier de Tunis a émis neuf mandats de
+    dépôt à l'encontre de neuf suspects détenus dans une affaire qu'une source judiciaire a
+    décrite à la TAP comme un réseau international de trafic de stupéfiants et de
+    blanchiment d'argent opérant entre la Tunisie et un pays européen ; 21 personnes sont
+    poursuivies et neuf sont détenues. Mrabet, trois agents de sécurité et un pharmacien
+    figurent parmi les neuf personnes incarcérées. Le procureur de première instance avait
+    autorisé une garde à vue de cinq jours le 4 septembre pour Mrabet et un trafiquant
+    recherché condamné par contumace à 40 ans ; les deux hommes avaient été arrêtés en
+    flagrant délit au domicile du trafiquant, où plus de 8 kg de cocaïne et 394 000 dinars
+    ont été saisis. Le comité de défense de Mrabet nie toutes les accusations et affirme
+    qu'il se trouvait au domicile de son client strictement dans le cadre de son exercice
+    professionnel ; ASF indique qu'il a passé huit jours en détention sans accès à ses
+    avocats. Aucun chef d'accusation n'a été jugé ; il s'agit uniquement d'une détention
+    provisoire.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    محامٍ تونسي ومدافع عن حقوق الإنسان تفيد منظمة «محامون بلا حدود» (ASF) بأنها تعاونت معه
+    مرارًا. وفي 16 سبتمبر 2026، أصدر قاضي التحقيق بالقطب القضائي الاقتصادي والمالي بتونس تسع
+    بطاقات إيداع بالسجن في حق تسعة مشتبه فيهم موقوفين في قضية وصفها مصدر قضائي لوكالة تونس
+    إفريقيا للأنباء (TAP) بأنها شبكة دولية للاتجار بالمخدرات وغسل الأموال تنشط بين تونس وبلد
+    أوروبي؛ ويُلاحق في القضية 21 شخصًا من بينهم تسعة موقوفين. ويوجد المرابط وثلاثة أعوان أمن
+    وصيدلي ضمن المودعين التسعة. وكان وكيل الجمهورية لدى المحكمة الابتدائية قد أذن في 4
+    سبتمبر بالاحتفاظ لمدة خمسة أيام بالمرابط ومهرّب مطلوب للعدالة محكوم عليه غيابيًا بالسجن
+    40 عامًا؛ وقد أُوقف الاثنان في حالة تلبّس بمنزل المهرّب، حيث حُجز أكثر من 8 كلغ من
+    الكوكايين و394,000 دينار. وتنفي هيئة الدفاع عن المرابط جميع التهم وتؤكد أنه كان في منزل
+    موكله بصفة مهنية بحتة؛ فيما تقول منظمة «محامون بلا حدود» إنه قضّى ثمانية أيام قيد
+    الاحتجاز دون تمكينه من مقابلة محاميه. ولم يُفصل قضائيًا في أي تهمة؛ إذ يقتصر الوضع على
+    الإيقاف التحفظي.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: "The judicial pole's charging and detention orders, or a court ruling, would confirm or correct the counts and settle the defence's denial."
@@ -16408,6 +16631,35 @@
   layers: [judicial]
   tagline: Former public prosecutor of Tunis; imprisoned since February 2023
   summary: "Former public prosecutor (procureur de la République) at the Tunis Court of First Instance and later first investigating judge, detained since 12 February 2023. He is prosecuted in several cases arising from his handling of sensitive dossiers, notably the political assassinations of Chokri Belaïd and Mohamed Brahmi; reported charges include failing to execute an arrest warrant, concealing procedural material and falsification. On 4 March 2026 he received a 23-year first-instance sentence in two Belaïd-related cases, raised to 29 years on appeal on 13 July 2026; on the night of 22-23 September 2026 a fourth criminal chamber of the Tunis Court of First Instance sentenced him to a further 15 years for falsification and holding/using forged documents. Kapitalis instead reports he \"already\" carried 20 years; the totals conflict and are not aggregated here. CRLDHT cites UN Working Group on Arbitrary Detention Opinion 2/2025 finding his detention arbitrary. NOT the graph's `lazhar-akremi`: different person and career."
+  summary_fr: >-
+    Ancien procureur de la République près le tribunal de première instance de Tunis puis
+    premier juge d'instruction, détenu depuis le 12 février 2023. Il est poursuivi dans
+    plusieurs affaires liées à sa gestion de dossiers sensibles, notamment les assassinats
+    politiques de Chokri Belaïd et Mohamed Brahmi ; les accusations rapportées incluent la
+    non-exécution d'un mandat d'arrêt, la dissimulation de pièces de procédure et le faux.
+    Le 4 mars 2026, il a été condamné en première instance à 23 ans de prison dans deux
+    affaires liées à Belaïd, peine portée à 29 ans en appel le 13 juillet 2026 ; dans la
+    nuit du 22 au 23 septembre 2026, une quatrième chambre criminelle du tribunal de
+    première instance de Tunis l'a condamné à 15 ans supplémentaires pour faux et
+    détention/usage de documents falsifiés. Kapitalis rapporte en revanche qu'il écopait «
+    déjà » de 20 ans ; les totaux se contredisent et ne sont pas agrégés ici. Le CRLDHT cite
+    l'avis 2/2025 du Groupe de travail de l'ONU sur la détention arbitraire jugeant sa
+    détention arbitraire. À NE PAS confondre avec `lazhar-akremi` du graphe : personne et
+    parcours distincts.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    وكيل جمهورية سابق لدى المحكمة الابتدائية بتونس ثم قاضي تحقيق أول، موقوف منذ 12 فيفري
+    2023. وهو ملاحَق في عدة قضايا تتعلق بطريقة معالجته لملفات حساسة، لا سيما الاغتيالين
+    السياسيين لشكري بلعيد ومحمد البراهمي؛ وتشمل التهم المنقولة عدم تنفيذ بطاقة جلب، وإخفاء
+    وثائق إجرائية، والتدليس. وفي 4 مارس 2026 حُكم عليه ابتدائيًا بالسجن 23 سنة في قضيتين
+    مرتبطتين بملف بلعيد، ثم رُفعت العقوبة استئنافيًا إلى 29 سنة في 13 جويلية 2026؛ وفي ليلة
+    22-23 سبتمبر 2026 قضت الدائرة الجنائية الرابعة بالمحكمة الابتدائية بتونس بسجنه 15 سنة
+    إضافية من أجل التدليس ومسك واستعمال مدلس. في المقابل، أورد موقع Kapitalis أنه كان
+    محكومًا عليه «بالفعل» بـ 20 سنة؛ وتبقى الحصائل متضاربة ولا تُجمع هنا. وتستشهد لجنة
+    احترام الحريات وحقوق الإنسان في تونس (CRLDHT) بالرأي 2/2025 الصادر عن فريق العمل الأممي
+    المعني بالاحتجاز التعسفي الذي اعتبر إيقافه تعسفيًا. وهو ليس `lazhar-akremi` المدرج في
+    الرسم البياني: شخص ومسار مختلفان.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: "The sentencing dispositifs of 4 March, 13 July and 22 September 2026, or a court record giving the consolidated totals, would correct the figures."
@@ -16420,6 +16672,31 @@
   layers: [political, civil]
   tagline: Acting president of Ennahdha; sentenced in 2026 in the audio-recordings case
   summary: 'Tunisian physician and university professor, and acting president (président par intérim) of the Ennahdha movement per Kapitalis. He is a defendant in the "audio recordings" case opened over leaked recordings attributed to him that discussed a meeting with influential businessmen and financial violations concerning the party. More than ten other defendants, mostly prosecuted in absentia, were referred to the criminal chamber specialised in terrorism cases at the Tunis Court of First Instance; Ounissi appears by videoconference from Mornaguia civil prison. His defence disputes the attribution of the recording and has requested a forensic technical examination. On 27 October 2026 the criminal chamber specialised in terrorism at the Tunis Court of First Instance sentenced him to nine years'' imprisonment with immediate execution in the audio-recordings case; he appeared by videoconference from Mornaguia civil prison.'
+  summary_fr: >-
+    Médecin tunisien et professeur universitaire, président par intérim du mouvement
+    Ennahdha selon Kapitalis. Il est prévenu dans l'affaire des « enregistrements audio »,
+    ouverte à la suite d'enregistrements divulgués qui lui sont attribués et évoquant une
+    rencontre avec des hommes d'affaires influents et des infractions financières concernant
+    le parti. Plus de dix autres prévenus, pour la plupart poursuivis par contumace, ont été
+    renvoyés devant la chambre criminelle spécialisée dans les affaires de terrorisme du
+    tribunal de première instance de Tunis ; Ounissi comparaît par visioconférence depuis la
+    prison civile de Mornaguia. Sa défense conteste l'attribution de l'enregistrement et a
+    demandé une expertise technique médicolégale. Le 27 octobre 2026, la chambre criminelle
+    spécialisée dans les affaires de terrorisme du tribunal de première instance de Tunis
+    l'a condamné à neuf ans de prison avec exécution immédiate dans cette affaire ; il a
+    comparu par visioconférence depuis la prison civile de Mornaguia.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    طبيب تونسي وأستاذ جامعي، ورئيس بالنيابة لحركة النهضة وفق موقع Kapitalis. وهو متهم في
+    قضية «التسجيلات الصوتية» المفتوحة على خلفية تسجيلات مسرّبة منسوبة إليه تناولت لقاءً مع
+    رجال أعمال نافذين وتجاوزات مالية تخص الحزب. وأُحيل أكثر من عشرة متهمين آخرين، أغلبهم في
+    حالة فرار/غيابيًا، على الدائرة الجنائية المختصة في قضايا الإرهاب بالمحكمة الابتدائية
+    بتونس؛ ويمثل الونيسي عن بُعد عبر تقنية المحادثة المرئية من السجن المدني بالمرناقية.
+    ويطعن دفاعه في نسبة التسجيل إليه وطالب بإجراء اختبار فني. وفي 27 أكتوبر 2026، قضت
+    الدائرة الجنائية المختصة في قضايا الإرهاب بالمحكمة الابتدائية بتونس بسجنه تسع سنوات مع
+    النفاذ العاجل في قضية التسجيلات الصوتية، وقد مثل عبر تقنية المحادثة المرئية من السجن
+    المدني بالمرناقية.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: The referral and hearing records would confirm the co-defendant list and the postponement; a forensic report would settle the attribution dispute.
@@ -16455,6 +16732,33 @@
     - political
   tagline: President of the Third Republic party; 2024 presidential candidate; sentenced to four years by a military court in October 2026
   summary: President of the Third Republic party (La Troisième République) and a candidate in the 2024 presidential election, whose candidacy was rejected for not meeting the 40-year age minimum. Per Al Jazeera she is a dual Tunisian and United States national who lived abroad and ran a consulting firm in the United States after briefly heading Tunisair, and who was detained at Tunis airport in February (the year is implied by the piece) on returning. On 21 October 2026 the permanent military tribunal of Tunis sentenced her to four years' imprisonment and 80,000 dinars in fines in two cases, on charges of plotting against state security and inciting the military to disobey orders, which her lawyer Akram Moussa said arose from social media posts (see ev-hamdi-military-court-sentence-2026-10-21); she had been sentenced to two years in a similar case in March 2026. The graph had no person record for her although a canonical event already named her as excluded from the 2024 race on the age rule.
+  summary_fr: >-
+    Présidente du parti La Troisième République et candidate à l'élection présidentielle de
+    2024, dont la candidature a été rejetée pour non-respect de l'âge minimal de 40 ans.
+    Selon Al Jazeera, elle possède la double nationalité tunisienne et américaine, a vécu à
+    l'étranger et dirigé un cabinet de conseil aux États-Unis après avoir brièvement présidé
+    Tunisair, et a été arrêtée à l'aéroport de Tunis en février (l'année est sous-entendue
+    par l'article) à son retour. Le 21 octobre 2026, le tribunal militaire permanent de
+    Tunis l'a condamnée à quatre ans de prison et à 80 000 dinars d'amende dans deux
+    affaires, pour complot contre la sûreté de l'État et incitation de militaires à désobéir
+    aux ordres, faits qui découleraient selon son avocat Akram Moussa de publications sur
+    les réseaux sociaux (voir ev-hamdi-military-court-sentence-2026-10-21) ; elle avait été
+    condamnée à deux ans dans une affaire similaire en mars 2026. Le graphe ne comportait
+    aucune fiche pour elle bien qu'un événement canonique la mentionnait déjà comme exclue
+    du scrutin de 2024 au titre de la condition d'âge.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رئيسة حزب الجمهورية الثالثة ومرشّحة للانتخابات الرئاسية لسنة 2024، رُفض ترشحها لعدم
+    استيفاء شرط السن الأدنى البالغ 40 عامًا. ووفق قناة الجزيرة، تحمل الجنسيتين التونسية
+    والأمريكية، وعاشت في الخارج وأدارت شركة استشارات في الولايات المتحدة بعد فترة وجيزة على
+    رأس الخطوط التونسية (Tunisair)، وأُوقفت في مطار تونس في شهر فيفري (السنة مفهومة ضمنًا من
+    سياق المقال) عند عودتها. وفي 21 أكتوبر 2026، قضت المحكمة العسكرية الدائمة بتونس بسجنها
+    أربع سنوات وتخطئتها بـ 80,000 دينار في قضيتين بتهمة التآمر على أمن الدولة وتحريض
+    العسكريين على عصيان الأوامر، وهي تهم قال محاميها أكرم موسى إنها تعود إلى منشورات على
+    شبكات التواصل الاجتماعي (انظر ev-hamdi-military-court-sentence-2026-10-21)؛ وكانت قد
+    حُكم عليها بالسجن سنتين في قضية مماثلة في مارس 2026. ولم يكن في الرسم البياني سجل شخصي
+    لها رغم أن حدثًا مرجعيًا سبق أن ذكرها باعتبارها مستبعدة من سباق 2024 لشرط السن.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -16488,6 +16792,35 @@
     prison after serving his sentence. No start or end date is given for his
     ministerial tenure, no ministry of transport record exists in the graph, and
     no judgment text was retrieved.
+  summary_fr: >-
+    Ancien ministre tunisien du Transport et dirigeant du mouvement Ennahdha. African
+    Manager le décrit le 23 octobre 2026 comme « l'ancien ministre du Transport et dirigeant
+    du mouvement Ennahdha ». La chambre criminelle spécialisée dans les affaires de
+    corruption financière de la cour d'appel de Tunis a confirmé le 23 octobre 2026 ou peu
+    avant la peine de première instance de deux ans de prison à son encontre, assortie d'une
+    amende, dans une affaire portant sur des transactions commerciales entre une compagnie
+    aérienne appartenant à l'homme d'affaires Mohamed Frikha et une entreprise pétrolière
+    publique ; la peine de sept ans de Frikha et celles de six ans de deux anciens
+    dirigeants de cette même entreprise pétrolière publique ont été confirmées dans le même
+    arrêt (voir ev-harouni-frikha-appeal-confirmed-2026-10-23). Il était détenu dans cette
+    affaire depuis 2023, et le même média a indiqué le même jour qu'il avait quitté la
+    prison après avoir purgé sa peine. Aucune date de début ou de fin n'est précisée pour
+    son mandat ministériel, aucune fiche du ministère du Transport n'existe dans le graphe
+    et aucun texte de jugement n'a été récupéré.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    وزير نقل تونسي سابق وقيادي في حركة النهضة. ويصفه موقع African Manager في 23 أكتوبر 2026
+    بأنه «وزير النقل السابق والقيادي في حركة النهضة» («l'ancien ministre du Transport et
+    dirigeant du mouvement Ennahdha»). وقد أيّدت الدائرة الجنائية المختصة في قضايا الفساد
+    المالي بمحكمة الاستئناف بتونس في 23 أكتوبر 2026 أو قبله بقليل الحكم الابتدائي القاضي
+    بسجنه سنتين مع خطية مالية، في قضية تتعلق بمعاملات تجارية بين شركة طيران يملكها رجل
+    الأعمال محمد فريخة وشركة نفط عمومية؛ كما أيّد القرار ذاته حكم السجن سبع سنوات على فريخة
+    وحكمَي السجن ست سنوات بحق مسؤولَين سابقَين في الشركة النفطية العمومية نفسها (انظر
+    ev-harouni-frikha-appeal-confirmed-2026-10-23). وكان موقوفًا في هذه القضية منذ سنة 2023،
+    وذكرت الوسيلة الإعلامية نفسها في اليوم ذاته أنه غادر السجن بعد قضاء عقوبته. ولا يُذكر
+    تاريخ بداية أو نهاية لولايته الوزارية، ولا يوجد سجل لوزارة النقل في الرسم البياني، كما
+    لم يُسترجع نص الحكم.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   basis_override_reason: >-
@@ -26464,6 +26797,24 @@
     present at the November trial, and outlets describe him as a fugitive or
     tried in absentia. No source read states what act he is alleged to have
     committed in either file.
+  summary_fr: >-
+    Ministre des Domaines de l'État et des Affaires foncières dans le gouvernement Chahed.
+    En juin 2026, la chambre criminelle chargée des affaires de corruption financière du
+    tribunal de première instance de Tunis l'a condamné à six ans de prison dans l'affaire
+    du règlement IVD-Chiboub ; le 19 novembre 2026, la même chambre l'a condamné à six ans
+    avec exécution immédiate dans l'affaire de conciliation IVD-Sta. Il était absent au
+    procès de novembre, et les médias le décrivent comme en fuite ou jugé par contumace.
+    Aucune source consultée ne précise l'acte qui lui est reproché dans l'un ou l'autre
+    dossier.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    وزير أملاك الدولة والشؤون العقارية في حكومة الشاهد. في جوان 2026، قضت الدائرة الجنائية
+    المختصة في قضايا الفساد المالي بالمحكمة الابتدائية بتونس بسجنه ست سنوات في قضية التسوية
+    بين هيئة الحقيقة والكرامة وشيبوب (IVD-Chiboub)؛ وفي 19 نوفمبر 2026 قضت الدائرة ذاتها
+    بسجنه ست سنوات مع النفاذ العاجل في قضية المصالحة بين الهيئة وسطا (IVD-Sta). ولم يحضر
+    محاكمة نوفمبر، وتصفه وسائل الإعلام بأنه في حالة فرار أو أنه حوكم غيابيًا. ولا يوضح أي
+    مصدر جرى الاطلاع عليه الفعل المنسوب إليه في أي من الملفين.
+  summary_ar_by: model-reviewed
   confidence: C
   attributed_to: Wikipédia (fr) and government composition pages; TAP, Kapitalis and Webdo (November 2026)
   notes:
@@ -28685,6 +29036,19 @@
     on 19 November 2026 to four years in the IVD-Sta conciliation case, in
     addition to a first-instance total of ten years in two other IVD cases,
     under appeal.
+  summary_fr: >-
+    Avocat ; ancien membre de l'Instance Vérité et Dignité (IVD) et président de sa
+    commission d'arbitrage et de réconciliation. Placé en détention en 2026 dans le cadre de
+    poursuites liées aux décisions de réconciliation de l'instance. Condamné le 19 novembre
+    2026 à quatre ans de prison dans l'affaire de conciliation IVD-Sta, en plus d'un total
+    de dix ans en première instance dans deux autres affaires liées à l'IVD, sous appel.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    محامٍ؛ عضو سابق في هيئة الحقيقة والكرامة ورئيس لجنة التحكيم والمصالحة فيها. وُضع قيد
+    الاحتجاز سنة 2026 على خلفية ملاحقات تتعلق بقرارات المصالحة الصادرة عن الهيئة. وحُكم عليه
+    في 19 نوفمبر 2026 بالسجن أربع سنوات في قضية المصالحة IVD-Sta، إضافة إلى مجموع أحكام
+    ابتدائية بالسجن عشر سنوات في قضيتين أخريين مرتبطتين بالهيئة محل استئناف.
+  summary_ar_by: model-reviewed
   sources:
   - frwiki-arp-2019-members
   - bn-bensedrine-verdict-2026-11-20
@@ -31578,6 +31942,19 @@
     government named by decree 2010-72, the portfolio recorded in JORT 7 of
     22 January 2010, which also prints the Arabic form of his name. That decree
     is the only appointment held here; no earlier or later office is asserted.
+  summary_fr: >-
+    Publié au Journal officiel le 14 janvier 2010 en qualité de ministre des Technologies de
+    la communication dans le gouvernement nommé par le décret n° 2010-72, portefeuille
+    consigné dans le JORT n° 7 du 22 janvier 2010, qui imprime également la graphie arabe de
+    son nom. Ce décret est la seule nomination retenue ici ; aucune fonction antérieure ou
+    ultérieure n'est affirmée.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    نُشر تعيينه في 14 جانفي 2010 وزيرًا لتكنولوجيات الاتصال ضمن الحكومة المعيّنة بمقتضى
+    الأمر عدد 2010-72، وهي الحقيبة المسجّلة في الرائد الرسمي عدد 7 بتاريخ 22 جانفي 2010 الذي
+    أورد أيضًا الصيغة العربية لاسمه (محمد ناصر عمار). ويُعدّ هذا الأمر التعيين الوحيد
+    المعتمد هنا، دون إثبات أي منصب سابق أو لاحق.
+  summary_ar_by: model-reviewed
   confidence: A
   falsifiable_by: >-
     A JORT decree of 14 January 2010 naming another holder of the communication
@@ -36050,6 +36427,38 @@
     2025 the appeal chamber declared the public action extinguished after a settlement and annulled the
     first-instance judgment. Al-Qotb called the verdict a political revenge. No birth date, Arabic spelling
     or detailed biography was carried by the sources; none is invented here.
+  summary_fr: >-
+    Homme d'affaires tunisien et coordinateur général du parti de centre gauche Al-Qotb.
+    African Manager et Kapitalis le décrivent comme un « homme d'affaires » et le
+    coordinateur général du parti. Il a été arrêté à l'aéroport de Tunis-Carthage le 14
+    novembre 2023 à son retour de l'étranger. Le 29 octobre 2026, la chambre criminelle
+    spécialisée dans les affaires de corruption financière du tribunal de première instance
+    de Tunis l'a condamné à 20 ans de prison dans une affaire portant sur l'acquisition et
+    la gestion de biens confisqués, avec d'autres coaccusés condamnés à neuf ans et des
+    amendes dépassant 11 millions de dinars infligées aux prévenus et à 14 sociétés ; le
+    nombre de coaccusés condamnés à neuf ans est indiqué comme étant de 28 par African
+    Manager et de 18 par Kapitalis (voir ev-ben-fadhel-corruption-sentence-2026-10-29). Il
+    avait auparavant été condamné à quatre ans et six mois de prison et à une amende de deux
+    millions de dinars dans une affaire douanière ; en avril 2025, la chambre d'appel a
+    déclaré l'action publique éteinte à la suite d'un règlement et annulé le jugement de
+    première instance. Al-Qotb a qualifié le verdict de vengeance politique. Aucune date de
+    naissance, graphie arabe ou biographie détaillée ne figurait dans les sources ; rien
+    n'est inventé ici.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رجل أعمال تونسي ومنسق عام لحزب القطب (Al-Qotb) ذي التوجه الوسطي اليساري. يصفه موقعا
+    African Manager وKapitalis بأنه «رجل أعمال» («homme d'affaires») والمنسق العام للحزب.
+    أُوقف بمطار تونس قرطاج في 14 نوفمبر 2023 لدى عودته من الخارج. وفي 29 أكتوبر 2026، قضت
+    الدائرة الجنائية المختصة في قضايا الفساد المالي بالمحكمة الابتدائية بتونس بسجنه 20 سنة
+    في قضية تتعلق باقتناء وتسيير أملاك مصادرة، مع أحكام بالسجن تسع سنوات ضد متهمين مشاركين
+    وخطايا تفوق 11 مليون دينار فُرضت على المتهمين وعلى 14 شركة؛ ويُذكر عدد المتهمين
+    المشاركين المحكوم عليهم بتسع سنوات بـ 28 لدى African Manager وبـ 18 لدى Kapitalis (انظر
+    ev-ben-fadhel-corruption-sentence-2026-10-29). وكان قد حُكم عليه سابقًا بالسجن أربع
+    سنوات وستة أشهر وخطية بمليوني دينار في قضية ديوانية؛ وفي أفريل 2025 قضت دائرة الاستئناف
+    بانقضاء الدعوى العمومية إثر تسوية وألغت الحكم الابتدائي. ووصف حزب القطب الحكم بأنه
+    انتقام سياسي. ولم ترد في المصادر أي تاريخ ميلاد أو تهجئة عربية أو سيرة ذاتية مفصّلة، ولم
+    يُختلق شيء هنا.
+  summary_ar_by: model-reviewed
   confidence: B
   verification: needs-primary-source
   attributed_to: An anonymous judicial source cited to TAP by African Manager (31 October 2026); Kapitalis
@@ -36079,6 +36488,30 @@
     or fuller biography, and none is invented here. ETAP's PDG position is recorded in the graph as held
     by Dalila Chebbi Bouattour on an open-ended basis; see the flag on p-soe-etap-dalila-chebbi-bouattour
     and the proposed position p-soe-etap-rania-marzouki.
+  summary_fr: >-
+    Dirigeante d'entreprise publique tunisienne. African Manager rapporte le 25 octobre 2026
+    que Rania Marzouki assurait l'intérim comme PDG de l'ETAP, l'entreprise nationale
+    pétrolière et gazière, succédant à Dalila Chebbi Bouattour, partie à la retraite en août
+    2026. L'article indique que Marzouki venait du ministère de l'Industrie, des Mines et de
+    l'Énergie, où Salah Zouari était ministre par intérim depuis le 28 avril 2026, et
+    qu'elle travaillait à la direction des hydrocarbures du ministère. Il ne donne ni sa
+    date de prise de fonctions, ni sa date de naissance, ni sa graphie arabe, ni une
+    biographie plus complète, et rien n'est inventé ici. Le poste de PDG de l'ETAP est
+    enregistré dans le graphe comme occupé par Dalila Chebbi Bouattour sans date de fin ;
+    voir le signalement sur p-soe-etap-dalila-chebbi-bouattour et le poste proposé
+    p-soe-etap-rania-marzouki.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مسؤولة بمؤسسة عمومية تونسية. أفاد موقع African Manager في 25 أكتوبر 2026 بأن Rania
+    Marzouki تتولى تسيير منصب الرئيس المدير العام للمؤسسة التونسية للأنشطة البترولية (ETAP)
+    بالنيابة، خلفًا لدليلة الشابي بوعطور التي أحيلت على التقاعد في أوت 2026. وذكر المقال
+    أنها قادمة من وزارة الصناعة والمناجم والطاقة، حيث يتولى صلاح الزواري الوزارة بالنيابة
+    منذ 28 أفريل 2026، وأنها كانت تعمل بالإدارة العامة للمحروقات بالوزارة. ولا يقدّم المقال
+    تاريخ مباشرتها ولا تاريخ ميلادها ولا تهجئة عربية لاسمها ولا سيرة ذاتية أوفى، ولم يُختلق
+    شيء هنا. ويُسجَّل منصب الرئيس المدير العام لـ ETAP في الرسم البياني حاليًا بعهدة دليلة
+    الشابي بوعطور دون تاريخ نهاية؛ انظر الملاحظة على p-soe-etap-dalila-chebbi-bouattour
+    والمنصب المقترح p-soe-etap-rania-marzouki.
+  summary_ar_by: model-reviewed
   confidence: C
   verification: needs-primary-source
   attributed_to: African Manager (25 October 2026)
@@ -36097,6 +36530,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2020-02-13 to 2020-02-27."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2020-02-13 à 2020-02-27.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2020-02-13 إلى 2020-02-27.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36112,6 +36555,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2020-04 to 2025-11-06."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2020-04 à 2025-11-06.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2020-04 إلى 2025-11-06.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36130,6 +36583,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2020-09 to 2026-03-30."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2020-09 à 2026-03-30.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2020-09 إلى 2026-03-30.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36143,6 +36606,16 @@
   layers: [media]
   tagline: "talk show host for privately owned channel Zaytouna TV"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021 to 2021-11-25."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021 à 2021-11-25.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021 إلى 2021-11-25.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36156,6 +36629,16 @@
   layers: [media]
   tagline: "freelance photographer"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021-01-23 to 2021-01-27."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021-01-23 à 2021-01-27.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021-01-23 إلى 2021-01-27.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36168,6 +36651,16 @@
   layers: [media]
   tagline: "journalist and social media content editor at Instalingo"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021-09 to 2026-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021-09 à 2026-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021-09 إلى 2026-01-14.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36182,6 +36675,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021-09-29 to 2021-09-29."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021-09-29 à 2021-09-29.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021-09-29 إلى 2021-09-29.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36197,6 +36700,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021-09-29 to 2021-09-29."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021-09-29 à 2021-09-29.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021-09-29 إلى 2021-09-29.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36212,6 +36725,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2020-02 to 2021-09-30."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2020-02 à 2021-09-30.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2020-02 إلى 2021-09-30.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36228,6 +36751,16 @@
   layers: [media]
   tagline: "correspondent for Mosaique FM"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022 to 2025-06-09."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022 à 2025-06-09.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022 إلى 2025-06-09.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36242,6 +36775,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-01-14 to 2022-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-01-14 à 2022-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-01-14 إلى 2022-01-14.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36257,6 +36800,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-01-14 to 2022-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-01-14 à 2022-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-01-14 إلى 2022-01-14.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36272,6 +36825,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-01-14 to 2022-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-01-14 à 2022-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-01-14 إلى 2022-01-14.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36287,6 +36850,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-01-14 to 2022-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-01-14 à 2022-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-01-14 إلى 2022-01-14.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36302,6 +36875,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-01-14 to 2022-01-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-01-14 à 2022-01-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-01-14 إلى 2022-01-14.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36317,6 +36900,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-03 to 2022-11."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-03 à 2022-11.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-03 إلى 2022-11.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36332,6 +36925,16 @@
   layers: [media]
   tagline: "founder and editor-in-chief of news website Al-Ray al-Jadid"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2021-02 to 2023-02-20."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2021-02 à 2023-02-20.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2021-02 إلى 2023-02-20.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36345,6 +36948,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-11 to 2022-11."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-11 à 2022-11.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-11 إلى 2022-11.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36360,6 +36973,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2023-09-22 to 2023-09-22."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2023-09-22 à 2023-09-22.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2023-09-22 إلى 2023-09-22.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36376,6 +36999,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2023-10 to 2023-12-01."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2023-10 à 2023-12-01.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2023-10 إلى 2023-12-01.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36391,6 +37024,16 @@
   layers: [media]
   tagline: "radio journalist"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2023-12-05 to 2026-01-22."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2023-12-05 à 2026-01-22.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2023-12-05 إلى 2026-01-22.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36405,6 +37048,16 @@
   layers: [media]
   tagline: "journalist"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2023-04-07 to 2026-01-02."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2023-04-07 à 2026-01-02.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2023-04-07 إلى 2026-01-02.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36419,6 +37072,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2024-01-03 to 2024-04-14."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2024-01-03 à 2024-04-14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2024-01-03 إلى 2024-04-14.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36432,6 +37095,16 @@
   layers: [media]
   tagline: "journalist"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2023-05-19 to 2026-07-08."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2023-05-19 à 2026-07-08.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2023-05-19 إلى 2026-07-08.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36446,6 +37119,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2024-04-23 to 2024-04-23."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2024-04-23 à 2024-04-23.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2024-04-23 إلى 2024-04-23.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36461,6 +37144,16 @@
   layers: [media]
   tagline: "radio journalist"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2024-05-11 to 2026-01-22."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2024-05-11 à 2026-01-22.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2024-05-11 إلى 2026-01-22.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36473,6 +37166,16 @@
   layers: [media]
   tagline: "freelance photojournalist"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2024-05-13 to 2024-05-13."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2024-05-13 à 2024-05-13.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2024-05-13 إلى 2024-05-13.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36488,6 +37191,16 @@
   layers: [media]
   tagline: "editor of the Tunisian online news outlet Business News"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2022-11-14 to 2025-07-04."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2022-11-14 à 2025-07-04.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2022-11-14 إلى 2025-07-04.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36499,6 +37212,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2024-11 to 2026-02-26."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2024-11 à 2026-02-26.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2024-11 إلى 2026-02-26.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36511,6 +37234,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2020-01-27 to 2026-07-01."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2020-01-27 à 2026-07-01.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2020-01-27 إلى 2026-07-01.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources:
@@ -36521,6 +37254,16 @@
   layers: [media]
   tagline: "broadcast journalist and blogger"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2026-07-01 to 2026-07-01."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2026-07-01 à 2026-07-01.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2026-07-01 إلى 2026-07-01.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36535,6 +37278,16 @@
   layers: [media]
   tagline: "journalist with Al Jazeera Tunis bureau"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2026-08-26 to 2026-08-26."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2026-08-26 à 2026-08-26.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2026-08-26 إلى 2026-08-26.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36549,6 +37302,16 @@
   layers: [media]
   tagline: "journalist with Al Jazeera Tunis bureau"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2026-08-26 to 2026-08-26."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2026-08-26 à 2026-08-26.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2026-08-26 إلى 2026-08-26.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36564,6 +37327,16 @@
   layers: [media]
   tagline: "Journalist, as described by SNJT"
   summary: "Named in press and SNJT reports as arrested, summoned, charged, tried or sentenced, 2026-09-01 to 2026-09-01."
+  summary_fr: >-
+    Personne mentionnée dans des articles de presse et des rapports du Syndicat national des
+    journalistes tunisiens (SNJT) comme ayant fait l'objet d'une arrestation, d'une
+    convocation, d'une inculpation, d'un procès ou d'une condamnation, sur la période de
+    2026-09-01 à 2026-09-01.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ورد الاسم في تقارير صحفية وتقارير للنقابة الوطنية للصحفيين التونسيين (SNJT) ضمن حالات
+    إيقاف أو استدعاء أو توجيه تهم أو محاكمة أو حكم، من 2026-09-01 إلى 2026-09-01.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -36587,6 +37360,21 @@
     This entry identifies the person those accounts name and records the outline
     they give of the act; it does not carry the circumstances of the encounter
     that preceded it, because no record of that encounter was read for this entry.
+  summary_fr: >-
+    Vendeur ambulant à Sidi Bouzid qui s'est immolé par le feu le 17 décembre 2010. Les
+    récits cités ici décrivent ce geste comme l'étincelle des protestations qui ont atteint
+    Tunis le 27 décembre et abouti au départ de Ben Ali le 14 janvier 2011. Cette notice
+    identifie la personne nommée par ces récits et consigne les grandes lignes qu'ils
+    donnent de l'acte ; elle ne rapporte pas les circonstances de l'altercation qui l'a
+    précédé, car aucun compte rendu de cette altercation n'a été consulté pour cette notice.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    بائع متجول في سيدي بوزيد أضرم النار في جسده في 17 ديسمبر 2010. وتصف الروايات المقتبسة
+    هنا هذا الفعل بأنه الشرارة التي أشعلت الاحتجاجات التي بلغت تونس العاصمة في 27 ديسمبر
+    وانتهت برحيل بن علي في 14 جانفي 2011. وتعرّف هذه البطاقة بالشخص الذي تسمّيه تلك الروايات
+    وتدوّن الخطوط العريضة التي تسوقها للفعل؛ ولا تتناول ملابسات المواجهة التي سبقته، لأنه لم
+    يُطّلع على أي سجل لتلك الواقعة عند إعداد هذه البطاقة.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: >-
@@ -36609,6 +37397,25 @@
     the Justice Ministry's account of the proclamation records. This entry
     identifies the officeholder the instruments name; it carries no date of birth,
     accession or death, because none of the cited texts states one.
+  summary_fr: >-
+    Bey de Tunis. Le décret beylical du 3 août 1956 s'ouvre par « Nous, Mohamed Lamine Pacha
+    Bey, possesseur du Royaume de Tunisie » et transfère l'édiction des décrets
+    réglementaires et ordinaires au premier ministre, président du conseil. L'Assemblée
+    constituante a décidé l'abolition totale du régime monarchique et la proclamation de la
+    République le 25 juillet 1957, comme le consigne le récit du ministère de la Justice sur
+    la proclamation. Cette notice identifie le titulaire de la charge nommé par les textes ;
+    elle ne comporte ni date de naissance, ni d'avènement, ni de décès, car aucun des textes
+    cités n'en indique.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    باي تونس. يستهل الأمر العليّ المؤرخ في 3 أوت 1956 بعبارة «نحن، محمد الأمين باشا باي،
+    صاحب المملكة التونسية» («Nous, Mohamed Lamine Pacha Bey, possesseur du Royaume de
+    Tunisie»)، ويحوّل إصدار الأوامر الترتيبية والعادية إلى الوزير الأول، رئيس المجلس. وقد
+    قرر المجلس التأسيسي الإلغاء التام للنظام الملكي وإعلان الجمهورية في 25 جويلية 1957،
+    حسبما يوثّقه سرد وزارة العدل لحدث الإعلان. وتعرّف هذه البطاقة بصاحب المنصب المذكور في
+    النصوص القانونية؛ ولا تحمل أي تاريخ للولادة أو اعتلاء العرش أو الوفاة، لأن أيًا من
+    النصوص المقتبسة لا يذكر ذلك.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   falsifiable_by: >-
@@ -36642,6 +37449,33 @@
     3 March 2026. The sources give no birth date, no place of birth and no
     Arabic spelling other than محمد بوعنان, and no retrieved source carries a
     full biography.
+  summary_fr: >-
+    Représentant tunisien des patrons de boulangeries, décrit par Mosaïque FM et Business
+    News comme ancien président de la Chambre nationale des propriétaires de boulangeries
+    et, par Business News, comme président, au moment de son arrestation, de la Chambre
+    syndicale des patrons de boulangeries affiliée à l'UTICA. Il a été arrêté en août 2023
+    pendant la crise de la farine subventionnée et placé en détention. Dans la nuit du 26
+    février 2026, la chambre criminelle spécialisée dans les affaires de corruption
+    financière du tribunal de première instance de Tunis l'a condamné à 24 ans de prison
+    pour spéculation illégale sur des produits subventionnés, blanchiment d'argent habituel
+    et enrichissement illicite, assortis d'amendes ; le 26 novembre 2026, la chambre
+    criminelle de la cour d'appel de Tunis a confirmé le jugement. Business News le
+    présentait comme âgé de 86 ans le 3 mars 2026. Les sources n'indiquent ni date de
+    naissance, ni lieu de naissance, ni autre graphie arabe que محمد بوعنان, et aucune
+    source récupérée ne contient de biographie complète.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ممثل لأصحاب المخابز في تونس، وصفته إذاعة موزاييك أف أم وموقع Business News بأنه الرئيس
+    السابق للغرفة الوطنية لأصحاب المخابز، وذكر موقع Business News أنه كان عند إيقافه رئيس
+    الغرفة النقابية لأصحاب المخابز المنضوية تحت الاتحاد التونسي للصناعة والتجارة والصناعات
+    التقليدية (UTICA). أُوقف في أوت 2023 خلال أزمة الدقيق المدعم ووُضع قيد الاحتجاز. وفي
+    ليلة 26 فيفري 2026، قضت الدائرة الجنائية المختصة في قضايا الفساد المالي بالمحكمة
+    الابتدائية بتونس بسجنه 24 سنة من أجل المضاربة غير المشروعة في مواد مدعمة وغسل الأموال
+    اعتياديًا والإثراء غير المشروع مع خطايا مالية؛ وفي 26 نوفمبر 2026 أيّدت الدائرة الجنائية
+    بمحكمة الاستئناف بتونس الحكم. ووصفه Business News في 3 مارس 2026 بأنه يبلغ 86 عامًا. ولا
+    تورد المصادر أي تاريخ ميلاد أو مكان ولادة أو تهجئة عربية أخرى غير محمد بوعنان، ولا يتضمن
+    أي مصدر مسترجع سيرة ذاتية كاملة.
+  summary_ar_by: model-reviewed
   confidence: B
   verification: needs-primary-source
   attributed_to: "TAP's judicial source (27 November 2026), Mosaique FM, Business News, Webdo, African Manager, Al Chourouk, Babnet, and the TAP relays in Nessma TV"
@@ -36692,6 +37526,31 @@
     while Mosaique FM and African Manager give no lengths. No birth date, age
     or fuller biography was carried by the sources read, and none is invented
     here.
+  summary_fr: >-
+    Homme d'affaires tunisien. Les comptes rendus judiciaires l'identifient comme le
+    propriétaire de Districom, le distributeur ayant signé un contrat avec Tunisie Telecom
+    au cœur d'une affaire de corruption financière. Dans un verdict rapporté le 27 novembre
+    2026, la chambre criminelle spécialisée dans les affaires de corruption financière du
+    tribunal de première instance de Tunis l'a condamné à cinq ans de prison et à des
+    amendes financières dans cette affaire, tandis que son coaccusé Montasser Ouaïli, ancien
+    ministre des Technologies de la communication et ancien PDG de Tunisie Telecom, a écopé
+    de six ans avec exécution immédiate. Al Chourouk le nomme dans son compte rendu du
+    verdict ; Babnet, Mosaïque FM et African Manager rapportent la décision sans citer de
+    noms, et Babnet indique les mêmes durées de peine tandis que Mosaïque FM et African
+    Manager n'en donnent aucune. Aucune date de naissance, âge ou biographie plus complète
+    ne figurait dans les sources consultées, et rien n'est inventé ici.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رجل أعمال تونسي. تعرّفه التقارير القضائية بأنه مالك شركة Districom، الموزّع الذي وقّع
+    عقدًا مع شركة اتصالات تونس (Tunisie Telecom) في قلب قضية فساد مالي. وفي حكم أُورد في 27
+    نوفمبر 2026، قضت الدائرة الجنائية المختصة في قضايا الفساد المالي بالمحكمة الابتدائية
+    بتونس بسجنه خمس سنوات مع خطايا مالية في تلك القضية، فيما قضت بسجن شريكه في القضية منتصر
+    الوعيلي، الوزير الأسبق لتكنولوجيات الاتصال والرئيس المدير العام الأسبق لاتصالات تونس، ست
+    سنوات مع النفاذ العاجل. وذكرت صحيفة الشروق اسمه في تقريرها عن الحكم؛ بينما أوردت مواقع
+    Babnet وموزاييك أف أم وAfrican Manager الحكم دون أسماء، وذكر Babnet المدتين السجنيتين
+    ذاتهما في حين لم تذكر موزاييك أف أم وAfrican Manager أي مدد. ولم ترد في المصادر المقروءة
+    أي تاريخ ميلاد أو عمر أو سيرة ذاتية أوفى، ولم يُختلق شيء هنا.
+  summary_ar_by: model-reviewed
   confidence: B
   verification: needs-primary-source
   attributed_to: "Al Chourouk (24 September and 27 November 2026), Univers News (30 April 2026) and Réalités (16 January 2026)"
@@ -36754,6 +37613,51 @@
     source read gives a birth date, an age or a place of birth beyond the
     single Sfax statement, and the Arabic spelling ماهر شعبان is consistent
     across the Arabic outlets.
+  summary_fr: >-
+    Homme d'affaires tunisien décrit dans les comptes rendus de verdict comme actif dans
+    l'immobilier et la construction, et par Business News comme détenant des participations
+    dans le tourisme, la santé, l'industrie et le commerce de détail, avec des débuts dans
+    les marchés de travaux publics dans les années 1990. Business News cite parmi ses
+    projets l'hôtel Avani, la clinique Myron et la société exploitant la fourrière des
+    Berges du Lac 2, tandis que Le Courrier de l'Atlas le relie au Tunisia Mall et le décrit
+    comme originaire de Sfax et candidat malheureux aux élections législatives de 2019 à
+    Sfax ; l'origine sfaxienne et cette candidature reposent uniquement sur Le Courrier de
+    l'Atlas. Webdo rapportait en octobre 2025 qu'il était en détention depuis près de deux
+    ans. Il avait déjà subi plusieurs condamnations avant le verdict de novembre 2026 : deux
+    ans en décembre 2023 pour non-rapatriement de recettes d'exportation, un an confirmé en
+    appel dans un arrêt rapporté le 21 mars 2025 au sujet de la construction d'un centre
+    commercial à Sousse, deux ans le 16 octobre 2025 pour détention de gains à l'étranger
+    sans autorisation préalable de la Banque centrale, et cinq ans assortis d'amendes
+    dépassant deux millions de dinars au total le 10 octobre 2026 aux côtés de l'ancienne
+    maire de La Goulette, Amel Limam, dans l'affaire de gestion municipale. Le 26 novembre
+    2026, la chambre criminelle spécialisée dans les affaires de corruption financière du
+    tribunal de première instance de Tunis l'a condamné à 15 ans de prison dans l'affaire de
+    crédits accordés par une banque publique à lui-même et à des sociétés affiliées sans
+    garanties suffisantes, avec une amende présentée selon les médias comme étant de 500
+    millions de dinars à son encontre ou comme faisant partie d'amendes cumulées dépassant
+    ce montant sur l'ensemble des prévenus. Aucune source consultée n'indique de date de
+    naissance, d'âge ou de lieu de naissance au-delà de la seule mention de Sfax, et la
+    graphie arabe ماهر شعبان est constante dans les médias arabophones.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    رجل أعمال تونسي وصفته تقارير الأحكام القضائية بأنه ناشط في العقارات والبناء، وذكر موقع
+    Business News أنه يمتلك مصالح في السياحة والصحة والصناعة وتجارة التجزئة، مع بداية في
+    صفقات الأشغال العمومية خلال تسعينيات القرن الماضي. ويسمّي Business News نزل Avani ومصحة
+    Myron والشركة التي تدير مستودع الحجز في ضفاف البحيرة 2 ضمن مشاريعه، فيما يربطه موقع Le
+    Courrier de l'Atlas بمركز Tunisia Mall ويصفه بأنه أصيل صفاقس ومرشّح غير فائز في
+    الانتخابات التشريعية لسنة 2019 بصفاقس؛ وتستند المعلومتان بشأن أصله الصفاقسي وترشحه إلى
+    Le Courrier de l'Atlas وحده. وأفاد موقع Webdo في أكتوبر 2025 بأنه موقوف منذ قرابة عامين.
+    وسبقت حكم نوفمبر 2026 سلسلة إدانات: سنتان في ديسمبر 2023 لعدم إرجاع عائدات تصدير، وسنة
+    واحدة مؤيدة استئنافيًا في حكم أُورد في 21 مارس 2025 بشأن بناء مركز تجاري في سوسة، وسنتان
+    في 16 أكتوبر 2025 من أجل مكاسب بالخارج محتفظ بها دون ترخيص مسبق من البنك المركزي، وخمس
+    سنوات مع خطايا تتجاوز مليوني دينار في المجموع بتاريخ 10 أكتوبر 2026 إلى جانب رئيسة بلدية
+    حلق الوادي السابقة آمال الإمام في قضية التسيير البلدي. وفي 26 نوفمبر 2026، قضت الدائرة
+    الجنائية المختصة في قضايا الفساد المالي بالمحكمة الابتدائية بتونس بسجنه 15 سنة في قضية
+    قروض منحها بنك عمومي له ولشركات تابعة له دون ضمانات كافية، مع خطية وردت إعلاميًا إما بـ
+    500 مليون دينار ضده وإما ضمن خطايا متراكمة تفوق ذلك المبلغ على جميع المتهمين بحسب
+    الوسيلة الإعلامية. ولا يعطي أي مصدر مقروء تاريخ ميلاد أو عمرًا أو مكان ولادة عدا الإشارة
+    الفردية إلى صفاقس، وترد التهجئة العربية ماهر شعبان متسقة عبر وسائل الإعلام العربية.
+  summary_ar_by: model-reviewed
   confidence: B
   verification: needs-primary-source
   attributed_to: >-
@@ -36811,6 +37715,48 @@
   tagline: Tunisian judge and international human rights and humanitarian law expert; chair of the UN Independent International Commission of Inquiry on the Syrian Arab Republic since 24 December 2026
   summary: "Monia Ammar is a Tunisian judge and international expert in international human rights law and international humanitarian law. On 24 December 2026 the President of the United Nations Human Rights Council, Ambassador Sidharto R. Suryodipuro (Indonesia), appointed her Chairperson of the Independent International Commission of Inquiry on the Syrian Arab Republic, succeeding Brazilian Paulo Sergio Pinheiro, who chaired the Commission from its creation in 2011 until he stepped down in June 2026; Colombian jurist Diego Rodriguez-Pinzon was appointed a new member. Ammar had served as a member of the Commission since 15 December 2025 alongside Fionnuala Ni Aolain (Ireland). OHCHR describes her as having a career spanning nearly four decades in the judicial and legal fields: she previously served as a senior judge at the Court of Cassation in Tunisia and was Regional International Humanitarian Law Coordinator for the Middle East and North Africa at the International Committee of the
     Red Cross in Cairo from 2014 to 2016. In 2007 she was elected chair of the Arab Independent Experts Commission within the League of Arab States, and in 2010 she headed the Arab Women IHL Committee of the Arab Women Organization. In 2019 she founded the Arab Center for International Law in Tunisia, dedicated to legal research, training and advocacy in human rights and humanitarian law. No birth date, age or place of birth is given in the sources read. No canonical person record existed for her; the graph also has no records for Diego Rodriguez-Pinzon, Fionnuala Ni Aolain or Paulo Sergio Pinheiro."
+  summary_fr: >-
+    Monia Ammar est une magistrate tunisienne et experte internationale en droit
+    international des droits humains et en droit international humanitaire. Le 24 décembre
+    2026, le président du Conseil des droits de l'homme des Nations Unies, l'ambassadeur
+    Sidharto R. Suryodipuro (Indonésie), l'a nommée présidente de la Commission d'enquête
+    internationale indépendante sur la République arabe syrienne, succédant au Brésilien
+    Paulo Sergio Pinheiro, qui a présidé la Commission depuis sa création en 2011 jusqu'à sa
+    démission en juin 2026 ; le juriste colombien Diego Rodriguez-Pinzon a été nommé nouveau
+    membre. Ammar siégeait déjà comme membre de la Commission depuis le 15 décembre 2025 aux
+    côtés de Fionnuala Ni Aolain (Irlande). Le HCDH décrit une carrière de près de quatre
+    décennies dans les domaines judiciaire et juridique : elle a précédemment exercé comme
+    haute magistrate à la Cour de cassation de Tunisie et a été coordonnatrice régionale en
+    droit international humanitaire pour le Moyen-Orient et l'Afrique du Nord au Comité
+    international de la Croix-Rouge au Caire de 2014 à 2016. En 2007, elle a été élue
+    présidente de la Commission arabe d'experts indépendants au sein de la Ligue des États
+    arabes et, en 2010, elle a dirigé le Comité des femmes arabes pour le DIH de
+    l'Organisation de la femme arabe. En 2019, elle a fondé le Centre arabe de droit
+    international en Tunisie, consacré à la recherche juridique, à la formation et au
+    plaidoyer en matière de droits humains et de droit humanitaire. Aucune date de
+    naissance, aucun âge ni lieu de naissance ne figurent dans les sources consultées.
+    Aucune fiche personnelle canonique n'existait pour elle ; le graphe ne comporte pas non
+    plus de fiches pour Diego Rodriguez-Pinzon, Fionnuala Ni Aolain ou Paulo Sergio
+    Pinheiro.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    منية عمار قاضية تونسية وخبيرة دولية في القانون الدولي لحقوق الإنسان والقانون الدولي
+    الإنساني. وفي 24 ديسمبر 2026، عيّنها رئيس مجلس حقوق الإنسان التابع للأمم المتحدة السفير
+    Sidharto R. Suryodipuro (إندونيسيا) رئيسةً للجنة التحقيق الدولية المستقلة بشأن الجمهورية
+    العربية السورية، خلفًا للبرازيلي Paulo Sergio Pinheiro الذي ترأس اللجنة منذ تأسيسها سنة
+    2011 إلى تنحّيه في جوان 2026؛ كما عُيّن القانوني الكولومبي Diego Rodriguez-Pinzon عضوًا
+    جديدًا. وكانت عمار تشغل عضوية اللجنة منذ 15 ديسمبر 2025 إلى جانب Fionnuala Ni Aolain
+    (أيرلندا). وتصف المفوضية السامية لحقوق الإنسان (OHCHR) مسيرتها بأنها تمتد قرابة أربعة
+    عقود في المجالين القضائي والقانوني: إذ عملت سابقًا قاضية رفيعة بمحكمة التعقيب في تونس،
+    ومنسّقة إقليمية للقانون الدولي الإنساني لمنطقة الشرق الأوسط وشمال إفريقيا لدى اللجنة
+    الدولية للصليب الأحمر في القاهرة من 2014 إلى 2016. وفي 2007 انتُخبت رئيسةً للجنة العربية
+    للخبراء المستقلين ضمن جامعة الدول العربية، وفي 2010 ترأست لجنة المرأة العربية للقانون
+    الدولي الإنساني التابعة لمنظمة المرأة العربية. وفي 2019 أسّست المركز العربي للقانون
+    الدولي في تونس المكرّس للبحث القانوني والتدريب والمناصرة في مجالي حقوق الإنسان والقانون
+    الإنساني. ولا تورد المصادر المقروءة تاريخ ميلاد أو عمرًا أو مكان ولادة. ولم يكن لها سجل
+    شخصي مرجعي سابق؛ كما لا يضم الرسم البياني سجلات لـ Diego Rodriguez-Pinzon أو Fionnuala
+    Ni Aolain أو Paulo Sergio Pinheiro.
+  summary_ar_by: model-reviewed
   confidence: B
   verification: needs-primary-source
   attributed_to: OHCHR press release of 24 December 2026 for the appointment, prior membership and career summary; La Presse de Tunisie (24 December 2026), Business News (24 December 2026), Nessma TV (24 December 2026), SANA (24 December 2026) and African Manager (24 December 2026) for corroborating biographical detail and Arabic and French spellings.

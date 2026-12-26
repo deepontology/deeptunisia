@@ -736,6 +736,8 @@
 - id: ctr-tunisie-autoroutes-a1-reconcession-2026
   title_en: A1 Hammam Lif-Sousse concession renewal to Tunisie Autoroutes
   title_fr: "Renouvellement de la concession A1 Hammam Lif-Sousse à Tunisie Autoroutes"
+  title_ar: >-
+    تجديد لزمة الطريق السيارة أ1 حمام الأنف - سوسة لفائدة شركة تونس للطرقات السيارة
   institution: ministry-equipment-housing
   kind: concession
   winner: tunisie-autoroutes
@@ -751,6 +753,28 @@
     - >-
       Recorded as awarded on the council decision; no contract document is
       public yet, so signature and terms remain open.
+  notes_fr:
+    - >-
+      Décidé lors du conseil ministériel restreint du 12 août 2026 présidé par la Première
+      ministre Sara Zaafarani. La concession actuelle du tronçon de 141,5 km, détenue par
+      Tunisie Autoroutes elle-même, arrive à échéance fin 2028 ; le renouvellement évite
+      tout changement d'exploitant à terme. Texte du contrat non encore publié ; valeur
+      d'attribution non précisée dans la source.
+    - >-
+      Consigné comme attribué sur la base de la décision du conseil ; aucun document
+      contractuel n'est encore public, de sorte que la signature et les clauses demeurent
+      ouvertes.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تقرّر خلال المجلس الوزاري المضيّق المنعقد في 12 أغسطس 2026 برئاسة رئيسة الحكومة سارة
+      الزعفراني. وتنتهي اللزمة الحالية للمقطع البالغ طوله 141.5 كم، والتي تحوزها شركة تونس
+      للطرقات السيارة نفسها، في نهاية عام 2028؛ ويجنّب التجديد أي تغيير للمشغّل عند انتهاء
+      المدة. ولم يُنشر نص العقد بعد، كما لم ترد قيمة الإسناد في المصدر.
+    - >-
+      سُجّل باعتباره مسنداً استناداً إلى قرار المجلس؛ ولا توجد بعد أي وثيقة تعاقدية منشورة
+      للعموم، لذا يبقى التوقيع والشروط مفتوحين.
+  notes_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -791,6 +815,8 @@
 - id: ctr-tunisie-autoroutes-a2-concession-2026
   title_en: A2 Tunis-Jelma concession to Tunisie Autoroutes
   title_fr: "Concession de l'autoroute A2 Tunis-Jelma à Tunisie Autoroutes"
+  title_ar: >-
+    لزمة الطريق السيارة أ2 تونس - جلمة لفائدة شركة تونس للطرقات السيارة
   institution: ministry-equipment-housing
   kind: concession
   winner: tunisie-autoroutes
@@ -803,6 +829,21 @@
       dinars construction cost — a works figure, not a concession value) goes
       to Tunisie Autoroutes so tolling starts at completion without an operator
       change.
+  notes_fr:
+    - >-
+      Même décision du conseil du 12 août 2026 : la nouvelle autoroute A2 Tunis-Jelma de 186
+      km (en construction, livraison prévue en 2027, huit lots, coût de construction
+      d'environ 1,7 milliard de dinars, un chiffre de travaux et non une valeur de
+      concession) revient à Tunisie Autoroutes afin que le péage débute dès l'achèvement
+      sans changement d'exploitant.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      قرار المجلس نفسه بتاريخ 12 أغسطس 2026: تُسند الطريق السيارة الجديدة أ2 تونس - جلمة
+      البالغ طولها 186 كم (قيد الإنجاز، مع توقع التسليم في 2027، في ثمانية أقساط، وبكلفة
+      بناء تناهز 1.7 مليار دينار، وهو رقم للأشغال لا قيمة للزمة) إلى شركة تونس للطرقات
+      السيارة حتى يبدأ الاستخلاص فور الإنجاز دون تغيير للمشغّل.
+  notes_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -837,6 +878,8 @@
 - id: ctr-otc-fodder-maize-tender-2026-10
   title_en: "Office des Céréales international tender for 26,500 tonnes of fodder maize"
   title_fr: "Appel d'offres international de l'Office des Céréales pour 26 500 tonnes de maïs fourrager"
+  title_ar: >-
+    طلب عروض دولي لديوان الحبوب لاقتناء 26,500 طن من الذرة العلفية
   institution: office-des-cereales
   kind: procurement
   procurement: { mechanism: international-open-tender, advertised: "?" }
@@ -877,6 +920,44 @@
     - >-
       Notice of a tender, not an award: nothing here says the office bought, at
       what price, or from whom.
+  notes_fr:
+    - >-
+      Date de clôture : 23 octobre 2026. Les fenêtres d'expédition sont indiquées par
+      origine : 10-20 décembre pour l'Europe de l'Est, la mer Noire et la Méditerranée ;
+      5-15 décembre pour l'Europe de l'Ouest ; et 25 novembre-5 décembre pour les
+      États-Unis, le Canada, le Brésil et l'Argentine.
+    - >-
+      La date de publication n'est pas imprimée et aucun prix, estimation, valeur ou
+      fournisseur n'est fourni ; la fiche ne comporte donc pas de champ `award` et
+      `advertised` reste à "?" plutôt que d'être déduit de la date de clôture.
+    - >-
+      L'article nomme l'acheteur "l'Office tunisien des céréales". La fiche du graphe
+      (institutions.yaml:1379) porte "Office des Céréales" (OC, مكتب الحبوب), l'office des
+      céréales relevant du ministère de l'Agriculture. Traité comme le même organisme selon
+      cette lecture ; un relecteur en désaccord devrait rejeter la fiche plutôt que de
+      réaffecter silencieusement `institution`.
+    - >-
+      Avis d'appel d'offres et non attribution : rien ici ne dit que l'office a acheté, à
+      quel prix ni auprès de qui.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تاريخ غلق باب العروض: 23 أكتوبر 2026. حُدّدت فترات الشحن حسب المنشأ: من 10 إلى 20
+      ديسمبر لأوروبا الشرقية والبحر الأسود والبحر الأبيض المتوسط، ومن 5 إلى 15 ديسمبر
+      لأوروبا الغربية، ومن 25 نوفمبر إلى 5 ديسمبر للولايات المتحدة وكندا والبرازيل
+      والأرجنتين.
+    - >-
+      لم يُطبع تاريخ الإعلان ولم يُذكر أي سعر أو تقدير أو قيمة أو مزوّد؛ لذلك لا تحمل
+      البطاقة حقل `award` ويبقى حقل `advertised` بقيمة "?" بدلاً من استنتاجه من تاريخ الغلق.
+    - >-
+      يسمّي المقال المشتري "l'Office tunisien des céréales". أما سجل الرسم البياني
+      (institutions.yaml:1379) فهو باسم "Office des Céréales" (OC، مكتب الحبوب)، وهو الديوان
+      التابع لوزارة الفلاحة. عُوملا بوصفهما الهيئة نفسها وفق هذه القراءة؛ وعلى المراجع
+      المخالف رفض البطاقة بدلاً من إعادة توجيه حقل `institution` بصمت.
+    - >-
+      إعلان طلب عروض وليس قرار إسناد: لا يوجد هنا ما يفيد بأن الديوان أتم الشراء أو بأي سعر
+      أو من أي مزوّد.
+  notes_ar_by: model-reviewed
   sources:
     - african-manager-cereals-tender-2026-10-23
 
@@ -886,6 +967,8 @@
 - id: ctr-el-menzah-stadium-reconstruction-2026
   title_en: Reconstruction of the El Menzah Olympic Stadium by the CRCEG/CAMCE consortium
   title_fr: Reconstruction du stade olympique d’El Menzah par le consortium CRCEG/CAMCE
+  title_ar: >-
+    إعادة بناء الملعب الأولمبي بالمنزه من قبل ائتلاف CRCEG/CAMCE
   institution: ministry-equipment-housing
   kind: construction
   award:
@@ -909,6 +992,45 @@
   - The winner is a two-company consortium and has no institution or company record in the graph, so winner
     is left unset rather than pointing at a missing id. No contract text, JORT notice or Commission decision
     was retrieved.
+  notes_fr:
+    - >-
+      Le contrat commercial a été signé le jeudi 29 octobre 2026 au ministère de
+      l'Équipement et de l'Habitat entre l'État tunisien, représenté par le ministère, et le
+      consortium China Railway Construction Engineering Group / China CAMC Engineering
+      (CRCEG/CAMCE). Les ministres de l'Équipement, Salah Zouari, et de la Jeunesse et des
+      Sports, Sadok Morali, ainsi que l'ambassadeur de Chine, Wan Li, étaient présents. La
+      Commission des grands projets avait décidé le 8 octobre 2026 d'attribuer le contrat à
+      une entreprise chinoise.
+    - >-
+      Le coût rapporté se situe dans une fourchette d'environ 520 à 600 millions de dinars,
+      toutes prestations comprises, pour la reconstruction, les gradins, la piste et les
+      équipements, avec un délai de travaux de 30 à 36 mois. Le champ award.value retient la
+      borne inférieure de cette fourchette (520 000 000 TND), non une estimation ponctuelle
+      ; ce n'est ni un point médian ni une supposition.
+    - >-
+      L'attributaire est un consortium de deux entreprises sans fiche institution ni fiche
+      société dans le graphe ; winner est donc laissé vide plutôt que de pointer vers un
+      identifiant manquant. Aucun texte contractuel, avis du JORT ni décision de la
+      Commission n'a été récupéré.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      وُقّع العقد التجاري يوم الخميس 29 أكتوبر 2026 بمقر وزارة التجهيز والإسكان بين الدولة
+      التونسية، ممثلة في الوزارة، وائتلاف شركتي China Railway Construction Engineering Group
+      / China CAMC Engineering (CRCEG/CAMCE). وحضر المراسم وزيرا التجهيز صلاح الزواري
+      والشباب والرياضة الصادق المورالي، والسفير الصيني وان لي. وكانت اللجنة العليا للمشاريع
+      الكبرى (Commission des grands projets) قد قرّرت في 8 أكتوبر 2026 إسناد الصفقة إلى شركة
+      صينية.
+    - >-
+      تتراوح الكلفة المعلنة بين نحو 520 و600 مليون دينار، شاملةً جميع الخدمات لإعادة البناء
+      والمدرجات والمضمار والتجهيزات، مع مدة إنجاز من 30 إلى 36 شهراً. ويحمل الحقل
+      award.value الحدّ الأدنى من هذا النطاق (520,000,000 دينار تونسي)، لا تقديراً نقطياً؛
+      وهو ليس متوسطاً ولا تخميناً.
+    - >-
+      الفائز ائتلاف من شركتين لا يملك بطاقة مؤسسة أو شركة في الرسم البياني، لذا تُرك الحقل
+      winner فارغاً بدلاً من الإشارة إلى معرّف مفقود. ولم يُسترجع أي نص للعقد أو إعلان
+      بالرائد الرسمي أو قرار للجنة.
+  notes_ar_by: model-reviewed
   confidence: C
   verification: needs-primary-source
   attributed_to: Ministry of Equipment and Housing communiqué of 30 October 2026, as reported by African
@@ -938,6 +1060,86 @@
   - The award value is USD 143,986,316.73 excluding medical equipment, the figure Tunisie Telegraph reports from the ministry's project data at the signing and the one on the site board. The term is 36 months / 1,095 days; the board dates commencement to 19 January 2026, which puts contractual delivery in January 2029 on its arithmetic. The programme is 500 beds (expandable to 700), 16 operating rooms and about 70,000 m2 covered on a 14-hectare site. The equipment minister said in August 2026 that the firms had committed to shorten the term; a deputy expected completion in mid-2028, while the health minister spoke of first patients in 2029.
   - The project is financed by a USD 85 million Saudi grant through the Saudi Fund for Development, unchanged from the 2017 agreement. The contract exceeds the grant by about USD 59 million. At the signing, Ferjani said the Tunisian state would cover the difference in project cost; a later La Presse piece describes the financing as the SFD grant completed by Tunisian funds and equipment credits. No financing agreement, budget line or disbursement schedule for the gap was found. The total project cost was put at 500 MTD by Ferjani at the December 2025 signing and at about 450 MTD by equipment minister Salah Zouari on 5 August 2026; both are total-project figures, not the contract value.
   - 'No tender notice, award decision, contract text or JORT publication was found, so the award mechanism is not asserted and `procurement` is omitted. The 10 December 2025 signing is corroborated by La Presse, L''Economiste Maghrébin and SPA; the SFD''s own release covers the earlier 5 September 2024 contract. The design-office attribution is unresolved: the site board as read by African Manager names Dar Engineering, IDC and Sotuprec, while Tunisie Telegraph''s account of the December 2025 signing names SITE Tunisie as the design office. The record does not pick one.'
+  notes_fr:
+    - >-
+      Le contrat de construction a été signé le 10 décembre 2025 au ministère de la Santé
+      entre le ministère et le groupement saoudo-tunisien formé d'Al Qasabi Contracting
+      (Arabie saoudite) et de Bouzguenda Frères (Tunisie), en présence de l'ambassadeur
+      d'Arabie saoudite Abdulaziz Al-Saqr. Aucune des deux entreprises ne dispose d'une
+      fiche institution dans le graphe, si bien qu'aucun identifiant n'existe pour l'une ou
+      l'autre et que `winner` est laissé vide ; une fiche société est indexée par un
+      identifiant d'institution et resterait orpheline, et aucune donnée relative à la forme
+      juridique, au capital ou au registre n'a été sourcée, de sorte qu'aucune fiche n'est
+      proposée. Il s'agit de la relance de 2025 ; le FSD avait supervisé un premier contrat
+      de conception-construction-équipement le 5 septembre 2024 qui n'a pas abouti.
+    - >-
+      La valeur d'attribution s'élève à 143 986 316,73 USD hors équipements médicaux,
+      chiffre rapporté par Tunisie Telegraph d'après les données de projet du ministère lors
+      de la signature et figurant sur le panneau de chantier. Le délai est de 36 mois / 1
+      095 jours ; le panneau date le début des travaux au 19 janvier 2026, ce qui place la
+      livraison contractuelle en janvier 2029 selon ce calcul. Le programme prévoit 500 lits
+      (extensibles à 700), 16 blocs opératoires et environ 70 000 m2 couverts sur un terrain
+      de 14 hectares. Le ministre de l'Équipement a déclaré en août 2026 que les entreprises
+      s'étaient engagées à raccourcir le délai ; un député tablait sur un achèvement à la
+      mi-2028, tandis que le ministre de la Santé évoquait les premiers patients en 2029.
+    - >-
+      Le projet est financé par un don saoudien de 85 millions USD via le Fonds saoudien
+      pour le développement (FSD), inchangé depuis l'accord de 2017. Le contrat dépasse le
+      don d'environ 59 millions USD. Lors de la signature, Ferjani a déclaré que l'État
+      tunisien couvrirait la différence de coût du projet ; un article ultérieur de La
+      Presse décrit le financement comme le don du FSD complété par des fonds tunisiens et
+      des crédits équipements. Aucun accord de financement, ligne budgétaire ni calendrier
+      de décaissement n'a été trouvé pour l'écart. Le coût total du projet a été estimé à
+      500 MDT par Ferjani lors de la signature de décembre 2025 et à environ 450 MDT par le
+      ministre de l'Équipement Salah Zouari le 5 août 2026 ; ce sont deux montants globaux
+      du projet, et non la valeur du contrat.
+    - >-
+      Aucun avis d'appel d'offres, décision d'attribution, texte contractuel ni publication
+      au JORT n'a été trouvé, de sorte que le mécanisme d'attribution n'est pas affirmé et
+      `procurement` est omis. La signature du 10 décembre 2025 est corroborée par La Presse,
+      L'Économiste Maghrébin et la SPA ; le propre communiqué du FSD porte sur le contrat
+      antérieur du 5 septembre 2024. L'attribution du bureau d'études reste non résolue : le
+      panneau de chantier lu par African Manager nomme Dar Engineering, IDC et Sotuprec,
+      tandis que le compte rendu de Tunisie Telegraph sur la signature de décembre 2025
+      nomme SITE Tunisie comme bureau d'études. La fiche ne tranche pas.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      وُقّع عقد البناء في 10 ديسمبر 2025 بمقر وزارة الصحة بين الوزارة والتجمع السعودي
+      التونسي المكوّن من شركة القصبي للمقاولات (Al Qasabi Contracting، السعودية) وشركة
+      بوزقندة إخوان (Bouzguenda Frères، تونس)، بحضور السفير السعودي عبد العزيز الصقر. ولا
+      تملك أي من الشركتين بطاقة مؤسسة في الرسم البياني، لذا لا يوجد معرّف لأي منهما وتُرك
+      حقل `winner` فارغاً؛ إذ تُفهرس بطاقة الشركة بمعرّف مؤسسة وقد تصبح معلّقة، كما لم تتوفر
+      بيانات موثّقة حول الشكل القانوني أو رأس المال أو السجل التجاري فلم تُقترح أي بطاقة.
+      ويمثل هذا العقد إعادة الإطلاق لعام 2025؛ فقد شهد الصندوق السعودي للتنمية عقداً سابقاً
+      للبناء والتجهيز في 5 سبتمبر 2024 لم يُستكمل.
+    - >-
+      تبلغ قيمة الإسناد 143,986,316.73 دولار أمريكي دون التجهيزات الطبية، وهو الرقم الذي
+      أورده موقع Tunisie Telegraph استناداً إلى بيانات المشروع بوزارة الصحة عند التوقيع
+      والوارد على لوحة الحضيرة. وتبلغ المدة 36 شهراً / 1,095 يوماً؛ وتؤرّخ اللوحة بداية
+      الأشغال بـ 19 يناير 2026، مما يجعل التسليم التعاقدي في يناير 2029 وفق هذا الحساب.
+      ويشمل البرنامج 500 سرير (قابلة للتوسيع إلى 700)، و16 قاعة عمليات، ونحو 70,000 متر مربع
+      مغطاة على قطعة أرض بمساحة 14 هكتاراً. وقال وزير التجهيز في أغسطس 2026 إن الشركتين
+      التزمتا بتقليص الآجال؛ وتوقّع نائب إتمام المشروع في منتصف 2028، في حين تحدث وزير الصحة
+      عن استقبال أولى المرضى عام 2029.
+    - >-
+      يُموَّل المشروع بهبة سعودية قدرها 85 مليون دولار أمريكي عبر الصندوق السعودي للتنمية،
+      دون تغيير عن اتفاق عام 2017. وتتجاوز قيمة العقد مبلغ الهبة بنحو 59 مليون دولار أمريكي.
+      وعند التوقيع، قال الفرجاني إن الدولة التونسية ستتولى تغطية الفارق في كلفة المشروع؛
+      ووصف مقال لاحق في صحيفة La Presse التمويل بأنه هبة الصندوق السعودي للتنمية مستكملة
+      بأموال تونسية واعتمادات للتجهيزات. ولم يُعثر على أي اتفاق تمويل أو بند ميزانية أو جدول
+      صرف لتغطية الفارق. وقد قُدّرت الكلفة الإجمالية للمشروع بـ 500 مليون دينار تونسي من قبل
+      الفرجاني عند توقيع ديسمبر 2025، وبنحو 450 مليون دينار تونسي من قبل وزير التجهيز صلاح
+      الزواري في 5 أغسطس 2026؛ وكلاهما رقمان للكلفة الإجمالية للمشروع لا لقيمة العقد.
+    - >-
+      لم يُعثر على أي إعلان طلب عروض أو قرار إسناد أو نص عقد أو نشر بالرائد الرسمي، ولذلك لم
+      تُؤكَّد آلية الإسناد وحُذف حقل `procurement`. ويؤيّد كل من La Presse وL'Économiste
+      Maghrébin ووكالة الأنباء السعودية (SPA) توقيع 10 ديسمبر 2025؛ في حين يغطي البيان
+      الرسمي للصندوق السعودي للتنمية العقد السابق المؤرخ في 5 سبتمبر 2024. وتبقى مسألة مكتب
+      الدراسات غير محسومة: إذ تسمّي لوحة الحضيرة كما قرأها موقع African Manager مكاتب Dar
+      Engineering وIDC وSotuprec، بينما يسمّي تقرير Tunisie Telegraph عن توقيع ديسمبر 2025
+      مكتب SITE Tunisie بوصفه مكتب الدراسات. ولا تحسم البطاقة أياً منهما.
+  notes_ar_by: model-reviewed
   confidence: B
   basis: reported
   attributed_to: Ministry of Health project data at the 10 December 2025 signing, as reported by Tunisie Telegraph and La Presse (5 August 2026); the site board as read by African Manager (9 December 2026); financing statement by Minister Mustapha Ferjani reported by La Presse (11 December 2025).
@@ -1007,6 +1209,104 @@
     - 'Financed by the EBRD under the SNCFT Network Upgrade project (EBRD project 49086): a EUR 160 million loan plus EUR 25 million client contribution, total EUR 180 million, per the EBRD general procurement notice of 27 May 2021 and the 2017 EBRD release. The EMUs were procured as PP2 Goods ("Purchase of EMUs for Line 22 (Sousse-Mahdia)"), open tender single stage, published 24 June 2025 and closing 17 October 2025 (ECEPP 38316050). The 2017 release and the 2021 notice said six EMUs; the 2026 order is five. No contract-award notice or signed contract was retrieved.'
     - "The 11 December Radio Nationale interview adds operating claims that are not contract terms: daily Sahel services rising from 34 to 60; the track doubled over 25 km between Sousse Bab Jedid and Moknine; new signalling over the whole Sousse Bab Jedid-Mahdia route; works estimated at 24 months. These are attributed to Hassen Miadi, SNCFT communications director, who has no person record."
     - No contract text, JORT notice, SNCFT page for the signing or EBRD award notice was found. The 9 December SNCFT communiqué is known through press relays (Business News, Nessma TV, L'Economiste Maghrébin), not read at source; the record is left at `needs-primary-source`.
+  notes_fr:
+    - >-
+      Cocontractant : CRRC Nanjing Puzhen Co. Ltd, filiale de Nankin de China Railway
+      Rolling Stock Corporation (CRRC). Elle ne dispose d'aucune fiche institution ni
+      société dans le graphe, si bien que `winner` est laissé vide plutôt que de pointer
+      vers un identifiant manquant ; aucune donnée sur la forme juridique, le capital ou le
+      registre n'a été sourcée, de sorte qu'aucune fiche société candidate n'est proposée.
+      Webdo nomme le cocontractant "China State Railway Group" ; cette variante est
+      consignée dans `disputes` et non retenue.
+    - >-
+      Signé le 30 juin 2026 lors d'une cérémonie par le PDG de la SNCFT Chakib Rekik et le
+      directeur général des affaires internationales de CRRC Nanjing Puzhen Hu Tuanjie, en
+      présence de représentants du ministère de l'Économie et de la Planification et de la
+      BERD (Business News, Gnet News). Aucun des deux hommes n'a de fiche personne. Le poste
+      canonique de PDG de la SNCFT (p-soe-sncft-taoufik-boufaied, à compter du 10 janvier
+      2022) nomme Taoufik Boufaied et ne couvre pas Rekik ; cette passe ne modifie pas la
+      couche des postes. L'Économiste Maghrébin orthographie le PDG "Chakib Rguig" et Webdo
+      "Hu Tuanji".
+    - >-
+      Cinq rames automotrices électriques pour 38,2 millions EUR, destinées à la ligne de
+      banlieue du Sahel à voie métrique entre Moknine et Mahdia, électrifiée en 25 kV 50 Hz
+      (Railway Gazette). Premier lot attendu dans les deux ans suivant la signature, soit au
+      30 juin 2028 ; le communiqué de la SNCFT du 9 décembre et l'entretien de Miadi du 11
+      décembre annoncent des livraisons par lots à partir de juillet 2028, et African
+      Manager/Tuniscope situent le dernier lot en novembre 2028. La commande porte
+      uniquement sur le matériel roulant ; les travaux de voie, de signalisation et
+      d'électrification sont distincts.
+    - >-
+      Financé par la BERD dans le cadre du projet SNCFT Network Upgrade (projet BERD 49086)
+      : un prêt de 160 millions EUR complété par une contribution client de 25 millions EUR,
+      soit un total de 180 millions EUR, selon l'avis général de passation de marchés de la
+      BERD du 27 mai 2021 et le communiqué BERD de 2017. Les rames ont fait l'objet du
+      marché PP2 Goods ("Purchase of EMUs for Line 22 (Sousse-Mahdia)"), appel d'offres
+      ouvert en une étape, publié le 24 juin 2025 et clôturé le 17 octobre 2025 (ECEPP
+      38316050). Le communiqué de 2017 et l'avis de 2021 mentionnaient six rames ; la
+      commande de 2026 porte sur cinq. Aucun avis d'attribution ni contrat signé n'a été
+      récupéré.
+    - >-
+      L'entretien accordé le 11 décembre à Radio Nationale ajoute des déclarations
+      d'exploitation qui ne constituent pas des clauses contractuelles : augmentation des
+      dessertes quotidiennes du Sahel de 34 à 60 ; doublement de la voie sur 25 km entre
+      Sousse Bab Jedid et Moknine ; nouvelle signalisation sur l'ensemble du tracé Sousse
+      Bab Jedid-Mahdia ; durée estimée des travaux à 24 mois. Ces propos sont attribués à
+      Hassen Miadi, directeur de la communication de la SNCFT, qui n'a pas de fiche
+      personne.
+    - >-
+      Aucun texte contractuel, avis au JORT, page SNCFT relative à la signature ni avis
+      d'attribution BERD n'a été trouvé. Le communiqué de la SNCFT du 9 décembre est connu
+      par des relais de presse (Business News, Nessma TV, L'Économiste Maghrébin), non lu à
+      la source ; la fiche reste au statut `needs-primary-source`.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      الطرف المتعاقد: شركة CRRC Nanjing Puzhen Co. Ltd، فرع نانجينغ التابع للمؤسسة الصينية
+      للسكك الحديدية والمعدات المتحركة (CRRC). لا تملك الشركة بطاقة مؤسسة أو شركة في الرسم
+      البياني، لذا تُرك حقل `winner` فارغاً بدلاً من الإشارة إلى معرّف مفقود؛ ولم تتوفر
+      بيانات موثّقة حول الشكل القانوني أو رأس المال أو السجل التجاري فلم تُقترح أي بطاقة
+      شركة مرشّحة. ويسمّي موقع Webdo الطرف المتعاقد "China State Railway Group"؛ وقد سُجلت
+      هذه الصيغة في حقل `disputes` ولم تُعتمد.
+    - >-
+      وُقّع العقد يوم 30 يونيو 2026 في حفل حضره الرئيس المدير العام للشركة الوطنية للسكك
+      الحديدية التونسية (SNCFT) شكيب رقيق، والمدير العام للشؤون الدولية في CRRC Nanjing
+      Puzhen هو توانجيه (Hu Tuanjie)، بحضور ممثلين عن وزارة الاقتصاد والتخطيط والبنك
+      الأوروبي لإعادة الإعمار والتنمية (Business News، Gnet News). ولا يملك أي من الرجلين
+      بطاقة شخص. ويذكر المنصب الرسمي لرئيس الشركة (p-soe-sncft-taoufik-boufaied، منذ 10
+      يناير 2022) اسم توفيق بوفايد ولا يشمل رقيق؛ ولا تعدّل هذه الجولة طبقة المناصب. ويكتب
+      موقع L'Économiste Maghrébin اسم الرئيس المدير العام "Chakib Rguig"، ويكتب Webdo "Hu
+      Tuanji".
+    - >-
+      خمسة قطارات كهربائية ذاتية الدفع بقيمة 38.2 مليون يورو، مخصّصة لخط أحواز الساحل ذي
+      السكة المترية بين المكنين والمهدية، المكهرب بنظام 25 كيلوفولت 50 هرتز (Railway
+      Gazette). وتُنتظر الدفعة الأولى في غضون عامين من التوقيع، أي بحلول 30 يونيو 2028؛
+      ويشير بلاغ الشركة الصادر في 9 ديسمبر ومقابلة ميعادي في 11 ديسمبر إلى تسليمات على دفعات
+      ابتداءً من يوليو 2028، بينما يضع موقعا African Manager وTuniscope الدفعة الأخيرة في
+      نوفمبر 2028. وتقتصر الطلبية على المعدات المتحركة فقط؛ أما أشغال السكة والتشوير
+      والكهربة فمنفصلة.
+    - >-
+      ممولة من البنك الأوروبي لإعادة الإعمار والتنمية (EBRD) ضمن مشروع تحديث شبكة الشركة
+      الوطنية للسكك الحديدية (مشروع البنك رقم 49086): قرض بقيمة 160 مليون يورو ومساهمة من
+      الحريف بقيمة 25 مليون يورو، بإجمالي 180 مليون يورو، وفق الإعلان العام للمشتريات الصادر
+      عن البنك في 27 مايو 2021 وبيان البنك لعام 2017. وقد جرى اقتناء القطارات تحت الصفقة PP2
+      Goods ("Purchase of EMUs for Line 22 (Sousse-Mahdia)") عبر طلب عروض مفتوح في مرحلة
+      واحدة نُشر في 24 يونيو 2025 وأُغلق في 17 أكتوبر 2025 (ECEPP 38316050). وأشار بيان 2017
+      وإعلان 2021 إلى ستة قطارات؛ في حين تشمل طلبية عام 2026 خمسة قطارات. ولم يُسترجع أي
+      إعلان إسناد أو عقد موقّع.
+    - >-
+      تضيف مقابلة الإذاعة الوطنية بتاريخ 11 ديسمبر تصريحات تشغيلية لا تمثل بنوداً تعاقدية:
+      رفع الرحلات اليومية بخط الساحل من 34 إلى 60؛ ومضاعفة السكة على مسافة 25 كم بين سوسة
+      باب جديد والمكنين؛ ونظام تشوير جديد على كامل الخط سوسة باب جديد - المهدية؛ مع تقدير
+      مدة الأشغال بـ 24 شهراً. وتُنسب هذه التصريحات إلى حسان ميعادي، مدير الاتصال بالشركة
+      الوطنية للسكك الحديدية، الذي لا يملك بطاقة شخص.
+    - >-
+      لم يُعثر على نص للعقد أو إعلان بالرائد الرسمي أو صفحة على موقع الشركة الوطنية للسكك
+      الحديدية توثق التوقيع أو إعلان إسناد من البنك الأوروبي لإعادة الإعمار والتنمية. ويُعرف
+      بلاغ الشركة المؤرخ في 9 ديسمبر عبر تناقلات صحفية (Business News، Nessma TV،
+      L'Économiste Maghrébin) دون قراءة المصدر الأصلي؛ وتبقى البطاقة على حالة
+      `needs-primary-source`.
+  notes_ar_by: model-reviewed
   sources:
     - bn-sncft-crrc-contract-2026-06-30
     - gnet-sncft-crrc-contract-2026-06-30

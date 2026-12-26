@@ -1717,6 +1717,21 @@
   confidence: A
   notes:
     - "The EU has no single legal seat: its official site lists Brussels, Strasbourg and Luxembourg locations across its institutions. BE (Brussels) is used here as the principal drawable host-country placement, not as a claim that Brussels is the EU's unique legal seat; the FR and LU locations remain recorded by the cited source."
+  notes_fr:
+    - >-
+      L'UE ne dispose pas d'un siège juridique unique : son site officiel répertorie des
+      implantations à Bruxelles, Strasbourg et Luxembourg pour l'ensemble de ses
+      institutions. BE (Bruxelles) est retenu ici comme pays hôte principal représentable
+      graphiquement, sans prétendre que Bruxelles soit le siège juridique unique de l'UE ;
+      les implantations FR et LU demeurent enregistrées par la source citée.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      لا يملك الاتحاد الأوروبي مقراً قانونياً واحداً: يدرج موقعه الرسمي مقرات في بروكسل
+      وستراسبورغ ولوكسمبورغ عبر مؤسساته. استُخدم الرمز BE (بروكسل) هنا باعتباره البلد المضيف
+      الرئيسي القابل للتمثيل، لا باعتبار أن بروكسل هي المقر القانوني الوحيد للاتحاد
+      الأوروبي؛ وتبقى مقرات FR وLU مسجّلة في المصدر المُستشهد به.
+  notes_ar_by: model-reviewed
   sources:
     - lemonde-migration-2024
     - eu-institutions-types
@@ -1860,6 +1875,17 @@
   confidence: A
   notes:
     - "Seat host country: US (Washington, DC), from the World Bank contacts page. This is a sourced placement for the organisation, not a claim that the United States is a bilateral creditor."
+  notes_fr:
+    - >-
+      Pays hôte du siège : US (Washington, DC), selon la page de contact de la Banque
+      mondiale. Il s'agit d'un placement sourcé pour l'organisation, et non d'une
+      affirmation selon laquelle les États-Unis seraient un créancier bilatéral.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: US (واشنطن العاصمة)، استناداً إلى صفحة الاتصال الخاصة بالبنك
+      الدولي. هذا تموضع موثّق للمنظمة، وليس ادّعاءً بأن الولايات المتحدة دائن ثنائي.
+  notes_ar_by: model-reviewed
   sources:
     - wb-all-in-family-qa
     - wb-wps6810
@@ -3132,6 +3158,19 @@
   confidence: B
   notes:
     - "Seat host country: US (Washington, DC), from the IMF contacts page. The page was available through a search rendering during this run and should be reopened by a human before upgrading the seat evidence."
+  notes_fr:
+    - >-
+      Pays hôte du siège : US (Washington, DC), selon la page de contact du FMI. La page
+      était accessible via un rendu de recherche lors de cette session et devra être
+      rouverte par un relecteur humain avant de relever le niveau de preuve relatif au
+      siège.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: US (واشنطن العاصمة)، استناداً إلى صفحة الاتصال الخاصة بصندوق النقد
+      الدولي. كانت الصفحة متاحة عبر نسخة معروضة في نتائج البحث خلال هذه الجولة، وينبغي إعادة
+      فتحها ومراجعتها بشرياً قبل رفع درجة إثبات المقر.
+  notes_ar_by: model-reviewed
   sources:
     - imf-credit-outstanding-2025
     - imf-contacts-hq
@@ -3156,6 +3195,18 @@
   confidence: B
   notes:
     - "Current seat host country: CI (Abidjan), from the AfDB about page. The Bank's temporary Tunis relocation from 2003 to 2014 remains a separate historical fact already sourced in this record."
+  notes_fr:
+    - >-
+      Pays hôte actuel du siège : CI (Abidjan), selon la page de présentation de la BAD. La
+      délocalisation temporaire de la Banque à Tunis de 2003 à 2014 demeure un fait
+      historique distinct déjà sourcé dans cette fiche.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف الحالي للمقر: CI (أبيدجان)، استناداً إلى صفحة التعريف بالبنك الإفريقي
+      للتنمية. ويبقى الانتقال المؤقت للبنك إلى تونس بين عامي 2003 و2014 واقعة تاريخية مستقلة
+      موثّقة بالفعل في هذه البطاقة.
+  notes_ar_by: model-reviewed
   sources:
     - afdb-tunis
     - afdb-2025-country-report
@@ -3181,6 +3232,18 @@
   confidence: B
   notes:
     - "Seat host country: LU (Luxembourg), from the EIB contacts page. The treaty-grade Statute of the EIB citation remains a follow-up, but the institution's own contact page states the Luxembourg address."
+  notes_fr:
+    - >-
+      Pays hôte du siège : LU (Luxembourg), selon la page de contact de la BEI. La citation
+      de niveau conventionnel des statuts de la BEI reste à compléter, mais la propre page
+      de contact de l'institution indique l'adresse au Luxembourg.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: LU (لوكسمبورغ)، استناداً إلى صفحة الاتصال الخاصة ببنك الاستثمار
+      الأوروبي. ويبقى الاستشهاد بالنظام الأساسي لبنك الاستثمار الأوروبي بوصفه مرجعاً
+      تعاهدياً قيد المتابعة، غير أن صفحة الاتصال الرسمية للمؤسسة تذكر عنوان لوكسمبورغ.
+  notes_ar_by: model-reviewed
   sources:
     - eib-tunisia-2024
     - eib-contact-hq
@@ -3232,6 +3295,19 @@
   confidence: B
   notes:
     - "Seat host country: EG (Cairo), from the League of Arab States contact portal. The 1979?1990 Tunis relocation remains a separate historical fact already sourced in this record; the Charter citation for the permanent seat is a follow-up."
+  notes_fr:
+    - >-
+      Pays hôte du siège : EG (Le Caire), selon le portail de contact de la Ligue des États
+      arabes. La délocalisation à Tunis de 1979-1990 demeure un fait historique distinct
+      déjà sourcé dans cette fiche ; la citation de la Charte relative au siège permanent
+      reste à compléter.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: EG (القاهرة)، استناداً إلى بوابة الاتصال لجامعة الدول العربية.
+      ويبقى انتقال المقر إلى تونس بين عامي 1979 و1990 واقعة تاريخية مستقلة موثّقة بالفعل في
+      هذه البطاقة؛ كما يبقى الاستشهاد بالميثاق بخصوص المقر الدائم قيد المتابعة.
+  notes_ar_by: model-reviewed
   sources:
     - wikipedia-arab-league-tunis
     - las-portal-contact
@@ -3276,6 +3352,15 @@
   confidence: A
   notes:
     - "Seat host country: CH (Geneva), from the WTO postal contact page."
+  notes_fr:
+    - >-
+      Pays hôte du siège : CH (Genève), selon la page de contact postal de l'OMC.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: CH (جنيف)، استناداً إلى صفحة العنوان البريدي لمنظمة التجارة
+      العالمية.
+  notes_ar_by: model-reviewed
   sources:
     - wto-tunisia-member
     - wto-contact
@@ -3300,6 +3385,14 @@
   confidence: A
   notes:
     - "Seat host country: ZM (Lusaka), from the COMESA headquarters contact page."
+  notes_fr:
+    - >-
+      Pays hôte du siège : ZM (Lusaka), selon la page de contact du siège du COMESA.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: ZM (لوساكا)، استناداً إلى صفحة الاتصال الخاصة بمقر الكوميسا.
+  notes_ar_by: model-reviewed
   sources:
     - comesa-tunisia-fta
     - comesa-contact
@@ -3324,6 +3417,14 @@
   confidence: A
   notes:
     - "Seat host country: ET (Addis Ababa), from the African Union headquarters page."
+  notes_fr:
+    - >-
+      Pays hôte du siège : ET (Addis-Abeba), selon la page du siège de l'Union africaine.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      البلد المضيف للمقر: ET (أديس أبابا)، استناداً إلى صفحة مقر الاتحاد الإفريقي.
+  notes_ar_by: model-reviewed
   sources:
     - tralac-afcfta-ratification
     - au-visit-hq
@@ -3611,6 +3712,16 @@
     - leaders-jaouadi-bio
   notes:
     - "Parent is Ministry of Finance (ministry-finance) — modelled 2026-08-27; previously null pending node."
+  notes_fr:
+    - >-
+      L'entité de tutelle est le ministère des Finances (ministry-finance), modélisé le
+      2026-08-27 ; auparavant laissé à null en attente de nœud.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      جهة الإشراف هي وزارة المالية (ministry-finance)، جرت نمذجتها بتاريخ 2026-08-27؛ وكانت
+      سابقاً فارغة (null) بانتظار إنشاء العقدة.
+  notes_ar_by: model-reviewed
 - id: poulina
   name_en: Poulina Group Holding
   name_fr: Poulina Group Holding
@@ -3820,6 +3931,15 @@
     - pm-gov-mufti
   notes:
     - "Retyped from ministry to presidency — office, not portfolio ministry."
+  notes_fr:
+    - >-
+      Reclassé de ministry à presidency : il s'agit d'un office, et non d'un ministère de
+      portefeuille.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      أُعيد تصنيفه من ministry إلى presidency: منصب إداري وديني وليس وزارة ذات حقيبة.
+  notes_ar_by: model-reviewed
 - id: ministry-finance
   name_en: Ministry of Finance
   name_fr: Ministère des Finances
@@ -3845,6 +3965,19 @@
     - frwiki-finance-ministers
   notes:
     - "Parent for douane; finance ministry not previously modelled — douane now correctly parented. Start date generic independence era, needs JORT organising decree to lift to A."
+  notes_fr:
+    - >-
+      Entité de tutelle pour douane ; le ministère des Finances n'était pas modélisé
+      auparavant, douane est désormais correctement rattachée. La date de début est
+      générique (période de l'indépendance) et nécessite un décret d'organisation au JORT
+      pour passer en grade A.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      جهة إشراف لـ douane؛ لم تكن وزارة المالية منمذجة سابقاً، وقد أصبحت douane الآن مرتبطة
+      بجهة إشرافها الصحيحة. تاريخ البداية عام يعود إلى حقبة الاستقلال، ويتطلب أمر تنظيم
+      منشوراً بالرائد الرسمي للجمهورية التونسية للترقية إلى الدرجة A.
+  notes_ar_by: model-reviewed
 - id: ministry-health
   name_en: Ministry of Health
   name_fr: Ministère de la Santé
@@ -4240,6 +4373,18 @@
     end: ongoing
   notes:
     - Establishment year 1957 per the TAP factbox (2025-03-27); no gazette-type primary record of the exact date was retrieved this run.
+  notes_fr:
+    - >-
+      Année d'établissement 1957 selon la fiche factuelle de la TAP (2025-03-27) ; aucun
+      document primaire de type journal officiel donnant la date exacte n'a été récupéré
+      lors de cette session.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      سنة التأسيس 1957 وفق بطاقة الحقائق الصادرة عن وكالة تونس إفريقيا للأنباء (2025-03-27)؛
+      لم يُسترجع أي سجل رسمي أولي من قبيل الرائد الرسمي يتضمن التاريخ الدقيق خلال هذه
+      الجولة.
+  notes_ar_by: model-reviewed
   summary: "Spain has maintained diplomatic relations with Tunisia since 1957 and is bound by a Treaty of Friendship, Good Neighbourliness and Cooperation ratified in 1995 — the first treaty of its kind signed by Tunisia with an EU member state (TAP factbox, 2025-03-27). Spain is one of Tunisia's largest EU trade partners: average annual trade reached about TND 6 billion over 2022–2024, Spain ranked as Tunisia's fourth-largest customer and supplier in 2023, and Spanish cumulative FDI was reported at TND 2,450.09 million by FIPA for 2024. The Spanish foreign ministry records eight high-level meetings with Tunisia and a friendship treaty framework common to the Maghreb states."
   summary_fr: "L'Espagne entretient des relations diplomatiques avec la Tunisie depuis 1957 et les deux pays sont liés par un Traité d'amitié, de bon voisinage et de coopération ratifié en 1995 — premier traité de ce type signé par la Tunisie avec un État membre de l'UE (factbox TAP, 27/03/2025). L'Espagne est l'un des plus grands partenaires commerciaux européens de la Tunisie : les échanges annuels moyens ont atteint environ 6 milliards de dinars sur 2022-2024, l'Espagne était le quatrième client et fournisseur de la Tunisie en 2023, et le stock d'IDE espagnol était de 2 450,09 MD selon la FIPA pour 2024. Le ministère espagnol des Affaires étrangères recense huit réunions de haut niveau avec la Tunisie et un cadre de traités d'amitié commun aux États du Maghreb."
   summary_fr_by: model-reviewed
@@ -4267,6 +4412,19 @@
     end: ongoing
   notes:
     - Month-and-year precision from the Tunisia–Japan Friendship Association summary of MOFA basic data ("June 1956"); the MOFA press release of 2026-06-26 confirms the 70th anniversary, consistent with 1956.
+  notes_fr:
+    - >-
+      Précision au mois et à l'année d'après le résumé de l'Association d'amitié
+      Tunisie-Japon reprenant les données de base du ministère japonais des Affaires
+      étrangères ("June 1956") ; le communiqué de presse du MOFA du 2026-06-26 confirme le
+      70e anniversaire, ce qui concorde avec 1956.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      دقة على مستوى الشهر والسنة وفق ملخص جمعية الصداقة التونسية اليابانية لبيانات وزارة
+      الخارجية اليابانية الأساسية ("June 1956")؛ ويؤكد البيان الصحفي لوزارة الخارجية
+      اليابانية الصادر بتاريخ 2026-06-26 الذكرى السبعين، وهو ما يتسق مع عام 1956.
+  notes_ar_by: model-reviewed
   summary: "Japan established diplomatic relations with Tunisia in June 1956, months after independence, and opened an embassy in Tunis; the two states marked the 70th anniversary of relations in 2026 (Japan MOFA). Japan is a development-finance partner of Tunisia: JICA concessional loans have financed projects including the Sfax seawater desalination station (36.676 billion yen, contract record ctr-sonede-sfax-dessalement-2022)."
   summary_fr: "Le Japon a établi des relations diplomatiques avec la Tunisie en juin 1956, quelques mois après l'indépendance, et a ouvert une ambassade à Tunis ; les deux États ont célébré le 70e anniversaire de leurs relations en 2026 (MOFA Japon). Le Japon est un partenaire de financement du développement de la Tunisie : des prêts concessionnels de la JICA ont financé des projets dont la station de dessalement d'eau de mer de Sfax (36,676 milliards de yens, fiche contrat ctr-sonede-sfax-dessalement-2022)."
   summary_fr_by: model-reviewed
@@ -4295,6 +4453,18 @@
     end: ongoing
   notes:
     - "Year precision per the Indian embassy brief: first resident Indian mission (chargé d'affaires level) 1963, ambassadorial 1976 (first resident ambassador 1978); Tunisian embassy in New Delhi from 1981."
+  notes_fr:
+    - >-
+      Précision à l'année selon la note de l'ambassade de l'Inde : première mission indienne
+      résidente (niveau chargé d'affaires) en 1963, rang d'ambassade en 1976 (premier
+      ambassadeur résident en 1978) ; ambassade tunisienne à New Delhi à partir de 1981.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      دقة على مستوى السنة وفق موجز السفارة الهندية: أول بعثة هندية مقيمة (بمستوى قائم
+      بالأعمال) في 1963، ومستوى سفارة في 1976 (أول سفير مقيم في 1978)؛ وسفارة تونسية في
+      نيودلهي ابتداءً من 1981.
+  notes_ar_by: model-reviewed
   summary: "India has maintained diplomatic relations with Tunisia since 1958 (Embassy of India, Tunis). The economic core of the relationship is phosphates: India accounts for nearly 50% of Tunisia's global phosphoric acid exports, and the Tunisia–India Fertilisers joint venture (TIFERT) at Skhira, established in 2006 by GCT and CPG with Gujarat State Fertilizers Corporation and Coromandel International (Indian partners 15% equity each, USD 465 million project), has produced phosphoric acid since 2013. Bilateral trade reached US$ 521.71 million in 2024-25 (Indian Department of Commerce figure cited by the embassy)."
   summary_fr: "L'Inde entretient des relations diplomatiques avec la Tunisie depuis 1958 (Ambassade d'Inde à Tunis). Le cœur économique de la relation est le phosphate : l'Inde absorbe près de 50 % des exportations mondiales d'acide phosphorique de la Tunisie, et la société commune Tunisia–India Fertilisers (TIFERT) à Skhira, établie en 2006 par le GCT et la CPG avec Gujarat State Fertilizers Corporation et Coromandel International (partenaires indiens à 15 % chacun, projet de 465 M USD), produit de l'acide phosphorique depuis 2013. Le commerce bilatéral a atteint 521,71 M USD en 2024-25 (chiffre du ministère indien du Commerce cité par l'ambassade)."
   summary_fr_by: model-reviewed
@@ -4339,6 +4509,17 @@
     end: ongoing
   notes:
     - Establishment year 1956 per Wikipedia (Morocco–Tunisia relations); no primary gazette record retrieved this run. The 2022 crisis is documented by Reuters.
+  notes_fr:
+    - >-
+      Année d'établissement 1956 selon Wikipédia (relations Maroc-Tunisie) ; aucun document
+      primaire officiel n'a été récupéré lors de cette session. La crise de 2022 est
+      documentée par Reuters.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      سنة التأسيس 1956 وفق ويكيبيديا (العلاقات المغربية التونسية)؛ لم يُسترجع أي سجل رسمي
+      أولي خلال هذه الجولة. أزمة عام 2022 موثّقة لدى وكالة رويترز.
+  notes_ar_by: model-reviewed
   summary: Tunisia's western Maghreb neighbour, with which relations were established in 1956, the year both states became independent; the two are co-founders of the Arab Maghreb Union (1989). Relations ruptured in August 2022 when Morocco recalled its ambassador from Tunis and boycotted the TICAD 8 summit in Tunis, after President Kais Saied received Polisario Front leader Brahim Ghali in his capacity as president of the Sahrawi Arab Democratic Republic (Reuters, 2022-08-26).
   summary_fr: Voisin maghrébin occidental de la Tunisie, avec lequel les relations furent établies en 1956, année de l'indépendance des deux États ; les deux pays sont cofondateurs de l'Union du Maghreb arabe (1989). Les relations ont connu une rupture en août 2022 lorsque le Maroc a rappelé son ambassadeur de Tunis et boycotté le sommet TICAD 8 à Tunis, après que le président Kaïs Saïed eut reçu le dirigeant du Front Polisario, Brahim Ghali, en sa qualité de président de la République arabe sahraouie démocratique (Reuters, 26/08/2022).
   summary_fr_by: model-reviewed
@@ -4393,6 +4574,19 @@
     end: ongoing
   notes:
     - Establishment year 1956 rests on the Belgian embassy's own anniversary communication (official Facebook post celebrating "70 years of diplomatic relations and friendship" in 2026); no gazette-type primary record was retrieved this run.
+  notes_fr:
+    - >-
+      L'année d'établissement 1956 repose sur la propre communication d'anniversaire de
+      l'ambassade de Belgique (publication officielle sur Facebook célébrant "70 years of
+      diplomatic relations and friendship" en 2026) ; aucun document primaire officiel n'a
+      été récupéré lors de cette session.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تستند سنة التأسيس 1956 إلى بلاغ الذكرى الرسمي للسفارة البلجيكية (منشور رسمي على فيسبوك
+      يحتفي بـ "70 عاماً من العلاقات الدبلوماسية والصداقة" في عام 2026)؛ ولم يُسترجع أي سجل
+      رسمي أولي خلال هذه الجولة.
+  notes_ar_by: model-reviewed
   summary: Belgium has maintained diplomatic relations with Tunisia since 1956 — the Belgian embassy in Tunis marked 70 years of diplomatic relations and friendship in 2026. The Belgian embassy in Tunis is competent for Tunisia and Libya, hosts a defence attaché office, and a Wallonia-Brussels delegation with an AWEX trade office maintains the community-level economic presence (Belgian FPS Foreign Affairs).
   summary_fr: La Belgique entretient des relations diplomatiques avec la Tunisie depuis 1956 — l'ambassade de Belgique à Tunis a célébré 70 ans de relations diplomatiques et d'amitié en 2026. L'ambassade de Belgique à Tunis est compétente pour la Tunisie et la Libye, abrite un bureau de l'attaché de défense, et une délégation Wallonie-Bruxelles avec un bureau commercial AWEX assure la présence économique des entités fédérées (SPF Affaires étrangères belge).
   summary_fr_by: model-reviewed
@@ -4422,6 +4616,19 @@
     end: ongoing
   notes:
     - Establishment month February 1958 per the Wikipedia chronology of Dutch diplomatic relations; the Dutch government's own Tunisia portal confirms the embassy and the relationship but does not state the date this run. Year precision is used in `active`.
+  notes_fr:
+    - >-
+      Mois d'établissement : février 1958 selon la chronologie Wikipédia des relations
+      diplomatiques néerlandaises ; le portail Tunisie du gouvernement néerlandais confirme
+      l'existence de l'ambassade et de la relation mais ne précise pas la date lors de cette
+      session. La précision à l'année est utilisée dans `active`.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      شهر التأسيس: فبراير 1958 وفق التسلسل الزمني لويكيبيديا للعلاقات الدبلوماسية الهولندية؛
+      وتؤكد بوابة الحكومة الهولندية الخاصة بتونس وجود السفارة والعلاقة لكنها لا تذكر التاريخ
+      خلال هذه الجولة. استُخدمت دقة السنة في الحقل `active`.
+  notes_ar_by: model-reviewed
   summary: The Kingdom of the Netherlands established diplomatic relations with Tunisia in 1958 (February, per the Wikipedia chronology of Dutch diplomatic relations) and maintains an embassy in Tunis. The Dutch government frames the relationship around solving shared challenges — migration, trade and development cooperation — and publishes its development-cooperation results for Tunisia through its official portal (Government of the Netherlands).
   summary_fr: Le Royaume des Pays-Bas a établi des relations diplomatiques avec la Tunisie en 1958 (février, selon la chronologie Wikipédia des relations diplomatiques néerlandaises) et maintient une ambassade à Tunis. Le gouvernement néerlandais présente la relation autour de défis communs — migration, commerce et coopération au développement — et publie les résultats de sa coopération au développement en Tunisie via son portail officiel (gouvernement des Pays-Bas).
   summary_fr_by: model-reviewed
@@ -4450,6 +4657,20 @@
     end: ongoing
   notes:
     - "`active` start ~1970 reflects the Airbus Industrie consortium; the current Airbus SE corporate line dates from EADS (2000), renamed Airbus Group in 2014 and Airbus SE in 2017 (Wikipedia). Registered seat Leiden (Netherlands), main offices Toulouse/Blagnac (France)."
+  notes_fr:
+    - >-
+      Le début `active` ~1970 reflète le consortium Airbus Industrie ; la lignée juridique
+      actuelle Airbus SE remonte à EADS (2000), renommée Airbus Group en 2014 puis Airbus SE
+      en 2017 (Wikipédia). Siège statutaire à Leyde (Pays-Bas), bureaux principaux à
+      Toulouse/Blagnac (France).
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تعكس بداية `active` (~1970) ائتلاف إيرباص إندستري (Airbus Industrie)؛ بينما يعود
+      المسار القانوني الحالي لشركة Airbus SE إلى EADS (2000)، التي أُعيدت تسميتها Airbus
+      Group عام 2014 ثم Airbus SE عام 2017 (ويكيبيديا). المقر القانوني المسجل في لايدن
+      (هولندا)، والمكاتب الرئيسية في تولوز/بلانياك (فرنسا).
+  notes_ar_by: model-reviewed
   summary: European aerospace manufacturer — one of the world's two large commercial-aircraft makers — with registered seat in Leiden (Netherlands) and main offices in Toulouse (France). Counterparty of the Tunisair A320neo order documented in ctr-tunisair-airbus-a320neo-2016.
   summary_fr: Constructeur aéronautique européen — l'un des deux grands avionneurs mondiaux — dont le siège statutaire est à Leyde (Pays-Bas) et les principaux bureaux à Toulouse (France). Contrepartie de la commande de Tunisair d'A320neo documentée dans ctr-tunisair-airbus-a320neo-2016.
   summary_fr_by: model-reviewed
@@ -4523,6 +4744,22 @@
     end: ongoing
   notes:
     - "`active` start 1928 reflects Alsthom; the current Alstom SA corporate line dates from GEC-Alsthom (1989) and the 1998 flotation (Wikipedia). Named in the UNSUBSTANTIATED 2017 SNCFT rolling-stock lead (ctr-sncft-alstom-caf-2017, confidence D) — this record asserts only the company's identity, not that contract."
+  notes_fr:
+    - >-
+      Le début `active` 1928 reflète Alsthom ; la lignée juridique actuelle Alstom SA
+      remonte à GEC-Alsthom (1989) et à l'introduction en bourse de 1998 (Wikipédia). Citée
+      dans la piste NON ÉTAYÉE de 2017 relative au matériel roulant de la SNCFT
+      (ctr-sncft-alstom-caf-2017, confiance D) : cette fiche n'affirme que l'identité de
+      l'entreprise, et non ce contrat.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تعكس بداية `active` (1928) شركة Alsthom؛ بينما يعود المسار القانوني الحالي لشركة
+      Alstom SA إلى GEC-Alsthom (1989) والإدراج في البورصة عام 1998 (ويكيبيديا). ورد ذكرها
+      في المعطى غير المثبت لعام 2017 حول المعدات المتحركة للشركة الوطنية للسكك الحديدية
+      التونسية (ctr-sncft-alstom-caf-2017، بدرجة ثقة D): تقتصر هذه البطاقة على إثبات هوية
+      الشركة فقط، لا ذلك العقد.
+  notes_ar_by: model-reviewed
   summary: French rail rolling-stock and sustainable-mobility manufacturer, headquartered in Saint-Ouen-sur-Seine (Paris region), one of the world's largest suppliers of trains, signalling and rail services. Named as a counterparty in the unverified SNCFT 2017 rolling-stock lead (ctr-sncft-alstom-caf-2017).
   summary_fr: Constructeur français de matériel roulant ferroviaire et de mobilité durable, dont le siège est à Saint-Ouen-sur-Seine (région parisienne), l'un des plus grands fournisseurs mondiaux de trains, de signalisation et de services ferroviaires. Cité comme contrepartie dans la piste non vérifiée de matériel roulant SNCFT de 2017 (ctr-sncft-alstom-caf-2017).
   summary_fr_by: model-reviewed
@@ -4552,6 +4789,18 @@
     end: ongoing
   notes:
     - Named in the UNSUBSTANTIATED 2017 SNCFT rolling-stock lead (ctr-sncft-alstom-caf-2017, confidence D) — this record asserts only the company's identity, not that contract.
+  notes_fr:
+    - >-
+      Citée dans la piste NON ÉTAYÉE de 2017 relative au matériel roulant de la SNCFT
+      (ctr-sncft-alstom-caf-2017, confiance D) : cette fiche n'affirme que l'identité de
+      l'entreprise, et non ce contrat.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      ورد ذكرها في المعطى غير المثبت لعام 2017 حول المعدات المتحركة للشركة الوطنية للسكك
+      الحديدية التونسية (ctr-sncft-alstom-caf-2017، بدرجة ثقة D): تقتصر هذه البطاقة على
+      إثبات هوية الشركة فقط، لا ذلك العقد.
+  notes_ar_by: model-reviewed
   summary: "Spanish rail vehicle manufacturer — Construcciones y Auxiliar de Ferrocarriles — headquartered in Beasain (Gipuzkoa, Basque Country) and listed on the Madrid stock exchange (BME: CAF); the group also makes buses through its Solaris subsidiary. Named as a counterparty in the unverified SNCFT 2017 rolling-stock lead (ctr-sncft-alstom-caf-2017)."
   summary_fr: "Constructeur ferroviaire espagnol — Construcciones y Auxiliar de Ferrocarriles — dont le siège est à Beasain (Guipúzcoa, Pays basque) et coté à la bourse de Madrid (BME : CAF) ; le groupe produit aussi des bus via sa filiale Solaris. Cité comme contrepartie dans la piste non vérifiée de matériel roulant SNCFT de 2017 (ctr-sncft-alstom-caf-2017)."
   summary_fr_by: model-reviewed
@@ -4653,6 +4902,19 @@
     end: ongoing
   notes:
     - "Established August 1974 as a special public institution; reorganised as an Incorporated Administrative Agency on 1 October 2003 (jica.go.jp history). Typed state-enterprise: the closest institution type for a foreign government agency; not a company in the commercial sense."
+  notes_fr:
+    - >-
+      Créée en août 1974 en tant qu'institution publique spéciale ; réorganisée en agence
+      administrative incorporée le 1er octobre 2003 (historique jica.go.jp). Classée en
+      state-enterprise : le type d'institution le plus proche pour une agence
+      gouvernementale étrangère ; ce n'est pas une entreprise au sens commercial.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تأسست في أغسطس 1974 بوصفها مؤسسة عمومية خاصة؛ وأُعيد تنظيمها لتصبح وكالة إدارية مستقلة
+      في 1 أكتوبر 2003 (سجل تاريخ jica.go.jp). صُنّفت كـ state-enterprise باعتباره أقرب نوع
+      مؤسساتي لوكالة حكومية أجنبية، وهي ليست شركة بالمعنى التجاري.
+  notes_ar_by: model-reviewed
   summary: "Japan's development cooperation agency, headquartered in Tokyo: technical cooperation, grant aid and concessional loans. Lender of record for the Sfax seawater desalination station — a 36.676 billion yen loan signed with the Tunisian state (ctr-sonede-sfax-dessalement-2022)."
   summary_fr: "Agence japonaise de coopération au développement, dont le siège est à Tokyo : coopération technique, dons et prêts concessionnels. Prêteur de référence de la station de dessalement d'eau de mer de Sfax — prêt de 36,676 milliards de yens signé avec l'État tunisien (ctr-sonede-sfax-dessalement-2022)."
   summary_fr_by: model-reviewed
@@ -4699,6 +4961,23 @@
     end: ongoing
   notes:
     - Listed on Euronext Milan since June 2004 (Terna corporate governance report); largest shareholder CDP Reti S.p.A. with 29.851% (terna.it). STEG's partner in the Elmed Tunisia–Italy interconnector (ctr-elmed-interconnector-2022, ctr-elmed-financing-2023-2024); Terna and STEG awarded Hitachi Energy the roughly €770 million converter stations contract in June 2026.
+  notes_fr:
+    - >-
+      Cotée sur Euronext Milan depuis juin 2004 (rapport de gouvernance d'entreprise de
+      Terna) ; principal actionnaire : CDP Reti S.p.A. avec 29,851 % (terna.it). Partenaire
+      de la STEG dans l'interconnexion Tunisie-Italie Elmed (ctr-elmed-interconnector-2022,
+      ctr-elmed-financing-2023-2024) ; Terna et la STEG ont attribué à Hitachi Energy le
+      contrat d'environ 770 millions d'euros pour les stations de conversion en juin 2026.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      مدرجة في بورصة يورونكست ميلان منذ يونيو 2004 (تقرير الحوكمة لشركة تيرنا)؛ وأكبر مساهم
+      هو CDP Reti S.p.A. بنسبة 29.851% (terna.it). شريكة الشركة التونسية للكهرباء والغاز
+      (STEG) في مشروع الربط الكهربائي بين تونس وإيطاليا «إلميد»
+      (ctr-elmed-interconnector-2022، ctr-elmed-financing-2023-2024)؛ وقد أسندت تيرنا
+      والستاغ عقد محطات التحويل بقيمة تقارب 770 مليون يورو إلى شركة Hitachi Energy في يونيو
+      2026.
+  notes_ar_by: model-reviewed
   summary: Italian electricity transmission system operator (TSO), managing the Italian high-voltage grid; listed on Euronext Milan with CDP Reti (Cassa Depositi e Prestiti group) as largest shareholder (29.851%). STEG's partner in the Elmed Tunisia–Italy interconnector (ctr-elmed-interconnector-2022, ctr-elmed-financing-2023-2024); Terna and STEG awarded Hitachi Energy the roughly €770 million converter stations contract in June 2026.
   summary_fr: Gestionnaire du réseau de transport d'électricité (TSO) italien, exploitant le réseau à haute tension italien ; coté sur Euronext Milan avec CDP Reti (groupe Cassa Depositi e Prestiti) comme premier actionnaire (29,851 %). Partenaire de la STEG dans l'interconnexion Elmed Tunisie–Italie (ctr-elmed-interconnector-2022, ctr-elmed-financing-2023-2024) ; Terna et la STEG ont attribué à Hitachi Energy le contrat d'environ 770 M EUR des stations de conversion en juin 2026.
   summary_fr_by: model-reviewed
@@ -4784,11 +5063,30 @@
     - source-zawya-bukhatir-scit-2022
   notes:
     - Institution record keyed as bukhatir-group so the ownership edge own-bukhatir-scit-2026-08-20 below has a real owner endpoint. WMC 19/09/2008 describes SCIT as "sa filiale tunisienne" of the Bukhatir Group; the group's own site lists SCIT among its businesses. Exact founding date of the group not published in accessible sources — active.start "?" per rule 8.
+  notes_fr:
+    - >-
+      Fiche institution indexée sous bukhatir-group afin que le lien de propriété
+      own-bukhatir-scit-2026-08-20 ci-dessous dispose d'un nœud propriétaire réel. WMC
+      (19/09/2008) décrit la SCIT comme "sa filiale tunisienne" du groupe Bukhatir ; le
+      propre site du groupe répertorie la SCIT parmi ses activités. La date exacte de
+      fondation du groupe n'est pas publiée dans les sources accessibles : active.start "?"
+      conformément à la règle 8.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      بطاقة مؤسسة مفهرسة تحت المعرّف bukhatir-group لكي يرتبط قيد الملكية
+      own-bukhatir-scit-2026-08-20 أدناه بطرف مالك فعلي. يصف موقع WMC بتاريخ 19/09/2008 شركة
+      SCIT بأنها "فرعها التونسي" التابع لمجموعة بوخاطر؛ كما يدرج الموقع الرسمي للمجموعة شركة
+      SCIT ضمن أنشطتها. لا يُنشر التاريخ الدقيق لتأسيس المجموعة في المصادر المتاحة، لذلك
+      يبقى active.start "?" وفق القاعدة 8.
+  notes_ar_by: model-reviewed
   summary_fr_by: model-reviewed
   summary_ar_by: model-reviewed
 - id: quintacom
   name_en: Quinta Communications
   name_fr: Quinta Communications
+  name_ar: >-
+    كوينتا كوميونيكيشنز
   aliases:
     - Quinta
     - La Quinta
@@ -4801,14 +5099,41 @@
     start: "?"
     end: ongoing
   summary: Franco-Tunisian media company founded by Tarek Ben Ammar, active in film studios, post-production and television. Co-owner of Nessma TV (25%) via the 2008 Mediaset/Quinta transaction (Bloomberg 18/04/2008; MOM GMR Nessma Broadcast). Shareholder also via Prima TV vehicle mentioned in MOM.
+  summary_fr: >-
+    Société de médias franco-tunisienne fondée par Tarek Ben Ammar, active dans les studios
+    de cinéma, la postproduction et la télévision. Copropriétaire de Nessma TV (25 %) via la
+    transaction Mediaset/Quinta de 2008 (Bloomberg 18/04/2008 ; MOM GMR Nessma Broadcast).
+    Également actionnaire via le véhicule Prima TV mentionné par MOM.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    شركة إعلامية فرنسية تونسية أسّسها طارق بن عمار، تنشط في استوديوهات السينما ومرحلة ما بعد
+    الإنتاج والتلفزيون. شريكة في ملكية قناة نسمة (25%) عبر صفقة ميدياست/كوينتا عام 2008
+    (بلومبرغ 18/04/2008؛ MOM GMR Nessma Broadcast). وهي مساهمة أيضاً عبر أداة Prima TV
+    المذكورة في تقرير MOM.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
     - bloomberg-uae-nessma-2008
   notes:
     - Institution proposal so the ownership edge own-quinta-nessma-25 below has a real owner. Existing graph has tahar-ben-ammar (historic PM) — different person (Tahar vs Tarek). Active dates not in accessible sources — "?".
+  notes_fr:
+    - >-
+      Proposition de fiche institution afin que le lien de propriété own-quinta-nessma-25
+      ci-dessous dispose d'un propriétaire réel. Le graphe existant comporte tahar-ben-ammar
+      (ancien Premier ministre historique), qui est une personne différente (Tahar vs
+      Tarek). Dates d'activité absentes des sources accessibles : "?".
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      مقترح بطاقة مؤسسة لكي يرتبط قيد الملكية own-quinta-nessma-25 أدناه بطرف مالك فعلي.
+      يتضمن الرسم البياني الحالي tahar-ben-ammar (رئيس الوزراء التاريخي)، وهو شخص مختلف
+      (الطاهر مقابل طارق). تواريخ النشاط غير واردة في المصادر المتاحة: "?".
+  notes_ar_by: model-reviewed
 - id: mediaset
   name_en: Mediaset (MFE — MediaForEurope)
   name_fr: Mediaset
+  name_ar: >-
+    ميدياسيت (إم إف إي - ميديا فور يوروب)
   aliases:
     - Mediaset
     - MFE
@@ -4821,11 +5146,36 @@
     start: "1993"
     end: ongoing
   summary: Italian commercial broadcaster founded by Silvio Berlusconi (1993). Co-owner of Nessma TV (25%) since the 2008 transaction with Quinta Communications (Bloomberg 21/05/2008; Variety 21/05/2008; Al Bawaba 16/06/2008). Admissions papers in Luxembourg; investments via Mediaset/Prima holdings.
+  summary_fr: >-
+    Groupe audiovisuel commercial italien fondé par Silvio Berlusconi (1993). Copropriétaire
+    de Nessma TV (25 %) depuis la transaction de 2008 avec Quinta Communications (Bloomberg
+    21/05/2008 ; Variety 21/05/2008 ; Al Bawaba 16/06/2008). Documents d'admission au
+    Luxembourg ; investissements via les holdings Mediaset/Prima.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مجموعة بث تلفزيوني تجاري إيطالية أسّسها سيلفيو برلسكوني (1993). شريكة في ملكية قناة نسمة
+    (25%) منذ صفقة عام 2008 مع كوينتا كوميونيكيشنز (بلومبرغ 21/05/2008؛ Variety 21/05/2008؛
+    البوابة 16/06/2008). أوراق الإدراج في لوكسمبورغ؛ والاستثمارات عبر القابضتين
+    Mediaset/Prima.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
     - bloomberg-uae-nessma-2008
   notes:
     - Foreign company co-owner of a Tunisian media outlet — layer foreign, not domestic. Active 1993 from the company's own history (Berlusconi's Fininvest → Mediaset). Seat/Country IT — to be set in a follow-on seat patch.
+  notes_fr:
+    - >-
+      Entreprise étrangère copropriétaire d'un média tunisien : couche foreign, non
+      domestic. Activité à partir de 1993 d'après l'historique propre de l'entreprise
+      (Fininvest de Berlusconi vers Mediaset). Siège/pays IT, à renseigner dans un correctif
+      de siège ultérieur.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      شركة أجنبية شريكة في ملكية وسيلة إعلام تونسية: ضمن طبقة foreign وليست domestic. يعود
+      النشاط إلى عام 1993 استناداً إلى تاريخ الشركة نفسه (انتقال مجموعة فينينفست التابعة
+      لبرلسكوني إلى ميدياسيت). المقر/البلد IT، وسيُدرج في تحديث لاحق لبيانات المقرات.
+  notes_ar_by: model-reviewed
 
 # --- merged 2026-08-25 from data/contrib/daily-2026-08-25.yaml + wires-backfill
 - id: conseil-superieur-education
@@ -4851,6 +5201,23 @@
     decree of 12 August 2026 and its inaugural session convened for 17 August
     2026 — the appointment the press read as a comeback for former education
     minister Mohamed Ali Boughdiri.
+  summary_fr: >-
+    Conseil consultatif chargé d'évaluer et de réformer l'éducation, l'enseignement
+    supérieur, la recherche scientifique, la formation professionnelle et la politique de
+    l'emploi, créé par le décret n° 2 du 16 septembre 2024 à la suite d'une consultation
+    nationale ; son organisation administrative et financière a été fixée par le décret n°
+    246 du 8 mai 2025. Les membres de sa Haute Instance et son secrétaire général ont été
+    nommés par décret du 12 août 2026 et sa session inaugurale a été convoquée pour le 17
+    août 2026, nomination que la presse a lue comme un retour de l'ancien ministre de
+    l'Éducation Mohamed Ali Boughdiri.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مجلس استشاري مكلّف بتقييم وإصلاح التعليم والتعليم العالي والبحث العلمي والتكوين المهني
+    وسياسة التشغيل، أُحدث بمقتضى الأمر عدد 2 المؤرخ في 16 سبتمبر 2024 عقب استشارة وطنية؛
+    وضُبط تنظيمه الإداري والمالي بمقتضى الأمر عدد 246 المؤرخ في 8 مايو 2025. وعُيّن أعضاء
+    هيئته العليا وكاتبه العام بأمر مؤرخ في 12 أغسطس 2026، ودُعي إلى جلسته الافتتاحية ليوم 17
+    أغسطس 2026، وهو تعيين قرأته الصحافة بوصفه عودة لوزير التربية الأسبق محمد علي البوغديري.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -4861,6 +5228,23 @@
       L'Économiste Maghrébin report n°2026-204 (Boughdiri's secretariat-general).
       Likely two decrees of one batch; left open pending the JORT text — the
       dispute rides on position p-csee-sg-boughdiri, which carries disputes.
+  notes_fr:
+    - >-
+      La numérotation des décrets constitutifs diverge selon les médias : African Manager
+      mentionne le n° 2026-203 (membres de la Haute Instance), Business News et L'Économiste
+      Maghrébin mentionnent le n° 2026-204 (secrétariat général de Boughdiri). Il s'agit
+      probablement de deux décrets d'un même lot ; point laissé ouvert en attente du texte
+      du JORT, la divergence étant portée par le poste p-csee-sg-boughdiri qui comporte des
+      disputes.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      يختلف ترقيم الأوامر التأسيسية باختلاف وسائل الإعلام: تورد African Manager الأمر عدد
+      2026-203 (أعضاء الهيئة العليا)، بينما تذكر Business News وL'Économiste Maghrébin الأمر
+      عدد 2026-204 (الأمانة العامة للبوغديري). ويُرجّح أنهما أمران ضمن حزمة واحدة؛ تُركت
+      المسألة مفتوحة بانتظار نص الرائد الرسمي للجمهورية التونسية، ويرد الخلاف في سجل المنصب
+      p-csee-sg-boughdiri ضمن حقل disputes.
+  notes_ar_by: model-reviewed
   sources:
     - african-manager-csee-boughdiri-2026
     - tap-csee-boughdiri-2026
@@ -4884,6 +5268,26 @@
     guarantees what toll revenue cannot cover. On 12 August 2026 the restricted
     ministerial council awarded it the A1 renewal and A2 concessions. Legal
     name, registration and founding date not yet verified.
+  summary_fr: >-
+    Exploitant public du réseau autoroutier à péage (567 km sur les 743 km opérationnels
+    selon Kapitalis). Financièrement fragile : dette consolidée supérieure à 1,8 milliard de
+    dinars due principalement à des bailleurs internationaux (FADES, BAD, BEI, JICA), pertes
+    cumulées de 176,1 MDT aux derniers audits publiés, et dotation budgétaire de l'État de
+    200 MDT nécessaire au service de sa dette, l'État garantissant ce que les recettes de
+    péage ne couvrent pas. Le 12 août 2026, le conseil ministériel restreint lui a attribué
+    le renouvellement de l'A1 et la concession de l'A2. Dénomination sociale,
+    immatriculation et date de fondation non encore vérifiées.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    المشغّل العمومي لشبكة الطرقات السيارة ذات الاستخلاص (567 كم من أصل 743 كم مستغلة وفق
+    موقع Kapitalis). يعاني من هشاشة مالية: مديونية مجمّعة تفوق 1.8 مليار دينار مستحقة أساساً
+    لمقرضين دوليين (الصندوق العربي للإنماء الاقتصادي والاجتماعي، البنك الإفريقي للتنمية، بنك
+    الاستثمار الأوروبي، جايكا)، وخسائر متراكمة بقيمة 176.1 مليون دينار تونسي وفق آخر
+    التدقيقات المنشورة، واعتماد من ميزانية الدولة بقيمة 200 مليون دينار تونسي لخدمة دينه، إذ
+    تضمن الدولة ما لا تغطيه عائدات الاستخلاص. وفي 12 أغسطس 2026، أسند له مجلس وزاري مضيّق
+    تجديد لزمة الطريق السيارة أ1 ولزمة الطريق السيارة أ2. ولم يُتحقّق بعد من اسمه القانوني
+    ورقم تسجيله وتاريخ تأسيسه.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -4931,6 +5335,22 @@
     cuts, medicine shortages and living costs. Arabic spelling نفس attested in
     Nawaat coverage (حراك نفس); identity-match caveat: confirm the collective's
     own founding statement before treating later "Nafs/Nafas" references as this entity.
+  summary_fr: >-
+    Nouveau collectif d'opposition formé en 2026 pour rassembler des partis politiques et
+    des personnalités indépendantes au-delà de l'opposition traditionnelle au président Kais
+    Saied ; il a appelé à la marche du 20 août 2026 à Tunis contre les coupures des services
+    publics, les pénuries de médicaments et la cherté de la vie. Graphie arabe نفس attestée
+    dans la couverture de Nawaat (حراك نفس) ; réserve d'identification : vérifier le
+    communiqué fondateur propre du collectif avant de rattacher toute mention ultérieure
+    "Nafs/Nafas" à cette entité.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    ائتلاف معارض جديد تشكّل عام 2026 ليجمع أحزاباً سياسية وشخصيات مستقلة خارج إطار المعارضة
+    التقليدية للرئيس قيس سعيد؛ دعا إلى مسيرة 20 أغسطس 2026 في تونس العاصمة احتجاجاً على
+    انقطاع المرافق العمومية ونقص الأدوية وغلاء المعيشة. ورد الرسم العربي «نفس» في تغطية موقع
+    نواة (حراك نفس)؛ مع تحفظ على مطابقة الهوية: ينبغي التحقق من البيان التأسيسي للحراك نفسه
+    قبل اعتبار الإشارات اللاحقة باسم "Nafs/Nafas" عائدة إلى هذا الكيان.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: reported
   reasoning: >-
@@ -4977,12 +5397,35 @@
     road directorates. Grantor of the motorway concession contracts; since 12
     August 2026 also the ministry whose minister runs Industry, Mines and
     Energy in interim. Slah Zouari minister since 20 March 2025.
+  summary_fr: >-
+    Ministère des infrastructures civiles : autoroutes, ponts et chaussées, directions
+    régionales des routes. Autorité concédante des contrats de concession autoroutière ;
+    depuis le 12 août 2026, également le ministère dont le ministre assure l'intérim de
+    l'Industrie, des Mines et de l'Énergie. Slah Zouari est ministre depuis le 20 mars 2025.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    وزارة البنية التحتية المدنية: الطرقات السيارة والجسور والطرقات والإدارات الجهوية
+    للتجهيز. وهي الجهة المانحة لعقود لزمات الطرقات السيارة؛ ومنذ 12 أغسطس 2026، يتولى وزيرها
+    أيضاً تسيير وزارة الصناعة والمناجم والطاقة بالنيابة. يشغل صلاح الزواري منصب الوزير منذ
+    20 مارس 2025.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
     - kapitalis-autoroutes-a1-a2-2026
     - lapresse-zouari-equipement-2025
   notes:
     - "Start needs JORT organising decree for Equipment/Housing (Travaux); interim Industry/Mines/Energy mandate per 12 Aug 2026 council."
+  notes_fr:
+    - >-
+      La date de début nécessite le décret d'organisation au JORT pour l'Équipement et
+      l'Habitat (Travaux) ; intérim de l'Industrie, des Mines et de l'Énergie selon le
+      conseil du 12 août 2026.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      يتطلب تاريخ البداية أمر التنظيم المنشور بالرائد الرسمي الخاص بوزارة التجهيز والإسكان
+      (الأشغال)؛ والنيابة على وزارة الصناعة والمناجم والطاقة وفق مجلس 12 أغسطس 2026.
+  notes_ar_by: model-reviewed
 - id: atb
   name_en: Arab Tunisian Bank
   name_fr: Arab Tunisian Bank
@@ -5003,6 +5446,13 @@
     prints 64.24% for Arab Bank, 30.44% public float, 5.32% Groupe Zerzeri.
     Figures predate the December 2025 capital increase (128 -> 150 million
     shares) and are attributed, not registry-verified.
+  summary_ar: >-
+    بنك تجاري مدرج في البورصة (الرمز ATB، رقم ISIN: TN0003600350)، أسّسه البنك العربي
+    الأردني (ARAB BANK PLC) الذي يملك حصة الأغلبية؛ إذ يورد ملف IlBoursa غير المؤرخ نسبة
+    64.24% للبنك العربي، و30.44% للتداول الحر لدى العموم، و5.32% لمجموعة زرزري. وتسبق هذه
+    الأرقام الزيادة في رأس المال في ديسمبر 2025 (من 128 إلى 150 مليون سهم)، وهي منسوبة إلى
+    مصدرها وليست موثّقة من السجل التجاري.
+  summary_ar_by: model-reviewed
   summary_fr: >-
     Banque commerciale cotée (ticker ATB), fondée par la jordanienne ARAB BANK
     PLC qui en détient la participation majoritaire — profil IlBoursa non daté :
@@ -5037,6 +5487,18 @@
       Directeur général Riadh Hajjej per the same profile; 2025 net result
       printed as -24,435 kTND on a 404,638 kTND top line — figures undated and
       unaudited here.
+  notes_fr:
+    - >-
+      Directeur général Riadh Hajjej selon le même profil ; résultat net 2025 indiqué à -24
+      435 kTND pour un chiffre d'affaires de 404 638 kTND, chiffres non datés et non audités
+      ici.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      المدير العام رياض حجاج وفق الملف نفسه؛ صافي نتيجة عام 2025 مسجّل بـ -24,435 ألف دينار
+      تونسي على رقم معاملات قدره 404,638 ألف دينار تونسي، وهي أرقام غير مؤرخة وغير مدقّقة
+      هنا.
+  notes_ar_by: model-reviewed
   sources:
     - source-ilboursa-atb-profile
 
@@ -5053,10 +5515,32 @@
   confidence: A
   sources: [jort-2026-091-ar]
   notes: ["Public land-registry agency whose PDG and conservateur functions were both vacated by decrees 2026-220/221. English name is a working translation; the Arabic name is as printed in the gazette. The supervising ministry (domaines de l'État et affaires foncières) is not modelled in institutions.yaml, so parent is left null rather than guessed. An arrêté in the same issue cites décret n° 2026-159 du 23 juillet 2026 charging Tarek Ben Salem as director-general of management and sales in that ministry."]
+  notes_fr:
+    - >-
+      Agence publique de la propriété foncière dont les fonctions de PDG et de conservateur
+      ont toutes deux été déclarées vacantes par les décrets 2026-220/221. Le nom anglais
+      est une traduction de travail ; le nom arabe est tel qu'imprimé au journal officiel.
+      Le ministère de tutelle (domaines de l'État et affaires foncières) n'est pas modélisé
+      dans institutions.yaml, de sorte que parent est laissé à null plutôt que supposé. Un
+      arrêté dans le même numéro cite le décret n° 2026-159 du 23 juillet 2026 chargeant
+      Tarek Ben Salem des fonctions de directeur général de la gestion et de la vente au
+      sein de ce ministère.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      ديوان عمومي للملكية العقارية شغر فيه منصبا الرئيس المدير العام وحافظ الملكية العقارية
+      معاً بمقتضى الأمرين 2026-220 و2026-221. الاسم الإنجليزي ترجمة عمل، بينما الاسم العربي
+      كما ورد في الرائد الرسمي للجمهورية التونسية. وزارة الإشراف (أملاك الدولة والشؤون
+      العقارية) غير منمذجة في ملف institutions.yaml، لذلك تُرك الحقل parent بقيمة null بدلاً
+      من التخمين. ويستشهد قرار في العدد نفسه بالأمر عدد 2026-159 المؤرخ في 23 يوليو 2026
+      القاضي بتكليف طارق بن سالم بمهام مدير عام التصرف والبيع بتلك الوزارة.
+  notes_ar_by: model-reviewed
 
 - id: iaea
   name_en: International Atomic Energy Agency
   name_fr: Agence internationale de l'énergie atomique
+  name_ar: >-
+    الوكالة الدولية للطاقة الذرية
   aliases: [IAEA, AIEA, Agence internationale de l'énergie atomique]
   abbr: IAEA
   type: international-organisation
@@ -5066,20 +5550,70 @@
   order: 204
   active: {start: ~1957, end: ongoing}
   summary: "UN nuclear-technical-cooperation body, seated at the Vienna International Centre (Austria). Tunisia has been a member state since 1957; the two signed a Country Programme Framework for 2026-2030 in Vienna on 17 September 2026. Proposed here because the graph has no IAEA record and the new agreement needs an anchor."
+  summary_fr: >-
+    Organisme des Nations Unies dédié à la coopération technique nucléaire, ayant son siège
+    au Centre international de Vienne (Autriche). La Tunisie en est État membre depuis 1957
+    ; les deux parties ont signé un Programme national-cadre pour 2026-2030 à Vienne le 17
+    septembre 2026. Fiche proposée ici car le graphe ne dispose pas d'entrée pour l'AIEA et
+    le nouvel accord requiert un ancrage.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    هيئة تابعة للأمم المتحدة معنية بالتعاون التقني النووي، يقع مقرها في مركز فيينا الدولي
+    (النمسا). تونس دولة عضو فيها منذ عام 1957؛ وقد وقّع الطرفان برنامجاً إطارياً قطرياً
+    للفترة 2026-2030 في فيينا بتاريخ 17 سبتمبر 2026. اقتُرحت هذه البطاقة لعدم وجود سجل
+    للوكالة في الرسم البياني وحاجة الاتفاق الجديد إلى نقطة ارتكاز.
+  summary_ar_by: model-reviewed
   confidence: A
   basis: documented
   notes: ["Seat AT/Vienna from the IAEA page footer (Vienna International Centre, PO Box 100, A-1400 Vienna, Austria). Membership start '~1957' because the IAEA release states only the year ('Tunisia has been an IAEA Member State since 1957'); the exact accession day was not fetched.", "Arabic name owed: the standard Arabic name was not fetched from a sourced page and is not machine-guessed here."]
+  notes_fr:
+    - >-
+      Siège AT/Vienne d'après le pied de page du site de l'AIEA (Vienna International
+      Centre, PO Box 100, A-1400 Vienna, Austria). Début d'adhésion "~1957" car le
+      communiqué de l'AIEA n'indique que l'année ("Tunisia has been an IAEA Member State
+      since 1957") ; le jour exact d'adhésion n'a pas été récupéré.
+    - >-
+      Nom arabe dû : la dénomination arabe standard n'a pas été extraite d'une page sourcée
+      et n'est pas devinée automatiquement ici.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      المقر AT/فيينا من تذييل صفحة الوكالة الدولية للطاقة الذرية (Vienna International
+      Centre, PO Box 100, A-1400 Vienna, Austria). بداية العضوية "~1957" لأن بيان الوكالة
+      يذكر السنة فقط ("Tunisia has been an IAEA Member State since 1957")؛ ولم يُسترجع اليوم
+      الدقيق للانضمام.
+    - >-
+      الاسم العربي مطلوب: لم يُستخرج الاسم العربي الرسمي من صفحة موثّقة ولم يُخمَّن آلياً
+      هنا.
+  notes_ar_by: model-reviewed
   sources: [iaea-tunisia-cpf-2026-09-17]
 
 - id: knauf-tunisie
   name_en: Knauf Tunisia
   name_fr: Knauf Tunisie
+  name_ar: >-
+    كناف تونس
   type: company
   layer: economic
   parent: null
   order: 205
   active: {start: ~2004, end: ongoing}
   summary: "Tunisian subsidiary of the German Knauf group (gypsum and building materials). Present in Tunisia since 2004 via the acquisition of Les Plâtres Tunisiens at Meknassi, which serves as the group's Maghreb/Africa platform. In September 2026 a planned 70 MDT gypsum extraction and processing unit at Tataouine was the subject of a governor-led working session; land tenure is still unsettled and the investment remains announced."
+  summary_fr: >-
+    Filiale tunisienne du groupe allemand Knauf (gypse et matériaux de construction).
+    Présente en Tunisie depuis 2004 via l'acquisition de Les Plâtres Tunisiens à Meknassi,
+    qui sert de plateforme Maghreb/Afrique du groupe. En septembre 2026, un projet d'unité
+    d'extraction et de transformation de gypse de 70 MDT à Tataouine a fait l'objet d'une
+    séance de travail présidée par le gouverneur ; le statut foncier reste non réglé et
+    l'investissement demeure à l'état d'annonce.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    فرع تونسي لمجموعة كناف الألمانية (الجبس ومواد البناء). حاضرة في تونس منذ عام 2004 عبر
+    الاستحواذ على شركة «الجبس التونسي» (Les Plâtres Tunisiens) في المكناسي، التي تمثل منصة
+    المجموعة للمغرب العربي وإفريقيا. وفي سبتمبر 2026، كان مشروع وحدة لاستخراج الجبس وتحويله
+    في تطاوين بقيمة 70 مليون دينار تونسي موضوع جلسة عمل برئاسة الوالي؛ ولا يزال الوضع
+    العقاري غير محسوم ويبقى الاستثمار في مرحلة الإعلان.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   sources: [kapitalis-knauf-tataouine-2026-09-18, african-manager-knauf-tataouine-2026-09-18]
@@ -5087,12 +5621,29 @@
 - id: eurostat-tunisie
   name_en: Eurostat Tunisia
   name_fr: Eurostat Tunisie
+  name_ar: >-
+    أوروستات تونس
   type: company
   layer: economic
   parent: null
   order: 206
   active: {start: ~2026-09-14, end: ongoing}
   summary: "Tunisian industrial subsidiary of the French Eurostat Group, inaugurated at Tunis on 14 September 2026; 1,500 m² site dedicated to thermoforming, mould machining and assembly of electrostatic-discharge (ESD) protection products for the electronics industry, with 28 employees and stated plans to grow. The exact incorporation date predating the inauguration is unknown — the start recorded is the earliest documented date (inauguration)."
+  summary_fr: >-
+    Filiale industrielle tunisienne du groupe français Eurostat, inaugurée à Tunis le 14
+    septembre 2026 ; site de 1 500 m² dédié au thermoformage, à l'usinage de moules et à
+    l'assemblage de produits de protection contre les décharges électrostatiques (ESD) pour
+    l'industrie électronique, employant 28 salariés avec des projets d'expansion annoncés.
+    La date exacte de constitution antérieure à l'inauguration est inconnue : la date de
+    début retenue est la plus ancienne date documentée (l'inauguration).
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    فرع صناعي تونسي لمجموعة أوروستات الفرنسية، دُشّن في تونس العاصمة بتاريخ 14 سبتمبر 2026؛
+    يمتد الموقع على مساحة 1,500 م² ومخصّص للتشكيل الحراري وتصنيع القوالب وتجميع منتجات
+    الحماية من التفريغ الكهروستاتيكي (ESD) لصناعة الإلكترونيات، ويشغّل 28 موظفاً مع خطط
+    معلنة للتوسع. التاريخ الدقيق للتأسيس قبل التدشين غير معروف، ولذلك يُسجّل تاريخ التدشين
+    باعتباره أقدم تاريخ موثّق.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   verification: needs-primary-source
@@ -5119,6 +5670,18 @@
   summary: 'The chamber elected on 17 December 2022 and 29 January 2023 under decree-law 2022-55: 161
     single-member seats, 151 in Tunisia and 10 abroad. Seven abroad seats drew no candidate and have stayed
     empty. One record per term, so each hemicycle has its own seat count.'
+  summary_fr: >-
+    La chambre élue les 17 décembre 2022 et 29 janvier 2023 en vertu du décret-loi 2022-55 :
+    161 sièges uninominaux, dont 151 en Tunisie et 10 à l'étranger. Sept sièges à l'étranger
+    n'ont attiré aucun candidat et sont demeurés vacants. Une fiche par législature, afin
+    que chaque hémicycle ait son propre nombre de sièges.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    المجلس المنتخب يومي 17 ديسمبر 2022 و29 يناير 2023 بمقتضى المرسوم عدد 2022-55: يضم 161
+    مقعداً على أساس الاقتراع على الأفراد، منها 151 في تونس و10 في الخارج. لم يترشح أحد لسبعة
+    مقاعد بالخارج فبقيت شاغرة. خُصّصت بطاقة لكل مدة نيابية حتى يحتفظ كل مجلس بعدد مقاعده
+    الخاص.
+  summary_ar_by: model-reviewed
   confidence: A
   sources:
   - arp-deputies-list
@@ -5223,6 +5786,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Initiative nationale destourienne
+  name_ar: >-
+    المبادرة الوطنية الدستورية
 - id: parti-des-travailleurs
   name_en: Workers’ Party
   type: party
@@ -5232,6 +5797,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti des travailleurs
+  name_ar: >-
+    حزب العمال
 - id: parti-lutte-progressiste
   name_en: Progressive Struggle Party
   type: party
@@ -5241,6 +5808,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti de la lutte progressiste
+  name_ar: >-
+    حزب النضال التقدمي
 - id: parti-republicain-maghrebin
   name_en: Maghrebi Republican Party
   type: party
@@ -5250,6 +5819,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti républicain maghrébin
+  name_ar: >-
+    الحزب الجمهوري المغاربي
 - id: parti-democrate-social-nation
   name_en: Social Democratic Nation Party
   type: party
@@ -5259,6 +5830,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti démocrate-social de la nation
+  name_ar: >-
+    حزب الأمة الديمقراطي الاجتماعي
 - id: parti-unifie-patriotes-democrates
   name_en: Unified Party of Democratic Patriots
   type: party
@@ -5268,6 +5841,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti unifié des patriotes démocrates
+  name_ar: >-
+    حزب الوطنيين الديمقراطيين الموحد
 - id: parti-nation-culturel-unioniste
   name_en: Cultural and Unionist Nation Party
   type: party
@@ -5277,6 +5852,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti de la nation culturel et unioniste
+  name_ar: >-
+    حزب الأمة الثقافي الوحدوي
 - id: parti-equite-egalite
   name_en: Equity and Equality Party
   type: party
@@ -5286,6 +5863,8 @@
   sources:
   - frwiki-nca-list-2011
   name_fr: Parti de l’équité et de l’égalité
+  name_ar: >-
+    حزب الإنصاف والمساواة
 - id: voix-agriculteurs
   name_en: Farmers' Voice Party
   type: party
@@ -5295,6 +5874,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Parti de la voix des agriculteurs
+  name_ar: >-
+    حزب صوت الفلاحين
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: ligue-verte
   name_en: Green League
@@ -5305,6 +5886,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Ligue verte
+  name_ar: >-
+    الرابطة الخضراء
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: retour-aux-sources
   name_en: Return to the Roots
@@ -5315,6 +5898,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Retour aux sources
+  name_ar: >-
+    العودة إلى الجذور
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: parti-socialiste-destourien-2019
   name_en: Socialist Destourian Party (2019)
@@ -5325,6 +5910,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Parti socialiste destourien
+  name_ar: >-
+    الحزب الاشتراكي الدستوري
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: excellence
   name_en: Excellence Party
@@ -5335,6 +5922,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: L'Excellence
+  name_ar: >-
+    حزب الامتياز
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: courant-amour
   name_en: Current of Love
@@ -5345,6 +5934,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Courant de l'amour
+  name_ar: >-
+    تيار المحبة
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: citoyennete-developpement
   name_en: Citizenship and Development
@@ -5355,6 +5946,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Citoyenneté et développement
+  name_ar: >-
+    المواطنة والتنمية
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: espoir-travail
   name_en: Hope and Work
@@ -5365,6 +5958,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: Espoir et travail
+  name_ar: >-
+    الأمل والعمل
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: bkolna-tounes
   name_en: B'kolna Tounes
@@ -5375,6 +5970,8 @@
   sources:
   - frwiki-arp-2019-members
   name_fr: B'kolna Tounes
+  name_ar: >-
+    بكلنا تونس
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: rad-al-iitibar
   name_en: Rad Al Iitibar
@@ -5385,6 +5982,8 @@
   sources:
   - frwiki-arp-2014-members
   name_fr: Rad Al Iitibar
+  name_ar: >-
+    رد الاعتبار
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: al-amal-2014
   name_en: Al Amal
@@ -5395,6 +5994,7 @@
   sources:
   - frwiki-arp-2014-members
   name_fr: Al Amal
+  name_ar: الأمل
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: front-salut
   name_en: National Salvation Front
@@ -5405,6 +6005,8 @@
   sources:
   - frwiki-arp-2014-members
   name_fr: Front national du salut
+  name_ar: >-
+    جبهة الخلاص الوطني
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: majed-al-djerid
   name_en: Majed Al Djerid
@@ -5415,6 +6017,8 @@
   sources:
   - frwiki-arp-2014-members
   name_fr: Majed Al Djerid
+  name_ar: >-
+    مجد الجريد
   attributed_to: Wikipédia (fr), liste des députés par circonscription
 - id: nca-2011
   name_en: National Constituent Assembly (2011-2014)
@@ -5444,6 +6048,15 @@
     end: '2022-03-30'
   summary: Activities suspended on 2021-07-25; the suspension was extended on 2021-09-22 and 2021-12-13.
     The Assembly was dissolved on 2022-03-30; seat spans use that date as their end.
+  summary_fr: >-
+    Activités suspendues le 2021-07-25 ; la suspension a été prolongée le 2021-09-22 et le
+    2021-12-13. L'Assemblée a été dissoute le 2022-03-30 ; les mandats des sièges utilisent
+    cette date comme fin.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    عُلّقت أشغاله في 2021-07-25؛ ومُدّد التعليق في 2021-09-22 و2021-12-13. وحُلّ المجلس في
+    2022-03-30؛ ويُعتمد هذا التاريخ نهايةً لمدد المقاعد.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-arp-2019-legislature
@@ -5465,6 +6078,8 @@
 - id: cabinet-ghannouchi-2
   name_en: Second Ghannouchi government
   name_fr: Second gouvernement Ghannouchi
+  name_ar: >-
+    حكومة محمد الغنوشي الثانية
   type: government
   layer: political
   parent: head-of-government
@@ -5472,12 +6087,20 @@
     start: '2011-01-17'
     end: '2011-02-27'
   summary: Headed by Mohamed Ghannouchi.
+  summary_fr: >-
+    Dirigé par Mohamed Ghannouchi.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة محمد الغنوشي.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - wikipedia-ghannouchi-ii
 - id: cabinet-caid-essebsi
   name_en: Caïd Essebsi government
   name_fr: Gouvernement Caïd Essebsi
+  name_ar: >-
+    حكومة الباجي قائد السبسي
   type: government
   layer: political
   parent: head-of-government
@@ -5485,12 +6108,20 @@
     start: '2011-02-27'
     end: '2011-12-24'
   summary: Headed by Beji Caid Essebsi.
+  summary_fr: >-
+    Dirigé par Beji Caid Essebsi.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة الباجي قائد السبسي.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gouvernement-essebsi
 - id: cabinet-jebali
   name_en: Jebali government
   name_fr: Gouvernement Jebali
+  name_ar: >-
+    حكومة حمادي الجبالي
   type: government
   layer: political
   parent: head-of-government
@@ -5498,12 +6129,20 @@
     start: '2011-12-24'
     end: '2013-03-13'
   summary: Headed by Hamadi Jebali.
+  summary_fr: >-
+    Dirigé par Hamadi Jebali.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة حمادي الجبالي.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-jebali
 - id: cabinet-larayedh
   name_en: Larayedh government
   name_fr: Gouvernement Larayedh
+  name_ar: >-
+    حكومة علي العريض
   type: government
   layer: political
   parent: head-of-government
@@ -5511,12 +6150,20 @@
     start: '2013-03-13'
     end: '2014-01-29'
   summary: Headed by Ali Laarayedh.
+  summary_fr: >-
+    Dirigé par Ali Laarayedh.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة علي العريض.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-larayedh
 - id: cabinet-jomaa
   name_en: Jomaa government
   name_fr: Gouvernement Jomaa
+  name_ar: >-
+    حكومة مهدي جمعة
   type: government
   layer: political
   parent: head-of-government
@@ -5524,12 +6171,20 @@
     start: '2014-01-29'
     end: '2015-02-06'
   summary: Headed by Mehdi Jomaa.
+  summary_fr: >-
+    Dirigé par Mehdi Jomaa.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة مهدي جمعة.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-jomaa
 - id: cabinet-essid-1
   name_en: Essid I government
   name_fr: Gouvernement Habib Essid (I)
+  name_ar: >-
+    حكومة الحبيب الصيد (الأولى)
   type: government
   layer: political
   parent: head-of-government
@@ -5537,12 +6192,20 @@
     start: '2015-02-06'
     end: '2016-01-12'
   summary: Headed by Habib Essid.
+  summary_fr: >-
+    Dirigé par Habib Essid.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة الحبيب الصيد.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-essid
 - id: cabinet-essid-2
   name_en: Essid II government
   name_fr: Gouvernement Habib Essid (II)
+  name_ar: >-
+    حكومة الحبيب الصيد (الثانية)
   type: government
   layer: political
   parent: head-of-government
@@ -5550,12 +6213,20 @@
     start: '2016-01-12'
     end: '2016-08-27'
   summary: Headed by Habib Essid.
+  summary_fr: >-
+    Dirigé par Habib Essid.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة الحبيب الصيد.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-essid
 - id: cabinet-chahed-1
   name_en: Chahed I government
   name_fr: Gouvernement Youssef Chahed (I)
+  name_ar: >-
+    حكومة يوسف الشاهد (الأولى)
   type: government
   layer: political
   parent: head-of-government
@@ -5563,12 +6234,20 @@
     start: '2016-08-27'
     end: '2017-09-06'
   summary: Headed by Youssef Chahed.
+  summary_fr: >-
+    Dirigé par Youssef Chahed.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة يوسف الشاهد.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-chahed
 - id: cabinet-chahed-2
   name_en: Chahed II government
   name_fr: Gouvernement Youssef Chahed (II)
+  name_ar: >-
+    حكومة يوسف الشاهد (الثانية)
   type: government
   layer: political
   parent: head-of-government
@@ -5576,12 +6255,20 @@
     start: '2017-09-06'
     end: '2020-02-27'
   summary: Headed by Youssef Chahed.
+  summary_fr: >-
+    Dirigé par Youssef Chahed.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة يوسف الشاهد.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-chahed
 - id: cabinet-fakhfakh
   name_en: Fakhfakh government
   name_fr: Gouvernement Elyes Fakhfakh
+  name_ar: >-
+    حكومة إلياس الفخفاخ
   type: government
   layer: political
   parent: head-of-government
@@ -5589,12 +6276,20 @@
     start: '2020-02-27'
     end: '2020-09-02'
   summary: Headed by Elyes Fakhfakh.
+  summary_fr: >-
+    Dirigé par Elyes Fakhfakh.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة إلياس الفخفاخ.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-fakhfakh
 - id: cabinet-mechichi
   name_en: Mechichi government
   name_fr: Gouvernement Hichem Mechichi
+  name_ar: >-
+    حكومة هشام المشيشي
   type: government
   layer: political
   parent: head-of-government
@@ -5602,12 +6297,20 @@
     start: '2020-09-02'
     end: '2021-07-25'
   summary: Headed by Hichem Mechichi.
+  summary_fr: >-
+    Dirigé par Hichem Mechichi.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة هشام المشيشي.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-mechichi
 - id: cabinet-bouden
   name_en: Bouden government
   name_fr: Gouvernement Najla Bouden
+  name_ar: >-
+    حكومة نجلاء بودن
   type: government
   layer: political
   parent: head-of-government
@@ -5615,12 +6318,20 @@
     start: '2021-10-11'
     end: '2023-08-01'
   summary: Headed by Najla Bouden.
+  summary_fr: >-
+    Dirigé par Najla Bouden.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة نجلاء بودن.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-bouden-hachani-madouri-zaafrani
 - id: cabinet-hachani
   name_en: Hachani government
   name_fr: Gouvernement Ahmed Hachani
+  name_ar: >-
+    حكومة أحمد الحشاني
   type: government
   layer: political
   parent: head-of-government
@@ -5628,12 +6339,20 @@
     start: '2023-08-01'
     end: '2024-08-07'
   summary: Headed by Ahmed Hachani.
+  summary_fr: >-
+    Dirigé par Ahmed Hachani.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة أحمد الحشاني.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-bouden-hachani-madouri-zaafrani
 - id: cabinet-madouri
   name_en: Madouri government
   name_fr: Gouvernement Kamel Madouri
+  name_ar: >-
+    حكومة كمال المدوري
   type: government
   layer: political
   parent: head-of-government
@@ -5641,12 +6360,20 @@
     start: '2024-08-07'
     end: '2025-03-20'
   summary: Headed by Kamel Madouri.
+  summary_fr: >-
+    Dirigé par Kamel Madouri.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة كمال المدوري.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-bouden-hachani-madouri-zaafrani
 - id: cabinet-zenzri
   name_en: Zaafrani (Zenzri) government
   name_fr: Gouvernement Sarra Zaafrani
+  name_ar: >-
+    حكومة سارة الزعفراني الزنزري
   type: government
   layer: political
   parent: head-of-government
@@ -5654,21 +6381,40 @@
     start: '2025-03-20'
     end: ongoing
   summary: Headed by Sara Zaafarani.
+  summary_fr: >-
+    Dirigé par Sara Zaafarani.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    برئاسة سارة الزعفراني.
+  summary_ar_by: model-reviewed
   confidence: B
   sources:
   - frwiki-gov-bouden-hachani-madouri-zaafrani
 - id: neo-destour-2011
   name_en: Neo-Destour Party (2011)
   name_fr: Parti du Néo-Destour (2011)
+  name_ar: >-
+    الحزب الحر الدستوري الجديد (2011)
   type: party
   layer: political
   parent: null
   summary: A party founded after the 2011 revolution under the historic name. It is a separate organisation from the Neo-Destour of 1934 to 1964, and won one seat in the 2011 Constituent Assembly.
+  summary_fr: >-
+    Parti fondé après la révolution de 2011 sous le nom historique. Il s'agit d'une
+    organisation distincte du Néo-Destour de 1934 à 1964, qui a remporté un siège à
+    l'Assemblée constituante de 2011.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب تأسس عقب ثورة 2011 تحت الاسم التاريخي. وهو تنظيم مستقل عن الحزب الحر الدستوري الجديد
+    للفترة 1934-1964، وفاز بمقعد واحد في المجلس الوطني التأسيسي عام 2011.
+  summary_ar_by: model-reviewed
   confidence: B
   sources: [frwiki-nca-list-2011]
 - id: front-national-1956
   name_en: National Front (1956 list)
   name_fr: Front national (liste de 1956)
+  name_ar: >-
+    الجبهة القومية (قائمة 1956)
   type: party
   layer: political
   parent: null
@@ -5676,10 +6422,18 @@
   sources:
   - frwiki-anc-1956
   summary: The list on which the deputies of the 1956 Constituent Assembly were elected.
+  summary_fr: >-
+    La liste sur laquelle ont été élus les députés de l'Assemblée constituante de 1956.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    القائمة التي انتُخب عليها نواب المجلس القومي التأسيسي لعام 1956.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: pup
   name_en: Popular Unity Party
   name_fr: Parti de l'unité populaire
+  name_ar: >-
+    حزب الوحدة الشعبية
   type: party
   layer: political
   parent: null
@@ -5687,10 +6441,19 @@
   sources:
   - frwiki-cdd-xii
   summary: Party named in the party column of the 2009 Chamber of Deputies member list.
+  summary_fr: >-
+    Parti mentionné dans la colonne des partis de la liste des membres de la Chambre des
+    députés de 2009.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب وارد في خانة الانتماء الحزبي ضمن قائمة أعضاء مجلس النواب لعام 2009.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: udu
   name_en: Democratic Unionist Union
   name_fr: Union démocratique unioniste
+  name_ar: >-
+    الاتحاد الديمقراطي الوحدوي
   type: party
   layer: political
   parent: null
@@ -5698,10 +6461,19 @@
   sources:
   - frwiki-cdd-xii
   summary: Party named in the party column of the 2009 Chamber of Deputies member list.
+  summary_fr: >-
+    Parti mentionné dans la colonne des partis de la liste des membres de la Chambre des
+    députés de 2009.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب وارد في خانة الانتماء الحزبي ضمن قائمة أعضاء مجلس النواب لعام 2009.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: psl
   name_en: Social Liberal Party
   name_fr: Parti social-libéral
+  name_ar: >-
+    الحزب الاجتماعي التحرري
   type: party
   layer: political
   parent: null
@@ -5709,10 +6481,19 @@
   sources:
   - frwiki-cdd-xii
   summary: Party named in the party column of the 2009 Chamber of Deputies member list.
+  summary_fr: >-
+    Parti mentionné dans la colonne des partis de la liste des membres de la Chambre des
+    députés de 2009.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب وارد في خانة الانتماء الحزبي ضمن قائمة أعضاء مجلس النواب لعام 2009.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: pvp
   name_en: Greens Party for Progress
   name_fr: Parti des verts pour le progrès
+  name_ar: >-
+    حزب الخضر للتقدم
   type: party
   layer: political
   parent: null
@@ -5720,10 +6501,19 @@
   sources:
   - frwiki-cdd-xii
   summary: Party named in the party column of the 2009 Chamber of Deputies member list.
+  summary_fr: >-
+    Parti mentionné dans la colonne des partis de la liste des membres de la Chambre des
+    députés de 2009.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب وارد في خانة الانتماء الحزبي ضمن قائمة أعضاء مجلس النواب لعام 2009.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: ettajdid
   name_en: Ettajdid Movement
   name_fr: Mouvement Ettajdid
+  name_ar: >-
+    حركة التجديد
   type: party
   layer: political
   parent: null
@@ -5731,6 +6521,13 @@
   sources:
   - frwiki-cdd-xii
   summary: Party named in the party column of the 2009 Chamber of Deputies member list.
+  summary_fr: >-
+    Parti mentionné dans la colonne des partis de la liste des membres de la Chambre des
+    députés de 2009.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    حزب وارد في خانة الانتماء الحزبي ضمن قائمة أعضاء مجلس النواب لعام 2009.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: anc-1956
   name_en: National Constituent Assembly
@@ -5747,9 +6544,18 @@
   - frwiki-anc-1956
   - enwiki-speakers
   summary: '98 seats. Seats by party: Front national 98, Parti communiste tunisien 0, Indépendants 0.'
+  summary_fr: >-
+    98 sièges. Sièges par parti : Front national 98, Parti communiste tunisien 0,
+    Indépendants 0.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    98 مقعداً. المقاعد حسب الحزب: الجبهة القومية 98، الحزب الشيوعي التونسي 0، المستقلون 0.
+  summary_ar_by: model-reviewed
 - id: cdd-i
   name_en: National Assembly (Chamber of Deputies, 1st legislature)
   name_fr: Assemblée nationale (Chambre des députés, Ire législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية الأولى)
   type: legislature
   layer: political
   parent: legislature
@@ -5765,9 +6571,17 @@
   - enwiki-speakers
   - frwiki-cdd
   summary: '90 seats. Seats by party: Neo Destour 90, Tunisian Communist Party 0.'
+  summary_fr: >-
+    90 sièges. Sièges par parti : Néo-Destour 90, Parti communiste tunisien 0.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    90 مقعداً. المقاعد حسب الحزب: الحزب الحر الدستوري الجديد 90، الحزب الشيوعي التونسي 0.
+  summary_ar_by: model-reviewed
 - id: cdd-ii
   name_en: National Assembly (Chamber of Deputies, 2nd legislature)
   name_fr: Assemblée nationale (Chambre des députés, IIe législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية الثانية)
   type: legislature
   layer: political
   parent: legislature
@@ -5783,9 +6597,17 @@
   - enwiki-speakers
   - frwiki-cdd
   summary: '101 seats. Seats by party: Socialist Destourian Party 101.'
+  summary_fr: >-
+    101 sièges. Sièges par parti : Parti socialiste destourien 101.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    101 مقعد. المقاعد حسب الحزب: الحزب الاشتراكي الدستوري 101.
+  summary_ar_by: model-reviewed
 - id: cdd-iii
   name_en: National Assembly (Chamber of Deputies, 3rd legislature)
   name_fr: Assemblée nationale (Chambre des députés, IIIe législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية الثالثة)
   type: legislature
   layer: political
   parent: legislature
@@ -5801,9 +6623,17 @@
   - enwiki-speakers
   - frwiki-cdd
   summary: '101 seats. Seats by party: Socialist Destourian Party 101.'
+  summary_fr: >-
+    101 sièges. Sièges par parti : Parti socialiste destourien 101.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    101 مقعد. المقاعد حسب الحزب: الحزب الاشتراكي الدستوري 101.
+  summary_ar_by: model-reviewed
 - id: cdd-iv
   name_en: National Assembly (Chamber of Deputies, 4th legislature)
   name_fr: Assemblée nationale (Chambre des députés, IVe législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية الرابعة)
   type: legislature
   layer: political
   parent: legislature
@@ -5819,9 +6649,17 @@
   - enwiki-speakers
   - frwiki-cdd
   summary: '112 seats. Seats by party: Socialist Destourian Party 112.'
+  summary_fr: >-
+    112 sièges. Sièges par parti : Parti socialiste destourien 112.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    112 مقعداً. المقاعد حسب الحزب: الحزب الاشتراكي الدستوري 112.
+  summary_ar_by: model-reviewed
 - id: cdd-v
   name_en: National Assembly (Chamber of Deputies, 5th legislature)
   name_fr: Assemblée nationale (Chambre des députés, Ve législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية الخامسة)
   type: legislature
   layer: political
   parent: legislature
@@ -5836,10 +6674,18 @@
   - frwiki-cdd
   - enwiki-speakers
   summary: '121 seats. Seats by party: Socialist Destourian Party 121.'
+  summary_fr: >-
+    121 sièges. Sièges par parti : Parti socialiste destourien 121.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    121 مقعداً. المقاعد حسب الحزب: الحزب الاشتراكي الدستوري 121.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: cdd-vi
   name_en: National Assembly (Chamber of Deputies, 6th legislature)
   name_fr: Assemblée nationale (Chambre des députés, VIe législature)
+  name_ar: >-
+    مجلس الأمة (مجلس النواب، المدة النيابية السادسة)
   type: legislature
   layer: political
   parent: legislature
@@ -5855,10 +6701,20 @@
   - enwiki-speakers
   summary: '136 seats. Seats by party: Front national 136, Mouvement des démocrates socialistes 0, Parti de l''unité
     populaire 0, Parti communiste tunisien 0.'
+  summary_fr: >-
+    136 sièges. Sièges par parti : Front national 136, Mouvement des démocrates socialistes
+    0, Parti de l'unité populaire 0, Parti communiste tunisien 0.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    136 مقعداً. المقاعد حسب الحزب: الجبهة القومية 136، حركة الديمقراطيين الاشتراكيين 0، حزب
+    الوحدة الشعبية 0، الحزب الشيوعي التونسي 0.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: cdd-vii
   name_en: Chamber of Deputies (7th legislature)
   name_fr: Chambre des députés (VIIe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية السابعة)
   type: legislature
   layer: political
   parent: legislature
@@ -5874,9 +6730,17 @@
   - frwiki-cdd
   - enwiki-speakers
   summary: '125 seats. Seats by party: Parti socialiste destourien 125. Elected 1986-11-02.'
+  summary_fr: >-
+    125 sièges. Sièges par parti : Parti socialiste destourien 125. Élu le 1986-11-02.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    125 مقعداً. المقاعد حسب الحزب: الحزب الاشتراكي الدستوري 125. انتُخب بتاريخ 1986-11-02.
+  summary_ar_by: model-reviewed
 - id: cdd-viii
   name_en: Chamber of Deputies (8th legislature)
   name_fr: Chambre des députés (VIIIe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية الثامنة)
   type: legislature
   layer: political
   parent: legislature
@@ -5892,9 +6756,18 @@
   - frwiki-cdd
   - enwiki-speakers
   summary: '141 seats. Seats by party: Rassemblement constitutionnel démocratique 141. Elected 1989-04-02.'
+  summary_fr: >-
+    141 sièges. Sièges par parti : Rassemblement constitutionnel démocratique 141. Élu le
+    1989-04-02.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    141 مقعداً. المقاعد حسب الحزب: التجمع الدستوري الديمقراطي 141. انتُخب بتاريخ 1989-04-02.
+  summary_ar_by: model-reviewed
 - id: cdd-ix
   name_en: Chamber of Deputies (9th legislature)
   name_fr: Chambre des députés (IXe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية التاسعة)
   type: legislature
   layer: political
   parent: legislature
@@ -5920,9 +6793,21 @@
   summary: '163 seats. Seats by party: Rassemblement constitutionnel démocratique 144, Mouvement des démocrates
     socialistes 10, Mouvement Ettajdid 4, Union démocratique unioniste 3, Parti de l''unité populaire 2. Elected
     1994-03-20.'
+  summary_fr: >-
+    163 sièges. Sièges par parti : Rassemblement constitutionnel démocratique 144, Mouvement
+    des démocrates socialistes 10, Mouvement Ettajdid 4, Union démocratique unioniste 3,
+    Parti de l'unité populaire 2. Élu le 1994-03-20.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    163 مقعداً. المقاعد حسب الحزب: التجمع الدستوري الديمقراطي 144، حركة الديمقراطيين
+    الاشتراكيين 10، حركة التجديد 4، الاتحاد الديمقراطي الوحدوي 3، حزب الوحدة الشعبية 2.
+    انتُخب بتاريخ 1994-03-20.
+  summary_ar_by: model-reviewed
 - id: cdd-x
   name_en: Chamber of Deputies (10th legislature)
   name_fr: Chambre des députés (Xe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية العاشرة)
   type: legislature
   layer: political
   parent: legislature
@@ -5950,9 +6835,21 @@
   summary: '182 seats. Seats by party: Rassemblement constitutionnel démocratique 148, Mouvement des démocrates
     socialistes 13, Parti de l''unité populaire 7, Union démocratique unioniste 7, Mouvement Ettajdid 5, Parti social-libéral
     2. Elected 1999-10-24.'
+  summary_fr: >-
+    182 sièges. Sièges par parti : Rassemblement constitutionnel démocratique 148, Mouvement
+    des démocrates socialistes 13, Parti de l'unité populaire 7, Union démocratique
+    unioniste 7, Mouvement Ettajdid 5, Parti social-libéral 2. Élu le 1999-10-24.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    182 مقعداً. المقاعد حسب الحزب: التجمع الدستوري الديمقراطي 148، حركة الديمقراطيين
+    الاشتراكيين 13، حزب الوحدة الشعبية 7، الاتحاد الديمقراطي الوحدوي 7، حركة التجديد 5،
+    الحزب الاجتماعي التحرري 2. انتُخب بتاريخ 1999-10-24.
+  summary_ar_by: model-reviewed
 - id: cdd-xi
   name_en: Chamber of Deputies (11th legislature)
   name_fr: Chambre des députés (XIe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية الحادية عشرة)
   type: legislature
   layer: political
   parent: legislature
@@ -5982,9 +6879,22 @@
   summary: '189 seats. Seats by party: Rassemblement constitutionnel démocratique 152, Mouvement des démocrates
     socialistes 14, Parti de l''unité populaire 11, Union démocratique unioniste 7, Mouvement Ettajdid 3, Parti
     social-libéral 1, Parti des verts pour le progrès 1. Elected 2004-10-24.'
+  summary_fr: >-
+    189 sièges. Sièges par parti : Rassemblement constitutionnel démocratique 152, Mouvement
+    des démocrates socialistes 14, Parti de l'unité populaire 11, Union démocratique
+    unioniste 7, Mouvement Ettajdid 3, Parti social-libéral 1, Parti des verts pour le
+    progrès 1. Élu le 2004-10-24.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    189 مقعداً. المقاعد حسب الحزب: التجمع الدستوري الديمقراطي 152، حركة الديمقراطيين
+    الاشتراكيين 14، حزب الوحدة الشعبية 11، الاتحاد الديمقراطي الوحدوي 7، حركة التجديد 3،
+    الحزب الاجتماعي التحرري 1، حزب الخضر للتقدم 1. انتُخب بتاريخ 2004-10-24.
+  summary_ar_by: model-reviewed
 - id: cdd-xii
   name_en: Chamber of Deputies (12th legislature)
   name_fr: Chambre des députés (XIIe législature)
+  name_ar: >-
+    مجلس النواب (المدة النيابية الثانية عشرة)
   type: legislature
   layer: political
   parent: legislature
@@ -6000,6 +6910,17 @@
   summary: '214 seats. Seats by party: Rassemblement constitutionnel démocratique 161, Mouvement des démocrates
     socialistes 16, Parti de l''unité populaire 12, Union démocratique unioniste 9, Parti social-libéral 8, Parti
     des verts pour le progrès 6, Mouvement Ettajdid 2. Elected 2009-10-25.'
+  summary_fr: >-
+    214 sièges. Sièges par parti : Rassemblement constitutionnel démocratique 161, Mouvement
+    des démocrates socialistes 16, Parti de l'unité populaire 12, Union démocratique
+    unioniste 9, Parti social-libéral 8, Parti des verts pour le progrès 6, Mouvement
+    Ettajdid 2. Élu le 2009-10-25.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    214 مقعداً. المقاعد حسب الحزب: التجمع الدستوري الديمقراطي 161، حركة الديمقراطيين
+    الاشتراكيين 16، حزب الوحدة الشعبية 12، الاتحاد الديمقراطي الوحدوي 9، الحزب الاجتماعي
+    التحرري 8، حزب الخضر للتقدم 6، حركة التجديد 2. انتُخب بتاريخ 2009-10-25.
+  summary_ar_by: model-reviewed
 - id: chambre-conseillers-2005
   name_en: Chamber of Advisors
   name_fr: Chambre des conseillers
@@ -6016,6 +6937,17 @@
   - enwiki-speakers
   summary: '126 seats. Seats by party: Organisations professionnelles (UGTT, UTICA, UTAP) 42, Élus locaux (échelle
     régionale) 43, Personnalités et compétences nationales (désignées par le président) 41.'
+  summary_fr: >-
+    126 sièges. Sièges par catégorie : Organisations professionnelles (UGTT, UTICA, UTAP)
+    42, Élus locaux (échelle régionale) 43, Personnalités et compétences nationales
+    (désignées par le président) 41.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    126 مقعداً. المقاعد حسب الفئة: المنظمات المهنية (الاتحاد العام التونسي للشغل، الاتحاد
+    التونسي للصناعة والتجارة والصناعات التقليدية، الاتحاد التونسي للفلاحة والصيد البحري) 42،
+    المنتخبون المحليون (على الصعيد الجهوي) 43، الشخصيات والكفاءات الوطنية (يعيّنها رئيس
+    الجمهورية) 41.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-ennahdha
   name_en: Ennahdha
   name_fr: Ennahdha
@@ -6032,6 +6964,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 89.'
+  summary_fr: >-
+    Effectif à la formation : 89.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 89.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-groupe-democratique
   name_en: Groupe démocratique
   name_fr: Groupe démocratique
@@ -6048,6 +6986,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 30.'
+  summary_fr: >-
+    Effectif à la formation : 30.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 30.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-groupe-congres
   name_en: Groupe du Congrès (Congrès pour la République)
   name_fr: Groupe du Congrès (Congrès pour la République)
@@ -6064,6 +7008,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 29.'
+  summary_fr: >-
+    Effectif à la formation : 29.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 29.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-groupe-ettakatol
   name_en: Groupe d'Ettakatol
   name_fr: Groupe d'Ettakatol
@@ -6080,6 +7030,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 22.'
+  summary_fr: >-
+    Effectif à la formation : 22.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 22.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-liberte-democratie
   name_en: Groupe de la Liberté et de la Démocratie
   name_fr: Groupe de la Liberté et de la Démocratie
@@ -6096,6 +7052,13 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 13. The source marks the group as dissolved without giving a date.'
+  summary_fr: >-
+    Effectif à la formation : 13. La source signale le groupe comme dissous sans indiquer de
+    date.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 13. يشير المصدر إلى حلّ الكتلة دون ذكر تاريخ.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-liberte-dignite
   name_en: Groupe de la Liberté et de la Dignité
   name_fr: Groupe de la Liberté et de la Dignité
@@ -6112,6 +7075,13 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 12. The source marks the group as dissolved without giving a date.'
+  summary_fr: >-
+    Effectif à la formation : 12. La source signale le groupe comme dissous sans indiquer de
+    date.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 12. يشير المصدر إلى حلّ الكتلة دون ذكر تاريخ.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-petition-populaire
   name_en: Groupe de la Pétition El Aridha (Pétition populaire)
   name_fr: Groupe de la Pétition El Aridha (Pétition populaire)
@@ -6128,6 +7098,13 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 11. The source marks the group as dissolved without giving a date.'
+  summary_fr: >-
+    Effectif à la formation : 11. La source signale le groupe comme dissous sans indiquer de
+    date.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 11. يشير المصدر إلى حلّ الكتلة دون ذكر تاريخ.
+  summary_ar_by: model-reviewed
 - id: grp-anc-2011-wafa
   name_en: Mouvement Wafa (Wafa)
   name_fr: Mouvement Wafa (Wafa)
@@ -6143,6 +7120,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 9.'
+  summary_fr: >-
+    Effectif à la formation : 9.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 9.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-anc-2011-alliance-democratique
   name_en: Alliance démocratique
@@ -6159,6 +7142,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 10.'
+  summary_fr: >-
+    Effectif à la formation : 10.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 10.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-anc-2011-transition-democratique
   name_en: Transition démocratique
@@ -6175,6 +7164,12 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 14.'
+  summary_fr: >-
+    Effectif à la formation : 14.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 14.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-anc-2011-independants-libres
   name_en: Indépendants libres
@@ -6191,6 +7186,13 @@
   - c26-s-anc-fr
   - c26-s-anc-ar
   summary: 'Size at formation: 10. The source marks the group as dissolved without giving a date.'
+  summary_fr: >-
+    Effectif à la formation : 10. La source signale le groupe comme dissous sans indiquer de
+    date.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 10. يشير المصدر إلى حلّ الكتلة دون ذكر تاريخ.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-nidaa-tounes
   name_en: Nidaa Tounes
@@ -6206,6 +7208,14 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 86. Size by year in the source: 2014: 86, 2016: 63, 2017: 67, 2018: 47, 2019: 26.'
+  summary_fr: >-
+    Effectif à la formation : 86. Effectif par année selon la source : 2014 : 86, 2016 : 63,
+    2017 : 67, 2018 : 47, 2019 : 26.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 86. العدد حسب السنة في المصدر: 2014: 86، 2016: 63، 2017: 67، 2018:
+    47، 2019: 26.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-ennahdha
   name_en: Ennahdha
@@ -6221,6 +7231,14 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 69. Size by year in the source: 2014: 69, 2016: 69, 2017: 69, 2018: 68, 2019: 68.'
+  summary_fr: >-
+    Effectif à la formation : 69. Effectif par année selon la source : 2014 : 69, 2016 : 69,
+    2017 : 69, 2018 : 68, 2019 : 68.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 69. العدد حسب السنة في المصدر: 2014: 69، 2016: 69، 2017: 69، 2018:
+    68، 2019: 68.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-upl
   name_en: Union patriotique libre
@@ -6236,6 +7254,13 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 16. Size by year in the source: 2014: 16, 2016: 12, 2017: 11.'
+  summary_fr: >-
+    Effectif à la formation : 16. Effectif par année selon la source : 2014 : 16, 2016 : 12,
+    2017 : 11.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 16. العدد حسب السنة في المصدر: 2014: 16، 2016: 12، 2017: 11.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-front-populaire
   name_en: Front populaire
@@ -6251,6 +7276,14 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 15. Size by year in the source: 2014: 15, 2016: 15, 2017: 15, 2018: 15.'
+  summary_fr: >-
+    Effectif à la formation : 15. Effectif par année selon la source : 2014 : 15, 2016 : 15,
+    2017 : 15, 2018 : 15.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 15. العدد حسب السنة في المصدر: 2014: 15، 2016: 15، 2017: 15، 2018:
+    15.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-afek-tounes
   name_en: Afek Tounes
@@ -6266,6 +7299,13 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 8. Size by year in the source: 2014: 8, 2016: 10, 2017: 10.'
+  summary_fr: >-
+    Effectif à la formation : 8. Effectif par année selon la source : 2014 : 8, 2016 : 10,
+    2017 : 10.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 8. العدد حسب السنة في المصدر: 2014: 8، 2016: 10، 2017: 10.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-bloc-democrate
   name_en: Bloc social-démocrate, puis Bloc démocrate
@@ -6282,6 +7322,14 @@
   - c26-s-arp-i
   - c26-s-arp-ii-ar
   summary: 'Size at formation: 8. Size by year in the source: 2014: 8, 2016: 7, 2017: 12, 2018: 12, 2019: 12.'
+  summary_fr: >-
+    Effectif à la formation : 8. Effectif par année selon la source : 2014 : 8, 2016 : 7,
+    2017 : 12, 2018 : 12, 2019 : 12.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 8. العدد حسب السنة في المصدر: 2014: 8، 2016: 7، 2017: 12، 2018: 12،
+    2019: 12.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-bloc-al-horra
   name_en: Bloc Al Horra du mouvement Machrouu Tounes
@@ -6297,6 +7345,14 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 25. Size by year in the source: 2016: 25, 2017: 21, 2018: 15, 2019: 15.'
+  summary_fr: >-
+    Effectif à la formation : 25. Effectif par année selon la source : 2016 : 25, 2017 : 21,
+    2018 : 15, 2019 : 15.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 25. العدد حسب السنة في المصدر: 2016: 25، 2017: 21، 2018: 15، 2019:
+    15.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-coalition-nationale
   name_en: Coalition nationale (Tahya Tounes)
@@ -6312,6 +7368,12 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 44. Size by year in the source: 2018: 44, 2019: 43.'
+  summary_fr: >-
+    Effectif à la formation : 44. Effectif par année selon la source : 2018 : 44, 2019 : 43.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 44. العدد حسب السنة في المصدر: 2018: 44، 2019: 43.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-allegeance-patrie
   name_en: Allégeance à la patrie
@@ -6327,6 +7389,12 @@
   sources:
   - c26-s-arp-i
   summary: 'Size at formation: 11. Size by year in the source: 2018: 11, 2019: 10.'
+  summary_fr: >-
+    Effectif à la formation : 11. Effectif par année selon la source : 2018 : 11, 2019 : 10.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 11. العدد حسب السنة في المصدر: 2018: 11، 2019: 10.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2014-hors-groupe
   name_en: Aucun bloc / Hors groupe
@@ -6343,6 +7411,14 @@
   - c26-s-arp-i
   - c26-s-arp-tn
   summary: 'Size at formation: 15. Size by year in the source: 2014: 15, 2016: 16, 2017: 12, 2018: 5, 2019: 34.'
+  summary_fr: >-
+    Effectif à la formation : 15. Effectif par année selon la source : 2014 : 15, 2016 : 16,
+    2017 : 12, 2018 : 5, 2019 : 34.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 15. العدد حسب السنة في المصدر: 2014: 15، 2016: 16، 2017: 12، 2018: 5،
+    2019: 34.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: grp-arp-2019-ennahdha
   name_en: Ennahdha
@@ -6360,6 +7436,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 54. Size by year in the source: 2019: 54, 2020: 54, 2021: 53.'
+  summary_fr: >-
+    Effectif à la formation : 54. Effectif par année selon la source : 2019 : 54, 2020 : 54,
+    2021 : 53.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 54. العدد حسب السنة في المصدر: 2019: 54، 2020: 54، 2021: 53.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-bloc-democrate
   name_en: Bloc démocrate
   name_fr: Bloc démocrate
@@ -6376,6 +7459,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 41. Size by year in the source: 2019: 41, 2020: 38, 2021: 38.'
+  summary_fr: >-
+    Effectif à la formation : 41. Effectif par année selon la source : 2019 : 41, 2020 : 38,
+    2021 : 38.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 41. العدد حسب السنة في المصدر: 2019: 41، 2020: 38، 2021: 38.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-coeur-tunisie
   name_en: Au cœur de la Tunisie
   name_fr: Au cœur de la Tunisie
@@ -6392,6 +7482,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 38. Size by year in the source: 2019: 38, 2020: 30, 2021: 28.'
+  summary_fr: >-
+    Effectif à la formation : 38. Effectif par année selon la source : 2019 : 38, 2020 : 30,
+    2021 : 28.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 38. العدد حسب السنة في المصدر: 2019: 38، 2020: 30، 2021: 28.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-coalition-dignite
   name_en: Coalition de la dignité
   name_fr: Coalition de la dignité
@@ -6408,6 +7505,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 21. Size by year in the source: 2019: 21, 2020: 18, 2021: 18.'
+  summary_fr: >-
+    Effectif à la formation : 21. Effectif par année selon la source : 2019 : 21, 2020 : 18,
+    2021 : 18.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 21. العدد حسب السنة في المصدر: 2019: 21، 2020: 18، 2021: 18.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-parti-destourien-libre
   name_en: Parti destourien libre
   name_fr: Parti destourien libre
@@ -6424,6 +7528,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 17. Size by year in the source: 2019: 17, 2020: 16, 2021: 16.'
+  summary_fr: >-
+    Effectif à la formation : 17. Effectif par année selon la source : 2019 : 17, 2020 : 16,
+    2021 : 16.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 17. العدد حسب السنة في المصدر: 2019: 17، 2020: 16، 2021: 16.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-reforme
   name_en: La Réforme (Réforme nationale)
   name_fr: La Réforme (Réforme nationale)
@@ -6440,6 +7551,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 15. Size by year in the source: 2019: 15, 2020: 16, 2021: 16.'
+  summary_fr: >-
+    Effectif à la formation : 15. Effectif par année selon la source : 2019 : 15, 2020 : 16,
+    2021 : 16.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 15. العدد حسب السنة في المصدر: 2019: 15، 2020: 16، 2021: 16.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-tahya-tounes
   name_en: Tahya Tounes
   name_fr: Tahya Tounes
@@ -6456,6 +7574,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 14. Size by year in the source: 2019: 14, 2020: 10, 2021: 10.'
+  summary_fr: >-
+    Effectif à la formation : 14. Effectif par année selon la source : 2019 : 14, 2020 : 10,
+    2021 : 10.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 14. العدد حسب السنة في المصدر: 2019: 14، 2020: 10، 2021: 10.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-al-moustakbal
   name_en: Al Moustakbal
   name_fr: Al Moustakbal
@@ -6472,6 +7597,13 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 9. Size by year in the source: 2019: 9, 2020: 9, 2021: 9.'
+  summary_fr: >-
+    Effectif à la formation : 9. Effectif par année selon la source : 2019 : 9, 2020 : 9,
+    2021 : 9.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 9. العدد حسب السنة في المصدر: 2019: 9، 2020: 9، 2021: 9.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2019-hors-groupe
   name_en: Hors groupe
   name_fr: Hors groupe
@@ -6488,6 +7620,13 @@
   - c26-s-arp-ii-ar
   - c26-s-arp-tn
   summary: 'Size at formation: 8. Size by year in the source: 2019: 8, 2020: 26, 2021: 27.'
+  summary_fr: >-
+    Effectif à la formation : 8. Effectif par année selon la source : 2019 : 8, 2020 : 26,
+    2021 : 27.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 8. العدد حسب السنة في المصدر: 2019: 8، 2020: 26، 2021: 27.
+  summary_ar_by: model-reviewed
 - id: grp-arp-2021-bloc-national
   name_en: Bloc national
   name_fr: Bloc national
@@ -6504,10 +7643,18 @@
   - c26-s-arp-ii-ar
   - c26-s-list-arp-ii
   summary: 'Size at formation: 9. Size by year in the source: 2021: 9.'
+  summary_fr: >-
+    Effectif à la formation : 9. Effectif par année selon la source : 2021 : 9.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    العدد عند التأسيس: 9. العدد حسب السنة في المصدر: 2021: 9.
+  summary_ar_by: model-reviewed
   attributed_to: Wikipédia (fr)
 - id: psd
   name_en: Socialist Destourian Party
   name_fr: Parti socialiste destourien
+  name_ar: >-
+    الحزب الاشتراكي الدستوري
   type: party
   layer: political
   parent: null
@@ -6517,9 +7664,19 @@
   - frwiki-cdd
   - enwiki-election-1964
   summary: Party named as holding every seat in the Chamber of Deputies tables of 1964 to 1986.
+  summary_fr: >-
+    Parti indiqué comme détenant l'ensemble des sièges dans les tableaux de la Chambre des
+    députés de 1964 à 1986.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    الحزب الوارد بوصفه مستحوذاً على جميع المقاعد في جداول مجلس النواب من عام 1964 إلى عام
+    1986.
+  summary_ar_by: model-reviewed
 - id: front-national-1981
   name_en: National Front (1981 list)
   name_fr: Front national (liste de 1981)
+  name_ar: >-
+    الجبهة القومية (قائمة 1981)
   type: party
   layer: political
   parent: null
@@ -6528,9 +7685,19 @@
   sources:
   - frwiki-cdd
   summary: The list that won every seat in the 1981 Chamber of Deputies election, as the source names it.
+  summary_fr: >-
+    La liste qui a remporté l'ensemble des sièges lors des élections législatives de 1981,
+    telle que nommée par la source.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    القائمة التي فازت بجميع المقاعد في انتخابات مجلس النواب لعام 1981، وفق التسمية الواردة
+    في المصدر.
+  summary_ar_by: model-reviewed
 - id: grp-nca-2011-hors-groupe
   name_en: No group
   name_fr: Hors groupe
+  name_ar: >-
+    غير المنتمين إلى كتل
   type: parliamentary-group
   layer: political
   parent: nca-2011
@@ -6558,6 +7725,21 @@
     university residence, per the union's communiqué as relayed by Kapitalis.
     The record identifies the body the cited account names; it carries no
     founding date, membership or leadership, because no source read states them.
+  summary_fr: >-
+    Syndicat étudiant national. Le 22 octobre 2026, il a appelé à une grève générale pour le
+    vendredi 23 octobre dans toutes les facultés et instituts supérieurs du gouvernorat de
+    Sfax, après le décès de l'étudiante Rahma Dziri à la résidence universitaire Sidi
+    Mansour, selon le communiqué du syndicat relayé par Kapitalis. La fiche identifie
+    l'organisation nommée dans le récit cité ; elle ne comporte ni date de fondation, ni
+    effectif, ni direction, car aucune source consultée ne les précise.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    اتحاد طلابي وطني. دعا في 22 أكتوبر 2026 إلى إضراب عام يوم الجمعة 23 أكتوبر في جميع
+    الكليات والمعاهد العليا بولاية صفاقس، إثر وفاة الطالبة رحمة الدزيري في المبيت الجامعي
+    سيدي منصور، وفق بيان الاتحاد كما نقله موقع Kapitalis. تعرّف هذه البطاقة الهيئة التي
+    يسمّيها الخبر المستشهد به، ولا تتضمن تاريخ تأسيس أو عدداً للمنخرطين أو قيادة لأن أياً من
+    المصادر المقروءة لا يذكرها.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   attributed_to: UGET communiqué, as relayed by Kapitalis (22 October 2026)
@@ -6581,6 +7763,21 @@
     the police response to the protests against official silence on the drownings.
     No founding date, membership or leadership is recorded, because no source read
     states them.
+  summary_fr: >-
+    Organisation tunisienne de défense des droits humains. Son communiqué du 24 août 2026,
+    republié par Kapitalis, a donné le bilan du naufrage de Zarzis qui a précédé les
+    manifestations de Ben Guerdane (douze corps repêchés, deux disparus, un survivant) et
+    mis la réponse policière aux manifestations en regard du silence officiel sur les
+    noyades. Aucune date de fondation, aucun effectif ni aucune direction n'est consigné,
+    car aucune source consultée ne les précise.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    منظمة حقوقية تونسية. قدّم بيانها الصادر بتاريخ 24 أغسطس 2026، والذي أعاد موقع Kapitalis
+    نشره، حصيلة غرق المركب قبالة جرجيس الذي سبق احتجاجات بن قردان (انتشال اثنتي عشرة جثة
+    وفقدان شخصين وناجٍ واحد)، وربط بين التعامل الأمني مع الاحتجاجات والصمت الرسمي إزاء حالات
+    الغرق. لم يُسجّل تاريخ تأسيس أو عدد أعضاء أو قيادة لأن أياً من المصادر المقروءة لا
+    يذكرها.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   attributed_to: CRLDHT communiqué of 24 August 2026, republished by Kapitalis
@@ -6591,6 +7788,8 @@
 - id: sea-watch
   name_en: Sea-Watch
   name_fr: Sea-Watch
+  name_ar: >-
+    سي ووتش
   aliases: [Sea Watch]
   type: ngo
   layer: foreign
@@ -6602,6 +7801,21 @@
     people at Lampedusa; the organisation reported six missing, three of them
     children. The account is Sea Watch's own, relayed through Ansa by Kapitalis;
     no Tunisian authority statement was cited.
+  summary_fr: >-
+    ONG de recherche et de sauvetage dont le navire Aurora a retrouvé un canot dégonflé près
+    de la plateforme Hasdrubal le 30 septembre 2026, en a repêché cinq survivants et deux
+    corps, puis a recueilli 23 autres personnes de la plateforme, débarquant au total 28
+    personnes à Lampedusa ; l'organisation a fait état de six disparus, dont trois enfants.
+    Le récit émane de Sea Watch elle-même, relayé via l'Ansa par Kapitalis ; aucun
+    communiqué des autorités tunisiennes n'était cité.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    منظمة غير حكومية للبحث والإنقاذ عثرت سفينتها «أورورا» (Aurora) على قارب مطاطي مثقوب قرب
+    منصة حنبعل (Hasdrubal) في 30 سبتمبر 2026، وانتشلت منه خمسة ناجين وجثتين، وأجلت 23 شخصاً
+    آخرين من المنصة، وأنزلت 28 شخصاً في لامبيدوزا؛ وأبلغت المنظمة عن ستة مفقودين بينهم ثلاثة
+    أطفال. وتستند الرواية إلى إفادة المنظمة نفسها كما نقلها موقع Kapitalis عن وكالة أنسا،
+    ولم يُستشهد بأي بيان صادر عن السلطات التونسية.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -6617,6 +7831,8 @@
 - id: fitch-ratings
   name_en: Fitch Ratings
   name_fr: Fitch Ratings
+  name_ar: >-
+    فيتش للتصنيف الائتماني
   aliases: [Fitch]
   type: company
   layer: foreign
@@ -6628,6 +7844,21 @@
     both Fitch and S&P. The record identifies the agency the two accounts name;
     the rating action belongs to the event record, and the agency's own
     rating-action page was not retrieved.
+  summary_fr: >-
+    Agence de notation financière. En septembre 2026, elle a confirmé la note souveraine à
+    long terme de la Tunisie à B- avec perspective stable, comme l'a rapporté African
+    Manager le 9 septembre 2026 et repris Kapitalis le 12 septembre dans son article sur
+    Fitch et S&P. La fiche identifie l'agence nommée par les deux articles ; la décision de
+    notation relève de la fiche événement, et la page officielle de l'agence consacrée à
+    cette décision n'a pas été récupérée.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    وكالة للتصنيف الائتماني. أكدت في سبتمبر 2026 التصنيف الائتماني طويل الأجل لتونس عند
+    مستوى B- مع نظرة مستقبلية مستقرة، وفق ما أفاد به موقع African Manager بتاريخ 9 سبتمبر
+    2026 وأعاد ذكره موقع Kapitalis في 12 سبتمبر بشأن كل من فيتش وستاندرد آند بورز. تعرّف هذه
+    البطاقة الوكالة التي يسمّيها التقريران، بينما يندرج قرار التصنيف في بطاقة الحدث، ولم
+    تُسترجع الصفحة الرسمية للوكالة الخاصة بقرار التصنيف.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   attributed_to: African Manager (9 September 2026); Kapitalis (12 September 2026)
@@ -6640,6 +7871,17 @@
       Typed as a company, not a regulator. A credit-rating agency is a private
       firm that issues opinions, not binding rules, so it is recorded as a
       foreign company and not in the regulator type.
+  notes_fr:
+    - >-
+      Classée en company et non en regulator. Une agence de notation financière est une
+      entreprise privée qui émet des avis et non des règles contraignantes ; elle est donc
+      enregistrée comme entreprise étrangère et non sous le type regulator.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      صُنّفت كـ company وليس كـ regulator. فوكالة التصنيف الائتماني شركة خاصة تصدر آراءً
+      وليست قواعد ملزمة، لذلك تُسجَّل بوصفها شركة أجنبية لا ضمن نوع الجهات التنظيمية.
+  notes_ar_by: model-reviewed
 - id: unesco
   name_en: United Nations Educational, Scientific and Cultural Organization
   name_fr: Organisation des Nations unies pour l'éducation, la science et la culture
@@ -6657,6 +7899,21 @@
     certificate to Tunisia's permanent delegate, ambassador Dhia Khaled, at its
     Paris headquarters on 24 September 2026, per the Tunisian permanent
     delegation's communiqué relayed by Kapitalis and African Manager.
+  summary_fr: >-
+    Organisation des Nations Unies dont le Comité du patrimoine mondial a inscrit le Village
+    de Sidi Bou Saïd sur la Liste du patrimoine mondial le 25 juillet 2026, lors de sa 48e
+    session à Busan en Corée du Sud. Son Centre du patrimoine mondial a remis le certificat
+    d'inscription au délégué permanent de la Tunisie, l'ambassadeur Dhia Khaled, à son siège
+    de Paris le 24 septembre 2026, selon le communiqué de la délégation permanente
+    tunisienne relayé par Kapitalis et African Manager.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    منظمة الأمم المتحدة التي أدرجت لجنة التراث العالمي فيها قرية سيدي بوسعيد على قائمة
+    التراث العالمي في 25 يوليو 2026 خلال دورتها الثامنة والأربعين في بوسان بكوريا الجنوبية.
+    وسلّم مركز التراث العالمي شهادة الإدراج إلى المندوب الدائم لتونس، السفير ضياء خالد،
+    بمقرها في باريس بتاريخ 24 سبتمبر 2026، وفق بيان البعثة الدائمة لتونس كما نقله موقعا
+    Kapitalis وAfrican Manager.
+  summary_ar_by: model-reviewed
   confidence: B
   basis: reported
   attributed_to: Tunisian permanent delegation to UNESCO communiqué, relayed by Kapitalis and African Manager
@@ -6669,9 +7926,22 @@
       The seat is the Paris headquarters both accounts name ("au Siège de
       l'Organisation", "au siège de l'organisation à Paris"), not a separate
       institutional record.
+  notes_fr:
+    - >-
+      Le siège désigne le siège parisien nommé par les deux sources ("au Siège de
+      l'Organisation", "au siège de l'organisation à Paris"), et non une fiche
+      institutionnelle distincte.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      يشير المقر إلى مقر باريس الذي يذكره التقريران معاً ("au Siège de l'Organisation" و"au
+      siège de l'organisation à Paris")، وليس إلى بطاقة مؤسساتية مستقلة.
+  notes_ar_by: model-reviewed
 - id: aksa-composites
   name_en: Aksa Composites
   name_fr: Aksa Composites
+  name_ar: >-
+    أكسا كومبوزيتس
   aliases: [Aksa]
   type: company
   layer: economic
@@ -6684,6 +7954,23 @@
     aeronautics, per the Gitas industry association's account relayed by
     Kapitalis. Single-outlet and association-sourced: the lease is recorded as
     reported, not as a registered investment.
+  summary_fr: >-
+    Fabricant turc de matériaux composites, filiale du groupe Akkök. Il a signé son bail
+    industriel au technopole de Borj Cédria, au sud de Tunis, le 24 septembre 2026, pour son
+    premier site en Afrique, avec un investissement initial annoncé de 5 millions USD dans
+    les composants et matériaux composites, notamment pour l'aéronautique, selon le compte
+    rendu de l'association professionnelle Gitas relayé par Kapitalis. Source unique et
+    issue d'une association professionnelle : le bail est consigné tel que rapporté, et non
+    comme un investissement enregistré.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    شركة تركية مصنّعة للمواد المركّبة، فرع لمجموعة أكوك (Akkök). وقّعت عقد إيجارها الصناعي
+    بالقطب التكنولوجي ببرج السدرية جنوب تونس العاصمة في 24 سبتمبر 2026، كأول موقع لها في
+    إفريقيا، باستثمار أولي معلن قدره 5 ملايين دولار أمريكي في مكونات ومواد مركّبة لا سيما
+    لقطاع الطيران، وفق رواية الجمعية المهنية Gitas كما نقلها موقع Kapitalis. وبما أن المصدر
+    وحيد ومن جمعية مهنية، فإن عقد الإيجار مسجّل كما ورد في الخبر لا بوصفه استثماراً مرخّصاً
+    ومقيّداً بالسجل.
+  summary_ar_by: model-reviewed
   confidence: C
   basis: inferred
   verification: needs-primary-source
@@ -6700,6 +7987,16 @@
     - >-
       The company record carries the corporate fields; this institution record
       carries the summary the company kind has no field for.
+  notes_fr:
+    - >-
+      La fiche company porte les champs relatifs à l'entreprise ; cette fiche institution
+      porte le résumé pour lequel le type company n'offre pas de champ dédié.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      تحمل بطاقة company الحقول المؤسسية الخاصة بالشركة؛ وتحمل بطاقة المؤسسة هذه الملخّص
+      الذي لا يوفر نوع company حقلاً مخصّصاً له.
+  notes_ar_by: model-reviewed
 
 
 - id: taysir-microfinance
@@ -6726,6 +8023,30 @@
     On 4 December 2026 the BVMT board gave its agreement in principle to the
     admission of its 2,630,000 shares to the main market, subject to a
     CMF-visaed note d'opération.
+  summary_fr: >-
+    Institution tunisienne de microfinance. Société anonyme constituée le 26 mars 2013, elle
+    a été autorisée à exercer par le ministère des Finances le 28 mars 2014 en vertu du
+    cadre juridique de la microfinance fixé par le décret-loi 2011-117 (modifié ensuite par
+    la loi 2014-46) et a commencé ses prêts le 19 mai 2014. Horchani Finance, la holding du
+    groupe Horchani, détenait 99,9954 pour cent de son capital au 30 septembre 2026. À cette
+    date, elle déclarait 49 614 clients actifs, 35 agences dans 22 gouvernorats et 252,0
+    millions TND d'encours brut de crédits ; son résultat net 2025 s'élevait à 17,5 millions
+    TND et ses fonds propres à 47,9 millions TND à fin 2025. Le 4 décembre 2026, le conseil
+    d'administration de la BVMT a donné son accord de principe à l'admission de ses 2 630
+    000 actions au marché principal, sous réserve d'une note d'opération visée par le CMF.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    مؤسسة تونسية للتمويل الصغير. تأسست كشركة خفية الاسم بتاريخ 26 مارس 2013، وحصلت على ترخيص
+    الممارسة من وزارة المالية في 28 مارس 2014 بمقتضى إطار التمويل الصغير الذي أرساه المرسوم
+    عدد 2011-117 (المعدّل لاحقاً بالقانون عدد 2014-46)، وبدأت نشاط الإقراض في 19 مايو 2014.
+    وكانت شركة Horchani Finance، الشركة القابضة لمجموعة حرشاني، تملك 99.9954% من رأسمالها في
+    30 سبتمبر 2026. وفي ذلك التاريخ، أعلنت عن 49,614 عميلاً نشطاً و35 وكالة في 22 ولاية
+    و252.0 مليون دينار تونسي من القروض الخام القائمة؛ وبلغ صافي نتيجتها لعام 2025 نحو 17.5
+    مليون دينار تونسي، وأموالها الذاتية 47.9 مليون دينار تونسي في نهاية 2025. وفي 4 ديسمبر
+    2026، منح مجلس إدارة بورصة تونس للأوراق المالية (BVMT) موافقته المبدئية على إدراج أسهمها
+    البالغ عددها 2,630,000 سهم في السوق الرئيسية، رهناً بمذكرة عملية مؤشّر عليها من هيئة
+    السوق المالية (CMF).
+  summary_ar_by: model-reviewed
   confidence: A
   basis: documented
   notes:
@@ -6739,6 +8060,29 @@
       institution licensed in Tunisia under the sector framework; the
       authorisation date (28 March 2014) is documented, while the "first"
       ranking rests on the issuer's own text.
+  notes_fr:
+    - >-
+      Proposée pour ancrer la fiche entreprise et l'événement du 4 décembre 2026. Aucune
+      fiche institution n'existait pour Taysir Microfinance au moment de la rédaction.
+      Horchani Finance, actionnaire à 99,9954 pour cent, ne dispose pas non plus
+      d'identifiant d'institution, de sorte que parent est laissé à null plutôt qu'inventé.
+    - >-
+      Le propre document de référence de la société présente Taysir comme la première
+      institution de microfinance agréée en Tunisie dans le cadre sectoriel ; la date
+      d'autorisation (28 mars 2014) est documentée, tandis que le rang de "première" repose
+      sur le texte de l'émetteur lui-même.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      اقتُرحت لتكون نقطة ارتكاز لبطاقة الشركة وحدث 4 ديسمبر 2026. لم تكن توجد بطاقة مؤسسة
+      لشركة تيسير للتمويل الصغير عند إعداد هذا السجل. كما أن شركة Horchani Finance، المساهمة
+      بنسبة 99.9954%، لا تملك معرّف مؤسسة أيضاً، لذلك تُرك الحقل parent بقيمة null بدلاً من
+      اختلاقه.
+    - >-
+      تصف الوثيقة المرجعية الخاصة بالشركة تيسير بأنها أول مؤسسة تمويل صغير مرخّص لها في تونس
+      ضمن الإطار القطاعي؛ غير أن تاريخ الترخيص (28 مارس 2014) موثّق، بينما يستند ترتيب
+      "الأولى" إلى نص المُصدِر نفسه.
+  notes_ar_by: model-reviewed
   reasoning: >-
     The institution is typed company rather than bank: the reference document
     describes a société anonyme de microfinance regulated by décret-loi
@@ -6767,11 +8111,55 @@
     start: '1961-03-30'
     end: ongoing
   summary: Tunisian vehicle assembler and bodybuilder, founded at Sousse on 30 March 1961. It assembled Renault, Citroën and Peugeot models and, after 1987, concentrated on buses, coaches, trucks and other heavy vehicles in CKD. A subsidiary of the Société Tunisienne de Banque, it was privatised by a sale of assets in 2008-2009; the Mabrouk group's ICAR took over the operating assets. The remaining legal entity is in liquidation, with accumulated losses of TND 97.9 million at end-2020 and a shareholders' meeting convened for 16 December 2026.
+  summary_fr: >-
+    Constructeur et carrossier tunisien de véhicules, fondé à Sousse le 30 mars 1961. Il a
+    assemblé des modèles Renault, Citroën et Peugeot puis, après 1987, s'est concentré sur
+    les bus, autocars, camions et autres poids lourds en CKD. Filiale de la Société
+    Tunisienne de Banque, il a été privatisé par une cession d'actifs en 2008-2009 ; ICAR,
+    du groupe Mabrouk, a repris les actifs d'exploitation. L'entité juridique subsistante
+    est en liquidation, avec des pertes cumulées de 97,9 millions TND à fin 2020 et une
+    assemblée des actionnaires convoquée pour le 16 décembre 2026.
+  summary_fr_by: model-reviewed
+  summary_ar: >-
+    شركة تونسية لتركيب المركبات وصناعة الهياكل، تأسست في سوسة بتاريخ 30 مارس 1961. تولّت
+    تجميع طرازات رينو وسيتروين وبيجو، ثم ركّزت بعد عام 1987 على الحافلات والشاحنات والمركبات
+    الثقيلة بنظام CKD. وكانت فرعاً للشركة التونسية للبنك، وخُوصِصت عن طريق تفويت في الأصول
+    عامي 2008-2009؛ إذ استحوذت شركة ICAR التابعة لمجموعة مبروك على أصول الاستغلال. ولا يزال
+    الكيان القانوني المتبقي في حالة تصفية، بخسائر متراكمة قدرها 97.9 مليون دينار تونسي في
+    نهاية عام 2020، مع دعوة المساهمين إلى اجتماع عام يوم 16 ديسمبر 2026.
+  summary_ar_by: model-reviewed
   confidence: B
   notes:
   - Proposed to anchor the company record and the 7 December 2026 event. The id `stia` is new; the institution and the company record are the same legal entity.
   - The company is the liquidating legal entity, not the ICAR operating business. The 2009 transaction is described as a sale of assets. ICAR has no institution id, and no ownership edge to the Mabrouk group is proposed.
   - RCC/CIN, registration date and capital at a balance-sheet date are not documented in a primary source read here; the company record leaves them out rather than guessing.
+  notes_fr:
+    - >-
+      Proposée pour ancrer la fiche entreprise et l'événement du 7 décembre 2026.
+      L'identifiant `stia` est nouveau ; la fiche institution et la fiche entreprise
+      désignent la même entité juridique.
+    - >-
+      La société désigne l'entité juridique en liquidation, et non l'activité opérationnelle
+      d'ICAR. L'opération de 2009 est décrite comme une cession d'actifs. ICAR n'a pas
+      d'identifiant d'institution et aucun lien de propriété vers le groupe Mabrouk n'est
+      proposé.
+    - >-
+      Le RCC/CIN, la date d'immatriculation et le capital à une date de clôture ne sont pas
+      documentés dans une source primaire consultée ici ; la fiche entreprise les omet
+      plutôt que de les deviner.
+  notes_fr_by: model-reviewed
+  notes_ar:
+    - >-
+      اقتُرحت لتكون نقطة ارتكاز لبطاقة الشركة وحدث 7 ديسمبر 2026. المعرّف `stia` جديد؛
+      وبطاقة المؤسسة وبطاقة الشركة تمثلان الكيان القانوني نفسه.
+    - >-
+      الشركة هي الكيان القانوني الخاضع للتصفية، لا النشاط التشغيلي لشركة ICAR. وتوصَف عملية
+      عام 2009 بأنها تفويت في الأصول. لا تملك ICAR معرّف مؤسسة، ولا يُقترح أي رابط ملكية مع
+      مجموعة مبروك.
+    - >-
+      رقم السجل التجاري/المعرف الجبائي (RCC/CIN) وتاريخ التقييد ورأس المال في تاريخ موازنة
+      ليست موثّقة في مصدر أولي مقروء هنا؛ ولذلك تتركها بطاقة الشركة فارغة بدلاً من التخمين.
+  notes_ar_by: model-reviewed
   sources:
   - cmf-avis-ago-stia-2026-12-07
   - cmf-bo-7752-2026-12-07
