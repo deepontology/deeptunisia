@@ -163,5 +163,14 @@
   "viz.rup.1987": "Ben Ali",
   "viz.rup.2011": "Revolution",
   "viz.rup.2021": "July 25",
-  "viz.dialAlt": "A network of the 46 most-connected people in the graph, arranged in a fixed lane per layer, with a control to raise the minimum evidence standard."
+  "viz.dialAlt": "A network of the 46 most-connected people in the graph, arranged in a fixed lane per layer, with a control to raise the minimum evidence standard.",
+  "hero.s1.f2v": "11.85B",
+  "fig1.title": "FIG. 01 · FINANCE LAW 2027",
+  "fig1.eyebrow": "ENACTED BUDGET LINES (BILLIONS TND)",
+  "fig1.total": "Total spending",
+  "fig1.tax": "Tax revenue",
+  "fig1.wages": "Public wages",
+  "fig1.debt": "Debt service",
+  "fig1.subsidies": "Subsidies",
+  "fig1.invest": "Direct invest."
 }
