@@ -50,18 +50,19 @@ const MB = 1024 * 1024;
  * change.
  * Raised again 2026-12-26 for the full trilingual translation wave (events,
  * institutions, companies, contracts, agreements, places, all 2,517 people
- * names/summaries, and all 2,551 relationship descriptions): published dataset
- * ~20.1 MB, generated dataset ~13.4 MB, search index ~1.2 MB, static tree ~47.5 MB.
- * Caps raised to 21 MB, 14 MB, 1.3 MB, and 49 MB on purpose, in the same change.
+ * names/summaries, all 2,551 relationship descriptions, and all 3,487 source
+ * excerpts across Tiers 1-5): published dataset ~22.2 MB, generated dataset
+ * ~13.1 MB, search index ~1.2 MB, static tree ~49.1 MB. Caps raised to 23 MB,
+ * 14 MB, 1.3 MB, and 51 MB on purpose, in the same change.
  */
 const CAPS = {
-	'dataset (published)': 21,
+	'dataset (published)': 23,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 1.15,
 	'record text (fetched)': 2.4,
 	'dataset (generated)': 14,
 	'search index': 1.3,
-	'static tree': 49
+	'static tree': 51
 };
 
 const PATHS = {
