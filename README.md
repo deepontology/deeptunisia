@@ -45,9 +45,9 @@ open it, and the production build is compiled with the matching client
 mode set to `beta`. `npm start` runs both halves of the dev loop as
 `beta` too. The mode contract is `docs/agora-deployment.md`.
 
-The complete graph is <!--stat:graphKB-->17610<!--/stat--> KB as the internal
+The complete graph is <!--stat:graphKB-->18560<!--/stat--> KB as the internal
 bundle, and the public exports (dataset, CSVs, geographic layers, changelog)
-ship at <!--stat:shippedKB-->25060<!--/stat--> KB — both are computed by the
+ship at <!--stat:shippedKB-->26320<!--/stat--> KB — both are computed by the
 build, and `npm run test` fails if the README ever disagrees with them.
 
 ## Reproducibility
