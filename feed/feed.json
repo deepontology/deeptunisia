@@ -3,6 +3,26 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:a3cc0909cc11a830",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Escroquerie en ligne | Le chef présumé d’un réseau arrêté à Douar Hicher",
+      "link": "https://kapitalis.com/tunisie/2026/12/26/escroquerie-en-ligne-le-chef-presume-dun-reseau-arrete-a-douar-hicher/",
+      "published": "2026-12-26T21:47:25Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:530b4081dc09e5a9",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Le Quatrième Art | Une 3e représentation de la pièce « Tchaïka » de Moez Mrabet",
+      "link": "https://kapitalis.com/tunisie/2026/12/26/le-quatrieme-art-une-3e-representation-de-la-piece-tchaika-de-moez-mrabet/",
+      "published": "2026-12-26T20:19:10Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:44f72483791807d6",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11977,26 +11997,6 @@
       "published": "2026-12-04T12:19:37Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:21cdb117f5279a15",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Plus de 100 mille travailleurs titularisés dans le secteur privé à la suite des opérations de contrôle",
-      "link": "https://africanmanager.com/plus-de-100-mille-travailleurs-titularises-dans-le-secteur-prive-a-la-suite-des-operations-de-controle/",
-      "published": "2026-12-04T12:16:05Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b1353797f544397c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La moitié des jeunes Américains considère Israël comme un ennemi",
-      "link": "https://africanmanager.com/la-moitie-des-jeunes-americains-considere-israel-comme-un-ennemi/",
-      "published": "2026-12-04T12:15:09Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
