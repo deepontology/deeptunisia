@@ -3,6 +3,56 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:44f72483791807d6",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Chawki Tabib | Le CRLDHT condamne la peine de six ans de prison prononcée en appel",
+      "link": "https://kapitalis.com/tunisie/2026/12/26/chawki-tabib-le-crldht-condamne-la-peine-de-six-ans-de-prison-prononcee-en-appel/",
+      "published": "2026-12-26T19:29:16Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:2739ec876f466e96",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Nabdh Tounes | Le pouls bat ce matin à Médenine ! (STCCCV)",
+      "link": "https://kapitalis.com/tunisie/2026/12/26/nabdh-tounes-le-pouls-bat-ce-matin-a-medenine-stcccv/",
+      "published": "2026-12-26T18:55:14Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:96235b3cdc9fbb99",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Contrôles économiques et sanitaires | Près de 500 procès-verbaux et infractions",
+      "link": "https://kapitalis.com/tunisie/2026/12/26/controles-economiques-et-sanitaires-pres-de-500-proces-verbaux-et-infractions/",
+      "published": "2026-12-26T17:01:44Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:9d7283722df7cdd0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Recherche scientifique : La Tunisie active trois consortiums stratégiques",
+      "link": "https://africanmanager.com/recherche-scientifique-la-tunisie-active-trois-consortiums-strategiques/",
+      "published": "2026-12-26T15:36:26Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:54b3e92e726e5feb",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie-Turquie : Ankara prépare une offensive économique sur Tunis en 2027",
+      "link": "https://africanmanager.com/tunisie-turquie-ankara-prepare-une-offensive-economique-sur-tunis-en-2027/",
+      "published": "2026-12-26T15:21:35Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:african-manager:97ca574b7cfaacda",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11947,56 +11997,6 @@
       "published": "2026-12-04T12:15:09Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7202433abbffd76f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie cherche à acheter 125 000 tonnes de blé tendre et 75 000 tonnes d’orge fourragère",
-      "link": "https://africanmanager.com/la-tunisie-cherche-a-acheter-125-000-tonnes-de-ble-tendre-et-75-000-tonnes-dorge-fourragere/",
-      "published": "2026-12-04T12:14:28Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3d8f9b902a5c1483",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Iran déploie 50 unités de combat en prévision d’un éventuel débarquement aéroporté US",
-      "link": "https://africanmanager.com/liran-deploie-50-unites-de-combat-en-prevision-dun-eventuel-debarquement-aeroporte-us/",
-      "published": "2026-12-04T12:12:38Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:792219f0693274b4",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Eisenkot rencontre Herzog pour faire le point sur les négociations",
-      "link": "https://africanmanager.com/eisenkot-rencontre-herzog-pour-faire-le-point-sur-les-negociations/",
-      "published": "2026-12-04T12:11:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:cc5f16464d1fbb6b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "PLF 2027: Régularisation de la situation de cette catégorie d’enseignants vacataires",
-      "link": "https://africanmanager.com/plf-2027-regularisation-de-la-situation-de-cette-categorie-denseignants-vacataires/",
-      "published": "2026-12-04T12:09:08Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:81b91154fc70205e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Issam Lahmar : Titularisation de 100 000 travailleurs dans le secteur privé",
-      "link": "https://africanmanager.com/issam-lahmar-titularisation-de-100-000-travailleurs-dans-le-secteur-prive/",
-      "published": "2026-12-04T11:55:55Z",
-      "lang": "fr",
-      "author": "Africanmanager"
     }
   ]
 }
