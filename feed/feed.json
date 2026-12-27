@@ -3,6 +3,26 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:24ae7cf97e61c079",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Le Club Africain rejoint le Stade Tunisien, l’US Monastir retrouve le sourire, le CS Sfaxien freiné à domicile",
+      "link": "https://africanmanager.com/le-club-africain-rejoint-le-stade-tunisien-lus-monastir-retrouve-le-sourire-le-cs-sfaxien-freine-a-domicile/",
+      "published": "2026-12-27T20:06:40Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:b33fd07f1fc3290d",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "Le festival qui a traversé la mer : le succès de « Mediterraneo in Movimento » à Tunis",
+      "link": "https://nawaat.org/2026/12/27/le-festival-qui-a-traverse-la-mer-le-succes-de-mediterraneo-in-movimento-a-tunis/",
+      "published": "2026-12-27T15:59:54Z",
+      "lang": "fr",
+      "author": "Calogero Tornese"
+    },
+    {
       "id": "feed:african-manager:f78aece936822be4",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11976,26 +11996,6 @@
       "title": "Une nouvelle nuit de fortes pluies à Gaza",
       "link": "https://africanmanager.com/une-nouvelle-nuit-de-fortes-pluies-a-gaza/",
       "published": "2026-12-04T23:19:27Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:fe355d30ac10de4b",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Katz confondu par la hiérarchie militaire israélienne au sujet d’armes chimiques iraniennes",
-      "link": "https://africanmanager.com/katz-confondu-par-la-hierarchie-militaire-israelienne-au-sujet-darmes-chimiques-iraniennes/",
-      "published": "2026-12-04T23:18:15Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:71935c1e0f442087",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Israël : Le coup de poker de Naftali Bennett tourne court",
-      "link": "https://africanmanager.com/israel-le-coup-de-poker-de-naftali-bennett-tourne-court/",
-      "published": "2026-12-04T23:16:13Z",
       "lang": "fr",
       "author": "African Manager"
     }
