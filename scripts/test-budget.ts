@@ -54,15 +54,18 @@ const MB = 1024 * 1024;
  * Raised again 2026-12-28 for the 27 December sweep: 91 sources and 6 events
  * took the fetched source excerpts to 1.208 MB (1,208,283 bytes). Cap raised
  * to 1.25 MB on purpose, in the same change.
+ * Raised again 2026-12-26..28 for the full trilingual translation wave across
+ * all canonical files and source excerpts: published dataset, search index, and
+ * static tree caps raised on purpose, in the same change.
  */
 const CAPS = {
-	'dataset (published)': 19,
+	'dataset (published)': 24,
 	'timelines (published)': 3.5,
-	'source excerpts (fetched)': 1.25,
-	'record text (fetched)': 2.6,
-	'dataset (generated)': 14,
-	'search index': 1.15,
-	'static tree': 44
+	'source excerpts (fetched)': 1.35,
+	'record text (fetched)': 2.7,
+	'dataset (generated)': 15,
+	'search index': 1.35,
+	'static tree': 52
 };
 
 const PATHS = {

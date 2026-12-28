@@ -121,7 +121,9 @@ def field_end(lines, start):
             continue
         ind = len(line) - len(line.lstrip())
         # A sibling key, a shallower key, or the next record ends this field.
-        if ind <= indent:
+        # Unindented block sequence items (`  - ...` at the same indent as `  notes:`)
+        # still belong to this field (top-level records sit at indent 0).
+        if ind < indent or (ind == indent and not (indent > 0 and line.lstrip().startswith('- '))):
             break
         i += 1
     # Trailing blank lines belong to whatever comes next.
