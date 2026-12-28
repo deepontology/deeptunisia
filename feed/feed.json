@@ -3,6 +3,26 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:6f7de56b288b8d6a",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Libye | Le partage des prébendes et l’avenir de l’État",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/libye-le-partage-des-prebendes-et-lavenir-de-letat/",
+      "published": "2026-12-28T07:00:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:9ca44b1f67c5eeee",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "‘‘Penser en résistance dans la Chine d’aujourd’hui’’ | Les voix que Pékin voudrait faire taire",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/penser-en-resistance-dans-la-chine-daujourdhui-les-voix-que-pekin-voudrait-faire-taire/",
+      "published": "2026-12-28T06:36:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
       "id": "feed:african-manager:24ae7cf97e61c079",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11976,26 +11996,6 @@
       "title": "Son ex chef de cabinet exhorte Hegseth à démissionner",
       "link": "https://africanmanager.com/son-ex-chef-de-cabinet-exhorte-hegseth-a-demissionner/",
       "published": "2026-12-04T23:22:43Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b8b455fb7a6e0fc7",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Soupçon de lien entre les décombres de Gaza et les exportations de ferraille israéliennes",
-      "link": "https://africanmanager.com/soupcon-de-lien-entre-les-decombres-de-gaza-et-les-exportations-de-ferraille-israeliennes/",
-      "published": "2026-12-04T23:20:42Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:44815baf7729e602",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Une nouvelle nuit de fortes pluies à Gaza",
-      "link": "https://africanmanager.com/une-nouvelle-nuit-de-fortes-pluies-a-gaza/",
-      "published": "2026-12-04T23:19:27Z",
       "lang": "fr",
       "author": "African Manager"
     }
