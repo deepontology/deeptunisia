@@ -145,7 +145,7 @@ Six decisions carry most of the weight:
 
 **Change is a record too.** The dataset is plain text under version control, so every factual change is a dated, attributable diff. `/corrections` publishes that history — generated, not curated, so nobody decides which changes are flattering enough to appear.
 
-**Disagreement is a record, not a problem to resolve.** When sources conflict, both are stored with who holds each and whether it was adopted. Currently **<!--stat:contradictions-->108<!--/stat--> recorded contradictions**, including one where five different sentence lengths circulated across outlets for overlapping proceedings and the dataset declines to guess how many cases there were.
+**Disagreement is a record, not a problem to resolve.** When sources conflict, both are stored with who holds each and whether it was adopted. Currently **<!--stat:contradictions-->118<!--/stat--> recorded contradictions**, including one where five different sentence lengths circulated across outlets for overlapping proceedings and the dataset declines to guess how many cases there were.
 
 ## The news feed is not the dataset
 
@@ -190,15 +190,15 @@ This is not neutrality for its own sake — it is the project's only real protec
 
 ## Known limits
 
-- **<!--stat:reviewedHuman-->0<!--/stat--> of <!--stat:reviewable-->9007<!--/stat--> records have been checked by a person and <!--stat:reviewedAgent-->0<!--/stat--> by an agent; <!--stat:reviewedUnstated-->93<!--/stat--> carry a review note that does not say who read it, and independent human verification is <!--stat:independent-->0<!--/stat-->.** The stated architecture is that machines propose and humans verify; almost nothing has been through a second pair of eyes. The real numbers are published on `/about` because that is the only way the commitment means anything.
+- **<!--stat:reviewedHuman-->0<!--/stat--> of <!--stat:reviewable-->9022<!--/stat--> records have been checked by a person and <!--stat:reviewedAgent-->0<!--/stat--> by an agent; <!--stat:reviewedUnstated-->93<!--/stat--> carry a review note that does not say who read it, and independent human verification is <!--stat:independent-->0<!--/stat-->.** The stated architecture is that machines propose and humans verify; almost nothing has been through a second pair of eyes. The real numbers are published on `/about` because that is the only way the commitment means anything.
 - **Defence intelligence (ANRSD) has no primary sourcing at all** — statute, appointment date, current status all unestablished. Largest hole in the security map.
 - **Pre-2011 police chronology is the weakest area**, resting largely on secondary sources.
 - **The 2014–2019 police succession does not fit its endpoints.** Three reported tenures cannot fit between two firmly dated ones; recorded as an unresolved contradiction rather than smoothed over.
 - **`<=` bounds use an 8-year window.** Stated modelling assumption, not a fact.
 - **UI is translated for chrome; long-form prose is mostly machine-assisted drafts.** Arabic, French and English navigation, controls and labels ship with RTL support, and entity names are trilingual and searchable in the data. Long-form French and Arabic pages currently carry `translated_by: machine` or `model-reviewed` frontmatter (no human review yet) and are reported separately on `/about` until human translation is completed.
-- **<!--stat:needsPrimarySource-->530<!--/stat--> records await a primary source.** Listed in full on `/evidence`.
-- **Human review is not merely thin, it is not independent.** Independent checks stand at <!--stat:independent-->0<!--/stat--> in every category, and the editorial notes that do exist are unevenly spread: <!--stat:reviewNotes-unsubstantiated-->18<!--/stat--> of <!--stat:reviewable-unsubstantiated-->23<!--/stat--> unsubstantiated claims, <!--stat:reviewNotes-attributed-->61<!--/stat--> of <!--stat:reviewable-attributed-->2856<!--/stat--> that name a source and <!--stat:reviewNotes-inferred-->2<!--/stat--> of <!--stat:reviewable-inferred-->157<!--/stat--> inferences carry one. The breakdown is on `/about`.
-- **<!--stat:sourcesUncited-->265<!--/stat--> of <!--stat:sources-->4047<!--/stat--> sources back no claim.** Staged reading, kept in the file but excluded from the published count of <!--stat:sourcesCited-->3782<!--/stat--> — a bibliography entry that holds nothing up is not evidence.
+- **<!--stat:needsPrimarySource-->540<!--/stat--> records await a primary source.** Listed in full on `/evidence`.
+- **Human review is not merely thin, it is not independent.** Independent checks stand at <!--stat:independent-->0<!--/stat--> in every category, and the editorial notes that do exist are unevenly spread: <!--stat:reviewNotes-unsubstantiated-->18<!--/stat--> of <!--stat:reviewable-unsubstantiated-->23<!--/stat--> unsubstantiated claims, <!--stat:reviewNotes-attributed-->61<!--/stat--> of <!--stat:reviewable-attributed-->2870<!--/stat--> that name a source and <!--stat:reviewNotes-inferred-->2<!--/stat--> of <!--stat:reviewable-inferred-->158<!--/stat--> inferences carry one. The breakdown is on `/about`.
+- **<!--stat:sourcesUncited-->283<!--/stat--> of <!--stat:sources-->4238<!--/stat--> sources back no claim.** Staged reading, kept in the file but excluded from the published count of <!--stat:sourcesCited-->3955<!--/stat--> — a bibliography entry that holds nothing up is not evidence.
 
 ## Deliberately not built yet
 
