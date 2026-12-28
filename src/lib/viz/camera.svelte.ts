@@ -300,7 +300,10 @@ export class Camera implements Navigable {
 			this.zoomAt(factor, sx, sy);
 			return;
 		}
-		if (!this.zoomRaf) this.zoomRaf = requestAnimationFrame(this.zoomStep);
+		if (!this.zoomRaf) {
+			this.moving = true;
+			this.zoomRaf = requestAnimationFrame(this.zoomStep);
+		}
 	}
 
 	private zoomStep = (now: number) => {
@@ -319,6 +322,7 @@ export class Camera implements Navigable {
 		if (k === target) {
 			this.zoomTarget = null;
 			this.zoomRaf = 0;
+			this.moving = false;
 			return;
 		}
 		this.zoomRaf = requestAnimationFrame(this.zoomStep);
@@ -388,6 +392,7 @@ export class Camera implements Navigable {
 		const k0 = this.k;
 		const t0 = performance.now();
 		const ease = easing === 'inout' ? EASE_IN_OUT_CUBIC : EASE_OUT_CUBIC;
+		this.moving = true;
 
 		const step = (now: number) => {
 			const p = Math.min(1, (now - t0) / ms);
@@ -397,7 +402,10 @@ export class Camera implements Navigable {
 			this.x = x0 + (end.x - x0) * e;
 			this.y = y0 + (end.y - y0) * e;
 			if (p < 1) this.anim = requestAnimationFrame(step);
-			else this.anim = 0;
+			else {
+				this.anim = 0;
+				this.moving = false;
+			}
 		};
 		this.anim = requestAnimationFrame(step);
 	}

@@ -24,6 +24,9 @@
  */
 import { buildScene, sceneAt, layerMatrix, laneFrames, GEO, WIDEN_MAX, ELSEWHERE, type Scene } from '../src/lib/network/scene.ts';
 import { buildDots, dotsAt } from '../src/lib/network/dots.ts';
+import { clustersAt, clusterWeights, clusterCardTier, CLUSTER_TARGETS } from '../src/lib/network/clusters.ts';
+import { buildClusterCardIndex, solveCardFrames } from '../src/lib/network/cluster-cards.ts';
+import { clusterWords, instTypeWords, instTypeLabel } from '../src/lib/network/clusters-words.ts';
 import { routeTies } from '../src/lib/network/route.ts';
 import { DEFAULT_FAMILIES, FAMILIES, familyOf, familiesFromMode, familiesParam, familiesFromParam } from '../src/lib/network/families.ts';
 import { ds, institutionById, activity, meetsBasis, possiblyActive, LAYERS, CUTOFF, FLOOR, type Layer } from '../src/lib/model.ts';
@@ -425,6 +428,97 @@ console.log('\n  ── cost ──\n');
 	for (const t of sample) routeTies(buildScene({ t, floor: 'reported', layers: ALL, families: DEFAULT_FAMILIES }));
 	const per = (performance.now() - t0) / sample.length;
 	ok('a scene and its routes build within a frame budget', per < 25, `${per.toFixed(1)} ms per date over ${sample.length} dates`);
+}
+
+console.log('\n  ── clusters view & progressive cards ──\n');
+{
+	const t = at(2011, 0, 14);
+	const sc = buildScene({ t, floor: 'reported', layers: ALL, families: DEFAULT_FAMILIES });
+	const clLtr = clustersAt(sc, false);
+	const clRtl = clustersAt(sc, true);
+
+	ok('clustersAt builds all 7 apparatus chambers with political at centre', clLtr.macros.length === 7 && clLtr.macroByLayer.has('political'));
+	let macroOverlaps = 0;
+	for (let i = 0; i < clLtr.macros.length; i++) {
+		for (let j = i + 1; j < clLtr.macros.length; j++) {
+			const a = clLtr.macros[i], b = clLtr.macros[j];
+			if (Math.hypot(a.x - b.x, a.y - b.y) < a.r + b.r - 1) macroOverlaps++;
+		}
+	}
+	ok('no two macro chambers overlap', macroOverlaps === 0, `${macroOverlaps} overlaps`);
+	const secLtr = clLtr.macroByLayer.get('security');
+	const secRtl = clRtl.macroByLayer.get('security');
+	ok('RTL mirrors orbital macro chambers horizontally', !!secLtr && !!secRtl && Math.abs((secLtr.x - clLtr.width / 2) + (secRtl.x - clRtl.width / 2)) < 2);
+
+	const wSamples = [1, 1.5, 2.25, 4.1, 7.4, 16.5];
+	ok(
+		'clusterWeights edge partition sums to 1 across every zoom level',
+		wSamples.every((z) => {
+			const w = clusterWeights(z);
+			return Math.abs(w.macroEdge + w.groupEdge + w.tieEdge - 1) < 1e-6;
+		})
+	);
+	ok(
+		'clusterCardTier promotes both institutions and people at 5/5 Cards on desktop and 390px mobile',
+		clusterCardTier(4.4, false, CLUSTER_TARGETS.dossier) === 1 &&
+			clusterCardTier(2.06, false, CLUSTER_TARGETS.dossier) === 1 &&
+			clusterCardTier(2.06, true, CLUSTER_TARGETS.dossier) === 1 &&
+			clusterCardTier(0.3, false, 1) === 0
+	);
+
+	const idx = buildClusterCardIndex(sc, clLtr);
+	const anyPerson = clLtr.people.find((p) => (idx.get(p.id)?.posts.length ?? 0) > 0);
+	const anyPersonCard = anyPerson ? idx.get(anyPerson.id) : null;
+	ok(
+		'cluster card index stores roleId and derives historicalPosts from ds.positions',
+		!!anyPersonCard &&
+			Boolean(anyPersonCard.posts[0]?.roleId) &&
+			anyPersonCard.historicalPosts > 0
+	);
+
+	// Unfocused deep zoom must never spawn uninvited T2/T3 cards; pinned click spawns T3 clamped in viewport.
+	const focusId = clLtr.people[0]?.id ?? clLtr.insts[0]?.id ?? null;
+	const focusPos = focusId ? clLtr.pos.get(focusId) : null;
+	const vw = 1440, vh = 900, fit = 0.27, k = fit * CLUSTER_TARGETS.dossier;
+	const camX = focusPos ? vw / 2 - focusPos.x * k : 0;
+	const camY = focusPos ? vh / 2 - focusPos.y * k : 0;
+	const unfocused = solveCardFrames({
+		cl: clLtr, index: idx, camX, camY, camK: k, fitScale: fit,
+		vw, vh, z: CLUSTER_TARGETS.dossier, pinnedId: null, hoverId: null, selectedId: null
+	});
+	ok(
+		'deep zoom without hover/click mounts <= 24 cards and zero uninvited T2/T3 cards',
+		unfocused.frames.length > 0 &&
+			unfocused.frames.length <= 24 &&
+			unfocused.frames.every((f) => f.tier === 1)
+	);
+
+	const pinned = solveCardFrames({
+		cl: clLtr, index: idx, camX, camY, camK: k, fitScale: fit,
+		vw, vh, z: CLUSTER_TARGETS.dossier, pinnedId: focusId, hoverId: null, selectedId: focusId
+	});
+	const pf = pinned.frames.find((f) => f.id === focusId);
+	ok(
+		'pinning a node promotes it to T3 and clamps it inside the viewport',
+		!!pf && pf.tier === 3 && pf.sx - pf.w / 2 >= 0 && pf.sx + pf.w / 2 <= vw && pf.sy - pf.h / 2 >= 0 && pf.sy + pf.h / 2 <= vh
+	);
+
+	// Scoped Clusters dictionary parity + localized institution types
+	const enKeys = Object.keys(clusterWords.en).sort();
+	const frKeys = Object.keys(clusterWords.fr).sort();
+	const arKeys = Object.keys(clusterWords.ar).sort();
+	ok(
+		'scoped clusters dictionary has identical EN/FR/AR keys with no em dashes',
+		JSON.stringify(enKeys) === JSON.stringify(frKeys) &&
+			JSON.stringify(enKeys) === JSON.stringify(arKeys) &&
+			(['en', 'fr', 'ar'] as const).every((l) => Object.values(clusterWords[l]).every((v) => v.length > 0 && !v.includes('—')))
+	);
+	const allInstTypes = [...new Set(ds.institutions.map((i) => i.type))];
+	ok(
+		'every dataset institution type has EN/FR/AR localized labels in clusters-words',
+		allInstTypes.every((tp) => Boolean(instTypeWords.en[tp]) && Boolean(instTypeWords.fr[tp]) && Boolean(instTypeWords.ar[tp]) && instTypeLabel('ar', tp) !== tp),
+		`${allInstTypes.length} types`
+	);
 }
 
 console.log(`\n   ${checks - failures}/${checks} checks passed\n`);
