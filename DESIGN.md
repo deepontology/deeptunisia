@@ -21,6 +21,8 @@ Used by the landing page, `/research`, `/guide`, `/methodology`, `/about` and th
 
 **Example page: `/guide`.** It explains what each view answers and how to read a claim. In this register it is one column of prose in `--font-read` at `--measure`, with numbered section headers (`SectionHeader`) and nothing beside the text that competes with a paragraph.
 
+Every Archive page beyond the landing shares one frame from `src/app.css`: `.archive-page` scrolls one sheet, `.archive-sheet` holds the column at `--measure`, `.archive-head` carries the hairline standfirst, `.archive-eyebrow` sets a small OpenMono kicker, `.archive-title` sets the page title in OpenMono, and `.archive-lede` sets the opening paragraph in Libron. `/guide`, `/methodology`, `/about`, `/colophon`, `/support`, `/corrections` and `/data` use this frame; `/research` keeps the same face and its own masthead band; `/e/...` record pages carry the same standfirst and OpenMono headings in their static stylesheet. The Feed is the wire column inside the shell: a single 860px reading column with a Libron disclaimer and Libron headlines, while its outlets, languages and source links stay OpenMono chrome.
+
 ### Instrument: views
 
 Used by Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate.
@@ -29,6 +31,9 @@ Used by Chronicle, Now, Network, Atlas, Map, World, Rankings and Investigate.
 - On phone, labels live in sticky headers, never in side gutters, so nothing scrolls out of reach. On desktop a label gutter is allowed where the plot is wide enough.
 - Panels, docks and rails instead of a single column.
 - Charts, maps and graphs carry the data, and every one of them has the same data somewhere in text.
+- Instrument chrome stays dense but never whispers: toolbar eyebrows, legends, disclosure summaries and tick labels sit at `--t-xs` or above, reveal controls keep a visible hover and focus state, and the shared `Button`, `Segmented` and `AboutView` controls rise to the 44px touch floor on phones and coarse pointers. Phone toolbars keep their controls in one row where they can and scroll or wrap cleanly where they cannot.
+- Error and empty states are styled as honest notices inside the instrument language: Agora's API error is a quiet inset callout with the unsubstantiated rule, Investigate's empty result uses the dashed sunken well, and no state is a bare red string.
+- Instrument section headings (`Now`, `Rankings`, `Investigate`, event faces) use OpenMono so the reader can tell the lookup register from Libron prose at a glance.
 
 **Example page: Chronicle.** Every senior post, drawn to scale over time and grouped by institution, with an events lane and the time dock setting the date. On desktop, time runs across and each post is a labelled row; on phone, time runs down the screen and each post is a column under a sticky header. It is tight, sans and mono because the reader is asking "who held this, and when", not reading.
 
@@ -108,7 +113,7 @@ At rest means with no keyboard, no sheet open, no tour and no search overlay. Tr
 
 ## 6. Touch
 
-Anything a thumb is expected to hit on a phone is at least `--touch` (the same floor as `--tap`) on both axes. Controls that read as controls get the full target even when the visible mark is smaller; the hit area is the target. Drag handles, close buttons, time controls, cover actions, figure pills, contents rows, ledger controls and file links are the usual offenders. On wide screens a pointer may be smaller than `--tap`, because a mouse is not a thumb.
+Anything a thumb is expected to hit on a phone is at least `--touch` (the same floor as `--tap`) on both axes. Controls that read as controls get the full target even when the visible mark is smaller; the hit area is the target. Drag handles, close buttons, time controls, cover actions, figure pills, contents rows, ledger controls and file links are the usual offenders. Shared controls carry this floor once, in `Button`, `Segmented` and `AboutView`, so an instrument toolbar cannot silently drop below it; view-specific chip rows, filter chips, disclosure summaries, sliders, zoom pairs, legend toggles and timeline popovers repeat the same `(max-width: 680px), (pointer: coarse)` rule. On wide screens a pointer may be smaller than `--tap`, because a mouse is not a thumb.
 
 ---
 

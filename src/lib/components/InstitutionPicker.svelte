@@ -381,7 +381,7 @@
 	 * A thumb needs the target even when the visible mark is small. The hit area is
 	 * the target, not the glyph.
 	 */
-	@media (pointer: coarse) {
+	@media (max-width: 680px), (pointer: coarse) {
 		.sel {
 			height: var(--tap);
 			padding-inline-end: var(--s-2);

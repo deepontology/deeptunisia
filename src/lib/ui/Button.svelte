@@ -136,6 +136,19 @@
 		background: var(--surface-hover);
 	}
 
+	/* A mouse can hit a 22px control; a thumb cannot. Raise the floor on phones
+	   and coarse pointers without changing the dense desktop toolbar rhythm. */
+	@media (max-width: 680px), (pointer: coarse) {
+		.btn {
+			min-height: var(--touch, 44px);
+		}
+		.icon.s-xs,
+		.icon.s-sm,
+		.icon.s-md {
+			width: var(--touch, 44px);
+		}
+	}
+
 	/* Active is a state, not a variant: a toggled ghost and a toggled outline should
 	   read as the same kind of "on". */
 	.btn.active {

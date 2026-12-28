@@ -66,105 +66,84 @@
 	/>
 </svelte:head>
 
-<div class="page">
-	<header class="page-head">
-		<span class="eyebrow">{t('corr.eyebrow')}</span>
-		<h1>{t('corr.title')}</h1>
-		<div class="lede"><Content view="corrections" section="lede" /></div>
-	</header>
+<div class="page archive-page">
+	<div class="archive-sheet">
+		<header class="archive-head">
+			<span class="archive-eyebrow">{t('corr.eyebrow')}</span>
+			<h1 class="archive-title">{t('corr.title')}</h1>
+			<div class="archive-lede"><Content view="corrections" section="lede" /></div>
+		</header>
 
-	{#if changelog.length === 0}
-		<p class="empty">{t('corr.empty')}</p>
-	{:else}
-		<div class="legend">
-			{#each KIND_ORDER as k (k)}
-				<div class="leg">
-					<Chip tint={KIND_META[k].tint} dot>{KIND_META[k].label}</Chip>
-					<span class="leg-blurb">{KIND_META[k].blurb}</span>
-					<span class="leg-n">{tally[k]}</span>
-				</div>
-			{/each}
-		</div>
-
-		<div class="filters" role="group" aria-label={t('corr.filterAria')}>
-			<button class:on={filter === 'all'} onclick={() => (filter = 'all')}>
-				{t('corr.all')} <span class="n">{changelog.length}</span>
-			</button>
-			{#each KIND_ORDER as k (k)}
-				<button class:on={filter === k} onclick={() => (filter = k)} disabled={tally[k] === 0}>
-					{KIND_META[k].label} <span class="n">{tally[k]}</span>
-				</button>
-			{/each}
-		</div>
-
-		<ol class="entries">
-			{#each shown as e (e.hash)}
-				<li class="entry">
-					<div class="meta">
-						<time datetime={e.date}>{fmtDate(e.date)}</time>
-						<code class="hash">{e.hash}</code>
-						<Chip tint={KIND_META[e.kind].tint} dot>{KIND_META[e.kind].label}</Chip>
+		{#if changelog.length === 0}
+			<p class="empty">{t('corr.empty')}</p>
+		{:else}
+			<div class="legend">
+				{#each KIND_ORDER as k (k)}
+					<div class="leg">
+						<Chip tint={KIND_META[k].tint} dot>{KIND_META[k].label}</Chip>
+						<span class="leg-blurb">{KIND_META[k].blurb}</span>
+						<span class="leg-n">{tally[k]}</span>
 					</div>
-					<p class="subject">{e.subject}</p>
-					<ul class="files">
-						{#each e.files as f (f.file)}
-							<li>
-								<span class="fname">{shortFile(f.file)}</span>
-								<span class="delta">
-									<span class="plus" class:nil={f.added === 0}>+{f.added}</span><span
-										class="minus"
-										class:nil={f.removed === 0}>−{f.removed}</span
-									>
-								</span>
-							</li>
-						{/each}
-					</ul>
-				</li>
-			{/each}
-		</ol>
+				{/each}
+			</div>
 
-		<div class="foot"><Content view="corrections" section="foot" /></div>
-	{/if}
+			<div class="filters" role="group" aria-label={t('corr.filterAria')}>
+				<button class:on={filter === 'all'} onclick={() => (filter = 'all')}>
+					{t('corr.all')} <span class="n">{changelog.length}</span>
+				</button>
+				{#each KIND_ORDER as k (k)}
+					<button class:on={filter === k} onclick={() => (filter = k)} disabled={tally[k] === 0}>
+						{KIND_META[k].label} <span class="n">{tally[k]}</span>
+					</button>
+				{/each}
+			</div>
+
+			<ol class="entries">
+				{#each shown as e (e.hash)}
+					<li class="entry">
+						<div class="meta">
+							<time datetime={e.date}>{fmtDate(e.date)}</time>
+							<code class="hash">{e.hash}</code>
+							<Chip tint={KIND_META[e.kind].tint} dot>{KIND_META[e.kind].label}</Chip>
+						</div>
+						<p class="subject">{e.subject}</p>
+						<ul class="files">
+							{#each e.files as f (f.file)}
+								<li>
+									<span class="fname">{shortFile(f.file)}</span>
+									<span class="delta">
+										<span class="plus" class:nil={f.added === 0}>+{f.added}</span><span
+											class="minus"
+											class:nil={f.removed === 0}>−{f.removed}</span
+										>
+									</span>
+								</li>
+							{/each}
+						</ul>
+					</li>
+				{/each}
+			</ol>
+
+			<div class="foot"><Content view="corrections" section="foot" /></div>
+		{/if}
+	</div>
 </div>
 
 <style>
-	.page {
-		flex: 1;
-		overflow-y: auto;
-		padding: 36px 24px 96px;
-	}
-	.page-head,
 	.empty,
 	.legend,
 	.filters,
 	.entries,
 	.foot {
-		max-width: var(--measure);
-		margin-inline: auto;
 		width: 100%;
 	}
-	.page-head {
-		margin-block-end: var(--s-7);
-	}
-	h1 {
-		font-size: var(--step-3);
-		margin: 4px 0 12px;
-		font-family: var(--font-read);
-		font-weight: 700;
-		letter-spacing: -0.025em;
-	}
-	.lede {
-		margin: 0;
-		font-size: 15.5px;
-		line-height: 1.7;
-		color: var(--text-secondary);
-	}
 	.empty {
-		padding: var(--s-5) var(--s-6);
+		padding: var(--s-4) var(--s-5);
 		border-inline-start: 2px solid var(--basis-inferred);
 		background: color-mix(in oklch, var(--basis-inferred) 6%, transparent);
-		font-size: var(--t-sm);
-		line-height: 1.65;
+		font-family: var(--font-read);
+		font-size: 15px;
+		line-height: 1.6;
 		color: var(--text-secondary);
 	}
 
@@ -172,92 +151,105 @@
 		display: grid;
 		gap: var(--s-3);
 		margin-block-end: var(--s-6);
+		padding-block: var(--s-4);
+		border-top: 1px solid var(--border-default);
+		border-bottom: 1px solid var(--border-subtle);
 	}
 	.leg {
 		display: flex;
-		align-items: center;
-		gap: var(--s-4);
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: var(--s-3);
 	}
 	.leg-blurb {
-		font-size: var(--t-xs);
-		color: var(--text-muted);
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.45;
+		color: var(--text-secondary);
 	}
 	.leg-n {
 		margin-inline-start: auto;
 		font-family: var(--font-mono);
 		font-variant-numeric: tabular-nums;
-		font-size: var(--t-xs);
-		color: var(--text-faint);
+		font-size: 12px;
+		color: var(--text-muted);
 	}
 
 	.filters {
 		display: flex;
 		flex-wrap: wrap;
-		gap: var(--s-2);
+		gap: var(--s-3);
 		margin-block-end: var(--s-6);
 	}
 	.filters button {
-		font: inherit;
-		font-size: var(--t-xs);
+		min-height: 36px;
+		font-family: var(--font-mono);
+		font-size: 12px;
+		font-weight: 500;
 		color: var(--text-secondary);
 		background: var(--surface-raised);
 		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-sm);
-		padding: var(--s-3) var(--s-4);
+		border-radius: var(--r-xs);
+		padding: var(--s-3) 12px;
 		cursor: pointer;
-		transition: background var(--dur-instant) var(--ease-out);
+		transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 	}
 	.filters button:hover:not(:disabled) {
 		background: var(--surface-hover);
+		border-color: var(--border-strong);
+		color: var(--text-primary);
 	}
 	.filters button.on {
 		color: var(--accent-text);
 		background: var(--accent);
 		border-color: var(--accent);
+		font-weight: 600;
 	}
 	.filters button:disabled {
 		opacity: 0.4;
 		cursor: default;
 	}
 	.filters .n {
-		font-family: var(--font-mono);
 		font-variant-numeric: tabular-nums;
 		opacity: 0.75;
-		margin-inline-start: var(--s-2);
+		margin-inline-start: var(--s-1);
 	}
 
 	.entries {
 		list-style: none;
 		margin-block: 0;
 		padding: 0;
-		display: grid;
-		gap: var(--s-5);
+		border-top: 1px solid var(--border-default);
 	}
 	.entry {
-		border: 1px solid var(--border-subtle);
-		border-radius: var(--r-md);
-		background: var(--surface-raised);
-		padding: var(--s-5) var(--s-6);
+		padding: 20px 0 18px;
+		border-bottom: 1px solid var(--border-subtle);
 	}
 	.meta {
 		display: flex;
 		align-items: center;
 		flex-wrap: wrap;
-		gap: var(--s-4);
-		margin-block-end: var(--s-3);
+		gap: 8px 14px;
+		margin-block-end: 9px;
 	}
 	.meta time,
 	.hash {
 		font-family: var(--font-mono);
 		font-variant-numeric: tabular-nums;
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 11.5px;
+		color: var(--text-muted);
+	}
+	.hash {
+		text-transform: none;
 	}
 	.subject {
-		margin: 0 0 var(--s-4);
-		font-size: var(--t-sm);
-		line-height: 1.6;
+		margin: 0 0 12px;
+		font-family: var(--font-read);
+		font-size: 16px;
+		font-weight: 400;
+		line-height: 1.5;
 		color: var(--text-primary);
+		overflow-wrap: anywhere;
 	}
 
 	.files {
@@ -265,23 +257,25 @@
 		margin: 0;
 		padding: 0;
 		display: grid;
-		gap: 3px;
+		gap: 4px;
 	}
 	.files li {
 		display: flex;
 		align-items: baseline;
 		gap: var(--s-4);
-		font-size: var(--t-2xs);
+		font-family: var(--font-mono);
+		font-size: 12px;
+		line-height: 1.5;
 	}
 	.fname {
-		font-family: var(--font-mono);
 		color: var(--text-muted);
+		overflow-wrap: anywhere;
 	}
 	.delta {
 		display: inline-flex;
 		gap: var(--s-3);
 		margin-inline-start: auto;
-		font-family: var(--font-mono);
+		flex-shrink: 0;
 		font-variant-numeric: tabular-nums;
 	}
 	.plus {
@@ -298,10 +292,21 @@
 	}
 
 	.foot {
-		max-width: 76ch;
 		margin-block-start: var(--s-7);
-		font-size: var(--t-xs);
-		line-height: 1.65;
+		padding-top: var(--s-5);
+		border-top: 1px solid var(--border-subtle);
+		font-family: var(--font-read);
+		font-size: 14px;
+		line-height: 1.6;
 		color: var(--text-muted);
+	}
+	:global([dir='rtl']) .meta,
+	:global([dir='rtl']) .filters button {
+		letter-spacing: 0;
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.filters button {
+			min-height: var(--touch, 44px);
+		}
 	}
 </style>

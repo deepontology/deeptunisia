@@ -96,12 +96,12 @@
 	/>
 </svelte:head>
 
-<div class="page">
-	<div class="column">
-		<header class="page-head">
-			<span class="eyebrow">{t('about.eyebrow')}</span>
-			<h1>{t('brand.name')}</h1>
-			<div class="lede"><Content view="about" section="intro" /></div>
+<div class="page archive-page">
+	<div class="column archive-sheet">
+		<header class="archive-head">
+			<span class="archive-eyebrow">{t('about.eyebrow')}</span>
+			<h1 class="archive-title">{t('brand.name')}</h1>
+			<div class="archive-lede"><Content view="about" section="intro" /></div>
 		</header>
 
 		<div class="prose">
@@ -355,66 +355,14 @@
 </div>
 
 <style>
-	.page {
-		flex: 1;
-		min-height: 0;
-		overflow-y: auto;
-	}
-
-	/* ARCHIVE REGISTER, one column. The reading face and the body size are set
-	   HERE, with the measure, because the measure is in `ch`: it only comes out as
-	   one width across the whole column in the face and at the size the prose is
-	   set in. Head, sections, notes, tables and the status block are all measured
-	   against this one box.
-
-	   The running section number lives here too: every h2 on this page is the
-	   markdown's, so the count is CSS and follows the document rather than a
-	   hand-typed number.
-
-	   --font-read carries every script on the page: Libron has no Arabic glyphs, so
-	   Arabic falls through to the Plex Arabic fallback in the same stack. */
+	/* The archive frame (page, sheet, head, title, lede) lives in app.css.
+	   This column carries the reading face and the running section counter. */
 	.column {
-		max-width: var(--measure);
-		margin-inline: auto;
-		padding: 0 var(--s-6) var(--s-12);
 		font-family: var(--font-read);
 		font-size: var(--step-0);
 		line-height: var(--lh-relaxed);
 		color: var(--text-secondary);
 		counter-reset: section;
-	}
-
-	.page-head {
-		padding: var(--s-9) 0 var(--s-5);
-	}
-	.page-head .eyebrow {
-		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		letter-spacing: var(--track-caps);
-		text-transform: uppercase;
-		color: var(--text-muted);
-	}
-	/* Arabic has no letter case and its script does not track. */
-	:global([dir='rtl']) .page-head .eyebrow {
-		letter-spacing: 0;
-	}
-	h1 {
-		margin: var(--s-3) 0 var(--s-4);
-		font-family: var(--font-read);
-		font-size: var(--step-4);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
-		color: var(--text-primary);
-	}
-	.lede {
-		margin: 0;
-	}
-	.lede :global(.content p) {
-		margin: 0;
-		font-size: var(--step-1);
-		line-height: var(--lh-relaxed);
-		color: var(--text-secondary);
 	}
 
 	/* The column owns the measure and the body size, so the long-form block in
@@ -481,13 +429,20 @@
 	.prose :global(.content h2),
 	.doc :global(.content h2) {
 		counter-increment: section;
-		margin: var(--s-9) 0 var(--s-4);
-		font-family: var(--font-read);
+		margin: 2.1em 0 0.6em;
+		font-family: var(--font-display);
 		font-size: var(--step-2);
-		font-weight: 500;
-		line-height: var(--lh-snug);
-		letter-spacing: var(--track-tight);
+		font-weight: 700;
+		line-height: 1.22;
+		letter-spacing: -0.02em;
 		color: var(--text-primary);
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-wrap: balance;
+	}
+	:global([dir='rtl']) .prose :global(.content h2),
+	:global([dir='rtl']) .doc :global(.content h2) {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
 	}
 	.prose :global(.content h2)::before,
 	.doc :global(.content h2)::before {
@@ -495,8 +450,8 @@
 		display: block;
 		margin-bottom: var(--s-2);
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
-		font-weight: 400;
+		font-size: 11px;
+		font-weight: 500;
 		letter-spacing: var(--track-caps);
 		text-transform: uppercase;
 		color: var(--accent);
@@ -507,11 +462,11 @@
 	}
 	.prose :global(.content h3),
 	.doc :global(.content h3) {
-		margin: var(--s-6) 0 var(--s-3);
+		margin: 1.6em 0 0.4em;
 		font-family: var(--font-read);
 		font-size: var(--step-1);
-		font-weight: 500;
-		line-height: var(--lh-snug);
+		font-weight: 700;
+		line-height: 1.3;
 		color: var(--text-primary);
 	}
 	.doc p {
@@ -544,11 +499,12 @@
 	.review th,
 	.funders th {
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: 11px;
 		text-transform: uppercase;
 		letter-spacing: var(--track-caps);
-		color: var(--text-faint);
-		font-weight: 400;
+		color: var(--text-muted);
+		font-weight: 500;
+		padding-block: var(--s-3);
 	}
 	:global([dir='rtl']) .review th,
 	:global([dir='rtl']) .funders th {
@@ -586,8 +542,9 @@
 	/* Coverage table. A zero here is the finding, so it carries the same tint the
 	   page gives every other number that counts against the project. */
 	.coverage td.missing {
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-family: var(--font-mono);
+		font-size: 11.5px;
+		color: var(--text-muted);
 		line-height: var(--lh-normal);
 	}
 	.coverage tr.zero td {
@@ -647,8 +604,8 @@
 		color: var(--text-faint);
 	}
 	.unmeasured .k {
-		font-size: var(--t-2xs);
-		color: var(--text-faint);
+		font-size: 11px;
+		color: var(--text-muted);
 		line-height: var(--lh-tight);
 	}
 </style>

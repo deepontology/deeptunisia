@@ -1479,8 +1479,9 @@
 		display: flex;
 		align-items: center;
 		gap: var(--s-6);
-		padding: var(--s-4) var(--s-6);
+		padding: var(--s-3) var(--s-6);
 		border-bottom: 1px solid var(--border-subtle);
+		background: var(--surface-base);
 		flex-wrap: wrap;
 	}
 	.era-swatch {
@@ -1496,6 +1497,10 @@
 		flex-wrap: wrap;
 	}
 	@media (max-width: 600px) {
+		.toolbar {
+			gap: var(--s-4);
+			padding: var(--s-3) var(--s-5);
+		}
 		.era-jump {
 			flex-wrap: nowrap;
 			overflow-x: auto;
@@ -1604,7 +1609,7 @@
 	}
 	.tick-label {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: 10px;
 		fill: var(--text-faint);
 	}
 	.tick-label.major {
@@ -1628,12 +1633,12 @@
 	}
 	.axis-tag {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: 10px;
 		fill: var(--text-primary);
 	}
 	.era-label {
 		font-family: var(--font-mono);
-		font-size: 9px;
+		font-size: 10px;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
 	}
@@ -1674,7 +1679,7 @@
 		stroke-width: 2;
 	}
 	.lane-head-label {
-		font-size: 10px;
+		font-size: 10.5px;
 		font-weight: 600;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
@@ -1682,7 +1687,7 @@
 	}
 	.lane-head-count {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: 10px;
 		fill: var(--text-faint);
 	}
 	.ev-mark {
@@ -1762,7 +1767,7 @@
 	}
 	.ev-label {
 		font-family: var(--font-mono);
-		font-size: 10px;
+		font-size: 10.5px;
 		fill: var(--text-secondary);
 	}
 	.ev-link-conseq {
@@ -2008,7 +2013,7 @@
 	}
 	.bar-label {
 		font-family: var(--font-sans);
-		font-size: 10px;
+		font-size: 10.5px;
 		fill: var(--text-primary);
 		font-weight: 500;
 		pointer-events: none;

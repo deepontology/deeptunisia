@@ -97,7 +97,7 @@
 	@media (max-width: 900px) {
 		button {
 			width: var(--tap);
-			height: 40px;
+			height: var(--tap);
 		}
 	}
 </style>

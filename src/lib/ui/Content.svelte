@@ -91,22 +91,34 @@
 
 <style>
 	.content {
-		font-size: 15.5px;
-		line-height: 1.7;
+		font-family: var(--font-read);
+		font-size: var(--step-0);
+		line-height: var(--lh-relaxed);
 		color: var(--text-secondary);
-		max-width: 76ch;
+		max-width: var(--measure);
 	}
 	.content :global(h2) {
-		font-family: var(--font-serif);
-		font-size: var(--t-2xl);
+		font-family: var(--font-display);
+		font-size: var(--step-2);
+		font-weight: 700;
+		line-height: 1.22;
+		letter-spacing: -0.02em;
 		color: var(--text-primary);
-		margin: 26px 0 10px;
+		margin: 2.1em 0 0.6em;
+		font-feature-settings: 'calt' 1, 'cv01' 1;
+		text-wrap: balance;
 	}
 	.content :global(h3) {
-		font-family: var(--font-serif);
-		font-size: var(--t-lg);
+		font-family: var(--font-read);
+		font-size: var(--step-1);
+		font-weight: 700;
+		line-height: 1.3;
 		color: var(--text-primary);
-		margin: 20px 0 8px;
+		margin: 1.6em 0 0.4em;
+	}
+	:global([dir='rtl']) .content :global(h2) {
+		font-family: 'IBM Plex Sans Arabic', var(--font-display);
+		letter-spacing: 0;
 	}
 	.content :global(p) {
 		margin: 0 0 12px;
@@ -147,9 +159,16 @@
 	.content.compact {
 		font-size: var(--t-sm);
 		line-height: 1.6;
+		max-width: 76ch;
 	}
 	.content.compact :global(h2),
 	.content.compact :global(h3) {
 		margin: 16px 0 6px;
+	}
+	.content.compact :global(h2) {
+		font-size: var(--t-md);
+	}
+	.content.compact :global(h3) {
+		font-size: var(--t-sm);
 	}
 </style>
