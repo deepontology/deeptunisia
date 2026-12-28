@@ -926,13 +926,13 @@
 		font-size: var(--t-2xs);
 		text-transform: uppercase;
 		letter-spacing: 0.08em;
-		color: var(--text-faint);
+		color: var(--text-muted);
 	}
 	.m-col {
 		display: flex;
 		flex-direction: column;
 		gap: 2px;
-		font-size: 10px;
+		font-size: 11px;
 		font-family: var(--font-mono);
 		color: var(--text-secondary);
 		padding: 7px 6px;
@@ -946,11 +946,11 @@
 		color: var(--text-primary);
 	}
 	.m-col-span {
-		font-size: 9px;
+		font-size: 10px;
 		color: var(--text-faint);
 	}
 	.m-num {
-		font-size: 9.5px;
+		font-size: 10px;
 		font-family: var(--font-mono);
 		color: var(--text-faint);
 		padding: 7px 7px;
@@ -1154,7 +1154,7 @@
 	table.cross {
 		border-collapse: separate;
 		border-spacing: 0;
-		font-size: 10px;
+		font-size: 10.5px;
 	}
 	.cross th,
 	.cross td {
@@ -1185,7 +1185,7 @@
 		transform: rotate(180deg);
 		font-family: var(--font-mono);
 		font-weight: 400;
-		font-size: 9.5px;
+		font-size: 10px;
 		color: var(--text-secondary);
 		padding: 5px 0;
 		white-space: nowrap;
@@ -1270,7 +1270,7 @@
 		position: absolute;
 		bottom: 0;
 		transform: translateX(-50%);
-		font-size: 9px;
+		font-size: 10px;
 		text-transform: none;
 		color: var(--text-faint);
 	}
@@ -1356,5 +1356,19 @@
 		font-size: var(--t-xs);
 		line-height: 1.65;
 		color: var(--text-muted);
+	}
+
+	@media (max-width: 680px), (pointer: coarse) {
+		.plate-tabs button,
+		.person-chip {
+			min-height: var(--touch, 44px);
+		}
+		.person-chip {
+			padding-inline: 10px;
+		}
+		.cross td {
+			width: 32px;
+			height: 32px;
+		}
 	}
 </style>
