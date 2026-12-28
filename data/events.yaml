@@ -17459,3 +17459,305 @@
     nearest China records are the 2 December development grant and earlier ministerial contacts, which are separate events."
   falsifiable_by: The Chinese foreign ministry or presidency announcement of Wu Xiaojun's appointment giving a different date or a different predecessor; the Tunisian embassy communique on an official URL; a Chinese embassy in Tunis page or accreditation ceremony report naming the ambassador or giving the exact accreditation date; or a correction on the identity of Adel Arbi or on the trade figures.
   subcategory: diplomacy
+- id: ev-bct-statistiques-monetaires-2025-2026-12-25
+  date: 2026-12-25
+  title_en: 'BCT publishes first annual "Statistiques monétaires 2025": M3 at 146,952 MDT, insurers and OPCVM hold 7,760 MDT of claims on the state'
+  title_fr: "La BCT publie la première édition de \"Statistiques monétaires 2025\" : M3 à 146 952 MDT, assureurs et OPCVM détiennent 7 760 MDT de créances sur l'État"
+  category: economic
+  summary: >-
+    On Friday 25 December 2026 the Banque Centrale de Tunisie (BCT) published "Statistiques monétaires 2025", the first edition of a new annual report on monetary statistics (63-page French PDF; BCT news item "Publication d'une nouvelle brochure sur les statistiques monétaires" dated 25 December 2026; PDF metadata created 25 December 2026 at 14:25 CET). The foreword says the report will be published annually, follows the IMF Monetary and Financial Statistics Manual and Compilation Guide (MFSMCG 2016), presents indicators from the analytical accounts of covered financial institutions by institutional sector and financial instrument, and adds two thematic analyses on household debt in Tunisia and microfinance. The BCT catalogue lists it as "Rapport sur les statistiques monétaires", last edition 2025, 63 pages, French. A footnote to the other financial companies asset table (printed p. 32) marks OPCVM and insurance company statistics as provisional; the rest of the report is not labelled
+    provisional.
+  
+    Headline aggregates at end-2025 (printed pp. 11, 13 and 55): M3 146,952 MDT, up 10.5% from 132,939 MDT; net claims on central government 64,827 MDT, from 52,974 MDT; claims on the economy 122,503 MDT (+2.8%, +3,322 MDT); net foreign assets 9,284 MDT, from 9,568 MDT; nominal GDP growth 7.4% and average inflation 5.3%. Real GDP growth is given as 2.8% in the text on printed p. 11 and 2.6% in the macroeconomic indicators table on printed p. 13.
+  
+    Claims on the state (Administration Centrale) and related assets at end-2025, from the annex tables unless stated: banks (other depository institutions) 35,050 MDT, up 6,418 MDT from 28,632 MDT, including 33,180 MDT of securities (25,667 MDT Treasury bonds, 7,498 MDT national loans and other, 14 MDT bonds/interbank); BCT 17,601 MDT, from 13,813 MDT, including 13,550 MDT of advances to the state; other financial companies 7,926 MDT, from 6,752 MDT. Insurers held 4,171 MDT of claims on the state, up 9.3% after 7.6% in 2024, of which 3,788 MDT (91%) in securities, equal to 27% of their 15,309 MDT assets (+8.6%); their technical reserves reached 9,382 MDT (+10.4%), led by life-insurance provisions, the BCT says. OPCVM held 3,589 MDT of claims on the state (2,763 MDT in 2024), including Treasury bonds of 1,246 MDT (570 MDT in 2024; 1,224 MDT in 2021) and national loans of 2,343 MDT (2,192 MDT in 2024; 794 MDT in 2021); their total assets reached 8,568 MDT (+24.5% after +18.9%), 42% in
+    claims on the state and 41% in claims on banks, with a securities portfolio of 420 MDT (295 MDT in 2024) which the BCT links to the lower money-market rate (valuation of fixed-rate holdings and portfolio lengthening). The state issued no new national loan in 2025, the BCT writes.
+  
+    African Manager (27 December 2026) sums the insurer and OPCVM claims at 7,760 MDT, +18% year on year, +59% since 2021 and 2.4 times over ten years (the outlet's derived calculations), 32.5% of their combined assets in 2025 against 31.3% in 2021, and 13% of financial sector claims on the state including the BCT. The same day African Manager published a second analysis cataloguing contradictions between the report's charts, text and annex tables (see disputes and notes). Challenges TN and irbe7 reported on the report on 25 December 2026, the first on the monetary aggregates and financing of the state, the second on household debt from the report's thematic analysis (33,270 MDT at end-2025, +2.8%, 19.4% of GDP; bank debt 30,560 MDT, +1.7%, with housing credit down 164 MDT to 13,410 MDT and consumer credit up 667 MDT to 17,150 MDT; microfinance credits 2,710 MDT, +18.1%). No BCT erratum or corrected edition was found on bct.gov.tn as of 27 December 2026.
+  actors: []
+  institutions:
+    - bct
+  location:
+    - region-tunisia
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Chart 17 (printed p. 20) plots state securities held by banks (AID) at more than 66,000 MDT for 2025.
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", chart 17, printed p. 20; error identified by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: The annex table on printed p. 53 gives 33,180 MDT of securities held by AID at end-2025 (25,667 MDT Treasury bonds, 7,498 MDT national loans and other, 14 MDT bonds/interbank), and the body text on the same p. 20 gives 35,050 MDT total claims on the state. The chart stacks the "Titres" total (33,180 MDT) with the Treasury-bond and national-loan components already inside it, roughly doubling the bar. The annex figure 33,180 MDT is retained; BCT has not published a correction.
+      status: rejected
+    - claim: Chart 35 (printed p. 27), "Évolution de la structure de la dette publique intérieure", shows a 2025 bar of about 29,700 MDT equal to the sum of 2025 Treasury issuance and BCT advances to the state.
+      held_by: African Manager, 27 December 2026 (derived calculation), against chart 35 of the BCT report.
+      source: am-rapport-bct-graphiques-2026-12-27
+      assessment: The 2025 bar in chart 35 is just under 30,000 MDT and is stacked with BTCT, BTA, EMPRUNT NATIONAL and FACILITE AUPRES DE LA BCT. The same page reports 16,175 MDT of Treasury subscriptions in 2025 (3,808 MDT BTCT and 12,367 MDT BTA), and the BCT balance sheet (printed p. 51) shows 13,550 MDT of advances to the central government at end-2025. Their sum, 29,725 MDT, matches the bar. The chart therefore appears to add a flow (annual issuance) to a stock (outstanding BCT facility), which does not measure a debt stock. The report gives no note explaining the construction.
+      status: open
+    - claim: "Bank credit shares: the text on printed p. 28 attributes 46% of bank credits to private non-financial corporations and 39% to households/individuals."
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", text printed p. 28; contradiction noted by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: Chart 36 on the same page gives 39% to private non-financial corporations, 11% to public non-financial corporations, 4% to other financial corporations, 25% to "Particuliers" and 46% to "Autres Secteurs Résidents". The text's 46% for private non-financial corporations matches the chart's "Autres Secteurs Résidents" (households plus non-profit institutions), and its 39% for individuals matches neither the chart's 25% for particuliers nor any other slice. A swap is likely; the report does not say which side is correct.
+      status: open
+    - claim: Real GDP growth in 2025 is 2.8%, as stated in the text on printed p. 11; the macroeconomic table on printed p. 13 gives 2.6%.
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", text printed p. 11 and table printed p. 13; noted by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: Both values appear in the report with no explanatory note. The table's 2.6% sits alongside nominal growth of 7.4% and GDP of 171,642 MDT; the text gives 2.8% real and 7.4% nominal (against +1.6% and +6.7% in 2024). They may be successive estimates, but the report does not label them as such.
+      status: open
+    - claim: Insurance companies' claims on banks (institutions of deposit) were 2,950 MDT at end-2025, as labelled in chart 44 printed p. 35.
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", chart 44; error identified by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: The annex table on printed p. 58 gives 3,272 MDT at end-2025, against 2,858 MDT at end-2024, and the text on printed p. 34 gives +14.5% for 2025 after +12.4% in 2024. A 14.5% rise from 2,858 MDT equals about 3,272 MDT, so the chart's 2,950 MDT label conflicts with both the table and the text. The table figure 3,272 MDT is retained.
+      status: rejected
+    - claim: Factoring companies' non-monetary liabilities rose on +78 MDT of bonds and borrowings in 2025, as stated in the text on printed p. 45.
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", text printed p. 45; contradiction noted by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: The factoring annex table on printed p. 63 shows "Obligations et emprunts à plus d'un an" at zero for both 2024 and 2025 and "Engagements envers les Autres Institutions de Dépôts" rising from 27 to 104 MDT (+77 MDT). Total non-monetary liabilities rise from 149 to 199 MDT (+50/51 MDT) while certificates of deposit and other sums due fall. The text appears to attach the +78 MDT movement to the wrong line (African Manager says the labels seem shifted).
+      status: open
+    - claim: BCT commitments to non-residents are 4,766 MDT on printed p. 18 and 4,756 MDT in the annex on printed p. 52; the annexes also disagree on bank currency accounts with the BCT (740 MDT vs 402 MDT for offshore banks; 9,515 MDT vs 9,178 MDT for resident banks).
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", text p. 18 and tables pp. 52, 53 and 61; cross-checks by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: On non-resident commitments, the text's own movement (-1,198 MDT from 5,954 MDT in 2024) implies 4,756 MDT, the annex figure; 4,756 MDT is retained. On bank currency accounts, BCT's liability table p. 52 reports 740 MDT for offshore banks and, for resident banks, "Devises des intermédiaires agréés" 770 MDT plus "MM en devises" 8,745 MDT (9,515 MDT), while offshore banks' p. 61 and AID's p. 53 report 402 MDT and 9,178 MDT. The report gives no reconciliation.
+      status: open
+    - claim: The report describes a continuous rise in bank credits to non-residents since the health crisis and a continuing upward trend in the microfinance securities portfolio since 2020, and two charts put microcredit at 278 MDT and about 500 MDT in 2015.
+      held_by: Banque Centrale de Tunisie, "Statistiques monétaires 2025", printed pp. 19, 30 and 43; noted by African Manager, 27 December 2026.
+      source: bct-statistiques-monetaires-2025-2026-12-25
+      assessment: The p. 19 paragraph itself reports a drop of 132 MDT in credits to non-residents in 2024, and the annex table p. 62 shows the microfinance securities portfolio at 114 MDT in 2025, down from 119 MDT in 2021 and from the 170 MDT peak in 2020 that the text cites. The two microcredit charts (p. 30 and p. 43) use different series or perimeters, which the report does not explain.
+      status: open
+  sources:
+    - bct-statistiques-monetaires-2025-2026-12-25
+    - bct-actualite-statistiques-monetaires-2025-12-25
+    - challenges-bct-statistiques-monetaires-2025-12-25
+    - irbe7-endettement-menages-2025-12-25
+    - am-etat-trois-poches-2026-12-27
+    - am-rapport-bct-graphiques-2026-12-27
+  basis: documented
+  verification: unflagged
+  attributed_to: "Banque Centrale de Tunisie, \"Statistiques monétaires 2025\" (annual report, 63 pages, published 25 December 2026) and BCT news item \"Publication d'une nouvelle brochure sur les statistiques monétaires\" (25 December 2026). Report figures are the BCT's own; derived percentages and the list of internal contradictions are African Manager's (27 December 2026). Relay: Challenges TN and irbe7 (25 December 2026)."
+  reasoning: "Grade A, basis documented: the event is the publication itself, read directly from the primary BCT report PDF (tier 2) and the BCT news item on bct.gov.tn (tier 2). The report PDF was downloaded on 2026-12-27, its text extracted with pdftotext and charts 17, 35, 44 and 43 rendered and checked. The event date is the publication date, 25 December 2026, established from the BCT actualites list (item dated 25-12-2026, id 1301), the BCT homepage slider and the PDF metadata CreationDate 25 December 2026 14:25:20 CET, not the 27 December press coverage. The report is the first edition of a new annual publication (\"qui sera publié annuellement\") under the IMF MFSMCG 2016 framework, with a primary PDF and institutional news release. Precedent: institutional report publications are recorded as events, for example ev-onem-conjoncture-energetique-octobre-2026-2026-12-16 (grade A, documented, primary report PDF) and ev-world-bank-tunisia-monitor-water-2026-09-22 (grade B, reported).
+    Canonical data contain no event or source on this report: a search of data/events.yaml, data/sources.yaml, data/institutions.yaml and data/people.yaml found no \"Statistiques monétaires 2025\" record and no BCT monetary statistics report event. The cited institution id bct exists in data/institutions.yaml and location region-tunisia exists in data/regions.yaml; no person id is cited and the report names no official in its body. No canonical institution records were found for the CMF, CGA or ACM, so they are named in prose only. The report marks only OPCVM and insurance company statistics as provisional (footnote, printed p. 32); the seed's statement that the figures are \"encore provisoires\" applies to those two sectors, and the summary records that scope. African Manager's figures were checked against the annexes and its error catalogue was checked page by page against the PDF and its charts; no official BCT erratum was found. Challenges TN and irbe7 reported the same aggregates on
+    25 December 2026 and are independent relay, but the grade rests on the primary document."
+  falsifiable_by: A BCT erratum, corrigendum, corrected edition or statement clarifying the chart 17, chart 35 and chart 44 discrepancies, the text/table conflicts on real GDP growth, credit shares, factoring and non-resident commitments, or the cross-annex differences would change the record. Revised OPCVM or insurance statistics, which the report marks provisional, or a later BCT Bulletin des statistiques financières or Supplément revising the December 2025 aggregates, would change the figures. Evidence that the report was not published on 25 December 2026, that it is not the first edition of an annual series, or that an Arabic or English edition carries different figures or a different title would correct the publication details. A different date or figure in a BCT catalogue or news release would test the event date and title.
+  subcategory: report
+  documents:
+    - https://www.bct.gov.tn/bct/siteprod/documents/Statistiques_monetaires_fr_2025.pdf
+    - https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1301
+- id: ev-bijoutiers-greve-ouverte-2026-12-26
+  date: 2026-12-26
+  title_en: Jewellers rally at Souk El Berka and launch an open-ended strike over the 2005 precious metals law
+  title_fr: Les bijoutiers se rassemblent à Souk El Berka et lancent une grève ouverte contre la loi de 2005 sur les métaux précieux
+  title_ar: تجار المصوغ يحتجون بسوق البركة ويعلنون إضرابا مفتوحا للمطالبة بمراجعة قانون المعادن النفيسة
+  category: protest
+  summary: "On Saturday 26 December 2026, jewellers and watch traders held a peaceful sit-in at Souk El Berka in the medina of Tunis and launched an open-ended strike (إضراب مفتوح; rendered \"grève ouverte\" by Business News and Realites Magazine and \"grève illimitée\" by Kapitalis). The call came from the Chambre syndicale nationale des commerçants de bijoux (also called Chambre syndicale nationale des bijoutiers, Chambre nationale des commerçants de bijoux et de montres, or in Arabic الغرفة الوطنية النقابية لتجار المصوغ / الغرفة النقابية الوطنية لتجار المصوغ), affiliated to UTICA. Its president Hatem Ben Youssef (حاتم بن يوسف) announced the strike to Diwan FM during the morning sit-in and said the movement would remain open until the professionals' demands were met, calling on the President of the Republic to intervene. In a letter dated 23 December 2026 addressed to the governor of Tunis, the syndicate had notified an open-ended strike from Saturday 26 December with no resumption
+    date, committing to peacefulness, discipline and public order; Business News and Babnet report the letter. Business News, Realites Magazine, Mosaique FM and Diwan FM place the rally on Saturday 26 December; Ben Youssef told Mosaique FM it was the second protest in about a month and put participation at about 1,000 people from about 24 governorates, an organiser estimate repeated by Realites and other outlets, with no police or official figure located. Ben Youssef also told Mosaique FM that the sector provides income to about 15,000 people. The demands reported by Mosaique FM, Diwan FM, Business News, Realites, Kapitalis and Webmanagercenter are: a new law or a revision of law n° 2005-17 of 1 March 2005 on precious metals (JORT 18 of 4 March 2005, p. 611, amended by law n° 2024-13 of 22 February 2024) drafted in consultation with professionals and experts; opening the Bureau de garantie (مكتب الضمان) to the public, including for used gold, to end disorder and informal sales; revising
+    sector taxation, the stamping fee on gold and recycling / refonte operations; allowing qualified artisans who passed the professional examinations to obtain gold from the Banque centrale de Tunisie (BCT); integrating existing, unhallmarked, melted or recycled gold into the official traceability system without halting trade; easing restrictions on transferring gold stocks between shops; and clarifying the register obligation. Ben Youssef told Diwan FM that the crisis dates to 2005-2006, that prosecutions have hit artisans and traders including elderly people, and that revision has been blocked since 2011 by parties profiting from smuggling and corruption. Sfax jewellery manufacturer Mohamed Ksentini told Diwan FM at the rally that the legal framework no longer fits the workshops and called for integrating unhallmarked, imported and recycled gold (casse) and for consulting representatives from Tunis, Sfax and Sousse. No official response from the presidency, the Ministry of Finance or
+    the BCT was located by 27 December 2026. In Sfax, separate reporting places an earlier strike already under way: Webmanagercenter relays artisan Ghazi Rekik on 24 December saying a strike continued in the Sfax medina, Assarih reports the Sfax strike in its fifth consecutive day on 26 December, and Diwan FM reports on 23 December that the Sfax regional chamber president Taher Ghribal put participation there at 50 to 60 percent and said the regional chamber had not backed the strike option."
+  actors: []
+  institutions:
+    - utica
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The national open-ended strike began on Saturday 26 December 2026.
+      held_by: Chambre syndicale nationale des commerçants de bijoux (letter to the governor of Tunis of 23 December 2026, reported by Business News and Babnet); Mosaique FM, Diwan FM, Realites Magazine, Kapitalis.
+      source: businessnews-bijoutiers-annonce-2026-12-23
+      assessment: "Consistent across the national call and the Tunis rally reporting. It does not settle the start of the earlier local movement in Sfax: Assarih reported on 26 December 2026 that the jewellers' strike in the Sfax region was in its fifth consecutive day (implying a start around 22 December), Webmanagercenter relayed Sfax artisan Ghazi Rekik on 24 December saying a strike was continuing in the Sfax medina, and Diwan FM reported on 23 December that the Sfax regional chamber president Taher Ghribal put participation there at 50 to 60 percent and said the regional chamber had not backed the strike option. The record keeps 26 December as the date of the Tunis rally and the national open-ended strike call, and notes the pre-existing Sfax movement without dating its start."
+      status: open
+  sources:
+    - am-bijoutiers-revision-loi-2026-12-27
+    - kapitalis-bijoutiers-2026-12-27
+    - mosaiquefm-bijoutiers-2026-12-26
+    - diwanfm-bijoutiers-2026-12-26
+    - diwanfm-bijoutiers-ksentini-2026-12-26
+    - businessnews-bijoutiers-2026-12-26
+    - businessnews-bijoutiers-annonce-2026-12-23
+    - realites-bijoutiers-2026-12-26
+    - jawharafm-bijoutiers-2026-12-26
+    - babnet-bijoutiers-2026-12-26
+    - webmanagercenter-bijoutiers-2026-12-25
+    - assarih-bijoutiers-2026-12-26
+    - diwanfm-sfax-bijoutiers-2026-12-23
+    - businessnews-bijoutiers-refonte-2026-12-04
+    - webdo-bijoutiers-2026-11-27
+    - jort-2005-018-metaux-precieux
+    - jort-2024-029-loi-2024-13
+  basis: reported
+  verification: needs-primary-source
+  attributed_to: Mosaique FM (26 December 2026, direct statement by Hatem Ben Youssef) for the rally, about 24 governorates, about 1,000 participants, the second protest in a month, the demand list and the 15,000 people estimate; Diwan FM (26 December 2026) for the open-ended strike announcement by Hatem Ben Youssef during the Saturday morning sit-in, the demand list, the account of prosecutions since 2005-2006 and the accusation over blocked reform, and Diwan FM's separate interview with Mohamed Ksentini; Jawhara FM (26 December 2026) for the Saturday sit-in and strike across governorates and Ben Youssef's description of the law; Business News (26 December 2026, Myriam Ben Zineb) for the nearly 1,000 figure, UTICA affiliation, the second protest in a month, the 15,000 estimate, and the 23 December letter to the governor of Tunis; Business News (23 December 2026, Sarra Hlaoui) and Babnet (26 December 2026, quoting the letter) for the 23 December letter announcing an open-ended strike
+    from 26 December and committing to peacefulness; Realites Magazine (26 December 2026) for the rally of nearly 1,000 from about 24 governorates and the open-ended strike; Kapitalis (27 December 2026) and African Manager (27 December 2026) as seeds relaying Ben Youssef and Ksentini; Assarih (26 December 2026, tier 4) for the Sfax strike in its fifth day; Diwan FM (23 December 2026) for Taher Ghribal and the Sfax regional chamber's position; Webmanagercenter (25 December 2026) for Ghazi Rekik's account and law 2024-13; Webdo (27 November 2026) for the earlier 27 November rally; JORT act pages for law 2005-17 of 1 March 2005 and law 2024-13 of 22 February 2024.
+  reasoning: "Graded B, not A: the rally and the open-ended strike call are carried by several separately written Tunisian outlets, including two radio stations that interviewed Ben Youssef directly on the day (Mosaique FM, Diwan FM, plus Jawhara FM), two written newsrooms (Business News, Realites), and Arabic-language reports quoting the syndicate's letter to the governor of Tunis (Babnet), and the date and location agree across all of them. No primary record was retrieved: the 23 December letter and the 24 December invitation are known only through press quotation, no governorate, interior ministry, police or UTICA statement was found, and no official crowd estimate exists. The crowd figure (about 1,000), the number of governorates (about 24), the sector employment estimate (about 15,000) and the account of administrative blockage and prosecutions are all union claims from Ben Youssef and are recorded as attributed claims, not independent findings. The event date is Saturday 26
+    December 2026, the rally and the first day of the national open-ended strike announced on 23 December; the seed African Manager article published 27 December gives no event date and no crowd size, and the seed Kapitalis article published 27 December gives 26 December. The law is confirmed from JORT as law n° 2005-17 of 1 March 2005 relative aux métaux précieux (JORT 18 of 4 March 2005, p. 611), not 22 February 2005; 22 February 2024 is the date of amending law n° 2024-13 (JORT 29 of 23 February 2024, p. 713). The organiser's name varies across outlets (Chambre syndicale nationale des commerçants de bijoux, Chambre syndicale nationale des bijoutiers, Chambre nationale des commerçants de bijoux et de montres, الغرفة الوطنية النقابية لتجار المصوغ), and Hatem Ben Youssef is spelled consistently in Arabic and French; neither he nor the syndicate nor the Bureau de garantie has a canonical person or institution id, so actors is empty, institutions carries only the parent federation UTICA,
+    and the names stay in prose. Location is gov-tunis (Souk El Berka, medina of Tunis). Sfax reporting shows a pre-existing local strike and a regional chamber that did not back the strike option; that nuance is kept in the summary and the open dispute below. No official government, presidency, Finance Ministry or BCT response was located by 27 December 2026."
+  falsifiable_by: The syndicate's 23 December letter to the governor of Tunis, its 24 December rally invitation, a UTICA or Chambre communiqué, a governorate, Interior Ministry or police statement, or an official crowd estimate would confirm or correct the date, the participant count, the governorates represented, the strike start and scope, and the exact wording of the demands. A government, presidency, Finance Ministry or BCT statement would add or contradict the absence of an official response. A correction by any cited outlet on the rally date, the open-ended character of the strike, the demand list or the 15,000 figure would change the record. Evidence that the Sfax strike was part of the same national call from 22 or 23 December, or that the national chamber did not notify the governor, would correct the start-date dispute.
+  subcategory: open-strike
+- id: ev-cmf-esg-carbon-report-2026-12-23
+  date: 2026-12-23
+  title_en: "CMF publishes its first ESG report and first carbon footprint: 568.44 tCO2e in 2025, nine material themes"
+  title_fr: "Le CMF publie son premier rapport ESG et son premier bilan carbone : 568,44 tCO2e en 2025, neuf thèmes pertinents"
+  category: economic
+  summary: "On Wednesday 23 December 2026 the Conseil du Marché Financier (CMF), Tunisia's financial market regulator, published its first ESG report, titled \"Rapport ESG 2025 - Conseil du Marché Financier\" and presented on the cover as \"Premier rapport de durabilité\", together with its first carbon footprint, and announced both in a communiqué dated Tunis, 23 December 2026 (cmf.tn page timestamped 23/12/2026 09:24). The 42-page report covers 1 January to 31 December 2025 and states that it is prepared in reference to the GRI Standards (GRI 1, 2 and 3; thematic standards GRI 301, 302, 305, 404, 406, 413, 203, 205 and 418), with technical and methodological support from I2H Consulting and approval by CMF governance. The carbon footprint, established under the GHG Protocol, reports 568.44 tCO2e for 2025: scope 1 27.14 tCO2e (4.8%), scope 2 158.78 tCO2e (27.9%) and scope 3 382.52 tCO2e (67.3%), with an intensity of 5.22 tCO2e per employee and an overall uncertainty of ±15% (range 483.17
+    to 653.71 tCO2e). It sets 2025 as base year, targets a 30% cut in absolute emissions by 2035 (397.91 tCO2e) and carbon neutrality by 2050. From 43 impacts assessed and 19 themes, it retains nine material themes, ranked: market ethics and integrity, data and cybersecurity, market development, training and skills, financial education, GHG emissions, non-discrimination and human rights, materials and dematerialisation, and energy. The report also reproduces the key figures of the CMF's October 2026 study \"Reporting ESG des sociétés faisant appel public à l'épargne\" on 121 public-offering companies (financial statements closed 31 December 2025 and published by 30 June 2026): 93.62% of individual and 83.93% of consolidated statements include an ESG note, and the average maturity score is 1.9/5; the report cites the source as the October 2026 study. On 27 December 2026 La Presse de Tunisie and African Manager ran the same article presenting those evaluation figures with the first ESG
+    report and carbon footprint without mentioning the October 2026 study."
+  actors: []
+  institutions: []
+  location:
+    - region-tunisia
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The 121-company evaluation of ESG notes (93.62% of individual and 83.93% of consolidated financial statements, average maturity 1.9/5) was produced for the CMF's first ESG report of December 2026 and first published with it.
+      held_by: La Presse de Tunisie and African Manager (27 December 2026), which present the evaluation as figuring in the first ESG report and do not mention the October 2026 study.
+      source: lapresse-cmf-esg-criteres-2026-12-27
+      assessment: Not adopted. The figures belong to the CMF study "Reporting ESG des sociétés faisant appel public à l'épargne", whose PDF is dated 30 October 2026 and which was released with the CMF report and communiqué of 30 October 2026; a chapter of the same title also appears in Revue du CMF n°1 (September 2026). The 23 December 2026 report reproduces the figures on printed page 70 and cites "étude du CMF sur le reporting ESG des sociétés faisant appel public à l'épargne, octobre 2026". The figures themselves agree in every source read; only the publication sequence and the document to which the evaluation is attributed in the 27 December article differ.
+      status: rejected
+  sources:
+    - cmf-rapport-esg-2025-12-23
+    - cmf-communique-esg-2026-12-23
+    - cmf-etude-reporting-esg-fape-2026-10-30
+    - cmf-communique-durabilite-2026-10-30
+    - cmf-rapport-durabilite-2026-10-30
+    - webmanagercenter-cmf-esg-2026-12-23
+    - nessma-fr-cmf-esg-2026-12-23
+    - nessma-en-cmf-esg-2026-12-23
+    - lapresse-cmf-bilan-carbone-2026-12-23
+    - lapresse-cmf-esg-criteres-2026-12-27
+    - africanmanager-cmf-esg-2026-12-23
+    - africanmanager-en-cmf-esg-2026-12-24
+    - africanmanager-cmf-esg-2026-12-27
+    - webdo-cmf-bilan-carbone-2026-12-23
+    - ilboursa-cmf-esg-2026-12-23
+    - leconomistemaghrebin-cmf-durabilite-2026-12-23
+    - espacemanager-cmf-esg-2026-12-23
+    - managers-cmf-empreinte-2026-12-23
+    - irbe7-cmf-emissions-2035-2026-12-23
+    - tunisienumerique-cmf-bilan-carbone-2026-12-23
+    - terafinances-cmf-esg-2026-12-23
+    - mosaiquefm-ar-cmf-esg-2026-12-23
+    - terafinances-reporting-esg-cmf-2026-10-31
+    - africanmanager-cmf-durabilite-2026-10-31
+  basis: documented
+  verification: unflagged
+  attributed_to: "Conseil du Marché Financier (CMF): \"Rapport ESG 2025 - Conseil du Marché Financier\" (Premier rapport de durabilité) and \"Le CMF publie son premier rapport ESG, accompagné de son premier bilan carbone\", communiqué dated Tunis, 23 December 2026, both on cmf.tn. The 121-company evaluation figures are attributed by the report to the CMF study \"Reporting ESG des sociétés faisant appel public à l'épargne\", October 2026. Relayed on 23 December 2026 by TAP (carried by WebManagerCenter as \"WMC avec TAP\" and by Nessma), La Presse de Tunisie, African Manager, Webdo, ilBoursa, L'Économiste Maghrébin, Espace Manager, Managers, irbe7, Tunisie Numérique, TeraFinances and Mosaique FM; African Manager English on 24 December 2026; La Presse de Tunisie and African Manager on 27 December 2026."
+  reasoning: "Grade A, basis documented: the event is the publication itself, read directly from the primary CMF documents on cmf.tn. \"Rapport ESG 2025 - Conseil du Marché Financier\" is a 42-page PDF (tier 2) with cover \"Premier rapport de durabilité\"; its figures were extracted with pdftotext. The communiqué of 23 December 2026 (PDF metadata title \"communiqué cmf ESG FR\", created 23 December 2026 09:19 CET) gives the publication date and the cmf.tn page \"Le CMF publie son premier rapport ESG, accompagné de son premier bilan carbone\" carries 23/12/2026 09:24. The report PDF is linked from the cmf.tn page \"Rapport ESG du CMF au titre de l'exercice 2025\" and from the communiqué. The event date is 23 December 2026, the publication date, not the 27 December 2026 press coverage. TAP's dispatch is carried by WebManagerCenter (\"WMC avec TAP\") and Nessma (bylined TAP) on 23 December; the French and English African Manager pieces, La Presse (23 and 27 December), Webdo, ilBoursa,
+    L'Économiste Maghrébin, Espace Manager, Managers, irbe7, TeraFinances, Tunisie Numérique and Mosaique FM carry the same announcement, and every figure read in those outlets matches the report. Precedent: institutional report publications are recorded as events, for example ev-onem-conjoncture-energetique-octobre-2026-2026-12-16 (grade A, documented, primary report PDF) and ev-world-bank-tunisia-monitor-water-2026-09-22. Canonical data contain no event for this report, the October 2026 study or any CMF ESG report; the CMF has no institution record in data/institutions.yaml, so institutions is empty and the regulator is named in prose. The held candidate ev-cmf-esg-carbon-report-2026-12-23 in data/contrib/daily-2026-12-23.yaml had only secondary press sources and stayed held per the daily-2026-12-24 notes for lack of the CMF permalink; this record keeps the same id, supplies the primary report and communiqué, and replaces the placeholder sources. Separate documents: the 121-company
+    evaluation figures (93.62%, 83.93%, 1.9/5) belong to the study \"Reporting ESG des sociétés faisant appel public à l'épargne\", dated October 2026 and annexed to the \"Rapport sur les actions et les orientations du Conseil du Marché Financier en faveur de la durabilité\" announced by the CMF communiqué of 30 October 2026; the 23 December report reproduces them on printed page 70 and cites \"étude du CMF sur le reporting ESG des sociétés faisant appel public à l'épargne, octobre 2026\". The 27 December La Presse and African Manager article presents those figures with the first ESG report without naming the October study, which is recorded in disputes; no figure differs between the sources. Location region-tunisia covers a national regulator's report in data/regions.yaml; the communiqué is datelined Tunis."
+  falsifiable_by: A CMF correction, replacement or withdrawal of "Rapport ESG 2025" or of the communiqué of 23 December 2026, or a different official report showing other emission figures, scopes, uncertainty, targets, material themes or GRI references, would correct this record. An official CMF publication showing that the 121-company evaluation was first produced in December 2026, or a different release date for the October 2026 study, would settle the disputed sequence; evidence that the report was not published on 23 December 2026 would change the event date. The report PDF and the communiqué are the primary documents, and a later correction by any cited outlet would be tested against them.
+  subcategory: report
+- id: ev-innorpi-wipo-three-gis-russia-2026-12-25
+  date: 2026-12-25
+  title_en: INNORPI announces WIPO registration of three new Tunisian geographical indications and a Russian extension for Teboursouk olive oil and Djebba figs
+  title_fr: L'INNORPI annonce l'enregistrement international de trois nouvelles indications geographiques tunisiennes et l'extension a la Russie de la protection de l'huile d'olive de Teboursouk et des figues de Djebba
+  category: economic
+  summary: "On Friday 25 December 2026 the Institut national de la normalisation et de la propriete industrielle (INNORPI) announced on its official Facebook page that, at the request of the Ministry of Agriculture, Water Resources and Fisheries represented by the Directorate General of Agricultural Production (DGPA), and acting as Tunisia's competent authority before the World Intellectual Property Organization (WIPO/OMPI), it had proceeded with the international registration of three new Tunisian geographical indications. INNORPI listed them as the indication de provenance (IP) Deglet Ennour Tunisienne under reference APP1506, the appellation d'origine (AO) Grenades de Gabes under reference APP1507 and the AO Deglet Nour de Nefzaoua under reference APP1508. INNORPI also said that an extension of protection covering the Russian Federation had been made for two earlier internationally protected Tunisian appellations of origin: AO 1150 Huile d'Olive Teboursouk and AO 1155 Figues de
+    Djebba. TAP Arabic (26 December, 11:39 Tunis), TAP French (26 December, 17:18, datelined Tozeur), La Presse (two articles on 26 December), Mosaique FM and Jawhara FM (26 December), Univers News and Kapitalis (27 December) carried the announcement; all rest on the same INNORPI text, and Kapitalis uses the generic term indications geographiques and the singular Grenade de Gabes. WIPO Lisbon Express records give AO 1150 as registered on 3 March 2020 (olive oil, beneficiary SMSA Zaitouna) and AO 1155 as registered on 22 March 2021 (figs, beneficiaries the fig producers of the Djebba imada in the Tibbar delegation of Beja), both with INNORPI as competent authority. The national legal texts match INNORPI's labels: Deglet Ennour Tunisienne was recognized as an indication de provenance by an arrete of 12 May 2012 (JORT No. 47 of 15 June 2012), and Grenades de Gabes and Deglet Nour de Nefzaoua were recognized as AOCs by arretes of 19 April 2021 (JORT No. 42 of 18 May 2021, the Gabes text
+    replacing the 2009 indication de provenance). The public Lisbon Express register queried on 27 December 2026 had no entry for APP1506, APP1507, APP1508 or for a Russian Federation grant or designation on AO 1150 and AO 1155; records returned include AO 1458 and GI 1459 to GI 1461, and WIPO Bulletin 55.3 covers 1 July to 30 September 2026. No registration date for the three new GIs or for the Russian extension is published in the sources read. INNORPI, the Agriculture Ministry, DGPA and WIPO have no canonical institution records and are named in prose only; the announcement is placed in Tunis and attached to etat-tunisien."
+  actors: []
+  institutions:
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - innorpi-fb-gis-russia-2026-12-25
+    - tap-ar-innorpi-gis-2026-12-26
+    - tap-fr-innorpi-gis-2026-12-26
+    - lapresse-innorpi-gis-2026-12-26
+    - lapresse-innorpi-gis-detail-2026-12-26
+    - mosaiquefm-ar-innorpi-gis-2026-12-26
+    - jawharafm-ar-innorpi-gis-2026-12-26
+    - universnews-innorpi-gis-2026-12-27
+    - kapitalis-innorpi-gis-2026-12-27
+    - wipo-lisbon-ao1150-2024
+    - wipo-lisbon-ao1155-2024
+    - jort-2021-042-gabes-nefzaoua-aoc
+    - jort-2012-047-deglet-ennour-ip
+  basis: documented
+  verification: needs-primary-source
+  attributed_to: INNORPI official Facebook post of 25 December 2026 for the three new registrations, the APP references, the IP/AO labels and the Russian extension; TAP Arabic and French dispatches of 26 December 2026, La Presse, Mosaique FM, Jawhara FM, Univers News and Kapitalis for the relay; WIPO Lisbon Express current information records for AO 1150 and AO 1155; JORT No. 42/2021 and No. 47/2012 for the national IP and AOC classifications.
+  reasoning: "Grade A because the first-party INNORPI announcement was retrieved verbatim through the Facebook post embed on 27 December 2026, with the Unix timestamp 1798206949 converting to 25 December 2026 13:55:49 UTC (14:55 Tunis time), the date used for the event. The WIPO Lisbon Express records for AO 1150 and AO 1155 are primary registry records confirming the registration dates, beneficiary definitions and INNORPI's role as competent authority, and the two JORT issues are primary legal texts confirming the national IP/AOC classifications. Verification stays needs-primary-source because the WIPO International Register entries for APP1506, APP1507 and APP1508 and for the Russian designation or grant were not retrieved: the public Lisbon Express register queried on 27 December 2026 has no entries under those references, the records returned include AO 1458 and GI 1459 to GI 1461, and WIPO Bulletin 55.3 covers only 1 July to 30 September 2026 (the next issue is due January 2027).
+    The 25 December date is the announcement date, not a WIPO registration date; INNORPI publishes no registration date for the three new GIs or for the Russian extension, and the APP prefix is reproduced as written because it is not established whether it is a WIPO application reference or a Tunisian reference. The Russian extension is recorded as INNORPI's action and is worded as an extension covering the Russian Federation; no source read states that Russia has completed a grant of protection, and the retrieved Lisbon Express grants for AO 1150 and AO 1155 are Israel, the European Union and Switzerland. Kapitalis describes all three new signs as indications geographiques and uses \"Grenade de Gabes\" singular; one La Presse article also uses the singular, while INNORPI, the other La Presse article and TAP Arabic use Grenades de Gabes. These are naming and umbrella-term variations rather than contradictions, so no dispute is recorded. No canonical event or source covers these
+    registrations or the Russian extension; the 23 December 2026 CCIT-INNORPI partnership (ev-ccit-innorpi-ip-partnership-2027-2026-12-23) is a separate matter. No canonical institution id exists for INNORPI, the Ministry of Agriculture, DGPA or WIPO, so they are named in prose only and the event cites etat-tunisien."
+  falsifiable_by: The WIPO International Register entries or Lisbon Bulletin 56.1 (due January 2027) would confirm or correct the references APP1506, APP1507 and APP1508, their registration dates, their AO/GI types and the treatment of the Russian designation for AO 1150 and AO 1155, including whether Russia has granted, refused or not yet decided protection. An INNORPI correction or another official communique giving a different date, reference list or scope would supersede this record. The IP/AOC labels would be corrected if the JORT texts show a different national status.
+  subcategory: intellectual-property
+- id: ev-taysir-microfinance-opo-provisional-results-2026-12-25
+  date: 2026-12-25
+  title_en: Taysir Microfinance open-price offer subscribed 18.77 times by 2,023 subscribers; offer price set at 50.400 dinars per share
+  title_fr: L'offre à prix ouvert de Taysir Microfinance souscrite 18,77 fois par 2 023 souscripteurs, le prix de l'offre fixé à 50,400 dinars par action
+  title_ar: تغطية العرض بالسعر المفتوح لأسهم تيسير للقروض الصغرى 18,77 مرة من قبل 2 023 مكتتباً وتحديد سعر العرض بـ50,400 دينار للسهم
+  category: economic
+  summary: On Friday 25 December 2026 the Tunis Stock Exchange (Bourse des Valeurs Mobilières de Tunis, BVMT) published the provisional results of the offer for Taysir Microfinance shares, after the subscription period closed at 17:00 Tunis time and the electronic order files were opened at 18:00. The BVMT avis states that the Offre à Prix Ouvert (OPO), centralised by the exchange and covering 157,800 shares, was subscribed 18.77 times by 2,023 subscribers (donneurs d'ordres), with 2,962,023 shares demanded. In the Placement Global, centralised by Tunisie Valeurs and covering 368,200 shares, 18 institutional investors took part in setting the price. The offer price fixed after the Placement Global is 50.400 dinars per share and applies also to the OPO. The exchange said the final results of the offer will be announced on Tuesday 29 December 2026. The opening notice sets the offer from 23 to 25 December 2026 within an indicative range of 47.600 to 52.500 dinars per share, with settlement
+    and delivery on 30 December and first trading on the main market on 31 December 2026. Press accounts (ilBoursa, irbe7, TeraFinances, Nessma) add that the operation covers 526,000 existing shares, 20 per cent of the capital, ceded by Horchani Finance and not a capital increase, split into 157,800 shares in the OPO (30 per cent of the offer, 6 per cent of the capital) and 368,200 in the Placement Global (70 per cent, 14 per cent). TAP, La Presse de Tunisie, African Manager, ilBoursa, Challenges, TeraFinances, irbe7, Tustex, Managers, Nessma and Diwan FM carried the figures on 25 to 27 December 2026. No source read gives different subscription figures, a different price or a dépouillement date other than Friday 25 December 2026; the 26 and 27 December dates are those of relays.
+  actors: []
+  institutions:
+    - bvmt
+    - tunisie-valeurs
+    - taysir-microfinance
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - bvmt-taysir-resultat-provisoire-2026-12-25
+    - bvmt-taysir-resultat-provisoire-en-2026-12-25
+    - bvmt-taysir-resultat-provisoire-ar-2026-12-25
+    - bvmt-taysir-avis-ouverture-2026-12-15
+    - ilboursa-taysir-opo-2026-12-25
+    - challenges-taysir-opo-2026-12-25
+    - irbe7-taysir-opo-2026-12-25
+    - terafinances-taysir-opo-2026-12-25
+    - tustex-taysir-opo-2026-12-26
+    - managers-taysir-opo-2026-12-26
+    - tap-taysir-opo-2026-12-27
+    - lapresse-taysir-opo-2026-12-27
+    - africanmanager-taysir-opo-2026-12-27
+    - nessma-taysir-opo-fr-2026-12-27
+    - diwanfm-taysir-opo-ar-2026-12-27
+  basis: documented
+  attributed_to: Bourse des Valeurs Mobilières de Tunis (BVMT), "Résultat provisoire de l'Offre sur les actions de la société TAYSIR MICROFINANCE", 25 December 2026, in French, English and Arabic; BVMT opening notice listed 15 December 2026 for the offer calendar and indicative range. Press relays by TAP, La Presse de Tunisie, African Manager, ilBoursa, Challenges, TeraFinances, irbe7, Tustex, Managers, Nessma and Diwan FM (TAP Arabic) for the same figures and for the 526,000-share context and arithmetic.
+  reasoning: "Grade A because the claim rests on the exchange's own official avis, an institutional record (tier 2) directly retrieved and extracted in French, English and Arabic, which prints the same subscriber count, offered and demanded quantities, ratio, institutional investor count, price and final results date in all three languages. The BVMT avis list dates the entry 25/12/2026; the opening notice dated 15 December 2026 set the closing and file-opening sequence on 25 December and the price fixing that day. The press coverage (TAP, La Presse, African Manager, ilBoursa, Challenges, TeraFinances, irbe7, Tustex, Managers, Nessma, Diwan FM) corroborates that the provisional results were public and read the same way, but most of it relays the BVMT avis or ilBoursa and is not independent of it; the grade does not rest on outlet count. This is a new event, the next step after canonical ev-taysir-microfinance-bvmt-listing-approval-2026-12-04 (4 December 2026) and
+    ev-taysir-microfinance-cmf-visa-2026-12-07 (7 December 2026), and does not replace or edit them. The date check resolves to 25 December 2026: the avis says \"effectué le vendredi 25 décembre 2026\", its English and Arabic editions give Friday 25 December 2026, the BVMT list dates the avis 25/12/2026, and no source read places the dépouillement on 24 December or after 25 December; 26 and 27 December are publication dates of Tustex, Managers, African Manager, La Presse, TAP, Nessma and Diwan FM. The 526,000-share total, the Horchani Finance cession and the 20 per cent capital figure come from the earlier note d'opération and are repeated by the press accounts cited; they are carried as context and attributed, while the core subscription figures and price are documented in the BVMT avis. The final results notice of 29 December 2026 had not been published at the 27 December 2026 cutoff, and no event is proposed for it. No dispute is recorded: rounding variants (18.7 times in an indexed
+    ilBoursa variant) and loose wording on the midpoint of the range do not contradict the exact figures. TAP's body was truncated behind a subscriber login and only its headline and teaser were read; Tustex was read through the search index after HTTP 406 on direct curl; all other sources were fetched directly."
+  falsifiable_by: The BVMT definitive results notice due 29 December 2026, or its Bulletin officiel and CMF Bulletin officiel versions, would confirm or correct the provisional figures, the exact subscriber count, demanded shares, ratio, placement investor count and price, and would reveal any allocation scaling. A BVMT notice postponing the offer, changing the closing date or a correction by the exchange or by TAP of the 25 December date would refute the date. The note d'opération and the 4 December 2026 admission avis would confirm or correct the 526,000 shares, the 20 per cent capital fraction, the 47.600 to 52.500 range and the Horchani Finance cession; a CMF or BVMT document showing different terms would change the record. Any primary record showing the dépouillement took place on 24 December 2026 or after 25 December 2026 would change the event date.
+  subcategory: capital-markets
+- id: ev-turkey-tunisia-business-mission-ankara-2026-12-24
+  date: 2026-12-24
+  title_en: Tunisia's ambassador in Ankara receives DEIK vice-chair Osman Kozan and investor Adem Demir to prepare a Turkish business mission for early 2027
+  title_fr: L'ambassadeur de Tunisie à Ankara reçoit le vice-président du DEIK Osman Kozan et l'investisseur Adem Demir pour préparer une mission économique turque début 2027
+  category: economic
+  summary: On 24 December 2026 Tunisia's ambassador to Ankara, Ahmed Ben Sghaier, received Osman Kozan, vice-president of the Turkey-Tunisia Business Council (Conseil d'affaires Turquie-Tunisie, DEIK), and Adem Demir, described as an investor in aluminium and construction, at the Tunisian embassy in Ankara, according to a Tunisian embassy communique of 24 December 2026 as relayed by African Manager on 26 December 2026. The article says the two visitors were leading preparation for a large Turkish employers' delegation expected in Tunisia in the first quarter of 2027 to look for industrial and commercial partnerships, with target sectors listed as industry, construction (bâtiment), agri-food, textile and petrochemicals, and that both sides finalised coordination for the mission. The article adds that the ambassador set out the 2027 calendar, whose highlight is a second Tunisia-Turkey Business Forum (2e Forum des Affaires Tunisie-Turquie) planned for the end of 2027, and that DEIK, the
+    Chambre de Commerce et d'Industrie Tunisie-Turquie (CCITT) and the Fondation des Entrepreneurs Turcs (GİV) are mobilised to turn the contacts into firm contracts and increase Turkish direct investment in Tunisia. The same article puts bilateral trade currently at about USD 2 billion, without giving a period or definition; earlier published benchmarks give USD 1.7 billion for 2025 (Turkish ambassador Ahmet Misbah Demircan, La Presse de Tunisie, 1 November 2026) and Turkish exports of USD 1.2 billion against imports of USD 350 million for 2025 (Deputy Trade Minister Mahmut Gurcan, Anadolu Agency, 29 July 2026). Kozan's vice-chairmanship of the DEIK Türkiye-Tunisia Business Council and Ben Sghaier's post as ambassador in Ankara are confirmed by DEIK and Ankara Chamber of Industry records; the reception itself, the delegation plan, the forum plan and the trade figure rest on the single African Manager relay. No delegation size, date within the first quarter, forum venue, or identity of
+    the first forum edition is given.
+  actors: []
+  institutions:
+    - etat-tunisien
+    - turkey
+  location: []
+  confidence: C
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Bilateral Tunisia-Turkey trade currently stands at about USD 2 billion.
+      held_by: Tunisian Embassy in Ankara communique of 24 December 2026, as relayed by African Manager (26 December 2026).
+      source: africanmanager-turquie-offensive-2026-12-26
+      assessment: The figure carries no period or definition in the article. Earlier statements by Turkish officials give USD 1.7 billion for 2025 (ambassador Ahmet Misbah Demircan, cited by La Presse de Tunisie, 1 November 2026) and USD 1.2 billion of Turkish exports to Tunisia plus USD 350 million of imports in 2025 (Deputy Trade Minister Mahmut Gurcan, Anadolu Agency, 29 July 2026). Those 2025 figures do not directly contradict a higher late-2026 figure, but neither confirms it, and no 2026 customs or statistical release was retrieved. Kept open.
+      status: open
+  sources:
+    - africanmanager-turquie-offensive-2026-12-26
+    - deik-turkiye-tunus-is-konseyi-yurutme-kurulu
+    - aso-ben-sghaier-protocol-2026-04-10
+    - lapresse-turquie-echanges-2026-11-01
+    - anadolu-turkiye-tunisia-trade-2026-07-29
+  basis: inferred
+  verification: needs-primary-source
+  attributed_to: Tunisian Embassy in Ankara communique of 24 December 2026 as relayed by African Manager on 26 December 2026 (for the reception, the participants, the planned first-quarter 2027 delegation and its sectors, the 2027 calendar, the second Tunisia-Turkey Business Forum at the end of 2027, the three mobilised Turkish institutions and the about USD 2 billion trade figure); DEIK for Osman Kozan's role as Vice Chairperson of the Türkiye-Tunisia Business Council; Ankara Chamber of Industry (ASO) for Ahmed Ben Sghaier's role as Tunisia's Ambassador to Ankara.
+  reasoning: "Graded C because the reception and every forward-looking item rest on a single African Manager relay of a Tunisian embassy communique that was not itself retrieved. African Manager names the embassy communique of 24 December 2026 as its primary source but gives no URL or text; the embassy's Facebook page was login-walled and unreachable from this host, the Tunisian MFA central site's news feed and posts API carried no item on this meeting, TAP returned no dispatch on it, and no independent Tunisian or Turkish outlet, DEIK event notice or CCITT/GİV announcement was found. The only other full text found is a 1001rss.com mirror of the African Manager article, which is the same report and not a second witness. The identities and titles of the two Tunisian-side and DEIK officials could be checked: DEIK's own website lists Osman Kozan as Vice Chairperson of the Türkiye-Tunisia Business Council, and ASO's website identifies Ahmed Ben Sghaier as Tunisia's Ambassador to Ankara in
+    April 2026. Adem Demir's description as an aluminium and construction investor rests only on African Manager. Basis is inferred rather than reported because the candidate is a single-source reading of an unretrieved official communique, not a corroborated report. The event date is 24 December 2026, the date the article gives for the reception and for the communique; the 26 December 2026 publication date is not the event date. The planned first-quarter 2027 delegation and end-2027 forum are forward-looking plans and are kept inside this record rather than filed as separate events. The article does not identify which earlier meeting counts as the first Tunisia-Turkey Business Forum; separate forums took place in 2024 and in April and July 2026, so the numbering is not matched here. No canonical person ids exist for Ben Sghaier, Kozan or Demir and no canonical institution ids exist for DEIK, CCITT, GİV or the Tunisian embassy in Ankara; those names stay in prose, and institutions anchor
+    to etat-tunisien and turkey. The location list is empty because Ankara has no canonical region, place or governorate id. The about USD 2 billion trade figure is carried as an attributed claim and recorded in the open dispute below because the article gives no period and earlier published 2025 benchmarks are lower (USD 1.7 billion per the Turkish ambassador in November 2026; USD 1.55 billion by component sum per Anadolu in July 2026)."
+  falsifiable_by: The Tunisian embassy in Ankara's official communique of 24 December 2026 on an embassy site or official Facebook page, a Tunisian MFA or TAP dispatch, or a DEIK, CCITT or GİV announcement would confirm or correct the reception, the participants, the planned first-quarter 2027 delegation and its sectors, the 2027 calendar, the second forum and the about USD 2 billion figure. Tunisian or Turkish official trade statistics (INS, TurkStat, Trade Ministry) for 2025 and 2026 would confirm or correct the trade figure. Evidence that no such reception took place, that it occurred on another date, or that the persons named held different roles would refute the record; a different figure or period in the communique would correct the trade claim.
+  subcategory: trade-cooperation
