@@ -218,7 +218,10 @@ time:
   # Advanced to 2026-12-27 for the 27 December sweep (2026-12-28 merge pass: newest
   # merged record is dated 2026-12-26, equal to the previous cutoff, and the sweep
   # read the feed through 2026-12-27, so the cutoff takes the coverage date).
-  cutoff: "2026-12-27"
+  # Advanced to 2026-12-28 for the 28 December sweep (2026-12-28 merge pass: the
+  # ARP plenary convocation event is dated 2026-12-28 and the sweep read the feed
+  # through 2026-12-28, so the cutoff takes the coverage date).
+  cutoff: "2026-12-28"
   # How far back an open-ended "in post by X" bound may reach. A plausible
   # ceiling for a senior command tenure; the longest documented run in the
   # dataset is about seven and a half years.
