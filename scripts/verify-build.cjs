@@ -156,8 +156,11 @@ const server = http.createServer((req, res) => {
   ok(await page.locator('.menubar').count() === 1, 'the atlas shell rendered');
   ok(await page.locator('.chronicle svg').count() === 1, 'Chronicle drew');
   ok(await page.locator('.bar').count() > 20, 'Chronicle drew its tenures');
-  ok(await page.locator('.card[role="dialog"]').count() === 1, 'the guided tour ran on a first visit');
+  ok(await page.locator('.tour-invite[role="status"]').count() === 1, 'the guided tour invitation appeared on a first visit');
+  ok(await page.locator('.card[role="dialog"]').count() === 0, 'the first-visit tour did not block the page');
   await page.screenshot({ path: OUT + 'B-atlas.png' });
+  await page.locator('.tour-invite .take').click();
+  ok(await page.locator('.card[role="dialog"]').count() === 1, 'taking the tour opened the guided walkthrough');
   await page.locator('.card .skip').click();
 
   // The dock's evidence control is a cumulative Segmented floor now - one

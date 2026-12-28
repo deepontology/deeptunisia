@@ -225,8 +225,11 @@ fs.mkdirSync(OUT, { recursive: true });
   await page.waitForTimeout(3200);
   ok(await page.locator('.menubar').count() === 1, 'the atlas shell rendered');
   ok(await page.locator('.bar').count() > 20, 'Chronicle drew its tenures');
-  ok(await page.locator('.card[role="dialog"]').count() === 1, 'the guided tour runs for a new reader');
+  ok(await page.locator('.tour-invite[role="status"]').count() === 1, 'the guided tour invitation appears for a new reader');
+  ok(await page.locator('.card[role="dialog"]').count() === 0, 'the first-visit tour does not block the page');
   await page.screenshot({ path: OUT + 'D-atlas.png' });
+  await page.locator('.tour-invite button.take').click();
+  ok(await page.locator('.card[role="dialog"]').count() === 1, 'taking the tour opens the guided walkthrough');
   await page.locator('.card button.skip').click();
 
   group('browser: Agora client, mode ' + MODE);

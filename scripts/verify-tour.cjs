@@ -35,8 +35,11 @@ require('fs').mkdirSync(OUT, { recursive: true });
 
   await page.goto('http://localhost:5173/', { waitUntil: 'networkidle' });
   await page.waitForTimeout(2600);            // boot screen
+  await page.waitForSelector('.tour-invite[role="status"]', { timeout: 12000 });
+  ok(await page.locator('.card[role="dialog"]').count() === 0, 'first visit shows non-blocking tour invitation');
+  await page.locator('.tour-invite .take').click();
   await page.waitForSelector('.card[role="dialog"]', { timeout: 12000 });
-  ok(true, 'tour appears on a first visit');
+  ok(true, 'taking the tour opens the guided walkthrough');
 
   const steps = await page.evaluate(() => document.querySelectorAll('.dots i').length);
   console.log('steps:', steps);
@@ -81,10 +84,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
   // once per reader
   await page.reload({ waitUntil: 'networkidle' });
   await page.waitForTimeout(2600);
-  ok(await page.locator('.card[role="dialog"]').count() === 0, 'does not return on a reload');
+  ok(await page.locator('.tour-invite').count() === 0 && await page.locator('.card[role="dialog"]').count() === 0, 'does not return on a reload');
   await page.goto('http://localhost:5173/network', { waitUntil: 'networkidle' });
   await page.waitForTimeout(1200);
-  ok(await page.locator('.card[role="dialog"]').count() === 0, 'does not return on navigation');
+  ok(await page.locator('.tour-invite').count() === 0 && await page.locator('.card[role="dialog"]').count() === 0, 'does not return on navigation');
 
   // ?tour=1 replays it, and strips itself
   await page.goto('http://localhost:5173/?tour=1', { waitUntil: 'networkidle' });
@@ -105,7 +108,9 @@ require('fs').mkdirSync(OUT, { recursive: true });
   await page.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
   await page.reload({ waitUntil: 'networkidle' });
   await page.waitForTimeout(2600);
-  ok(await page.locator('.card[role="dialog"]').count() === 1, 'clearing storage brings it back');
+  ok(await page.locator('.tour-invite[role="status"]').count() === 1, 'clearing storage brings the tour invitation back');
+  await page.locator('.tour-invite .take').click();
+  ok(await page.locator('.card[role="dialog"]').count() === 1, 'taking it opens the walkthrough');
   ok(await page.locator('.card .skip').count() === 1, 'and it still offers Skip');
 
   // Escape
@@ -121,7 +126,7 @@ require('fs').mkdirSync(OUT, { recursive: true });
       localStorage.removeItem('deeptunisia:tour');
       localStorage.setItem('deeptunisia:locale', l);
     }, loc);
-    await page.goto('http://localhost:5173/', { waitUntil: 'networkidle' });
+    await page.goto('http://localhost:5173/?tour=1', { waitUntil: 'networkidle' });
     await page.waitForTimeout(1800);
     const s = await page.evaluate(() => ({
       dir: document.documentElement.dir,
@@ -149,8 +154,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
   await m.evaluate(() => localStorage.removeItem('deeptunisia:tour'));
   await m.goto('http://localhost:5173/', { waitUntil: 'networkidle' });
   await m.waitForTimeout(2600);
+  ok(await m.locator('.tour-invite[role="status"]').count() === 1, 'tour invitation appears on a phone');
+  await m.locator('.tour-invite .take').click();
   const mob = await m.locator('.card[role="dialog"]').count();
-  ok(mob === 1, 'tour runs on a phone');
+  ok(mob === 1, 'tour opens on a phone');
   if (mob) {
     const n = await m.evaluate(() => document.querySelectorAll('.dots i').length);
     console.log('mobile steps:', n);
