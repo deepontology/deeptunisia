@@ -64,6 +64,13 @@
 		box-shadow: var(--elev-3);
 		animation: invite-in var(--dur-normal) var(--ease-out);
 	}
+	@media (min-width: 901px) {
+		.tour-invite {
+			inset-inline-start: auto;
+			inset-inline-end: calc(var(--s-6) + var(--safe-r));
+			max-width: 460px;
+		}
+	}
 	.text {
 		flex: 1;
 		min-width: 0;

@@ -48,8 +48,8 @@ export interface FeedItem {
 	author?: string;
 }
 
-/** Plain-language statement of what this is, carried inside the data file itself. */
-export const feedNotice: string = archive.notice;
+/** Plain-language statement of what this is, stripped of internal script paths. */
+export const feedNotice: string = archive.notice.replace(/\s*Written by scripts\/[a-z0-9._-]+\.?$/i, '');
 
 /** Hard ceiling on the archive; older items age out of it. */
 export const feedCap: number = archive.cap;

@@ -104,11 +104,6 @@ export const tour = $state({
 	invite: false
 });
 
-/** The compact breakpoint, read at the moment the tour would start. */
-function isPhone(): boolean {
-	return browser && window.matchMedia('(max-width: 900px)').matches;
-}
-
 export function tourSeen(): boolean {
 	if (!browser) return true;
 	try {
@@ -136,13 +131,14 @@ function markSeen() {
 export function startTour(force = false) {
 	if (!browser) return;
 	if (!force && tourSeen()) return;
+	if (!force && window.location.pathname.startsWith('/feed')) return;
 
 	const live = STEPS.filter((s) => !s.target || document.querySelector(s.target));
 	// A tour of one centred step is not a tour. If the shell has not mounted,
 	// leave the flag alone so the next arrival gets a real one.
 	if (live.length < 4) return;
 
-	if (!force && isPhone()) {
+	if (!force) {
 		tour.invite = true;
 		return;
 	}

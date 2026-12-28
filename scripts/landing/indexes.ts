@@ -221,11 +221,13 @@ function renderCard(study: Json, locale: Locale, assetExists: (path: string) => 
 	};
 
 	const cover = own(COVER, slug);
+	const status = typeof study.status === 'string' ? study.status : 'unknown';
 	const img =
 		cover !== undefined && assetExists(cover)
 			? `\n\t\t\t<img class="plate" src="${esc(cover)}" alt="" decoding="sync">`
-			: '';
-	const status = typeof study.status === 'string' ? study.status : 'unknown';
+			: DESIGN_STATUSES.has(status)
+				? `\n\t\t\t<div class="plate plate--schematic" aria-hidden="true"><svg viewBox="0 0 320 180" width="320" height="180" focusable="false"><rect width="320" height="180" fill="#090909"/><g stroke="rgba(255,255,255,0.16)" stroke-width="1"><line x1="28" y1="36" x2="292" y2="36"/><line x1="28" y1="72" x2="292" y2="72"/><line x1="28" y1="108" x2="292" y2="108"/><line x1="28" y1="144" x2="292" y2="144"/><line x1="116" y1="24" x2="116" y2="156"/><line x1="204" y1="24" x2="204" y2="156"/></g><g stroke="rgba(255,255,255,0.48)" stroke-width="1.2" fill="none" stroke-dasharray="4 4"><rect x="44" y="48" width="56" height="48"/><rect x="132" y="48" width="56" height="84"/><rect x="220" y="84" width="56" height="48"/></g><circle cx="72" cy="72" r="3" fill="#e0b254"/><circle cx="160" cy="90" r="3" fill="#e0b254"/><circle cx="248" cy="108" r="3" fill="#e0b254"/></svg></div>`
+				: '';
 
 	return [
 		`\t\t<li class="card index-card" data-status="${esc(status)}">`,
