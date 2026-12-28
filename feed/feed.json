@@ -3,6 +3,516 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:669ec4dc4ed5efe4",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Animaux du Belvédère | Mise au point de la municipalité de Tunis",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/animaux-du-belvedere-mise-au-point-de-la-municipalite-de-tunis/",
+      "published": "2026-12-28T18:56:04Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:33c06c278783703c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les ressources du Fonds de promotion de l’huile d’olive conditionnée dépassent 193 MDT",
+      "link": "https://africanmanager.com/les-ressources-du-fonds-de-promotion-de-lhuile-dolive-conditionnee-depassent-193-mdt/",
+      "published": "2026-12-28T17:40:38Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:02bae2e151ec90d0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "les hydrocarbures et l’énergie absorbent près de 62 % des dépenses de compensation en 2025",
+      "link": "https://africanmanager.com/les-hydrocarbures-et-lenergie-absorbent-pres-de-62-des-depenses-de-compensation-en-2025/",
+      "published": "2026-12-28T17:39:42Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:4da546eb6cd540fe",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "plus de 538 000 visas accordés sur les dépenses publiques",
+      "link": "https://africanmanager.com/plus-de-538-000-visas-accordes-sur-les-depenses-publiques/",
+      "published": "2026-12-28T17:38:31Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:d6ae19d45e46561a",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tozeur : Le ministre de l’Économie inspecte plusieurs projets de développement",
+      "link": "https://africanmanager.com/tozeur-le-ministre-de-leconomie-inspecte-plusieurs-projets-de-developpement/",
+      "published": "2026-12-28T17:36:34Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:06c412910a1aff84",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Banque centrale : Le gouverneur nous ramène au débat « Où est le pétrole ? »… Un discours dangereux qui exige des clarifications",
+      "link": "https://africanmanager.com/banque-centrale-le-gouverneur-nous-ramene-au-debat-ou-est-le-petrole-un-discours-dangereux-qui-exige-des-clarifications/",
+      "published": "2026-12-28T16:22:39Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:4421e87049a0347a",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "une initiative parlementaire pour garantir la pérennité des pensions de retraite à l’horizon 2027",
+      "link": "https://africanmanager.com/une-initiative-parlementaire-pour-garantir-la-perennite-des-pensions-de-retraite-a-lhorizon-2027/",
+      "published": "2026-12-28T14:59:55Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:f7b0009df16f30dc",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Bourse de Tunis : 2026, l’année du record, des blocs et du marché à deux vitesses",
+      "link": "https://africanmanager.com/bourse-de-tunis-2026-lannee-du-record-des-blocs-et-du-marche-a-deux-vitesses/",
+      "published": "2026-12-28T13:59:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:0ffeaa79ee8e82e5",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La STIR ne fait plus d’essence, la Tunisie exporte son naphta",
+      "link": "https://africanmanager.com/la-stir-ne-fait-plus-dessence-la-tunisie-exporte-son-naphta/",
+      "published": "2026-12-28T13:54:04Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6c0f4f9e54239513",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Arrivée de nouveaux équipements pour le complexe pétrochimique de Sonatrach",
+      "link": "https://africanmanager.com/arrivee-de-nouveaux-equipements-pour-le-complexe-petrochimique-de-sonatrach/",
+      "published": "2026-12-28T13:44:30Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:8f128bc5b938a419",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "« Agression lâche » : Cuba accuse les USA de tenter de déclencher « une autre guerre »",
+      "link": "https://africanmanager.com/agression-lache-cuba-accuse-les-usa-de-tenter-de-declencher-une-autre-guerre/",
+      "published": "2026-12-28T13:30:05Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:1ff22e8a2e0ac30b",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Tunisie et le Maroc en orbite pour les exportations d’IA",
+      "link": "https://africanmanager.com/la-tunisie-et-le-maroc-en-orbite-pour-les-exportations-dia/",
+      "published": "2026-12-28T13:00:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:8a4dc105bb3181ab",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Agriculture biologique: Hausse de 20,4 % des exportations",
+      "link": "https://africanmanager.com/agriculture-biologique-hausse-de-204-des-exportations/",
+      "published": "2026-12-28T12:34:58Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:0e6dd057f33d6309",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Le « Chemlali de Tataouine » rehausse la qualité de l’huile d’olive tunisienne",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/le-chemlali-de-tataouine-rehausse-la-qualite-de-lhuile-dolive-tunisienne/",
+      "published": "2026-12-28T12:25:55Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:25f1269590424358",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "728 kg de viandes avariées saisis à l’approche du réveillon",
+      "link": "https://africanmanager.com/728-kg-de-viandes-avariees-saisis-a-lapproche-du-reveillon/",
+      "published": "2026-12-28T12:12:41Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:a5b2e027af9aa467",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Cuba : Washington frappe des cibles militaires à La Havane",
+      "link": "https://africanmanager.com/cuba-washington-frappe-des-cibles-militaires-a-la-havane/",
+      "published": "2026-12-28T11:54:07Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:b9d0089ced692131",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Le déficit du régime de retraite atteindrait 3 milliards de dinars en 2027",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/tunisie-le-deficit-du-regime-de-retraire-atteindrait-3-milliards-de-dinars-en-2027/",
+      "published": "2026-12-28T11:49:59Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:39c88416e6ae43ea",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Un plan national pour prévenir les accidents la nuit du Nouvel An",
+      "link": "https://africanmanager.com/un-plan-national-pour-prevenir-les-accidents-la-nuit-du-nouvel-an/",
+      "published": "2026-12-28T11:22:44Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:f1afd277440916b5",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Un expert appelle à réformer le système de subvention des prix",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/tunisie-un-expert-appelle-a-reformer-le-systeme-de-subvention-des-prix/",
+      "published": "2026-12-28T11:18:14Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:810c6b39d636c5b8",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunisie-Turquie : l’UTICA prépare un sommet agricole africain",
+      "link": "https://africanmanager.com/tunisie-turquie-lutica-prepare-un-sommet-agricole-africain/",
+      "published": "2026-12-28T11:11:34Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:692463b3c60775c6",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tunis défend ses composants industriels face à l’UE à Berlin",
+      "link": "https://africanmanager.com/tunisie-allemagne-tunis-defend-ses-composants-industriels-face-a-lue/",
+      "published": "2026-12-28T10:55:18Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6a7b0ce7c75038ca",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Kaouther Ben Hania parmi les 100 Africains les plus influents en 2026",
+      "link": "https://africanmanager.com/kaouther-ben-hania-parmi-les-100-africains-les-plus-influents-en-2026/",
+      "published": "2026-12-28T10:20:56Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:76d1da38c427c1b0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Maroc: Les importations de blé devraient reculer en 2026-2027",
+      "link": "https://africanmanager.com/maroc-les-importations-de-ble-devraient-reculer-en-2026-2027/",
+      "published": "2026-12-28T10:18:40Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:dba4f2386ed7baf3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Une plénière de deux jour à partir de mardi 29 décembre",
+      "link": "https://africanmanager.com/une-pleniere-de-deux-jour-a-partir-de-mardi-29-decembre/",
+      "published": "2026-12-28T10:16:32Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:bf07cb0478ab495c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Un outsider du papier sanitaire triple la mise à Kasserine",
+      "link": "https://africanmanager.com/un-outsider-du-papier-sanitaire-triple-la-mise-a-kasserine/",
+      "published": "2026-12-28T10:11:13Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6d0b8b353f76d26e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tabarka : Le locataire allemand veut ses murs",
+      "link": "https://africanmanager.com/tabarka-le-locataire-allemand-veut-ses-murs/",
+      "published": "2026-12-28T10:09:33Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:3cc462d4bfc9ca5a",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Jendouba espère & Kasserine attend",
+      "link": "https://africanmanager.com/jendouba-espere-kasserine-attend/",
+      "published": "2026-12-28T10:07:06Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:nawaat:3b56bf1d2c549dcf",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "Political Prisoners in Tunisia: Judicial Harassment Continues",
+      "link": "https://nawaat.org/2026/12/28/political-prisoners-in-tunisia-judicial-harassment-continues/",
+      "published": "2026-12-28T09:54:57Z",
+      "lang": "en",
+      "author": "Najla Ben Salah"
+    },
+    {
+      "id": "feed:african-manager:4431606f053f1f0b",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La robotique éducative débarque à Tataouine",
+      "link": "https://africanmanager.com/la-robotique-educative-debarque-a-tataouine/",
+      "published": "2026-12-28T09:52:20Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:c82972bf93c99e9d",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Sonelgaz lance un appel d’offres pour une nouvelle centrale de 500 MW à Alger",
+      "link": "https://africanmanager.com/sonelgaz-lance-un-appel-doffres-pour-une-nouvelle-centrale-de-500-mw-a-alger/",
+      "published": "2026-12-28T09:38:49Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:a7b27039df23ee77",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Engrais: le GCT passe à la vitesse supérieure",
+      "link": "https://africanmanager.com/engrais-le-gct-passe-a-la-vitesse-superieure/",
+      "published": "2026-12-28T09:22:23Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:3cf80613ab311fba",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "648 000 MDT pour booster les infrastructures à Dhehiba et Bir Lahmar",
+      "link": "https://africanmanager.com/648-000-mdt-pour-booster-les-infrastructures-a-dhehiba-et-bir-lahmar/",
+      "published": "2026-12-28T09:03:46Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:a3541f400066ccf0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Un réseau international de vol de voitures démantelé",
+      "link": "https://africanmanager.com/un-reseau-international-de-vol-de-voitures-demantele/",
+      "published": "2026-12-28T08:29:28Z",
+      "lang": "fr",
+      "author": "Africanmanager"
+    },
+    {
+      "id": "feed:african-manager:c47de3e2257480e9",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Projet de biostimulant liquide innovant à Borj Cedria",
+      "link": "https://africanmanager.com/lancement-dun-projet-de-biostimulant-liquide-innovant-a-borj-cedria/",
+      "published": "2026-12-28T08:09:34Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:4f3e72b39035dde1",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Première thrombolyse réalisée aux urgences de l’hôpital Mohamed Taher Maamouri",
+      "link": "https://africanmanager.com/premiere-thrombolyse-realisee-aux-urgences-de-lhopital-mohamed-taher-maamouri/",
+      "published": "2026-12-28T07:55:10Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:3fdcb964ee84fa26",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Les potins du cardiologue | Le ridicule, cette muse inépuisable",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/les-potins-du-cardiologue-le-ridicule-cette-muse-inepuisable/",
+      "published": "2026-12-28T07:55:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:02b4fca7308e8015",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "2ème Challenge de simulation boursière de la FSEGT",
+      "link": "https://africanmanager.com/lancement-de-la-2e-edition-du-challenge-de-simulation-boursiere-de-la-fsegt/",
+      "published": "2026-12-28T07:52:59Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:e95f15b6ba3a664e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Prise en charge des addictions: Des centres et des consultations spécialisés disponibles dans 18 gouvernorats",
+      "link": "https://africanmanager.com/prise-en-charge-des-addictions-des-centres-et-des-consultations-specialises-disponibles-dans-18-gouvernorats/",
+      "published": "2026-12-28T07:51:53Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:3511b27cb31405e5",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "5 835 ouvriers de chantier affectés et 899 attendent",
+      "link": "https://africanmanager.com/5-835-travailleurs-affectes-899-autres-appeles-a-renouveler-leurs-choix/",
+      "published": "2026-12-28T07:49:32Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:9b1073180ae8aa0e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Ouverture des candidatures pour 250 bourses d’études en Hongrie",
+      "link": "https://africanmanager.com/ouverture-des-candidatures-pour-250-bourses-detudes-en-hongrie/",
+      "published": "2026-12-28T07:48:05Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:82575f195c0b757e",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "« Ray » remporte le Grand Prix du ministère de l’Agriculture doté de 76500 DT",
+      "link": "https://africanmanager.com/ray-remporte-le-grand-prix-du-ministere-de-lagriculture-dote-de-76500-dt/",
+      "published": "2026-12-28T07:47:50Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:d3c13174c4c59232",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "100 exposants participent à la Foire commerciale de Bizerte",
+      "link": "https://africanmanager.com/100-exposants-participent-a-la-foire-commerciale-de-bizerte/",
+      "published": "2026-12-28T07:44:33Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:7aaad8a2faf5a11c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Clôture de la onzième édition du Festival de l’huile d’olive de Teboursouk",
+      "link": "https://africanmanager.com/cloture-de-la-onzieme-edition-du-festival-de-lhuile-dolive-de-teboursouk/",
+      "published": "2026-12-28T07:42:49Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:27dd0d6766d68efb",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’UGTT clôture son séminaire sur les changements climatiques et la transition juste",
+      "link": "https://africanmanager.com/lugtt-cloture-son-seminaire-sur-les-changements-climatiques-et-la-transition-juste/",
+      "published": "2026-12-28T07:42:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:9535038f828f5667",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Libye : Un accord pour unifier les institutions est « à portée de main », estime Washington",
+      "link": "https://africanmanager.com/libye-un-accord-pour-unifier-les-institutions-est-a-portee-de-main-estime-washington/",
+      "published": "2026-12-28T07:40:14Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:c03d1b8a5f64edf4",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Jalel Henchiri : 60 % de l’endettement des établissements touristiques sont des pénalités de retard",
+      "link": "https://africanmanager.com/jalel-henchiri-60-de-lendettement-des-etablissements-touristiques-sont-des-penalites-de-retard/",
+      "published": "2026-12-28T07:29:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:e4866c231f4b96f2",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La CARICOM propose sa médiation entre Cuba et les États-Unis",
+      "link": "https://africanmanager.com/la-caricom-propose-sa-mediation-entre-cuba-et-les-etats-unis/",
+      "published": "2026-12-28T07:27:17Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:8a59e4832a01bb80",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Trump conteste les affirmations de l’Iran concernant une activité nucléaire « renforcée »",
+      "link": "https://africanmanager.com/trump-conteste-les-affirmations-de-liran-concernant-une-activite-nucleaire-renforcee/",
+      "published": "2026-12-28T07:27:07Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:b14cd3071a6ead93",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’armée de l’air US est entrée en guerre contre l’Iran en sous-effectif et a épuisé ses munitions",
+      "link": "https://africanmanager.com/larmee-de-lair-us-est-entree-en-guerre-contre-liran-en-sous-effectif-et-a-epuise-ses-munitions/",
+      "published": "2026-12-28T07:25:42Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:710abfbdd29fe47c",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Eisenkot promet une répression féroce contre la violence de l’extrême-droite",
+      "link": "https://africanmanager.com/eisenkot-promet-une-repression-feroce-contre-la-violence-de-lextreme-droite/",
+      "published": "2026-12-28T07:24:46Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:07a5b2a1407d3ae0",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’administration Trump souhaite entamer des pourparlers directs avec l’Iran « dans les prochains jours »",
+      "link": "https://africanmanager.com/ladministration-trump-souhaite-entamer-des-pourparlers-directs-avec-liran-dans-les-prochains-jours/",
+      "published": "2026-12-28T07:24:34Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:kapitalis:6f7de56b288b8d6a",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11486,516 +11996,6 @@
       "title": "Sfax : le projet agricole intégré pourrait s’étendre à à Skhira et Ghraïba",
       "link": "https://africanmanager.com/sfax-le-projet-agricole-integre-pourrait-setendre-a-a-skhira-et-ghraiba/",
       "published": "2026-12-06T08:08:30Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:59a92e29ad76b3bf",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’ambassadeur US à l’Onu nommé porte-parole de la Maison Blanche",
-      "link": "https://africanmanager.com/lambassadeur-us-a-lonu-nomme-porte-parole-de-la-maison-blanche/",
-      "published": "2026-12-06T08:01:03Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:86b4b60355084ae1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Ukraine : Au moins huit morts dans des frappes russes",
-      "link": "https://africanmanager.com/ukraine-au-moins-huit-morts-dans-des-frappes-russes/",
-      "published": "2026-12-06T07:59:09Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1665d241178be7c9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Un pilote américain de F-16 secouru après un crash près de l’Iran",
-      "link": "https://africanmanager.com/un-pilote-americain-de-f-16-secouru-apres-un-crash-pres-de-liran/",
-      "published": "2026-12-06T07:58:49Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b3c1c4f5f7d4767f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Plus de 60 blessés lors des manifestations qui secouent le Liban suite à l’affaire de Hezbollah",
-      "link": "https://africanmanager.com/plus-de-60-blesses-lors-des-manifestations-qui-secouent-le-liban-suite-a-laffaire-de-hezbollah/",
-      "published": "2026-12-06T07:56:54Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1b93537bad49ac9e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Iran prêt à engager des négociations diplomatiques si les USA acceptent ses demandes",
-      "link": "https://africanmanager.com/liran-pret-a-engager-des-negociations-diplomatiques-si-les-usa-acceptent-ses-demandes/",
-      "published": "2026-12-06T07:56:35Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d94b630d2717abf7",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Eisenkot devrait annoncer ce dimanche la formation de son gouvernement, avec ou sans l’UTJ",
-      "link": "https://africanmanager.com/eisenkot-devrait-annoncer-ce-dimanche-la-formation-de-son-gouvernement-avec-ou-sans-lutj/",
-      "published": "2026-12-06T07:54:57Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:d17348e89439c159",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Les affaires de stupéfiants passent du simple au triple",
-      "link": "https://africanmanager.com/les-affaires-de-stupefiants-passent-du-simple-au-triple/",
-      "published": "2026-12-06T07:49:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:c3623d65a8e69e8f",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Dix siècles d’histoire de Bizerte",
-      "link": "https://kapitalis.com/tunisie/2026/12/06/dix-siecles-dhistoire-de-bizerte/",
-      "published": "2026-12-06T07:17:41Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:c9d59407a3d1b241",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Le grand bluff de l’étiquetage des IA !",
-      "link": "https://kapitalis.com/tunisie/2026/12/06/le-grand-bluff-de-letiquetage-des-ia/",
-      "published": "2026-12-06T07:00:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:e6f3a705f97245b3",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Le poème du dimanche | ‘‘Lit de rivière’’ de Octavio Paz",
-      "link": "https://kapitalis.com/tunisie/2026/12/06/le-poeme-du-dimanche-lit-de-riviere-de-octavio-paz/",
-      "published": "2026-12-06T06:30:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:9ad9cfc3fb511a2d",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "JCC | Les films sélectionnés dans la section Carthage en héritage",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/jcc-les-films-selectionnes-dans-la-section-carthage-en-heritage/",
-      "published": "2026-12-05T21:50:20Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:c150ed4c1689ed53",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Kteb Tounsi | Rencontre-débat avec Chema Ben Chaabane",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/kteb-tounsi-rencontre-debat-avec-chema-ben-chaabane/",
-      "published": "2026-12-05T21:31:27Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:58488d7c11d2999c",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Trafic de drogue en famille | Deux frères arrêtés à Jendouba",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/trafic-de-drogue-en-famille-deux-freres-arretes-a-jendouba/",
-      "published": "2026-12-05T21:04:01Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:600154dd2c996cf2",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "La Professeure Afef Ben Halima élue à la tête de la STCCCV",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/la-professeure-afef-ben-halima-elue-a-la-tete-de-la-stcccv/",
-      "published": "2026-12-05T20:37:54Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:african-manager:263666891253ef94",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Jalel Tebib : « La Tunisie vise 4,8 milliards de dinars d’investissements étrangers en 2027 »",
-      "link": "https://africanmanager.com/jalel-tebib-la-tunisie-vise-48-milliards-de-dinars-dinvestissements-etrangers-en-2027/",
-      "published": "2026-12-05T20:24:25Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:7fd3b6919b59fb8e",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Arts martiaux | La Tunisie et le Maroc signent un mémorandum d’entente pour développer le kendo",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/arts-martiaux-la-tunisie-et-le-maroc-signent-un-memorandum-dentente-pour-developper-le-kendo/",
-      "published": "2026-12-05T18:57:19Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:african-manager:0025a432228b1c89",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le MF sonne la mobilisation générale pour le retour des TRE",
-      "link": "https://africanmanager.com/mobilisation-des-moyens-necessaires-pour-faciliter-le-retour-des-tunisiens-residant-a-letranger-et-les-encourager-a-investir-en-tunisie/",
-      "published": "2026-12-05T18:38:52Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:70139e4dd466d790",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le Club africain se relance face aux Young Africans",
-      "link": "https://africanmanager.com/le-club-africain-se-relance-face-aux-young-africans/",
-      "published": "2026-12-05T18:33:37Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:nawaat:84136201cefff380",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "في ذكرى اغتيال حشاد، الاتحاد يندّد بالقمع والتهميش",
-      "link": "https://nawaat.org/2026/12/05/%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%ad%d8%b4%d8%a7%d8%af%d8%8c-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%8a%d9%86%d8%af%d9%91%d8%af-%d8%a8%d8%a7%d9%84/",
-      "published": "2026-12-05T18:10:52Z",
-      "lang": "ar",
-      "author": "Najla Ben Salah"
-    },
-    {
-      "id": "feed:kapitalis:6215133e8bb96bc6",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunisie-Japon | Hommage aux volontaires de la JICA",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/tunisie-japon-hommage-aux-volontaires-de-la-jica/",
-      "published": "2026-12-05T17:16:48Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:af5c1a3478649c13",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Météo | Quel temps pour cette nuit ?",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/meteo-quel-temps-pour-cette-nuit/",
-      "published": "2026-12-05T16:37:07Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:african-manager:e0854179daeaef84",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Au mois de novembre 2026, le taux d’inflation reste inchangé à 5,6%",
-      "link": "https://africanmanager.com/au-mois-de-novembre-2026-le-taux-dinflation-reste-inchange-a-56/",
-      "published": "2026-12-05T14:39:06Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ce09e6a6846242b8",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Taysir Microfinance obtient l’accord de principe pour s’introduire à la Bourse de Tunis",
-      "link": "https://africanmanager.com/taysir-microfinance-obtient-laccord-de-principe-pour-sintroduire-a-la-bourse-de-tunis/",
-      "published": "2026-12-05T12:30:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:dd52654d56bd0653",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Société Ellouhoum: ouverture d’un point de vente directe au consommateur à El Ouardia",
-      "link": "https://africanmanager.com/societe-ellouhoum-ouverture-dun-point-de-vente-directe-au-consommateur-a-el-ouardia/",
-      "published": "2026-12-05T12:04:27Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3fb4e1843e86eb8a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’intelligence artificielle, levier majeur pour mieux valoriser l’huile d’olive tunisienne",
-      "link": "https://africanmanager.com/lintelligence-artificielle-levier-majeur-pour-mieux-valoriser-lhuile-dolive-tunisienne/",
-      "published": "2026-12-05T12:02:45Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:16f57394ea7439ce",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le CNRD entame l’examen et le vote des dispositions du PLF 2027",
-      "link": "https://africanmanager.com/le-cnrd-entame-lexamen-et-le-vote-des-dispositions-du-plf-2027/",
-      "published": "2026-12-05T12:00:14Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7e490f3d2cd2a3c4",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Paiements numériques : Visa réaffirme son engagement pour la modernisation du marché tunisien",
-      "link": "https://africanmanager.com/paiements-numeriques-visa-reaffirme-son-engagement-pour-la-modernisation-du-marche-tunisien/",
-      "published": "2026-12-05T11:59:14Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0deac01f8329c447",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Une mission économique tunisienne à Nairobi du 24 au 29 janvier 2027",
-      "link": "https://africanmanager.com/une-mission-economique-tunisienne-a-nairobi-du-24-au-29-janvier-2027/",
-      "published": "2026-12-05T11:44:05Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:23e5fa445122d3e6",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Journées du patrimoine tunisien noir",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/journees-du-patrimoine-tunisien-noir/",
-      "published": "2026-12-05T11:31:45Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:c40a6f44d0f6b4fd",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "‘‘Lire et écrire en Tunisie’’ | Une histoire de l’écrit qui oublie la parole",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/lire-et-ecrire-en-tunisie-une-histoire-de-lecrit-qui-oublie-la-parole/",
-      "published": "2026-12-05T10:14:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:ca65a73679541f94",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Décès du Pr Ridha Bel Haj Hamida, l’un des pionniers de la chirurgie tunisienne",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/deces-du-pr-ridha-bel-haj-hamida-lun-des-pionniers-de-la-chirurgie-tunisienne/",
-      "published": "2026-12-05T09:33:37Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:ff6df67643c70a5c",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunisie | Initiative du Pnud pour faciliter l’accès des citoyens à la justice",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/tunisie-initiative-du-pnud-pour-faciliter-lacces-des-citoyens-a-la-justice/",
-      "published": "2026-12-05T08:19:15Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:inkyfada:937b0354c532dc78",
-      "outlet": "Inkyfada",
-      "outletId": "inkyfada",
-      "title": "Loi de finances 2027 : les chiffres du budget face aux promesses présidentielles",
-      "link": "https://inkyfada.com/fr/2026/12/05/loi-de-finances-2027-les-chiffres-du-budget-face-aux-promesses-presidentielles/",
-      "published": "2026-12-05T08:10:55Z",
-      "lang": "fr",
-      "author": "Manel Lassoued"
-    },
-    {
-      "id": "feed:kapitalis:cbe53ce7b0b0a7e4",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Ilyes Bellagha n’est pas un parti, mais il a un programme",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/ilyes-bellagha-nest-pas-un-parti-mais-il-a-un-programme/",
-      "published": "2026-12-05T07:47:17Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:kapitalis:071a1cb809f6e870",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Donner la vie à Gaza, la prouesse des mères palestiniennes",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/donner-la-vie-a-gaza-la-prouesse-des-meres-palestiniennes/",
-      "published": "2026-12-05T07:12:00Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:12eabc7ee6facedb",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La CEA entend renforcer les partenariats économiques avec la Tunisie dans les secteurs prioritaires",
-      "link": "https://africanmanager.com/la-cea-entend-renforcer-les-partenariats-economiques-avec-la-tunisie-dans-les-secteurs-prioritaires/",
-      "published": "2026-12-05T07:00:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:829de04d967ea3d7",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Huile d’olive | Dre Mariem Gharsallaoui nommée ambassadrice de l’Aove World Cup",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/huile-dolive-dre-mariem-gharsallaoui-nommee-ambassadrice-de-laove-world-cup/",
-      "published": "2026-12-05T06:56:50Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:05c0b90d1c7380e3",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le ministre de l’Agriculture appelle à accélérer la réalisation des projets hydrauliques et agricoles dans la région",
-      "link": "https://africanmanager.com/le-ministre-de-lagriculture-appelle-a-accelerer-la-realisation-des-projets-hydrauliques-et-agricoles-dans-la-region/",
-      "published": "2026-12-05T06:53:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f14272f31e7aba5e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Signature d’un accord de coopération entre l’Université Tunis El Manar et l’Université turque d’Üsküdar",
-      "link": "https://africanmanager.com/signature-dun-accord-de-cooperation-entre-luniversite-tunis-el-manar-et-luniversite-turque-duskudar/",
-      "published": "2026-12-05T06:49:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0ed261ae6ca97b7a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Adoption de l’article additionnel n° 83 réduisant à 10 % les droits de douane sur les panneaux solaires",
-      "link": "https://africanmanager.com/adoption-de-larticle-additionnel-n-83-reduisant-a-10-les-droits-de-douane-sur-les-panneaux-solaires/",
-      "published": "2026-12-05T06:46:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7d932984769684f5",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le ministre de l’enseignement supérieur visite 4 établissements de recherche en Afrique du sud",
-      "link": "https://africanmanager.com/le-ministre-de-lenseignement-superieur-visite-4-etablissements-de-recherche-en-afrique-du-sud/",
-      "published": "2026-12-05T06:44:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a31c49d0967ed44d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Transfert à l’Institut Pasteur de Tunis de la technologie de production du vaccin contre la tuberculose",
-      "link": "https://africanmanager.com/transfert-a-linstitut-pasteur-de-tunis-de-la-technologie-de-production-du-vaccin-contre-la-tuberculose/",
-      "published": "2026-12-05T06:42:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:b7b3002777119e42",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le Parlement adopte le projet de loi de finances 2027 dans son intégralité",
-      "link": "https://africanmanager.com/le-parlement-adopte-le-projet-de-loi-de-finances-2027-dans-son-integralite/",
-      "published": "2026-12-05T06:40:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f40f004f90124aac",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Mesures pour renforcer les ressources des caisses sociales",
-      "link": "https://africanmanager.com/mesures-pour-renforcer-les-ressources-des-caisses-sociales/",
-      "published": "2026-12-05T06:37:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:9b2830b34548e0d8",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La version adoptée par l’ARP comporte 100 articles",
-      "link": "https://africanmanager.com/la-version-adoptee-par-larp-comporte-100-articles/",
-      "published": "2026-12-05T06:33:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:82b2cbf17404354a",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Taysir Microfinance prépare son introduction à la Bourse de Tunis",
-      "link": "https://kapitalis.com/tunisie/2026/12/05/taysir-microfinance-prepare-son-introduction-a-la-bourse-de-tunis/",
-      "published": "2026-12-05T06:11:31Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:ad8a6e7a55d9aa1d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Bourse Tunis: Le Tunindex clôture la semaine boursière sur une baisse",
-      "link": "https://africanmanager.com/bourse-tunis-le-tunindex-cloture-la-semaine-boursiere-sur-une-baisse/",
-      "published": "2026-12-04T23:59:12Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:657db1f91e2f3f66",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Mourali inaugure le complexe de jeunesse de Rejiche et s’enquiert de l’état d’avancement de plusieurs projets",
-      "link": "https://africanmanager.com/mourali-inaugure-le-complexe-de-jeunesse-de-rejiche-et-senquiert-de-letat-davancement-de-plusieurs-projets/",
-      "published": "2026-12-04T23:54:46Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:81cc74ad89997553",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’amnistie fiscale, une « spécialité tunisienne » !",
-      "link": "https://africanmanager.com/lamnistie-fiscale-une-specialite-tunisienne/",
-      "published": "2026-12-04T23:33:53Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ffa98d81c41e0ffc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le bitcoin chute sous les 50.000 dollars, une première depuis 2024",
-      "link": "https://africanmanager.com/le-bitcoin-chute-sous-les-50-000-dollars-une-premiere-depuis-2024/",
-      "published": "2026-12-04T23:23:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:086209da362d72e6",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Son ex chef de cabinet exhorte Hegseth à démissionner",
-      "link": "https://africanmanager.com/son-ex-chef-de-cabinet-exhorte-hegseth-a-demissionner/",
-      "published": "2026-12-04T23:22:43Z",
       "lang": "fr",
       "author": "African Manager"
     }
