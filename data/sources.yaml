@@ -83006,3 +83006,1004 @@
   lang: fr
   excerpt: La Société Nationale de Cellulose et de Papier Alfa (SNCPA) de Kasserine a réussi, pour la troisième année consécutive, à produire la totalité de la quantité de papier destinée à l'impression des manuels scolaires pour l'année scolaire 2026-2027, soit 5.446 tonnes, a indiqué sa présidente-directrice générale, Samia Briki. [...] elle avait immédiatement entamé la production et la distribution du papier pour les cahiers scolaires, pour une quantité totale estimée à 5.000 tonnes [...] le ministère de l'Économie et de la Planification œuvre à finaliser les procédures de financement des investissements destinés au renouvellement des équipements de la société, avec l'appui de la Banque islamique de développement.
   note: Background source, read in full on 2026-12-28; dated 27 July 2026. Confirms the 5,446 tonnes produced for school textbooks for 2026-2027 and the 5,000 tonnes planned for notebooks, and that in July 2026 the Economy and Planning Ministry was still finalising equipment-renewal financing with Islamic Development Bank support.
+- id: jort-2026-044-fr
+  title: Journal Officiel de la République Tunisienne, édition française pour information, n° 44 du 30 avril 2026
+  publisher: Imprimerie Officielle de la République Tunisienne (IORT), via PIST
+  date: 2026-04-30
+  url: https://www.pist.tn/jort/2026/2026F/Jo0442026.pdf
+  tier: 1
+  lang: fr
+  excerpt: Décret n° 2026-63 du 30 avril 2026, fixant le programme et les montants de l'augmentation des salaires des agents de l'Etat, des collectivités locales et des établissements publics à caractère administratif pour les années 2026, 2027 et 2028. Décret n° 2026-64 du 30 avril 2026, fixant le programme et les montants de l'augmentation des salaires des agents des entreprises et des établissements publics, régis par des statuts particuliers ou par les conventions collectives d'établissements au titre des années 2026, 2027 et 2028. Décret n° 2026-65 du 30 avril 2026, fixant le programme et les montants de l'augmentation des salaires des magistrats de l'ordre judiciaire, des magistrats du Tribunal administratif et des magistrats de la Cour des comptes au titre des années 2026, 2027 et 2028. Décret n° 2026-66 du 30 avril 2026, fixant le salaire minimum agricole garanti. Décret n° 2026-67 du 30 avril 2026, fixant le salaire minimum interprofessionnel garanti dans les secteurs non
+    agricoles régis par le code du travail. Décret n° 2026-68 du 30 avril 2026, portant augmentation des salaires de base et des indemnités de transport et de présence dans les secteurs non agricoles régis par les dispositions du code du travail et des conventions collectives sectorielles. Décret n° 2026-69 du 30 avril 2026, portant majoration des salaires dans les secteurs non agricoles régis par le code du travail et non couverts par des statuts particuliers d'entreprises publiques, ou par des conventions collectives sectorielles.
+  note: 'Official gazette PDF, 16 pages, downloaded from PIST on 2026-12-29 and read in full with pdftotext. Header: Jeudi 13 dhoulkaâda 1447, 30 avril 2026, 169ème année, N° 44, "TRADUCTION FRANÇAISE POUR INFORMATION"; digital signature 2026.04.30 17:23:29 +01:00. Sommaire p. 831; decrees start at printed pp. 832 (2026-63), 834 (2026-64), 835 (2026-65), 837 (2026-66), 838 (2026-67), 839 (2026-68) and 840 (2026-69). Every decree cites article 15 of loi n° 2025-17 du 12 décembre 2025 (loi de finances 2026). All seven are dated Tunis, 30 avril 2026 and signed by President Kaïs Saïed and Head of Government Sarra Zaafrani Zenzri; decrees 2026-66, 2026-67, 2026-68 and 2026-69 also carry the signature of Social Affairs Minister Issam Lahmer (canonical person id issam-lahmar). The Arabic original edition was not read.'
+- id: jort-index-api-2026-12-29
+  title: JORT Data Lake index (index.jort.tn/api/index)
+  publisher: JORT Data Lake, mirror of iort.tn
+  date: 2026-12-29
+  url: https://index.jort.tn/api/index
+  tier: 3
+  lang: fr
+  excerpt: "generated_at 2026-12-29T14:09:33.892Z; journal-officiel issues for 2026: ar 123, fr 123."
+  note: Consulted 2026-12-29 at 14:09Z (15:09 Tunis). The index reported 123 journal-officiel issues for 2026 in both languages, so issue 124 of 29 December 2026 had not yet been indexed at that time. The earlier query at 14:07Z gave generated_at 2026-12-29T14:07:22.232Z and the same counts (ar 123, fr 123). This is a mirror index, not the gazette itself; absence from the index at that moment does not prove that issue 124 would not be published later the same day.
+- id: am-salaire-2027-2026-12-29
+  title: "1er janvier 2027: Jusqu'à +120 dinars par mois, le détail des hausses de salaires"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/1er-janvier-2027-jusqua-120-dinars-par-mois-le-detail-des-hausses-de-salaires/
+  tier: 3
+  lang: fr
+  excerpt: "Les augmentations de salaires entreront en vigueur à compter du 1er janvier 2027. Elles concernent les agents de la fonction publique, le personnel des entreprises et établissements publics, ainsi que les travailleurs du secteur privé, conformément aux décrets publiés au Journal officiel de la République tunisienne. ... Pour les agents de la fonction publique, et conformément au décret n° 63 de l'année 2026, les augmentations sont réparties par catégories et grades comme suit : 120 dinars pour les catégories A1 et A2 ; 105 dinars pour les catégories A3 et B ; et 90 dinars pour les catégories C et D. ... décret n° 69 de 2026 ... Pour le régime de 48 heures de travail hebdomadaires, les augmentations mensuelles se répartissent comme suit : 48,880 dinars pour le personnel d'exécution, 55 dinars pour le personnel de gestion et 73 dinars pour les cadres."
+  note: "Read in full on 2026-12-29. No JORT issue number or publication date is given. The article is a recap of the 1 January 2027 tranche, not a report of a new decree: it names only decrees 2026-63 and 2026-69, omits decrees 2026-64, 2026-65, 2026-66, 2026-67 and 2026-68, omits the 40-hour regime, gives only the top of the execution range (48.880) and rounds 55.952 to 55 and 73.216 to 73, and attaches the 12-month, 13th-month and production-bonus rule and the 120/105/90 public-enterprise rates without naming decree 2026-64, which contains them."
+- id: am-hausses-jort-2026-04-30
+  title: "Vague de hausses salariales publiée au JORT : Voici tous les détails"
+  publisher: African Manager
+  date: 2026-04-30
+  url: https://africanmanager.com/vague-de-hausses-salariales-publiee-au-jort-voici-tous-les-details/
+  tier: 3
+  lang: fr
+  excerpt: Le Journal Officiel de la République Tunisienne n°44 du 30 avril 2026 publie sept décrets présidentiels portant revalorisation des salaires dans l'ensemble des secteurs de l'économie nationale. Les hausses, étalées sur trois années consécutives, 2026, 2027 et 2028, concernent aussi bien les fonctionnaires de l'État que les salariés du secteur privé, les ouvriers agricoles et les magistrats. ... Ces sept décrets, signés conjointement par le Président de la République Kaïs Saïed et la Cheffe du Gouvernement Sarra Zaâfarani Zanzari, dessinent une revalorisation salariale nationale sur trois ans.
+  note: Read in full on 2026-12-29 (dated 30 April 2026). Gives JORT n° 44 and covers all seven decrees 2026-63 to 2026-69, including the collective- agreement and non-agreement private-sector rules. Calls them seven presidential decrees signed jointly by the President and the Head of Government; the gazette also shows the Social Affairs Minister's signature on decrees 66 to 69.
+- id: lapresse-decrets-remuneration-2026-04-30
+  title: "Hausse des rémunérations dans le public : le détail des nouveaux décrets"
+  publisher: La Presse de Tunisie
+  date: 2026-04-30
+  url: https://lapresse.tn/2026/04/30/hausse-des-remunerations-dans-le-public-le-detail-des-nouveaux-decrets
+  tier: 3
+  lang: fr
+  excerpt: Plusieurs décrets gouvernementaux relatifs à la revalorisation des salaires dans la fonction publique, le secteur public et la magistrature ont été publiés, jeudi 30 avril 2026, au Journal officiel de la République tunisienne. ... Le décret n°63 de 2026 prévoit ... 120 dinars pour les catégories A1 et A2 à partir du 1er janvier 2026, entre 100 et 105 dinars pour les catégories A3 et B, et 90 dinars pour les autres catégories ... Le décret n°64 de 2026 concerne les agents des entreprises et établissements publics ... 120 dinars pour les cadres, 100 à 105 dinars pour les agents de maîtrise et 90 dinars pour les agents d'exécution ... Le décret n°65 de 2026 prévoit ... 120 dinars sur les trois années concernées.
+  note: Read in full on 2026-12-29 (published 30 April 2026). Covers decrees 2026-63, 2026-64 and 2026-65 and states publication on Thursday 30 April 2026; does not cover the private-sector or minimum-wage decrees 2026-66 to 2026-69.
+- id: espacemanager-decrets-salaires-2026-04-30
+  title: "Tunisie: publication des décrets relatifs aux augmentations salariales"
+  publisher: Espace Manager
+  date: 2026-04-30
+  url: https://espacemanager.com/tunisie-publication-des-decrets-relatifs-aux-augmentations-salariales/
+  tier: 4
+  lang: fr
+  excerpt: Plusieurs décrets relatifs à l'augmentation des salaires dans la fonction publique et le secteur public au titre des années 2026, 2027 et 2028 ont été publiés aujourd'hui, jeudi 30 avril 2026, au Journal officiel de la République tunisienne. ... décret n°63 de l'année 2026 ... décret n°64 de l'année 2026 ... décret n°65 de l'année 2026 ...
+  note: Read in full on 2026-12-29. Corroborates the 30 April 2026 publication and the category schedules for decrees 63, 64 and 65; consistent with La Presse.
+- id: businessnews-hausse-salaires-jort-2026-04-30
+  title: La hausse des salaires pour 2026-2028 publiée au Jort
+  publisher: Business News
+  date: 2026-04-30
+  url: https://businessnews.com.tn/2026/04/30/les-augmentations-salariales-actees-les-decrets-publies-au-jort-pour-le-public-et-le-prive/1399406
+  tier: 3
+  lang: fr
+  excerpt: Les augmentations salariales sont désormais actées. Les décrets relatifs à la révision des salaires ont été publiés au Journal officiel de la République tunisienne (Jort), jeudi 30 avril 2026, concrétisant des décisions arrêtées deux jours plus tôt au sommet de l'État. ... Les hausses vont de 90 à 120 dinars selon les grades, avec une entrée en vigueur progressive à partir du 1er janvier de chaque année concernée. ... Un autre arrêté porte sur les secteurs non agricoles régis par le Code du travail et couverts par des conventions collectives sectorielles. Celui-ci fixe une augmentation de 5% des salaires de base ainsi que des indemnités de transport et de présence.
+  note: Read in full on 2026-12-29 (published 30 April 2026 at 18:00, updated 18:54; by Raouf Ben Hédi). Reports the Tuesday 28 April 2026 presidential meeting with the Head of Government and the government announcement before publication. It calls the private-sector instrument an arrêté where the gazette text is decree 2026-68, and gives no decree numbers.
+- id: leconomiste-decrets-jort-2026-04-30
+  title: "Augmentations salariales : les décrets publiés au JORT"
+  publisher: L'Économiste Maghrébin
+  date: 2026-04-30
+  url: https://www.leconomistemaghrebin.com/2026/04/30/augmentations-salariales-les-decrets-publies-au-jort/
+  tier: 3
+  lang: fr
+  excerpt: Les décrets relatifs à l'augmentation des salaires dans les secteurs public et privé ont été publiés par la présidence du gouvernement au Journal officiel de la République tunisienne (JORT). Et ce, ce jeudi 30 avril 2026. Le décret n°68 de 2026, daté du 30 avril 2026, fixe les modalités de l'augmentation des salaires de base ainsi que des indemnités de transport et de présence dans les secteurs non agricoles soumis aux dispositions du Code du travail et liés à des conventions collectives sectorielles. L'article premier de ce décret prévoit une augmentation de 5 % des salaires de base, ainsi que des indemnités de transport et de présence ... au titre des années 2026, 2027 et 2028.
+  note: Read in full on 2026-12-29 (published 30 April 2026 at 18:43, by Hamza Marzouk). Covers decree 2026-68 only, with the correct number and date.
+- id: lapresse-salaires-retraites-2027-2026-12-23
+  title: "Hausse des salaires et des retraites, retour de la contribution sociale à 1 % : combien allez-vous réellement toucher dès janvier 2027 ?"
+  publisher: La Presse de Tunisie
+  date: 2026-12-23
+  url: https://lapresse.tn/2026/12/23/hausse-des-salaires-et-des-retraites-retour-de-la-contribution-sociale-a-1-combien-allez-vous-reellement-toucher-des-janvier-2027
+  tier: 3
+  lang: fr
+  excerpt: À compter du 1er janvier 2027, la deuxième tranche du programme triennal de revalorisation salariale entrera en vigueur, avec des augmentations mensuelles allant de 90 à 120 dinars dans le secteur public, une hausse de 5 % dans plusieurs secteurs privés et un relèvement des salaires minimums garantis. ... Les augmentations salariales s'inscrivent dans le cadre du programme couvrant la période 2026-2028, prévu par l'article 15 de la loi de finances 2026 et dont les modalités d'application ont été fixées par les décrets publiés au Journal officiel de la République tunisienne (JORT) du 30 avril 2026.
+  note: Read in full on 2026-12-29 (published 23 December 2026, by Meriem Khdimallah). Names decrees 2026-63, 2026-64, 2026-65, 2026-68 and 2026-69, gives the 2027 schedules for public and private non-agreement workers and the 2027 SMIG/SMAG values, and explicitly dates the implementing decrees to the JORT of 30 April 2026. Also covers the CSS rate, pension tax allowance and 2027 finance law measures outside this record.
+- id: tunisienumerique-salaires-2027-2026-12-14
+  title: "Salaires, retraites, SMIG et impôts : ce qui change pour les Tunisiens dès janvier 2027."
+  publisher: Tunisie Numérique
+  date: 2026-12-14
+  url: https://www.tunisienumerique.com/tunisie-2027-salaires-retraites-smig-impots-janvier/
+  tier: 4
+  lang: fr
+  excerpt: L'article 15 de la loi de finances 2026 a prévu trois tranches d'augmentation des salaires et des pensions pour les années 2026, 2027 et 2028. Leur calendrier a été précisé par les décrets publiés au JORT n° 44 du 30 avril 2026. Il ne s'agit donc pas d'une nouvelle hausse votée dans le cadre de la loi de finances 2027. ... Pour les secteurs non agricoles qui ne relèvent ni de conventions collectives sectorielles ni des statuts particuliers des entreprises publiques, le décret n° 2026-69 fixe les majorations suivantes pour janvier 2027.
+  note: Read in full on 2026-12-29 (published 14 December 2026 at 08:15Z, by balkis T). Gives the complete 2026-69 table for both 40h and 48h regimes and the SMIG/SMAG values, and states publication in JORT n° 44 of 30 April 2026. Same publisher as the Arabic edition.
+- id: ar-tunisienumerique-salaires-2027-2026-12-14
+  title: "الأجور وجرايات التقاعد والأجر الأدنى والضرائب: ما الذي سيتغيّر بالنسبة إلى التونسيين بداية من جانفي 2027؟"
+  publisher: تونس الرقمية (Tunisie Numérique, Arabic edition)
+  date: 2026-12-14
+  url: https://ar.tunisienumerique.com/%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%B1-%D9%88%D8%AC%D8%B1%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89/
+  tier: 4
+  lang: ar
+  excerpt: نص الفصل 15 من قانون المالية لسنة 2026 على إقرار ثلاثة أقساط من الزيادات في الأجور وجرايات التقاعد بعنوان سنوات 2026 و2027 و2028. وتم تحديد رزنامة تطبيقها بمقتضى الأوامر المنشورة بالرائد الرسمي للجمهورية التونسية عدد 44 بتاريخ 30 أفريل 2026. ... يحدد الأمر عدد 63 لسنة 2026 مبالغ القسط الثاني من الزيادات، الذي يدخل حيز التطبيق بداية من جانفي 2027.
+  note: Read in full on 2026-12-29 (published 14 December 2026 at 09:34Z, by ياسين العطوي). Arabic edition of the same publisher as the French article, not an independent origin. Gives the full 2026-69 table for 40h and 48h and the SMIG/SMAG values, and names JORT 44 of 30 April 2026.
+- id: wmc-augmentations-2027-2026-12-02
+  title: "Tunisie : les augmentations salariales de 2027, mode d'emploi"
+  publisher: Webmanagercenter
+  date: 2026-12-02
+  url: https://webmanagercenter.com/2026/12/02/578488/tunisie-les-augmentations-salariales-de-2027-mode-demploi
+  tier: 3
+  lang: fr
+  excerpt: À partir du 1er janvier 2027, les salariés tunisiens bénéficieront d'une nouvelle tranche de revalorisations salariales. ... Cette revalorisation s'inscrit dans la continuité du programme engagé en 2026, dont les modalités ont été fixées par les décrets publiés au Journal officiel de la République tunisienne (JORT) le 30 avril 2026. ... Selon les déclarations de l'expert-comptable et conseiller fiscal Sofiane Ouerimi, rapportées ce mercredi 2 décembre 2026 à la suite de son intervention sur Mosaïque FM, les modalités de calcul diffèrent selon le secteur d'activité.
+  note: Read in full on 2026-12-29. Also links the pm.gov.tn mirror of the 30 April 2026 JORT PDF. Relays accountant Sofiane Ouerimi on Mosaique FM (2 December 2026); gives 90/105/120 TND in the public sector, 120/105/90 in public enterprises, 5% in covered private sectors applied to 2026-revalued pay, and the 1 January 2028 third tranche. Does not give decree numbers or the non-agreement private-sector amounts.
+- id: steg-communique-bess-2026-12-28
+  title: الشركة التونسية للكهرباء والغاز تمضي عقدين لإنجاز منظومات لتخزين الطّاقة الكهربائيّة بالبطّاريّات بقدرة جمليّة تناهز 214 ميغاواط
+  publisher: Société Tunisienne de l'Électricité et du Gaz (STEG)
+  date: 2026-12-28
+  url: https://www.facebook.com/steg.tunisie/posts/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%AA%D9%85%D8%B6%D9%8A-%D8%B9%D9%82%D8%AF%D9%8A%D9%86-%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A7%D8%AA-%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%B7%D9%91%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D8%B7%D9%91%D8%A7%D8%B1%D9%8A%D9%91%D8%A7%D8%AA/1228874066373210/
+  tier: 2
+  lang: ar
+  excerpt: "أشرف الرّئيس المدير العامّ للشركة التونسية للكهرباء والغاز، السّيّد فيصل طريفة، يوم الاثنين 28 ديسمبر 2026، على موكب إمضاء عقدين لإنجاز منظومات لتخزين الطّاقة الكهربائيّة بالبطّاريّات، وذلك بحضور ممثّلي المجمّع الفائز بالصّفقة، والسّيّد نجيب شطورو، المدير العام المساعد، إلى جانب عدد من الإطارات والمسؤولين المعنيّين من مختلف الهياكل المركزيّة والإدارات المختصّة بالشّركة... وتشمل الصّفقتان إنجاز منظومات بقدرة جمليّة تناهز 214 ميغاواط وسعة تخزين إجماليّة تبلغ 421 ميغاواط ساعة، موزّعة على سبعة مواقع... القسط الشّمالي: يشمل مواقع بن عروس وقَعفور ومَاطر وكشّابطة، بقدرة جمليّة تبلغ 107 ميغاواط وسعة تخزين قدرها 210,6 ميغاواط ساعة. القسط الجنوبي: يشمل مواقع قابس الجنوبيّة ومدنين وميدون، بقدرة جمليّة تبلغ 107 ميغاواط وسعة تخزين قدرها 210,5 ميغاواط ساعة... المبلغ الجملي للعقدين 50,1 مليون دولار أمريكي و34,3 مليون دينار تونسي، بتمويل ذاتي من الشركة التونسية للكهرباء والغاز... وقد أُسند إنجاز المشروع إلى مجمّع شركات تقوده شركة PIRECO، ويضمّ كلاً من Hefei Gotion High-Tech Power Energy
+    وETELEC وSOCOBAT... ومن المنتظر أن يتمّ استكمال المشروع ودخوله حيّز الاستغلال الصّناعي في جويلية 2027."
+  note: Official STEG post on its official Facebook page. Direct fetch of the Facebook URL returned no body; the full Arabic text was read in the verbatim reproduction published by Journalistes Faxien on 28 December 2026 at 23:06. The post dates the ceremony Monday 28 December 2026. Its Arabic text names the deputy CEO Najib Chtourou among those present and spells the sites بن عروس, قَعفور, مَاطر, كشّابطة, قابس الجنوبيّة, مدنين and ميدون. STEG's own website news list at steg.com.tn/fr/news, read on 29 December 2026, still showed its newest item dated 25 December 2026 (the Borj El Amri TG3 communique) and did not list this BESS communique.
+- id: journalistesfaxien-steg-communique-bess-2026-12-28
+  title: الشركة التونسية للكهرباء والغاز تمضي عقدين لإنجاز منظومات لتخزين الطّاقة الكهربائيّة بالبطّاريّات بقدرة جمليّة تناهز 214 ميغاواط
+  publisher: Journalistes Faxien
+  date: 2026-12-28
+  url: https://journalistesfaxien.tn/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%AA%D9%85%D8%B6%D9%8A/
+  tier: 4
+  lang: ar
+  excerpt: أشرف الرّئيس المدير العامّ للشركة التونسية للكهرباء والغاز، السّيّد فيصل طريفة، يوم الاثنين 28 ديسمبر 2026، على موكب إمضاء عقدين لإنجاز منظومات لتخزين الطّاقة الكهربائيّة بالبطّاريّات، وذلك بحضور ممثّلي المجمّع الفائز بالصّفقة، والسّيّد نجيب شطورو، المدير العام المساعد، إلى جانب عدد من الإطارات والمسؤولين المعنيّين من مختلف الهياكل المركزيّة والإدارات المختصّة بالشّركة.
+  note: Page timestamp 28 December 2026, 23:06. Verbatim reproduction of STEG's Arabic communique on the two BESS contracts, read in full on 29 December 2026. Used to read the STEG communique text because direct Facebook fetch returned no body. Carries the full lot breakdown, cost, funding, consortium names and July 2027 commissioning date.
+- id: tap-en-steg-bess-2026-12-28
+  title: STEG signs contracts for battery energy storage systems with combined power capacity of 214 MW
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-28
+  url: https://www.tap.info.tn/en/Portal-Economy/20958436-steg-signs
+  tier: 2
+  lang: en
+  excerpt: STEG signs contracts for battery energy storage systems with combined power capacity of 214 MW.
+  note: 'TAP English search-index entry dated 28/12/2026 23:xx. Direct fetch of tap.info.tn returned a transport error on 29 December 2026. The TAP dispatch was read in the French relays credited to TAP by Nessma TV (28 December 2026, 22:16) and Directinfo (29 December 2026, "Di avec TAP"). TAP Arabic search index also carries the dispatch: "تونس 28 ديسمبر (وات) - أمضت الشركة التونسية للكهرباء والغاز، اليوم الاثنين، عقدين لإنجاز منظومات لتخزين الطاقة الكهربائية بالبطاريات بقدرة...".'
+- id: nessma-tap-steg-bess-2026-12-28
+  title: La STEG signe deux contrats pour des systèmes de stockage d'énergie
+  publisher: Nessma TV (credited to TAP news agency)
+  date: 2026-12-28
+  url: https://www.nessma.tv/fr/nationale/actu/la-steg-signe-deux-contrats-pour-des-systemes-de-stockage-denergie/613748
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de l'électricité et du gaz a signé, ce lundi 28 décembre 2026, deux contrats pour la réalisation de systèmes de stockage d'énergie électrique par batteries. Ce projet s'inscrit dans le cadre du programme élaboré par l'entreprise pour installer ces systèmes, d'une capacité globale de 300 mégawatts et d'une capacité de stockage atteignant 600 mégawattheures, répartis sur dix sites dans différentes régions du pays, selon un communiqué de la société.
+  note: Published Monday 28 December 2026 at 22:16 and credited to TAP, read in full. Gives the two lots, the 107 MW / 210.6 MWh and 107 MW / 210.5 MWh split, the USD 50.1 million plus TND 34.3 million cost, own-funds financing and July 2027 commissioning. Does not name the consortium companies or the PDG in the body.
+- id: tunisienumerique-steg-bess-2026-12-28
+  title: "Énergie : la STEG signe deux contrats pour la réalisation de centrales de stockage par batteries"
+  publisher: Tunisie Numerique
+  date: 2026-12-28
+  url: https://www.tunisienumerique.com/energie-la-steg-signe-deux-contrats-pour-la-realisation-de-centrales-de-stockage-par-batteries/
+  tier: 4
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) a signé, ce lundi 28 décembre 2026, deux contrats portant sur la réalisation de systèmes de stockage de l’énergie électrique par batteries.
+  note: Byline date 29 December 2026; JSON-LD datePublished 2026-12-28T23:08:28Z (00:08 Tunis on 29 December). Read in full on 29 December 2026. Attributes the account to a STEG communique; reproduces the 300 MW / 600 MWh ten-site programme, the two lots, the cost, own-funds financing, July 2027 commissioning and the PDG's remarks on deadlines, quality, safety and cybersecurity. Gives no partner names and no deputy CEO.
+- id: lapresse-steg-bess-2026-12-29
+  title: "Stockage de l'électricité : la STEG engage un projet de 214 MW sur sept sites"
+  publisher: La Presse de Tunisie
+  date: 2026-12-29
+  url: https://www.lapresse.tn/2026/12/29/stockage-de-lelectricite-la-steg-engage-un-projet-de-214-mw-sur-sept-sites/
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) a signé, lundi 28 décembre 2026, deux contrats portant sur la réalisation de systèmes de stockage d’énergie électrique par batteries, d’une puissance totale de 214 mégawatts (MW) et d’une capacité de stockage de 421 mégawattheures (MWh). Entièrement financé sur les fonds propres de la société, cet investissement s’élève à 50,1 millions de dollars et 34,3 millions de dinars.
+  note: Published 29 December 2026, read in full. Attributes the terms to a STEG communique; names the consortium led by PIRECO with Hefei Gotion High-Tech Power Energy, ETELEC and SOCOBAT, the four North sites and three South sites, the 107 MW / 210.6 MWh and 107 MW / 210.5 MWh lots and PDG Faycal Trifa's remarks.
+- id: businessnews-steg-bess-2026-12-28
+  title: "Stockage de l'électricité : 50 millions de dollars investis par la Steg"
+  publisher: Business News
+  date: 2026-12-28
+  url: https://businessnews.com.tn/2026/12/28/stockage-de-lelectricite-50-millions-de-dollars-investis-par-la-steg/1435684/
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (Steg) franchit une nouvelle étape dans le renforcement de ses capacités de stockage énergétique. L’entreprise publique a signé, lundi 28 décembre 2026, deux contrats portant sur la réalisation de systèmes de stockage de l’électricité par batteries, pour une puissance cumulée de près de 214 mégawatts et une capacité de stockage de 421 mégawattheures.
+  note: Published 28 December 2026 at 22:58 Tunis, updated 23:02, by Sarra Hlaoui. Read in full (the page renders the full text despite the subscriber label). Gives the USD 50.1 million plus TND 34.3 million amount, own-funds financing, the two lots and the four consortium members, and says the signing ceremony was chaired by PDG Faycal Trifa.
+- id: tustex-steg-bess-2026-12-29
+  title: "Énergie : la STEG signe deux contrats pour le stockage de l'électricité par batteries, d'une capacité de 421 MWh"
+  publisher: Tustex
+  date: 2026-12-29
+  url: https://www.tustex.com/economie-actualites-economiques/energie-la-steg-signe-deux-contrats-pour-le-stockage-de-l-electricite-par-batteries-d-une-capacite
+  tier: 4
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) a signé, lundi 28 décembre 2026, deux contrats portant sur la réalisation d’installations de stockage de l’énergie électrique par batteries. Ces projets représentent une puissance cumulée d’environ 214 mégawatts (MW) et une capacité totale de stockage de 421 mégawattheures (MWh).
+  note: Published 29 December 2026 at 10:30, read in full. Carries the TAP-style account with the two lots, cost and national programme; no consortium names and no PDG name.
+- id: ilboursa-steg-bess-2026-12-29
+  title: La STEG investit 190 millions de dinars dans le stockage d'électricité par batteries
+  publisher: ilBoursa
+  date: 2026-12-29
+  url: https://www.ilboursa.com/marches/la-steg-investit-190-millions-de-dinars-dans-le-stockage-d-electricite-par-batteries_66602
+  tier: 4
+  lang: fr
+  excerpt: La Société Tunisienne de l'Électricité et du Gaz (STEG) a signé deux contrats d'un montant de 50,1 millions de dollars (environ 155 millions de dinars) et de 34,3 millions de dinars pour installer des systèmes de stockage par batteries dans sept sites du pays.
+  note: Published 29 December 2026 at 11:04, by Jihen Mkehli, read in full. The headline figure of 190 million dinars is the outlet's own conversion of USD 50.1 million (about TND 155 million) plus TND 34.3 million, not a separate official total. Says the contracts were signed Monday 28 December 2026, names PIRECO, Hefei Gotion High-Tech Power Energy, ETELEC and SOCOBAT, and adds context on Trifa's 21 December 2026 warning to the ARP finance and budget committee and the 25 December 2026 Borj El Amri contract.
+- id: leconomistemaghrebin-steg-bess-2026-12-29
+  title: "STEG : 50 millions de dollars pour le stockage électrique par batteries d'ici juillet 2027"
+  publisher: L'Economiste Maghrebin
+  date: 2026-12-29
+  url: https://www.leconomistemaghrebin.com/2026/12/29/steg-50-millions-de-dollars-pour-le-stockage-electrique-par-batteries-dici-juillet-2027/
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) engage un investissement de plus de 50 millions de dollars dans des systèmes de stockage électrique par batteries. Deux contrats ont été signés pour l’installation de dispositifs d’une puissance totale de 214 MW et d’une capacité de stockage de 421 MWh, répartis sur sept sites en Tunisie. Leur mise en service est prévue en juillet 2027.
+  note: Published 29 December 2026 at 09:00, by Dorsaf Selmi, read in full. Says PDG Faycal Trifa chaired the ceremony on Monday 28 December 2026, names the PIRECO-led consortium with Hefei Gotion High-Tech Power Energy, ETELEC and SOCOBAT, and spells the site Kechabta.
+- id: directinfo-steg-bess-2026-12-29
+  title: "STEG : signature de deux contrats pour le stockage électrique par batteries"
+  publisher: Directinfo (Webmanagercenter)
+  date: 2026-12-29
+  url: https://directinfo.webmanagercenter.com/2026/12/29/steg-signature-de-deux-contrats-pour-le-stockage-electrique-par-batteries/
+  tier: 4
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) a signé deux contrats portant sur l’installation de systèmes de stockage d’électricité par batteries, d’une puissance totale de 214 MW et d’une capacité de 421 MWh, répartis sur sept sites à travers le pays.
+  note: Published 29 December 2026, credited "Di avec TAP", read in full. Carries the partner names (PIRECO, Hefei Gotion High-Tech Power Energy, ETELEC, SOCOBAT) and spells the PDG's name Faiçal Trifa. Webmanagercenter's own article of 29 December 2026 (wmc avec TAP) carries the same TAP summary and partner list.
+- id: tuniscope-steg-bess-2026-12-29
+  title: PIRECO avec Huawei à la tête d'un projet stratégique de 214 MW de la STEG
+  publisher: Tuniscope
+  date: 2026-12-29
+  url: https://www.tuniscope.com/article/447805/business/services/pireco-482111
+  tier: 4
+  lang: fr
+  excerpt: La signature des deux contrats s’est déroulée le lundi 28 décembre 2026, sous la présidence de Fayçal Trifa, président-directeur général de la STEG, en présence des représentants du consortium attributaire, de Najib Chtourou, directeur général adjoint, ainsi que de plusieurs cadres et responsables des structures centrales et directions spécialisées de l’entreprise.
+  note: Published 29 December 2026, read in full. The body names the consortium as PIRECO with Hefei Gotion High-Tech Power Energy, ETELEC and SOCOBAT and gives all the contract figures. The headline mentions Huawei, but the body does not mention Huawei at all; recorded in disputes.
+- id: tuniscope-ar-steg-bess-2026-12-29
+  title: الستاغ تتحرّك لتخزين الكهرباء.. مشروع ضخم يدخل الخدمة في جويلية 2027
+  publisher: Tuniscope (Arabic)
+  date: 2026-12-29
+  url: https://www.tuniscope.com/ar/article/447762/arabe/actu-arabe/%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%BA-%D8%AA%D8%AA%D8%AD%D8%B1%D9%83-%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B6%D8%AE%D9%85-%D9%8A%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D9%81%D9%8A-%D8%AC%D9%88%D9%8A%D9%84%D9%8A%D8%A9-2027-393708
+  tier: 4
+  lang: ar
+  excerpt: أمضت الشركة التونسية للكهرباء والغاز (STEG)، يوم الاثنين 28 ديسمبر 2026، عقدين لإنجاز منظومات لتخزين الطاقة الكهربائية بالبطاريات بقدرة جملية تناهز 214 ميغاواط وسعة تخزين إجمالية تبلغ 421 ميغاواط ساعة موزعة على 7 مواقع، ضمن برنامج وطني أوسع يستهدف 300 ميغاواط (600 ميغاواط ساعة) على 10 مواقع.
+  note: Published 29 December 2026, read in full. Confirms the Monday 28 December 2026 date, the 214 MW / 421 MWh totals, the two lots and July 2027 commissioning. Does not name the consortium companies.
+- id: am-steg-bess-2026-12-29
+  title: Signature de deux contrats pour le stockage électrique par batteries
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/signature-de-deux-contrats-pour-le-stockage-electrique-par-batteries/
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de l’électricité et du gaz (STEG) a signé deux contrats portant sur l’installation de systèmes de stockage d’électricité par batteries, d’une puissance totale de 214 MW et d’une capacité de 421 MWh, répartis sur sept sites à travers le pays. D’un coût global de 50,1 millions de dollars et 34,3 millions de dinars, le projet sera financé sur les fonds propres de la STEG. Sa mise en service industrielle est prévue en juillet 2027.
+  note: Seed article, published 29 December 2026, read in full. The body gives no signing date; it names the consortium (PIRECO with Hefei Gotion High-Tech Power Energy, ETELEC and SOCOBAT) and PDG Faiçal Trifa, and does not name the deputy CEO or the ceremony venue.
+- id: tap-ar-olive-joint-session-2026-12-23
+  title: اقرار منحة استثنائية لخزن زيت الزيتون مع اعتمادها ضمن البرنامج الوطني المعد للغرض
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-23
+  url: https://www.tap.info.tn/ar/%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%AA-%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-Portal-Top-News/20945229-%D8%A7%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86%D8%AD%D8%A9
+  tier: 3
+  lang: ar
+  excerpt: تونس 23 ديسمبر 2026 (وات)- تم الاتفاق، في اعقاب جلسة عمل مشتركة جمعت، الأربعاء 23 ديسمبر 2026 وزير الفلاحة والموارد المائية والصيد البحري عزّ الدين بن الشيخ، ووزير التجارة وتنمية الصادرات سمير عبيد، على اقرار منحة استثنائية لخزن زيت الزيتون مع العمل على اعتمادها ضمن البرنامج الوطني المعدّ للغرض.
+  note: TAP dispatch timestamped 23/12/2026 22:31 Tunis, read directly on 2026-12-29. Full text also carries the financing, in-kind aid, domestic-consumption and packaged-export measures and names UTICA president Samir Majoul and banking representatives as participants.
+- id: nessma-ar-olive-measures-2026-12-23
+  title: الإعلان عن إجراءات جديدة لإنقاذ موسم زيت الزيتون
+  publisher: Nessma TV
+  date: 2026-12-23
+  url: https://www.nessma.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D8%B3%D9%85-%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86/612542
+  tier: 3
+  lang: ar
+  excerpt: اتفق وزير الفلاحة والموارد المائية والصيد البحري عزّ الدين بن الشيخ ووزير التجارة وتنمية الصادرات سمير عبيد، خلال جلسة عمل مشتركة انعقدت صباح الأربعاء 23 ديسمبر 2026، على جملة من الإجراءات الرامية إلى دعم موسم زيت الزيتون وتعزيز الإحاطة بصغار الفلاحين وأصحاب المعاصر والمخزّنين والمصدّرين، ومساعدتهم على مجابهة تحديات الموسم.
+  note: Published 2026-12-23 21:29 (page metadata), read in full 2026-12-29. Places the session on the morning of Wednesday 23 December 2026 and lists the six agreed mechanisms.
+- id: assabah-ar-olive-measures-2026-12-23
+  title: آليات جديدة لإنقاذ موسم زيت الزيتون
+  publisher: Assabah News
+  date: 2026-12-23
+  url: https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1130321-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%85%D9%88%D8%B3%D9%85-%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86/
+  tier: 4
+  lang: ar
+  excerpt: انعقدت، صباح اليوم الأربعاء 23 ديسمبر 2026، جلسة عمل مشتركة بين وزير الفلاحة والموارد المائية والصيد البحري عزّ الدين بن الشيخ ووزير التجارة وتنمية الصادرات سمير عبيد... وحضر الجلسة رئيس ديوان وزير الفلاحة هيكل حشلاف ورئيس الاتحاد التونسي للصناعة والتجارة والصناعات التقليدية سمير ماجول إلى جانب ممثلين عن القطاع البنكي...
+  note: Published 2026-12-23 21:51 UTC (22:51 Tunis), read in full 2026-12-29. Adds the agriculture minister's chief of staff Heikel Hachlaf and the ministries represented.
+- id: radioexpress-ar-olive-measures-2026-12-24
+  title: اقرار منحة استثنائية لخزن زيت الزيتون و اعتمادها ضمن البرنامج الوطني المعد للغرض
+  publisher: Radio Express FM
+  date: 2026-12-24
+  url: https://radioexpressfm.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D8%AE%D8%B2%D9%86-%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86/
+  tier: 4
+  lang: ar
+  excerpt: تم الاتفاق، في اعقاب جلسة عمل مشتركة جمعت، الأربعاء 23 ديسمبر 2026 وزير الفلاحة والموارد المائية والصيد البحري عزّ الدين بن الشيخ، ووزير التجارة وتنمية الصادرات سمير عبيد، على اقرار منحة استثنائية لخزن زيت الزيتون...
+  note: Published 2026-12-24 08:45 +01:00 and credited to TAP (وات), read in full 2026-12-29. Carries the TAP dispatch text including the UTICA and banking attendance.
+- id: lapresse-olive-prime-stockage-2026-12-24
+  title: "Huile d’olive tunisienne : une prime au stockage et de nouvelles mesures pour soutenir la filière"
+  publisher: La Presse de Tunisie
+  date: 2026-12-24
+  url: https://www.lapresse.tn/2026/12/24/huile-dolive-tunisienne-une-prime-au-stockage-et-de-nouvelles-mesures-pour-soutenir-la-filiere
+  tier: 3
+  lang: fr
+  excerpt: Lors d’une séance de travail tenue mercredi entre le ministre de l’Agriculture, des Ressources hydrauliques et de la Pêche, Ezzeddine Bechikh, et le ministre du Commerce et du Développement des exportations, Samir Abid, il a été convenu d’accorder une prime spécifique pour encourager le stockage de l’huile d’olive, avec l’engagement de l’inclure dans le programme national prévu à cet effet.
+  note: Published 2026-12-24T07:44Z, read in full 2026-12-29. Lists all measures, names Samir Majoul and bank representatives, and gives no meeting date beyond Wednesday.
+- id: lapresse-olive-phosphate-olive-2026-12-25
+  title: "Phosphate et huile d’olive : De nouvelles impulsions pour les secteurs stratégiques"
+  publisher: La Presse de Tunisie
+  date: 2026-12-25
+  url: https://www.lapresse.tn/2026/12/25/phosphate-et-huile-dolive-de-nouvelles-impulsions-pour-les-secteurs-strategiques/
+  tier: 3
+  lang: fr
+  excerpt: Pour faire face à ces difficultés et traduire ces orientations en mesures concrètes, une séance de travail conjointe a réuni, le mercredi 23 décembre, au lendemain de la réunion présidentielle, le ministre de l’Agriculture... Ezzeddine Ben Cheikh, et le ministre du Commerce... Samir Abid.
+  note: Published 2026-12-25T20:00Z, read in full 2026-12-29. Separates the joint session measures from the ministry's same-day announcement launching the national storage programme and cites the 22 December presidential meeting.
+- id: businessnews-olive-measures-2026-12-24
+  title: "Huile d’olive en Tunisie : nouvelles mesures pour soutenir les producteurs et atteindre 100.000 tonnes d’exportations"
+  publisher: Business News
+  date: 2026-12-24
+  url: https://businessnews.com.tn/2026/12/24/huile-dolive-en-tunisie-nouvelles-mesures-pour-soutenir-les-producteurs-et-atteindre-100-000-tonnes-dexportations/1435149/
+  tier: 3
+  lang: fr
+  excerpt: Une réunion de travail conjointe s’est tenue mercredi 23 décembre 2026 entre le ministre de l’Agriculture, des Ressources hydrauliques et de la Pêche, Ezzeddine Ben Cheikh, et le ministre du Commerce et du Développement des exportations, Samir Abid, consacrée au suivi de la campagne oléicole et aux difficultés rencontrées par les différents acteurs du secteur.
+  note: Published 2026-12-24T07:34Z, read in full 2026-12-29. Adds chief of staff Heikel Hachlaf and the ministries represented.
+- id: managers-olive-measures-2026-12-24
+  title: "Huile d’olive: la Tunisie active plusieurs leviers pour soutenir la filière"
+  publisher: Managers
+  date: 2026-12-24
+  url: https://managers.tn/2026/12/24/huile-dolive-la-tunisie-active-plusieurs-leviers-pour-soutenir-la-filiere/
+  tier: 3
+  lang: fr
+  excerpt: Le stockage, le financement et la commercialisation de l’huile d’olive étaient au cœur d’une réunion entre les ministres de l’Agriculture et du Commerce, mercredi 23 décembre 2026. Selon un communiqué du ministère de l’Agriculture, plusieurs mesures ont été examinées...
+  note: Published 2026-12-24T08:28Z, read in full 2026-12-29. Attributes the account to a Ministry of Agriculture communique.
+- id: mosaique-olive-prime-stockage-2026-12-24
+  title: "Huile d’olive : une prime pour encourager le stockage"
+  publisher: Mosaique FM
+  date: 2026-12-24
+  url: https://www.mosaiquefm.net/fr/national-tunisie/1541431/huile-d-olive-une-prime-pour-encourager-le-stockage
+  tier: 3
+  lang: fr
+  excerpt: Une prime spécifique sera accordée pour encourager le stockage de l’huile d’olive et sera intégrée au programme national prévu à cet effet. La décision a été prise mercredi lors d’une réunion de travail entre le ministre de l’Agriculture... Ezzeddine Bechikh, et le ministre du Commerce... Samir Abid.
+  note: Published 2026-12-24 13:15 Tunis (page startPublish), read 2026-12-29. Lists the same measures and attendees.
+- id: webdo-olive-measures-2026-12-24
+  title: Pour sauver la saison oléicole, la Tunisie veut doubler sa consommation locale
+  publisher: Webdo
+  date: 2026-12-24
+  url: https://www.webdo.tn/fr/actualite/national/pour-sauver-la-saison-oleicole-la-tunisie-veut-doubler-sa-consommation-locale/410129/
+  tier: 3
+  lang: fr
+  excerpt: Réunis mercredi 23 décembre 2026, les ministres de l’Agriculture, Ezzeddine Ben Cheikh, et du Commerce, Samir Abid, ont examiné les difficultés rencontrées par les différents acteurs de la filière... La réunion s’est tenue en présence du président de l’UTICA, Samir Majoul, ainsi que de représentants du secteur bancaire et des structures concernées.
+  note: Published 2026-12-24T06:11Z, read in full 2026-12-29.
+- id: letemps-olive-prime-stockage-2026-12-24
+  title: "Huile d’olive : une prime spécifique pour le stockage"
+  publisher: Le Temps News
+  date: 2026-12-24
+  url: https://letemps.news/2026/12/24/huile-dolive-une-prime-specifique-pour-le-stockage/
+  tier: 3
+  lang: fr
+  excerpt: Lors d’une séance de travail tenue mercredi entre le ministre de l’Agriculture... Ezzeddine Bechikh, et le ministre du Commerce... Samir Abid, il a été convenu d’accorder une prime spécifique pour encourager le stockage de l’huile d’olive... (D’après TAP)
+  note: Published 2026-12-24T06:49Z, read in full 2026-12-29. Explicitly credits TAP.
+- id: kapitalis-olive-filiere-mesures-2026-12-29
+  title: La Tunisie annonce des mesures pour sauver la filière oléicole
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/la-tunisie-annonce-des-mesures-pour-sauver-la-filiere-oleicole/
+  tier: 3
+  lang: fr
+  excerpt: La filière oléicole tunisienne est confrontée à une forte baisse des prix à la production... Ces prix, qui se situaient entre 11 et 14 dinars le litre dans les pressoirs, sont descendus sous la barre symbolique des 10 dinars le litre à fin décembre 2026... Ces mesures ont été arrêtées lors d’une réunion entre le ministre de l’Agriculture... Ezzeddine Ben Cheikh, et le ministre du Commerce... Samir Abid, en présence du président de l’Utica... Samir Majoul, ainsi que de représentants du secteur bancaire.
+  note: Seed article. Published 2026-12-29T08:44Z (modified 08:50Z), read in full. Cites TAP and gives no meeting date. Adds the 11-14 to below 10 DT/L price range, the 65,000 tonnes 2025-2026 baseline, the 100,000 tonnes by 2030 target and the 250,000 to about 80,000 tonnes ONH capacity figures.
+- id: ansa-olive-misure-2026-12-28
+  title: Nuove misure per salvare l'olio d'oliva in Tunisia dopo calo prezzi
+  publisher: ANSAmed (ANSA)
+  date: 2026-12-28
+  url: https://www.ansa.it/ansamed/it/notizie/rubriche/economia/2026/12/28/nuove-misure-per-salvare-lolio-doliva-in-tunisia-dopo-calo-prezzi_29ad6958-95d4-4e50-b01a-1f8c02c7abe5.html
+  tier: 3
+  lang: it
+  excerpt: La Tunisia ha annunciato nuove misure a sostegno della filiera dell'olio d'oliva... Le misure sono state concordate nel corso di una riunione tra il ministro dell'Agricoltura... Ezzeddine Ben Cheikh, e quello del Commercio... Samir Abid, alla presenza del presidente... Utica, Samir Majoul, e di rappresentanti del settore bancario. Lo riferiscono l'agenzia di stampa tunisina Tap...
+  note: Published 2026-12-28 16:08 CET (modified 16:14), read in full 2026-12-29. Relays TAP; adds 100,000 tonnes by 2030, 10 DT/kg, 60,000 tonnes over three months, and says the storage aid amount and timetable had not been announced.
+- id: oliveoiltimes-olive-support-2026-12-29
+  title: Tunisia Announces Olive Oil Support Measures After Producer Prices Fall
+  publisher: Olive Oil Times
+  date: 2026-12-29
+  url: https://www.oliveoiltimes.com/business/tunisia-announces-olive-oil-support-measures-after-producer-prices-fall/146865
+  tier: 4
+  lang: en
+  excerpt: Tunisia has announced support for its olive oil sector after falling producer prices and high production costs prompted many farmers to forgo harvesting, the ANSA news agency reported on December 28... The amount of the extraordinary storage subsidy and the timetable for implementing the new measures have not been announced.
+  note: Published 2026-12-29T11:32Z, read in full 2026-12-29. English relay of ANSA, not an independent witness.
+- id: wmc-olive-stockage-prix-2026-12-23
+  title: "Crise oléicole : le stockage soutenu par l’État permettra-t-il de stabiliser les prix ?"
+  publisher: Webmanagercenter (WMC)
+  date: 2026-12-23
+  url: https://www.webmanagercenter.com/2026/12/23/579925/crise-oleicole-le-stockage-soutenu-par-letat-permettra-t-il-de-stabiliser-les-prix/
+  tier: 3
+  lang: fr
+  excerpt: Le conseil ministériel du 23 octobre avait prévu la possibilité d’entreposer jusqu’à 60 000 tonnes chez les opérateurs de la filière durant trois mois... Le directeur général de l’ONH avait indiqué début décembre que l’Office disposait d’une capacité de 100 000 tonnes, contre une capacité nationale estimée à 500 000 tonnes...
+  note: Published 2026-12-23T19:03Z, read in full 2026-12-29. Context on the same-day storage programme launch and the October parameters; gives a different ONH capacity figure (100,000 t) from Kapitalis (about 80,000 t).
+- id: pm-gov-saied-olive-approche-2026-12-23
+  title: Le président Saïed réclame une approche intégrée pour sauver la saison oléicole
+  publisher: Portail de la Présidence du Gouvernement, Tunisie
+  date: 2026-12-23
+  url: https://www.pm.gov.tn/fr/article/le-president-saied-reclame-une-approche-integree-pour-sauver-la-saison-oleicole
+  tier: 2
+  lang: fr
+  excerpt: Le président de la République, Kais Saïed, l'a réclamé mardi, 22 décembre, lors d'une réunion avec la cheffe du gouvernement, Sarra Zaâfrani Zenzri, le ministre de l'Equipement et de l'Habitat... Salah Zouari, et le gouverneur de la Banque centrale de Tunisie (BCT), Fathi Zouhair Nouri... Les mesures prises jusque-là ne suffisent pas.
+  note: Published 2026-12-23 on the government portal, read in full 2026-12-29. Records the 22 December presidential meeting that preceded the 23 December session; does not itself mention the 23 December working session.
+- id: africanmanager-gate-of-africa-2026-12-29
+  title: "« Gate of Africa » : la Tunisie ouvre sa porte terrestre vers 5 marchés africains !"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/gate-of-africa-la-tunisie-ouvre-sa-porte-terrestre-vers-5-marches-africains/
+  tier: 3
+  lang: fr
+  excerpt: Dans le cadre du suivi de la mise en œuvre du projet visant à créer un corridor commercial terrestre baptisé « Gate of Africa » reliant la Tunisie et la Libye au Tchad, au Niger, au Mali, au Burkina Faso et à la République centrafricaine via le poste-frontière de Ras Jedir, une réunion de coordination s'est tenue, le lundi 28 décembre 2026 au soir, au siège du ministère du Commerce et du Développement des exportations, afin d'examiner les différentes étapes de l'avancement du projet.
+  note: Read in full on 29 December 2026. Single outlet located; the text reads as a relay of a Ministry of Commerce and Export Development communique, which was not itself retrieved. No TAP dispatch, ministry website item or second outlet carrying the meeting was found. No decision, agreement, funding, timeline or next meeting is stated.
+- id: tap-tunisia-algeria-water-commission-2026-12-28
+  title: "Tunisie-Algérie : Vers un mécanisme commun d'alerte précoce dans le domaine de l'eau"
+  publisher: Tunis Afrique Presse (TAP)
+  date: 2026-12-28
+  url: https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20958427-tunisie-alg%C3%A9rie
+  tier: 2
+  lang: fr
+  excerpt: Tunis, 28 déc. (TAP)- La 18e session de la commission technique mixte tuniso-algérienne dans le domaine des ressources en eau a examiné plusieurs...
+  note: Title, timestamp 28/12/2026 23:21 (TUNIS/Tunisie) and opening sentence read from the TAP index entry returned by search on 29 December 2026; the TAP page body could not be loaded directly from this host (transport error). The TAP English edition entry, "Tunisia and Algeria agree to strengthen cooperation on water resources management", is timestamped 28/12/2026 22:54, TUNIS/Tunisia. The full French text appears verbatim at La Presse de Tunisie, Webmanagercenter (WMC avec TAP) and African Manager on 29 December 2026.
+- id: africanmanager-tunisia-algeria-water-commission-2026-12-29
+  title: "Tunisie-Algérie : Vers un mécanisme commun d'alerte précoce dans le domaine de l'eau"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/tunisie-algerie-vers-un-mecanisme-commun-dalerte-precoce-dans-le-domaine-de-leau/
+  tier: 3
+  lang: fr
+  excerpt: Réunie les 23 et 24 décembre à Tunis, la commission a également abordé le renforcement des échanges de données et d'expertises en matière de gestion des barrages, d'exploitation des ouvrages hydrauliques, de protection des bassins communs et de réutilisation des eaux usées traitées, selon un communiqué.
+  note: Read in full on 29 December 2026. Seed article, dated 29 December 2026, by African Manager. Carries the same text as the TAP dispatch without agency credit; attributes the account to "un communiqué" without naming the ministry. Gives no participant names, figures, signature or timetable.
+- id: lapresse-tunisia-algeria-water-commission-2026-12-29
+  title: "Sécurité hydrique : la Tunisie et l'Algérie envisagent un mécanisme commun d'alerte précoce"
+  publisher: La Presse de Tunisie
+  date: 2026-12-29
+  url: https://www.lapresse.tn/2026/12/29/securite-hydrique-la-tunisie-et-lalgerie-envisagent-un-mecanisme-commun-dalerte-precoce/
+  tier: 3
+  lang: fr
+  excerpt: La 18e session de la commission technique mixte tuniso-algérienne dans le domaine des ressources en eau a examiné plusieurs pistes de coopération, notamment la mise en place d'un mécanisme commun d'alerte précoce concernant les eaux de surface des bassins versants partagés.
+  note: Published 29 December 2026 at 07:58 UTC (08:58 Tunis) per the page's WordPress metadata; read in full. Same text as the TAP/African Manager dispatch, no agency credit, attributes the account to "un communiqué".
+- id: webmanagercenter-tap-tunisia-algeria-water-commission-2026-12-29
+  title: "Sécurité hydrique : la Tunisie et l'Algérie renforcent leur coopération sur les eaux partagées"
+  publisher: Webmanagercenter (WMC avec TAP)
+  date: 2026-12-29
+  url: https://www.webmanagercenter.com/2026/12/29/580147/securite-hydrique-la-tunisie-et-lalgerie-renforcent-leur-cooperation-sur-les-eaux-partagees/
+  tier: 3
+  lang: fr
+  excerpt: Les travaux ont aussi porté sur l'évaluation des recommandations de la précédente session et l'examen d'un projet d'accord-cadre de coopération sur les ressources en eaux de surface entre les deux pays.
+  note: Read in full on 29 December 2026; byline "WMC avec TAP". Carries the same TAP text and explicitly credits TAP; attributes the account to "un communiqué".
+- id: businessnews-tunisia-algeria-water-commission-2026-12-28
+  title: "Tunisie-Algérie : vers une gestion commune des eaux de surface"
+  publisher: Business News
+  date: 2026-12-28
+  url: https://businessnews.com.tn/2026/12/28/tunisie-algerie-vers-une-gestion-commune-des-eaux-de-surface/1435669/
+  tier: 3
+  lang: fr
+  excerpt: Le projet a été examiné lors de la 18e session de la commission technique mixte tuniso-algérienne dans le domaine des ressources en eau, réunie à Tunis les 23 et 24 décembre 2026, selon un communiqué publié par le ministère tunisien de l'Agriculture, des Ressources hydrauliques et de la Pêche.
+  note: Published 28 December 2026 at 20:27 Tunis, by Sarra Hlaoui; read in full on 29 December 2026. Explicitly attributes the account to a communiqué published by the Tunisian Ministry of Agriculture, Water Resources and Fisheries. Adds the management of irrigated perimeters and the sharing of infrastructure data; no participant names, figures or signature date.
+- id: nessma-fr-tunisia-algeria-water-commission-2026-12-28
+  title: "Tunisie et Algérie : projet d'accord sur les ressources en eau"
+  publisher: Nessma TV
+  date: 2026-12-28
+  url: https://www.nessma.tv/fr/nationale/actu/la-tunisie-et-lalgerie-examinent-un-projet-daccord-cadre-sur-leau/613690
+  tier: 3
+  lang: fr
+  excerpt: La commission technique mixte tuniso-algérienne des ressources en eau a examiné, lors des travaux de sa 18e session tenue à Tunis les 23 et 24 décembre, le projet d'accord-cadre de coopération dans le domaine des ressources en eau de surface entre les deux pays.
+  note: Page byline "Lundi 28 Décembre 2026 - 18:31" and meta article:published_time 2026-12-28T18:31+00:00; JSON-LD datePublished shows 2026-12-29T14:16:14+00:00, likely a page update. Read in full on 29 December 2026. Arabic edition (article 613680) and English edition (article 613692) carry the same three bullet points on the session.
+- id: webdo-tunisia-algeria-water-commission-2026-12-29
+  title: "Tunisie-Algérie : Vers un mécanisme commun d'alerte précoce sur les ressources en eau"
+  publisher: Webdo
+  date: 2026-12-29
+  url: https://www.webdo.tn/fr/actualite/national/tunisie-algerie-vers-un-mecanisme-commun-dalerte-precoce-sur-les-ressources-en-eau/410352
+  tier: 3
+  lang: fr
+  excerpt: Cette proposition figure parmi les principales recommandations de la 18e session de la commission technique mixte tuniso-algérienne dans le domaine des ressources en eau, organisée les 23 et 24 décembre 2026 à Tunis, selon un communiqué du ministère de l'Agriculture, des Ressources hydrauliques et de la Pêche maritime publié lundi 28 décembre.
+  note: Published 29 December 2026 at 05:48 UTC (06:48 Tunis); read in full. Names the ministry as Agriculture, Water Resources and Maritime Fisheries and dates its communiqué to Monday 28 December 2026. Frames the early-warning mechanism as among the "principales recommandations" of the session, a looser wording than the communiqué text relayed by TAP and Kapitalis; no disagreement on substance.
+- id: kapitalis-anbaa-tunisia-algeria-water-commission-2026-12-28
+  title: نتائج الدورة 18 للجنة الفنية المشتركة التونسية الجزائرية حول الموارد المائية
+  publisher: Kapitalis (Anbaa Tounes)
+  date: 2026-12-28
+  url: https://kapitalis.com/anbaa-tounes/2026/12/28/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-18-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D8%A7%D9%84
+  tier: 3
+  lang: ar
+  excerpt: احتضنت تونس العاصمة يومي 23 و24 ديسمبر 2026 أشغال الدورة الثامنة عشرة للجنة الفنية المشتركة التونسية الجزائرية في مجال الموارد المائية، وقد خُصّصت أشغال هذه الدورة لتقييم مدى تنفيذ توصيات الدورة السابقة، ومتابعة برامج التعاون المشترك، وتدارس آفاق تطوير الشراكة في مجال التصرف في الموارد المائية.
+  note: Published 28 December 2026 at 17:21 UTC (18:21 Tunis) per page metadata; read in full. Gives the fullest Arabic communiqué wording, including the four axes, the agreement to continue implementing joint recommendations and activate expertise-exchange programmes from 2027, and the neighbourhood framing. No agency credit shown.
+- id: diwanfm-tunisia-algeria-water-commission-2026-12-28
+  title: تونس و الجزائر تناقشان مشروع الاتفاقية الإطارية للتعاون في مجال الموارد المائية السطحية بين البلدين
+  publisher: Diwan FM
+  date: 2026-12-28
+  url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D8%AA%D9%88%D9%86%D8%B3-%D9%88-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D9%86%D8%A7%D9%82%D8%B4%D8%A7%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86
+  tier: 3
+  lang: ar
+  excerpt: ناقشت اللجنة الفنية المشتركة التونسية الجزائرية في مجال الموارد المائية خلال أشغال دورتها الثامنة عشرة المنعقدة بتونس يومي 23 و 24 ديسمبر الجاري مشروع الاتفاقية الإطارية للتعاون في مجال الموارد المائية السطحية بين البلدين
+  note: Published 28 December 2026 at 18:34:45 Tunis per the page metadata; read in full. Radio Diwan FM relay of the communiqué, signed La rédaction, no agency credit. Carries the same four axes and the 2027 expertise-exchange agreement.
+- id: madar-tunisia-algeria-water-commission-2026-12-29
+  title: "Tunisie-Algérie : vers une alerte précoce commune sur les bassins partagés"
+  publisher: Madar (Mauritania)
+  date: 2026-12-29
+  url: https://fr.madar.mr/actualites/maghreb/tunisia-algeria-joint-technical-committee-water-resources-early-warning-shared-basins-surface-water-framework-agreement-20261229
+  tier: 4
+  lang: fr
+  excerpt: La commission a également discuté du projet d'accord-cadre de coopération dans le domaine des eaux de surface entre les deux pays, ainsi que de la coopération technique et des échanges d'expertise dans l'exploitation des ouvrages hydrauliques, la gestion des périmètres irrigués et la réutilisation des eaux usées traitées.
+  note: Published 29 December 2026 at 01:23 UTC; read in full. Attributes the account to the Tunisian Ministry of Agriculture, Water Resources and Fisheries communiqué published Monday 28 December 2026. Adds that the two countries share transboundary basins, notably the Medjerda, which rises in Algeria and feeds several of Tunisia's largest dams, and notes that the communiqué gives no timetable for signature of the framework agreement or entry into force of the early-warning mechanism. Arabic edition at madar.mr.
+- id: algerie360-tunisia-algeria-water-commission-2026-12-29
+  title: "Algérie-Tunisie : accord commun sur les ressources en eau"
+  publisher: Algerie360
+  date: 2026-12-29
+  url: https://www.algerie360.com/algerie-tunisie-ressources-eau-commission-mixte
+  tier: 3
+  lang: fr
+  excerpt: Selon le ministère tunisien de l'Agriculture, des Ressources hydrauliques et de la Pêche, ce dispositif doit renforcer les échanges d'informations et permettre « une intervention efficace en cas de besoin ».
+  note: Published 29 December 2026 at 12:23 UTC; read in full on 29 December 2026. Algerian outlet. The headline says "accord commun" and the body states the framework text is still under discussion ("Ce texte, encore au stade de la discussion") and the early-warning mechanism is a project. No Algerian ministry communiqué cited.
+- id: mediaterranee-tunisia-algeria-water-commission-2026-12-28
+  title: La Tunisie et l'Algérie discutent d'une alerte commune pour leurs rivières
+  publisher: Mediaterranee
+  date: 2026-12-28
+  url: https://www.mediaterranee.com/2812026-la-tunisie-et-lalgerie-discutent-dune-alerte-commune-pour-leurs-rivieres.html
+  tier: 4
+  lang: fr
+  excerpt: Le reste est à l'étude. Un accord-cadre sur les eaux de surface, c'est-à-dire les rivières et les barrages, a été examiné pendant la session. Le compte rendu ne donne ni date de signature, ni budget, ni règle de partage de l'eau.
+  note: Published 28 December 2026 at 21:04 +01:00; read in full. Analysis note stating no signature is announced for now, that the Tunisian Agriculture Ministry published the account, that no equivalent Algerian communiqué was found, and that the account gives no signature date, budget or water-sharing rule. Editorial analysis, not a relay of new official facts.
+- id: am-gafsa-sttp-165md-2026-12-29
+  title: 165 MDT pour restructurer le transport minier
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/165-mdt-dinvestissements-pour-restructurer-la-societe-de-transport-des-produits-miniers/
+  tier: 3
+  lang: fr
+  excerpt: Le programme de sauvetage et de restructuration de la Société tunisienne de transport des produits miniers prévoit des investissements de l’ordre de 165 millions de dinars (MD), destinés à renouveler sa flotte logistique, moderniser ses équipements et améliorer sa gestion, avec pour objectif de rétablir sa rentabilité à l’horizon 2030.
+  note: "Seed article, read in full on 29 December 2026. Page H1 and HTML title: 165 MDT pour restructurer le transport minier; canonical URL and search-index title use the longer wording 165 MDT d’investissements pour restructurer la societe de transport des produits miniers. Byline African Manager; article:published_time 2026-12-29T08:21:49+00:00 (09:21 Tunis). Says the programme was presented on Monday at a meeting chaired by the Gafsa governor and gives 130 MD over three years, 1 million tonnes transported in 2026, CPG 2.5 MD for spare parts and repairs and 7.5 MD to pay suppliers, 2027 purchase of 32 trucks, 6 loaders, 3 heavy trucks and 4 staff buses for 31.5 MD, a tender for a design office, and targets of 14 Mt in 2027, 16 Mt in 2028 and profitability in 2030."
+- id: tap-gafsa-sttp-165md-2026-12-28
+  title: "Gafsa : 165 MD d’investissements pour restructurer la société de transport des produits miniers"
+  publisher: TAP (Tunis Afrique Presse), French service
+  date: 2026-12-28
+  url: https://tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20958327-gafsa-165-md
+  tier: 2
+  lang: fr
+  excerpt: Le programme de sauvetage et de restructuration de la Société tunisienne de transport des produits miniers prévoit des investissements de l'ordre de 165 millions de dinars (MD), destinés à renouveler sa flotte logistique,...
+  note: Wire timestamp 28/12/2026 22:17, TUNIS/Tunisie. Read with curl -k on 29 December 2026 after a TLS chain error; the page exposes the title, timestamp and opening sentence, with the full dispatch continuing behind the site. The full TAP text was read through Nessma TV's TAP-bylined French and Arabic reproductions and is drawn on by La Presse de Tunisie and Diwan FM.
+- id: nessma-fr-gafsa-sttp-165md-2026-12-28
+  title: "Compagnie des transport des produits minéraux à Gafsa : programme de redressement et 165 millions de dinars d’investissements"
+  publisher: Nessma TV (French)
+  date: 2026-12-28
+  url: https://www.nessma.tv/fr/nationale/actu/compagnie-des-transport-des-produits-mineraux-a-gafsa-programme-de-redressement-et-165-millions-de-dinars-dinvestissements/613744
+  tier: 3
+  lang: fr
+  excerpt: Le programme de sauvetage et de restructuration de la Compagnie des transport des produits minéraux prévoit des investissements globaux avoisinant 165 millions de dinars visant à renouveler la flotte logistique, à réhabiliter les équipements et à moderniser le système de gestion... Le programme a été présenté lors d’une séance de travail présidée par le gouverneur de Gafsa, ce lundi...
+  note: Published Monday 28 December 2026 at 22:15 with TAP byline; read in full on 29 December 2026. Carries the complete TAP dispatch and states that the meeting was held according to a communiqué published on the official Facebook page of the Gafsa governorate.
+- id: nessma-ar-gafsa-sttp-165md-2026-12-28
+  title: "شركة نقل المواد المنجمية بقفصة: برنامج إصلاحي واستثمارات بـ165 مليون دينار لإعادة التأهيل"
+  publisher: Nessma TV (Arabic)
+  date: 2026-12-28
+  url: https://www.nessma.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%8A%D8%A9-%D8%A8%D9%82%D9%81%D8%B5%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD%D9%8A-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8-165-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84/613734
+  tier: 3
+  lang: ar
+  excerpt: يتضمن برنامج إنقاذ وإعادة هيكلة الشركة التونسية لنقل المواد المنجمية، استثمارات جملية تناهز 165 مليون دينار، تهدف إلى تجديد الأسطول اللوجستي وتأهيل المعدات وتحديث منظومة التصرف... وقد تم طرح البرنامج، خلال جلسة عمل أشرف عليها والي قفصة، اليوم الاثنين...
+  note: Published Monday 28 December 2026 at 21:17 with TAP (وات) byline; article text read through the search index on 29 December 2026. States that the session was held according to a communiqué on the official Facebook page of the Gafsa governorate and gives 130 million dinars over three years, 32 trucks, 6 loaders, 3 heavy trucks and 4 buses for 31.5 million dinars, 2.5 million for spare parts and 7.5 million to settle suppliers, 1 million tonnes in 2026, 14 million tonnes in 2027 and 16 million tonnes in 2028, and profitability at the start of 2030.
+- id: lapresse-gafsa-sttp-165md-2026-12-29
+  title: "Gafsa : 165 millions de dinars pour relancer le transport des produits miniers"
+  publisher: La Presse de Tunisie
+  date: 2026-12-29
+  url: https://www.lapresse.tn/2026/12/29/gafsa-165-millions-de-dinars-pour-relancer-le-transport-des-produits-miniers/
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de transport des produits miniers fait l’objet d’un programme de sauvetage et de restructuration prévoyant des investissements de près de 165 millions de dinars... Le programme ambitionne de porter le volume de transport des produits miniers, comprenant notamment le phosphate brut et les impuretés, à 14 millions de tonnes en 2027, puis à 16 millions de tonnes en 2028, contre seulement un million de tonnes en 2026, rapporte l’agence Tunis Afrique Presse (TAP).
+  note: Published 29 December 2026 and read in full. Explicitly attributes the figures to TAP and to a communiqué of the Gafsa governorate; gives the 28 December working session, CPG 2.5 MD for spare parts and 7.5 MD for suppliers, 32 trucks, 6 loaders, 3 heavy trucks and 4 buses for 31.5 MD, 130 MD over three years, and the design-office tender.
+- id: webdo-gafsa-sttp-165md-2026-12-29
+  title: "Transport des phosphates : 165 millions de dinars pour restructurer la STTM d’ici 2030"
+  publisher: Webdo
+  date: 2026-12-29
+  url: https://www.webdo.tn/fr/actualite/national/transport-des-phosphates-165-millions-de-dinars-pour-restructurer-la-sttm-dici-2030/410350
+  tier: 3
+  lang: fr
+  excerpt: La Société tunisienne de transport des matières minières (STTM), qui assure une partie du transport des matières extraites dans le bassin minier de Gafsa, devrait bénéficier d’un programme de restructuration et de relance mobilisant près de 165 millions de dinars. L’objectif est de renouveler son parc de véhicules, de moderniser ses équipements et de rétablir progressivement ses capacités opérationnelles et financières, avec un retour à la rentabilité visé à l’horizon 2030.
+  note: By Wided Belhaj, published Tuesday 29 December 2026 at 06:43 and read in full. Uses the company name Société tunisienne de transport des matières minières and the abbreviation STTM; says the programme was presented at a working session held Monday 28 December under the chairmanship of the Gafsa governor; gives 1 million tonnes in 2026, CPG 2.5 MD and 7.5 MD, and 31.5 MD for the first fleet tranche.
+- id: mosaique-ar-gafsa-sttp-165md-2026-12-29
+  title: "قفصة: خطة إنقاذ بـ 165 مليون دينار لهيكلة شركة نقل المواد المنجمية"
+  publisher: Mosaique FM (Arabic)
+  date: 2026-12-29
+  url: https://www.mosaiquefm.net/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D9%87%D8%A7%D8%AA/1541892/%D9%82%D9%81%D8%B5%D8%A9-%D8%AE%D8%B7%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A8%D9%80-165-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%8A%D8%A9
+  tier: 3
+  lang: ar
+  excerpt: أُعلن يوم أمس الإثنين 28 ديسمبر 2026، خلال جلسة عمل بمقر ولاية قفصة، عن برنامج إصلاحي شامل لإنقاذ الشركة التونسية لنقل المواد المنجمية، بعد أن تراجع حجم نشاطها إلى 1 مليون طن فقط خلال سنة 2026 نتيجة اهتراء الأسطول والصعوبات المالية.
+  note: Published 29 December 2026 at 08:35; article text read through the search index on 29 December 2026 after direct fetch timed out. Gives the venue as the Gafsa governorate headquarters, says the announcement was made on Monday 28 December 2026, and adds that the package covers 45 machines and vehicles (32 trucks, 6 loaders, 3 heavy trucks and 4 staff buses) and 130 MD over three years.
+- id: alchourouk-ar-gafsa-sttp-165md-2026-12-28
+  title: "قفصة: برنامج إصلاحي واستثمارات بـ165 مليون دينار لإعادة تأهيل شركة نقل المواد المنجمية"
+  publisher: Alchourouk (Arabic)
+  date: 2026-12-28
+  url: https://www.alchourouk.com/article/%D9%82%D9%81%D8%B5%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD%D9%8A-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%80165-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%8A%D8%A9
+  tier: 4
+  lang: ar
+  excerpt: يتضمن برنامج إنقاذ وإعادة هيكلة الشركة التونسية لنقل المواد المنجمية، استثمارات جملية تناهز 165 مليون دينار، تهدف إلى تجديد الأسطول اللوجستي وتأهيل المعدات وتحديث منظومة التصرف، "بما يؤسس لمرحلة جديدة من التعافي والنهوض بالمؤسسة، ويضعها على مسار استعادة نشاطها وتحقيق الربحية في أفق سنة 2030".
+  note: Published 28 December 2026 at 22:37 and read in full on 29 December 2026. Relays the same Arabic text as the TAP Arabic dispatch and the Gafsa governorate communiqué, citing the official page of the Gafsa governorate; includes the 2.5 MD and 7.5 MD CPG amounts, 31.5 MD fleet purchase, 130 MD over three years, design-office tender, and the 14 Mt, 16 Mt and 2030 targets.
+- id: diwan-ar-gafsa-sttp-165md-2026-12-28
+  title: "قفصة: برنامج إصلاحي لإعادة تأهيل شركة نقل المواد المنجمية"
+  publisher: Diwan FM (Arabic)
+  date: 2026-12-28
+  url: https://diwanfm.net/news/%D8%AC%D9%87%D9%88%D9%8A%D8%A9/%D9%82%D9%81%D8%B5%D8%A9%3A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD%D9%8A-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%8A%D8%A9
+  tier: 3
+  lang: ar
+  excerpt: يتضمن برنامج إنقاذ وإعادة هيكلة الشركة التونسية لنقل المواد المنجمية، استثمارات جملية تناهز 165 مليون دينار، تهدف إلى تجديد الأسطول اللوجستي وتأهيل المعدات وتحديث منظومة التصرف، "بما يؤسس لمرحلة جديدة من التعافي والنهوض بالمؤسسة، ويضعها على مسار استعادة نشاطها وتحقيق الربحية في أفق سنة 2030" وفق ما نقلته وكالة تونس افريقيا للأنباء.
+  note: Published 28 December 2026 at 22:31:49 and read in full on 29 December 2026. Credits TAP (وكالة تونس إفريقيا للأنباء) and reproduces the full Arabic dispatch with the 2.5 MD and 7.5 MD CPG amounts, 31.5 MD fleet purchase, 130 MD over three years, tender, and the 14 Mt, 16 Mt and 2030 targets.
+- id: tap-cnrd-pensions-initiative-2026-12-28
+  title: "Réforme des caisses sociales : une initiative parlementaire pour garantir la pérennité des pensions de retraite à l'horizon 2027"
+  publisher: TAP (Agence Tunis Afrique Presse)
+  date: 2026-12-28
+  url: http://tap.info.tn/fr/Portail-Soci%C3%A9t%C3%A9/20956943-r%C3%A9forme-des-caisses
+  tier: 3
+  lang: fr
+  excerpt: Tunis, 28 déc 2026 (TAP)- Les députés du deuxième district du Conseil National des Régions et des Districts (CNRD), qui regroupe les gouvernorats de Tunis, de l'Ariana, de Ben Arous, de la Manouba, de Nabeul et de Zaghouan, ont annoncé le lancement d'une initiative nationale visant à réformer les caisses sociales.
+  note: TAP society dispatch timestamped 28/12/2026 15:18, TUNIS/Tunisie. Direct fetch of tap.info.tn returned a transport error on 29 December 2026; the headline, timestamp and opening sentence were read from the TAP society index and a search-index snippet, and the body was read in full through the Webmanagercenter, Nessma, La Presse and African Manager relays, which reproduce it.
+- id: lapresse-cnrd-pensions-initiative-2026-12-28
+  title: "Retraites : une initiative parlementaire pour garantir le versement des pensions dès 2027"
+  publisher: La Presse de Tunisie
+  date: 2026-12-28
+  url: https://www.lapresse.tn/2026/12/28/retraites-une-initiative-parlementaire-pour-garantir-le-versement-des-pensions-des-2027/
+  tier: 3
+  lang: fr
+  excerpt: Les élus de la deuxième circonscription du Conseil National des Régions et des Districts, regroupant les gouvernorats de Tunis, Ariana, Ben Arous, Manouba, Nabeul et Zaghouan, ont annoncé le lancement d'une initiative nationale visant à réformer les caisses sociales, à assurer la pérennité des régimes de sécurité sociale et à préserver les pensions de retraite à l'horizon 2027.
+  note: Published 28 December 2026 (metadata 14:20 UTC), read in full on 29 December 2026. Gives the initiative title as Initiative de la deuxième circonscription pour soutenir la pérennité des caisses sociales et protéger les pensions de retraite and names the presenter as Sihem Manaï and later Siham Manaï, then Badr Samaoui. Adds that the role of the elected members is to submit proposals while examination and evaluation belong to other parties.
+- id: am-cnrd-pensions-initiative-2026-12-28
+  title: L'ARP s'inquiète de la pérennité des retraites pour 2027
+  publisher: African Manager
+  date: 2026-12-28
+  url: https://africanmanager.com/une-initiative-parlementaire-pour-garantir-la-perennite-des-pensions-de-retraite-a-lhorizon-2027/
+  tier: 3
+  lang: fr
+  excerpt: Les députés du deuxième district du Conseil National des Régions et des Districts (CNRD), qui regroupe les gouvernorats de Tunis, de l'Ariana, de Ben Arous, de la Manouba, de Nabeul et de Zaghouan, ont annoncé le lancement d'une initiative nationale visant à réformer les caisses sociales.
+  note: The seed URL. Page metadata gives datePublished 2026-12-28T14:59:55+00:00 and dateModified 2026-12-28T22:03:23+00:00, read in full on 29 December 2026. Headline says ARP although the body attributes the initiative to the CNRD second district; names the presenter Selma Manai and calls the second axis a financing mechanism based on voluntary contribution and diversification of sources beyond payroll levies.
+- id: wmc-cnrd-pensions-initiative-2026-12-28
+  title: "Réforme des caisses sociales : quelles solutions pour préserver les pensions de retraite ?"
+  publisher: Webmanagercenter (WMC avec TAP)
+  date: 2026-12-28
+  url: https://www.webmanagercenter.com/2026/12/28/580126/reforme-des-caisses-sociales-quelles-solutions-pour-preserver-les-pensions-de-retraite
+  tier: 3
+  lang: fr
+  excerpt: Les députés du deuxième district du Conseil National des Régions et des Districts (CNRD), qui regroupe les gouvernorats de Tunis, de l'Ariana, de Ben Arous, de la Manouba, de Nabeul et de Zaghouan, ont annoncé le lancement d'une initiative nationale visant à réformer les caisses sociales.
+  note: Published 28 December 2026 at 17:07 UTC (18:07 Tunis), read in full on 29 December 2026. Byline WMC avec TAP; reproduces the TAP dispatch and calls the presenter Selma Manai.
+- id: nessma-ar-cnrd-pensions-initiative-2026-12-28
+  title: نواب الإقليم الثاني يطلقون مبادرة وطنية لإصلاح الصناديق الاجتماعية
+  publisher: Nessma TV (TAP)
+  date: 2026-12-28
+  url: https://www.nessma.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%8A%D8%B7%D9%84%D9%82%D9%88%D9%86-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9/613564
+  tier: 3
+  lang: ar
+  excerpt: أعلن نواب الإقليم الثاني بمجلس الجهات والأقاليم، الذي يضم ولايات تونس وأريانة وبن عروس ومنوبة ونابل وزغوان، عن إطلاق مبادرة وطنية لإصلاح الصناديق الاجتماعية بهدف ضمان استدامة أنظمة الضمان الاجتماعي وحماية جرايات المتقاعدين في أفق سنة 2027. وقدّمت النائبة عن الإقليم الثاني سهام المناعي، خلال ندوة صحفية انتظمت، اليوم الاثنين، بمقر مركز جامعة الدول العربية بتونس، مبادرة 'الإقليم الثاني لدعم استدامة الصناديق الاجتماعية وحماية جرايات المتقاعدين'.
+  note: TAP Arabic dispatch published Monday 28 December 2026 at 14:32 Tunis, read in full on 29 December 2026. Gives the Arabic name سهام المناعي and the initiative title. The French edition (15:31, 'Une initiative parlementaire pour réformer les caisses sociales') and English edition (15:33, 'Parliamentary initiative to reform social security funds') render the presenter as Siham Menai; the French edition also calls the expert Badr Smaoui. The three editions agree on the six axes, the 2012 Arab Labour Organization reference, the copies to the Presidency of the Government, ministries and public bodies, and the retirement-age and employment remarks.
+- id: am-ar-cnrd-pensions-initiative-2026-12-29
+  title: اطلاق مبادرة وطنية لإصلاح الصناديق الاجتماعية وضمان استدامة جرايات المتقاعدين
+  publisher: African Manager (Arabic)
+  date: 2026-12-29
+  url: https://ar.africanmanager.com/%D8%A7%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%AF%D9%8A%D9%82-%D8%A7%D9%84
+  tier: 3
+  lang: ar
+  excerpt: أعلن نواب الإقليم الثاني بمجلس الجهات والأقاليم، الذي يضم ولايات تونس وأريانة وبن عروس ومنوبة ونابل وزغوان، عن إطلاق مبادرة وطنية لإصلاح الصناديق الاجتماعية بهدف ضمان استدامة أنظمة الضمان الاجتماعي وحماية جرايات المتقاعدين في أفق سنة 2027. وقدّمت النائبة عن الإقليم الثاني سهام المناعي، خلال ندوة صحفية انتظمت، الاثنين 28 ديسمبر 2026، بمقر مركز جامعة الدول العربية بتونس، مبادرة 'الإقليم الثاني لدعم استدامة الصناديق الاجتماعية وحماية جرايات المتقاعدين'.
+  note: Published 29 December 2026 at 07:45 UTC (10:45 Tunis +03:00) and read through the search index on 29 December 2026. Body explicitly dates the press conference to Monday 28 December 2026 and reproduces the TAP Arabic dispatch.
+- id: diwanfm-gassouma-pensions-2026-12-28
+  title: "مستشارة جبائية: العجز المتوقع لنظام التقاعد العمومي يتراوح بين 2600 و3000 مليون دينار"
+  publisher: Diwan FM
+  date: 2026-12-28
+  url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D8%AC%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%3A-%D8%A7%D9%84%D8%B9%D8%AC%D8%B2-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D9%88%D8%AD-%D8%A8%D9%8A%D9%86-2600-%D9%883000-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1
+  tier: 3
+  lang: ar
+  excerpt: وأوضحت قسومة، عضو الغرفة الوطنية للمستشارين الجبائيين، في تصريح لديوان اف ام على هامش ندوة صحفية انتظمت بالمقر الرئيسي لجامعة الدول العربية بالبحيرة لتقديم مبادرة الإقليم الثاني لدعم استدامة الصناديق الاجتماعية وحماية جرايات المتقاعدين في أفق 2027، أن العجز الإجمالي للصناديق الثلاثة سيفوق الضعف بحلول 2030 مقارنة بسنة 2025.
+  note: Published 28 December 2026 at 11:17:16, read from the Diwan FM article page on 29 December 2026. Reports remarks by tax adviser Samah Gassouma on the margins of the second-district initiative press conference. Matches the Kapitalis article already held as canonical source kapitalis-retraite-deficit-2026-12-28 and recorded as a note in daily-2026-12-28; confirms both refer to the same press conference.
+- id: diwanfm-sammari-subventions-2026-12-28
+  title: "خبير في التنمية الاقتصادية: صرف 100 دينار شهرياً لكل تونسي لمدة سنة كبديل عن دعم الأسعار"
+  publisher: Diwan FM
+  date: 2026-12-28
+  url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9%3A-%D8%B5%D8%B1%D9%81-100-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7%D9%8B-%D9%84%D9%83%D9%84-%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D9%84%D9%85%D8%AF%D8%A9-%D8%B3%D9%86%D8%A9-%D9%83%D8%A8%D8%AF%D9%8A%D9%84-%D8%B9%D9%86-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1
+  tier: 3
+  lang: ar
+  excerpt: وأوضح السماري، في تصريح لديوان اف ام على هامش ندوة صحفية انتظمت الاثنين 28 ديسمبر 2026 بالمقر الرئيسي لجامعة الدول العربية بالبحيرة لتقديم مبادرة الإقليم الثاني لدعم استدامة الصناديق الاجتماعية وحماية جرايات المتقاعدين في أفق 2027، أن هذا التوجّه يستوجب إرساء معرّف موحّد منذ الولادة لضبط الجباية والدعم.
+  note: Published 28 December 2026 at 11:43:19; page metadata and excerpt read on 29 December 2026. Reports remarks by economic development expert Abdelbasset Sammari on the margins of the same press conference. Matches the Kapitalis article already held as canonical source kapitalis-subventions-sammari-2026-12-28 and recorded as a note in daily-2026-12-28.
+- id: beloud-jawharafm-cnrd-pensions-2026-12-28
+  title: مبادرة حول استدامة الصناديق الاجتماعية والمحافظة عليها
+  publisher: Beloud (reproduces Jawhara FM)
+  date: 2026-12-28
+  url: https://beloud.com/news/154453446
+  tier: 4
+  lang: ar
+  excerpt: أكدت عضو مجلس الإقليم الثاني عن ولاية أريانة (يضم تونس الكبرى ونابل وزغوان)، سهام المناعي، أنها تقدمت بمبادرة حول استدامة الصناديق الاجتماعية والمحافظة على كرامة المتقاعدين. وأضافت في تصريح لـ'الجوهرة أف أم'، أن هذه المبادرة تهدف إلى ضمان استدامة الصناديق الاجتماعية والمحافظة عليها وصون كرامة المتقاعدين، مع الابتعاد عن خيار الاقتطاع من الأجور لصالح مقاربة إصلاحية شاملة.
+  note: Beloud page dated 28.12.2026 12:05, attributing the report to Jawhara FM (jawharafm.net). The original jawharafm.net URL shown on Beloud was truncated and was not retrieved; text read through the search result on 29 December 2026. Describes Siham Manai as the second-district council member for Ariana governorate, says the initiative is preliminary in nature, targets the three funds CNSS, CNRPS and CNAM, and lists the second axis as آلية للرافد الرقمي (digital stream).
+- id: jort124-check-api-search-2026-12-29
+  title: JORT search API (api.jort.tn/search), journal-officiel French, 2026, newest first
+  publisher: JORT Data Lake / api.jort.tn
+  date: 2026-12-29
+  url: https://api.jort.tn/search?q=2026&collection=journal-officiel&lang=fr&year=2026&sort=newest&limit=5
+  tier: 3
+  lang: fr
+  excerpt: total 3067; top results all issue 123, year 2026, language fr, pages 1 to 5 (snippets include "Loi n° 2026-24 du 24 décembre 2026" and "Décret n° 2026-315 du 24 décembre 2026").
+  note: Queried 2026-12-29 at about 14:15Z with a desktop browser User-Agent (plain requests returned Cloudflare HTTP 403). No issue 124 OCR text was indexed. The API documentation states only French PDFs are OCR-indexed. Also used to read issue 123 snippets for comparison; the jort.tn search UI itself returned Cloudflare HTTP 403.
+- id: jort124-check-pist-2026-12-29
+  title: PIST JORT routine paths for issue 124 of 2026 (French and Arabic)
+  publisher: Portail de l'Information Scientifique et Technique (PIST, CNUDST)
+  date: 2026-12-29
+  url: https://www.pist.tn/jort/2026/2026F/Jo1242026.pdf
+  tier: 1
+  lang: fr
+  excerpt: HTTP 404 for https://www.pist.tn/jort/2026/2026F/Jo1242026.pdf and https://www.pist.tn/jort/2026/2026A/Jo1242026.pdf; HTTP 404 also for https://www.pist.tn/jort/2026/2026F/Jo1232026.pdf.
+  note: Checked 2026-12-29 at 14:14Z and 14:15Z. Both language paths returned HTTP 404, as did the issue 123 French path, so PIST is negative evidence only. The PIST JORT index page /jort/ returned HTTP 403. No issue 124 PDF was downloaded.
+- id: am-tozeur-hotels-occupancy-2026-12-29
+  title: "Carton plein a Tozeur: des hotels remplis jusqu'a 100 %"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/carton-plein-a-tozeur-des-hotels-remplis-jusqua-100/
+  tier: 3
+  lang: fr
+  excerpt: Adel Sbita, delegue regional au tourisme a Tozeur, a confirme que le taux d'occupation des etablissements hoteliers dans la region a varie, durant les recentes vacances d'hiver, entre 85 et 100 %.
+  note: Read in full 2026-12-29. Regional tourism delegate statement to TAP; winter holiday occupancy tied to the 47th Festival international des oasis, with a drop in the current week. Routine tourism indicator, note only.
+- id: am-reserves-change-part-banques-2026-12-29
+  title: "Reserves de change: La part des banques"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/reserves-de-change-la-part-des-banques/
+  tier: 3
+  lang: fr
+  excerpt: Fin 2025, les reserves de change de la Tunisie atteignent 27 463 MDT... les depots en devises des banques atteignent 10 255 MDT. Cela equivaut a 37 % des reserves, contre 24 % quatre ans plus tot.
+  note: Read in full 2026-12-29. Derived analysis of the BCT Statistiques monetaires 2025 report already recorded in canonical ev-bct-statistiques-monetaires-2025-2026-12-25; the 37 per cent ratio and net-of-bank-deposits calculation are the outlet's derivations, not an official BCT indicator. Note only.
+- id: kapitalis-fuel-smuggling-cost-2026-12-29
+  title: Ce que l'arret de la contrebande frontaliere de carburants coutera a la Tunisie
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/ce-que-larret-de-la-contrebande-frontaliere-de-carburants-coutera-a-la-tunisie/
+  tier: 3
+  lang: fr
+  excerpt: Dans l'analyse ci-dessous qu'il a postee sur Facebook, Mahmoud El May, ingenieur petrolier... evalue l'impact negatif sur l'economie tunisienne de l'arret de la contrebande de carburants dans les zones frontieres avec l'Algerie.
+  note: Read in full 2026-12-29. Facebook analysis by Mahmoud El May on ending Algerian fuel smuggling (higher imports, FX pressure, subsidy shift to the Tunisian budget); refers to arrests of Tunisians in Algeria. Opinion/analysis, note only.
+- id: am-anme-solar-charging-tender-2026-12-29
+  title: Bizerte, Sfax et Djerba passent a la recharge rapide solaire
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/le-reseau-tunisien-sagrandit-avec-5-bornes-solaires-de-60-kw/
+  tier: 3
+  lang: fr
+  excerpt: L'Agence nationale pour la maitrise de l'energie (ANME) a lance un appel d'offres pour la fourniture, l'installation et la mise en service de cinq stations de recharge rapide a courant continu, d'une puissance de 60 kW chacune.
+  note: Read in full 2026-12-29. ANME tender for five 60 kW DC fast chargers with 6 kWc PV canopies at Sfax, Bizerte and Djerba; submissions closed 18 December 2026 on Tuneps. Routine procurement notice, note only.
+- id: nawaat-gabes-water-oujed-2026-12-29
+  title: من ينابيع الحياة إلى مصبات الموت.. قابس في مرآة 'وجد'
+  publisher: Nawaat
+  date: 2026-12-29
+  url: https://nawaat.org/2026/12/29/%d9%85%d9%86-%d9%8a%d9%86%d8%a7%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a5%d9%84%d9%89-%d9%85%d8%b5%d8%a8%d9%91%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%88%d8%aa-%da%a8%d8%a7%d8%a8%d8%b3/
+  tier: 3
+  lang: ar
+  excerpt: كان الماء في قابس أكثر من مورد طبيعي تقتضيه شروط الحياة... تستعيد التركيبة الفنية 'وجد' لانصاف بن عجمي...
+  note: Read in full 2026-12-29. Feature on the art installation 'وجد' by Insaf Ben Ajmi shown at the Nawaat festival on 18-20 December 2026, on water, pollution and memory in Gabes. Culture/environment feature, note only.
+- id: am-agriculture-sms-climat-2026-12-29
+  title: "Agriculture intelligente: des SMS climatiques au service des agriculteurs"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/agriculture-intelligente-des-sms-climatiques-au-service-des-agriculteurs/
+  tier: 3
+  lang: fr
+  excerpt: Un projet visant a mettre en place un systeme numerique fonde sur l'envoi de messages courts (SMS), relie a un reseau de surveillance climatique locale sera lance... les investissements prives approuves dans les secteurs de l'agriculture et de la peche ont atteint 438,13 millions de dinars a fin novembre 2026.
+  note: "Read in full 2026-12-29. Digital SMS climate advisory project plus ONAGRI figures to end-November 2026: approved private investment 438.13 MDT (+3 per cent), 5,786 projects (+4 per cent), 2,284 jobs created (-6 per cent). Note only."
+- id: am-bourse-tunis-session-2026-12-28
+  title: SFBT perd, BH Bank degringole et Biat s'effrite
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/sfbt-perd-bh-bank-degringole-et-biat-seffrite/
+  tier: 3
+  lang: fr
+  excerpt: La Bourse de Tunis a cloture legerement dans le rouge lundi (-0,12%)... Le Tunindex a cede 23,50 points a 19 033,16 points dans un volume d'echanges soutenu de 22,6 MDT dont 12,1 MDT sur SFBT.
+  note: "Read in full 2026-12-29. Trading session of Monday 28 December 2026: Tunindex -0.12 per cent to 19,033.16; SFBT -2.07 per cent, BH Bank -3.18 per cent, BIAT -0.54 per cent, BNA Assurances +4.68 per cent; 22.6 MDT volume. Routine market session, note only."
+- id: kapitalis-tourism-revenues-nov-2026-12-29
+  title: "Tunisie: Revenus touristiques en hausse de 2,5% a fin novembre 2026"
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/tunisie-revenus-touristiques-en-hause-de-25-a-fin-novembre-2026/
+  tier: 3
+  lang: fr
+  excerpt: Aymen Rahmani, directeur des etudes et de la cooperation internationale a l'ONTT, a declare au journal televise de la Chaine nationale, lundi 28 decembre 2026, que le secteur touristique a enregistre, a fin novembre, une croissance de 2,5 %.
+  note: "Read in full 2026-12-29. ONTT official on national TV 28 December 2026: tourism revenues 7.6 bn TND to end-November 2026, +2.5 per cent year on year; full-year 2025 was 8.1 bn; Condé Nast top 10 African destinations, Dertour Suisse 2nd, Tunisia Arab tourism capital 2027; mentions summer 2026 power and water cuts. Note only."
+- id: am-coffee-price-cut-2026-12-29
+  title: Baisse exceptionnelle des prix du cafe destine a l'usage professionnel
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/baisse-exceptionnelle-des-prix-du-cafe-destine-a-lusage-professionnel/
+  tier: 3
+  lang: fr
+  excerpt: Un ajustement exceptionnel a la baisse des prix du cafe importe par l'Office du Commerce de la Tunisie (OCT) destine a l'usage professionnel vient d'etre opere par le ministere du Commerce... a effet du samedi 2 janvier 2027.
+  note: "Read in full 2026-12-29. Commerce Ministry cuts OCT professional coffee prices effective 2 January 2027: mixed coffee final professional price 16.450 TND/kg, pure coffee 26.350 TND/kg; cafes told to pass the cut to hot drinks. Note only."
+- id: am-cmf-prospectus-deposit-2026-12-29
+  title: Le CMF rappelle les modalites de depot des dossiers de prospectus pour visa
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/le-cmf-rappelle-les-modalites-de-depot-des-dossiers-de-prospectus-pour-visa/
+  tier: 3
+  lang: fr
+  excerpt: Les societes sollicitant le visa du Conseil du marche financier (CMF)... doivent deposer leurs dossiers au CMF, sur rendez-vous prealable avec le Departement des Operations Financieres... a tenu a rappeler le CMF, mardi, dans un communique.
+  note: Read in full 2026-12-29. CMF communique of Tuesday 29 December 2026 reminding issuers and intermediaries of prospectus visa filing rules (appointment, complete numbered file, compliance with prior commitments, reference document recommendation). Regulatory reminder, note only.
+- id: am-bir-el-kassaa-sotumag-2026-12-29
+  title: "Marche de Bir El Kassaa: fin de l'anarchie, place a la regulation"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/marche-de-bir-el-kassaa-fin-de-lanarchie-place-a-la-regulation/
+  tier: 3
+  lang: fr
+  excerpt: Lors d'une reunion de travail tenue recemment au siege de la Societe Tunisienne des Marches de Gros (SOTUMAG), il a ete convenu d'organiser des operations conjointes sur le terrain afin de lutter contre le phenomene de l'installation anarchique au sein du Marche d'Interet National de Bir El Kassaa.
+  note: Read in full 2026-12-29. SOTUMAG PDG Soufiane Tormiz chaired a working meeting with Ben Arous governorate, police, National Guard, municipal police and INSSPA on regulating Bir El Kassaa market; no date stated. Routine local market coordination, note only.
+- id: am-date-strategy-2040-2026-12-29
+  title: "Datte: une etude strategique a l'horizon 2040 et une commission d'evaluation"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/datte-une-etude-strategique-a-lhorizon-2040-et-une-commission-devaluation/
+  tier: 3
+  lang: fr
+  excerpt: "Le ministre de l'Agriculture, Ezzedine Ben Cheikh, impose un nouveau rythme a la filiere... Une etude prospective pour 2040 et un comite de controle strict sont lances... Source primaire: Ministere de l'Agriculture, communique officiel du 24 decembre 2026."
+  note: "Read in full 2026-12-29. Agriculture Ministry communique of 24 December 2026: date-palm strategy study to 2040, restricted evaluation commission for the date quality fund, 2027 programme with four composting units (Tozeur, Kebili, Gafsa, Gabes), SMS climate alerts, promotion in Asia, US and Africa. Note only."
+- id: am-flour-advance-tataouine-2026-12-29
+  title: Deblocage anticipe de 30 quintaux de farine par boulangerie
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/deblocage-anticipe-de-30-quintaux-de-farine-par-boulangerie/
+  tier: 3
+  lang: fr
+  excerpt: Le directeur regional du Commerce a Tataouine, Ahmed Tlili, a confirme qu'il a ete decide d'accorder aux proprietaires de boulangeries de la region des avances sur leurs quotas habituels de farine subventionnee pour le mois de janvier 2027, a hauteur de 30 quintaux par boulangerie.
+  note: "Read in full 2026-12-29. Tataouine regional commerce director to Mosaique FM: advance of 30 quintals of subsidised flour per bakery for January 2027 to secure supply over New Year. Routine regional measure, note only."
+- id: kapitalis-cereals-tender-2026-12-29
+  title: "Tunisie: Appel d'offres pour l'achat de 250 000 tonnes de cereales"
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/tunisie-appel-doffres-pour-lachat-de-250-000-tonnes-de-cereales/
+  tier: 3
+  lang: fr
+  excerpt: L'Office des cereales a lance un appel d'offres international pour l'achat d'environ 100 000 tonnes de ble tendre, 75 000 tonnes de ble dur et 75 000 tonnes d'orge fourragere. La date limite... est fixee a ce mardi 29 decembre 2026.
+  note: Read in full 2026-12-29. Office des cereales international tender for 250,000 t (100,000 t soft wheat, 75,000 t durum, 75,000 t feed barley), price offers due 29 December 2026, shipments January-March 2027. Routine procurement, note only.
+- id: kapitalis-women-engineers-study-2026-12-29
+  title: "Les ingenieures en Tunisie: 54 % de la profession, 3 % aux postes de decision"
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/les-ingenieures-en-tunisie-54-de-la-profession-3-aux-postes-de-decision/
+  tier: 3
+  lang: fr
+  excerpt: Une etude de l'Association tunisienne des femmes ingenieurs (Atfi), fondee en 2015 a Tunis, revele que 54 % des ingenieurs en Tunisie sont des femmes, mais seules 3 % accedent a des postes de decision.
+  note: "Read in full 2026-12-29. Atfi study on women engineers: 54 per cent of engineers, 3 per cent in decision posts, one third in professional activity; calls for a listening unit at the Ordre des ingenieurs. Association study, note only."
+- id: kapitalis-feed-stocks-plan-2026-12-29
+  title: La Tunisie va reconstituer ses stocks d'aliments pour betail
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/la-tunisie-va-reconstituer-ses-stocks-daliments-pour-betail/
+  tier: 3
+  lang: fr
+  excerpt: Dans un communique publie le 22 decembre 2026, le ministere de l'Agriculture a annonce son intention de reconstituer les stocks de produits destines a l'alimentation animale et de reexaminer les volumes d'importation de mais et de tourteau de soja pour la campagne 2026/2027.
+  note: "Read in full 2026-12-29. Agriculture Ministry communique of 22 December 2026: OEP to buy additional roughage from early 2027, extra subsidised feed quotas, support for barley and triticale sowing and summer fodder. Note only."
+- id: kapitalis-organic-exports-2026-12-29
+  title: Le marketing, talon d'Achille de la filiere bio tunisienne
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/le-marketing-talon-dachille-de-la-filiere-bio-tunisienne/
+  tier: 3
+  lang: fr
+  excerpt: Les exportations tunisiennes de produits biologiques ont atteint une valeur de 812 millions de dinars au cours des onze premiers mois de 2026, soit une progression de 20,4 %... L'huile d'olive bio represente 89,1 % du chiffre d'affaires total.
+  note: "Read in full 2026-12-29. Agriculture Ministry organic data via ONAGRI: 812 MDT of organic exports January-November 2026 (+20.4 per cent), 64,320 t to 46 countries through 69 operators; olive oil 89.1 per cent, Italy 32 per cent, 70.5 per cent of November organic olive oil sold in bulk. Note only."
+- id: am-renewables-deficit-1200mw-2026-12-29
+  title: "Ete 2027: le renouvelable, seule issue face a un deficit de 1 200 MW"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/ete-2027-le-renouvelable-seule-issue-face-a-un-deficit-de-1-200-mw/
+  tier: 3
+  lang: fr
+  excerpt: Le president du Groupement professionnel des energies renouvelables, Sadok Besbas, a affirme, ce lundi 28 decembre 2026... que la capacite installee en energies renouvelables ne depasse actuellement pas 110 megawatts.
+  note: "Read in full 2026-12-29. Sadok Besbas interview on Midi Express 28 December 2026: installed renewables at most 110 MW, storage of about 300 MW planned by summer 2027, 1,200 MW deficit forecast, calls for grid investment. Sector interview, note only."
+- id: am-china-embassy-visa-warning-2026-12-29
+  title: "Ambassade de Chine: alerte aux faux intermediaires consulaires"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/ambassade-de-chine-alerte-aux-faux-intermediaires-consulaires/
+  tier: 3
+  lang: fr
+  excerpt: L'ambassade de Chine en Tunisie a mis en garde, lundi, contre des individus qui se font passer pour 'des agences officielles chinoises'... afin de proposer, moyennant des frais eleves, un traitement accelere des procedures d'obtention de visas.
+  note: Read in full 2026-12-29. Chinese embassy communique warning visa applicants against unauthorised agencies and individuals promising faster processing; no official agency mandated. Consular notice, note only.
+- id: am-smart-security-summit-hammamet-2026-12-29
+  title: Sommet Tunisie-Algerie-Libye sur la securite intelligente
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/sommet-regional-tripartite-sur-la-securite-intelligente-et-la-gestion-des-crises-a-lere-numerique/
+  tier: 3
+  lang: fr
+  excerpt: Le renforcement de la cooperation securitaire et scientifique entre la Tunisie, l'Algerie et la Libye... est au centre d'un sommet regional ouvert, lundi, a Hammamet, et qui se poursuivra pendant trois jours... organise par le Conseil de cooperation scientifique arabe.
+  note: Read in full 2026-12-29. Academic and scientific meeting in Hammamet 28-30 December 2026 organised by the Arab Scientific Cooperation Council (president Kadhi Hichem) with academics from Maghreb countries on smart security, cyber risks and crisis management; the organiser explicitly says it does not substitute for official institutions. Note only, not an official tripartite summit.
+- id: am-tataouine-storage-session-2026-12-29
+  title: "Tataouine: Les agriculteurs appeles a investir dans un systeme de stockage organise"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/tataouine-les-agriculteurs-appeles-a-investir-dans-un-systeme-de-stockage-organise/
+  tier: 3
+  lang: fr
+  excerpt: Une seance de sensibilisation a ete organisee ce lundi 28 decembre 2026, au siege de la delegation de Tataouine Nord, a l'intention des agriculteurs et des operateurs economiques... dans le prolongement d'une reunion tenue au gouvernorat le 21 decembre.
+  note: Read in full 2026-12-29. Tataouine Nord awareness session on organised storage of agricultural surpluses, follow-up to a 21 December governorate meeting. Routine regional meeting, note only.
+- id: am-mahdia-cath-lab-2026-12-29
+  title: "Mahdia: Premier lot d'equipements pour l'unite de catheterisme cardiaque de l'hopital Tahar Sfar"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/mahdia-premier-lot-dequipements-pour-lunite-de-catheterisme-cardiaque-de-lhopital-tahar-sfar/
+  tier: 3
+  lang: fr
+  excerpt: L'hopital universitaire Tahar Sfar a Mahdia a receptionne, lundi, un premier lot d'equipements medicaux destines a sa future salle de catheterisme cardiaque, a annonce le directeur regional de la sante, Jawhar Mokni, dans une declaration a l'Agence TAP.
+  note: "Read in full 2026-12-29. Regional health director to TAP: first equipment lot received 28 December 2026 for the Tahar Sfar hospital cath lab (project over 4 MDT, works about 80 per cent done, service expected end February 2027); part of a health ministry programme for Mahdia, Beja, Jendouba and Gafsa in 2027. Infrastructure note only."
+- id: am-cgcdp-regional-credits-2026-12-29
+  title: "Rapport 2025: hausse de 19,34% des credits de developpement regionaux"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/rapport-2025-hausse-de-1934-des-credits-de-developpement-regionaux/
+  tier: 3
+  lang: fr
+  excerpt: Les credits de developpement inscrits aux budgets des anciens conseils regionaux ont atteint 2616,1 millions de dinars (MD) en 2025, contre 2192,1 MD en 2024, enregistrant une hausse de 19,34%, selon le rapport annuel du CGCDP pour 2025.
+  note: "Read in full 2026-12-29. CGCDP 2025 annual report: regional development credits 2,616.1 MDT (+19.34 per cent), engagement rate 39.27 per cent (1,027.4 MDT), seven governorates above 50 per cent; credits transferred after organic law 4 of 2025. Report data, note only."
+- id: am-cgcdp-investment-2025-2026-12-29
+  title: Seulement 4,626 milliards DT en investissement pour 2025
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/budget-2025-4626-milliards-dt-de-depenses-dinvestissement/
+  tier: 3
+  lang: fr
+  excerpt: Les depenses d'investissement realisees en paiement pour l'exercice 2025 sont de l'ordre de 4,626 milliards de dinars, soit environ 24 % du total des credits disponibles a cet effet, selon le rapport annuel du CGCDP.
+  note: "Read in full 2026-12-29. CGCDP 2025 annual report: investment payments 4.626 bn TND out of 19.48 bn available, commitments 6.736 bn (35 per cent); remuneration payments 23.275 bn (+4.5 per cent) against 23.821 bn final credits. Report data, note only."
+- id: kapitalis-borj-el-amri-relay-2026-12-29
+  title: "Electricite: L'extension de la centrale de Borj El Amri confiee a un consortium chinois"
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/electricite-lextension-de-la-centrale-de-borj-el-amri-confiee-a-un-consortium-chinois/
+  tier: 3
+  lang: fr
+  excerpt: La Societe tunisienne de l'electricite et du gaz (Steg) a signe, le 25 decembre 2026, un contrat d'une valeur d'environ 640 millions de dinars avec un consortium chinois pour le renforcement de la centrale electrique de Borj El Amri.
+  note: Read in full 2026-12-29. Kapitalis relay of the 25 December 2026 STEG Borj El Amri TG3 contract (640 MDT, CEEC-TEPC and NWEPDI, 330 MW, commissioning by July 2028, 12-year maintenance) already recorded in canonical ev-steg-borj-el-amri-tg3-contract-2026-12-25, drawing on TAP; no new record.
+- id: am-export-council-abid-2026-12-29
+  title: Abid fixe les priorites pour renforcer les exportations tunisiennes
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/abid-fixe-les-priorites-pour-renforcer-les-exportations-tunisiennes/
+  tier: 3
+  lang: fr
+  excerpt: Le Conseil national du commerce exterieur a adopte, mercredi, plusieurs recommandations visant notamment a accelerer l'elaboration des textes reglementaires relatifs a l'exportation et a faire du projet de guichet unique du commerce exterieur une priorite nationale.
+  note: Read in full 2026-12-29. National Foreign Trade Council chaired by Commerce Minister Samir Abid adopted recommendations on export regulations, a single foreign trade window, 2027 trade fairs and export diversification; reviewed 11-month trade results. No date given beyond 'Wednesday' (likely 23 December 2026). Note only.
+- id: am-wipo-three-gis-relay-2026-12-29
+  title: Trois produits agricoles tunisiens obtiennent une protection internationale aupres de l'OMPI
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/trois-produits-agricoles-tunisiens-obtiennent-une-protection-internationale-aupres-de-lompi/
+  tier: 3
+  lang: fr
+  excerpt: Trois produits agricoles tunisiens, la grenade de Gabes, la Deglet Nour de Nefzaoua et la Deglet Nour tunisienne, ont ete enregistres aupres de l'Organisation mondiale de la propriete intellectuelle (OMPI)... a annonce lundi le ministere de l'Agriculture.
+  note: Read in full 2026-12-29. African Manager relay of the Agriculture Ministry announcement on the WIPO Lisbon registration of the same three Tunisian geographical indications already recorded in canonical ev-innorpi-wipo-three-gis-russia-2026-12-25; no new record.
+- id: kapitalis-payment-continuity-2026-12-29
+  title: La continuite operationnelle, principal enjeu des services de paiement en Tunisie
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/la-continuite-operationnelle-principal-enjeu-des-services-de-paiement-en-tunisie/
+  tier: 3
+  lang: fr
+  excerpt: La transformation numerique des services bancaires ne se mesure pas uniquement au nombre d'applications lancees... elle se juge aussi a la capacite a garantir, dans la duree, l'acces effectif des clients aux services de paiement.
+  note: Read in full 2026-12-29. Analysis of payment service continuity citing a 5 December 2026 La Presse report on unavailable ATMs and a 25 December TAP dispatch on periodic price reductions on 26-27 December; no new dated event. Note only.
+- id: kapitalis-regional-students-2026-12-29
+  title: La double peine des etudiants des regions
+  publisher: Kapitalis
+  date: 2026-12-29
+  url: https://kapitalis.com/tunisie/2026/12/29/la-double-peine-des-etudiants-des-regions/
+  tier: 3
+  lang: fr
+  excerpt: Apres deux semaines de pretendues vacances d'hiver... ce lundi 28 decembre 2026, des milliers d'etudiants tunisiens ont retrouve les salles d'examen... pour une partie de nos etudiants, cette annee, les vacances ne ressemblent pas a une parenthese festive.
+  note: Read in full 2026-12-29. Feature/opinion on students from inland regions returning to exams on 28 December 2026 and travel costs. Note only.
+- id: kapitalis-cnom-elections-2026-12-28
+  title: "Cnom: Mot de la presidente a quinze jours des elections"
+  publisher: Kapitalis
+  date: 2026-12-28
+  url: https://kapitalis.com/tunisie/2026/12/28/cnom-mot-de-la-presidente-a-quinze-jours-des-elections/
+  tier: 3
+  lang: fr
+  excerpt: A deux semaines du scrutin ordinal, la presidente du Conseil national de l'Ordre des medecins de Tunisie dresse le bilan de deux annees d'action et plaide pour une alliance therapeutique renouvellee.
+  note: Read in full 2026-12-29. Message from the president of the Ordre national des medecins de Tunisie ahead of the council elections; professional body communication. Note only.
+- id: kapitalis-belvedere-animals-2026-12-28
+  title: "Animaux du Belvedere: Mise au point de la municipalite de Tunis"
+  publisher: Kapitalis
+  date: 2026-12-28
+  url: https://kapitalis.com/tunisie/2026/12/28/animaux-du-belvedere-mise-au-point-de-la-municipalite-de-tunis/
+  tier: 3
+  lang: fr
+  excerpt: La municipalite de Tunis a dementi les informations relayees au sujet de l'etat de sante des animaux du parc zoologique du Belvedere, precisant que les photos diffusees datent d'une periode anterieure.
+  note: Read in full 2026-12-29. Tunis municipality denies reports on Belvedere zoo animal health and says photos are old. Local communication, note only.
+- id: am-foprhoc-193mdt-2026-12-29
+  title: Les ressources du Fonds de promotion de l'huile d'olive conditionnee depassent 193 MDT
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/les-ressources-du-fonds-de-promotion-de-lhuile-dolive-conditionnee-depassent-193-mdt/
+  tier: 3
+  lang: fr
+  excerpt: Les ressources du Fonds de promotion de l'huile d'olive conditionnee (FOPRHOC) ont enregistre une evolution notable atteignant 193,654 millions de dinars (MD) en 2025, contre 149,740 MD en 2024 et 11,749 MD en 2019, selon le rapport annuel 2025 du CGCDP.
+  note: "Read in full 2026-12-29. CGCDP 2025 report on FOPRHOC: resources 193.654 MDT in 2025, disbursements 6.409 MDT, export premium 3.989 MDT to 12 firms; recommends digitalisation and faster procedures. Report data, note only."
+- id: am-compensation-energy-2026-12-29
+  title: Les hydrocarbures et l'energie absorbent pres de 62 % des depenses de compensation en 2025
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/les-hydrocarbures-et-lenergie-absorbent-pres-de-62-des-depenses-de-compensation-en-2025/
+  tier: 3
+  lang: fr
+  excerpt: La subvention des hydrocarbures et de l'energie a accapare pres de 62 % des principales depenses de compensation realisees en 2025, pour une valeur de 7 112 millions de dinars (MD) sur un total avoisinant 11,5 milliards de dinars, selon le rapport annuel du CGCDP.
+  note: "Read in full 2026-12-29. CGCDP 2025 annual report: energy subsidy 7,112 MDT (STEG 3,890, STIR 3,222), basic products 3,769 MDT (cereals 3,103), transport 661 MDT; intervention credits 15,184 MDT. Report data, note only."
+- id: am-cgcdp-visas-2026-12-29
+  title: Plus de 538 000 visas accordes sur les depenses publiques
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/plus-de-538-000-visas-accordes-sur-les-depenses-publiques/
+  tier: 3
+  lang: fr
+  excerpt: Le Comite general de controle des depenses publiques (CGCDP) a publie son rapport annuel au titre de l'annee 2025... il fait ressortir l'octroi de 538 511 visas sur les depenses proposees au profit de 3 274 budgets publics centraux et regionaux.
+  note: "Read in full 2026-12-29. CGCDP 2025 annual report: 538,511 visas over 3,274 budgets, 9,474 procurement files, 14,261 contracts worth 8,048 MDT (+9 per cent); president Kaouthar Neji. Report data, note only."
+- id: am-tozeur-minister-visit-2026-12-29
+  title: "Tozeur: Le ministre de l'Economie inspecte plusieurs projets de developpement"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/tozeur-le-ministre-de-leconomie-inspecte-plusieurs-projets-de-developpement/
+  tier: 3
+  lang: fr
+  excerpt: La realisation de plusieurs projets de developpement regional et integre dans le gouvernorat de Tozeur... a fait l'objet, lundi, d'une visite de travail du ministre de l'Economie et de la Planification, Samir Abdelhafidh.
+  note: Read in full 2026-12-29. Economy Minister Samir Abdelhafidh visited Tozeur on Monday 28 December 2026 and launched works at Chakmou; Dhafria 300 ha irrigated perimeter about 4 MDT, completion 1.5 years. Routine ministerial visit, note only.
+- id: am-bct-governor-oil-remarks-2026-12-29
+  title: "Banque centrale: Le gouverneur nous ramene au debat 'Ou est le petrole?'... Un discours dangereux qui exige des clarifications"
+  publisher: African Manager
+  date: 2026-12-29
+  url: https://africanmanager.com/banque-centrale-le-gouverneur-nous-ramene-au-debat-ou-est-le-petrole-un-discours-dangereux-qui-exige-des-clarifications/
+  tier: 3
+  lang: fr
+  excerpt: Alors que la Tunisie attend du gouverneur de la Banque centrale une vision claire pour sauver l'economie et reformer le systeme monetaire, nous decouvrons des declarations sur des reserves petrolieres estimees a des milliards de barils... *Halim Bousemma. Depute a l'ARP.
+  note: Read in full 2026-12-29. Opinion column by ARP deputy Halim Bousemma criticising BCT governor Nouri's statements on oil reserves and announcing a written question; no new dated event. Note only.
