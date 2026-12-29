@@ -3,6 +3,66 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:nawaat:70cb7db300dbcad1",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "نقاشات مهرجان نواة: الإبداع في تونس، معركة مبدئية من أجل الوجود",
+      "link": "https://nawaat.org/2026/12/29/%d9%86%d9%82%d8%a7%d8%b4%d8%a7%d8%aa-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d9%86%d9%88%d8%a7%d8%a9-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9-%d9%81%d9%8a-%d8%aa%d9%88%d9%86%d8%b3%d8%8c-%d9%85%d8%b9/",
+      "published": "2026-12-28T23:40:32Z",
+      "lang": "ar",
+      "author": "La rédaction"
+    },
+    {
+      "id": "feed:kapitalis:4194565f2d17cb33",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Kairouan | Fin de cavale pour un voleur en série",
+      "link": "https://kapitalis.com/tunisie/2026/12/29/kairouan-fin-de-cavale-pour-un-voleur-en-serie/",
+      "published": "2026-12-28T23:04:40Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:6c5545562369e8ad",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Retour sur le réseau de trafic de drogue démantelé entre Kairouan et Sousse",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/retour-sur-le-reseau-de-trafic-de-drogue-demantele-entre-kairouan-et-sousse/",
+      "published": "2026-12-28T22:37:38Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:8ae227af75b4991a",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Cnom | Mot de la présidente à quinze jours des élections",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/cnom-mot-de-la-presidente-a-quinze-jours-des-elections/",
+      "published": "2026-12-28T21:28:53Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:a19c3d629dad5059",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Anis Lounifi accompagné à sa dernière demeure (Photos)",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/tunisie-anis-lounifi-accompagne-a-sa-derniere-demeure-photos/",
+      "published": "2026-12-28T20:30:28Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:c8c459547599da34",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Patiente violée sous anesthésie | 30 ans de prison pour le coupable",
+      "link": "https://kapitalis.com/tunisie/2026/12/28/patiente-violee-sous-anesthesie-30-ans-de-prison-pour-le-coupable/",
+      "published": "2026-12-28T19:29:42Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:669ec4dc4ed5efe4",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11936,66 +11996,6 @@
       "title": "Manouba : Bientôt remise des clés du deuxième lot de logements sociaux à El Fejja",
       "link": "https://africanmanager.com/manouba-bientot-remise-des-cles-du-deuxieme-lot-de-logements-sociaux-a-el-fejja/",
       "published": "2026-12-06T08:22:19Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:c17092135a1febec",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Djerba accueille un forum consacré à la sécurité dans les établissements touristiques",
-      "link": "https://africanmanager.com/djerba-accueille-un-forum-consacre-a-la-securite-dans-les-etablissements-touristiques/",
-      "published": "2026-12-06T08:20:37Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:41299afad695f85d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tozeur : Trois hectares reboisés avec des espèces résistantes à la sécheresse à Hazoua",
-      "link": "https://africanmanager.com/tozeur-trois-hectares-reboises-avec-des-especes-resistantes-a-la-secheresse-a-hazoua/",
-      "published": "2026-12-06T08:16:16Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1d7333fb0d0ef656",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Publication d’un guide actualisé des procédures relatives aux services des pharmacies d’officine",
-      "link": "https://africanmanager.com/publication-dun-guide-actualise-des-procedures-relatives-aux-services-des-pharmacies-dofficine/",
-      "published": "2026-12-06T08:15:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:4b02d68cfb141a22",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "PLF 2027: le CNRD adopte 29 articles, en rejette deux",
-      "link": "https://africanmanager.com/plf-2027-le-cnrd-adopte-29-articles-en-rejette-deux/",
-      "published": "2026-12-06T08:12:02Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0be1c04f981446fa",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tataouine : le ministre de la jeunesse et des sports inaugure une salle et une maison de jeunes",
-      "link": "https://africanmanager.com/tataouine-le-ministre-de-la-jeunesse-et-des-sports-inaugure-une-salle-et-une-maison-de-jeunes/",
-      "published": "2026-12-06T08:10:10Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:97b199b450d59ae9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Sfax : le projet agricole intégré pourrait s’étendre à à Skhira et Ghraïba",
-      "link": "https://africanmanager.com/sfax-le-projet-agricole-integre-pourrait-setendre-a-a-skhira-et-ghraiba/",
-      "published": "2026-12-06T08:08:30Z",
       "lang": "fr",
       "author": "African Manager"
     }
