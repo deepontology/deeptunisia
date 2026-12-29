@@ -414,7 +414,7 @@ const CHECKS: Check[] = [
 		path: '/guide',
 		name: 'guide',
 		expect: [
-			['.page-head h1', 1],
+			['.archive-head .archive-title', 1],
 			// World and map are one view now, so the list is one row shorter.
 			['table.views tbody tr', 15],
 			['.bases .base', 4],
@@ -549,6 +549,28 @@ async function settle(page: Page) {
 	}
 	// One frame for the view underneath to lay out after the overlay goes.
 	await page.waitForTimeout(250);
+}
+
+/*
+ * The search index is fetched and built the first time the palette opens; on a
+ * slow machine that outlasts a fixed pause. Wait for the palette to leave its
+ * loading state before reading results or clicking one.
+ */
+async function paletteReady(page: Page) {
+	await page
+		.waitForFunction(
+			() => {
+				const items = Array.from(document.querySelectorAll('.palette li'));
+				return (
+					items.length > 0 &&
+					!items.some((l) => (l.textContent || '').trim() === 'Loading the index…')
+				);
+			},
+			undefined,
+			{ timeout: 15_000 }
+		)
+		.catch(() => {});
+	await page.waitForTimeout(100);
 }
 
 const failures: string[] = [];
@@ -1091,7 +1113,7 @@ console.log('\n  ── interaction ──');
 	await page.waitForTimeout(300);
 	ok('slash opens search', (await page.locator('.palette input').count()) === 1);
 	await page.keyboard.type('Akrout');
-	await page.waitForTimeout(400);
+	await paletteReady(page);
 	ok('search finds a person', (await page.locator('.palette li button').count()) > 0);
 	await page.keyboard.press('Escape');
 
@@ -1332,7 +1354,7 @@ console.log('\n  ── chronicle navigation ──');
 	await page.keyboard.press('/');
 	await page.waitForTimeout(300);
 	await page.keyboard.type('Habib Bourguiba');
-	await page.waitForTimeout(500);
+	await paletteReady(page);
 	await page.locator('.palette li button').first().click();
 	await page.waitForTimeout(700);
 	const tied = await page.locator('.bar.tied').count();
@@ -2313,7 +2335,7 @@ console.log('\n  ── connections ──');
 	await page.keyboard.press('/');
 	await page.waitForTimeout(300);
 	await page.keyboard.type('Trabelsi');
-	await page.waitForTimeout(600);
+	await paletteReady(page);
 	const kinds = await page.evaluate(
 		"Array.from(document.querySelectorAll('.palette li')).map(function (l) { return l.textContent || ''; }).join('|')"
 	);
@@ -3073,7 +3095,7 @@ console.log('\n  ── deep-link round trips ──');
 		await page.keyboard.press('/');
 		await page.waitForTimeout(300);
 		await page.keyboard.type('Habib Bourguiba');
-		await page.waitForTimeout(600);
+		await paletteReady(page);
 		await page.locator('.palette li button').first().click();
 		await page.waitForTimeout(800);
 		const h1 = await page.evaluate('window.history.length');
@@ -3107,7 +3129,7 @@ console.log('\n  ── deep-link round trips ──');
 		await page.keyboard.press('/');
 		await page.waitForTimeout(300);
 		await page.keyboard.type('Habib Bourguiba');
-		await page.waitForTimeout(600);
+		await paletteReady(page);
 		await page.locator('.palette li button').first().click();
 		await page.waitForTimeout(800);
 		const h1 = await page.evaluate('window.history.length');
@@ -3739,8 +3761,14 @@ if (runSection('data coverage')) {
 			const hs = Array.from(document.querySelectorAll('h2'));
 			const h = hs.find(function (el) { return (el.textContent || '').trim() === title; });
 			if (!h) return { heading: false, h2: hs.map(function (el) { return (el.textContent || '').trim(); }) };
-			let t = h.nextElementSibling;
-			while (t && t.tagName !== 'TABLE') t = t.nextElementSibling;
+			let t = null;
+			let s = h.nextElementSibling;
+			while (s && s.tagName !== 'H2') {
+				if (s.tagName === 'TABLE') { t = s; break; }
+				const inner = s.querySelector ? s.querySelector('table') : null;
+				if (inner) { t = inner; break; }
+				s = s.nextElementSibling;
+			}
 			if (!t) return { heading: true, table: false };
 			const rows = Array.from(t.querySelectorAll('tbody tr'));
 			const kin = function (name) {
