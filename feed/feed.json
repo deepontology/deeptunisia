@@ -3,6 +3,96 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:8a55ac50cdc34ef2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Conect- La Poste | vers un partenariat au service d’une économie responsable, inclusive et innovante",
+      "link": "https://kapitalis.com/tunisie/2026/12/30/conect-la-poste-vers-un-partenariat-au-service-dune-economie-responsable-inclusive-et-innovante/",
+      "published": "2026-12-30T21:55:48Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:e3e324e9249ba686",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Contrôles de fin d’année | 25 tonnes de denrées saisies par l’INSSPA",
+      "link": "https://kapitalis.com/tunisie/2026/12/30/controles-de-fin-dannee-25-tonnes-de-denrees-saisies-par-linsspa/",
+      "published": "2026-12-30T21:04:48Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:cfd20958b24278e3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Bourse de Tunis: Le Tunindex clôture mercredi dans le vert",
+      "link": "https://africanmanager.com/bourse-de-tunis-le-tunindex-cloture-mercredi-dans-le-vert-5/",
+      "published": "2026-12-30T20:44:54Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:f1ed7ce74669f277",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Fermeture de 32 établissements alimentaires pour non-respect des règles de sécurité sanitaire",
+      "link": "https://africanmanager.com/fermeture-de-32-etablissements-alimentaires-pour-non-respect-des-regles-de-securite-sanitaire/",
+      "published": "2026-12-30T20:43:20Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:2c22d0c23369dd16",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Tataouine : Un projet d’unité de transformation et d’exportation de poissons bleus à l’étude",
+      "link": "https://africanmanager.com/tataouine-un-projet-dunite-de-transformation-et-dexportation-de-poissons-bleus-a-letude/",
+      "published": "2026-12-30T20:41:35Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:0b709827b2c918e6",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La STEG chargée de réaliser une centrale photovoltaïque de 200 MW à Borj Bourguiba",
+      "link": "https://africanmanager.com/la-steg-chargee-de-realiser-une-centrale-photovoltaique-de-200-mw-a-borj-bourguiba/",
+      "published": "2026-12-30T20:39:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:d8f29ca6fa7e4bb2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Ariana | Fin de cavale pour un suspect visé par 45 avis de recherche",
+      "link": "https://kapitalis.com/tunisie/2026/12/30/ariana-fin-de-cavale-pour-un-suspect-vise-par-45-avis-de-recherche/",
+      "published": "2026-12-30T19:35:53Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:3dd5caaf010d5294",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo pour cette nuit en Tunisie",
+      "link": "https://kapitalis.com/tunisie/2026/12/30/meteo-pour-cette-nuit-en-tunisie/",
+      "published": "2026-12-30T18:48:08Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:nawaat:3dbdaea394844d8c",
+      "outlet": "Nawaat",
+      "outletId": "nawaat",
+      "title": "مماطلة السلطة دفعت المعطلين إلى تصعيد تحركاتهم: حوار مع كريم ترعة",
+      "link": "https://nawaat.org/2026/12/30/%d9%85%d9%85%d8%a7%d8%b7%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d8%af%d9%81%d8%b9%d8%aa-%d8%a7%d9%84%d9%85%d8%b9%d8%b7%d9%84%d9%8a%d9%86-%d8%a5%d9%84%d9%89-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af/",
+      "published": "2026-12-30T16:34:58Z",
+      "lang": "ar",
+      "author": "Mahdi Jlassi"
+    },
+    {
       "id": "feed:african-manager:691335e7420b38eb",
       "outlet": "African Manager",
       "outletId": "african-manager",
@@ -11908,96 +11998,6 @@
       "published": "2026-12-08T13:34:50Z",
       "lang": "fr",
       "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:40c17eba15ce9baf",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le 2ème « Nouvelle chance » dédié au décrochage scolaire",
-      "link": "https://africanmanager.com/la-deuxieme-edition-du-forum-nouvelle-chance-consacree-a-la-reinsertion-des-jeunes-en-situation-de-decrochage-scolaire/",
-      "published": "2026-12-08T13:32:44Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:da954934a42b182c",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "La Tunisie distinguée par l’UA pour l’inclusion économique des femmes",
-      "link": "https://africanmanager.com/la-tunisie-distinguee-par-lunion-africaine-pour-ses-avancees-en-matiere-dinclusion-economique-des-femmes-et-des-jeunes/",
-      "published": "2026-12-08T13:30:47Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:6d661f0b777a9538",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "City Cars : 15,4 MDT de restructuration entre actionnaires",
-      "link": "https://africanmanager.com/city-cars-154-mdt-de-restructuration-entre-actionnaires/",
-      "published": "2026-12-08T13:09:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:fe6005749d2438cc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Taysir : Une Horchani en retrait et un rendement bridé",
-      "link": "https://africanmanager.com/taysir-horchani-en-retrait-un-rendement-bride/",
-      "published": "2026-12-08T13:05:00Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:98be4207ca5e839a",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le Canada cherche à recruter des Tunisiens désireux d’y vivre et travailler",
-      "link": "https://africanmanager.com/le-canada-cherche-a-recruter-des-tunisiens-desireux-dy-vivre-et-travailler/",
-      "published": "2026-12-08T12:59:41Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a5714c89de5c6651",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Ben-Gvir propose de rejoindre l’opposition pour faciliter un gouvernement Netanyahu-Eisenkot !",
-      "link": "https://africanmanager.com/ben-gvir-propose-de-rejoindre-lopposition-pour-faciliter-un-gouvernement-netanyahu-eisenkot/",
-      "published": "2026-12-08T12:59:31Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:41ffe0697aee16dc",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le rabbin Dov Lando donne son feu vert à la poursuite des négociations",
-      "link": "https://africanmanager.com/le-rabbin-dov-lando-donne-son-feu-vert-a-la-poursuite-des-negociations/",
-      "published": "2026-12-08T12:45:13Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:7d150ff260c6ad60",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’évolution du système des marchés publics en colloque",
-      "link": "https://africanmanager.com/le-ministere-de-lequipement-organise-un-colloque-sur-levolution-du-systeme-des-marches-publics/",
-      "published": "2026-12-08T12:43:08Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:39c1fb48f0cea985",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "« Une voiture pour chaque famille » : Une baisse des prix prévue!",
-      "link": "https://africanmanager.com/une-voiture-pour-chaque-famille-une-baisse-des-prix-prevue/",
-      "published": "2026-12-08T12:40:45Z",
-      "lang": "fr",
-      "author": "Africanmanager"
     }
   ]
 }
