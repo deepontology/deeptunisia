@@ -1,0 +1,1929 @@
+# daily-2026-12-30: daily dataset sweep (full mode), consolidated candidate file
+#
+# Window swept: after 2026-12-29T13:56:12Z (newest item of the merged 2026-12-29
+#   sweep, ticket 0219, merged via PR #254) through 2026-12-30T13:54:06Z (newest
+#   item of the frozen window). Full-mode npm run feed loaded 1,200 items from
+#   origin/feed@2efb996; first pass skipped Inkyfada (connect timeout), retry
+#   reached all 7 outlets (+41 new, 41 aged out, 423 KB). Frozen window has 57
+#   items: African Manager 46, Kapitalis 9, Nawaat 2.
+# Previous sweep: 2026-12-29 merged at PR #254; canonical cutoff 2026-12-28.
+#   Baseline: 412 events, 4,110 cited sources (4,508 defined, 398 backing no
+#   claim), 320 institutions, 2,517 people, 3,055 positions, 2,551
+#   relationships, 122 contradictions.
+# Sources used: the frozen feed window, the base triage notes and the
+#   research-0225-* child files (arp-steg-loans, zenith-pompeo, cbf-olive-finance,
+#   elmed-report, jort-124, gate-of-africa-update, aksa-update), plus the official
+#   institutions and outlets cited per record.
+# Cutoff: the sweep read through 2026-12-30. Any merge adding a record dated
+#   after 2026-12-28 advances time.cutoff (candidates run to 2026-12-29).
+# CANDIDATES ARE PROPOSALS, NOT GRAPH DATA.
+
+sources:
+  - id: arp-plenary-summary-2026-12-29
+    title: ملخّص الجلسة العامة ليوم الثلاثاء 29 ديسمبر 2026
+    publisher: مجلس نواب الشعب (Assembly of the Representatives of the People)
+    date: '2026-12-29'
+    url: https://www.arp.tn/blog/1/post/29-2026-9888
+    tier: 2
+    lang: ar
+    excerpt: عقد مجلس نوّاب الشعب اليوم الثلاثاء 29 ديسمبر 2026 جلسة عامة برئاسة العميد إبراهيم بودربالة رئيس مجلس نوّاب
+      الشعب، وبحضور السيدة مشكاة سلامة الخالدي وزيرة المالية والوفد المرافق لها. ... ثم تمّ التصويت على مشروع القانون
+      المتعلّق بالموافقة على اتّفاقيّة الضّمان المبرمة بتاريخ 6 جانفي 2026 بين الجمهورية التّونسية والمصرف المغاربي
+      للاستثمار والتّجارة الخارجية والمتعلّقة بالقرض المسند إلى الشركة التونسية للكهرباء والغاز للمساهمة في تمويل
+      شراءاتها من الغاز الطبيعي (عدد 74/2026). 67 نعم 11 محتفظ و12 رفض.
+    note: "Official ARP plenary summary, read in full on 30 December 2026. States the vote on bill 74/2026 (67 for, 11
+      abstentions, 12 against) and the session metrics: start 10:10, adjourned 16:15, duration 6 hours 05 minutes,
+      attendance at start 82, 32 interventions, report presentation 1 hour 30 minutes, general debate 2 hours 40
+      minutes, minister's reply 28 minutes. Lists both bills 74/2026 and 66/2026 in the agenda, but records a vote only
+      on 74/2026. The stated purpose of bill 74/2026 is to support STEG's liquidity and help it meet its commitments to
+      suppliers, especially the Algerian side. The Finance Minister is also reported as announcing a contract for an
+      additional 30 MW turbine and 170 MW of capacity reinforcement for summer 2027-2028 preparation, and solar
+      water-heater/solar panel support for households. No adopted text, law number or 30 December summary is attached.
+      The URL /blog/1/post/9888 redirects to /blog/1/post/29-2026-9888; retrieved 30 December 2026 at about 14:04Z."
+  - id: arp-bill-074-file-2026-12-30
+    title: مشروع قانون عدد 2026/074 يتعلق بالموافقة على اتفاقية الضمان المبرمة بتاريخ 6 جانفي 2026 بين الجمهورية التونسية
+      والمصرف المغاربي للاستثمار والتجارة الخارجية
+    publisher: مجلس نواب الشعب (Assembly of the Representatives of the People)
+    date: '2026-12-30'
+    url: https://www.arp.tn/loi/project/4342
+    tier: 2
+    lang: ar
+    excerpt: "المرحلة: مشاريع ومقترحات قوانين مصادق عليه بالجلسة العامة. ... جلسة عامة متواصلة يومي الثلاثاء والأربعاء 29 و
+      30 ديسمبر 2026 للنظر في مشروعي القانونين عدد 2026/74 و2026/66."
+    note: ARP legislative file 4342 for bill 2026/074, retrieved 30 December 2026 at 14:06Z. Its stage is now "approved by
+      the plenary". The page lists the 29 December 2026 plenary as the only meeting in the plenary-level path; it also
+      shows deposit on 27 October 2026, referral on 2 November 2026 to the finance and budget committee, the 2 November
+      bureau meeting, and the 21 December 2026 committee hearing. Documents available are the scanned bureau decision
+      122287 (2 November 2026), the scanned committee report 123531 (created 23 December 2026, 15 pages) and the bill
+      text 122337. No separate approved text or promulgated law number is posted on the file at retrieval time.
+  - id: arp-bill-066-file-2026-12-30
+    title: مشروع قانون عدد 2026/066 يتعلق بالموافقة على اتفاقية الضمان المبرمة بتاريخ 15 جانفي 2026 بين الجمهورية التونسية
+      والبنك الأوروبي لإعادة الإعمار والتنمية
+    publisher: مجلس نواب الشعب (Assembly of the Representatives of the People)
+    date: '2026-12-30'
+    url: https://www.arp.tn/loi/project/4333
+    tier: 2
+    lang: ar
+    excerpt: "المرحلة: مشاريع ومقترحات قوانين معروضة على الجلسة العامة. ... جلسة عامة يوم الأربعاء 30 ديسمبر 2026 لمواصلة
+      النظر في مشروع القانون عدد 2026/66."
+    note: ARP legislative file 4333 for bill 2026/066, retrieved 30 December 2026 at 14:06Z. Its stage is "bills before the
+      plenary", not approved. The plenary-level path lists the 30 December 2026 session "to continue examining bill
+      2026/66", in addition to the 29-30 December continuous plenary. No vote, adoption or promulgated law is recorded
+      on the file.
+  - id: arp-proceeding-8129-2026-12-30
+    title: جلسة عامة يوم الأربعاء 30 ديسمبر 2026 لمواصلة النظر في مشروع القانون عدد 2026/66
+    publisher: مجلس نواب الشعب (Assembly of the Representatives of the People)
+    date: '2026-12-30'
+    url: https://www.arp.tn/proceeding/details/8129
+    tier: 2
+    lang: ar
+    excerpt: "تستأنف الجلسة العامة أشغالها يوم الأربعاء 30 ديسمبر 2026 بداية من الساعة العاشرة (10:00) صباحا لمواصلة النظر
+      في: مشروع قانون يتعلّق بالموافقة على اتفاقية الضمان المبرمة بتاريخ 15 جانفي 2026 بين الجمهورية التونسية والبنك
+      الأوروبي لإعادة الإعمار والتنمية ... عدد 2026/066."
+    note: Official ARP proceeding record 8129 for the 30 December 2026 continuation of the plenary on bill 2026/066,
+      retrieved at about 14:08Z. It gives only the scheduled agenda (resume at 10:00) and the bill link; no minutes,
+      vote or outcome are posted.
+  - id: arp-blog-feed-2026-12-30
+    title: مدونة مجلس نواب الشعب - Atom feed
+    publisher: مجلس نواب الشعب (Assembly of the Representatives of the People)
+    date: '2026-12-30'
+    url: https://www.arp.tn/blog/1/feed
+    tier: 2
+    lang: ar
+    excerpt: "<updated>2026-12-29T09:09:49Z</updated> ... عنوان: ملخّص الجلسة العامة ليوم الثلاثاء 29 ديسمبر 2026 ... رابط:
+      /blog/1/post/29-2026-9888 ... عنوان: لجنة النظام الداخلي تواصل النظر في شروط الترشح للانتخابات التشريعية ...
+      /blog/1/post/9889."
+    note: ARP blog Atom feed checked on 30 December 2026 at about 14:05Z and 14:08Z. The newest entries are post 9889
+      (internal rules committee, 29 December 2026), post 9888 (29 December plenary summary) and post 9887 (28 December
+      committee). No 30 December plenary summary or 30 December blog post was present at retrieval. The feed's displayed
+      updated timestamp is preserved as returned by the server; the entry titles and ids are the load-bearing part.
+  - id: am-arp-steg-adoption-2026-12-29
+    title: "ARP : adoption d'un prêt garanti de 30 M$ pour la STEG"
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/arp-adoption-dun-pret-garanti-de-30-m-pour-la-steg/
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a adopté, mardi en séance plénière, le projet de loi n° 74 de
+      2026 portant approbation de la convention de garantie conclue entre la République tunisienne et la Banque
+      maghrébine d'investissement et de commerce extérieur (BMICE), relative à un prêt de 30 millions de dollars
+      américains accordé à la Société tunisienne de l'électricité et du gaz (STEG) pour contribuer au financement de ses
+      achats de gaz naturel. Ladite loi a été adopté par 67 voix pour, 11 abstentions et 12 contre.
+    note: Seed item, read in full. Feed timestamp 2026-12-29T20:19:59Z. Gives the 67-11-12 tally, the 6 January 2026
+      guarantee agreement, fixed rate of 5.95% maintained for three years then SOFR plus 2 points on renewal, the
+      Finance Minister's remarks on diversifying financing partners, the earlier BMICE USD 30 million loan of 31
+      December 2021 at a fixed 3.6%, the 3,676 million dinars allocated to the 2027 hydrocarbon subsidy, about 1,388.8
+      million dinars of 2026 state guarantees for two external loans (EUR 384.8 million from BIRD/IBRD and USD 30
+      million from the Clean Technology Fund), and a 150 million dinar state guarantee in 2026 for gas purchases. The
+      page also carries an empty section heading "Règlement des créances et préparation de l'été 2028" before the share
+      widget; no body text follows it in the retrieved page.
+  - id: am-arp-steg-examines-2026-12-29
+    title: L'ARP examine deux accords de garantie de crédits au profit de la STEG
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/larp-examine-deux-accords-de-garantie-de-credits-au-profit-de-la-steg/
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a entamé, mardi, une séance plénière présidée par son président,
+      Brahim Bouderbala, et en présence de la ministre des Finances, Michket Slama Khaldi, pour examiner en urgence, à
+      la demande du gouvernement, deux projets de loi portant approbation de deux accords de garantie de crédits au
+      profit de la Société tunisienne de l'électricité et du gaz (STEG). ... S'agissant du projet de loi n° 74, Kettari
+      a indiqué que le financement de 30 millions de dollars permettra de couvrir environ 10 jours de consommation de
+      gaz naturel, sachant que la consommation mensuelle de la Tunisie oscille entre 95 et 120 millions de dollars.
+    note: "Start-of-session report, read in full. Feed timestamp 2026-12-29T15:02:04Z. Reports the opening of the plenary,
+      the presence of Brahim Bouderbala and Michket Slama Khaldi, the two bills (BMICE USD 30 million; EBRD EUR 43
+      million signed in Tunis on 15 January 2026 for the Grombalia-Kondar line), and finance committee chair Maher
+      Kettari's remarks: the USD 30 million covers about 10 days of gas consumption against a monthly bill of USD 95-120
+      million; interest and repayment start only on actual disbursement; gas purchase credits fell from about USD 75
+      million in 2020 to USD 40 million, then USD 20-25 million, and about USD 10 million at present. No vote is
+      reported in this piece."
+  - id: am-steg-state-shield-2026-12-30
+    title: L'État maintient son bouclier financier pour la STEG
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/letat-maintient-son-bouclier-financier-pour-la-steg/
+    tier: 3
+    lang: fr
+    excerpt: Lors de la séance plénière de l'Assemblée des représentants du peuple, tenue mardi 29 décembre 2026, Mme El
+      Khaldi a précisé que l'intervention du ministère des Finances dans le cadre du projet de loi n° 74 de 2026 ne se
+      limite pas à l'approbation d'un financement ; elle porte essentiellement sur l'octroi d'une garantie de l'État
+      pour un prêt accordé à la STEG, destiné à financer ses achats de gaz naturel.
+    note: Follow-up on the 29 December sitting, read in full. Feed timestamp 2026-12-30T08:36:23Z. Confirms the sitting date
+      (Tuesday 29 December 2026), the Finance Minister's name variant Mechkat Salama El Khaldi, the 6 January 2026 BMICE
+      guarantee agreement and the diversification rationale. No vote tally and no mention of the 30 December sitting.
+  - id: nessma-tap-steg-30m-2026-12-29
+    title: Le Parlement adopte un prêt de 30 millions de dollars pour la STEG
+    publisher: Nessma TV (TAP dispatch)
+    date: '2026-12-29'
+    url: https://www.nessma.tv/fr/nationale/actu/le-parlement-adopte-un-pret-de-30-millions-de-dollars-pour-la-steg/613960
+    tier: 2
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a adopté, lors d'une séance plénière tenue ce mardi, le projet de
+      loi n° 74 de 2026 portant approbation de la convention de garantie conclue entre la République tunisienne et la
+      Banque maghrébine d'investissement et du commerce extérieur (BMICE). Ce texte concerne un prêt de 30 millions de
+      dollars accordé à la Société tunisienne de l'électricité et du gaz (STEG) pour contribuer au financement de ses
+      achats de gaz naturel, avec 67 voix pour, 11 abstentions et 12 voix contre. ... La période de remboursement est de
+      trois ans, avec le paiement des intérêts tous les six mois et le remboursement du principal en une seule échéance
+      après 36 mois à compter de la date du tirage, sans commissions.
+    note: "TAP dispatch published with TAP byline on Nessma TV, read in full. Publication time on page: Mardi 29 Décembre
+      2026 - 17:36 (Tunis), article:published_time 2026-12-29T17:36Z in page metadata. Gives the tally, the 5.95% fixed
+      rate for three years, SOFR plus two points on renewal, the three-year repayment, semi-annual interest, principal
+      in one instalment after 36 months and no commissions, and the Finance Minister's diversification statement. The
+      direct TAP permalink did not render article body on retrieval from this host, so the TAP dispatch is cited through
+      this Nessma relay. A Nessma English version (613962) rendered BMICE as \"Arab Bank for Investment and Foreign
+      Trade\", a mistranslation not adopted here."
+  - id: businessnews-steg-arp-guarantee-2026-12-29
+    title: "Steg : l'ARP approuve la garantie de l'État pour un emprunt destiné aux achats de gaz"
+    publisher: Business News
+    date: '2026-12-29'
+    url: https://businessnews.com.tn/2026/12/29/steg-larp-approuve-la-garantie-de-letat-pour-un-emprunt-destine-aux-achats-de-gaz/1435803
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a adopté, mardi 29 décembre 2026, le projet de loi autorisant la
+      garantie de l'État pour un prêt accordé à la Société tunisienne de l'électricité et du gaz (Steg) par la Banque
+      maghrébine d'investissement et de commerce extérieur (BMICE), destiné à financer ses achats de gaz naturel. Le
+      texte a été adopté par 67 voix pour, douze contre et onze abstentions.
+    note: Read in full, byline Raouf Ben Hedi, published 29 December 2026 at 18:21 Tunis (article:published_time
+      2026-12-29T17:21:41Z). Confirms 67-12-11 tally and 6 January 2026 guarantee agreement; notes deputies criticised
+      recurrent borrowing and called for a financial restructuring of STEG, and that the Finance Minister said the state
+      continued supporting STEG through hydrocarbon compensation credits.
+  - id: mosaique-steg-30m-2026-12-29
+    title: "ARP : Un prêt de 30 millions de dollars pour la STEG"
+    publisher: Mosaique FM
+    date: '2026-12-29'
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1541960/arp-un-pret-de-30-millions-de-dollars-pour-la-steg
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a adopté, ce mardi 29 décembre 2026, le projet de loi n°74 de
+      2026 relatif à l'approbation de la convention de garantie conclue entre la République tunisienne et la Banque
+      maghrébine d'investissement et de commerce extérieur (BMICE). D'un montant de 30 millions de dollars, soit environ
+      93 millions de dinars, ce prêt est destiné à financer les achats de gaz naturel de la Société tunisienne de
+      l'électricité et du gaz (STEG). Le projet de loi a recueilli 67 voix pour, contre 12 voix contre, tandis que 11
+      députés se sont abstenus.
+    note: Read via page HTML meta description and article payload, which carry the full body and tally; page date 29
+      December 2026, time shown in search index 17:30. Same tally and amount as ARP. Headline varies between "Un prêt de
+      30 millions de dollars" and "Un prêt de 93 MD".
+  - id: managers-steg-arp-guarantee-2026-12-29
+    title: L'ARP adopte la garantie d'un prêt de 30 M$ pour aider la STEG à régler ses achats de gaz naturel
+    publisher: Managers
+    date: '2026-12-29'
+    url: https://managers-tn.com/2026/12/29/larp-adopte-la-garantie-dun-pret-de-30-m-pour-aider-la-steg-a-regler-ses-achats-de-gaz-naturel
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a adopté, aujourd'hui, mardi 29 décembre 2026, le projet de loi
+      relatif à l'accord de garantie conclu entre l'État tunisien et la Banque maghrébine d'investissement et de
+      commerce extérieur (BMICE), portant sur un prêt de 30 millions de dollars accordé à la Société tunisienne de
+      l'électricité et du gaz (STEG). Le texte, portant le numéro 2026/74, a été approuvé par 67 voix pour, contre 12
+      voix et 11 abstentions.
+    note: Read in full, byline Ameni Mejri, dated Tuesday 29 December 2026. Confirms tally and 5.95% fixed rate for three
+      years then SOFR plus 2 points. It also states the loan agreement was signed on 19 December 2025 while the
+      guarantee convention was concluded on 6 January 2026; the 19 December 2025 loan date appears in no primary record
+      retrieved here and is not adopted in the event summary. Says suppliers are notably Algerian public companies.
+  - id: leconomiste-steg-guarantee-2026-12-29
+    title: "STEG : le Parlement garantit un prêt de 30 millions de dollars"
+    publisher: L'Economiste Maghrebin
+    date: '2026-12-29'
+    url: https://www.leconomistemaghrebin.com/2026/12/29/steg-le-parlement-garantit-un-pret-de-30-millions-de-dollars
+    tier: 3
+    lang: fr
+    excerpt: Le Parlement a adopté, par 67 voix contre 12 et 11 abstentions, la garantie de l'État sur un prêt de 30
+      millions de dollars (environ 93 millions de dinars). La Banque maghrébine d'investissement et de commerce
+      extérieur accorde ce prêt pour financer les achats de gaz naturel de la STEG. La société est endettée à hauteur de
+      7,3 milliards de dinars et attend environ 6 milliards de dinars de créances clients.
+    note: Read in full, byline Nadia Dejoui, published 29 December 2026 at 17:53 Tunis (article:published_time
+      2026-12-29T16:53:28Z). Confirms tally, BMICE, gas purchases, and adds STEG debt of 7.3 billion dinars and about 6
+      billion dinars of customer receivables.
+  - id: diwan-steg-30m-adopted-2026-12-29
+    title: مجلس النواب يصادق على قرض للستاغ بقيمة 30 مليون دولار
+    publisher: Diwan FM
+    date: '2026-12-29'
+    url: https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%82%D8%B1%D8%B6-%D9%84%D9%84%D8%B3%D8%AA%D8%A7%D8%BA-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1
+    tier: 3
+    lang: ar
+    excerpt: صادق مجلس نواب الشعب خلال جلسة عامة اليوم الثلاثاء على مشروع قانون يتعلق بالموافقة على اتفاقية الضمان المبرمة
+      بتاريخ 6 جانفي 2026 بين الجمهورية التونسية والمصرف المغاربي للاستثمار والتجارة الخارجية، والمتعلّقة بالقرض المسند
+      إلى الشركة التونسية للكهرباء والغاز للمساهمة في تمويل شراءاتها من الغاز الطبيعي عدد 2026/74 بـرمته بـ67 نعم 11
+      إحتفاظ و12 رفض.
+    note: Read in full; updated 29 December 2026 at 16:50 Tunis (datePublished 2026-12-29 16:47:36). Confirms adoption, bill
+      number, USD 30 million and exact tally in Arabic. The page's related links include a later Diwan piece on 30
+      December.
+  - id: lapresse-arp-steg-2026-12-29
+    title: "ARP : gaz naturel et ligne Kondar-Grombalia, deux crédits pour la STEG"
+    publisher: La Presse de Tunisie
+    date: '2026-12-29'
+    url: https://www.lapresse.tn/2026/12/29/arp-gaz-naturel-et-ligne-kondar-grombalia-deux-credits-pour-la-steg
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple (ARP) a entamé, mardi, une séance plénière présidée par son président,
+      Brahim Bouderbala, et en présence de la ministre des Finances, Michket Slama Khaldi, pour examiner en urgence, à
+      la demande du gouvernement, deux projets de loi portant approbation de deux accords de garantie de crédits au
+      profit de la Société tunisienne de l'électricité et du gaz (STEG). ... S'agissant du projet de loi n° 74, Kettari
+      a indiqué que le financement de 30 millions de dollars permettra de couvrir environ 10 jours de consommation de
+      gaz naturel, sachant que la consommation mensuelle de la Tunisie oscille entre 95 et 120 millions de dollars.
+    note: Read in full; published 29 December 2026, article:published_time 2026-12-29T16:32:08Z. Its body reproduces almost
+      word for word the African Manager start-of-session report; no vote tally or adoption sentence appears on the page
+      (checked for "67", "adopt", "vote"). Corroborates session start, the two bills and Kettari's remarks, but is not
+      an independent witness of those passages.
+  - id: ansa-steg-loan-2026-12-30
+    title: Via libera del Parlamento di Tunisi al prestito per l'acquisto di gas algerino
+    publisher: ANSAmed (ANSA)
+    date: '2026-12-30'
+    url: https://www.ansa.it/ansamed/it/notizie/rubriche/economia/2026/12/30/via-libera-del-parlamento-di-tunisi-al-prestito-per-lacquisto-di-gas-algerino_fedd1b88-95fc-42f5-9587-adb969ef2a57.html
+    tier: 3
+    lang: it
+    excerpt: TUNISI - Il Parlamento tunisino ha approvato ieri la convenzione di garanzia statale relativa a un prestito di
+      30 milioni di dollari (circa 93 milioni di dinari tunisini), concesso dalla Banca maghrebina per gli investimenti
+      e il commercio estero (Bmice) alla Società tunisina dell'elettricità e del gas (Steg) per finanziare gli acquisti
+      di gas naturale. Lo riferisce l'agenzia di stampa tunisina Tap. Il provvedimento, relativo all'accordo siglato il
+      6 gennaio 2026, è stato adottato con 67 voti favorevoli, 12 contrari e 11 astensioni.
+    note: Read in full; published 30 December 2026 at 13:47. Cites TAP for the 29 December adoption and tally, names
+      Sonatrach as the Algerian supplier, and reports STEG debt of 7.3 billion dinars.
+  - id: mosaique-steg-43m-2026-12-30
+    title: "ARP: Examen d'un deuxième prêt à la STEG"
+    publisher: Mosaique FM
+    date: '2026-12-30'
+    url: https://www.mosaiquefm.net/fr/national-tunisie/1542013/arp-examen-d-un-deuxieme-pret-a-la-steg
+    tier: 3
+    lang: fr
+    excerpt: La séance plénière de l'Assemblée des représentants du peuple (ARP) reprend, ce mercredi 30 décembre 2026, à
+      partir de 10 heures, ses travaux consacrés à l'examen du projet de loi n° 2026/066, relatif à l'approbation de la
+      convention de garantie, conclue le 15 janvier 2026, entre la République tunisienne et la Banque européenne pour la
+      reconstruction et le développement (BERD). ... Les députés poursuivront l'examen du projet de loi, en vue de se
+      prononcer sur la convention de garantie.
+    note: Published 30 December 2026 at 07:36 (Tunis). Read via page HTML payload and search-index body; page date confirms
+      the 30 December resumption at 10:00 on bill 66/2026, EUR 43 million plus EUR 2.6 million grant, with Economy and
+      Planning Minister Samir Abdelhafidh present. No adoption or tally is reported; the piece describes the vote as
+      still to come.
+  - id: nessma-steg-43m-2026-12-30
+    title: "ARP : examen d'un prêt de 43 millions d'euros pour une ligne électrique"
+    publisher: Nessma TV
+    date: '2026-12-30'
+    url: https://www.nessma.tv/fr/nationale/actu/larp-examine-une-convention-de-pret-de-43-millions-deuros-pour-une-ligne-electrique/614160
+    tier: 3
+    lang: fr
+    excerpt: L'Assemblée des représentants du peuple examine, lors d'une plénière tenue aujourd'hui mercredi sous la
+      présidence de IBrahim Bouderbala et en présence du ministre de l'Économie et de la Planification, Samir
+      Abdelhafidh, le projet de loi numéro 66 de 2026 ... L'Assemblée des représentants du peuple avait adopté, hier
+      mardi 29 décembre 2026 ... le projet de loi numéro 74 de 2026 ... Le projet de loi a recueilli l'approbation de 67
+      députés, tandis que 11 députés se sont abstenus et 12 ont voté contre.
+    note: Read in full; published Wednesday 30 December 2026 at 11:57 (article:published_time 2026-12-30T11:57Z). Confirms
+      the 30 December sitting is examining bill 66/2026, with no vote yet, and recaps the 29 December bill 74 adoption
+      and 67-11-12 tally. Says the line runs between Bou Argoub and Kondar; the ARP record and bill title give
+      Grombalia-Kondar, and Bou Argoub appears to be an error in this relay.
+  - id: diwan-kettari-90pct-2026-12-30
+    title: "ماهر الكتاري: 90% من قروض السنة الجارية استثمارية"
+    publisher: Diwan FM
+    date: '2026-12-30'
+    url: https://diwanfm.net/news/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%85%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%B1%D9%8A%3A-90%25-%D9%85%D9%86-%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: وأوضح الكتاري، في تصريح لديوان اف ام على هامش استئناف الجلسة العامة اليوم النظر في اتفاقية ضمان قرض بقيمة 43
+      مليون أورو من البنك الأوروبي لإعادة الإعمار والتنمية لفائدة الشركة التونسية للكهرباء والغاز لإنجاز خط كهربائي بين
+      قرمبالية وكندار ... ورداً على انتقادات نيابية بشأن قرض الغاز الطبيعي بقيمة 30 مليون دولار المصادق عليه أمس ...
+    note: Read in full; published 30 December 2026 at 13:46 Tunis (datePublished 2026-12-30 13:46:45), before the 13:54Z
+      cutoff. Places Kettari's remarks on the margin of the resumed plenary examining the EUR 43 million EBRD loan, and
+      refers to the USD 30 million gas loan as approved "yesterday". Confirms the 30 December session was in progress
+      and bill 66/2026 was still under examination; no adoption reported.
+  - id: tn-ar-steg-43m-2026-12-30
+    title: "الستاغ: البرلمان ينظر في قرض بـ43 مليون أورو وهبة بـ2.6 مليون أورو لتعزيز شبكة الكهرباء"
+    publisher: Tunisie Numerique (Arabic edition)
+    date: '2026-12-30'
+    url: http://ar.tunisienumerique.com/%d8%a7%d9%84%d8%b3%d8%aa%d8%a7%d8%ba-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d9%8a%d9%86%d8%b8%d8%b1-%d9%81%d9%8a-%d9%82%d8%b1%d8%b6-%d8%a8%d9%8043-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%a3
+    tier: 3
+    lang: ar
+    excerpt: ينظر مجلس نواب الشعب، اليوم الأربعاء 30 ديسمبر 2026، في مشروع القانون عدد 66 لسنة 2026، المتعلق بالموافقة على
+      اتفاقية الضمان الخاصة بتمويل مشروع إنجاز خط كهربائي بين قرمبالية وكندار. ... وفي حين تمت المصادقة على مشروع
+      القانون المتعلق بضمان قرض تمويل مشتريات الغاز الطبيعي، لا يزال مشروع القانون الخاص بتمويل الخط الكهربائي بين
+      قرمبالية وكندار قيد النظر بالبرلمان.
+    note: Published 30 December 2026, read through search-index full text; direct fetch returned a Cloudflare challenge from
+      this host. Explicitly states that while the gas-purchase loan bill was approved, the Grombalia-Kondar line bill
+      was still under consideration in parliament. It also gives the bill 66/2026 terms (EUR 43 million loan plus EUR
+      2.6 million grant, 18-year repayment with 5-year grace, 4-year works, 6-month reference rate plus one percentage
+      point) and notes the two loans respond to different STEG needs. No adoption of bill 66/2026 is reported.
+  - id: zenith-rns-pompeo-letter-2026-12-29
+    title: Secretary Pompeo Proposes Visit to Tunisia to Advance Finalisation of a Comprehensive Settlement
+    publisher: Zenith Energy Ltd (regulatory announcement, via FCA National Storage Mechanism)
+    date: '2026-12-29'
+    url: https://data.fca.org.uk/artefacts/NSM/GNW/2f8b7f31-daf9-4774-939a-6f345d560350.html
+    tier: 2
+    lang: en
+    excerpt: Zenith announces today that a letter has been sent to His Excellency Kais Saied, President of the Republic of
+      Tunisia, in which Secretary Pompeo and CNQ Global Advisors have sought approval for a meeting with the President
+      in the new year. Subject to such approval, Secretary Pompeo would travel to Tunisia accompanied by Ambassador Hood
+      to meet with the President and other Tunisian officials, with the objective of agreeing on the parameters and
+      advancing negotiations towards a comprehensive settlement to resolve all pending proceedings between Zenith's UK
+      subsidiaries and the Republic of Tunisia. [...] The aim is to achieve a mutually beneficial agreement that
+      respects Tunisia's sovereignty, serves its national interests, protects Zenith's legitimate interests and sends a
+      positive message regarding Tunisia's openness to foreign investment.
+    note: Read in full on 2026-12-30 from the FCA National Storage Mechanism copy of the GlobeNewswire release, dated 29
+      December 2026. Direct GlobeNewswire URL
+      https://globenewswire.com/news-release/2026/12/29/3427964/0/en/secretary-pompeo-proposes-visit-to-tunisia-to-advance-finalisation-of-a-comprehensive-settlement.html
+      returns HTTP 403 to automated fetch; the same release is mirrored on Investegate and Euronext company news. The
+      release gives no sending date for the letter and no financial terms, says Secretary Pompeo and Ambassador Hood are
+      acting in a private capacity, and states there can be no assurance the meeting will take place or a settlement
+      concluded. It recalls the earlier announcements of 27 October 2026, 2 December 2026 and 23 December 2026, and
+      quotes comments from Pompeo and Hood.
+  - id: am-zenith-pompeo-letter-2026-12-29
+    title: "Zenith : Pompeo propose une visite en Tunisie pour avancer l'accord"
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/zenith-energy-pompeo-propose-une-visite-en-tunisie-pour-faire-avancer-un-accord/
+    tier: 3
+    lang: fr
+    excerpt: La compagnie pétrolière Zenith Energy a annoncé mardi qu'une lettre a été envoyée aux autorités tunisiennes
+      dans laquelle l'ex secrétaire d'Etat américain Pompeo et CNQ Global Advisors proposent de se rendre en Tunisie
+      pour « convenir des paramètres et de faire progresser les négociations en vue d'un règlement global pour résoudre
+      toutes les procédures en cours entre les filiales britanniques de Zenith et la République tunisienne », rapporte
+      le Manila Times. L'objectif est de parvenir à un accord mutuellement avantageux qui respecte la souveraineté de la
+      Tunisie, serve ses intérêts nationaux, protège les intérêts légitimes de Zenith et envoie un message positif quant
+      à l'ouverture de la Tunisie aux investissements étrangers, ajoute la même source.
+    note: Seed item, read in full on 2026-12-30; published 29 December 2026 at 14:55Z. Credits the Manila Times; the Manila
+      Times article URL was not retrieved, and the paragraph appears to relay the GlobeNewswire release. It says the
+      letter went to "autorités tunisiennes", whereas the primary release names President Kais Saied and describes a
+      request for approval of a meeting with him in the new year. It gives no date for the letter.
+  - id: terafinances-zenith-pompeo-2026-12-29
+    title: "Contentieux Zenith-Tunisie : Mike Pompeo sollicite un entretien avec le président de la République"
+    publisher: Tera Finances
+    date: '2026-12-29'
+    url: https://terafinances.com/contentieux-zenith-tunisie-mike-pompeo-sollicite-un-entretien-avec-le-president-de-la-republique-812
+    tier: 4
+    lang: fr
+    excerpt: Dans un communiqué publié mardi 29 décembre 2026, Zenith Energy a annoncé qu'une lettre avait été adressée au
+      président de la République, Kaïs Saïed, dans laquelle Mike Pompeo et son cabinet de conseil, CNQ Global Advisors,
+      sollicitent son accord pour une rencontre en 2027. [...] Zenith Energy a tenu à préciser que les deux anciens
+      responsables américains interviennent à titre privé dans ce dossier. [...] Le groupe reconnaît toutefois qu'aucune
+      garantie ne peut être donnée quant à la tenue de la rencontre sollicitée ou à la conclusion d'un accord. Il n'a
+      communiqué ni la date d'envoi de la lettre ni les conditions financières d'un éventuel règlement.
+    note: Read in full on 2026-12-30; published 29 December 2026 at 16:51. Confirms the addressee is President Kais Saied,
+      that the request is for a meeting in 2027, that Pompeo and Hood act in a private capacity, and that Zenith
+      disclosed neither the date the letter was sent nor any financial terms. Recalls the ICSID case ARB/23/18, the
+      suspended procedure and the claim of about USD 573 million, which it describes as the claimants' demand and not an
+      award.
+  - id: webdo-zenith-pompeo-2026-12-30
+    title: "Litige de 573 M$ avec Zenith Energy : Mike Pompeo veut rencontrer Kaïs Saïed"
+    publisher: Webdo
+    date: '2026-12-30'
+    url: https://www.webdo.tn/fr/actualite/national/litige-de-573-m-avec-zenith-energy-mike-pompeo-veut-rencontrer-kais-saied/410422
+    tier: 3
+    lang: fr
+    excerpt: Dans un communiqué publié le 29 décembre 2026, Zenith Energy indique qu'une lettre a été envoyée à Kaïs Saïed
+      afin d'obtenir son accord pour une rencontre au cours de la nouvelle année. [...] Les deux anciens responsables
+      américains interviennent toutefois à titre privé, en qualité de conseillers de l'entreprise, et non comme
+      représentants de l'administration américaine. Zenith précise également qu'aucune garantie ne peut être donnée
+      quant à la tenue de cette rencontre ou à la conclusion d'un accord.
+    note: Read in full on 2026-12-30; published 30 December 2026 at 07:45 by Wided Belhaj. States that the request was sent
+      to the Tunisian president but that no official confirmation of a meeting has been announced. Recalls the 27
+      October, 2 December and 23 December 2026 milestones and the roughly USD 572.65 million claim, described as the
+      investors' demand.
+  - id: leconomiste-zenith-pompeo-2026-12-30
+    title: "Différend pétrolier : Mike Pompeo sollicite une audience auprès de Kaïs Saïed"
+    publisher: L'Économiste Maghrébin
+    date: '2026-12-30'
+    url: https://www.leconomistemaghrebin.com/2026/12/30/differend-petrolier-mike-pompeo-sollicite-une-audience-aupres-de-kais-saied/
+    tier: 3
+    lang: fr
+    excerpt: L'ancien secrétaire d'État américain Mike Pompeo souhaite rencontrer le président Kaïs Saïed en 2027 pour faire
+      avancer le règlement du différend entre la société britannique Zenith Energy et l'État tunisien. Dans un
+      communiqué publié le 29 décembre 2026, l'entreprise indique avoir adressé une lettre en ce sens au chef de l'État.
+      Aucune confirmation officielle du rendez-vous n'a été annoncée. [...] Tous deux agissent à titre privé, en tant
+      que conseillers de Zenith, et ne représentent pas l'administration américaine.
+    note: Read in full on 2026-12-30; published 30 December 2026 at 12:33 by Hamza Marzouk. States that no official
+      confirmation of the meeting has been announced and gives the claim as about USD 572.65 million excluding interest,
+      described as an investor demand and not a judgment against the Tunisian state.
+  - id: cbf-communique-campagne-oleicole-2026-12-28
+    title: Communique du Conseil bancaire et financier sur le financement de la campagne oleicole 2026-2027 (texte arabe)
+    publisher: Conseil bancaire et financier (CBF)
+    date: '2026-12-28'
+    url: https://www.cbf.org.tn/wp-content/uploads/2026/12/Communique_campagne_oleicole_2026-2027_compresse.jpg
+    tier: 2
+    lang: ar
+    excerpt: تونس، في 28 ديسمبر 2026 بلاغ في إطار التزامه المتواصل بدعم الاقتصاد الوطني ومساندة القطاعات الاستراتيجية، يؤكد
+      المجلس البنكي والمالي حرص البنوك التونسية على مواصلة الاضطلاع بدورها في تمويل مختلف المتداخلين في منظومة زيت
+      الزيتون، وذلك بمناسبة موسم 2026-2027.
+    note: "Primary record. One-page Arabic statement titled \"بلاغ\" on CBF letterhead, dateline \"تونس، في 28 ديسمبر 2026\"
+      (Tunis, 28 December 2026), signed \"المجلس البنكي والمالي\". JPG fetched HTTP 200 on 2026-12-30, 1240x1754 pixels.
+      It is displayed in the cbf.org.tn homepage slider under the same basename as ..._compresse-1.jpg (1240x1457; also
+      fetched HTTP 200), while the CBF news feed and sitemap still end with the 19 October 2026 post and carry no post
+      for this statement. Full text read from the image: banks continue their role financing olive-sector operators for
+      2026-2027; given the sector's economic importance and central role in agricultural activity and exports, banks
+      provide banking support and necessary financing under applicable conditions and procedures, from olive harvesting
+      and processing to marketing and export; beneficiaries include small farmers, olive producers, mill owners (\"أصحاب
+      المعاصر\") and firms active in marketing and export; banks make available financing mechanisms suited to activity
+      needs and to production, processing and marketing operations so operators can meet the season's requirements and
+      continue activity; the CBF renews the banking sector's commitment to accompany operators and support the 2026-2027
+      olive season. No amount, rate, volume, term, calendar, person, meeting, branch instruction, cold storage or
+      transport is mentioned. The title here is descriptive; the document itself is titled \"بلاغ\"."
+  - id: businessnews-cbf-olive-2026-12-29
+    title: "Huile d'olive : les banques tunisiennes mobilisent les financements pour la campagne 2026-2027"
+    publisher: Business News
+    date: '2026-12-29'
+    url: https://businessnews.com.tn/2026/12/29/huile-dolive-les-banques-tunisiennes-mobilisent-les-financements-pour-la-campagne-2026-2027/1435785/
+    tier: 3
+    lang: fr
+    excerpt: Dans un communiqué publié lundi 28 décembre 2026, le Conseil bancaire et financier (CBF) a réaffirmé
+      l'engagement des banques tunisiennes à soutenir la filière oléicole, compte tenu de son importance économique et
+      de son rôle dans l'activité agricole et les exportations nationales.
+    note: "Published 29 December 2026 at 16:58 Tunis (updated 17:00), by Imen Nouira. Explicitly dates the communique to
+      Monday 28 December 2026. Matches the primary text: small farmers, olive producers, mill owners and
+      marketing/export firms; financing mechanisms for liquidity, production, processing and marketing; conditions and
+      procedures in force. Adds context on BCT note 254/2026 of 16 October 2026 and Onagri export receipts of 4.78
+      billion dinars over the first ten months of 2025-2026 (+41.2%). Does not mention branches, cold storage or
+      transport."
+  - id: leconomistemaghrebin-cbf-olive-2026-12-29
+    title: "Or vert en Tunisie : les banques sortent l'artillerie lourde pour la campagne 2026-2027"
+    publisher: L'Economiste Maghrebin
+    date: '2026-12-29'
+    url: https://www.leconomistemaghrebin.com/2026/12/29/or-vert-en-tunisie-les-banques-sortent-lartillerie-lourde-pour-la-campagne-2026-2027/
+    tier: 3
+    lang: fr
+    excerpt: Dans un communiqué publié le lundi 28 décembre 2026, le Conseil bancaire et financier (CBF) a renouvelé son
+      engagement en faveur de ce pilier de l'économie nationale, soulignant son poids déterminant tant dans l'activité
+      agricole que dans la balance commerciale du pays.
+    note: Published 29 December 2026 at 18:16, by Talel Bahoury. Explicitly dates the communique to Monday 28 December 2026.
+      Relays the same beneficiaries and value-chain financing under banks' conditions and procedures; adds the BCT note
+      254/2026 of 16 October 2026 and the same Onagri 4.78 billion dinars / +41.2% figure. Does not mention branches,
+      cold storage or transport.
+  - id: lapresse-cbf-olive-2026-12-30
+    title: "Campagne oléicole 2026-2027 : les banques tunisiennes au secours des producteurs d'huile d'olive"
+    publisher: La Presse de Tunisie
+    date: '2026-12-30'
+    url: https://www.lapresse.tn/2026/12/30/campagne-oleicole-2026-2027-les-banques-tunisiennes-au-secours-des-producteurs-dhuile-dolive/
+    tier: 3
+    lang: fr
+    excerpt: Le secteur bancaire tunisien met à la disposition des différents intervenants de la filière oléicole des
+      mécanismes de financement adaptés à leurs besoins, afin de soutenir les activités de production, de transformation
+      et de commercialisation de l'huile d'olive et d'accompagner le bon déroulement de la campagne agricole 2026-2027,
+      a annoncé le Conseil Bancaire et Financier (CBF).
+    note: "Published 30 December 2026, unsigned La Presse byline. Attributes the account to a CBF communique without giving
+      its date. Matches the primary: small farmers, olive producers, mill owners and marketing/export firms; liquidity
+      from harvest and processing to marketing and export; conditions in force in banks. Adds context on President Kais
+      Saied's 18 December 2026 audience with Agriculture Minister Ezzeddine Ben Cheikh and the price decline. Does not
+      mention branches, cold storage or transport."
+  - id: nessma-cbf-olive-2026-12-30
+    title: Les banques tunisiennes déploient des mécanismes de financement pour les intervenants de la filière oléicole
+    publisher: Nessma TV
+    date: '2026-12-30'
+    url: https://www.nessma.tv/fr/nationale/actu/les-banques-tunisiennes-deploient-des-mecanismes-de-financement/614132
+    tier: 3
+    lang: fr
+    excerpt: Le Conseil bancaire et financier a indiqué que le secteur bancaire tunisien met à la disposition des différents
+      intervenants de la filière oléicole des mécanismes de financement adaptés.
+    note: "Published 30 December 2026 at 11:47. Relays the same CBF statement: all sector operators including small farmers,
+      olive producers, mill owners and marketing/export companies; liquidity from harvest and processing to marketing
+      and export; conditions and procedures in force at banks; context on the 18 December 2026 presidential audience.
+      Does not date the statement, mention branches, cold storage or transport."
+  - id: directinfo-wmc-cbf-olive-2026-12-30
+    title: "Campagne oléicole 2026-2027 : des mécanismes de financement mis à la disposition des professionnels du secteur"
+    publisher: Webmanagercenter (Direct Info)
+    date: '2026-12-30'
+    url: https://directinfo.webmanagercenter.com/2026/12/30/campagne-oleicole-des-mecanismes-de-financement-mis-a-la-disposition-des-professionnels-du-secteur/
+    tier: 3
+    lang: fr
+    excerpt: Le Conseil bancaire et financier (CBF) a annoncé que le secteur bancaire tunisien met à la disposition des
+      différents intervenants de la filière oléicole des mécanismes de financement adaptés à leurs besoins liés à la
+      poursuite de leurs activités, ainsi qu'au financement des opérations de production, de transformation et de
+      commercialisation.
+    note: "Published 30 December 2026. Relays the CBF communique: small farmers, olive producers, mill owners and
+      marketing/export firms; liquidity across the production chain under bank conditions and procedures; context on the
+      18 December 2026 presidential audience. Does not date the statement, mention branches, cold storage or transport."
+  - id: tunisienumerique-en-cbf-olive-2026-12-30
+    title: Tunisian banks offer financing mechanisms to support the 2026-2027 olive oil season
+    publisher: Tunisie Numerique (English)
+    date: '2026-12-30'
+    url: https://news-tunisia.tunisienumerique.com/tunisian-banks-offer-financing-mechanisms-to-support-the-2026-2027-olive-oil-season/
+    tier: 3
+    lang: en
+    excerpt: Tunisia's Banking and Financial Council (CBF) has announced that the banking sector is making financing
+      mechanisms available to stakeholders across the olive oil industry to support production, processing and marketing
+      activities during the 2026-2027 agricultural season.
+    note: "Published 30 December 2026, by Yassine Atoui. Matches the primary: small-scale farmers and olive producers, mill
+      operators, marketing companies and exporters; liquidity from harvest and processing to marketing and exports;
+      financing subject to each bank's conditions and procedures. Explicitly notes that the statement does not specify
+      total financing, interest rates or repayment periods. Does not mention branches, cold storage or transport."
+  - id: mediaterranee-cbf-olive-2026-12-30
+    title: Les banques tunisiennes promettent des prêts aux oléiculteurs, sans montant
+    publisher: Mediaterranee
+    date: '2026-12-30'
+    url: http://www.mediaterranee.com/3032026-les-banques-tunisiennes-promettent-des-prets-aux-oleiculteurs-sans-montant.html
+    tier: 4
+    lang: fr
+    excerpt: Les banques tunisiennes s'engagent à financer la filière de l'huile d'olive pendant la campagne 2026-2027, des
+      petits agriculteurs aux exportateurs. Le Conseil bancaire et financier (CBF) l'a réaffirmé lundi 28 décembre 2026,
+      sans annoncer de montant, de taux ni de calendrier.
+    note: Published 30 December 2026. Dates the statement to Monday 28 December 2026. Matches the primary and stresses that
+      no amount, rate or calendar is announced and that each bank keeps its own conditions; says the engagement is not
+      new and that banks made a similar commitment the previous season. Does not mention branches, cold storage or
+      transport.
+  - id: africanmanager-cbf-olive-2026-12-29
+    title: Les banques verrouillent le financement oléicole 2026-2027
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/aucun-taux-nest-detaille-aucun-volume-de-collecte-vise/
+    tier: 3
+    lang: fr
+    excerpt: "Le Conseil bancaire et financier met les banques en ordre de bataille. À l'ouverture de la saison de récolte,
+      le secteur oléicole devient la priorité du guichet bancaire. L'objectif affiché : sécuriser la collecte, la
+      transformation et l'exportation."
+    note: Seed, published 29 December 2026 15:59. Cites "CBF, communiqué du conseil exécutif, décembre 2026 (cbf.org.tn)".
+      Correctly observes that no amount, rate or collection volume is disclosed. Its further claims, that the council
+      asked branches and agencies to adapt financing to operators' real needs, that the text mentions cold storage
+      ("entrepôts frigorifiques") and transport, that it is an executive council communique and that a meeting took
+      place, do not appear in the primary Arabic statement or in the six other relays read; they are recorded as African
+      Manager's own additions, not as event facts. The English edition of 30 December 2026
+      (https://en.africanmanager.com/the-stated-objective-is-to-secure-the-collection-processing-and-export/) repeats
+      the same additions.
+  - id: arp-finance-report-066-2026-12-23
+    title: تقرير لجنة المالية والميزانية حول مشروع قانون عدد 2026/066 يتعلّق بالموافقة على اتفاقية الضمان المبرمة بتاريخ 15
+      جانفي 2026 بين الجمهورية التونسية والبنك الأوروبي لإعادة الإعمار والتنمية والمتعلّقة بالقرض المسند إلى الشركة
+      التونسية للكهرباء والغاز للمساهمة في تمويل مشروع إنجاز خط كهربائي بين قرمبالية وكندار (ELMED II)
+    publisher: مجلس نواب الشعب (ARP)
+    date: '2026-12-23'
+    url: https://www.arp.tn/document/download/123534
+    tier: 2
+    lang: ar
+    excerpt: قررت لجنة المالية والميزانية الموافقة على مشروع القانون بإجماع الحاضرين. ... أفاد الرئيس المدير العام للشركة
+      التونسية للكهرباء والغاز ... أن التوجهات الوطنية تستهدف بلوغ نسبة 35 بالمائة في أفق سنة 2030 ... لافتا إلى أن بعض
+      التجهيزات الضرورية قد لا تكون متاحة قبل سنتي 2029 و2030، وهو ما يحد من إمكانية التعويل عليها لتغطية النقص المتوقع
+      خلال صيفي 2027 و2028. ... مقايل تركز الاستهلاك بالشمال والعاصمة، التي تستأثر بحوالي 40 بالمائة من إجمالي
+      الاستهلاك. ... من المتوقع إنجاز محطة جديدة لإنتاج الكهرباء بمنطقة برج العامري بطاقة إنتاجية تبلغ 300 ميغاواط خلال
+      سنة 2028.
+    note: "Final committee report on bill 2026/066, 15 scanned pages, document 123534 linked from ARP bill file 4333
+      (/loi/project/4333), dated 23 December 2026 on the ARP file and downloaded 30 December 2026; Arabic text read via
+      OCR. Committee sitting 21 December 2026; chair Maher Kettari (ماهر الكتاري, canonical maher-gtari), vice-chair
+      Dhafir Al-Saghiri, rapporteur Zina Jiballah (زينة جيب الله, canonical zina-jiballah); decision: approval by all
+      present (8 for, 0 abstentions, 0 against). Bill approves the 15 January 2026 guarantee agreement between Tunisia
+      and the EBRD for a EUR 43 million loan to STEG (plus a EUR 2.6 million EBRD technical-assistance grant) for the
+      Grombalia-Kondar 400 kV line under ELMED II; repayment 18 years including a 5-year grace period; construction
+      period 4 years. The 35% by 2030, 2029-2030 equipment availability, summer 2027 and 2028 shortfall risk, 40%
+      north/capital consumption and 300 MW Borj El Amri 2028 figures appear in the report as statements by the STEG
+      chief executive in his presentation and answers, not in a separate committee findings or recommendations section.
+      The report's only formal decision is unanimous approval of the bill."
+  - id: mosaique-elmed-report-2026-12-30
+    title: "لجنة المالية: الربط الكهربائي مع إيطاليا مرتبط بتطوير المنظومة الطاقية"
+    publisher: Mosaique FM
+    date: '2026-12-30'
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1542034/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D9%85%D8%B9-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%8A%D8%A9
+    tier: 3
+    lang: ar
+    excerpt: وكشف تقرير لجنة المالية والميزانية بمجلس نواب الشعب، حول مشروع الربط الكهربائي بين تونس وإيطاليا، أن التوجهات
+      الوطنية تستهدف بلوغ نسبة 35% من الطاقات المتجددة في المزيج الطاقي في أفق سنة 2030 ... وحذر التقرير من أن بعض
+      التجهيزات الضرورية لنقل الكهرباء قد لا تكون متاحة قبل سنتي 2029 و2030 ... الشمال والعاصمة يستأثران بحوالي 40% من
+      إجمالي الاستهلاك ... محطة جديدة لإنتاج الكهرباء بمنطقة برج العامري، بطاقة إنتاجية تبلغ 300 ميغاواط، خلال سنة 2028.
+    note: Published 30 December 2026 at 11:07, signed Salah Eddine Karimi. This is the item African Manager and Realites
+      cite or paraphrase. It presents the 35%, 2029-2030, 40% and 300 MW statements as findings of the report without
+      naming the bill, the report date or a link; the ARP report text places them in the STEG chief executive's answers.
+  - id: mosaique-elmed-delays-2026-12-30
+    title: "لجنة المالية: تأخر المشاريع الطاقية يثير تساؤلات حول نجاعة الاستثمارات"
+    publisher: Mosaique FM
+    date: '2026-12-30'
+    url: https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1542054/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%A3%D8%AE%D8%B1-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%8A%D8%A9-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D8%AD%D9%88%D9%84-%D9%86%D8%AC%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA
+    tier: 3
+    lang: ar
+    excerpt: أثار تقرير لجنة المالية والميزانية بمجلس نواب الشعب بشأن مشروع الربط الكهربائي بين تونس وإيطاليا جملة من
+      الإشكاليات المتعلقة بمدى نجاعة الاستثمارات المبرمجة في قطاع الطاقة ... اتفاقية الضمان الخاصة بمشروع الربط
+      الكهربائي أُحيلت منذ جانفي 2026، في حين لم تتم إحالة مشروع القانون إلى المجلس إلا خلال الفترة الأخيرة من السنة
+      نفسها ... قرض مشروع الربط الكهربائي، البالغ 43 مليون أورو، سيكون بضمان الدولة، ويمتد سداده على 18 سنة، منها خمس
+      سنوات إمهال.
+    note: Published 30 December 2026 at 14:20, signed Salah Eddine Karimi. Second article on the same report; its detail
+      (EUR 43 million EBRD loan, 18-year repayment with five-year grace, guarantee signed January 2026 and bill referred
+      late) identifies the report as the committee report on bill 2026/066 (ELMED II). Reports the committee's emphasis
+      on project coordination, a clear schedule, accountability and scrutiny of the state guarantee cost.
+  - id: realites-elmed-report-2026-12-30
+    title: "Rapport parlementaire : le lien entre l’interconnexion tuniso-italienne et le développement des capacités de
+      production"
+    publisher: Realites Magazine
+    date: '2026-12-30'
+    url: https://realites.com.tn/fr/rapport-parlementaire-le-lien-entre-linterconnexion-tuniso-italienne-et-le-developpement-des-capacites-de-production/
+    tier: 3
+    lang: fr
+    excerpt: Le rapport de la commission des finances et du budget de l'Assemblee des representants du peuple, consacre au
+      projet d'interconnexion electrique entre la Tunisie et l'Italie, situe ce dossier dans un cadre plus large. ...
+      certains equipements necessaires au transport de l'electricite pourraient ne pas etre disponibles avant 2029 et
+      2030. ... le nord et la capitale concentrent environ 40 % de la consommation totale ... une nouvelle centrale a
+      Borj El Amri, d'une capacite de 300 megawatts, prevue pour 2028.
+    note: French paraphrase of the Mosaique FM 11:07 account, published 30 December 2026 and signed MBY; no report date,
+      bill number or link.
+  - id: african-manager-elmed-report-2026-12-30
+    title: "Tunisie-Italie : l’interconnexion électrique passe à la vitesse supérieure"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/tunisie-italie-linterconnexion-electrique-passe-a-la-vitesse-superieure/
+    tier: 3
+    lang: fr
+    excerpt: Un rapport de la Commission des finances et du budget de l'Assemblee des representants du peuple, consacre au
+      projet d'interconnexion electrique entre la Tunisie et l'Italie, revele que les orientations nationales visent a
+      porter la part des energies renouvelables dans le mix energetique a 35 % d'ici 2030. ... certains equipements
+      essentiels au transport de l'electricite pourraient ne pas etre disponibles avant 2029-2030 ... le nord du pays et
+      la capitale concentrent environ 40 % de la consommation totale. ... une nouvelle centrale electrique dans la
+      region de Borj El Amri, d'une capacite de 300 megawatts, a l'horizon 2028.
+    note: Seed item, published 30 December 2026 at 10:29 (byline Africanmanager). Explicitly cites Mosaique FM; no report
+      date, bill number or link. English version of the headline carries the same text; not an independent witness.
+  - id: jort-2026-124-fr
+    title: Journal Officiel de la Republique Tunisienne, 169eme annee, N° 124, Mardi 20 rajab 1448 - 29 decembre 2026
+      (Traduction francaise pour information)
+    publisher: Imprimerie Officielle de la Republique Tunisienne (IORT)
+    date: '2026-12-29'
+    url: https://www.pist.tn/jort/2026/2026F/Jo1242026.pdf
+    tier: 1
+    lang: fr
+    excerpt: "Mardi 20 rajab 1448 - 29 decembre 2026, 169eme annee, N° 124. ... Sommaire: Decrets et arretes; Ministere de
+      la justice (concours); Ministere de l'Interieur (nominations); Ministere des Finances; Ministere de la Sante;
+      Ministere de l'Industrie, des Mines et de l'Energie; Ministere de l'Agriculture, des Ressources Hydrauliques et de
+      la Peche Maritime; Ministere de l'Education; Ministere de l'Enseignement Superieur et de la Recherche
+      Scientifique; Ministere de la Jeunesse et des Sports; Ministere de l'Environnement; Ministere du Tourisme. ... Par
+      decret n° 2026-321 du 28 decembre 2026. Il est attribue a Monsieur Mohamed Rabhi, ingenieur general, une
+      derogation pour exercer dans le secteur public pour une deuxieme annee, a compter du 1er fevrier 2027. ... Par
+      decret n° 2026-322 du 28 decembre 2026. Monsieur Mehrez Nejib Ben Hmida, professeur principal emerite classe
+      exceptionnelle, est nomme chef de cabinet du ministre de l'education. ... Par decret n° 2026-323 du 28 decembre
+      2026. Monsieur Karim Daoued, professeur principal emerite classe exceptionnelle, est charge des fonctions de
+      President directeur general du Centre national pedagogique au ministere de l'education. ... Par decret n° 2026-324
+      du 28 decembre 2026. Madame Rim Maaroufi, inspecteur general de l'enseignement preparatoire et secondaire, est
+      chargee des fonctions de directeur general du cycle preparatoire et de l'enseignement secondaire au ministere de
+      l'education. ... Par decret n° 2026-325 du 28 decembre 2026. Monsieur Issam Louhichi, administrateur general de
+      l'education, est charge des fonctions de secretaire general de la Commission nationale pour l'education, la
+      science et la culture du ministere de l'education. ... Par decret n° 2026-326 du 28 decembre 2026. Monsieur Mehrez
+      Nejib Ben Hmida, professeur principal emerite classe exceptionnelle, est nomme charge de mission au cabinet du
+      ministre de l'education. ... Par decret n° 2026-327 du 28 decembre 2026. Monsieur Samir Zaghdoudi est nomme charge
+      de mission au cabinet du ministre de l'education."
+    note: "Signed PDF downloaded from PIST on 30 December 2026 (1,266,505 bytes, 55 PDF pages; digital signature 2026.12.29
+      17:58:07 +01:00). French edition is headed 'TRADUCTION FRANCAISE POUR INFORMATION'. Printed pagination: PDF page 1
+      unnumbered cover and start of sommaire, PDF pages 2-3 printed pp. 3134-3135 (sommaire), PDF pages 4-55 printed pp.
+      3136-3187 (acts). pdftotext -layout interleaves the two columns; pages 3177-3179 and 3183 were re-read in raw
+      layout and by single-page extraction to fix column order. On p. 3183 the left column carries decrees 2026-322 to
+      2026-325; the right column continues decree 2026-325 with the allowance sentence under article 5 of decree
+      2012-3295 of 18 December 2012 and then carries decrees 2026-326 and 2026-327. Decree 2026-326 prints the same
+      name, Mehrez Nejib Ben Hmida, as decree 2026-322; this is reproduced as printed and not resolved. Accents are
+      stripped in this excerpt field only; the PDF carries the accented French text. Arabic edition: PIST 2026A path
+      returned 404 and lake, ocr and api hosts returned Cloudflare 403 on 30 December 2026. Issue 125: PIST
+      Jo1252026.pdf returned 404 at 14:10Z on 30 December 2026; index generated 2026-12-30T14:06:45.719Z counted 124
+      Arabic and 124 French issues for 2026."
+  - id: jort-index-2026-12-30
+    title: JORT Data Lake index, 2026 journal-officiel counts by language
+    publisher: JORT Data Lake (index.jort.tn)
+    date: '2026-12-30'
+    url: https://index.jort.tn/api/index
+    tier: 2
+    lang: en
+    excerpt: "generated_at: 2026-12-30T14:06:45.719Z; collection journal-officiel; years 2026: ar 124, fr 124."
+    note: Machine-readable index generated 2026-12-30T14:06:45.719Z and read at 14:07Z and 14:10Z. Confirms 124 Arabic and
+      124 French journal-officiel issues indexed for 2026 at research close; no issue 125 entry.
+  - id: am-gate-of-africa-avancement-2026-12-29
+    title: Avancement du corridor commercial « Gate of Africa »
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/avancement-du-corridor-commercial-gate-of-africa/
+    tier: 3
+    lang: fr
+    excerpt: Une réunion de coordination s'est tenue, lundi, au siège du ministère du Commerce et du Développement des
+      exportations, pour faire le suivi de l'avancement du projet "Gate of Africa"... a indiqué le département du
+      Commerce dans un communiqué. Dans ce cadre, l'expert du COMESA tiendra, du 26 décembre 2026 au 8 janvier 2027, une
+      série de rencontres avec les différentes structures nationales concernées et effectuera des visites de terrain sur
+      plusieurs sites, dont le poste-frontalier de Ras Jedir. L'expert a effectué une mission similaire auprès de la
+      partie libyenne du 15 au 25 décembre 2026, ce qui permettra de réaliser une évaluation globale et intégrée des
+      différentes composantes du passage frontalier des deux côtés de la frontière.
+    note: Fuller 29 Dec 2026 account of the 28 Dec meeting, explicitly attributing the information to a Ministry of Commerce
+      communique. Verified HTTP 200; read in full on 30 Dec 2026. Compared with the canonical seed article
+      (africanmanager-gate-of-africa-2026-12-29) it adds the COMESA expert mission dates, the field visits including Ras
+      Jedir, the earlier Libya mission dates, and the ministry's technical and financial mobilisation wording; it still
+      gives no funding figure, timeline, route detail or next meeting.
+  - id: lapresse-gate-of-africa-2026-12-29
+    title: "Tunisie : Qu'est-ce que \"Gate of Africa\", ce projet de corridor commercial reliant sept pays africains ?"
+    publisher: La Presse de Tunisie
+    date: '2026-12-29'
+    url: https://www.lapresse.tn/2026/12/29/tunisie-quest-ce-que-gate-of-africa-ce-projet-de-corridor-commercial-reliant-sept-pays-africains
+    tier: 3
+    lang: fr
+    excerpt: Cette rencontre s'inscrit dans le cadre de l'initiative présentée par le ministère depuis 2023 aux secrétariats
+      généraux du Marché commun de l'Afrique orientale et australe (COMESA) et de la Zone de libre-échange continentale
+      africaine (ZLECAf), en vue de mettre en place un corridor commercial terrestre, a indiqué le département du
+      Commerce dans un communiqué... Dans ce cadre, l'expert du COMESA tiendra, du 26 décembre 2026 au 8 janvier 2027,
+      une série de rencontres avec les différentes structures nationales concernées et effectuera des visites de terrain
+      sur plusieurs sites, dont le poste-frontalier de Ras Jedir. L'expert a effectué une mission similaire auprès de la
+      partie libyenne du 15 au 25 décembre 2026, ce qui permettra de réaliser une évaluation globale et intégrée des
+      différentes composantes du passage frontalier des deux côtés de la frontière.
+    note: Verified HTTP 200 and read in full on 30 Dec 2026; dated 29 Dec 2026. Carries the same ministry communique text
+      and explicitly cites the communiqué. Independent tier-3 national daily and second outlet for the 28 Dec meeting
+      and the mission dates.
+  - id: tunisienumerique-gate-of-africa-2026-12-29
+    title: "Gate of Africa : la Tunisie accélère les préparatifs d'un corridor commercial terrestre reliant sept pays
+      africains"
+    publisher: Tunisie Numérique
+    date: '2026-12-29'
+    url: https://www.tunisienumerique.com/gate-of-africa-la-tunisie-accelere-les-preparatifs-dun-corridor-commercial-terrestre-reliant-sept-pays-africains/
+    tier: 3
+    lang: fr
+    excerpt: Selon un communiqué du ministère, ce projet s'inscrit dans le cadre d'une initiative présentée depuis 2023
+      auprès des secrétariats généraux du Marché commun de l'Afrique orientale et australe (COMESA) et de la Zone de
+      libre-échange continentale africaine (ZLECAf)... Dans le cadre de sa mission en Tunisie, qui s'étend du 26
+      décembre 2026 au 8 janvier 2027, l'expert du COMESA doit tenir une série de réunions avec les différentes
+      structures nationales concernées par le projet. Des visites de terrain sont également prévues dans plusieurs sites
+      et installations liés au futur corridor commercial, notamment au poste-frontière de Ras Jedir. L'expert avait
+      auparavant effectué une mission similaire en Libye, du 15 au 25 décembre 2026... Le projet demeure toutefois en
+      phase de préparation et d'évaluation technique. Son coût global, son tracé détaillé et son calendrier de mise en
+      service n'ont pas été précisés dans le communiqué du ministère.
+    note: Verified HTTP 200 and read in full on 30 Dec 2026; schema datePublished 2026-12-29T15:45:00+00:00. Gives the
+      mission dates and explicitly states that cost, detailed route and commissioning calendar were not specified in the
+      ministry communique.
+  - id: leconomistemaghrebin-gate-of-africa-2026-12-30
+    title: "Corridor « Gate of Africa » : la Tunisie accélère le projet pour s'ouvrir les marchés d'Afrique subsaharienne"
+    publisher: L'Economiste Maghrebin
+    date: '2026-12-30'
+    url: https://www.leconomistemaghrebin.com/2026/12/30/corridor-gate-of-africa-la-tunisie-accelere-le-projet-pour-souvrir-les-marches-dafrique-subsaharienne/
+    tier: 3
+    lang: fr
+    excerpt: L'avancement de ce projet stratégique a fait l'objet d'une réunion de coordination, tenue lundi 28 décembre au
+      ministère du Commerce et du Développement des exportations... Du 26 décembre 2026 au 8 janvier 2027, il
+      multipliera les entretiens avec les structures nationales et effectuera des visites de terrain, notamment à Ras
+      Jedir. Cette démarche complète une mission similaire menée du côté libyen du 15 au 25 décembre, afin de dresser un
+      bilan global des deux côtés de la frontière.
+    note: Verified HTTP 200 and read in full on 30 Dec 2026; published 30 Dec 2026 at 9:24 AM. Third French outlet carrying
+      the 28 Dec meeting and mission dates. Page also lists an 11 Dec 2026 opinion piece on the corridor.
+  - id: libyaherald-gate-of-africa-2026-12-30
+    title: Coordination meeting held in Tunisia on the sub-Saharan ''Africa Gate'' trade corridor via Libya
+    publisher: Libya Herald
+    date: '2026-12-30'
+    url: https://libyaherald.com/2026/12/coordination-meeting-held-in-tunisia-on-the-sub-saharan-africa-gate-trade-corridor-via-libya
+    tier: 3
+    lang: en
+    excerpt: Tunisian state TV reported yesterday that a coordination meeting took place last Monday (28 December) at the
+      Tunisian Ministry of Trade and Expert Development to monitor the progress of establishing a land trade corridor
+      linking Tunisia and Libya to Chad, Niger, Mali, Burkina Faso and the Central African Republic via Libya's Ras
+      Jedir border crossing under the name "Africa Gate."... The Ministry reported that a COMESA General Secretariat
+      infrastructure and logistics expert is holding a series of meetings with various relevant Tunisian bodies from 26
+      December 2026 to 8 January 2027, in addition to field visits to several sites and facilities related to the
+      project, primarily the Ras Jedir border crossing. It reported that the expert carried out a similar mission on the
+      Libyan side from December 15 to 25 December 2026, enabling a comprehensive and integrated assessment of the
+      various components of the crossing point on both sides of the border.
+    note: Verified HTTP 200 and read on 30 Dec 2026; page shows "Today, 10:46 AM" and URL dated 2026/12. English-language
+      Libyan outlet, attributes the report to Tunisian state TV of 29 Dec 2026 and to a ministry statement. Says "Ras
+      Jedir border crossing" is on the Libyan side, which conflicts with Tunisian outlets placing the crossing on the
+      Tunisia-Libya border; keep the Tunisian description in any canonical wording.
+  - id: aa-aksa-composite-tunisia-2026-12-29
+    title: Turkish defense, aviation to expand its global presence with 2 newly commissioned factories
+    publisher: Anadolu Agency (AA)
+    date: '2026-12-29'
+    url: https://www.aa.com.tr/en/turkiye/turkish-defense-aviation-to-expand-its-global-presence-with-2-newly-commissioned-factories/4174569
+    tier: 3
+    lang: en
+    excerpt: Turkish firm Aksa Composite plans to bring newly commissioned factories to full capacity next year and expand
+      into Tunisia... Abdullah Ocak stated that the Ankara-based firm is the sole supplier of the center spar for Airbus
+      A320 single-aisle aircraft, and has also signed a new Airbus deal for vertical stabilizers that will enter mass
+      production next year, alongside ongoing work on other Airbus and Bell helicopters... "The European Aviation
+      Ecosystem has significant investments in North Africa, a cluster initiative, so we decided to invest in Tunisia as
+      part of that cluster and we will begin production there in early 2028," he added. The facility will begin
+      production with 50 workers and is expected to initially ship parts to Türkiye for final quality checks, with the
+      option of eventually serving the Airbus local ecosystem or exporting directly to Europe.
+    note: Original English version of the Anadolu Agency interview, 29 December 2026, bylines Goksel Yildirim, Fuat Kabakci
+      and Emir Yildirim. Direct page fetch returned the headline only; body text read from the search-indexed article
+      and cross-checked against the French and Turkish AA versions listed here. Verified URL.
+  - id: aa-aksa-composite-tunisie-fr-2026-12-29
+    title: "Türkiye : Aksa Composite prévoit de renforcer ses capacités de production et de s'implanter en Tunisie"
+    publisher: Anadolu Agency (AA)
+    date: '2026-12-29'
+    url: https://www.aa.com.tr/fr/turkiye/turkiye-aksa-composite-pr%C3%A9voit-de-renforcer-ses-capacit%C3%A9s-de-production-et-de-s-implanter-en-tunisie/4174632
+    tier: 3
+    lang: fr
+    excerpt: L'entreprise turque Aksa Composite prévoit de porter ses nouvelles usines à pleine capacité l'année prochaine
+      et de s'implanter en Tunisie... "Nous avons donc décidé d'investir en Tunisie pour rejoindre ce pôle et nous y
+      lancerons la production début 2028", a-t-il ajouté. L'usine démarrera ses activités avec 50 salariés. Dans un
+      premier temps, les pièces devraient être expédiées en Türkiye pour les contrôles de qualité finaux, avant
+      d'envisager, à terme, d'approvisionner directement le réseau local de fournisseurs d'Airbus ou d'exporter vers
+      l'Europe. Ocak a indiqué que le secteur de l'aviation civile enregistrait une croissance annuelle de 10 %, avec
+      des carnets de commandes remplis jusqu'au milieu des années 2030.
+    note: French version of the 29 December 2026 Anadolu Agency interview, bylines Goksel Yildirim and Fuat Kabakci. Direct
+      page fetch returned the headline only; body text read from the search-indexed article. Carries the same early 2028
+      start, 50 employees and initial shipment to Türkiye as the English version.
+  - id: aa-aksa-kompozit-tunus-tr-2026-12-29
+    title: Savunma ve havaciligin govdesindeki Turk imzasi 2027'de cok yonlu buyuyecek
+    publisher: Anadolu Agency (AA)
+    date: '2026-12-29'
+    url: https://www.aa.com.tr/tr/ekonomi/savunma-ve-havaciligin-govdesindeki-turk-imzasi-2027de-cok-yonlu-buyuyecek/4174284
+    tier: 3
+    lang: en
+    excerpt: Tunus'taki yatirim icin su anda projelendirme calismalarinin surduruldugunu anlatan Ocak, sirketin Turkiye'de
+      calisan sayisinin 400 kisiyi gectigini, Tunus'ta da 50 kisiyle faaliyete baslayacagini ifade etti... "Tunus'taki
+      fabrika tamamen buradaki uretimimize destek verecek. Orada uretilen parcalar Turkiye'deki fabrikamiza gelecek,
+      burada son kalite kontroller yapildiktan sonra musteriye sevk edilecek... Airbus'in ekosisteminin Tunus'ta
+      fabrikalari var, onlarla Tunus'ta da calisabiliriz. Tunus'tan direkt Avrupa'ya da ihracat yapabiliriz, bu imkanlar
+      mevcut ama biz ilk asamada Tunus fabrikamizi tamamen kendi uretimimizi destekleyecek bir alt fabrika sekilde
+      kurguladik."
+    note: Turkish original of the 29 December 2026 Anadolu Agency interview, read on 30 December 2026. Tagged lang en per
+      the contribution schema enum, which has no tr value; original language Turkish. Adds that the Tunisian investment
+      is still at the project-design stage (projelendirme calismalari), that Aksa Kompozit employs over 400 people in
+      Turkiye, and that the Tunisian site is initially designed as a sub-factory supporting Turkish production. Turkish
+      diacritics omitted in the excerpt only.
+  - id: africanmanager-aksa-tunisie-2026-12-29
+    title: Le Turc Aksa projette de s'implanter en Tunisie
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/industrie-aerospatiale-le-turc-aksa-projette-de-simplanter-en-tunisie/
+    tier: 3
+    lang: fr
+    excerpt: L'entreprise turque Aksa Composites, fournisseur du géant aérospatial Airbus et du géant de la défense national
+      Baykar, prévoit de mettre en service ses nouvelles usines à pleine capacité l'année prochaine et de s'étendre en
+      Tunisie... Abdullah Ocak a déclaré que l'entreprise basée à Ankara... est le fournisseur exclusif du longeron
+      central pour les avions monocorps Airbus A320. Elle a également signé un nouveau contrat avec Airbus pour des
+      stabilisateurs verticaux dont la production en série débutera l'année prochaine... L'usine démarrera sa
+      production, début 2028, avec 50 employés et devrait initialement expédier des pièces en Turquie pour les contrôles
+      de qualité finaux, avec la possibilité de desservir à terme l'écosystème local d'Airbus ou d'exporter directement
+      vers l'Europe.
+    note: Seed item, published 29 December 2026, African Manager French relay of the Anadolu Agency interview. Verified HTTP
+      200 and read in full. Carries the Baykar supplier description and the A320 centre-spar exclusivity.
+  - id: webdo-aksa-borj-cedria-2026-12-30
+    title: "Aéronautique : Aksa démarrera à Borj Cédria avec 50 salariés début 2028"
+    publisher: Webdo Tunisie
+    date: '2026-12-30'
+    url: https://www.webdo.tn/fr/actualite/national/aeronautique-aksa-demarrera-a-borj-cedria-avec-50-salaries-debut-2028/410446
+    tier: 3
+    lang: fr
+    excerpt: Le projet industriel du groupe turc Aksa Composites à Borj Cédria se précise. Dans un entretien accordé à
+      l'agence Anadolu le 29 décembre 2026, son directeur général, Abdullah Ocak, a apporté de nouvelles indications sur
+      le calendrier de mise en service de l'usine tunisienne, son effectif initial et son organisation industrielle...
+      Ces perspectives restent toutefois des possibilités envisagées par le groupe. Aucun contrat d'approvisionnement
+      direct avec Airbus ni aucune commande européenne destinée spécifiquement à l'usine tunisienne n'ont été confirmés
+      dans l'entretien.
+    note: Verified HTTP 200, published 30 December 2026 at 12:03 by Mohamed Fethi. Relays the Anadolu interview and
+      explicitly frames direct Airbus supply and direct European exports as unconfirmed possibilities rather than signed
+      contracts.
+  - id: fipa-aksa-composites-tunisie-2026-09-25
+    title: "Aerospace: AKSA Composites chooses Tunisia"
+    publisher: FIPA-Tunisia
+    date: '2026-09-25'
+    url: https://investintunisia.tn/en/aksa-composites-choosestunisia
+    tier: 2
+    lang: en
+    excerpt: The Turkish group AKSA Composites, which specialises in advanced composite materials for the aerospace and
+      space industries in particular, has formalised its establishment in Tunisia with the signing, on 24 September, of
+      an industrial lease at the Borj Cédria Technopole. This venture, representing an initial investment of around $5
+      million, marks AKSA Composites' first industrial presence on the African continent, according to FIPA-Tunisia...
+      Production is scheduled to commence in 2028, with a gradual ramp-up of operations. A subsidiary of the Turkish
+      group Akkök, AKSA Composites works in particular with global aerospace players such as Airbus, Bell Textron and
+      KAI (Korea Aerospace Industries)... The Tunisian project follows several months of discussions, which began in
+      particular at the Hamburg Aviation Forum in December 2025 and were subsequently continued with the Tunisian
+      Aerospace Industries Group (GITAS) and FIPA-Tunisia.
+    note: Verified HTTP 200. Institutional page dated 25/09/2026, one day after the lease signing, confirming the Borj
+      Cédria industrial lease, around USD 5 million, first industrial presence in Africa and production scheduled from
+      2028. Predates the 29 December interview. Answers the canonical event's statement that no FIPA-Tunisia record had
+      been retrieved.
+  - id: kap-aksa-tunisie-2026-09-24
+    title: "Material Event Disclosure (General): Tunisia Production Facility Investment"
+    publisher: Aksa Akrilik Kimya Sanayii A.S. via KAP
+    date: '2026-09-24'
+    url: https://asset.aksa.com/media-data/docs/2026/09/24/tunisia-production-facility-investment-24092026-f5pbvgm1.pdf
+    tier: 2
+    lang: en
+    excerpt: In line with our Company's growth strategy in the field of advanced materials, Aksa Tunisie Aéronautique has
+      been incorporated in Tunisia as part of the investment planned by our 54%-owned subsidiary, Aksa İleri Kompozit
+      Teknolojileri ve Havacılık Sanayi A.Ş. ("Aksa Kompozit"), for the production of advanced composite parts for the
+      aerospace industry. The investment, amounting to approximately USD 5 million, is planned to include the
+      establishment of a 3,000 m² enclosed production area, with the facility expected to commence operations in 2028.
+    note: PDF verified HTTP 200 (165 KB, 2 pages) and text read via pdftotext. KAP publication 24.09.2026 18:27:26,
+      disclosure 1667893 (https://www.kap.org.tr/en/Bildirim/1667893). Corporate material-event disclosure by listed
+      Aksa Akrilik, parent of 54%-owned Aksa Kompozit, confirming incorporation of Aksa Tunisie Aéronautique, around USD
+      5 million investment, 3,000 m² production area and 2028 start. Predates the 29 December interview; cited as
+      corporate corroboration of the lease project context.
+  - id: am-apia-investissement-2026-12-30
+    title: 22 projets d'investissement approuves pour 104,6 millions DT
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/22-projets-dinvestissement-approuves-pour-1046-millions-dt/
+    tier: 3
+    lang: fr
+    excerpt: La Commission nationale d'octroi des avantages a approuve, lors de sa reunion tenue mardi, 22 operations
+      d'investissement d'une valeur globale d'environ 104,6 millions de dinars.
+    note: "Read in full 2026-12-30. APIA communique: 22 projects in agriculture, fisheries, aquaculture and first processing
+      across eight governorates (Manouba, Ben Arous, Nabeul, Siliana, Sousse, Monastir, Sfax, Gabes); six land credits
+      totalling 920.537 thousand dinars for young promoters, 47.24 ha in five governorates. Routine approval, note only.
+      The second African Manager item at 08:27 on the same day carries the same APIA story."
+  - id: am-tunisia-export-team-2026-12-30
+    title: Abid appelle a renforcer la coordination pour conquerir de nouveaux marches
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/abid-appelle-a-renforcer-la-coordination-pour-conquerir-de-nouveaux-marches/
+    tier: 3
+    lang: fr
+    excerpt: Le ministre du Commerce et du Developpement des exportations, Samir Abid, a appele a renforcer la coordination
+      entre les structures intervenant dans la promotion des exportations afin de mieux exploiter le potentiel
+      exportateur tunisien.
+    note: Read in full 2026-12-30. Fifth Tunisia Export Team meeting held Tuesday 29 December at the Maison de
+      l'Exportateur; mapping of unexploited export potential, 2027 trade matches and fairs, decentralising team
+      activities to regions, evaluation mechanism; charter signed by three new members UPMI, ONE and CCM. Note only.
+  - id: am-defense-transport-militaires-2026-12-30
+    title: "Defense : transport gratuit des militaires dans les zones non desservies"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/defense-transport-gratuit-des-militaires-dans-les-zones-non-desservies/
+    tier: 3
+    lang: fr
+    excerpt: Le ministere de la Defense nationale prevoit de generaliser progressivement le transport des militaires vers
+      leurs lieux de travail dans les zones non desservies par les transports publics, en fonction du nombre de
+      beneficiaires et des moyens logistiques disponibles.
+    note: "Read in full 2026-12-30. Written answer from the Defence Ministry to MP Elias Boukhoucha published Monday 29
+      December on the ARP website: services already provided in southern units notably El Faouar and Rjim Maatoug and at
+      sites of the Office de developpement du Sud et du Sahara; free under article 68 of the 1967 general statute of the
+      military. Note only."
+  - id: am-mahdia-olives-2026-12-30
+    title: "Mahdia : cueillette des olives sous tension"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/mahdia-cueillette-des-olives-sous-tension/
+    tier: 3
+    lang: fr
+    excerpt: Pour la saison en cours, la production regionale est estimee a 110.000 tonnes d'olives, correspondant a environ
+      22.000 tonnes d'huile, contre respectivement 140.000 et 28.000 tonnes lors de la campagne 2025-2026.
+    note: "Read in full 2026-12-30. Mahdia feature: about 5.7 million olive trees on some 191,000 ha including 50,000
+      organic, about 2 million workdays per season; El baz reference price about 7.5 DT per kg of oil on 25 December;
+      trituration 250 millimes per kg, workers 60 DT (men) and 40 DT (women) per day, ONH 1 DT per kg levy and grading
+      disputes. Feature, note only."
+  - id: am-us-ambassadeur-bazzi-2026-12-30
+    title: "Tunisie - Etats-Unis : vers un nouvel age d'or de la cooperation bilaterale ?"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/washington-mise-sur-le-potentiel-tunisien-pour-relancer-les-echanges/
+    tier: 3
+    lang: fr
+    excerpt: L'ambassadeur des Etats-Unis en Tunisie, Bill Bazzi, a reaffirme, lors de son intervention sur les ondes de
+      mosaique fm, la volonte de son pays de poursuivre ses efforts pour renforcer et developper les relations
+      tuniso-americaines.
+    note: "Read in full 2026-12-30. US Ambassador Bill Bazzi on Mosaique FM: wishes to strengthen bilateral cooperation
+      ahead of the 230th anniversary of official relations next year, notably tourism and student exchanges; mentions
+      his visit to Nabeul and the Harissa festival. Diplomatic remarks, note only."
+  - id: am-enfidha-passagers-2026-12-30
+    title: "Enfidha-Hammamet: le cap des 1,5 million de passagers frole !"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/aeroport-denfidha-hammamet-le-cap-des-15-million-de-passagers-frole/
+    tier: 3
+    lang: fr
+    excerpt: L'aeroport international d'Enfidha-Hammamet a enregistre une progression du trafic aerien en 2026, avec
+      1.497.055 passagers recenses au 30 novembre, contre 1.472.576 sur l'ensemble de l'annee 2025 et 1,2 million en
+      2024.
+    note: "Read in full 2026-12-30. Sousse regional tourism delegation figures: 9,249 flights to end-November 2026 against
+      9,215 in 2025 and 8,223 in 2024; forecast 1.534 million passengers and 10,100 flights at end-2026. Tourism
+      indicator, note only."
+  - id: am-visas-france-tlscontact-2026-12-30
+    title: Nouveau systeme de rendez-vous visas pour la France
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/nouveau-systeme-de-rendez-vous-visas-pour-la-france/
+    tier: 3
+    lang: fr
+    excerpt: A partir de janvier 2027, le Consulat general de France en Tunisie met en place un nouveau systeme
+      d'attribution de rendez-vous par son prestataire TLScontact, pour certaines categories de demande de visa.
+    note: Read in full 2026-12-30. Short-stay tourism, private/family visit and professional visa applicants will join a
+      TLScontact waitlist and be assigned appointments by random designation within 60 days; other categories keep
+      direct booking; TLScontact is the sole authorised provider and the consulate warns against fraudulent
+      intermediaries. Consular notice, note only.
+  - id: am-cgcdp-bizerte-2026-12-30
+    title: Une fete a 30 000 DT et 50 kilos d'epices a Bizerte !
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/une-fete-a-30-000-dt-et-50-kilos-depices-a-bizerte/
+    tier: 3
+    lang: fr
+    excerpt: Le rapport annuel 2025 du Comite general de controle des depenses publiques (CGCDP) se lit par endroits comme
+      une comedie.
+    note: "Read in full 2026-12-30. Feature on the CGCDP 2025 annual report (September 2026) already noted in
+      daily-2026-12-29: 25 control cases with about 300,000 DT saved; Bizerte regional library 30,000 DT event refused;
+      regional family commissariat 49,069 DT food order with potatoes at 4 DT/kg and 50 kg spices refused; Kasserine
+      Ezzouhour street-lighting study cut from 36,890 to 4,760 DT; olive conditioning fund 193.7 MDT resources, 6.4 MDT
+      disbursed, 187.2 MDT unused. Same report, note only."
+  - id: am-tunindex-2026-12-29
+    title: Le Tunindex cloture mardi dans le vert
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/le-tunindex-cloture-mardi-dans-le-vert/
+    tier: 3
+    lang: fr
+    excerpt: Le marche Boursier a retrouve, mardi, 29 decembre 2026, des couleurs, s'appreciant de 0,54 % a 19135,95 points,
+      dans un volume soutenu de 36 MD, selon l'analyse de l'intermediaire en Bourse, Tunisie Valeurs.
+    note: Read in full 2026-12-30 (published 29 December 20:21). Tunindex +0.54 per cent to 19,135.95 on 36 MDT volume;
+      eight block trades about 19 MDT (ATTIJARI 5.2, TPR 4.0, DELICE 3.9); MPBS +6 per cent, TPR +4.6 per cent, BEST
+      LEASE -4.4 per cent, UBCI -4.2 per cent. Market session, note only.
+  - id: am-blocs-2026-12-29
+    title: Des transactions de blocs, toujours et encore
+    publisher: African Manager
+    date: '2026-12-29'
+    url: https://africanmanager.com/des-transaction-de-blocs-toujours-et-encore/
+    tier: 3
+    lang: fr
+    excerpt: Le marche des blocs de la Bourse de Tunis a enregistre, le 29 decembre 2026, un volume de 18,9 MD a travers
+      huit transactions, temoignant d'une activite institutionnelle soutenue a l'approche de la cloture annuelle.
+    note: "Read in full 2026-12-30 (published 29 December 21:02). Amen Invest analysis: block trades led by Attijari Bank,
+      STAR, UBCI, TPR, Delice Holding and ARTES. Market note only."
+  - id: am-oth-mg-2026-12-30
+    title: OTH grignote et MG prend 3,14% grace a son CA
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/oth-grignote-et-mg-prend-314-grace-a-son-ca/
+    tier: 3
+    lang: fr
+    excerpt: La Bourse de Tunis a mis fin a huit seances de baisse d'affilee, affichant une hausse de 0,54% mardi, dans un
+      marche porte par la bonne orientation des fortes capitalisations.
+    note: "Read in full 2026-12-30. Mac SA analysis: Tunindex +0.54 per cent to 19,135.95 in 17.1 MDT volume; Wifak Bank
+      unchanged; OTH +0.38 per cent, SFBT +3.58 per cent, TPR +4.59 per cent, Magasin General +3.14 per cent; activity
+      indicators to 30 September 2026. Market session, note only."
+  - id: am-reserves-banques-2026-12-30
+    title: "Reserves de change: La part des banques"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/reserves-de-change-la-part-des-banques/
+    tier: 3
+    lang: fr
+    excerpt: Fin 2025, les reserves de change de la Tunisie atteignent 27 463 MDT. Au bilan de la BCT, les depots en devises
+      des banques atteignent 10 255 MDT. Cela equivaut a 37 % des reserves, contre 24 % quatre ans plus tot.
+    note: "Read in full 2026-12-30. Derived analysis of the BCT Statistiques monetaires 2025 report already recorded in
+      canonical ev-bct-statistiques-monetaires-2025-2026-12-25: bank FX deposits 10,255 MDT at end-2025, 37 per cent of
+      27,463 MDT reserves against 24 per cent in 2021; net of bank deposits 17,208 MDT in 2025 against 18,936 in 2021;
+      gold 698 to 1,671 MDT; 2025 reserves down 1,769 MDT; 20 October 2026 FX assets 24,194 MDT. The ratios are the
+      outlet's derivations, not official BCT indicators. Note only."
+  - id: am-dette-allegee-2026-12-30
+    title: La dette allegee et les 17 milliards oublies
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/la-dette-allegee-et-les-17-milliards-oublies/
+    tier: 3
+    lang: fr
+    excerpt: Alors que l'ARP examine, les mardi 29 et mercredi 30 decembre 2026, deux nouvelles garanties de credit pour la
+      STEG, d'environ 237 millions de dinars tunisiens au total, il est bon de rappeler que le 25 juin 2026, a Tunis, le
+      gouverneur de la BCT mettait en avant le recul de la dette exterieure a long terme.
+    note: "Read in full 2026-12-30. Analysis around the ARP STEG guarantees: BCT governor Fethi Zouhaier Nouri on 25 June
+      2026 put long-term external debt at 68 bn DT (about USD 23.4bn) end-2025 against the World Bank's 41.5bn including
+      short-term, a gap of 17.3bn short-term (derived); the two January 2026 guarantees are about 94 MDT (USD 30m BMICE)
+      and 143 MDT (EUR 43m EBRD); BCT 2025 annual report gives long-term debt at 39.5 per cent of GDP; short-term is
+      41.7 per cent of total against 25.7 per cent for low and middle income countries. Analysis, note only."
+  - id: am-diaspora-symposium-2026-12-30
+    title: "Tunisiens de l'etranger : moteurs du developpement"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/tunisiens-de-letranger-moteurs-du-developpement/
+    tier: 3
+    lang: fr
+    excerpt: Le ministre des Affaires sociales, Issam Lahmar, a estime, mardi, que la valeur ajoutee des Tunisiens residant
+      a l'etranger ne devrait pas se limiter aux transferts financiers, mais devrait egalement etre reconnue a travers
+      leur role de locomotive du developpement.
+    note: Read in full 2026-12-30. Social Affairs Minister Issam Lahmar opened the first symposium of Tunisian skills in
+      France and counterparts in Sfax, organised by the Office des Tunisiens a l'etranger; called for the framing
+      residents abroad and mobilising their expertise for regional development; mentions a ministry study on AI and
+      employment. Speech and symposium, note only.
+  - id: am-pme-anpme-2026-12-30
+    title: 39 % des PME ferment chaque annee... et le classement bancaire entrave leur retour a l'activite (Video)
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/39-des-pme-ferment-chaque-annee-et-le-classement-bancaire-entrave-leur-retour-a-lactivite-video/
+    tier: 3
+    lang: fr
+    excerpt: La situation des petites et moyennes entreprises (PME) stagne toujours sans enregistrer d'amelioration notable
+      au cours de l'annee 2026, selon le porte-parole de l'Association nationale des petites et moyennes entreprises
+      (ANPME), Abderrazak Houas.
+    note: "Read in full 2026-12-30. ANPME spokesperson Abderrazak Houas interview: 39 per cent of SMEs close each year; debt
+      to banks, credit refusals and liquidity shortage, fiscal pressure; 2026 growth forecast 2.7 per cent against 3.3
+      per cent in the 2026 finance law; cheque law amendments keep prison penalty above 5,000 DT and only postpone the
+      crisis for three years. Association interview, note only."
+  - id: am-classe-moyenne-2026-12-30
+    title: "De 70 % a moins de 50 % : la classe moyenne tunisienne decroche !"
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/de-70-a-moins-de-50-la-classe-moyenne-tunisienne-decroche/
+    tier: 3
+    lang: fr
+    excerpt: Le professeur de sociologie, Mamdouh Ezzeddine, a affirme, ce mercredi 30 decembre 2026, que la famille
+      tunisienne vit ce que l'on pourrait qualifier de consommation contrainte.
+    note: "Read in full 2026-12-30. Sociologist Mamdouh Ezzeddine on Expresso: share of middle class fell from 70 per cent
+      to under 50 per cent; food and housing absorb over 50 per cent of household resources; 18-35 age group hardest
+      hit, unemployment 16 per cent nationally and over 30 per cent among graduates; marriage age 35 for men and 29 for
+      women. Analysis interview, note only."
+  - id: am-tourisme-djerba-2026-12-30
+    title: 11 mille touristes attendus a Djerba-Zarzis pour les festivites du Nouvel An
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/11-mille-touristes-attendus-a-djerba-zarzis-pour-les-festivites-du-nouvel-an/
+    tier: 3
+    lang: fr
+    excerpt: La zone touristique de Djerba-Zarzis s'attend a accueillir entre 11 000 et 11 500 touristes pour les festivites
+      du Nouvel An, avec un taux d'occupation hotelier previsionnel avoisinant les 50%.
+    note: "Read in full 2026-12-30. Medenine regional tourism commissioner Hichem Mahouachi to TAP: mostly French, German,
+      Polish and British visitors plus Libyan and Tunisian; health and safety inspection programme through 1 January;
+      professionals flag Tunisair Express Tunis-Djerba disruptions. Tourism indicator, note only."
+  - id: am-tourisme-pekin-2026-12-30
+    title: La Tunisie primee au Sommet du tourisme culturel a Pekin
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/la-destination-touristique-tunisienne-primee-au-sommet-des-marques-du-tourisme-culturel-2026-a-pekin/
+    tier: 3
+    lang: fr
+    excerpt: La destination touristique tunisienne a remporte un prix dans la categorie Excellent Case, lors du Sommet 2026
+      des marques du tourisme culturel organise le 27 decembre courant a Pekin, en Chine.
+    note: Read in full 2026-12-30. ONTT Beijing office director Anouar Chetoui presented Tunisia's promotion on the Chinese
+      market, visa exemption for Chinese tourists, Chinese-language services and payment facilities; Phoenix media group
+      coverage. Tourism promotion, note only.
+  - id: am-raoued-volailles-2026-12-30
+    title: Saisie de 900 kilos de volailles a Raoued pour manquements aux normes sanitaires
+    publisher: African Manager
+    date: '2026-12-30'
+    url: https://africanmanager.com/saisie-de-900-kilos-de-volailles-a-raoued-pour-manquements-aux-normes-sanitaires/
+    tier: 3
+    lang: fr
+    excerpt: Une operation de controle menee a Raoued, dans le gouvernorat de l'Ariana, a permis la saisie de 450 volailles,
+      d'un poids total avoisinant les 900 kg, dans un abattoir clandestin.
+    note: "Read in full 2026-12-30. INSSPA regional coordinator Hassen Hidri to TAP: 450 poultry seized in a clandestine
+      slaughterhouse in Raoued; since mid-December the campaign also destroyed 256 kg of pastries and confectionery, 1.5
+      tonnes of expired grilled salad in a clandestine warehouse in Sidi Thabet and 2 tonnes of spoiled red peppers;
+      eight seizure reports. Routine enforcement, note only."
+  - id: kapitalis-tct-africa-2026-12-29
+    title: TCT Africa | La Tunisie au coeur de la cardiologie africaine
+    publisher: Kapitalis
+    date: '2026-12-29'
+    url: https://kapitalis.com/tunisie/2026/12/29/tct-africa-la-tunisie-au-coeur-de-la-cardiologie-africaine/
+    tier: 3
+    lang: fr
+    excerpt: La Tunisie aura l'honneur d'accueillir TCT Africa, un rendez-vous scientifique international reunissant
+      plusieurs somites mondiales de la cardiologie.
+    note: Read in full 2026-12-30. Tunisia to host the TCT Africa cardiology congress under the STCCCV with the MICE agency;
+      the article gives no date or venue. Health congress notice, note only.
+  - id: nawaat-video-ete-2026-12-29
+    title: "نواة في دقيقة: من المؤامرة إلى العجز.. تونس تستعد لصيف مظلم"
+    publisher: Nawaat
+    date: '2026-12-29'
+    url: https://nawaat.org/2026/12/29/%d9%86%d9%88%d8%a7%d8%a9-%d9%81%d9%8a-%d8%af%d9%82%d9%8a%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%a7%d9%85%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d8%ac%d8%b2-%d8%aa%d9%88/
+    tier: 3
+    lang: ar
+    excerpt: بعدما نسب سعيد انقطاعات الكهرباء صائفة 2026 إلى أعمال تخريب مدبرة، تكشف تصريحات مسؤولي الستاغ ونقابيي القطاع عن
+      أزمة إنتاجية وهيكلية مرشحة للاستمرار خلال صائفة 2027 وحتى 2028.
+    note: "Read in full 2026-12-30. Nawaat one-minute video: after President Saied attributed the 2026 summer power cuts to
+      deliberate sabotage, statements by STEG officials and sector unionists point to a structural production crisis
+      likely to persist in summer 2027 and 2028. Analysis and opinion video, note only."
+events:
+  - id: ev-jort-124-2026-12-29
+    date: '2026-12-29'
+    title_en: Official Gazette issue 124 publishes seven decrees of 28 December 2026, including the education cabinet and
+      agency appointments, and routine ministry arrêtés
+    title_fr: Le JORT n° 124 publie sept décrets du 28 décembre 2026, dont les nominations au cabinet et à l'agence
+      pédagogique du ministère de l'Éducation, et des arrêtés ministériels de routine
+    title_ar: الرائد الرسمي عدد 124 ينشر سبعة أوامر مؤرخة في 28 ديسمبر 2026، من بينها تعيينات بديوان وزارة التربية والمركز
+      الوطني البيداغوجي، وقرارات وزارية روتينية
+    category: political
+    subcategory: official-gazette
+    location: []
+    actors: []
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: "JORT issue 124 of Tuesday 29 December 2026 (20 rajab 1448, 169th year, French edition for information, 55 PDF
+      pages, printed pp. 3134-3187, acts on pp. 3136-3187) publishes only seven decrees, all dated 28 December 2026, and
+      a long list of ministerial arrêtés. Decrees: (1) Decree 2026-321 (p. 3179, under the Ministry of Health heading)
+      grants Mohamed Rabhi, ingénieur général, a derogation to exercise in the public sector for a second year, from 1
+      February 2027. (2) Decrees 2026-322 to 2026-327 (p. 3183, under the Ministry of Education heading): 2026-322 names
+      Mehrez Nejib Ben Hmida, professeur principal émérite classe exceptionnelle, chef de cabinet of the education
+      minister; 2026-323 charges Karim Daoued, professeur principal émérite classe exceptionnelle, with the functions of
+      Président directeur général of the Centre national pédagogique; 2026-324 charges Rim Maaroufi, inspecteur général
+      de l'enseignement préparatoire et secondaire, with the functions of directeur général of the preparatory and
+      secondary cycle; 2026-325 charges Issam Louhichi, administrateur général de l'éducation, with the functions of
+      secretary general of the National Commission for Education, Science and Culture, with the indemnities and
+      advantages of a director general of central administration under article 5 of decree 2012-3295 of 18 December
+      2012; 2026-326 names Mehrez Nejib Ben Hmida chargé de mission at the minister's cabinet (the gazette prints the
+      same name as in 2026-322); and 2026-327 names Samir Zaghdoudi chargé de mission at the minister's cabinet.
+      Ministerial arrêtés, noted here as routine administrative acts rather than separate events: Justice, sixteen
+      arrêtés of 29 December 2026 (pp. 3136-3176) organising and opening external competitions on tests or files for
+      architects principaux, greffiers, greffiers adjoints, huissiers, laboratory IT technicians, archivists and
+      managers, ingénieurs principaux and techniciens principaux, with no appointment or regulatory change beyond
+      competition rules; Interior, arrêtés of 30 November, 2 December and 14 December 2026 (pp. 3177-3179) charging
+      named administrators with commune secretary-general, director, sous-directeur, chef de service and chef de
+      subdivision posts in local councils and governorates (including Msaken, Sidi Makhlouf, Ouled Haffouz, Bouarada,
+      Zarzis, La Goulette, Bardo, Radès, Sfax, Tunis, El Ksar, M'hamdia, Raoued, Rejiche, Zelba, El Aïn, Moknine,
+      Gremda, Djebel El Ouest, and the governorates of Tunis, Manouba, Médenine and Sousse), routine local
+      administrative postings; Finance, arrêté of 21 December 2026 (p. 3179) nominating Mahmoud Montassar Mansour and
+      Kamel Hendaoui as State administrators on the board of the Banque de financement des petites et moyennes
+      entreprises in place of Mohamed Arbi Dabki and Fethi Sahlaoui; Health, arrêtés of 29 December 2026 (pp. 3179-3180)
+      nominating hospital board members and medical committee chairs at Aziza Othmana, Mohamed Tahar Maamouri, Farhat
+      Hached, Béchir Hamza, Charles Nicolle, Habib Thameur hospitals and the Djebel Ouest health complex, plus a joint
+      Equipment, Housing and Health arrêté naming Hakima Zerzeri on the Aghlabides medical city board from 29 May 2026;
+      Industry, arrêtés of 29 December 2026 (pp. 3180-3182) organising and opening a professional examination to
+      integrate category 3 and 4 workers into the agent d'accueil grade (one post, applications close 31 December 2026,
+      tests from 1 February 2027), and naming Ilhem Harbaoui to the Société nationale de distribution des pétroles board
+      in place of Samir Mhirsi; Agriculture, arrêté of 22 December 2026 (pp. 3182-3183) promoting 34 named candidates to
+      technicien en chef principal; Education, arrêtés of 29 December 2026 (p. 3183) posting Ousama El Kouki as
+      secretary general of the Ariana regional education commissariat, Adel Ben Abd Errahmane as sous-directeur of
+      central personnel management and Adnene Mcharek as sous-directeur of human resources at the Ariana commissariat;
+      Higher Education, arrêtés of 22 December 2026 (p. 3184) assigning named cadres to secretary-general and secretary
+      posts at establishments of the Université de Sousse (Mohamed Dahmoul, Fatma Ben Abdallah épouse Sahli, Latifa
+      Kechiche, Fayrouz Soussi, Mohamed Fayala), at the Institut national de recherche et d'analyse physico-chimique
+      (Manel Feki), at the Institut supérieur des arts et métiers de Kairouan (Mehdi Chemkhi) and at the Université de
+      Carthage (Imene Habbachi); Youth and Sports, arrêté of 25 December 2026 (pp. 3184-3186) opening internal promotion
+      competitions on files for 81 posts from 19 February 2027 with applications closing 19 January 2027, and two
+      arrêtés of 21 December 2026 (p. 3186) relieving Sihem Dabbabi épouse Mrabet of directing the bureau for monitoring
+      public enterprises and establishments and Kamel Haouas of directing the Kairouan elite sports training and
+      preparation centre; Environment, arrêtés of 10 and 21 December 2026 (p. 3186) promoting Dalinda Ezeddine, Hasib
+      Dridi, Faker Gannoun and Henda Hajji in grade; Tourism, arrêtés of 29 December 2026 (p. 3187) naming Ines Hermi
+      épouse Mattoussi chef de service for electronic administration, promoting Yahia Chaouachi, Fradj Laglough, Olfa
+      Bousslema, Nabila Melliti, Farah Mghirbi and Fethi Bouzazi in grade, and naming Mouna Mathlouthi Ghliss to the
+      Agence foncière touristique board and Fraj Laghlough to the Office national du tourisme tunisien board. None of
+      the routine arrêtés creates or amends a legal regime, and none of the appointees has a canonical person record;
+      the issue is summarised as one gazette event, with separate candidate events for the education decrees and the
+      health derogation."
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Official French edition of the Journal Officiel de la République Tunisienne, issue 124 of 29 December
+      2026 (PIST PDF, signed by Imprimerie Officielle de la République Tunisienne, 55 PDF pages), read in full via
+      pdftotext -layout; index.jort.tn index for the 124/124 issue count and absence of issue 125.
+    reasoning: Grade A documented because every statement is taken from the complete signed French PDF of issue 124
+      downloaded from PIST on 30 December 2026 (HTTP 200, 55 pages), not from snippets. The French edition is labelled a
+      translation for information; the Arabic edition path on PIST returned 404 and lake, ocr and api hosts returned
+      Cloudflare 403, so the authoritative Arabic text was not read. The event date is the publication date 29 December
+      2026; all seven decrees are dated 28 December 2026. Two-column layout on pp. 3177-3179 and 3183 was checked in raw
+      layout and single-page extraction to prevent column interleaving; decree-to-name mapping follows the column order
+      on p. 3183. The gazette prints Mehrez Nejib Ben Hmida in both decree 2026-322 (chef de cabinet) and 2026-326
+      (chargé de mission); both are recorded as printed, and the repetition is flagged in falsifiable_by. The page count
+      and printed pagination were checked against PDF page headers. No canonical person or ministry ids exist for the
+      named individuals or most line ministries; this event follows ev-jort-123-2026-12-25 in tagging only
+      etat-tunisien. Routine arrêtés are summarised inside this event rather than split out because they are competition
+      openings, grade promotions, board seats and local or mid-level functional postings without policy or senior
+      national appointment effect.
+    falsifiable_by: The signed Arabic edition of JORT 124 (authoritative text) would confirm or correct decree numbers,
+      names, dates, page placement and wording; in particular it would settle whether decree 2026-326 repeats Mehrez
+      Nejib Ben Hmida as the French text prints or carries another name, and whether the article 5 allowance sentence
+      belongs to decree 2026-325. A later JORT erratum or an official index entry showing different act numbers, dates
+      or page starts would correct the affected entry. Publication of issue 125 or later issues could supersede or
+      repeal none of the acts, but a subsequent decree or arrêté changing any appointment, derogation or competition
+      would change the record.
+    sources:
+      - jort-2026-124-fr
+      - jort-index-2026-12-30
+  - id: ev-jort-124-education-decrees-2026-12-29
+    date: '2026-12-29'
+    title_en: Decrees 2026-322 to 2026-327 appoint the education minister's chief of staff, the head of the Centre national
+      pédagogique and three other senior education officials
+    title_fr: Les décrets 2026-322 à 2026-327 nomment le chef de cabinet du ministre de l'Éducation, le président directeur
+      général du Centre national pédagogique et trois autres responsables de l'éducation
+    title_ar: الأوامر 2026-322 إلى 2026-327 تعيّن رئيس ديوان وزير التربية والرئيس المدير العام للمركز الوطني البيداغوجي
+      وثلاثة مسؤولين كبار آخرين في التربية
+    category: political
+    subcategory: appointments
+    location: []
+    actors: []
+    institutions:
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: JORT issue 124 of 29 December 2026 publishes on page 3183 six decrees dated 28 December 2026 under the Ministry
+      of Education heading, all read from the signed French PDF in column order. Decree 2026-322 names Mehrez Nejib Ben
+      Hmida, professeur principal émérite classe exceptionnelle, chef de cabinet of the education minister. Decree
+      2026-323 charges Karim Daoued, professeur principal émérite classe exceptionnelle, with the functions of Président
+      directeur général of the Centre national pédagogique at the education ministry. Decree 2026-324 charges Rim
+      Maaroufi, inspecteur général de l'enseignement préparatoire et secondaire, with the functions of directeur général
+      of the preparatory and secondary cycle at the education ministry. Decree 2026-325 charges Issam Louhichi,
+      administrateur général de l'éducation, with the functions of secretary general of the Commission nationale pour
+      l'éducation, la science et la culture at the education ministry; by application of article 5 of decree 2012-3295
+      of 18 December 2012 he receives the indemnities and advantages of a director general of central administration.
+      Decree 2026-326 names Mehrez Nejib Ben Hmida, professeur principal émérite classe exceptionnelle, chargé de
+      mission at the education minister's cabinet; the gazette prints the same name as in decree 2026-322. Decree
+      2026-327 names Samir Zaghdoudi chargé de mission at the education minister's cabinet. The decrees state no reason,
+      no predecessor and no effective date beyond the appointment wording; the event date is the 29 December publication
+      date in JORT 124 because all six decrees are dated 28 December 2026. Canonical event ev-sncpa-council-2026-12-22
+      records the restricted ministerial council communiqué naming Karim Daoud as administrateur délégué of the Centre
+      national pédagogique; the gazette spells the appointee Karim Daoued and gives him the presidency-directorate
+      general of the same institution, and the gazette does not state whether they are the same person. None of the
+      named individuals has a canonical person record, and the education ministry and the Centre national pédagogique
+      have no canonical institution record, so names are in prose and the event is tagged etat-tunisien only.
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Official French edition of the Journal Officiel de la République Tunisienne, issue 124 of 29 December
+      2026, page 3183 (PIST signed PDF, read via pdftotext -layout and verified in column order).
+    reasoning: Grade A documented because the six decrees, their numbers, dates, names, grades, posts and the article 5
+      allowance rule for decree 2026-325 are read directly from the signed PDF of JORT 124 (p. 3183). The page has two
+      columns and pdftotext column mode interleaves them; raw layout and single-page extraction show the left column
+      carrying 2026-322 to 2026-325 and the right column continuing 2026-325 then carrying 2026-326 and 2026-327, so the
+      mapping is established and not guessed. The gazette prints Mehrez Nejib Ben Hmida in both 2026-322 and 2026-326;
+      both are asserted as printed. The French edition is a translation for information and the Arabic edition was not
+      accessible (404 on PIST 2026A, Cloudflare 403 on lake, ocr and api). No canonical person id exists for any
+      appointee (only unrelated Abdelhafidh Louhichi, Abdessattar Rabhi, Ahmed Ben Hmida and Zakia Maaroufi exist), and
+      no institution id exists for the education ministry or the Centre national pédagogique, so no id is invented.
+      Event date is the publication date 29 December 2026, following the JORT event convention; the acts are dated 28
+      December 2026.
+    falsifiable_by: The signed Arabic edition of JORT 124, p. 3183, would confirm or correct names, grades, posts, the
+      decree-to-person mapping and the repetition of Mehrez Nejib Ben Hmida in decree 2026-326; a later JORT erratum or
+      an official appointment or revocation decree would supersede any of the six entries. Evidence that Karim Daoued of
+      decree 2026-323 is or is not the Karim Daoud named as administrateur délégué of the Centre national pédagogique in
+      ev-sncpa-council-2026-12-22 would settle that identity question.
+    sources:
+      - jort-2026-124-fr
+  - id: ev-jort-124-health-rabhi-derogation-2026-12-29
+    date: '2026-12-29'
+    title_en: Decree 2026-321 grants Mohamed Rabhi, ingénieur général, a second-year derogation to exercise in the public
+      sector from 1 February 2027
+    title_fr: Le décret 2026-321 accorde à Mohamed Rabhi, ingénieur général, une dérogation pour exercer dans le secteur
+      public pour une deuxième année à compter du 1er février 2027
+    title_ar: الأمر 2026-321 يمنح محمد الرابحي، مهندس عام، رخصة استثنائية للعمل في القطاع العمومي لسنة ثانية بداية من 1
+      فيفري 2027
+    category: political
+    subcategory: regulation
+    location: []
+    actors: []
+    institutions:
+      - ministry-health
+    causes: []
+    consequences: []
+    summary: "JORT issue 124 of 29 December 2026 publishes on page 3179, under the Ministry of Health heading, Decree
+      2026-321 of 28 December 2026: 'Il est attribué à Monsieur Mohamed Rabhi, ingénieur général, une dérogation pour
+      exercer dans le secteur public pour une deuxième année, à compter du 1er février 2027.' The decree grants a named
+      individual a second one-year derogation to work in the public sector from 1 February 2027; the text states no
+      employer, post, ministry, reason or earlier decree, and the placement under the Health heading is the only
+      indication of the sector. The event date is the 29 December 2026 publication date in JORT 124; the decree is dated
+      28 December 2026. No canonical person record exists for Mohamed Rabhi (data/people.yaml holds only the unrelated
+      Abdessattar Rabhi), so the name is in prose and the event is tagged ministry-health only."
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Official French edition of the Journal Officiel de la République Tunisienne, issue 124 of 29 December
+      2026, page 3179 (PIST signed PDF, read via pdftotext -layout in column order).
+    reasoning: "Grade A documented because the decree number, date, name, grade, duration wording and start date are read
+      directly from the signed PDF of JORT 124, p. 3179. The two-column layout on that page was checked in raw layout:
+      the decree appears in the left column under the Ministry of Health heading and before the joint Equipment, Housing
+      and Health arrêté. No canonical person id exists for Mohamed Rabhi. The event is separated from the education
+      decrees because it is a distinct individual administrative derogation under a different ministry; it follows the
+      health-ministry tagging of ev-jort-114-health-senior-appointments-2026-11-25. The phrase 'pour une deuxième année'
+      implies an earlier first-year derogation, but the decree cites none and no earlier record was searched or
+      asserted."
+    falsifiable_by: The signed Arabic edition of JORT 124, p. 3179, would confirm or correct the name, grade, wording and
+      start date. An earlier or later JORT decree or health ministry arrêté naming Mohamed Rabhi and a first or third
+      derogation, or showing a different employer or post, would correct or extend the record; a JORT erratum reversing
+      the derogation would supersede it.
+    sources:
+      - jort-2026-124-fr
+  - id: ev-arp-adopts-steg-bmice-guarantee-bill-74-2026-12-29
+    date: '2026-12-29'
+    title_en: ARP adopts bill 74/2026 approving the state guarantee for BMICE's USD 30 million STEG gas-purchase loan, 67
+      for, 11 abstentions, 12 against
+    title_fr: L'ARP adopte le projet de loi 74/2026 approuvant la garantie de l'État pour le prêt de 30 millions de dollars
+      de la BMICE à la STEG, par 67 voix pour, 11 abstentions et 12 contre
+    title_ar: مجلس نواب الشعب يصادق على مشروع القانون عدد 2026/74 المتعلق بالموافقة على اتفاقية الضمان لقرض المصرف المغاربي
+      للاستثمار والتجارة الخارجية لفائدة الستاغ بقيمة 30 مليون دولار، ب67 نعم و11 محتفظ و12 رفض
+    category: political
+    subcategory: legislation
+    location:
+      - gov-tunis
+    actors:
+      - brahim-bouderbala
+      - michkat-khaldi
+      - maher-gtari
+    institutions:
+      - arp-2023
+      - steg
+      - ministry-finance
+      - etat-tunisien
+    causes: []
+    consequences: []
+    documents:
+      - https://www.arp.tn/blog/1/post/29-2026-9888
+      - https://www.arp.tn/loi/project/4342
+      - https://www.arp.tn/proceeding/details/8129
+      - https://www.arp.tn/loi/project/4333
+    summary: On Tuesday 29 December 2026 the Assembly of the Representatives of the People (ARP) adopted bill 2026/74
+      approving the guarantee agreement signed in Tunis on 6 January 2026 between Tunisia and the Maghreb Bank for
+      Investment and Foreign Trade (BMICE) for a USD 30 million loan to the Societe tunisienne de l'electricite et du
+      gaz (STEG) to help finance its natural gas purchases. The official ARP plenary summary records the vote as 67 for,
+      11 abstentions and 12 against. The sitting was chaired by Speaker Brahim Bouderbala in the presence of Finance
+      Minister Mechkat Salama Khaldi; it opened at 10:10 and was adjourned at 16:15 (6 hours 5 minutes), with 82 members
+      present at the start, 32 interventions and a 28-minute ministerial reply. According to the ARP summary, the bill
+      aims to support STEG's liquidity and help it meet its commitments to suppliers, especially the Algerian side. In
+      the debate the Finance Minister cited state support for STEG, including the 3,676 million dinars allocated to the
+      2027 hydrocarbon subsidy, about 1,388.8 million dinars of 2026 state guarantees for two external loans (EUR 384.8
+      million from IBRD and USD 30 million from the Clean Technology Fund), and a 150 million dinar 2026 guarantee for
+      natural gas purchases; she also announced a contract for an additional 30 MW turbine and 170 MW of capacity
+      reinforcement ahead of the 2027 and 2028 summer peaks. Media relays of the sitting report that the loan carries a
+      fixed 5.95% rate for three years, becoming variable on the SOFR plus 2 percentage points formula on renewal after
+      three years, with interest payable every six months and principal repayable in one instalment 36 months from
+      drawdown, without commissions; they also report the Finance Minister recalling the previous BMICE USD 30 million
+      gas loan to STEG of 31 December 2021 at a fixed 3.6%. Finance and budget committee chair Maher Gtari said the USD
+      30 million covers about 10 days of gas consumption, with monthly consumption of USD 95-120 million, and that gas
+      purchase credits fell from about USD 75 million in 2020 to about USD 10 million now. The ARP legislative file 4342
+      now records the stage "approved by the plenary". On Wednesday 30 December the ARP resumed the same plenary at
+      10:00 under proceeding 8129 to continue examining bill 2026/66 (EBRD EUR 43 million plus a EUR 2.6 million
+      technical-assistance grant for the Grombalia-Kondar line, ELMED II); as of the 13:54Z cutoff that bill was still
+      at the stage "before the plenary" on its ARP file and no adoption vote or tally was reported, so no adoption
+      record is proposed for it here. The earlier convocation is canonical event
+      ev-arp-convocation-steg-guarantee-bills-2026-12-28. BMICE and Sonatrach have no canonical institution records and
+      are named in prose only.
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: "Assembly of the Representatives of the People (ARP): official plenary summary of 29 December 2026 (blog
+      post 9888) for the adoption, the 67-11-12 tally, the chair, the Finance Minister's presence, the session metrics,
+      the stated purpose of bill 2026/74 and the minister's remarks on the 30 MW turbine, 170 MW reinforcement and solar
+      programmes; ARP legislative file 4342 for the stage \"approved by the plenary\"; ARP proceeding 8129 and
+      legislative file 4333 for the 30 December continuation on bill 2026/66. Finance Minister Mechkat Salama Khaldi, as
+      reported by TAP (relayed by Nessma TV), African Manager and Business News, for the 5.95% fixed rate, the SOFR plus
+      2 points renewal formula, the three-year repayment and the 2021 BMICE loan; Maher Gtari, finance and budget
+      committee chair, as reported by African Manager and La Presse de Tunisie, for the 10-day cover, the USD 95-120
+      million monthly gas bill and the credit trend."
+    reasoning: "Grade A and basis documented: the official ARP plenary summary (post 9888, tier 2) states the adoption and
+      exact tally (67 for, 11 abstentions, 12 against), the session chair, attendance and timing, and ARP legislative
+      file 4342 (tier 2) independently records the stage \"approved by the plenary\". The event date is 29 December
+      2026, the day of the sitting and vote, as given in the ARP page title and all press reports, not the 30 December
+      retrieval date. No duplicate exists: canonical ev-arp-convocation-steg-guarantee-bills-2026-12-28 records the 28
+      December convocation and agenda only; this candidate records the adoption outcome. Bill 66/2026 was not adopted
+      before the cutoff: ARP file 4333 remained \"before the plenary\", ARP proceeding 8129 gave only the agenda of the
+      30 December continuation at 10:00, the ARP blog feed's newest post at 14:08Z was 9889 of 29 December, and Mosaique
+      FM (07:36), Nessma TV (11:57), Diwan FM (13:46 Tunis) and Tunisie Numerique Arabic (30 December) all described
+      bill 66/2026 as still under examination, with no tally; any adoption after the 13:54Z cutoff belongs to a later
+      sweep. No promulgated law number, JORT publication or separate adopted-text PDF was found: ARP file 4342 still
+      lists only the bill text 122337, the scanned committee report 123531 (created 23 December 2026) and the scanned
+      bureau decision 122287. Canonical ids checked and present: arp-2023, steg, ebrd, ministry-finance, etat-tunisien,
+      brahim-bouderbala, michkat-khaldi, maher-gtari, gov-tunis; BMICE has no canonical institution id and is named in
+      prose only. Several press relays share wording: La Presse, Webmanagercenter and African Manager carried
+      near-identical start-of-session copy, and TAP copy appears on Nessma TV and ANSAmed; their convergence is not
+      counted as independent evidence. A subsidiary coverage figure differs across outlets: MP Issam Chouchane said on
+      Express FM that the USD 30 million covers about 25 days, against committee chair Maher Gtari's about 10 days; this
+      is not load-bearing for the adoption record and is left out of the event claim. The ARP summary post carries no
+      explicit publication timestamp beyond its title/body date; retrieved 30 December 2026."
+    falsifiable_by: The ARP plenary minutes, the signed roll-call record, or an official published adopted text of bill
+      2026/74 showing a different tally or date would correct this record. A promulgated law number or JORT publication
+      of the law approving the 6 January 2026 BMICE guarantee agreement would confirm the adoption and fix the law date;
+      evidence that the vote was deferred, annulled or retaken would refute it. A different figure for the loan rate,
+      repayment terms or state support in the official report or Finance Ministry documents would correct the attributed
+      figures. Evidence that bill 2026/66 was put to a vote and adopted before the 13:54Z cutoff on 30 December, or an
+      ARP plenary summary for 30 December, would require a separate event for that adoption or an update to this
+      candidate's account of the continuation. A finding that a canonical event already records this adoption would make
+      the candidate a duplicate.
+    sources:
+      - arp-plenary-summary-2026-12-29
+      - arp-bill-074-file-2026-12-30
+      - arp-bill-066-file-2026-12-30
+      - arp-proceeding-8129-2026-12-30
+      - arp-blog-feed-2026-12-30
+      - am-arp-steg-adoption-2026-12-29
+      - am-arp-steg-examines-2026-12-29
+      - am-steg-state-shield-2026-12-30
+      - nessma-tap-steg-30m-2026-12-29
+      - businessnews-steg-arp-guarantee-2026-12-29
+      - mosaique-steg-30m-2026-12-29
+      - managers-steg-arp-guarantee-2026-12-29
+      - leconomiste-steg-guarantee-2026-12-29
+      - diwan-steg-30m-adopted-2026-12-29
+      - lapresse-arp-steg-2026-12-29
+      - ansa-steg-loan-2026-12-30
+      - mosaique-steg-43m-2026-12-30
+      - nessma-steg-43m-2026-12-30
+      - diwan-kettari-90pct-2026-12-30
+      - tn-ar-steg-43m-2026-12-30
+  - id: ev-zenith-pompeo-letter-saied-meeting-2026-12-29
+    date: '2026-12-29'
+    title_en: Zenith says Pompeo and CNQ Global Advisors ask President Kais Saied to approve a visit to Tunisia for a
+      comprehensive settlement
+    title_fr: Zenith annonce que Pompeo et CNQ Global Advisors demandent au président Kaïs Saïed d'approuver une visite en
+      Tunisie pour un règlement global
+    title_ar: زينيث تعلن أن بومبيو وCNQ Global Advisors طلبا من الرئيس قيس سعيد الموافقة على زيارة إلى تونس لتسوية شاملة
+    category: legal
+    subcategory: investment-arbitration
+    location: []
+    actors:
+      - kais-saied
+    institutions:
+      - presidency
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: On 29 December 2026 Zenith Energy Ltd published a regulatory announcement titled "Secretary Pompeo Proposes
+      Visit to Tunisia to Advance Finalisation of a Comprehensive Settlement". The release says a letter had been sent
+      to His Excellency Kais Saied, President of the Republic of Tunisia, in which former US Secretary of State Michael
+      R. Pompeo and CNQ Global Advisors sought approval for a meeting with the President in the new year. Subject to
+      that approval, Pompeo would travel to Tunisia accompanied by former US Ambassador to Tunisia Joey Hood to meet the
+      President and other Tunisian officials, with the objective of agreeing on the parameters and advancing
+      negotiations towards a comprehensive settlement to resolve all pending proceedings between Zenith's UK
+      subsidiaries and the Republic of Tunisia. The stated aim is a mutually beneficial agreement that respects
+      Tunisia's sovereignty, serves its national interests, protects Zenith's legitimate interests and sends a positive
+      message regarding Tunisia's openness to foreign investment. Zenith said Pompeo and Hood act in a private capacity
+      and that there can be no assurance the meeting will take place or a settlement agreement be concluded. The release
+      gives no date for the letter and no financial terms. It recalls the engagement of Pompeo and CNQ Global Advisors
+      announced on 27 October 2026 (canonical ev-zenith-pompeo-arbitration-2026-10-29), the 2 December 2026 announcement
+      of settlement discussions, the appointment of Hood announced on 23 December 2026
+      (ev-zenith-energy-appoints-joey-hood-2026-12-23) and the suspension of the ICSID arbitration recorded on 23
+      November 2026 (ev-zenith-icsid-suspension-2026-11-23). African Manager reported the announcement on 29 December
+      2026 citing the Manila Times, saying the letter was sent to the Tunisian authorities; Tera Finances, Webdo and
+      L'Economiste Maghrebin reported the letter as addressed to President Kais Saied, with Webdo and L'Economiste
+      Maghrebin noting that no official confirmation of a meeting had been announced. No Tunisian presidency or
+      government response was found.
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Zenith Energy Ltd regulatory announcement of 29 December 2026 (FCA National Storage Mechanism copy of the
+      GlobeNewswire release, same text as the Investegate and Euronext mirrors), corroborated by African Manager, Tera
+      Finances, Webdo and L'Economiste Maghrebin; the sending and content of the letter are Zenith's own account, not
+      independently confirmed by the Tunisian presidency.
+    reasoning: "Grade A, basis documented: the event is the company's 29 December 2026 regulatory announcement, retrieved
+      and read in full from the FCA National Storage Mechanism; it states the addressee (President Kais Saied), the
+      signatories (Pompeo and CNQ Global Advisors), the proposed travellers (Pompeo with Hood), the purpose, the quoted
+      comments of Pompeo and Hood, and the caveats that both act privately and that no meeting or settlement is assured.
+      The direct GlobeNewswire URL returns HTTP 403 to automated fetch, but the FCA copy carries the complete release
+      and the same text is mirrored on Investegate and Euronext. This is a new step, not a rehash: it is distinct from
+      the 27 October 2026 engagement recorded in ev-zenith-pompeo-arbitration-2026-10-29, the ICSID suspension in
+      ev-zenith-icsid-suspension-2026-11-23, the 2 December 2026 settlement discussions and the 23 December 2026 Hood
+      appointment in ev-zenith-energy-appoints-joey-hood-2026-12-23; the new facts are the letter to President Kais
+      Saied and the request for approval of a meeting in the new year. The letter itself is not public, and neither the
+      company's release nor the press reports give its sending date or any financial terms. The African Manager seed
+      says the letter was sent to the \"autorités tunisiennes\" and credits the Manila Times, whose page was not
+      retrieved; that wording is an abridgement and the primary text naming President Kais Saied is followed. No
+      Tunisian presidency, TAP or government statement on the letter was found, and Webdo and L'Economiste Maghrebin say
+      no official meeting confirmation has been announced, so no Tunisian response is asserted. Canonical ids checked:
+      kais-saied in data/people.yaml; presidency and etat-tunisien in data/institutions.yaml. Zenith Energy, CNQ Global
+      Advisors, Michael Pompeo and Joey Hood have no canonical person or institution records and are named in prose
+      only. location is left empty because the announcement and the letter have no stated place of act; gov-tunis is not
+      cited."
+    falsifiable_by: The letter itself, a receipt or reply from the Tunisian presidency, or a statement by CNQ Global
+      Advisors would confirm or correct its addressee, date, signatories and terms. A Tunisian presidency or government
+      denial that the letter was received, or a different account of its content, would refute the record. A later
+      Zenith regulatory announcement, an ICSID filing or a Tunisian government statement would show whether the
+      requested meeting was granted, declined or superseded, and whether a comprehensive settlement was reached.
+    sources:
+      - zenith-rns-pompeo-letter-2026-12-29
+      - am-zenith-pompeo-letter-2026-12-29
+      - terafinances-zenith-pompeo-2026-12-29
+      - webdo-zenith-pompeo-2026-12-30
+      - leconomiste-zenith-pompeo-2026-12-30
+  - id: ev-cbf-olive-campaign-financing-communique-2026-12-28
+    date: '2026-12-28'
+    title_en: Banking and Financial Council issues communique on bank financing of the 2026-2027 olive campaign
+    title_fr: Le Conseil bancaire et financier publie un communiqué sur le financement bancaire de la campagne oléicole 2026-2027
+    title_ar: المجلس البنكي والمالي يصدر بلاغا حول تمويل البنوك لموسم زيت الزيتون 2026-2027
+    category: economic
+    subcategory: banking
+    location:
+      - gov-tunis
+    actors: []
+    institutions: []
+    causes: []
+    consequences: []
+    summary: On 28 December 2026 the Conseil bancaire et financier (CBF, المجلس البنكي والمالي) issued a one-page Arabic
+      statement ("بلاغ") datelined Tunis, dated 28 December 2026 and signed in its own name. The CBF said Tunisian banks
+      would continue to finance the different operators of the olive-oil sector for the 2026-2027 season, citing the
+      sector's economic weight and its central role in agricultural activity and exports. It said banks would provide
+      banking support and the necessary financing under applicable conditions and procedures, covering the stages from
+      olive harvesting and processing to the marketing and export of olive oil. The statement lists the beneficiaries as
+      small farmers, olive producers, mill owners ("أصحاب المعاصر") and firms active in olive-oil marketing and export,
+      and says banks are making available financing mechanisms suited to their activity needs and to production,
+      processing and marketing operations so operators can meet the season's requirements and keep operating. It gives
+      no amount, interest rate, collection volume, repayment term, calendar or allocation to small producers, and names
+      no individual, chair or meeting. Business News (29 December), L'Economiste Maghrebin (29 December), La Presse de
+      Tunisie (30 December), Nessma TV (30 December), Webmanagercenter (30 December), Mediaterranee (30 December),
+      Tunisie Numerique (30 December) and African Manager (29-30 December) relayed the statement; Business News,
+      L'Economiste Maghrebin and Mediaterranee date its publication to Monday 28 December 2026. African Manager also
+      attributes to the text an "executive council" communique, a meeting, branch instructions and cold-storage and
+      transport infrastructure; these elements do not appear in the primary Arabic statement or in the other relays read
+      and are not recorded as facts here.
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Conseil bancaire et financier (CBF), communique dated Tunis 28 December 2026, published as an image on
+      cbf.org.tn and read on 2026-12-30; relays by Business News, L'Economiste Maghrebin, La Presse de Tunisie, Nessma
+      TV, Webmanagercenter, Mediaterranee and African Manager; African Manager is the source of the unverified additions
+      about the executive council, a meeting, branch instructions, cold storage and transport.
+    reasoning: >-
+      Grade A, basis documented. The primary institutional record was located on the issuer's own website, cbf.org.tn,
+      as a one-page Arabic statement with CBF letterhead, dateline "تونس، في 28 ديسمبر 2026" and signature "المجلس
+      البنكي والمالي". The image is displayed in the homepage slider as
+      Communique_campagne_oleicole_2026-2027_compresse-1.jpg (1240x1457) and hosted at the same path without the -1
+      suffix (1240x1754); both fetched HTTP 200 on 2026-12-30. The statement is an institutional act of the
+      banking-sector association and satisfies the tier-2 requirement for grade A. Seven other relays in French and
+      English match its content and scope, and three outlets explicitly date publication to Monday 28 December 2026,
+      matching the dateline. The event date is therefore 2026-12-28, the document date, not the 29-30 December
+      publication dates of the relays.
+
+      Discrepancy. African Manager (29 December French, 30 December English) describes the text as a "communiqué du
+      conseil exécutif", says a meeting took place and the council asked branches and agencies to adapt financing to
+      operators' real needs, and says the text covers cold-storage and transport infrastructure. None of those words or
+      themes appears in the primary Arabic statement, which is a written "بلاغ" signed by the CBF with no meeting and no
+      mention of branches, cold storage or transport; the other relays (Business News, L'Economiste Maghrebin, La
+      Presse, Nessma, Webmanagercenter, Mediaterranee) do not repeat them either. African Manager's valid negative
+      observation is retained: the primary discloses no amount, rate or collection volume. The primary names no chair or
+      attendee; the CBF president is Neji Ghandri per the CBF website and its 2023 election communique, but he is not
+      mentioned in this statement and has no person record.
+
+      Non-duplication. Canonical ev-olive-oil-interministerial-support-package-2026-12-23 records the 23 December joint
+      Agriculture/Commerce working session with UTICA and banking representatives, which included easier access to bank
+      financing among wider measures; ev-onh-olive-oil-storage-programme-2026-12-23 records the national storage
+      programme; ev-onh-olive-oil-9-8-dt-promotion-2026-12-24 the 9.800 DT/L promotion price;
+      ev-olive-producers-harvest-warnings-2026-12-23 the producer warnings; and ev-saied-olive-oil-measures-2026-12-18
+      the presidential audience. None records a CBF statement or banking-sector financing instruction dated 28 December
+      2026. This is a separate institutional act by a different body five days after the interministerial session.
+      Business News and L'Economiste Maghrebin place the statement in the context of BCT note 254/2026 of 16 October
+      2026; that earlier note is context, not the subject of this record, and no canonical event covers it. No other
+      canonical olive event records this statement.
+
+      Canonical id checks. gov-tunis exists in data/regions.yaml and matches the dateline Tunis. The CBF has no record
+      in data/institutions.yaml and its president has no record in data/people.yaml, so institutions and actors are
+      empty and both are named in prose only; bct exists but is not a party to the statement and is not listed. No
+      amount, rate, tonnage or price is recorded because the primary gives none. Location is gov-tunis from the
+      dateline, not a stated venue.
+    falsifiable_by: A full French or Arabic version of the CBF statement, or another CBF document, that mentions an
+      executive council meeting, instructions to branches and agencies, cold-storage facilities or transport would
+      confirm African Manager's additions; their absence from the primary image and the other relays leaves them
+      unverified. A CBF correction, a later CBF statement, or evidence that a separate CBF executive council communique
+      exists for December 2026 would change the identification of the text and its date. A CBF or bank document giving
+      amounts, interest rates, target collection volumes or repayment terms would fill the gaps the primary leaves. A
+      TAP dispatch or CBF news post giving a different publication date would test the 28 December 2026 date, which
+      rests on the dateline and three relays.
+    sources:
+      - cbf-communique-campagne-oleicole-2026-12-28
+      - businessnews-cbf-olive-2026-12-29
+      - leconomistemaghrebin-cbf-olive-2026-12-29
+      - lapresse-cbf-olive-2026-12-30
+      - nessma-cbf-olive-2026-12-30
+      - directinfo-wmc-cbf-olive-2026-12-30
+      - tunisienumerique-en-cbf-olive-2026-12-30
+      - mediaterranee-cbf-olive-2026-12-30
+      - africanmanager-cbf-olive-2026-12-29
+  - id: ev-arp-finance-report-elmed-ii-2026-12-23
+    date: '2026-12-23'
+    title_en: ARP finance and budget committee report approves the EBRD EUR 43 million loan guarantee for the ELMED II
+      Grombalia-Kondar line
+    title_fr: Le rapport de la commission des finances et du budget de l'ARP approuve la garantie du pret de 43 millions
+      d'euros de la BERD pour la ligne ELMED II Grombalia-Kondar
+    title_ar: تقرير لجنة المالية والميزانية بمجلس نواب الشعب يوافق على ضمان قرض البنك الأوروبي لإعادة الإعمار والتنمية
+      البالغ 43 مليون أورو لخط قرمبالية-كندار (ELMED II)
+    category: political
+    subcategory: legislation
+    location:
+      - gov-tunis
+    actors:
+      - maher-gtari
+      - zina-jiballah
+      - faycal-trifa
+    institutions:
+      - arp-2023
+      - steg
+      - ebrd
+      - etat-tunisien
+    causes: []
+    consequences: []
+    summary: The finance and budget committee of the Assembly of the Representatives of the People (ARP) approved by
+      unanimity of those present (8 for, 0 abstentions, 0 against) its report on bill 2026/066 approving the guarantee
+      agreement signed in Tunis on 15 January 2026 between Tunisia and the European Bank for Reconstruction and
+      Development (EBRD) for a EUR 43 million loan to STEG to help finance the Grombalia-Kondar 400 kV line under ELMED
+      II; the report is dated 23 December 2026 on the ARP bill file, after the committee sitting of Monday 21 December
+      2026. The report records the EBRD loan plus a EUR 2.6 million technical-assistance grant, an 18-year repayment
+      period including a five-year grace period, a four-year construction period and a variable interest rate (six-month
+      Euribor plus one percentage point, with the option of fixing). Chair Maher Kettari opened on the coherence of
+      national energy choices, citing the green hydrogen project moved to another country and asking that state
+      investments be assessed against their cost to public finances; deputies questioned the project's place in national
+      priorities, its integration with generation and storage, delays, the late referral of the bills despite the
+      January 2026 guarantee, and the state's guarantee exposure. In his answers recorded in the report, the STEG chief
+      executive said contracts had been signed and work on the submarine cable started, that the two converter stations
+      are due to start in 2028 for up to two years, that a new 300 MW power plant at Borj El Amri is expected in 2028,
+      that the national target is 35 per cent renewables by 2030, that some essential transmission equipment may not be
+      available before 2029-2030 and could limit coverage of the expected summer 2027 and 2028 shortfall, and that the
+      north and the capital account for about 40 per cent of total consumption. The report's formal decision is
+      unanimous approval of the bill; it contains no separate list of committee recommendations. The report was
+      publicised on 30 December 2026 by Mosaique FM, Realites Magazine and African Manager.
+    confidence: A
+    basis: documented
+    verification: unflagged
+    attributed_to: Assembly of the Representatives of the People (ARP), finance and budget committee report on bill 2026/066
+      dated 23 December 2026 (PDF 123534 on arp.tn, linked from legislative file 4333), for the committee approval, loan
+      terms and the statements recorded in the report; Mosaique FM (30 December 2026, 11:07 and 14:20), Realites
+      Magazine (30 December 2026) and African Manager (30 December 2026) for the public relay.
+    reasoning: "Grade A, basis documented: the primary record is the committee's own 15-page scanned report PDF 123534 on
+      arp.tn, read via OCR on 30 December 2026, and the ARP bill file 4333 which dates the final report to 23 December
+      2026 and records the committee sitting of 21 December 2026. The report is not an unpublished or standalone inquiry
+      report on ELMED: it is the legislative committee report on bill 2026/066 (EBRD EUR 43 million guarantee for the
+      Grombalia-Kondar line, ELMED II), referred to the plenary by the ARP bureau on 23 December 2026 and examined in
+      plenary on 30 December 2026 (canonical convocation event ev-arp-convocation-steg-guarantee-bills-2026-12-28; the
+      plenary outcome is outside this record). The event date is 23 December 2026, the report's date on the ARP file;
+      the committee decision was taken at the 21 December sitting, and 30 December is only the press coverage date.
+      Origin of the 30 December item: Mosaique FM's 11:07 Arabic article is the source cited by African Manager (10:29)
+      and paraphrased by Realites; they are one originating outlet, not several witnesses. Attribution check: the 35 per
+      cent by 2030 target, the possible 2029-2030 availability of transmission equipment and the summer 2027 and 2028
+      deficit risk, the 40 per cent north/capital consumption share and the 300 MW Borj El Amri plant in 2028 are
+      recorded in the report as statements by the STEG chief executive in his presentation and answers to deputies,
+      whereas the press presents them as findings or warnings of the report. The figures are consistent with the 9
+      October 2026 government action plan (35 per cent renewables by 2030; 300 MW Borj El Amri) reported in canonical
+      ev-steg-borj-el-amri-tg3-contract-2026-12-25, where the signed TG3 unit is 330 MW with commissioning by July 2028,
+      and with the 21 December committee hearing reported by Business News and La Presse on a possible 1,000 to 1,200 MW
+      peak deficit in summers 2027 and 2028. The report does not carry a formal recommendations section; the
+      coordination, scheduling, electric-vehicle charging, energy-efficient air-conditioning and appliance-replacement
+      points are deputies' and the chief executive's interventions in the debate. No canonical event duplicates this
+      record: ev-arp-convocation-steg-guarantee-bills-2026-12-28 covers the 28 December convocation and mentions the 21
+      December hearing and 23 December bureau referral only in prose; ev-steg-borj-el-amri-tg3-contract-2026-12-25 is
+      the separate 25 December turbine contract; ev-elmed-steering-committee-2026-09-22 and
+      ev-elmed-nabeul-land-session-2026-11-25 are earlier ELMED events; the unmerged candidate
+      ev-arp-bureau-refers-two-steg-bills-2026-12-23 covers the bureau referral, not the report contents. Canonical ids
+      checked: arp-2023, steg, ebrd and etat-tunisien in data/institutions.yaml (steg also in data/companies.yaml);
+      gov-tunis in data/regions.yaml; maher-gtari, zina-jiballah and faycal-trifa in data/people.yaml (the report names
+      the STEG chief executive by office; canonical source 9884 and ev-steg-borj-el-amri-tg3-contract-2026-12-25
+      identify him as Faycal Trifa). The EBRD grant, the National Council of Regions and Districts and the Ministry of
+      Economy and Planning are named in prose only; BMICE is not part of this bill."
+    falsifiable_by: The report PDF 123534, the ARP bill file 4333 or the committee minutes showing a different report date,
+      decision or vote tally; a different loan amount, grant amount, tenor, grace period, construction period or
+      interest formula in the guarantee agreement or bill; a report text in which the 35 per cent, 2029-2030, 40 per
+      cent or 300 MW statements are committee findings rather than the STEG chief executive's recorded statements, or
+      which carries formal committee recommendations; evidence that the 30 December Mosaique FM article concerns a
+      different or older report on ELMED; the plenary record showing that bill 66/2026 was not adopted, or was amended,
+      on 30 December 2026; or a correction by Mosaique FM, Realites or African Manager on the attribution of the
+      figures.
+    sources:
+      - arp-finance-report-066-2026-12-23
+      - mosaique-elmed-report-2026-12-30
+      - mosaique-elmed-delays-2026-12-30
+      - realites-elmed-report-2026-12-30
+      - african-manager-elmed-report-2026-12-30
+flags:
+  - id: flag-aksa-composites-tunisia-early-2028-start-2026-12-30
+    target: ev-aksa-composites-borj-cedria-2026-09-24
+    type: update
+    severity: low
+    description: "The canonical event records the 24 September 2026 Borj Cedria industrial lease from a single Kapitalis
+      relay of Gitas, with operations expected around 2028 and several dozen direct jobs. An Anadolu Agency interview
+      with Aksa Composites general manager Abdullah Ocak published 29 December 2026 (English, French and Turkish
+      versions) and its relays add company-side details: the Tunisian plant is to start production in early 2028 with 50
+      employees; parts will initially be shipped to Türkiye for final quality checks; later options are serving the
+      local Airbus ecosystem or exporting directly to Europe; the investment was still at the project-design stage; and
+      the site is initially conceived as a sub-factory supporting Turkish production. Ocak also states that Aksa
+      Composites is the exclusive supplier of the centre spar for Airbus A320 single-aisle aircraft, has signed a new
+      Airbus contract for vertical stabilizers with series production starting in 2027, works on other Airbus and Bell
+      helicopters and, per African Manager, supplies Turkish defence firm Baykar. Limitations: all these points are
+      statements in a CEO interview, not a fresh signed instrument or completion; no Airbus or Baykar confirmation was
+      retrieved; Webdo notes no direct Airbus supply contract or European order for the Tunisian plant was confirmed.
+      The interview is consistent with the canonical record (around 2028, several dozen jobs), so no separate event is
+      warranted. Context: FIPA-Tunisia's institutional page of 25 September 2026 and Aksa Akrilik's KAP material-event
+      disclosure of 24 September 2026 confirm the lease or incorporation, around USD 5m, 3,000 m2 and a 2028 start; both
+      predate the interview and answer the canonical falsifiable_by, so a merge may consider a separate confidence
+      review while keeping C until then."
+    sources:
+      - aa-aksa-composite-tunisia-2026-12-29
+      - aa-aksa-composite-tunisie-fr-2026-12-29
+      - aa-aksa-kompozit-tunus-tr-2026-12-29
+      - africanmanager-aksa-tunisie-2026-12-29
+      - webdo-aksa-borj-cedria-2026-12-30
+      - fipa-aksa-composites-tunisie-2026-09-25
+      - kap-aksa-tunisie-2026-09-24
+  - id: flag-gate-of-africa-expert-mission-dates-2026-12-30
+    target: ev-gate-of-africa-coordination-meeting-2026-12-28
+    type: update
+    severity: low
+    description: "The canonical event records the 28 December 2026 Ministry of Commerce coordination meeting on the Gate of
+      Africa corridor from a single African Manager article and states that no stage, mission dates, funding, timeline,
+      next meeting or second outlet was found. A fuller African Manager article dated 29 December 2026, explicitly
+      citing a Ministry of Commerce communique, and four further outlets on 29 and 30 December add details absent from
+      the canonical record: (1) the COMESA secretariat general infrastructure and logistics expert is holding a series
+      of meetings with Tunisian national structures and field visits to several sites including the Ras Jedir border
+      crossing from 26 December 2026 to 8 January 2027; (2) the expert carried out a similar mission with the Libyan
+      side from 15 to 25 December 2026, intended to allow a global and integrated assessment of the crossing on both
+      sides of the border; (3) the ministry says it is mobilising the necessary technical and financial support through
+      coordination with regional and continental organisations, regional and international financial institutions and
+      several international partners. La Presse de Tunisie (29 Dec), Tunisie Numerique (29 Dec), L'Economiste Maghrebin
+      (30 Dec) and Libya Herald (30 Dec, citing Tunisian state TV of 29 Dec) carry the same ministry communique account,
+      so the statement that no second outlet exists is now superseded; all relays descend from the same ministry
+      communique and the primary communique was not retrieved (commerce.gov.tn returned HTTP 503 on 30 Dec, ministry
+      Facebook not retrievable, no TAP dispatch found). No funding figure, project cost, detailed route, execution
+      timeline, commissioning calendar or next meeting is given; Tunisie Numerique states explicitly that cost, route
+      and commissioning calendar were not specified. A merge could consider re-grading from C to B on the strength of
+      several outlets repeating the communique, while keeping it below A because the primary communique was not read in
+      hand."
+    sources:
+      - am-gate-of-africa-avancement-2026-12-29
+      - lapresse-gate-of-africa-2026-12-29
+      - tunisienumerique-gate-of-africa-2026-12-29
+      - leconomistemaghrebin-gate-of-africa-2026-12-30
+      - libyaherald-gate-of-africa-2026-12-30
+notes:
+  - topic: Aksa Composites Tunisia plant update (Anadolu interview)
+    summary: "Read in full 2026-12-30. Anadolu Agency interview of 29 December 2026 with Aksa Composites general manager
+      Abdullah Ocak and relays add company-side details on the Borj Cedria plant recorded in canonical
+      ev-aksa-composites-borj-cedria-2026-09-24: production start early 2028 with 50 employees, initial shipment to
+      Turkiye for final quality checks, later options to serve the local Airbus ecosystem or export to Europe; still at
+      project-design stage. Recorded in flag-aksa-composites-tunisia-early-2028-start-2026-12-30 with sources
+      aa-aksa-composite-tunisia-2026-12-29 and relays."
+  - topic: 22 investment projects approved for 104.6 million dinars (APIA)
+    summary: "Read in full 2026-12-30. Commission nationale d'octroi des avantages meeting Tuesday 29 December approved 22
+      projects worth about 104.6 million dinars in agriculture, fisheries, aquaculture and first processing across eight
+      governorates, and six land credits totalling 920.537 thousand dinars for young promoters on 47.24 ha. Routine
+      approval, note only. Source: am-apia-investissement-2026-12-30."
+  - topic: Fifth Tunisia Export Team meeting chaired by Samir Abid
+    summary: "Read in full 2026-12-30. Commerce Minister Samir Abid chaired the fifth Tunisia Export Team meeting Tuesday 29
+      December at the Maison de l'Exportateur; export potential mapping, 2027 trade events, decentralising activities to
+      regions and an evaluation mechanism; charter signed by UPMI, ONE and CCM. Note only. Source:
+      am-tunisia-export-team-2026-12-30."
+  - topic: Defence Ministry written answer on free transport for military in underserved zones
+    summary: "Read in full 2026-12-30. Written answer to MP Elias Boukhoucha published Monday 29 December on the ARP
+      website: gradual generalisation of transport for military to workplaces in zones without public transport, based
+      on beneficiaries and logistics; services already provided in southern units (El Faouar, Rjim Maatoug) and sites of
+      the Office de developpement du Sud et du Sahara; free under article 68 of the 1967 statute. Note only. Source:
+      am-defense-transport-militaires-2026-12-30."
+  - topic: "Mahdia olive harvest feature: lower output, 7.5 DT/kg reference price"
+    summary: "Read in full 2026-12-30. Mahdia expects 110,000 t of olives and about 22,000 t of oil in 2026-2027 against
+      140,000 t and 28,000 t last season; El baz reference price about 7.5 DT per kg of oil on 25 December; trituration
+      250 millimes/kg, pickers 60 DT/day men and 40 DT/day women, ONH 1 DT/kg levy and grading disputes. Feature, note
+      only. Source: am-mahdia-olives-2026-12-30."
+  - topic: US ambassador Bill Bazzi on Tunisia-US relations
+    summary: "Read in full 2026-12-30. US Ambassador Bill Bazzi told Mosaique FM he wants stronger bilateral cooperation
+      ahead of the 230th anniversary of official ties next year, citing tourism and student exchanges; mentioned his
+      Nabeul visit and the Harissa festival. Diplomatic remarks, note only. Source: am-us-ambassadeur-bazzi-2026-12-30."
+  - topic: Enfidha-Hammamet airport traffic close to 1.5 million passengers
+    summary: "Read in full 2026-12-30. Sousse regional tourism delegation: 1,497,055 passengers to 30 November 2026 against
+      1,472,576 in all of 2025; 9,249 flights; forecast 1.534 million passengers and 10,100 flights at end-2026. Tourism
+      indicator, note only. Source: am-enfidha-passagers-2026-12-30."
+  - topic: France consulate switches short-stay visa appointments to TLScontact waitlist from January 2027
+    summary: "Read in full 2026-12-30. From January 2027, short-stay tourist, private/family and professional visa
+      applicants register on a TLScontact waitlist and receive appointments by random designation within 60 days; other
+      categories keep direct booking; TLScontact sole authorised provider. Consular notice, note only. Source:
+      am-visas-france-tlscontact-2026-12-30."
+  - topic: "CGCDP 2025 annual report feature: Bizerte event and unspent olive conditioning fund"
+    summary: "Read in full 2026-12-30. Feature on the CGCDP 2025 annual report already noted in daily-2026-12-29: 25 control
+      cases, about 300,000 DT saved; Bizerte library 30,000 DT event and family commissariat 49,069 DT food order
+      refused; Kasserine lighting study cut from 36,890 to 4,760 DT; olive conditioning fund 193.7 MDT resources, 6.4
+      MDT disbursed, 187.2 MDT unused. Same report, note only. Source: am-cgcdp-bizerte-2026-12-30."
+  - topic: Tunis index close 29 December 2026 and block trades
+    summary: "Read in full 2026-12-30. Tunisie Valeurs and Amen Invest: Tunindex +0.54 per cent to 19,135.95 on 36 MDT
+      volume, ending eight down sessions; eight block trades about 18.9 to 19 MDT led by Attijari Bank, TPR, Delice
+      Holding, STAR, UBCI and ARTES; MPBS +6 per cent, TPR +4.6 per cent, BEST LEASE -4.4 per cent, UBCI -4.2 per cent.
+      Market session, note only. Sources: am-tunindex-2026-12-29, am-blocs-2026-12-29, am-oth-mg-2026-12-30."
+  - topic: "BCT reserves: bank foreign-currency deposits 37 per cent of reserves (derived analysis)"
+    summary: "Read in full 2026-12-30. Analysis of the BCT Statistiques monetaires 2025 report already recorded in canonical
+      ev-bct-statistiques-monetaires-2025-2026-12-25: bank FX deposits 10,255 MDT at end-2025 or 37 per cent of 27,463
+      MDT reserves against 24 per cent in 2021; net of bank deposits 17,208 MDT against 18,936 MDT in 2021; gold 698 to
+      1,671 MDT; 2025 reserves down 1,769 MDT; 20 October 2026 FX assets 24,194 MDT. Ratios are derived. Note only.
+      Source: am-reserves-banques-2026-12-30."
+  - topic: External debt analysis beside the ARP STEG guarantee debates
+    summary: "Read in full 2026-12-30. Analysis citing BCT governor Fethi Zouhaier Nouri (25 June 2026) putting long-term
+      external debt at 68 bn DT end-2025 against the World Bank's 41.5bn including short-term, a 17.3bn short-term gap
+      (derived); the two January 2026 STEG guarantees about 94 MDT and 143 MDT; BCT 2025 annual report long-term debt at
+      39.5 per cent of GDP; short-term 41.7 per cent of total against 25.7 per cent for low and middle income countries.
+      Analysis, note only. Source: am-dette-allegee-2026-12-30."
+  - topic: Diaspora skills symposium in Sfax opened by Issam Lahmar
+    summary: "Read in full 2026-12-30. Social Affairs Minister Issam Lahmar opened the first symposium of Tunisian skills in
+      France and counterparts in Sfax, organised by the Office des Tunisiens a l'etranger; called for the framing
+      residents abroad, mobilising expertise for regional development and an AI and employment study. Speech and
+      symposium, note only. Source: am-diaspora-symposium-2026-12-30."
+  - topic: ANPME spokesperson on SME closures and bank credit
+    summary: "Read in full 2026-12-30. Abderrazak Houas interview: 39 per cent of SMEs close each year; bank debt, credit
+      refusals, fiscal pressure and liquidity shortage; 2026 growth forecast 2.7 per cent against 3.3 per cent in the
+      2026 finance law; cheque law amendments keep prison penalty above 5,000 DT and postpone the crisis three years.
+      Association interview, note only. Source: am-pme-anpme-2026-12-30."
+  - topic: Sociologist Mamdouh Ezzeddine on the shrinking middle class
+    summary: "Read in full 2026-12-30. On Expresso: middle class share fell from 70 per cent to under 50 per cent; food and
+      housing absorb over 50 per cent of household resources; youth 18-35 hardest hit with 16 per cent unemployment
+      nationally and over 30 per cent among graduates; marriage age 35 for men and 29 for women. Analysis interview,
+      note only. Source: am-classe-moyenne-2026-12-30."
+  - topic: Djerba-Zarzis expects 11,000 to 11,500 tourists for New Year
+    summary: "Read in full 2026-12-30. Regional tourism commissioner Hichem Mahouachi to TAP: occupancy forecast about 50
+      per cent, mostly French, German, Polish and British visitors plus Libyan and Tunisian; inspections through 1
+      January; professionals flag Tunisair Express Tunis-Djerba disruptions. Tourism indicator, note only. Source:
+      am-tourisme-djerba-2026-12-30."
+  - topic: Tunisia awarded at cultural tourism summit in Beijing
+    summary: "Read in full 2026-12-30. ONTT Beijing office won an Excellent Case award at the 2026 cultural tourism brands
+      summit in Beijing on 27 December 2026; director Anouar Chetoui presented visa exemption and Chinese-language
+      promotion. Tourism promotion, note only. Source: am-tourisme-pekin-2026-12-30."
+  - topic: Raoued poultry seizure and New Year health enforcement
+    summary: "Read in full 2026-12-30. INSSPA regional coordinator Hassen Hidri to TAP: 450 poultry about 900 kg seized at a
+      clandestine slaughterhouse in Raoued; since mid-December the campaign destroyed 256 kg of pastries, 1.5 t of
+      expired grilled salad in Sidi Thabet and 2 t of spoiled red peppers; eight seizure reports. Routine enforcement,
+      note only. Source: am-raoued-volailles-2026-12-30."
+  - topic: TCT Africa cardiology congress to be hosted in Tunisia
+    summary: "Read in full 2026-12-30. Kapitalis: Tunisia to host TCT Africa under the STCCCV with the MICE agency; no date
+      or venue given. Health congress notice, note only. Source: kapitalis-tct-africa-2026-12-29."
+  - topic: Nawaat video on summer 2027-2028 energy outlook
+    summary: "Read in full 2026-12-30. Nawaat one-minute video: after President Saied attributed the 2026 summer cuts to
+      sabotage, STEG and union statements point to a structural production crisis likely to persist in summer 2027 and
+      2028. Analysis and opinion video, note only. Source: nawaat-video-ete-2026-12-29."
