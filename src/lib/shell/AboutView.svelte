@@ -45,6 +45,18 @@
 	let open = $state(untrack(() => expanded));
 	let wrapEl = $state<HTMLDivElement | null>(null);
 
+	// A toolbar button may sit anywhere along the row. Keep its note inside
+	// the viewport even when the toolbar scrolls or the reading direction flips.
+	let panel = $state<HTMLDivElement>();
+	function fitPanel() {
+		if (!open || standalone || expanded || !panel) return;
+		panel.style.removeProperty('--shift');
+		const box = panel.getBoundingClientRect();
+		const gutter = parseFloat(getComputedStyle(panel).paddingInlineStart);
+		const shift = Math.max(gutter - box.left, Math.min(0, innerWidth - gutter - box.right));
+		panel.style.setProperty('--shift', shift + 'px');
+	}
+
 	function onDocDown(e: PointerEvent) {
 		if (!open || expanded || standalone) return;
 		if (wrapEl && !wrapEl.contains(e.target as Node)) open = false;
@@ -53,11 +65,18 @@
 		if (open && !expanded && e.key === 'Escape') open = false;
 	}
 
+	$effect(() => {
+		if (!open || standalone || expanded) return;
+		fitPanel();
+		window.addEventListener('scroll', fitPanel, true);
+		return () => window.removeEventListener('scroll', fitPanel, true);
+	});
+
 	/* Stable across prerender and hydration. */
 	const id = $props.id();
 </script>
 
-<svelte:window onpointerdown={onDocDown} onkeydown={onDocKey} />
+<svelte:window onresize={fitPanel} onpointerdown={onDocDown} onkeydown={onDocKey} />
 
 {#if answer || hint}
 	<div class="about" class:standalone class:open class:expanded bind:this={wrapEl}>
@@ -69,7 +88,7 @@
 			</svg>
 			<span>{t('view.about')}</span>
 		</button>
-		<div class="about-panel" {id} hidden={!open}>
+		<div bind:this={panel} class="about-panel" {id} hidden={!open}>
 			<p class="about-text">
 				{#if answer}<span class="answer">{answer}</span>{/if}
 				{#if hint}<span class="hint">{hint}</span>{/if}
@@ -112,7 +131,7 @@
 		border-radius: var(--r-xs);
 		background: transparent;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
 		white-space: nowrap;
@@ -133,10 +152,11 @@
 	   never shoves the canvas below it down. */
 	.about:not(.standalone):not(.expanded) .about-panel {
 		position: absolute;
-		top: calc(100% + 6px);
+		inset-block-start: calc(100% + var(--s-3));
+		translate: var(--shift, 0);
 		inset-inline-start: 0;
 		z-index: var(--z-chrome);
-		width: min(56ch, calc(100vw - 32px));
+		width: min(56ch, calc(100vw - 2 * var(--s-6)));
 		padding: var(--s-5) var(--s-6);
 		background: var(--surface-overlay);
 		border: 1px solid var(--border-strong);
@@ -155,7 +175,7 @@
 	.about-text {
 		margin: 0;
 		color: var(--text-secondary);
-		font-size: var(--t-sm);
+		font-size: var(--t-base);
 		line-height: var(--lh-normal);
 	}
 	.answer {
