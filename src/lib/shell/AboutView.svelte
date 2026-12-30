@@ -45,18 +45,6 @@
 	let open = $state(untrack(() => expanded));
 	let wrapEl = $state<HTMLDivElement | null>(null);
 
-	// A toolbar button may sit anywhere along the row. Keep its note inside
-	// the viewport even when the toolbar scrolls or the reading direction flips.
-	let panel = $state<HTMLDivElement>();
-	function fitPanel() {
-		if (!open || standalone || expanded || !panel) return;
-		panel.style.removeProperty('--shift');
-		const box = panel.getBoundingClientRect();
-		const gutter = parseFloat(getComputedStyle(panel).paddingInlineStart);
-		const shift = Math.max(gutter - box.left, Math.min(0, innerWidth - gutter - box.right));
-		panel.style.setProperty('--shift', shift + 'px');
-	}
-
 	function onDocDown(e: PointerEvent) {
 		if (!open || expanded || standalone) return;
 		if (wrapEl && !wrapEl.contains(e.target as Node)) open = false;
@@ -65,18 +53,11 @@
 		if (open && !expanded && e.key === 'Escape') open = false;
 	}
 
-	$effect(() => {
-		if (!open || standalone || expanded) return;
-		fitPanel();
-		window.addEventListener('scroll', fitPanel, true);
-		return () => window.removeEventListener('scroll', fitPanel, true);
-	});
-
 	/* Stable across prerender and hydration. */
 	const id = $props.id();
 </script>
 
-<svelte:window onresize={fitPanel} onpointerdown={onDocDown} onkeydown={onDocKey} />
+<svelte:window onpointerdown={onDocDown} onkeydown={onDocKey} />
 
 {#if answer || hint}
 	<div class="about" class:standalone class:open class:expanded bind:this={wrapEl}>
@@ -88,7 +69,7 @@
 			</svg>
 			<span>{t('view.about')}</span>
 		</button>
-		<div bind:this={panel} class="about-panel" {id} hidden={!open}>
+		<div class="about-panel" {id} hidden={!open}>
 			<p class="about-text">
 				{#if answer}<span class="answer">{answer}</span>{/if}
 				{#if hint}<span class="hint">{hint}</span>{/if}
@@ -153,7 +134,6 @@
 	.about:not(.standalone):not(.expanded) .about-panel {
 		position: absolute;
 		inset-block-start: calc(100% + var(--s-3));
-		translate: var(--shift, 0);
 		inset-inline-start: 0;
 		z-index: var(--z-chrome);
 		width: min(56ch, calc(100vw - 2 * var(--s-6)));
@@ -184,6 +164,19 @@
 	}
 	.answer + .hint::before {
 		content: ' ';
+	}
+
+	/* Keep the note below its button using the flex row's static position.
+	   Only its inline edges are tied to the viewport, in either direction. */
+	@media (max-width: 680px) {
+		.about:not(.standalone):not(.expanded) .about-panel {
+			position: fixed;
+			inset-inline: var(--s-6);
+			inset-block-start: auto;
+			align-self: flex-start;
+			margin-block-start: calc(var(--touch) + var(--s-3));
+			margin-inline: auto;
+		}
 	}
 
 	@media (max-width: 680px), (pointer: coarse) {
