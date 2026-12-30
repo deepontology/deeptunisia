@@ -3,6 +3,16 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:d2271e88115fc844",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Concert du nouvel an à la Cité de la culture | L’ouverture de l’année en notes",
+      "link": "https://kapitalis.com/tunisie/2026/12/29/concert-du-nouvel-an-a-la-cite-de-la-culture-louverture-de-lannee-en-notes/",
+      "published": "2026-12-29T22:35:55Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:6c4865e6e005f701",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11986,16 +11996,6 @@
       "title": "Kendo et iaidō | L’ambassade du Japon salue la dynamique des arts martiaux japonais en Tunisie",
       "link": "https://kapitalis.com/tunisie/2026/12/07/kendo-et-iaido-lambassade-du-japon-salue-la-dynamique-des-arts-martiaux-japonais-en-tunisie/",
       "published": "2026-12-07T21:22:57Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:kapitalis:98e51727768fd677",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Tunis | Fin de cavale pour un suspect impliqué dans une tentative d’homicide",
-      "link": "https://kapitalis.com/tunisie/2026/12/07/tunis-fin-de-cavale-pour-un-suspect-implique-dans-une-tentative-dhomicide/",
-      "published": "2026-12-07T20:44:16Z",
       "lang": "fr",
       "author": "Yusra NY"
     }
