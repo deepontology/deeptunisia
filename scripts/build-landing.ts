@@ -430,6 +430,12 @@ if (!html.includes(RELATIVE_FONTS)) {
 }
 html = html.replaceAll(RELATIVE_FONTS, '/fonts/fonts.css');
 
+// Keep the standalone edition on the same spacing, touch and motion scales.
+const tokenLink = '<link rel="stylesheet" href="../src/lib/design/tokens.css">';
+if (!html.includes(tokenLink)) fail('missing landing design tokens');
+const tokens = readFileSync(join(ROOT, 'src/lib/design/tokens.css'), 'utf8');
+html = html.replace(tokenLink, () => `<style>${tokens}</style>`);
+
 /* ---------------------------------------------------------------------------
    No cross-origin requests. Not a preference: the site was once found handing
    every reader's IP, User-Agent and current page to Google through a webfont,

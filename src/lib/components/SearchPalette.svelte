@@ -2,7 +2,7 @@
 	import { app } from '$lib/state.svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { LAYER_COLOR } from '$lib/vocab';
 	import { formatDate, t, tf } from '$lib/t.svelte';
 	import { loadSearch, search, searchError, searchStatus, type Hit } from '$lib/search.svelte';
@@ -10,7 +10,9 @@
 
 	let query = $state(app.searchQuery);
 	let cursor = $state(0);
-	let inputEl = $state<HTMLInputElement | null>(null);
+	let dialog: HTMLDialogElement;
+	let inputEl: HTMLInputElement;
+	let list: HTMLUListElement;
 
 	/*
 	 * Two modes, one verdict per page.
@@ -38,6 +40,8 @@
 	);
 
 	onMount(() => {
+		dialog.showModal();
+		inputEl.focus();
 		if (app.searchQuery) {
 			query = app.searchQuery;
 			app.searchQuery = '';
@@ -55,12 +59,9 @@
 	});
 
 	$effect(() => {
-		inputEl?.focus();
-	});
-
-	$effect(() => {
 		void query;
 		cursor = 0;
+		if (list) list.scrollTop = 0;
 	});
 
 	function choose(r: Hit) {
@@ -101,7 +102,8 @@
 		app.searchOpen = false;
 	}
 
-	function onKey(e: KeyboardEvent) {
+	async function onKey(e: KeyboardEvent) {
+		if (e.isComposing || !results.length) return;
 		if (e.key === 'ArrowDown') {
 			e.preventDefault();
 			cursor = Math.min(results.length - 1, cursor + 1);
@@ -110,54 +112,66 @@
 			cursor = Math.max(0, cursor - 1);
 		} else if (e.key === 'Enter') {
 			e.preventDefault();
-			if (results[cursor]) choose(results[cursor]);
-		}
+			choose(results[cursor]);
+			return;
+		} else return;
+		await tick();
+		list?.querySelector('.active')?.scrollIntoView({ block: 'nearest' });
 	}
 </script>
 
-<div
-	class="backdrop"
-	onclick={() => (app.searchOpen = false)}
-	onkeydown={(e) => e.key === 'Escape' && (app.searchOpen = false)}
-	role="presentation"
-></div>
-
-<div class="palette" role="dialog" aria-modal="true" aria-label={t('ctl.search')}>
-	<input
-		bind:this={inputEl}
-		bind:value={query}
-		onkeydown={onKey}
-		placeholder={t('search.placeholder')}
-		aria-label={t('search.query')}
-		autocomplete="off"
-		spellcheck="false"
-	/>
-	<ul>
+<dialog
+	bind:this={dialog}
+	class="palette"
+	aria-label={t('ctl.search')}
+	closedby="any"
+	onclose={() => (app.searchOpen = false)}
+>
+	<header>
+		<input
+			bind:this={inputEl}
+			bind:value={query}
+			onkeydown={onKey}
+			placeholder={t('search.placeholder')}
+			aria-label={t('search.query')}
+			autocomplete="off"
+			spellcheck="false"
+		/>
+		<button type="button" class="close" aria-label={t('ctl.close')} onclick={() => dialog.close()}>
+			<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+				<path d="M3 3l10 10M3 13L13 3" fill="none" stroke="currentColor" stroke-width="1.5" />
+			</svg>
+		</button>
+	</header>
+	<ul bind:this={list}>
 		{#each results as r, i (r.id)}
 			<li>
 				<button
 					class:active={i === cursor}
+					aria-current={i === cursor ? 'true' : undefined}
 					onclick={() => choose(r)}
-					onmouseenter={() => (cursor = i)}
+					onpointermove={() => (cursor = i)}
 				>
 					<i class="dot" style:background={LAYER_COLOR[r.layer]}></i>
-					<span class="name">{r.name}</span>
+					<span class="name" dir="auto">{r.name}</span>
 					<!-- An event's date is re-formatted in the reader's language. The
 					     file carries a timestamp, not a rendered date. -->
-					<span class="detail">{r.date ? formatDate(r.date, 'month') : r.detail}</span>
-					<span class="kind">{r.kind}</span>
+					<span class="detail" dir="auto">{r.date ? formatDate(r.date, 'month') : r.detail}</span>
+					<span class="kind">{t(r.kind === 'region' ? 'map.region' : `coverage.kind.${r.kind}`)}</span>
 				</button>
 			</li>
 		{/each}
 		{#if results.length === 0}
-			<li class="empty">
-				{#if status === 'error'}
-					{tf('search.unavailable', { error: (reading ? searchError() : richError) ?? '' })}
-				{:else if status !== 'ready'}
-					{t('search.loading')}
-				{:else}
-					{t('search.empty')}
-				{/if}
+			<li class="empty" class:error={status === 'error'}>
+				<span role="status">
+					{#if status === 'error'}
+						{tf('search.unavailable', { error: (reading ? searchError() : richError) ?? '' })}
+					{:else if status !== 'ready'}
+						{t('search.loading')}
+					{:else}
+						{t('search.empty')}
+					{/if}
+				</span>
 			</li>
 		{/if}
 	</ul>
@@ -166,111 +180,134 @@
 		<span><kbd>enter</kbd> {t('search.open')}</span>
 		<span><kbd>esc</kbd> {t('search.dismiss')}</span>
 	</footer>
-</div>
+</dialog>
 
 <style>
-	.backdrop {
-		position: fixed;
-		inset: 0;
-		background: rgb(0 0 0 / 0.55);
-		backdrop-filter: blur(2px);
-		z-index: var(--z-search);
+	.palette::backdrop {
+		background: color-mix(in srgb, var(--plate-bg) 55%, transparent);
 	}
 	.palette {
-		position: fixed;
-		top: 12vh;
-		left: 50%;
-		transform: translateX(-50%);
-		width: min(600px, calc(100vw - 32px));
+		inset-block-start: 10dvh;
+		margin-block: 0;
+		margin-inline: auto;
+		width: min(var(--measure), calc(100% - 2 * var(--s-6)));
+		max-height: 80dvh;
+		padding: 0;
 		background: var(--surface-panel);
+		color: var(--text-primary);
 		border: 1px solid var(--border-strong);
 		border-radius: var(--r-md);
 		box-shadow: var(--elev-3);
-		z-index: calc(var(--z-search) + 1);
-		overflow: hidden;
+	}
+	header {
+		display: flex;
+		align-items: center;
+		border-block-end: 1px solid var(--border-default);
+	}
+	header:focus-within {
+		border-color: var(--accent);
 	}
 	input {
-		width: 100%;
+		flex: 1;
+		min-width: 0;
 		border: none;
 		background: transparent;
-		color: var(--text-primary);
-		font-family: var(--font-mono);
-		font-size: 14px;
-		padding: 15px 17px;
-		border-bottom: 1px solid var(--border-default);
+		color: inherit;
+		font-size: var(--step-0);
+		padding: var(--s-6);
+		text-overflow: ellipsis;
 	}
-	input:focus {
-		outline: none;
+	input:focus { outline: none; }
+	input::placeholder { color: var(--text-muted); }
+	.close {
+		display: grid;
+		place-items: center;
+		min-inline-size: var(--touch);
+		min-block-size: var(--touch);
+		margin-inline-end: var(--s-2);
+		color: var(--text-secondary);
 	}
-	input::placeholder {
-		color: var(--text-faint);
-	}
+	.close:hover { background: var(--surface-hover); }
 	ul {
 		list-style: none;
 		margin: 0;
-		padding: 5px;
-		max-height: 52vh;
+		padding: var(--s-3);
+		max-height: 55dvh;
 		overflow-y: auto;
+		overscroll-behavior: contain;
 	}
 	li button {
-		display: flex;
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr) auto;
 		align-items: center;
-		gap: 9px;
+		gap: var(--s-1) var(--s-5);
 		width: 100%;
-		text-align: left;
-		padding: 6px 10px;
-		border-radius: var(--r-md);
-		font-size: 13px;
+		min-block-size: var(--touch);
+		text-align: start;
+		padding: var(--s-4) var(--s-5);
+		border-inline-start: var(--s-1) solid transparent;
+		border-radius: var(--r-sm);
+		font-size: var(--t-md);
 	}
 	li button.active {
-		background: var(--surface-raised);
+		background: var(--accent-muted);
+		border-inline-start-color: var(--accent);
 	}
 	.dot {
-		width: 7px;
-		height: 7px;
-		border-radius: 2px;
-		flex-shrink: 0;
+		inline-size: var(--s-4);
+		block-size: var(--s-4);
+		border-radius: var(--r-xs);
 	}
 	.name {
-		font-weight: 500;
-		white-space: nowrap;
+		font-weight: 600;
+		overflow-wrap: anywhere;
 	}
 	.detail {
-		color: var(--text-faint);
-		font-size: 11.5px;
+		grid-column: 2 / -1;
+		color: var(--text-secondary);
+		font-size: var(--t-base);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
-		flex: 1;
-		min-width: 0;
 	}
+	.detail:empty { display: none; }
 	.kind {
+		grid-column: 3;
+		grid-row: 1;
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: var(--t-xs);
 		text-transform: uppercase;
-		letter-spacing: 0.07em;
-		color: var(--text-faint);
-		flex-shrink: 0;
+		letter-spacing: var(--track-caps);
+		color: var(--text-muted);
 	}
 	.empty {
-		padding: 14px 12px;
-		font-size: 12.5px;
-		color: var(--text-faint);
+		padding: var(--s-6);
+		background: var(--surface-sunken);
+		border: 1px dashed var(--border-strong);
+		font-size: var(--t-md);
+		line-height: var(--lh-snug);
+		color: var(--text-secondary);
+		overflow-wrap: anywhere;
 	}
+	.error { border-inline-start: var(--s-1) solid var(--basis-unsubstantiated); }
 	footer {
 		display: flex;
-		gap: 14px;
-		padding: 8px 14px;
-		border-top: 1px solid var(--border-subtle);
-		font-size: 10.5px;
-		color: var(--text-faint);
+		gap: var(--s-6);
+		padding: var(--s-4) var(--s-6);
+		border-block-start: var(--rule);
+		font-size: var(--t-sm);
+		color: var(--text-muted);
 	}
 	kbd {
 		font-family: var(--font-mono);
-		font-size: 9.5px;
+		font-size: var(--t-xs);
 		border: 1px solid var(--border-default);
-		border-radius: 3px;
-		padding: 0 3px;
-		margin-inline-end: 3px;
+		border-radius: var(--r-xs);
+		padding-inline: var(--s-2);
+		margin-inline-end: var(--s-2);
+	}
+	@media (max-width: 680px), (pointer: coarse) {
+		.palette { inset-block-start: max(var(--s-6), var(--safe-t)); }
+		footer { display: none; }
 	}
 </style>

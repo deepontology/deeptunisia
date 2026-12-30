@@ -44,6 +44,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="../src/lib/design/tokens.css">
 <link rel="stylesheet" href="../static/fonts/fonts.css">
 <script>
   /* Resolve edition + language before first paint, sharing the exact same
@@ -363,11 +364,44 @@ html[data-palette='daylight'] .topbar .enter {
 }
 .enter:hover { opacity: 0.85; }
 
+.sections-toggle { display: none; }
 @media (max-width: 900px) {
-  .nav-links { display: none; }
+  .topbar { position: relative; z-index: var(--z-chrome); }
+  .topbar-in, .topbar-right { gap: var(--s-2); }
+  .topbar-in { padding-block: 0; min-height: var(--bar-h); }
+  .top-brand, .nav-links { display: none; }
+  .sections-toggle {
+    display: grid;
+    place-items: center;
+    min-inline-size: var(--touch);
+    min-block-size: var(--touch);
+    color: inherit;
+  }
+  .sections-toggle[aria-expanded="true"] + .nav-links {
+    display: grid;
+    position: absolute;
+    inset-block-start: 100%;
+    inset-inline: 0;
+    background: var(--bg-bar);
+    padding: var(--s-4) var(--gutter);
+    gap: 0;
+    border-block-end: 1px solid var(--rule-mid);
+    box-shadow: var(--elev-2);
+  }
+  .nav-links a {
+    display: flex;
+    align-items: center;
+    min-block-size: var(--touch);
+    border-block-start: 1px solid var(--rule-mid);
+    font-size: var(--t-md);
+  }
+  .topbar-right .ed-btn { min-inline-size: var(--touch); }
+  .topbar-right { flex-wrap: wrap; justify-content: end; flex-shrink: 1; }
+  .topbar-right .enter, .topbar-right .ed-btn { padding-inline: var(--s-4); }
 }
-@media (max-width: 520px) {
-  .top-brand span { display: none; }
+@media (max-width: 400px) {
+  .topbar-in { padding-inline: var(--s-4); }
+  .topbar-right .enter, .topbar-right .ed-btn { padding-inline: var(--s-2); }
 }
 
 /* ==========================================================================
@@ -497,6 +531,7 @@ html[data-palette='daylight'] .topbar .enter {
   color: var(--ink-muted);
 }
 .era-jumps a {
+  direction: ltr;
   text-decoration: none;
   color: var(--ink-soft);
   font-weight: 600;
@@ -519,7 +554,7 @@ html[data-palette='daylight'] .topbar .enter {
 .deck-stage {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(1.35rem, 2.6vw, 2.2rem);
+  padding-block: var(--s-8);
 }
 
 /* All slides occupy the same single grid cell so the showcase height is
@@ -537,30 +572,13 @@ html[data-palette='daylight'] .topbar .enter {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateY(10px);
-  transition:
-    opacity 380ms var(--ease-out),
-    transform 440ms var(--ease-out),
-    visibility 0s linear 380ms;
-  z-index: 1;
+  transition: opacity var(--dur-fast) var(--ease-out);
 }
 .slide.active {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transform: translateY(0);
-  transition:
-    opacity 420ms var(--ease-out) 40ms,
-    transform 480ms var(--ease-out) 40ms,
-    visibility 0s linear 0s;
   z-index: 2;
-}
-.slide .hero-plate {
-  clip-path: inset(0 0 0 6%);
-  transition: clip-path 480ms var(--ease-out), opacity 380ms var(--ease-out);
-}
-.slide.active .hero-plate {
-  clip-path: inset(0 0 0 0);
 }
 
 .slide-copy {
@@ -678,6 +696,37 @@ html[data-palette='daylight'] .topbar .enter {
   flex-direction: column;
   gap: 1rem;
 }
+.budget-lines {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-base);
+  color: var(--plate-soft);
+}
+.budget-lines caption {
+  text-align: start;
+  font-size: var(--t-sm);
+  color: var(--plate-muted);
+  padding-block-end: var(--s-3);
+}
+.budget-lines th, .budget-lines td {
+  padding-block: var(--s-3);
+  font-weight: inherit;
+}
+.budget-lines th { text-align: start; width: 36%; padding-inline-end: var(--s-4); }
+.budget-lines td { position: relative; text-align: end; white-space: nowrap; }
+.budget-lines td::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  inline-size: calc((100% - 13ch) * var(--share, 0));
+  block-size: var(--s-4);
+  background: currentColor;
+}
+.budget-lines tr:first-child { color: var(--plate-ink); font-weight: 700; }
+.budget-lines .subsidies { color: var(--plate-ink); font-weight: 700; }
+.budget-lines .subsidies td::before { background: var(--brand-mark); }
 .hero-plate svg,
 #stratumsvg,
 #dialsvg {
@@ -722,47 +771,34 @@ html[data-palette='daylight'] .topbar .enter {
   filter: contrast(1.04);
 }
 
-/* Full-width unmistakable loading track across the base of the hero */
-.deck-progress-bar {
-  height: 3px;
-  width: 100%;
-  background: var(--rule);
-  overflow: hidden;
-}
-.deck-progress-fill {
-  height: 100%;
-  width: 100%;
-  background: var(--ink);
-  transform: scaleX(0);
-  transform-origin: left center;
-  will-change: transform;
-}
-[dir='rtl'] .deck-progress-fill {
-  transform-origin: right center;
-}
-
 /* Slideshow Index Rail */
 .deck-rail {
-  border-top: 1px solid var(--rule-mid);
+  border-block-end: 1px solid var(--rule-mid);
   background: var(--bg-subtle);
 }
-.deck-rail-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
-}
+.deck-rail-grid, .rail-tabs { display: flex; }
+.rail-tabs { flex: 1; min-inline-size: 0; }
 .rail-tab {
-  position: relative;
+  flex: 1;
+  min-inline-size: 0;
   text-align: start;
-  padding: 0.95rem 1.15rem 1rem;
-  border-inline-end: 1px solid var(--rule);
+  padding: var(--s-4) var(--s-6);
+  border-inline-start: 1px solid var(--rule);
+  border-block-end: var(--s-1) solid transparent;
   color: var(--ink-muted);
-  transition: background 140ms ease, color 140ms ease;
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 }
+.rail-tab:focus-visible { outline-offset: calc(-1 * var(--s-2)); }
 .rail-tab:hover { background: var(--bg); color: var(--ink); }
-.rail-tab[aria-selected='true'] { background: var(--bg); color: var(--ink); }
+.rail-tab[aria-selected='true'] {
+  background: var(--bg);
+  color: var(--ink);
+  border-block-end-color: var(--mark);
+}
+.rail-tab[aria-selected='true'] .rail-n { color: var(--mark); }
 .rail-n {
   display: block;
-  font-size: 10px;
+  font-size: var(--t-xs);
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -775,28 +811,6 @@ html[data-palette='daylight'] .topbar .enter {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-.rail-track {
-  position: absolute;
-  inset-inline: 0;
-  top: 0;
-  height: 3px;
-  background: transparent;
-}
-.rail-tab[aria-selected='true'] .rail-track {
-  background: var(--rule);
-}
-.rail-prog {
-  display: block;
-  height: 100%;
-  width: 100%;
-  background: var(--ink);
-  transform: scaleX(0);
-  transform-origin: left center;
-  will-change: transform;
-}
-[dir='rtl'] .rail-prog {
-  transform-origin: right center;
 }
 .rail-nav {
   display: flex;
@@ -826,20 +840,43 @@ html[data-palette='daylight'] .topbar .enter {
 .rail-nav button:hover,
 .rail-nav button[aria-pressed='true'] { background: var(--ink); color: var(--bg); }
 
+[dir='rtl'] .rail-nav button { transform: scaleX(-1); }
+.rail-nav button { min-inline-size: var(--touch); min-block-size: var(--touch); }
 @media (max-width: 960px) {
-  .slide { grid-template-columns: 1fr; }
-  .deck-rail-grid { grid-template-columns: repeat(2, 1fr); }
-  .rail-nav { grid-column: 1 / -1; border-top: 1px solid var(--rule); justify-content: flex-end; }
-  .rail-nav button { padding: 0.7rem 1.15rem; }
+  .slide { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
+  .deck-slides { align-items: start; }
+  .rail-tabs { overflow-x: auto; scroll-snap-type: inline proximity; }
+  .rail-tab { flex: 0 0 auto; scroll-snap-align: start; }
+  .rail-counter { display: none; }
+  .rail-nav button { padding-inline: var(--s-4); }
 }
-@media (max-width: 540px) {
-  .slide-facts { grid-template-columns: 1fr 1fr; }
-  .search-form { flex-wrap: wrap; gap: 0.35rem 0.65rem; }
-  .search-label { order: 1; }
-  .search-go { order: 2; margin-inline-start: auto; font-size: 10.5px; }
-  .search-input { order: 3; flex: 1 1 100%; min-width: 0; font-size: 12px; }
+@media (max-width: 680px) {
+  .masthead { padding-block: var(--s-5); }
+  .masthead-motto, .masthead-strap { margin-block-start: var(--s-3); }
+  .masthead-strap { line-height: var(--lh-snug); }
+  .search-rail-in { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 0; }
+  .search-form { gap: var(--s-4); min-inline-size: 0; padding-block: 0; }
+  .search-input { min-inline-size: 0; font-size: var(--step-0); text-overflow: ellipsis; }
+  .search-label, .era-jumps-lbl, .search-long { display: none; }
+  .search-go { color: var(--mark); padding-inline: 0; min-inline-size: var(--touch); }
+  .era-jumps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .era-jumps a { justify-content: center; }
+  .deck-rail-grid { padding-inline: 0; }
+  .rail-tab { flex-basis: 50%; padding: var(--s-3) var(--s-4); }
+  .rail-t { font-size: var(--t-sm); white-space: normal; line-height: var(--lh-tight); }
+  .deck-stage { padding-block: var(--s-6); }
+  .slide-copy { gap: var(--s-5); }
+  .slide-kicker { font-size: var(--t-xs); gap: var(--s-2) var(--s-4); }
+  .slide-lede { line-height: var(--lh-snug); }
+  .slide-facts { gap: var(--s-4); padding-block-start: var(--s-5); }
+  .fact-l { font-size: var(--t-sm); overflow-wrap: anywhere; }
+  .slide-cta { gap: var(--s-2); padding-block-start: 0; }
+  .btn-primary, .btn-ghost { justify-content: center; width: 100%; }
+  .btn-ghost { border: none; text-decoration: underline; text-underline-offset: var(--s-2); }
 }
-
+@media (min-width: 681px) {
+  .search-short { display: none; }
+}
 /* ==========================================================================
    7 · PUBLIC LEDGER SPREAD (2 OPEN COLUMNS, HAIRLINE RULES, NO BOX CLUTTER)
    ========================================================================== */
@@ -1348,21 +1385,21 @@ html[data-theme="light"] .card-link .plate {
 #stratumsvg .ruplabel { fill: var(--plate-soft); font-size: 9.5px; }
 #stratumsvg .scrub { stroke: var(--bridge); stroke-width: 1.25; }
 
-@media (max-width: 640px), (pointer: coarse) {
+@media (max-width: 900px), (pointer: coarse) {
   .topbar .seg button,
   .topbar .ed-btn,
   .topbar .enter,
   .search-go {
-    min-height: 44px;
+    min-height: var(--touch);
     display: inline-flex;
     align-items: center;
     justify-content: center;
   }
   .topbar .seg button {
-    min-width: 38px;
+    min-width: var(--touch);
   }
   .top-brand {
-    min-height: 44px;
+    min-height: var(--touch);
     min-width: 44px;
     justify-content: center;
   }
@@ -1373,7 +1410,7 @@ html[data-theme="light"] .card-link .plate {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
-    padding-inline: 0.3rem;
+    padding-inline: var(--s-1);
   }
   .rail-nav button { min-height: 44px; }
 }
@@ -1412,7 +1449,7 @@ html[data-theme="light"] .card-link .plate {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .slide, .slide .hero-plate {
+  .slide, .rail-tab, .rail-nav button, body {
     transition: none !important;
     transform: none !important;
     clip-path: none !important;
@@ -1430,7 +1467,8 @@ html[data-theme="light"] .card-link .plate {
     transform: none;
     margin-bottom: 2.5rem;
   }
-  .deck-rail, .deck-progress-bar { display: none; }
+  .deck-rail, .sections-toggle { display: none; }
+  .nav-links { display: flex; flex-wrap: wrap; }
 </style>
 </noscript>
 </head>
@@ -1448,7 +1486,12 @@ html[data-theme="light"] .card-link .plate {
         </svg>
         <span data-i18n="mast.title">DEEP TUNISIA</span>
       </a>
-      <nav class="nav-links" aria-label="Primary" data-i18n-label="ui.sections">
+      <button class="sections-toggle" type="button" aria-expanded="false" aria-controls="sections" aria-label="Sections" data-i18n-label="ui.sections">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M1 4h18M1 10h18M1 16h18" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+      <nav id="sections" class="nav-links" aria-label="Primary" data-i18n-label="ui.sections">
         <a href="/chronicle" data-i18n="top.atlas">Atlas</a>
         <a href="/media" data-i18n="top.media">Investigations</a>
         <a href="/research" data-i18n="top.research">Research</a>
@@ -1490,14 +1533,14 @@ html[data-theme="light"] .card-link .plate {
       <label class="search-label" for="landing-q" data-i18n="search.label">Search</label>
       <input
         id="landing-q"
-        class="search-input"
+        class="search-input" aria-label="Search" data-i18n-label="search.label"
         name="q"
         type="search"
         autocomplete="off"
         placeholder="Person, institution, office, event, or source…"
         data-i18n-placeholder="search.placeholder"
       >
-      <button type="submit" class="search-go" data-i18n="search.submit">Open in Atlas &rarr;</button>
+      <button type="submit" class="search-go"><span class="search-long" data-i18n="search.submit">Open in Atlas &rarr;</span><span class="search-short" data-i18n="search.label">Search</span></button>
     </form>
     <div class="era-jumps">
       <span class="era-jumps-lbl" data-i18n="search.era">Era</span>
@@ -1512,6 +1555,34 @@ html[data-theme="light"] .card-link .plate {
 <main id="top">
   <!-- ==================== HERO SHOWCASE SLIDESHOW ==================== -->
   <section class="hero-deck" id="hero-deck" aria-label="Featured work">
+    <!-- Deck Index Rail: reader-driven, no timed advance -->
+    <div class="deck-rail">
+      <div class="wrap deck-rail-grid">
+        <div class="rail-tabs" role="tablist" aria-label="Featured dispatches">
+          <button type="button" class="rail-tab" role="tab" aria-selected="true" data-goto="0">
+            <span class="rail-n" data-i18n="rail.1.n">01 · Investigation</span>
+            <span class="rail-t" data-i18n="rail.1.t">The Fiscal Machine</span>
+          </button>
+          <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="1">
+            <span class="rail-n" data-i18n="rail.2.n">02 · Live study</span>
+            <span class="rail-t" data-i18n="rail.2.t">Citizen Budget 2027</span>
+          </button>
+          <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="2">
+            <span class="rail-n" data-i18n="rail.3.n">03 · Monthly index</span>
+            <span class="rail-t" data-i18n="rail.3.t">Police Satisfaction</span>
+          </button>
+          <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="3">
+            <span class="rail-n" data-i18n="rail.4.n">04 · The Atlas</span>
+            <span class="rail-t" data-i18n="rail.4.t">70-Year Power Graph</span>
+          </button>
+        </div>
+        <div class="rail-nav">
+          <span class="rail-counter" id="deck-counter" aria-live="polite"></span>
+          <button type="button" id="deck-prev" aria-label="Previous slide">&larr;</button>
+          <button type="button" id="deck-next" aria-label="Next slide">&rarr;</button>
+        </div>
+      </div>
+    </div>
     <div class="deck-stage">
       <div class="wrap deck-slides">
 
@@ -1541,34 +1612,35 @@ html[data-theme="light"] .card-link .plate {
               <span data-i18n="fig1.title">FIG. 01 · FINANCE LAW 2027</span>
               <span>JORT NO. 118</span>
             </div>
-            <svg viewBox="0 0 420 215" dir="ltr" role="img" aria-label="Finance Law 2027 budget breakdown in billions of Tunisian dinars">
-              <text x="0" y="14" fill="#8a8a86" font-size="9.5" font-family="OpenMono,monospace" data-i18n="fig1.eyebrow">ENACTED BUDGET LINES (BILLIONS TND)</text>
-              <line x1="138" y1="26" x2="138" y2="200" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
-
-              <text x="0" y="46" fill="#f7f7f5" font-size="10.5" font-weight="700" font-family="OpenMono,monospace" data-i18n="fig1.total">Total spending</text>
-              <rect x="138" y="35" width="224" height="14" fill="#f7f7f5"/>
-              <text x="370" y="46" fill="#f7f7f5" font-size="10" font-weight="700" font-family="OpenMono,monospace">68.9B</text>
-
-              <text x="0" y="76" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.tax">Tax revenue</text>
-              <rect x="138" y="65" width="161" height="14" fill="#a8a8a2"/>
-              <text x="307" y="76" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">49.6B</text>
-
-              <text x="0" y="106" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.wages">Public wages</text>
-              <rect x="138" y="95" width="89" height="14" fill="none" stroke="#f7f7f5" stroke-width="1.4"/>
-              <text x="235" y="106" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">27.3B</text>
-
-              <text x="0" y="136" fill="#c6c6c2" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.debt">Debt service</text>
-              <rect x="138" y="125" width="69" height="14" fill="none" stroke="#c6c6c2" stroke-width="1.4" stroke-dasharray="5 3"/>
-              <text x="215" y="136" fill="#c6c6c2" font-size="10" font-family="OpenMono,monospace">21.3B</text>
-
-              <text x="0" y="166" fill="#e0b254" font-size="10.5" font-weight="600" font-family="OpenMono,monospace" data-i18n="fig1.subsidies">Subsidies</text>
-              <rect x="138" y="155" width="38" height="14" fill="#e0b254"/>
-              <text x="184" y="166" fill="#e0b254" font-size="10" font-weight="600" font-family="OpenMono,monospace">11.8B (+21%)</text>
-
-              <text x="0" y="196" fill="#8a8a86" font-size="10.5" font-family="OpenMono,monospace" data-i18n="fig1.invest">Direct invest.</text>
-              <rect x="138" y="185" width="23" height="14" fill="#5a5a56"/>
-              <text x="169" y="196" fill="#8a8a86" font-size="10" font-family="OpenMono,monospace">7.0B</text>
-            </svg>
+            <table class="budget-lines">
+              <caption data-i18n="fig1.eyebrow">ENACTED BUDGET LINES (BILLIONS TND)</caption>
+              <tbody>
+                <tr>
+                  <th scope="row" data-i18n="fig1.total">Total spending</th>
+                  <td><bdi dir="ltr">68.9B</bdi></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="fig1.tax">Tax revenue</th>
+                  <td><bdi dir="ltr">49.6B</bdi></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="fig1.wages">Public wages</th>
+                  <td><bdi dir="ltr">27.3B</bdi></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="fig1.debt">Debt service</th>
+                  <td><bdi dir="ltr">21.3B</bdi></td>
+                </tr>
+                <tr class="subsidies">
+                  <th scope="row" data-i18n="fig1.subsidies">Subsidies</th>
+                  <td><bdi dir="ltr">11.8B (+21%)</bdi></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="fig1.invest">Direct invest.</th>
+                  <td><bdi dir="ltr">7.0B</bdi></td>
+                </tr>
+              </tbody>
+            </table>
             <div class="plate-foot">
               <span data-i18n="hero.s1.p1">BCT claims on the state: 23.8B TND (&gt;10&times; 2019)</span>
               <span>EN · FR · AR</span>
@@ -1684,32 +1756,6 @@ html[data-theme="light"] .card-link .plate {
       </div>
     </div>
 
-    <!-- Deck Index Rail: reader-driven, no timed advance -->
-    <div class="deck-rail">
-      <div class="wrap deck-rail-grid" role="tablist" aria-label="Featured dispatches">
-        <button type="button" class="rail-tab" role="tab" aria-selected="true" data-goto="0">
-          <span class="rail-n" data-i18n="rail.1.n">01 · Investigation</span>
-          <span class="rail-t" data-i18n="rail.1.t">The Fiscal Machine</span>
-        </button>
-        <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="1">
-          <span class="rail-n" data-i18n="rail.2.n">02 · Live study</span>
-          <span class="rail-t" data-i18n="rail.2.t">Citizen Budget 2027</span>
-        </button>
-        <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="2">
-          <span class="rail-n" data-i18n="rail.3.n">03 · Monthly index</span>
-          <span class="rail-t" data-i18n="rail.3.t">Police Satisfaction</span>
-        </button>
-        <button type="button" class="rail-tab" role="tab" aria-selected="false" data-goto="3">
-          <span class="rail-n" data-i18n="rail.4.n">04 · The Atlas</span>
-          <span class="rail-t" data-i18n="rail.4.t">70-Year Power Graph</span>
-        </button>
-        <div class="rail-nav">
-          <span class="rail-counter" id="deck-counter" aria-live="polite">01 &mdash; 04</span>
-          <button type="button" id="deck-prev" aria-label="Previous slide">&larr;</button>
-          <button type="button" id="deck-next" aria-label="Next slide">&rarr;</button>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- ==================== 2-COLUMN PUBLIC LEDGER SPREAD ==================== -->
@@ -2457,24 +2503,73 @@ html[data-theme="light"] .card-link .plate {
      HERO SHOWCASE DECK: READER-DRIVEN (NO TIMED ADVANCE, ZERO HEIGHT SHIFT)
      DESIGN.md §8: motion shows a state change, never loops while nobody acts.
      ======================================================================= */
+  // Scale each bar from the amount in its own cell, in billions of dinars.
+  var amounts = document.querySelectorAll('.budget-lines td');
+  var total = parseFloat(amounts[0].textContent);
+  amounts.forEach(function (cell) {
+    cell.style.setProperty('--share', parseFloat(cell.textContent) / total);
+  });
+
   var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
   var railTabs = Array.prototype.slice.call(document.querySelectorAll('.rail-tab'));
   var counterEl = document.getElementById('deck-counter');
   var curSlide = 0;
 
   function goSlide(idx) {
-    idx = (idx + slides.length) % slides.length;
-    slides[curSlide].classList.remove('active');
-    railTabs[curSlide].setAttribute('aria-selected', 'false');
-    curSlide = idx;
-    slides[curSlide].classList.add('active');
-    railTabs[curSlide].setAttribute('aria-selected', 'true');
-    if (counterEl) counterEl.textContent = '0' + (curSlide + 1) + ' \u2014 0' + slides.length;
+    curSlide = (idx + slides.length) % slides.length;
+    slides.forEach(function (slide, i) {
+      var selected = i === curSlide;
+      slide.classList.toggle('active', selected);
+      slide.inert = !selected;
+      railTabs[i].setAttribute('aria-selected', String(selected));
+      railTabs[i].tabIndex = selected ? 0 : -1;
+    });
+    if (counterEl) counterEl.textContent = '0' + (curSlide + 1) + ' / 0' + slides.length;
+    var tab = railTabs[curSlide];
+    var strip = tab.parentElement;
+    var box = tab.getBoundingClientRect();
+    var bounds = strip.getBoundingClientRect();
+    if (box.left < bounds.left || box.right > bounds.right) {
+      strip.scrollLeft += box.left - bounds.left + (box.width - bounds.width) / 2;
+    }
   }
 
-  railTabs.forEach(function (t) {
-    t.addEventListener('click', function () { goSlide(+t.getAttribute('data-goto')); });
+  railTabs.forEach(function (tab, i) {
+    tab.id = 'feature-tab-' + i;
+    slides[i].id = 'feature-' + i;
+    slides[i].setAttribute('role', 'tabpanel');
+    slides[i].setAttribute('aria-labelledby', tab.id);
+    tab.setAttribute('aria-controls', slides[i].id);
+    tab.addEventListener('click', function () { goSlide(i); });
+    tab.addEventListener('keydown', function (e) {
+      var step = document.documentElement.dir === 'rtl' ? -1 : 1;
+      if (e.key === 'ArrowRight') goSlide(i + step);
+      else if (e.key === 'ArrowLeft') goSlide(i - step);
+      else if (e.key === 'Home') goSlide(0);
+      else if (e.key === 'End') goSlide(slides.length - 1);
+      else return;
+      e.preventDefault();
+      railTabs[curSlide].focus({ preventScroll: true });
+    });
   });
+  goSlide(0);
+
+  var sections = document.querySelector('.sections-toggle');
+  sections.addEventListener('click', function () {
+    sections.setAttribute('aria-expanded', String(sections.getAttribute('aria-expanded') !== 'true'));
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && sections.getAttribute('aria-expanded') === 'true') {
+      sections.setAttribute('aria-expanded', 'false');
+      sections.focus();
+    }
+  });
+  function closeSections(e) {
+    if (!sections.parentElement.contains(e.target)) sections.setAttribute('aria-expanded', 'false');
+  }
+  document.addEventListener('focusin', closeSections);
+  document.addEventListener('pointerdown', closeSections);
+
   var prevBtn = document.getElementById('deck-prev');
   var nextBtn = document.getElementById('deck-next');
   if (prevBtn) prevBtn.addEventListener('click', function () { goSlide(curSlide - 1); });

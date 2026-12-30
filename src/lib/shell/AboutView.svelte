@@ -112,7 +112,7 @@
 		border-radius: var(--r-xs);
 		background: transparent;
 		font-family: var(--font-mono);
-		font-size: var(--t-2xs);
+		font-size: var(--t-xs);
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
 		white-space: nowrap;
@@ -133,10 +133,10 @@
 	   never shoves the canvas below it down. */
 	.about:not(.standalone):not(.expanded) .about-panel {
 		position: absolute;
-		top: calc(100% + 6px);
+		inset-block-start: calc(100% + var(--s-3));
 		inset-inline-start: 0;
 		z-index: var(--z-chrome);
-		width: min(56ch, calc(100vw - 32px));
+		width: min(56ch, calc(100vw - 2 * var(--s-6)));
 		padding: var(--s-5) var(--s-6);
 		background: var(--surface-overlay);
 		border: 1px solid var(--border-strong);
@@ -155,7 +155,7 @@
 	.about-text {
 		margin: 0;
 		color: var(--text-secondary);
-		font-size: var(--t-sm);
+		font-size: var(--t-base);
 		line-height: var(--lh-normal);
 	}
 	.answer {
@@ -164,6 +164,19 @@
 	}
 	.answer + .hint::before {
 		content: ' ';
+	}
+
+	/* Keep the note below its button using the flex row's static position.
+	   Only its inline edges are tied to the viewport, in either direction. */
+	@media (max-width: 680px) {
+		.about:not(.standalone):not(.expanded) .about-panel {
+			position: fixed;
+			inset-inline: var(--s-6);
+			inset-block-start: auto;
+			align-self: flex-start;
+			margin-block-start: calc(var(--touch) + var(--s-3));
+			margin-inline: auto;
+		}
 	}
 
 	@media (max-width: 680px), (pointer: coarse) {
