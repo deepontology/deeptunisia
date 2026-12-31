@@ -3,6 +3,136 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:african-manager:f472478a4e80ee23",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "5Elem : Un géant chinois des matériaux avancés prépare son implantation en Tunisie",
+      "link": "https://africanmanager.com/5elem-un-geant-chinois-des-materiaux-avances-prepare-son-implantation-en-tunisie/",
+      "published": "2026-12-31T06:32:00Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:0d629358f6b7132a",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "L’IA en 2027 ou le choc des gladiateurs",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/lia-en-2027-ou-le-choc-des-gladiateurs/",
+      "published": "2026-12-31T06:27:00Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:kapitalis:a6cfbfb99c65e5aa",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Le CVDT déplore la fermeture de la représentation de la Wallonie-Bruxelles en Tunisie",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/le-cvdt-deplore-la-fermeture-de-la-representation-de-la-wallonie-bruxelles-en-tunisie/",
+      "published": "2026-12-31T05:58:48Z",
+      "lang": "fr",
+      "author": "webmaster kapitalis"
+    },
+    {
+      "id": "feed:african-manager:d7b631d6283bcc1f",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Poste tunisienne aménage ses horaires jeudi, de 8h à 14h",
+      "link": "https://africanmanager.com/la-poste-tunisienne-amenage-ses-horaires-jeudi-de-8h-a-14h/",
+      "published": "2026-12-31T05:42:39Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:1bf1bdac4e655507",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "OTH cède, Attijari Bank s’effrite et CC prend 1,7 %",
+      "link": "https://africanmanager.com/oth-cede-attijari-bank-seffrite-et-cc-prend-17/",
+      "published": "2026-12-31T05:42:09Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:da2d60aec887055d",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Début de la trêve entre l’Ukraine et la Russie après des frappes meurtrières",
+      "link": "https://africanmanager.com/debut-de-la-treve-entre-lukraine-et-la-russie-apres-des-frappes-meurtrieres/",
+      "published": "2026-12-31T05:32:43Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:5bf425e6b591d2b8",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Un projectile houthi a atterri dans la région de Jazan, en Arabie saoudite",
+      "link": "https://africanmanager.com/un-projectile-houthi-a-atterri-dans-la-region-de-jazan-en-arabie-saoudite/",
+      "published": "2026-12-31T05:31:04Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:a3ba79ba7ef47001",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "L’Allemagne ne voit aucun fondement en droit international aux frappes US contre Cuba",
+      "link": "https://africanmanager.com/lallemagne-ne-voit-aucun-fondement-en-droit-international-aux-frappes-us-contre-cuba/",
+      "published": "2026-12-31T05:28:37Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:6286fbf99fed65cc",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "La Suisse propose sa médiation dans la crise américano-cubaine",
+      "link": "https://africanmanager.com/la-suisse-propose-sa-mediation-dans-la-crise-americano-cubaine/",
+      "published": "2026-12-31T05:27:42Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:20c7964a6bd227b3",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Cuba qualifie de « ridicule » l’affirmation américaine concernant la menace des drones",
+      "link": "https://africanmanager.com/cuba-qualifie-de-ridicule-laffirmation-americaine-concernant-la-menace-des-drones/",
+      "published": "2026-12-31T05:25:40Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:c8d7b7242694dfe7",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Herzog promet une « tolérance zéro » face au racisme lors d’une rencontre avec des Arabes israéliens",
+      "link": "https://africanmanager.com/herzog-promet-une-tolerance-zero-face-au-racisme-lors-dune-rencontre-avec-des-arabes-israeliens/",
+      "published": "2026-12-31T05:22:01Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:african-manager:824bb55b36a8174f",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Cisjordanie : Les colons auteurs de violences sont des terroristes, selon le président de la Cour suprême",
+      "link": "https://africanmanager.com/cisjordanie-les-colons-auteurs-de-violences-sont-des-terroristes-selon-le-president-de-la-cour-supreme/",
+      "published": "2026-12-31T05:20:57Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
+      "id": "feed:kapitalis:c34e452a20ddb453",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Explosion de gaz dans une boulangerie à Ghardimaou | Deux employés gravement brûlés",
+      "link": "https://kapitalis.com/tunisie/2026/12/30/explosion-de-gaz-dans-une-boulangerie-a-ghardimaou-deux-employes-gravement-brules/",
+      "published": "2026-12-30T22:34:50Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:kapitalis:8a55ac50cdc34ef2",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11866,136 +11996,6 @@
       "title": "Dette extérieure : la Tunisie a honore ses engagements malgré l’ absence de programme avec le FMI",
       "link": "https://africanmanager.com/dette-exterieure-la-tunisie-a-honore-ses-engagements-malgre-l-absence-de-programme-avec-le-fmi/",
       "published": "2026-12-08T19:18:37Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a9a7d54d274babe0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le TUNINDEX clôture la séance en baisse de 0,32 %",
-      "link": "https://africanmanager.com/le-tunindex-cloture-la-seance-en-baisse-de-032/",
-      "published": "2026-12-08T19:13:21Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1aa384d701e3d0e9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le roi du Danemark en visite officielle en Tunisie les 9 et 10 décembre",
-      "link": "https://africanmanager.com/le-roi-du-danemark-en-visite-officielle-en-tunisie-les-9-et-10-decembre/",
-      "published": "2026-12-08T19:11:35Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:873d586b1acb4de8",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "SFBT lâche du terrain, Amen Bank glisse et Biat s’effrite",
-      "link": "https://africanmanager.com/sfbt-lache-du-terrain-amen-bank-glisse-et-biat-seffrite/",
-      "published": "2026-12-08T19:07:58Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:4da3294f40cbac08",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Me Bouden alerte sur l’état de santé d’Abir Moussi après une visite en prison",
-      "link": "https://kapitalis.com/tunisie/2026/12/08/me-bouden-alerte-sur-letat-de-sante-dabir-moussi-apres-une-visite-en-prison/",
-      "published": "2026-12-08T19:06:04Z",
-      "lang": "fr",
-      "author": "Yusra NY"
-    },
-    {
-      "id": "feed:nawaat:fafd7095a9d2f47a",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "قانون المالية سيعمّق الأزمة الاقتصادية، حوار مع حسام الحامي",
-      "link": "https://nawaat.org/2026/12/08/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%b3%d9%8a%d8%b9%d9%85%d9%91%d9%82-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af/",
-      "published": "2026-12-08T18:32:05Z",
-      "lang": "ar",
-      "author": "Najla Ben Salah"
-    },
-    {
-      "id": "feed:african-manager:1ea97432e1bdd304",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Bilaudo: Le défi actuel consiste à encourager les entreprises canadiennes à investir en Tunisie",
-      "link": "https://africanmanager.com/bilaudo-le-defi-actuel-consiste-a-encourager-les-entreprises-canadiennes-a-investir-en-tunisie/",
-      "published": "2026-12-08T15:32:28Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:ecdef73850a65951",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Mourali inaugure deux nouvelles infrastructures et annonce plusieurs projets de développement",
-      "link": "https://africanmanager.com/mourali-inaugure-deux-nouvelles-infrastructures-et-annonce-plusieurs-projets-de-developpement/",
-      "published": "2026-12-08T15:25:19Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:737cc3c6042d98e0",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "79 % des bénéficiaires tunisiens de « Nouvelle Chance » intégrés",
-      "link": "https://africanmanager.com/79-pc-des-beneficiaires-du-programme-nouvelle-chance-sont-parvenus-a-sintegrer-dans-la-vie-professionnelle-en-tunisie/",
-      "published": "2026-12-08T14:31:36Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:a2535fdb7039037d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "«Nouvelle et 2ème chance» seront complémentaires",
-      "link": "https://africanmanager.com/vers-un-renforcement-de-la-complementarite-entre-les-programmes-nouvelle-chance-et-deuxieme-chance-pour-linsertion-des-jeunes/",
-      "published": "2026-12-08T14:27:20Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:e357d223e7823801",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "L’Algérie envisage un projet de fabrication de trains avec Siemens Mobility",
-      "link": "https://africanmanager.com/lalgerie-envisage-un-projet-de-fabrication-de-trains-avec-siemens-mobility/",
-      "published": "2026-12-08T14:13:19Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:2935a87690f5d50d",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Le Maroc classé au 3e rang des marchés arabes pour les exportations turques",
-      "link": "https://africanmanager.com/le-maroc-classe-au-3e-rang-des-marches-arabes-pour-les-exportations-turques/",
-      "published": "2026-12-08T14:06:44Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:2a93b3501c4c9977",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Climat : 9 millions de dollars canadiens pour la Tunisie",
-      "link": "https://africanmanager.com/climat-9-millions-de-dollars-canadiens-pour-la-tunisie/",
-      "published": "2026-12-08T14:01:19Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:373cc15b49a88e69",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Nabeul: Baisse de 20% de la production de cacahuètes",
-      "link": "https://africanmanager.com/nabeul-baisse-de-20-de-la-production-de-cacahuetes/",
-      "published": "2026-12-08T13:34:50Z",
       "lang": "fr",
       "author": "African Manager"
     }
