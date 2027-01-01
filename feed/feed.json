@@ -3,6 +3,76 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:91ee014eb6e1afa2",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Météo du 1er janvier 2027",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/tunisie-meteo-du-1er-janvier-2027/",
+      "published": "2026-12-31T22:30:15Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:55e51592e820f901",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "AMVPPC | Accès gratuit aux sites et musées ce 1er janvier 2027",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/amvppc-acces-gratuit-aux-sites-et-musees-ce-1er-janvier-2027/",
+      "published": "2026-12-31T22:17:58Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:0d56aa9415ad6960",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "OTJM | Les mouvements de protestation suspendus",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/otjm-les-mouvements-de-protestation-suspendus/",
+      "published": "2026-12-31T21:37:51Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:06ad9f9151df9a0c",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Le Japon rend hommage au Pr Ali Baklouti | Une consécration internationale pour l’école mathématique tunisienne",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/le-japon-rend-hommage-au-pr-ali-baklouti-une-consecration-internationale-pour-lecole-mathematique-tunisienne/",
+      "published": "2026-12-31T20:54:19Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:f0bffcc823b49b20",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Tunisie | Ouverture exceptionnelle des guichets bancaires le 2 janvier (BCT)",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/tunisie-ouverture-exceptionnelle-des-guichets-bancaires-le-2-janvier-bct/",
+      "published": "2026-12-31T18:54:04Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:e2edf9223652fdaf",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "La CTN adapte son programme et annule des traversées",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/la-ctn-adapte-son-programme-et-annule-des-traversees/",
+      "published": "2026-12-31T17:57:29Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:6c199c6e4647118e",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Bulletin météo en Tunisie pour cette nuit",
+      "link": "https://kapitalis.com/tunisie/2026/12/31/bulletin-meteo-en-tunisie-pour-cette-nuit/",
+      "published": "2026-12-31T17:39:14Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
       "id": "feed:nawaat:50e57828d5e6c27e",
       "outlet": "Nawaat",
       "outletId": "nawaat",
@@ -11928,76 +11998,6 @@
       "published": "2026-12-09T12:26:08Z",
       "lang": "fr",
       "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:fd5c38112586c1b9",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Netanyahu se tourne vers la rue à mesure que son emprise sur le pouvoir s’effrite",
-      "link": "https://africanmanager.com/netanyahu-se-tourne-vers-la-rue-a-mesure-que-son-emprise-sur-le-pouvoir-seffrite/",
-      "published": "2026-12-09T12:12:33Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:kapitalis:9575f2ce3b9a3353",
-      "outlet": "Kapitalis",
-      "outletId": "kapitalis",
-      "title": "Promotion d’éco-conseillers ruraux pour l’agritourisme tunisien",
-      "link": "https://kapitalis.com/tunisie/2026/12/09/promotion-deco-conseillers-ruraux-pour-lagritourisme-tunisien/",
-      "published": "2026-12-09T12:06:26Z",
-      "lang": "fr",
-      "author": "webmaster kapitalis"
-    },
-    {
-      "id": "feed:african-manager:15d6c0cd72ea9965",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Coup de filet de 539 MDT de la Douane",
-      "link": "https://africanmanager.com/coup-de-filet-de-la-douane-la-valeur-des-saisies-seleve-a-plus-de-539-mdt/",
-      "published": "2026-12-09T11:50:10Z",
-      "lang": "fr",
-      "author": "Africanmanager"
-    },
-    {
-      "id": "feed:african-manager:1787229d123c5a8f",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Mondial U17 Qatar 2026: Deux chocs au sommet aux portes de la finale",
-      "link": "https://africanmanager.com/mondial-u17-qatar-2026-deux-chocs-au-sommet-aux-portes-de-la-finale/",
-      "published": "2026-12-09T11:45:42Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:0904d106f4597633",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Djokovic inscrit à l’Open d’Australie, un record de 22 participations",
-      "link": "https://africanmanager.com/djokovic-inscrit-a-lopen-daustralie-un-record-de-22-participations/",
-      "published": "2026-12-09T11:45:28Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:nawaat:f1ad26802634b07a",
-      "outlet": "Nawaat",
-      "outletId": "nawaat",
-      "title": "Pollution à Gabès : Recours à la justice française",
-      "link": "https://nawaat.org/2026/12/09/pollution-a-gabes-recours-a-la-justice-francaise/",
-      "published": "2026-12-09T11:37:43Z",
-      "lang": "fr",
-      "author": "Rihab Boukhayatia"
-    },
-    {
-      "id": "feed:african-manager:707bd77c402d81f4",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Tunis appelé à une stratégie claire pour relancer l’aérien",
-      "link": "https://africanmanager.com/aviation-la-tunisie-appelee-a-definir-une-strategie-claire-pour-relancer-son-secteur-aerien/",
-      "published": "2026-12-09T11:37:14Z",
-      "lang": "fr",
-      "author": "African Manager"
     }
   ]
 }
