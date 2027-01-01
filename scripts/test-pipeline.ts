@@ -243,7 +243,7 @@ try {
 	// nowhere while the gates stayed green.
 	appendBlock(TREE_BAD, 'events.yaml', `
 - id: fixture-beyond-cutoff
-  date: "2027-01-01"
+  date: "2099-01-01"
   title_en: "Fixture beyond cutoff"
   category: political
   summary: "Synthetic event dated past the research cutoff, injected by the pipeline fixture runner to prove the V31 horizon check fires."

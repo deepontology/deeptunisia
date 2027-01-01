@@ -60,15 +60,20 @@ const MB = 1024 * 1024;
  * Raised again 2027-01-01 for the 31 December sweep: 106 new sources took the
  * fetched source excerpts to 1.363 MB (1,429,078 bytes). Cap raised to 1.45 MB
  * on purpose, in the same change.
+ * Raised again 2027-01-01 for the 2027-01-01 sweep: 70 new sources and 6 events
+ * took fetched record text to 2.70 MB (2,831,911 bytes), the static tree to
+ * 52.26 MB (54,793,102 bytes), and /world past its 5% ceiling. Caps raised to
+ * 2.85 MB and 54 MB and /world reset to measured plus 20,000 bytes, on purpose,
+ * in the same change.
  */
 const CAPS = {
 	'dataset (published)': 24,
 	'timelines (published)': 3.5,
 	'source excerpts (fetched)': 1.45,
-	'record text (fetched)': 2.7,
+	'record text (fetched)': 2.85,
 	'dataset (generated)': 15,
 	'search index': 1.35,
-	'static tree': 52
+	'static tree': 54
 };
 
 const PATHS = {
@@ -279,7 +284,7 @@ const INSTRUMENT_BASELINE: Record<string, number> = {
 	network: 9_922_891,
 	now: 10_096_293,
 	rankings: 9_927_560,
-	world: 10_255_654
+	world: 10_298_057
 };
 const INSTRUMENT_GROWTH = 1.05;
 
