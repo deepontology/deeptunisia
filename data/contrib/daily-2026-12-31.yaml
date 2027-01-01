@@ -1137,7 +1137,7 @@ events:
         status: open
       - claim: ELMED was initially expected to enter service in 2028.
         held_by: Business News (30 December 2026).
-        source: businessnews-elmed-2031-2026-12-30
+        source: businessnews-arp-steg-guarantee-2026-12-30
         assessment: Business News writes that the project was initially expected in 2028. TAP and African Manager report that the minister described the initial programming as completion between 2029 and 2030, and the coverage of the 22 September 2026 steering committee attributed a 2028 commissioning target to Terna. The difference likely reflects different baseline schedules and is kept open rather than reconciled.
         status: open
     sources:
@@ -1177,7 +1177,7 @@ events:
     disputes:
       - claim: The summer 2026 electricity deficit reached 1,200 MW during peak periods.
         held_by: Webdo (30 December 2026) and Diwan FM (30 December 2026, Arabic).
-        source: webdo-1000mw-2026-12-30
+        source: webdo-arp-steg-guarantee-2026-12-30
         assessment: Webdo and Diwan FM report a 1,200 MW deficit in peak periods. The TAP dispatch relayed by Nessma TV, La Presse de Tunisie, African Manager and Jawhara FM report a 1,800 MW deficit. The minister's own figures of about 6,000 MW peak demand against 4,200 MW available arithmetically give 1,800 MW. No transcript was retrieved to settle whether 1,200 MW referred to another measure or was a transcription error; the difference is kept open.
         status: open
     sources:

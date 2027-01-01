@@ -32404,3 +32404,401 @@
     STEG chief executive by office; canonical source 9884 and ev-steg-borj-el-amri-tg3-contract-2026-12-25 identify him as Faycal Trifa). The EBRD grant, the National Council of Regions and Districts and the Ministry of Economy and Planning are named in prose only; BMICE is not part of this bill."
   falsifiable_by: The report PDF 123534, the ARP bill file 4333 or the committee minutes showing a different report date, decision or vote tally; a different loan amount, grant amount, tenor, grace period, construction period or interest formula in the guarantee agreement or bill; a report text in which the 35 per cent, 2029-2030, 40 per cent or 300 MW statements are committee findings rather than the STEG chief executive's recorded statements, or which carries formal committee recommendations; evidence that the 30 December Mosaique FM article concerns a different or older report on ELMED; the plenary record showing that bill 66/2026 was not adopted, or was amended, on 30 December 2026; or a correction by Mosaique FM, Realites or African Manager on the attribution of the figures.
   subcategory: legislation
+- id: ev-arp-adopts-steg-ebrd-guarantee-bill-66-2026-12-30
+  date: 2026-12-30
+  title_en: ARP adopts bill 66/2026 approving the state guarantee for the EBRD EUR 43 million STEG loan and EUR 2.6 million grant for the ELMED II Grombalia-Kondar line, 69 for, 9 abstentions, 16 against
+  title_fr: L'ARP adopte le projet de loi 66/2026 approuvant la garantie de l'Etat pour le pret BERD de 43 millions d'euros et la subvention de 2,6 millions d'euros a la STEG pour la ligne ELMED II Grombalia-Kondar, par 69 voix pour, 9 abstentions et 16 contre
+  title_ar: مجلس نواب الشعب يصادق على مشروع القانون عدد 2026/066 المتعلق بالموافقة على اتفاقية الضمان لقرض البنك الأوروبي لإعادة الإعمار والتنمية البالغ 43 مليون أورو وهبة 2.6 مليون أورو لفائدة الستاغ لخط قرمبالية-كندار (ELMED II)، ب69 نعم و9 احتفاظ و16 رفض
+  category: political
+  summary: "On Wednesday 30 December 2026 the Assembly of the Representatives of the People (ARP) resumed at 10:00 its plenary on bill 2026/066 approving the guarantee agreement signed in Tunis on 15 January 2026 between Tunisia and the European Bank for Reconstruction and Development (EBRD) for a EUR 43 million loan to the Societe tunisienne de l'electricite et du gaz (STEG), together with a EUR 2.6 million EBRD grant in the form of technical assistance, to help finance the Grombalia-Kondar 400 kV line under ELMED II. The bill carried an urgent-review request (استعجال النظر) and Business News describes it as examined under urgent procedure. The ARP legislative file 4333, which recorded the stage \"bills before the plenary\" on 30 December at 14:06Z, now records the stage \"approved by the plenary\" and lists the 30 December 2026 plenary session. La Presse de Tunisie, citing a Parliament communique, and Mosaique FM, Managers, L'Economiste Maghrebin, Business News, Webmanagercenter, Webdo
+    and Nessma TV all report the adoption by 69 votes for, 9 abstentions and 16 against. The sitting was chaired by Speaker Brahim Bouderbala in the presence of Economy and Planning Minister Samir Abdelhafidh and his delegation. According to Managers and African Manager, the EUR 43 million loan carries a variable interest rate equal to six-month Euribor plus one percentage point, with the option for STEG to fix the rate; repayment runs over 18 years including a five-year grace period, and the works are scheduled to last four years; the loan is accompanied by the EUR 2.6 million grant for technical assistance. Managers, Business News and African Manager describe the main component as an 85 km double-circuit 400 kV overhead line between Grombalia 2 and Kondar, and Webmanagercenter concurs on the 85 km 400 kV line between Grombalia 2 and Kondar; Managers adds two 225 kV overhead lines of 10 km each, one from Zahra to Grombalia 2 via Grombalia 1 and one from Seltan to Grombalia 2. The ARP
+    bill text (PDF 122319) contains a single article approving the 15 January 2026 guarantee agreement and the EUR 43,000,000 loan to STEG. No separate adopted-text PDF, no promulgated law number and no 30 December plenary summary blog post were posted on arp.tn at retrieval on 31 December 2026 around 14:06Z: the newest ARP blog post is 9889 of 29 December 2026, the ARP laws-issued list does not include 2026/066, and JORT issue 125 was not yet published (index.jort.tn journal-officiel 2026 counts remain 124 Arabic and 124 French; PIST Jo1252026.pdf returns HTTP 404). TAP's English dispatch of 30 December 2026 at 17:24 confirms the approval of bill 66/2026 and the EUR 43 million (TND 146 million) guarantee agreement of 15 January 2026, although the TAP portal page shows only the lead paragraph. No session adjournment time, attendance figure or number of interventions was published in the sources retrieved. The separate statements by Economy and Planning Minister Samir Abdelhafidh in the
+    same plenary on ELMED financing and summer 2027 capacity are outside this record."
+  actors:
+    - brahim-bouderbala
+    - samir-abdelhafidh
+  institutions:
+    - arp-2023
+    - steg
+    - ebrd
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - arp-bill-066-file-2026-10-27
+    - arp-bill-066-text-2026-10-27
+    - arp-finance-report-066-2026-12-23
+    - arp-proceeding-8129-2026-12-30
+    - arp-blog-feed-2026-12-06
+    - arp-laws-issued-2026-12-31
+    - jort-index-api-2026-12-29
+    - mosaique-bill-66-adopted-2026-12-30
+    - mosaique-steg-43m-2026-12-30
+    - lapresse-arp-steg-guarantee-2026-12-30
+    - managers-arp-steg-guarantee-2026-12-30
+    - leconomistemaghrebin-arp-steg-guarantee-2026-12-30
+    - businessnews-arp-steg-guarantee-2026-12-30
+    - webmanagercenter-arp-steg-guarantee-2026-12-30
+    - webdo-arp-steg-guarantee-2026-12-30
+    - nessma-arp-steg-guarantee-2026-12-30
+    - nessma-steg-43m-2026-12-30
+    - africanmanager-arp-steg-guarantee-2026-12-31
+    - tap-arp-steg-guarantee-2026-12-30
+    - radio-nationale-bill-66-adopted-2026-12-30
+  basis: documented
+  verification: unflagged
+  attributed_to: "Assembly of the Representatives of the People (ARP): legislative file 4333 for the stage \"approved by the plenary\" and the 30 December 2026 session; bill text 122319 and finance and budget committee report 123534 for the guarantee agreement, the EUR 43 million loan, the EUR 2.6 million grant and the loan terms; proceeding 8129 for the 10:00 resumption. Parliament communique as cited by La Presse de Tunisie for the 69-16-9 vote, corroborated identically by Mosaique FM, Managers, L'Economiste Maghrebin, Business News, Webmanagercenter, Webdo and Nessma TV; TAP English dispatch for the approval of bill 66/2026 and the EUR 43 million (TND 146 million) guarantee agreement of 15 January 2026. Managers and African Manager for the detailed loan terms (six-month Euribor plus one point with fixing option, 18-year repayment with five-year grace, four-year works, 85 km double 400 kV line and two 225 kV lines); African Manager for Speaker Brahim Bouderbala chairing and Economy and
+    Planning Minister Samir Abdelhafidh attending, corroborated by the morning sitting reports of Mosaique FM and Nessma TV. No ARP plenary summary or minutes carrying the tally had been published at retrieval."
+  reasoning: "Grade A and basis documented: the primary institutional record is ARP legislative file 4333, retrieved HTTP 200 on 31 December 2026 at about 14:06Z, whose stage changed from \"bills before the plenary\" on 30 December at 14:06Z to \"approved by the plenary\" and whose plenary path lists the 30 December 2026 09:00 session (proceeding 8129, resumption at 10:00; attachment is a SharePoint video link, no minutes or tally). The ARP bill text 122319 contains one article approving the guarantee agreement of 15 January 2026 between Tunisia and the EBRD and a EUR 43,000,000 loan to STEG; the finance and budget committee report 123534 records the EUR 2.6 million grant, an 18-year repayment including a five-year grace period, a four-year construction period and a variable rate of six-month Euribor plus one percentage point with the option to fix. The vote tally 69 for, 9 abstentions, 16 against is not yet on arp.tn: the 30 December plenary summary blog post had not been published (ARP
+    blog feed updated 2026-12-29T09:09:49Z, newest post 9889 of 29 December; public blog.post search lists no later post; candidate slugs 9890 to 9900 returned 404), and the ARP file states the stage without a tally. The tally is attributed to a Parliament communique as cited by La Presse de Tunisie and is repeated identically by Mosaique FM, Managers, L'Economiste Maghrebin, Business News, Webmanagercenter, Webdo and Nessma TV; press convergence alone is not independent of the communique, but the tier-2 ARP file independently documents the adoption itself. Chair Brahim Bouderbala and the presence of Economy and Planning Minister Samir Abdelhafidh are recorded in African Manager's 31 December report and in the morning sitting reports of Mosaique FM and Nessma TV. Session details available: resumption at 10:00 on 30 December per ARP proceeding 8129; no adjournment time, attendance figure, number of interventions or separate adopted text was found. No promulgated law number exists: the ARP
+    laws-issued list does not include 2026/066 and JORT issue 125 was not published as of 31 December 14:06Z (index.jort.tn counts ar 124 and fr 124 journal-officiel 2026 issues; PIST Jo1252026.pdf returned 404 in 2026F and 2026A). The event date is the sitting and adoption date, 30 December 2026, not the 31 December retrieval date. Non-duplication: canonical ev-arp-adopts-steg-bmice-guarantee-bill-74-2026-12-29 records the 29 December adoption of bill 74/2026 and explicitly says bill 66/2026 was still before the plenary at the 30 December 13:54Z cutoff; canonical ev-arp-finance-report-elmed-ii-2026-12-23 records the committee report; canonical ev-arp-convocation-steg-guarantee-bills-2026-12-28 records the convocation. Canonical ids checked and present: arp-2023, steg, ebrd and etat-tunisien in data/institutions.yaml; brahim-bouderbala and samir-abdelhafidh in data/people.yaml; gov-tunis in data/regions.yaml. The Ministry of Economy and Planning and the EBRD grant have no canonical
+    institution ids and are named in prose only. Another child file, data/contrib/research-0226-jort-125.yaml, carries a shorter candidate under the same event id with two Arabic outlets; this record extends it with the full press set and the bill terms, so only one should be merged. Discrepancy: the morning Nessma TV report says the line runs between Bou Argoub and Kondar, while the ARP bill text and file, La Presse, TAP and the other outlets give Grombalia-Kondar; Bou Argoub is treated as an error. Currency conversions differ across outlets: TAP and African Manager give about TND 146 million, Mosaique FM and Business News about TND 145 million; no exchange conversion is asserted here."
+  falsifiable_by: The ARP plenary minutes, signed roll-call record or the 30 December 2026 plenary summary blog post showing a different date, tally, chair or attendance would correct this record. A promulgated law number or JORT publication of the law approving the 15 January 2026 EBRD guarantee agreement would confirm the adoption and fix the law date; evidence that the vote was deferred, annulled or retaken would refute it. A different loan amount, grant amount, tenor, grace period, construction period, interest formula or line length in the guarantee agreement, the adopted text or the gazette law would correct the attributed terms. Evidence that the 85 km figure or the two 225 kV lines belong to a different project would correct the project description. A finding that a canonical event already records this adoption would make the candidate a duplicate.
+  subcategory: legislation
+  documents:
+    - https://www.arp.tn/loi/project/4333
+    - https://www.arp.tn/proceeding/details/8129
+    - https://www.arp.tn/document/download/122319
+    - https://www.arp.tn/document/download/123534
+    - https://www.arp.tn/blog/1/feed
+    - https://www.arp.tn/loi/project/loi
+    - https://www.tap.info.tn/en/Portal-Economy/20964174-parliament-approves
+- id: ev-bct-board-holds-rate-raises-reserve-requirement-10-2026-12-30
+  date: 2026-12-30
+  title_en: BCT board holds the key rate at 7% and raises the reserve requirement from 3% to 10% to absorb persistent excess bank liquidity
+  title_fr: Le conseil d'administration de la BCT maintient le taux directeur à 7 % et relève la réserve obligatoire de 3 % à 10 % pour absorber la liquidité bancaire excédentaire
+  title_ar: مجلس إدارة البنك المركزي التونسي يبقي على نسبة الفائدة الرئيسية عند 7% ويرفع نسبة الاحتياطي الإجباري من 3% إلى 10%
+  category: economic
+  summary: At its meeting of Wednesday 30 December 2026, the Board of Directors of the Banque Centrale de Tunisie (BCT) decided to keep the BCT key rate unchanged at 7.00% and to raise the reserve requirement ratio from 3% to 10%, with the implementation arrangements to be specified later by the Central Bank, according to the BCT press release published on bct.gov.tn (actualites id 1304) in French, Arabic and English on 30 December 2026. The release says the decision rests on the sustained expansion of bank liquidity, which could impair the proper functioning of the money market and weaken monetary policy transmission, and on the persistence of excess liquidity; it aims to strengthen the regulation of banking liquidity and preserve monetary conditions compatible with price stability. The communique gives no effective date, calculation base or rate by deposit category, and no implementing circular had been posted on the BCT website by 31 December 2026. The BCT headline highlights the
+    unchanged key rate; the reserve requirement increase appears in the body. On the economy, the Board said available indicators suggest a relative improvement in growth in Q4 2026 after the slight decline of the previous quarter, supported notably by mechanical and electrical industries and services, while growth for the year as a whole should remain below 2025. It reported a current account deficit of 8,018 MDT (4.3% of GDP) at end-November 2026 against 3,481 MDT (2.0% of GDP) a year earlier, mainly from the wider trade deficit and energy bill; net foreign assets of 23,740 MDT (89 days of imports) on 29 December 2026 against 23,008 MDT (87 days) at end-November 2026 and 25,115 MDT (106 days) at end-2025; inflation stable at 5.6% in November 2026 for the third consecutive month against 4.9% a year earlier; and core inflation excluding fresh food and administered prices at 5.2%, with medium-term risks tilted upward. La Presse de Tunisie, Business News, Webdo, Mosaique FM (TAP dispatch),
+    Nessma TV (TAP dispatch), Webmanagercenter (with TAP), ilBoursa and L'Economiste Maghrebin relayed the decision on 31 December 2026. A TeraFinances analysis by Moez Hadidane (31 December 2026), using 36,830 MDT of demand deposits at end-September 2026 and a constant regulatory base, estimated the additional immobilisation from 3% to 10% at about 2,578.1 MDT (reserves rising from 1,104.9 MDT to 3,683 MDT) and the cumulative 1% to 10% increase at about 3,314.7 MDT, subject to changes in deposits and in the base. The same analysis records that the 3% rate set by the 9 October 2026 circular was to be constituted for the first time over 1-31 December 2026 and that 10% is the highest rate since 2011.
+  actors: []
+  institutions:
+    - bct
+  location: []
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - bct-conseil-administration-2026-12-30
+    - bct-conseil-administration-ar-2026-12-30
+    - bct-conseil-administration-en-2026-12-30
+    - lapresse-bct-taux-directeur-reserve-2026-12-31
+    - businessnews-bct-reserve-obligatoire-2026-12-31
+    - webdo-bct-reserves-obligatoires-2026-12-31
+    - mosaique-bct-taux-directeur-reserve-2026-12-31
+    - nessma-tap-bct-reserve-2026-12-31
+    - wmc-tap-bct-reserve-obligatoire-2026-12-31
+    - ilboursa-bct-reserve-obligatoire-2026-12-31
+    - leconomistemaghrebin-bct-taux-directeur-2026-12-31
+    - terafinances-bct-reserve-obligatoire-2026-12-31
+  basis: documented
+  verification: unflagged
+  attributed_to: "Banque Centrale de Tunisie (BCT), press release of the Board of Directors meeting held on 30 December 2026, published on bct.gov.tn (actualites id 1304) in French, Arabic and English and read on 31 December 2026; relays by La Presse de Tunisie, Business News, Webdo, Mosaique FM (TAP), Nessma TV (TAP), Webmanagercenter (with TAP), ilBoursa and L'Economiste Maghrebin on 31 December 2026; derived liquidity estimates and rate history: TeraFinances (Moez Hadidane, 31 December 2026)."
+  reasoning: "Grade A, basis documented: the primary record is the BCT's own press release on its website, page id 1304, listed under 30-12-2026 on the BCT homepage and the BCT actualites list, and read in full in French, Arabic and English on 31 December 2026 (HTTP 200 for all three). The event date is 30 December 2026, the meeting date in the communique and the date shown on the BCT site; the press coverage is dated 31 December 2026. Exact wording: French \"de maintenir le taux directeur de la Banque Centrale de Tunisie inchangé à 7,00% et de relever le taux de la réserve obligatoire de 3% à 10%, selon les modalités d’application qui seront précisées par la Banque centrale\"; Arabic \"الإبقاء على نسبة الفائدة الرئيسية دون تغيير في مستوى 7,00%، والترفيع في نسبة الاحتياطي الإجباري من 3% إلى 10%، وذلك وفقاً لإجراءات التطبيق التي سيحددها البنك المركزي لاحقاً\"; English \"to keep the BCT’s key rate unchanged at 7.00% and to raise the required reserve ratio from 3% to 10%, in accordance with
+    the implementation arrangements to be specified by the Central Bank\". The BCT says the rate decision is made \"in view of the persistence of excess liquidity\" (French: \"compte tenu de la persistance d’une liquidité excédentaire\"; Arabic: \"نظراً إلى استمرار فائض السيولة\"). No implementing circular or modalities were published with the communique, and the BCT actualites list at retrieval shows no later monetary item: the only later entry, id 1305 dated 31-12-2026, concerns bank counters opening on Saturday 2 January 2027. TeraFinances (31 December 2026) says the modalities, including the entry into force date and the base, will be fixed later. Its derived 2.58 bn MDT and 3.31 bn MDT figures are its own estimates on a constant base of 36,830 MDT demand deposits at end-September 2026, not BCT numbers, and are attributed to it in the summary. TeraFinances also describes the communique as published Thursday 31 December 2026; the BCT actualites list dates it 30-12-2026 and the meeting
+    was on 30 December 2026, so this record uses 30 December 2026. Link to the October step and non-duplication. Canonical ev-bct-reserve-requirement-tripled-2026-10-09 records the BCT circular to banks no. 2026-11 of 9 October 2026, made after the board deliberation of 7 October 2026, which held the key rate at 7.00% and replaced annexe II.3 of the 2017-02 circular to set the reserve requirement at 3% on demand accounts (P02010000) and other sums due to customers (P02990000), up from 1%, effective 1 November 2026 with the reserve averaged over the month after the declaration, so the first reserve at 3% was constituted in December 2026. The 30 December 2026 board decision is the next step on the same instrument: it raises the ratio from 3% to 10%, so the two moves together take the rate tenfold from 1% to 10% in less than three months (the tenfold comparison is made by TeraFinances and by Realites Magazine, not by the BCT release, which states only the 3% to 10% step and does not mention
+    the October circular or the 1% baseline). It is a distinct event, not a duplicate: a different date, a different board act, a different rate change (3% to 10% against 1% to 3%), and no circular or effective date yet, whereas the October record is the signed circular effective 1 November 2026. A merge pass may cross-reference the two in prose or consequences; this file does not assert a canonical cause or consequence edge. The BCT list also shows a board communique of 25 November 2026 that held the key rate at 7.00% without changing the reserve requirement, not recorded in canonical data and outside this event. Canonical checks. bct exists in data/institutions.yaml. The communique names no governor, board member or other individual, so actors is empty (Fethi Zouhair Nouri has a canonical person record but is not named in this text). Location is empty because the release names no venue. No canonical event records the 30 December 2026 BCT board meeting or a 10% reserve requirement
+    decision; canonical BCT-related events are ev-bct-reserve-requirement-tripled-2026-10-09, ev-bct-vice-governor-gharbi-sahli-2026-12-23, ev-bct-statistiques-monetaires-2025-2026-12-25 and earlier records, none of which covers this decision. TAP's direct permalink was not retrieved; its dispatch was read through Nessma TV (TAP byline, 09:21), Mosaique FM (Arabic text credited to TAP, 09:14) and Webmanagercenter (\"WMC avec TAP\", 10:16). No Kapitalis or African Manager article on the 30 December meeting was found (Kapitalis search returned its 7 October 2026 piece; African Manager site search returned HTTP 403 and its 19 November 2026 article covered only the October step)."
+  falsifiable_by: A BCT circular to banks or note fixing the implementation modalities, effective date, calculation base or rate by deposit category other than 3% to 10% would correct or complete the record; BCT board minutes or another official communique showing a different rate, reserve ratio or meeting date, or showing that an earlier meeting had already decided the 10% ratio, would correct it; a BCT erratum or a different BCT actualites date would test the 30 December 2026 date; TeraFinances' derived base, 36,830 MDT of demand deposits at end-September 2026, its 2,578.1 MDT and 3,314.7 MDT estimates, its rate history or its claim that 10% was last seen in 2011 would be corrected by BCT statistics or another official series; a later BCT decision before implementation changing the reserve requirement would supersede the step.
+  subcategory: monetary-policy
+- id: ev-abdelhafidh-arp-elmed-financing-2026-12-30
+  date: 2026-12-30
+  title_en: Economy Minister tells ARP ELMED has about EUR 591 million from six partners, EUR 717 million of Tunisian contracts signed and full commissioning in 2031
+  title_fr: Le ministre de l'Économie annonce à l'ARP environ 591 millions d'euros mobilisés pour ELMED, 717 millions d'euros de contrats tunisiens signés et une mise en service complète en 2031
+  title_ar: وزير الاقتصاد يعرض أمام مجلس نواب الشعب تمويلات ELMED بنحو 591 مليون أورو وعقوداً تونسية بقيمة 717 مليون أورو ومضة تشغيل كاملة في 2031
+  category: economic
+  summary: >-
+    In the ARP plenary of Wednesday 30 December 2026, resumed at 10:00 to continue examining bill 66/2026 on the state guarantee for the EBRD's EUR 43 million loan to STEG for the ELMED II Grombalia 2-Kondar line, Economy and Planning Minister Samir Abdelhafidh answered deputies on ELMED. He said the Tunisia-Italy interconnector has mobilised about EUR 591 million from six partners, more than a quarter of it in grants: the World Bank EUR 247 million; the European Union a EUR 153.8 million grant; the EBRD two loans of EUR 45 million and EUR 43 million; the European Investment Bank EUR 45 million; the German development bank KfW EUR 35 million; and the Green Climate Fund EUR 22.1 million including EUR 3.7 million in grants. The EUR 43 million EBRD loan submitted that day is equivalent to about EUR 145 to 146 million and carries a EUR 2.6 million technical-assistance grant, an 18-year tenor including five years of grace and a variable rate of six-month Euribor plus one percentage point with
+    the option to fix. He said the four major Tunisian-side contracts total about EUR 717 million: EUR 418.65 million for the Malaabi converter station, EUR 216.6 million for the submarine cable, EUR 41.5 million for the two overhead lines and EUR 40.1 million for the Grombalia 2 substation.
+  
+    On schedule, he said completion of the Grombalia 2 substation is planned for November 2028, followed by the lines in January 2029 and the submarine cable in July 2029, with full commissioning of all components in 2031. He acknowledged a cost overrun and said financing work is under way, relying mainly on grants and then loans, to raise the grant share from a quarter to a third of total financing. He described ELMED as the first link of its kind between the Tunisian and European grids, a 223 km cable including 200 km submarine and 600 MW of transmission capacity (Business News gives about 220 km). He said the project has left the study stage and entered execution; bids for the consulting engineer open on 12 January 2027, sea surveys start in January 2027, civil works at Grombalia 2 start in February 2027 and site preparation for the Malaabi converter station starts in June 2027. He said ELMED is a long-term strategic project with no impact on electricity supply in summer 2027, since
+    full operation is scheduled for 2031, and that the government never announced it would be operational for summer 2027.
+  actors:
+    - samir-abdelhafidh
+  institutions:
+    - arp-2023
+    - steg
+    - terna
+    - ebrd
+    - world-bank
+    - european-union
+    - eib
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The 400 kV Grombalia 2-Kondar double line is underground.
+      held_by: La Presse de Tunisie (30 December 2026), also Diwan FM (30 December 2026, Arabic).
+      source: lapresse-elmed-717-2026-12-30
+      assessment: La Presse describes ELMED II as a double 400 kV underground line between Grombalia 2 and Kondar over 85 km plus two 225 kV overhead lines, and Diwan FM describes a double ground line of 400 kV plus two 225 kV overhead lines. African Manager and the TAP English relay on Nessma TV describe the 400 kV line as a double overhead or air line; Business News omits the type. The two 225 kV overhead lines are a separate contract (EUR 41.5 million). The wording is left open because no engineering document or diagram was retrieved.
+      status: open
+    - claim: ELMED was initially expected to enter service in 2028.
+      held_by: Business News (30 December 2026).
+      source: businessnews-arp-steg-guarantee-2026-12-30
+      assessment: Business News writes that the project was initially expected in 2028. TAP and African Manager report that the minister described the initial programming as completion between 2029 and 2030, and the coverage of the 22 September 2026 steering committee attributed a 2028 commissioning target to Terna. The difference likely reflects different baseline schedules and is kept open rather than reconciled.
+      status: open
+  sources:
+    - arp-proceeding-8129-2026-12-30
+    - tap-elmed-591-2026-12-30
+    - nessma-tap-elmed-2026-12-30
+    - am-elmed-591-2026-12-31
+    - lapresse-elmed-717-2026-12-30
+    - businessnews-arp-steg-guarantee-2026-12-30
+    - webdo-elmed-2031-2026-12-30
+  basis: reported
+  verification: unflagged
+  attributed_to: Samir Abdelhafidh, Minister of Economy and Planning, answering deputies in the ARP plenary of 30 December 2026, as reported by the TAP dispatch of 30 December 2026 (French page; English relay on Nessma TV) and by African Manager, La Presse de Tunisie, Business News and Webdo.
+  reasoning: "Grade B, basis reported. The claims are the minister's plenary answers, reported by TAP and four Tunisian outlets with consistent figures (the four contract values sum to EUR 716.85 million, rounded to 717 million; the six-partner amounts sum to EUR 590.9 million, rounded to 591 million). Grade A is not reached because no official 30 December plenary transcript, agreed text of the minister's answers or ARP summary post was retrieved: the ARP blog feed and sitemap ended at post 9889 of 29 December on retrieval and proceeding 8129 carried only the agenda (canonical source arp-proceeding-8129-2026-12-30). The Assembly's official session record proves the sitting but not the content of the answers, and the TAP dispatch is tier 3 in this dataset. The bill 66/2026 adoption vote (69 for, 9 abstentions, 16 against, reported by Business News, Webdo, Diwan FM and Mosaique FM) is another child's topic and is not recorded as an event here. Non-duplication: canonical
+    ev-arp-finance-report-elmed-ii-2026-12-23 covers the 23 December finance committee report and its loan terms; canonical ev-elmed-steering-committee-2026-09-22 and ev-elmed-nabeul-land-session-2026-11-25 cover the September steering committee and the November Nabeul land session; canonical ev-arp-convocation-steg-guarantee-bills-2026-12-28 covers the convocation; none records the 30 December ministerial answers on financing, contracts, costs and schedule. Translation notes: the TAP English relay writes Komaria 2 and Kourmoubia 2 for Grombalia 2, and calls the 400 kV line overhead, while La Presse calls it underground; African Manager and the TAP English relay call the 400 kV line a double overhead line, and Diwan FM describes it as a double ground line; Business News omits the type. The two 225 kV overhead lines are separate from the 400 kV Grombalia 2-Kondar line and their EUR 41.5 million contract is listed separately. Two disputes are recorded: the underground versus overhead
+    wording of the 400 kV line, and the initial schedule described as 2028 by Business News and as 2029-2030 by TAP and African Manager. Webdo gives the partner contribution as more than EUR 500 million with more than a quarter in grants and cites 13 foreign lenders for STEG; La Presse and Diwan FM also report 13 funders for STEG projects. KfW and the Green Climate Fund have no canonical institution ids and are named in prose only. Canonical ids checked: samir-abdelhafidh in data/people.yaml; arp-2023, steg, terna, ebrd, world-bank, european-union, eib and etat-tunisien in data/institutions.yaml; gov-tunis in data/regions.yaml."
+  falsifiable_by: The official ARP plenary minutes or 30 December 2026 summary post, the full TAP French dispatch, or the STEG and Terna project documents would confirm or correct the EUR 591 million partner split, the EUR 717 million contract values, the 2031 commissioning date, the component completion dates (November 2028, January 2029 and July 2029), the cost overrun and financing plan, the January, February and June 2027 next steps, and the underground or overhead nature of the 400 kV Grombalia 2-Kondar line. A different initial schedule in the project's own baseline documents would settle whether it was 2028 or 2029-2030. Evidence that contracts are unsigned or that the figures differ from the minister's statements would refute the record.
+  subcategory: energy
+- id: ev-abdelhafidh-arp-summer-2027-power-2026-12-30
+  date: 2026-12-30
+  title_en: Economy Minister tells ARP measures for summer 2027 will add about 1,000 MW after an estimated 1,800 MW deficit in summer 2026
+  title_fr: Le ministre de l'Économie annonce à l'ARP près de 1 000 MW supplémentaires pour l'été 2027 après un déficit estimé à 1 800 MW à l'été 2026
+  title_ar: وزير الاقتصاد يعلن أمام مجلس نواب الشعب إجراءات لتوفير نحو 1000 ميغاواط لصائفة 2027 بعد عجز قدّر بنحو 1800 ميغاواط في صائفة 2026
+  category: economic
+  summary: >-
+    Answering deputies in the ARP plenary of Wednesday 30 December 2026, Economy and Planning Minister Samir Abdelhafidh said measures for summer 2027 will mobilise about 1,000 MW of additional electrical capacity: about 350 MW from renewable energies, 312 MW from the Borj El Amri plant, 214 MW of battery storage whose contract was signed on 28 December 2026, 80 MW from cooling techniques at combined-cycle plants and 30 MW from fast-start gas engines or turbines. He said these figures do not include the Kchabta and Metline wind farms, whose combined maximum production capacity can reach 190 MW. He also cited a new 300 MW power plant programmed at Borj El Amri for 2028 and the target of 35 per cent renewable electricity by 2030. La Presse, Webdo and Diwan FM report that he referred to recovering production capacity at existing plants including Borj El Amri, Kchabta, Ghannouch and Sousse, with 312 MW given for Borj El Amri.
+  
+    On summer 2026, he said peak demand reached about 6,000 MW against available production capacity of about 4,200 MW, an estimated deficit of 1,800 MW that led to rolling power cuts; Webdo and Diwan FM report 1,200 MW instead. He called summer 2026 exceptional because of high temperatures and a very critical supply situation, with Algeria unable to cover the deficit because its own grid faced similar pressure. He said the summer deficit is normally 500 to 700 MW and that an agreement with Sonelgaz allows Tunisia to source up to 700 MW when needed. He acknowledged the social and economic impact of the cuts, with some firms losing the equivalent of five days to a week of production, and said STEG is continuing talks with industrialists to shift consumption outside peak hours, while the Prime Minister's Office monitors scheduled projects about twice a week. He estimated the extra capacity will improve summer 2027 even if exceptional weather repeats. Jawhara FM adds that he linked the cuts
+    to a 0.1 per cent fall in third-quarter 2026 GDP compared with 1.93 per cent growth in the second quarter.
+  actors:
+    - samir-abdelhafidh
+  institutions:
+    - arp-2023
+    - steg
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The summer 2026 electricity deficit reached 1,200 MW during peak periods.
+      held_by: Webdo (30 December 2026) and Diwan FM (30 December 2026, Arabic).
+      source: webdo-arp-steg-guarantee-2026-12-30
+      assessment: Webdo and Diwan FM report a 1,200 MW deficit in peak periods. The TAP dispatch relayed by Nessma TV, La Presse de Tunisie, African Manager and Jawhara FM report a 1,800 MW deficit. The minister's own figures of about 6,000 MW peak demand against 4,200 MW available arithmetically give 1,800 MW. No transcript was retrieved to settle whether 1,200 MW referred to another measure or was a transcription error; the difference is kept open.
+      status: open
+  sources:
+    - arp-proceeding-8129-2026-12-30
+    - nessma-tap-1000mw-2026-12-30
+    - lapresse-1000mw-2026-12-31
+    - am-1000mw-2026-12-31
+    - webdo-arp-steg-guarantee-2026-12-30
+    - diwan-1000mw-2026-12-30
+    - jawhara-1000mw-2026-12-30
+  basis: reported
+  verification: unflagged
+  attributed_to: Samir Abdelhafidh, Minister of Economy and Planning, answering deputies in the ARP plenary of 30 December 2026, as reported by the TAP dispatch of 30 December 2026 (English relay on Nessma TV) and by La Presse de Tunisie, African Manager, Webdo, Diwan FM and Jawhara FM.
+  reasoning: "Grade B, basis reported. The core figures are consistent across the TAP dispatch relayed by Nessma TV, La Presse, African Manager and Jawhara FM (about 1,000 MW: 350 MW renewables, 312 MW Borj El Amri, 214 MW storage signed 28 December, 80 MW cooling, 30 MW fast-start gas engines; Kchabta and Metline up to 190 MW outside the total; 6,000 MW demand against 4,200 MW available; 500-700 MW normal deficit; Sonelgaz up to 700 MW), and the 350 plus 312 plus 214 plus 80 plus 30 MW components sum exactly to 986 MW, consistent with about 1,000 MW. Grade A is not reached because no official ARP transcript or 30 December summary post was available at retrieval; proceeding 8129 (canonical source arp-proceeding-8129-2026-12-30) gives only the agenda, and TAP is tier 3 here. The 312 MW figure is restoration of existing Borj El Amri capacity, not the 330 MW TG3 gas turbine contracted on 25 December 2026 (canonical ev-steg-borj-el-amri-tg3-contract-2026-12-25), which is due for
+    commissioning no later than early July 2028; the minister's 300 MW figure for the new 2028 plant matches the 9 October 2026 action plan and differs from the 330 MW contract, a difference already recorded in the canonical TG3 event's disputes and not duplicated here. The 214 MW storage contract is canonical ev-steg-bess-contracts-2026-12-28; this record covers only the minister's 30 December presentation of the summer 2027 package. Non-duplication checked against canonical ev-steg-bess-contracts-2026-12-28, ev-steg-borj-el-amri-tg3-contract-2026-12-25 and ev-arp-finance-report-elmed-ii-2026-12-23; no canonical event records the 30 December summer 2027 plan. Two discrepancies are noted: TAP, La Presse, African Manager and Jawhara FM give a 1,800 MW summer 2026 deficit while Webdo and Diwan FM give 1,200 MW, and the 6,000 minus 4,200 MW arithmetic gives 1,800 MW; Webdo lists Kebili among restored plants where La Presse and Diwan FM name Kchabta, and no Kebili plant appears in the other
+    reports. The GDP figures are single-outlet (Jawhara FM) and are attributed in the summary, not treated as a finding shared across outlets. Canonical ids checked: samir-abdelhafidh in data/people.yaml; arp-2023, steg and etat-tunisien in data/institutions.yaml; gov-tunis in data/regions.yaml. Sonelgaz has no canonical institution id and is named in prose only."
+  falsifiable_by: The official ARP plenary minutes or 30 December 2026 summary post, the full TAP French dispatch, or STEG and ministry planning documents would confirm or correct the 1,000 MW breakdown, the 214 MW storage reference, the Kchabta and Metline 190 MW figure, the summer 2026 demand, available capacity and deficit, the 500-700 MW normal deficit, the Sonelgaz agreement and the twice-weekly monitoring. Evidence that the summer 2026 peak deficit was 1,200 MW rather than 1,800 MW, or that Kebili rather than Kchabta was the restored plant, would settle those two wording differences. A different GDP effect in official national accounts would correct Jawhara FM's attributed figure.
+  subcategory: energy
+- id: ev-abdelhafidh-arp-borj-bourguiba-renewables-2026-12-30
+  date: 2026-12-30
+  title_en: Economy Minister tells ARP STEG will build the 200 MW Borj Bourguiba solar plant with 100 MWh storage after the concessionaire failed to start, and updates Beni Mhira and the solar concessions
+  title_fr: Le ministre de l'Économie annonce à l'ARP que la STEG réalisera la centrale solaire de 200 MW de Borj Bourguiba avec 100 MWh de stockage après la non-mise en route du concessionnaire, et fait le point sur Beni Mhira et les concessions solaires
+  title_ar: وزير الاقتصاد يعلن أمام مجلس نواب الشعب أن الستاغ ستنجز محطة برج بورقيبة الشمسية بقدرة 200 ميغاواط مع 100 ميغاواط ساعة تخزين إثر عدم انطلاق صاحب الامتياز، ويعرض مستجدات بني مهيرة والامتيازات الشمسية
+  category: economic
+  summary: In the same ARP plenary of Wednesday 30 December 2026, Economy and Planning Minister Samir Abdelhafidh answered deputies on renewable energy. He announced that STEG will build a 200 MW photovoltaic plant at Borj Bourguiba with 100 MWh of storage, after the concession holder failed to start works despite several formal notices. He said the plant will connect to the high-voltage grid already built and that land problems tied to the project were recently resolved. For Beni Mhira, he said the 50 MW photovoltaic project with 20 MWh of storage will open bids on 7 January 2027 and has an estimated 18-month construction period. On the five solar concessions approved by Parliament, he said he hopes the Sidi Bouzid plant will enter production in mid or late summer 2027; three other concessions are finalising their financing plans, and the law gives the investor in charge of the Sagdoud plant (written Sgagued by Nessma TV) additional time to prepare its file. He described renewable
+    energy as an unavoidable medium- and long-term choice that could let Tunisia export surplus electricity during some periods of the year, said efforts are under way to develop the energy partnership with Libya in a tripartite cooperation including Algeria, and said the draft decree regulating public electric-vehicle charging reached an advanced stage and is awaiting inclusion on the Council of Ministers agenda.
+  actors:
+    - samir-abdelhafidh
+  institutions:
+    - arp-2023
+    - steg
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - am-borj-bourguiba-2026-12-30
+    - nessma-borj-bourguiba-2026-12-30
+  basis: reported
+  verification: unflagged
+  attributed_to: Samir Abdelhafidh, Minister of Economy and Planning, answering deputies in the ARP plenary of 30 December 2026, as reported by African Manager and Nessma TV French on 30 December 2026.
+  reasoning: "Grade B, basis reported. African Manager and Nessma TV French carry the same detailed account of the minister's answers, including the Borj Bourguiba decision and its reason, the Beni Mhira bid date and duration, the Sidi Bouzid production hope, the three concessions finalising financing, the extra time for Sagdoud, the Libya-Algeria tripartite cooperation and the EV charging decree awaiting the Council of Ministers. No official ARP transcript or 30 December summary post was retrieved, and the TAP original of this part of the plenary was not retrieved; the two outlet texts are near-identical, so origin is likely one wire account, but they remain two credible outlets reporting a minister's on-record plenary statement. Grade B rather than A; not C because two outlets carry it. The URL slug of the Nessma article says borj-el-amri, but its headline and body and African Manager all say Borj Bourguiba; the spelling Sagdoud (African Manager) versus Sgagued (Nessma TV) is a
+    transcription variant and no location or capacity is asserted here beyond the two outlets' text. No canonical event records the 30 December Borj Bourguiba, Beni Mhira, concession, Libya partnership or EV charging answers. Related canonical context: ev-steg-borj-el-amri-tg3-contract-2026-12-25 lists the 9 October action plan including the Beni Mhira 50 MW with 20 MWh storage and a Tataouine 200 MW plant with 100 MWh storage, and ev-steg-bess-contracts-2026-12-28 covers the 214 MW battery storage contracts; neither is duplicated here. The 11 November 2026 Tunisie TV interview also mentioned studies for a 200 MW Tataouine plant with 100 MWh storage, before the 30 December decision. Canonical ids checked: samir-abdelhafidh in data/people.yaml; arp-2023, steg and etat-tunisien in data/institutions.yaml; gov-tunis in data/regions.yaml. The concession holders, the Libyan and Algerian counterparts and the ministries have no canonical ids and are named in prose only."
+  falsifiable_by: The official ARP plenary minutes or 30 December 2026 summary post, a TAP dispatch, or STEG and ministry decisions would confirm or correct the Borj Bourguiba 200 MW and 100 MWh decision, the formal notices and the concessionaire's non-start, the land and grid status, the Beni Mhira 50 MW and 20 MWh project with its 7 January 2027 bid opening and 18-month duration, the Sidi Bouzid mid- or late-summer 2027 target, the financing status of the three other concessions, the extra time granted for Sagdoud, the Libya-Algeria tripartite cooperation and the status of the EV charging decree. Evidence that STEG had already been charged before 30 December or that a different site or capacity was decided would correct the record.
+  subcategory: energy
+- id: ev-abdelhafidh-arp-fdi-2026-12-30
+  date: 2026-12-30
+  title_en: Economy Minister tells ARP foreign investment flows rose 15.8 per cent to about 3.5 billion dinars in the first eleven months of 2026 and updates the Enfidha port studies
+  title_fr: Le ministre de l'Économie annonce à l'ARP une hausse de 15,8 pour cent des flux d'investissements étrangers à environ 3,5 milliards de dinars sur onze mois de 2026 et fait le point sur les études du port d'Enfidha
+  title_ar: وزير الاقتصاد يعلن أمام مجلس نواب الشعب ارتفاع تدفقات الاستثمار الأجنبي بنسبة 15.8 بالمائة إلى نحو 3.5 مليار دينار خلال أحد عشر شهراً من 2026 ويعرض مستجدات دراسات ميناء النفيضة
+  category: economic
+  summary: In the ARP plenary of Wednesday 30 December 2026, Economy and Planning Minister Samir Abdelhafidh answered deputies on foreign investment. La Presse de Tunisie, Webdo, L'Economiste Maghrebin and Diwan FM report that he gave foreign investment flows of 3,512.9 million dinars for the first eleven months of 2026, up 15.8 per cent from the same period of 2025 and 45.6 per cent from the same period of 2024, with industrial foreign direct investment up 26.7 per cent from 2025. African Manager reports 3,518.9 million dinars and describes the period as the year 2026. All the reports agree on the 15.8 per cent, 45.6 per cent and 26.7 per cent growth rates. La Presse adds that the minister said Parliament examined 24 financing operations in the last two years, 7 in 2025 and 17 in 2026; that Tunisia's approach is to prioritise own resources, then grants, then loans on concessional terms; that Tunisia is not dependent on anyone; and that 13 foreign lenders participate in financing STEG
+    projects. On the Enfidha deep-water port, La Presse and Webdo report that he said a contract was signed on 23 November 2026 for market, economic, financial and technical studies and preparation of the tender dossier, with preliminary studies due in February 2027 and the logistics-zone master plan in May 2027, while land regularisation continues.
+  actors:
+    - samir-abdelhafidh
+  institutions:
+    - arp-2023
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  disputes:
+    - claim: Foreign investment flows reached about 3,518.9 million dinars in 2026.
+      held_by: African Manager (30 December 2026).
+      source: am-fdi-2026-12-30
+      assessment: African Manager reports about 3,518.9 million dinars and says over the year 2026. La Presse de Tunisie, Webdo, L'Economiste Maghrebin and Diwan FM report 3,512.9 million dinars for the first eleven months of 2026. The 6 million dinar difference and the period wording are not reconciled in the sources read; the growth rates (15.8 per cent, 45.6 per cent and 26.7 per cent for industry) are common to the reports.
+      status: open
+  sources:
+    - arp-proceeding-8129-2026-12-30
+    - lapresse-fdi-2026-12-31
+    - webdo-fdi-2026-12-31
+    - am-fdi-2026-12-30
+    - diwan-1000mw-2026-12-30
+    - leconomistemaghrebin-fdi-2026-12-31
+  basis: reported
+  verification: unflagged
+  attributed_to: Samir Abdelhafidh, Minister of Economy and Planning, answering deputies in the ARP plenary of 30 December 2026, as reported by La Presse de Tunisie, Webdo, African Manager, Diwan FM and L'Economiste Maghrebin.
+  reasoning: "Grade B, basis reported. The minister's on-record statement is carried by five credible outlets and the growth rates are identical across them. Grade A is not reached because no ARP transcript or 30 December summary post was retrieved and no FIPA statistical release for end-November 2026 was read; TAP is tier 3 in this dataset and no TAP FDI dispatch was retrieved. The amount and period show a conflict: La Presse, Webdo, L'Economiste Maghrebin and Diwan FM give 3,512.9 million dinars for January-November 2026, while African Manager alone gives 3,518.9 million dinars and says the year 2026; the 6 million dinar difference and the period wording are kept in an open dispute. The Enfidha port update is carried by La Presse and Webdo with the same contract date (23 November 2026), the February 2027 preliminary studies and the May 2027 logistics master plan. No canonical event records the 30 December FDI figures or the Enfidha studies contract; canonical
+    ev-forum-business-tunisia-algeria-libya-2026-12-01 and ev-tunisia-japan-economic-forum-2026-12-21 mention Enfidha only as a planned project in other ministers' answers, and no canonical event covers FDI flows for 2026. Canonical ids checked: samir-abdelhafidh in data/people.yaml; arp-2023 and etat-tunisien in data/institutions.yaml; gov-tunis in data/regions.yaml. FIPA and the Enfidha port company have no canonical institution ids and are named in prose only."
+  falsifiable_by: A FIPA-Tunisia statistical bulletin for end-November or end-December 2026, the official ARP minutes or 30 December 2026 summary post, or a TAP dispatch would confirm whether the figure is 3,512.9 or 3,518.9 million dinars and whether the period is January-November or the full year 2026. The Port of Enfidha or Ministry of Transport contract of 23 November 2026 and the study reports due in February and May 2027 would confirm or correct the Enfidha timeline and scope. Evidence that the 13 lenders figure or the 24 parliamentary financing operations differ would correct those statements.
+  subcategory: investment
+- id: ev-5elem-fipa-tunisia-investment-talks-2026-12-29
+  date: 2026-12-29
+  title_en: FIPA-Tunisia receives 5Elem delegation exploring an industrial unit of about 45,000 m2 and nearly 450 jobs
+  title_fr: La FIPA-Tunisie reçoit une délégation de 5Elem qui étudie une unité industrielle d’environ 45 000 m2 et près de 450 emplois
+  title_ar: وكالة النهوض بالاستثمار الخارجي تستقبل وفد شركة 5Elem الذي يدرس وحدة صناعية بنحو 45 ألف متر مربع وقرابة 450 موظفا
+  category: economic
+  summary: "On Tuesday 29 December 2026, FIPA-Tunisia received a delegation of the Chinese group 5Elem led by vice-president Max Xu at its headquarters in Tunis, chaired by FIPA director-general and acting Tunisia Investment Authority (TIA) president Jalel Tebib (spelled Jalel Tabib by Kapitalis and Webdo), with the teams of both institutions and in coordination with the Tunisia-Africa Business Council (TABC), chaired by Anis Jaziri, according to FIPA-Tunisia's official announcement and press relays of its communique of 31 December 2026. On Wednesday 30 December a second meeting was held at TABC headquarters, followed by joint field visits by FIPA, TIA and TABC to several industrial zones to examine available land, plots and buildings. The group is considering a production unit of about 45,000 square metres of industrial space plus 10,000 square metres for logistics and storage, with nearly 450 direct jobs and exports targeting mainly the American and European markets; Entreprises
+    Magazine also says the target markets are Africa, Europe and North America and that the 30 December session with TABC consortium TUCAD covered energy, water and labour costs, logistics and port access, administrative and customs formalities and local partners. Max Xu said 5Elem intends to accelerate feasibility studies and finalise site selection and the investment plan before the 2027 Chinese New Year, which Kapitalis dates to 6 February 2027. FIPA-Tunisia describes 5Elem as an international technology group in advanced materials and industrial piping, founded in 2001, with four production bases and several R&D centres, exporting about 90% of its output to more than 120 countries and regions. Kapitalis gives 1983 as the founding year and places sites in China, Vietnam, Belgium and the United States (Texas and Pennsylvania); the company's French about page gives 1983 for the origin (a local collective fire-hose factory) and 2001 for the founding of Taizhou 5ELEM Fire Hose, renamed
+    5Elem Hi-Tech Corporation in 2015, with operations in China (Taizhou and Shanghai), Vietnam, Belgium and the United States. The project remains at the preparatory and feasibility-study stage: no agreement was signed, no investment amount was stated, and the site and timetable were not specified in the FIPA communique or the reports read."
+  actors: []
+  institutions: []
+  location:
+    - gov-tunis
+  confidence: B
+  causes: []
+  consequences: []
+  sources:
+    - fipa-5elem-facebook-2026-12-31
+    - tap-5elem-tunisie-2026-12-31
+    - lapresse-5elem-tunisie-2026-12-31
+    - kapitalis-5elem-tunisie-2026-12-31
+    - webdo-5elem-tunisie-2026-12-31
+    - africanmanager-5elem-tunisie-2026-12-31
+    - tunisienumerique-5elem-tunisie-2026-12-31
+    - espacemanager-5elem-tunisie-2026-12-31
+    - entreprisesmagazine-5elem-tunisie-2026-12-31
+    - 5elem-about-fr-2026-12-31
+    - 5elem-home-en-2026-12-31
+  basis: reported
+  verification: unflagged
+  attributed_to: FIPA-Tunisia official announcement of 31 December 2026 (Facebook post and communique relayed by TAP, La Presse de Tunisie, Tunisie Numerique and other outlets) for the 29 December meeting, the 30 December TABC meeting and field visits, the 45,000 m2 industrial and 10,000 m2 logistics footprint, nearly 450 direct jobs, export markets, the 2001 founding and the corporate profile; Max Xu and 5Elem via FIPA for the intention to accelerate feasibility studies and finalise site selection and investment plan before the 2027 Chinese New Year; Kapitalis for the 6 February 2027 date of the Chinese New Year, the 1983 founding date and the site list; Entreprises Magazine for the TUCAD meeting details and TABC and Reanda Tunisia accompaniment; 5Elem corporate website for the 1983 factory origin, 2001 company founding and corporate footprint.
+  reasoning: "Grade B, basis reported: the event is an exploratory, study-stage announcement and not a signed investment. Several credible outlets (TAP, La Presse de Tunisie, Kapitalis, Webdo, African Manager, Tunisie Numerique, Espacemanager, Entreprises Magazine) reported the 29 December meeting and the 31 December FIPA communique, and the official FIPA-Tunisia Facebook page carries the announcement directly. Grade A is not assigned because the FIPA communique was not retrieved as a document on the FIPA website (investintunisia.tn has no 5Elem article; WordPress REST latest post is 4 December 2026 and site search returns no result) and the FIPA Facebook post could not be fetched directly from this host (HTTP 400 / login wall), so its text is read from the search-indexed post description and the press relays, all of which descend from FIPA's account; no company statement, TIA statement or signed instrument was found. The event date is 29 December 2026, the first meeting date and the
+    date carried by FIPA; disclosure and press relays are 31 December 2026. The date of the 2027 Chinese New Year (6 February 2027) is given only by Kapitalis; other outlets say before the Chinese New Year without a date. Discrepancies: Kapitalis says founded in 1983 while FIPA, La Presse, Espacemanager and African Manager say 2001; the company's French about page timeline explains 1983 as the origin of the Taixian fire-hose factory and 2001 as the founding of the Taizhou company renamed 5Elem Hi-Tech in 2015, and the English homepage states founded in 2001. The FIPA post and La Presse spell the director-general Tebib while Kapitalis and Webdo spell Tabib. Tunisie Numerique says the group's identity was not specified in the communique, although the FIPA post and other relays name 5Elem. Non-duplication: canonical data contain no 5Elem event or source and no FIPA meeting for 5Elem; canonical FIPA references concern Aksa Composites and the Tunisia-Japan forum, and the exploratory NAFFCO
+    visit reported by African Manager on 23 December 2026 is a distinct case not recorded as a canonical event. No canonical person record exists for Jalel Tebib, Anis Jaziri or Max Xu, and no canonical institution record exists for FIPA-Tunisia, TIA, TABC or 5Elem, so actors and institutions are empty and names are in prose only. The only canonical id cited is gov-tunis in data/regions.yaml, checked in data/regions.yaml, for the FIPA and TABC headquarters meetings in Tunis. location is gov-tunis; the field visits to unnamed industrial zones are not geolocated."
+  falsifiable_by: A FIPA-Tunisia communique on its website, a TIA or TABC statement, or a 5Elem corporate announcement would confirm or correct the meeting dates, participants, project footprint, job number, markets and next steps; evidence of a signed investment agreement, land allocation, investment amount, selected site or timetable would show that the project moved beyond the study stage; evidence that the project was abandoned or that the 5Elem delegation did not meet FIPA or TABC would refute the record; company registration or historical records would settle the 1983 versus 2001 founding date; a correction by FIPA or any outlet would correct names, figures or meeting details.
+  subcategory: investment
+- id: ev-anme-household-battery-incentives-2026-12-30
+  date: 2026-12-30
+  title_en: "ANME director-general announces 2027 household battery storage incentives: FTE subsidies and Finance Law 2027 solar and storage tax relief of up to about 1,000 dinars each"
+  title_fr: "Le directeur général de l'ANME annonce des incitations en 2027 pour le stockage résidentiel par batteries : subventions du FTE et avantages fiscaux de la loi de finances 2027 pouvant atteindre environ 1 000 dinars chacun pour le stockage et le solaire"
+  title_ar: "المدير العام للوكالة الوطنية للتحكم في الطاقة يعلن حوافز سنة 2027 لتخزين الكهرباء بالبطاريات لدى الأسر: منح من صندوق الانتقال الطاقي وحوافز جبائية بقانون المالية 2027 تصل إلى نحو ألف دينار للتخزين وألف دينار للطاقة الشمسية"
+  category: economic
+  summary: >-
+    On Wednesday 30 December 2026, on the sidelines of the inauguration of the photovoltaic plant of the Etablissement de la Radio tunisienne in Tunis, the director-general of the Agence nationale pour la maitrise de l'energie (ANME), Nafaa Baccari, told TAP that financial incentives for households wishing to buy batteries to store electricity produced by domestic solar panels are scheduled for 2027. TAP's dispatch on the inauguration gives the plant as 66.6 kW and says it covers at least 40 per cent of the central headquarters' electricity consumption. According to the TAP declaration, relayed by Nessma TV, Webmanagercenter (WMC avec TAP), La Presse de Tunisie, Tunisie Numerique, Al Chourouk, Espace Manager and African Manager, the Fonds de transition energetique (FTE) will grant subsidies to support the purchase of these batteries, and the 2027 finance law provides tax incentives that Baccari described as reductions of the consumption tax of up to about 1,000 dinars for energy storage
+    equipment and 1,000 dinars more for solar equipment. No FTE subsidy amount, eligibility condition or practical application modality was disclosed.
+  
+    The official text of article 54 of law 2026-22 of 10 December 2026 on the 2027 finance law, published in the Arabic Journal officiel issue 118 of 11 December 2026 (pages 2963-2964), provides a different legal mechanism from Baccari's wording: it adds to article 39 of the personal income tax code a deduction from taxable income for natural persons subject to personal income tax who acquire and install a residential self-consumption photovoltaic plant or a domestic electricity storage plant or system. The deduction is capped at 10,000 dinars per independent plant or system; the resulting income tax reduction is capped at 1,000 dinars per independent photovoltaic self-consumption plant and 1,000 dinars per independent domestic storage plant or system. The two deductions are cumulative within those caps. Eligibility requires compliance with STEG technical specifications and grid-connection conditions, works carried out by an installation company approved by ANME, and supporting documents
+    with each application. A beneficiary who sells or dismantles the plant or storage system before five years from commissioning must repay the tax not paid plus late penalties, except on sale of the dwelling where the equipment stays installed and operated for the new owner. The provisions apply to investments made from 1 January 2027.
+  
+    Baccari also said the energy storage battery market is beginning to take shape in Tunisia with more competition and falling equipment costs, and gave the current cost of a 5 kWh battery at about 5,000 dinars. He said a 5 kWh battery can supply a household for about one hour in some consumption cases, against about two and a half hours for a 10 kWh battery, depending on battery capacity and household consumption. He recalled that STEG published in July 2026 a cahier des charges for installing electricity storage batteries, allowing households to install them under defined technical rules, and stressed the importance of developing a local battery market and encouraging Tunisian manufacturers to produce them to lower costs and make them easier for households to acquire. According to him, the measures support residential renewable energy use by letting households store daytime solar output for later use, especially during power cuts.
+  actors: []
+  institutions:
+    - steg
+    - etat-tunisien
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  disputes:
+    - claim: The 2027 finance law provides the household storage and solar incentive as reductions of the consumption tax of up to about 1,000 dinars for energy storage equipment and 1,000 dinars more for solar equipment.
+      held_by: Nafaa Baccari, ANME director-general, in his 30 December 2026 declaration to TAP, as carried by TAP, Nessma TV, Webmanagercenter, La Presse de Tunisie, Tunisie Numerique, Al Chourouk, Espace Manager and African Manager.
+      source: tap-anme-household-batteries-2026-12-30
+      assessment: Article 54 of law 2026-22 of 10 December 2026 (JORT 118 of 11 December 2026, pp. 2963-2964) does not reduce the consumption tax. It adds to article 39 of the personal income tax code a deduction from taxable income for natural persons acquiring and installing a residential self-consumption photovoltaic plant or a domestic electricity storage plant or system, capped at 10,000 dinars per independent plant or system, with the resulting income tax reduction capped at 1,000 dinars per independent photovoltaic plant and 1,000 dinars per independent storage plant or system, cumulative, subject to STEG technical compliance and an ANME-approved installer, with a five-year clawback and application to investments from 1 January 2027. Espace Manager makes the same legal precision on 31 December 2026. The gazette text states the legal mechanism; the declaration's wording on the tax is imprecise, and no correction by ANME or TAP was retrieved.
+      status: open
+  sources:
+    - jort-118-2026-finance-law
+    - tap-anme-household-batteries-2026-12-30
+    - tap-radio-tunisienne-pv-plant-2026-12-30
+    - nessma-tap-anme-batteries-fr-2026-12-30
+    - nessma-tap-anme-batteries-en-2026-12-30
+    - lapresse-batteries-2000-dinars-2026-12-31
+    - wmc-anme-batteries-subventions-2026-12-31
+    - espacemanager-anme-aides-stockage-2026-12-31
+    - africanmanager-stockage-domestique-2026-12-31
+    - tunisienumerique-anme-batteries-2026-12-30
+    - alchourouk-batteries-2000-dinars-2026-12-30
+  basis: documented
+  verification: unflagged
+  attributed_to: Nafaa Baccari, director-general of the Agence nationale pour la maitrise de l'energie (ANME), in a declaration to TAP on Wednesday 30 December 2026 on the sidelines of the inauguration of the photovoltaic plant of the Etablissement de la Radio tunisienne, as reported by the TAP dispatch of 30 December 2026 15:58 Tunis (TAP French permalink headline, dateline and opening caption; full text through TAP-bylined relays on Nessma TV French, English and Arabic, Webmanagercenter with TAP, La Presse de Tunisie, Tunisie Numerique and Al Chourouk) and by Espace Manager and African Manager; the Finance Law 2027 legal terms are taken from the official Arabic Journal officiel issue 118 of 11 December 2026, law 2026-22 of 10 December 2026, article 54 (canonical source jort-118-2026-finance-law).
+  reasoning: >-
+    Grade A, basis documented, matching the brief's condition of TAP original plus Finance Law text. The primary record of the declaration is the TAP dispatch of 30 December 2026 15:58 Tunis, article id 20963865, whose headline, dateline and opening caption were read on tap.info.tn (HTTP 200 on 31 December 2026); the TAP page body is subscriber-gated and empty, so the full dispatch was read through the TAP-bylined relays on Nessma TV (French published 2026-12-30T15:49Z, English 15:51Z, and an Arabic relay with the wat byline), Webmanagercenter ("WMC avec TAP", 31 December 10:55+01:00), La Presse de Tunisie (31 December 2026, citing TAP), Tunisie Numerique (30 December 2026 15:30Z, Yassine Atoui) and Al Chourouk (30 December 2026 15:35 Tunis), with Espace Manager and African Manager on 31 December 2026. The official legal basis was read directly from the Arabic JORT issue 118 PDF of 11 December 2026 (canonical source jort-118-2026-finance-law; law 2026-22 of 10 December 2026, article 54,
+    pp. 2963-2964): the deduction cap of 10,000 dinars per independent plant or system, the 1,000-dinar income tax reduction for each independent photovoltaic plant and each independent domestic storage plant or system, cumulability, STEG technical compliance, ANME-approved installer, the five-year clawback and the application to investments from 1 January 2027 are read from the gazette text. No ANME communique on these battery incentives was found: the anme.tn news listing at retrieval carried tenders, the DecarboAct platform and other items, not this declaration. No TAP Arabic or English direct permalink was located; the French TAP permalink was. The event date is 30 December 2026, the Wednesday of the TAP declaration and of the Radio tunisienne plant inauguration, not the 31 December publication dates of La Presse, Webmanagercenter, Espace Manager and African Manager.
+  
+    Recorded discrepancy: the TAP declaration and most relays attribute to Baccari a statement that the 2027 finance law provides "reductions de la taxe sur la consommation" or "réductions du droit de consommation" of about 1,000 dinars for storage equipment and 1,000 dinars more for solar equipment. Article 54 of law 2026-22 does not reduce the consumption tax; it grants a deduction from taxable income producing an income tax reduction capped at 1,000 dinars per independent photovoltaic plant and 1,000 dinars per independent storage plant or system, cumulative. Espace Manager makes this legal precision on 31 December 2026. The discrepancy is recorded in a dispute; the gazette text controls on the legal mechanism, while the declaration remains attributed to Baccari as made. Name variants: TAP, La Presse, Webmanagercenter, Espace Manager and African Manager write Baccari; Nessma TV French and English write Bakari; Arabic relays write نافع البكاري. No canonical person record exists for
+    him, so actors is empty. ANME, the FTE, the Etablissement de la Radio tunisienne and the installation companies have no canonical ids and are named in prose only. Canonical ids checked and cited: steg and etat-tunisien in data/institutions.yaml; gov-tunis in data/regions.yaml; source jort-118-2026-finance-law in data/sources.yaml.
+  
+    Non-duplication: canonical ev-plf-2027-promulgation-2026-12-11 records the promulgation and JORT 118 publication of law 2026-22 and notes that articles 54 and 66 appear in the promulgated text; canonical ev-arp-plf-2027-adoption-2026-12-04, ev-cnrd-plf-2027-whole-text-adoption-2026-12-06, ev-arp-cnrd-plf-2027-joint-committee-first-meeting-2026-12-07 and related records cover the legislative stages of bill 2026/063 including the article 54 dispute between the two chambers; canonical ev-steg-bess-contracts-2026-12-28 records STEG's 214 MW / 421 MWh grid-scale battery storage contracts, a different programme. None records the 30 December 2026 ANME director-general declaration, the planned 2027 FTE household battery subsidies or the 5 kWh cost estimate. No canonical event records the Radio tunisienne PV plant inauguration. The canonical source africanmanager-pv-deduction-2026-12-06 already documented the November-December article 54 design (10,000-dinar deduction cap, 1,000-dinar tax
+    reduction, STEG and ANME conditions, five-year clawback, application from 1 January 2027); this event cites the gazette text instead and does not duplicate that legislative record.
+  falsifiable_by: The full TAP subscriber text, a TAP Arabic or English original, or an ANME communique giving different figures, a different venue or a different date for the declaration would correct the record. Publication by the FTE or ANME of the 2027 subsidy amount, eligibility conditions, application modalities or implementing text would fill the gap left open in the declaration. The STEG July 2026 cahier des charges would confirm or correct its date, scope and technical requirements; evidence that it was published at another date or does not cover residential storage batteries would correct Baccari's statement. A JORT erratum, an amending finance law or a court or administrative interpretation altering article 54's caps, cumulability, five-year clawback or 1 January 2027 start would change the legal terms. An ANME or TAP correction of the "taxe sur la consommation" wording would settle the recorded dispute. Current market prices materially different from about 5,000 dinars for a
+    5 kWh battery, or different autonomy for 5 kWh and 10 kWh batteries, would show Baccari's estimates were specific to 30 December 2026 or mistaken.
+  subcategory: energy
+- id: ev-enda-tamweel-2026-1-bond-closed-2026-12-30
+  date: 2026-12-30
+  title_en: ENDA Tamweel closes its 120 million dinar ENDA Tamweel 2026-1 bond issue on the day subscriptions open
+  title_fr: ENDA Tamweel clôture le jour même de leur ouverture les souscriptions à l'emprunt obligataire ENDA Tamweel 2026-1 de 120 millions de dinars
+  title_ar: إندا تمويل تغلق في يوم انطلاقها الاكتتابات في القرض الرقاعي «ENDA Tamweel 2026-1» بقيمة 120 مليون دينار
+  category: economic
+  summary: >-
+    On Wednesday 30 December 2026 ENDA Tamweel opened and closed subscriptions to its public bond issue "ENDA Tamweel 2026-1" on the same day at the maximum amount of 120 million dinars (MDT), according to the CMF avis de clôture of 30 December 2026 and the MAC SA closure release carried by African Manager and ilBoursa on 31 December 2026, with relays by L'Economiste Maghrebin and Financial Afrik. The CMF notice states that the issue, opened to the public on 30/12/2026 for an initial 100,000,000 DT extendable to 120,000,000 DT, was closed on 30/12/2026 for 120,000,000 DT, ahead of the 12 January 2027 closing date given in the MAC SA release. The MAC SA release says the 120 MDT was fully subscribed in 1,200,000 bonds of 100 dinars, describes it as ENDA Tamweel's largest bond issue to date after 2024-1 (50 MDT) and 2025-1 (60 MDT), and states that the proceeds will consolidate medium and long-term resources, diversify funding sources and finance growth of a microcredit portfolio whose
+    outstanding reached 1,588 MDT at 30 September 2026, serving micro-entrepreneurs, very small enterprises, women and young people, notably in rural areas; it describes ENDA Tamweel as the first microfinance institution in Tunisia.
+  
+    The operation terms are in CMF Bulletin Officiel n° 7760 of 18 December 2026, which carries the emission notice visaed on 14 December 2026 under note d'opération n° 26-1192 and document de référence "Enda Tamweel 2026" n° 26-007: 1,000,000 bonds of 100 dinars extendable to 1,200,000 (120 MDT); category A of 5 years at 8.50% fixed or TMM+1.50% with constant annual amortisation of 20 DT from year 1 and final maturity 12 January 2032; category B of 7 years including 2 grace years at 8.65% fixed or TMM+1.65% with annual amortisation from year 3 and final maturity 12 January 2034; single interest entitlement date 12 January 2027 and first interest payment 12 January 2028; no guarantee; subscriptions received at MAC SA, intermédiaire en Bourse, and other brokers; register kept by Tunisie Clearing; admission to the BVMT bond market to be requested by MAC SA after closure; and early closure without notice once 120 MDT is fully subscribed. The notice records Fitch's affirmation of ENDA
+    Tamweel's A(tun) long-term rating with stable outlook and F1(tun) short-term rating on 14 December 2026, its provisional A(EXP)(tun) rating of the issue on 2 December 2026, and, in notice 2026-AS-1247 of 18 December 2026, the definitive A(tun) rating of the issue published by Fitch on 18 December 2026. The document de référence recorded loan outstanding of 1,587,716 thousand dinars (about 1,588 MDT) at 30 September 2026 and prior bond issues 2023-1 (40 MDT, private placement), 2024-1 (50 MDT) and 2025-1 (60 MDT).
+  actors: []
+  institutions: []
+  location:
+    - gov-tunis
+  confidence: A
+  causes: []
+  consequences: []
+  sources:
+    - cmf-avis-cloture-enda-tamweel-2026-1-2026-12-30
+    - cmf-bulletin-7760-enda-tamweel-2026-1-2026-12-18
+    - africanmanager-enda-tamweel-2026-1-cloture-2026-12-31
+    - ilboursa-enda-tamweel-2026-1-cloture-2026-12-31
+    - ilboursa-enda-tamweel-2026-1-emission-2026-12-17
+    - leconomistemaghrebin-enda-tamweel-2026-1-cloture-2026-12-31
+    - financialafrik-enda-tamweel-2026-1-2026-12-30
+  basis: documented
+  verification: unflagged
+  attributed_to: Conseil du Marché Financier (CMF), avis de clôture of 30 December 2026 published on cmf.tn (page dated 30/12/2026 17:02 and PDF) and Bulletin Officiel n° 7760 of 18 December 2026 (emission notice 2026-AS-1242 and definitive rating notice 2026-AS-1247); MAC SA closure release as reproduced by African Manager and ilBoursa on 31 December 2026 and summarised by L'Economiste Maghrebin on 31 December 2026; Financial Afrik (30 December 2026); document de référence "Enda Tamweel 2026" registered with the CMF on 14 December 2026.
+  reasoning: "Grade A and basis documented: the load-bearing fact, that subscriptions opened on 30/12/2026 were closed the same day for 120,000,000 DT, is stated in the CMF's own avis de clôture published on cmf.tn (page dated 30/12/2026 17:02, PDF created 30 December 2026 17:01 CET, HTTP 200, read in full). CMF Bulletin Officiel n° 7760 of 18 December 2026 is the primary record for the emission terms (visa of 14/12/2026, note d'opération n° 26-1192, amounts, rates, maturities, subscription window, MAC SA as intermediary) and for the Fitch ratings (affirmation of A(tun) stable and F1(tun) on 14/12/2026, provisional A(EXP)(tun) on 02/12/2026, definitive A(tun) on 18/12/2026). The MAC SA closure release, reproduced verbatim by African Manager and ilBoursa on 31 December 2026 and summarised by L'Economiste Maghrebin, adds the 1,200,000 bonds of 100 DT, the comparison with 2024-1 (50 MDT) and 2025-1 (60 MDT), the 1,588 MDT portfolio at 30 September 2026 and the use of proceeds; Financial
+    Afrik, published 30 December 2026 and linking to the CMF avis de clôture PDF, independently confirms the same-day closure at 120 MDT. The event date is 30 December 2026, the subscription and closure date in the CMF notice; press coverage is dated 30 and 31 December 2026. The description of ENDA Tamweel as the first microfinance institution in Tunisia and the issue as its largest to date is the intermediary's wording; the document de référence itself describes ENDA Tamweel as the first microfinance institution in Tunisia and lists previous bond issues of 40, 50 and 60 MDT, all below 120 MDT. Canonical checks: no canonical event, company or institution record exists for ENDA Tamweel, MAC SA or the CMF; canonical bvmt, bct and ministry-finance exist but are not tagged because the closure notice is a CMF publication by MAC SA and names none of them as actor. No canonical event covers the ENDA Tamweel bond; the closest records are ev-taysir-microfinance-bvmt-listing-approval-2026-12-04
+    (Taysir Microfinance listing, another issuer) and ev-tunisair-bond-issue-24mdt-2026-12-16 (Tunisair bond issue), so this is not a duplicate. No issuer or intermediary website release, BVMT notice or same-day Tunisian press coverage from TAP, La Presse, Business News, Webdo, Kapitalis or Tunisie Numerique was retrieved; the CMF notice and bulletin are sufficient for grade A."
+  falsifiable_by: A CMF erratum, a later Bulletin Officiel notice or a MAC SA or ENDA Tamweel statement giving a different final amount, bond count, subscription or closure date would correct the record; a CMF or BVMT notice showing subscriptions were not closed on 30 December 2026 or that the final amount was other than 120,000,000 DT would refute the core claim; a Fitch publication giving a different rating, outlook or date, or a correction of notice 2026-AS-1247, would correct the rating details; the 2026 annual report or a corrected document de référence showing different 2023-1, 2024-1 or 2025-1 amounts or a different 30 September 2026 portfolio would correct the comparison and portfolio figures; evidence that the issue was not admitted to the BVMT bond market or was scaled back after the notice would correct the consequences.
+  subcategory: capital-markets
+  documents:
+    - https://www.cmf.tn/?q=cl%C3%B4ture-des-souscriptions-emprunt-obligataire-%C2%AB-enda-tamweel-2026-1-%C2%BB-%C3%A9mis-par-appel-public-%C3%A0
+    - https://www.cmf.tn/sites/default/files/pdfs/emetteurs/communiques/avis_de_cloture_enda_tamweel_2026-1.pdf
+    - https://www.cmf.tn/sites/default/files/pdfs/publications/bulletin-officiel/bo18122026.pdf
