@@ -3,6 +3,66 @@
   "cap": 1200,
   "items": [
     {
+      "id": "feed:kapitalis:f9aefae8c67893ae",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Bilan des contrôles de l’INSSPA | 25 tonnes saisies et des établissements fermés",
+      "link": "https://kapitalis.com/tunisie/2027/01/01/bilan-des-controles-de-linsspa-25-tonnes-saisies-et-des-etablissements-fermes/",
+      "published": "2027-01-01T21:51:24Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:b7e278045d152355",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Sécurité routière | Bilan de 2026 en Tunisie",
+      "link": "https://kapitalis.com/tunisie/2027/01/01/securite-routiere-bilan-de-2026-en-tunisie/",
+      "published": "2027-01-01T20:51:26Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:ded09fab14604beb",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Drame à Sidi Bouzid | Un jeune homme succombe à de graves brûlures",
+      "link": "https://kapitalis.com/tunisie/2027/01/01/drame-a-sidi-bouzid-un-jeune-homme-succombe-a-de-graves-brulures/",
+      "published": "2027-01-01T19:45:13Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:f034cb7e245ef6db",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "2027 | Sous le signe du 70e anniversaire du Cnot",
+      "link": "https://kapitalis.com/tunisie/2027/01/01/2027-sous-le-signe-du-70e-anniversaire-du-cnot/",
+      "published": "2027-01-01T19:16:03Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:kapitalis:f73f3ee2f8b241cf",
+      "outlet": "Kapitalis",
+      "outletId": "kapitalis",
+      "title": "Météo | Une baisse des températures est annoncée pour cette nuit",
+      "link": "https://kapitalis.com/tunisie/2027/01/01/meteo-une-baisse-des-temperatures-est-annoncee-pour-cette-nuit/",
+      "published": "2027-01-01T18:32:56Z",
+      "lang": "fr",
+      "author": "Yusra NY"
+    },
+    {
+      "id": "feed:african-manager:4e8e8d1dabd975e5",
+      "outlet": "African Manager",
+      "outletId": "african-manager",
+      "title": "Les Ambassades mobilisées pour la destination Tunisie",
+      "link": "https://africanmanager.com/les-representations-diplomatiques-mobilisees-pour-promouvoir-la-destination-tunisienne/",
+      "published": "2027-01-01T13:03:11Z",
+      "lang": "fr",
+      "author": "African Manager"
+    },
+    {
       "id": "feed:kapitalis:e94c6aea3deb83f4",
       "outlet": "Kapitalis",
       "outletId": "kapitalis",
@@ -11936,66 +11996,6 @@
       "title": "Un haut responsable iranien met en garde Eisenkot contre la répétition des erreurs de Netanyahu",
       "link": "https://africanmanager.com/un-haut-responsable-iranien-met-en-garde-eisenkot-contre-la-repetition-des-erreurs-de-netanyahu/",
       "published": "2026-12-10T08:07:04Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:f446b9c7afbb521e",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "A Genève Nouri prêche appelle le financement anticipatif",
-      "link": "https://africanmanager.com/nouri-appelle-a-geneve-a-privilegier-un-financement-anticipatif-face-aux-crises-mondiales/",
-      "published": "2026-12-10T08:04:58Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:78b8f52a068e46e2",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Saïed accueille le roi Frederik X du Danemark",
-      "link": "https://africanmanager.com/le-president-saied-accueille-le-roi-frederik-x-du-danemark-a-laeroport-international-tunis-carthage/",
-      "published": "2026-12-10T08:03:27Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:3e0acbc4b1272be8",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Saïed devant Diomaye Faye : L’Afrique a droit à ses richesses",
-      "link": "https://africanmanager.com/le-president-saied-recevant-son-homologue-senegalais-lafrique-a-droit-a-ses-richesses/",
-      "published": "2026-12-10T07:59:51Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:1c8c8dfeb59dd1a1",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Amen perd, BNA s’effrite et Biat reste stable",
-      "link": "https://africanmanager.com/amen-perd-bna-seffrite-et-biat-reste-stable/",
-      "published": "2026-12-10T07:56:38Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:2ff75bba97af8c10",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Islamabad prêt à faciliter l’échange de messages entre les États-Unis et l’Iran",
-      "link": "https://africanmanager.com/islamabad-pret-a-faciliter-lechange-de-messages-entre-les-etats-unis-et-liran/",
-      "published": "2026-12-10T07:55:53Z",
-      "lang": "fr",
-      "author": "African Manager"
-    },
-    {
-      "id": "feed:african-manager:ebbff454ab22fd42",
-      "outlet": "African Manager",
-      "outletId": "african-manager",
-      "title": "Israël : La Knesset appelée à voter jeudi sur le gouvernement d’Eisenkot",
-      "link": "https://africanmanager.com/israel-la-knesset-appelee-a-voter-jeudi-sur-le-gouvernement-deisenkot/",
-      "published": "2026-12-10T07:54:15Z",
       "lang": "fr",
       "author": "African Manager"
     }
